@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammkolorierung mit Aspose.Slides für .NET
-
 
 In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie Datenpunkten in einem Diagramm mithilfe von Aspose.Slides für .NET Farbe hinzufügen. Aspose.Slides ist eine leistungsstarke Bibliothek für die Arbeit mit PowerPoint-Präsentationen in .NET-Anwendungen. Das Hinzufügen von Farbe zu Datenpunkten in einem Diagramm kann Ihre Präsentationen optisch ansprechender und leichter verständlich machen.
 
@@ -39,7 +32,6 @@ Bevor Sie mit Aspose.Slides für .NET arbeiten können, müssen Sie die erforder
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 In diesem Beispiel fügen wir Datenpunkten in einem Diagramm mithilfe des Diagrammtyps „Sunburst“ Farbe hinzu.
 
@@ -123,11 +115,3 @@ Das Hinzufügen von Farbe zu Datenpunkten in einem Diagramm ist eine wirkungsvol
 
 ### Wie erhalte ich Support für Aspose.Slides für .NET?
    Für Unterstützung und Diskussionen besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

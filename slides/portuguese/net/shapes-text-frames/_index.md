@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de formas e manipulação de texto do PowerPoint para Aspose.Slides .NET
 
 Nossos tutoriais de manipulação de formas e texto fornecem orientações detalhadas para criar e modificar elementos de apresentação com .NET. Siga estes guias práticos para aprender a adicionar diversas formas, criar e formatar molduras de texto, aplicar efeitos de texto e implementar conteúdo de texto dinâmico. Estes tutoriais incluem exemplos completos de código C# para operações comuns de formas e texto, ajudando você a criar aplicativos que podem controlar com precisão o conteúdo do PowerPoint com tipografia e elementos de design profissionais.
@@ -290,11 +285,3 @@ Aprenda a dividir texto em colunas de forma eficiente em apresentações do Powe
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح العرض التقديمي في شرائح Java
-
 
 ## مقدمة لفتح عرض تقديمي في Aspose.Slides لـ Java
 
@@ -120,11 +113,3 @@ try {
 ### هل يمكنني تحويل عروض PowerPoint إلى تنسيقات أخرى باستخدام Aspose.Slides لـ Java؟
 
 نعم، يتيح لك Aspose.Slides for Java تحويل عروض PowerPoint التقديمية إلى صيغ متنوعة، مثل PDF والصور وHTML وغيرها. يمكنك تصفح وثائق المكتبة وأمثلتها لمعرفة كيفية إجراء هذه التحويلات برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

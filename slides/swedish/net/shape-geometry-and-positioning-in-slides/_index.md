@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formgeometri och positionering i bilder med Aspose.Slides
-
 
 ## Introduktion
 
@@ -59,11 +52,3 @@ Lär dig hur du effektivt integrerar data från ljusriggar i presentationsbilder
 Lär dig hur du förbättrar dina presentationsbilder med effektiv avfasningsdata med hjälp av Aspose.Slides. En omfattande guide med steg-för-steg-instruktioner och exempelkod.
 ### [Dölja former i presentationsbilder med Aspose.Slides](./hiding-shapes/)
 Lär dig hur du döljer former i presentationsbilder med Aspose.Slides för .NET. Steg-för-steg-guide med källkod, vanliga frågor och bästa praxis för dynamiska presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentatie-eigenschappen wijzigen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ A: Zorg ervoor dat u geldige bestandspaden gebruikt en raadpleeg de documentatie
 - **Ondersteuningsforum:** [Aspose-ondersteuningsforums](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het automatiseren en verbeteren van PowerPoint-presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

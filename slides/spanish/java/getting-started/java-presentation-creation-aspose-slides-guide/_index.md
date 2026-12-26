@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domina la creación de presentaciones en Java con Aspose.Slides
 ## Introducción a Aspose.Slides para Java
 
@@ -197,11 +192,3 @@ A5: Sí, optimice el tamaño de las imágenes y administre los recursos de maner
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

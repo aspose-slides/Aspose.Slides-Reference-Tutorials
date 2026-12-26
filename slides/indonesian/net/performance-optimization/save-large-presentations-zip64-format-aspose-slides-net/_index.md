@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Presentasi Besar dalam Format ZIP64 Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Jelajahi fitur yang lebih canggih atau integrasikan Aspose.Slides dalam sistem y
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

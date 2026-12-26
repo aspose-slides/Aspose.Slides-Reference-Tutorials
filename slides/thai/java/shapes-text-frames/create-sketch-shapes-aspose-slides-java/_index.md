@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างสไตล์สเก็ตช์ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ slide.getImage(4/3f, 4/3f).save(outPngFile, ImageFormat.Png);
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose.Slides](https://reference-aspose.com/slides/java/).
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/java/).
 - **ซื้อ**:ซื้อใบอนุญาตเพื่อใช้งานเชิงพาณิชย์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /sv/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PowerPoint-diagramlayouter med Aspose.Slides för Java
 
 Att skapa ett **PowerPoint-diagram** som ser professionellt ut och matchar din databerättelse kan vara tidskrävande när det görs manuellt. Med **Aspose.Slides för Java** kan du programatiskt generera och validera diagramlayouter, vilket garanterar konsekvens i stora bildspelsuppsättningar. Denna handledning guidar dig genom hela processen – från att konfigurera biblioteket till att lägga till ett grupperat stapeldiagram, validera dess layout och extrahera plot‑områdets dimensioner för finjusterad placering.
@@ -259,12 +254,3 @@ A: Den officiella Aspose.Slides‑dokumentationen innehåller omfattande exempel
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to add clustered column chart in PowerPoint using Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

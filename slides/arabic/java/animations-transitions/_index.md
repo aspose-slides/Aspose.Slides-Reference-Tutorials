@@ -67,10 +67,6 @@ url: /ar/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تأثير كتابة نص على طريقة الآلة الكاتبة وتعيين مستوى التكبير في Java
 
 إذا كنت بحاجة إلى إضافة تأثيرات نصية جذابة على نمط الآلة الكاتبة برمجيًا **و** التحكم في مستوى تكبير عرض ملف PowerPoint، فقد وجدت الدرس المناسب. في هذا الدليل سنستعرض كيف يتيح لك Aspose.Slides for Java تحريك النص حرفًا بحرف، وضبط تكبير الشريحة، وربط هذه الإجراءات مع انتقالات شرائح سلسة — كل ذلك دون فتح PowerPoint يدويًا.
@@ -213,11 +209,3 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 - [كيفية تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides – دليل كامل](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [تعيين مستويات التكبير Powerpoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [تحريكات الشرائح المتقدمة Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

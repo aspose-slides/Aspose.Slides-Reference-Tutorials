@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy písem v PowerPointu pomocí Aspose.Slides v Javě
 
 Efektivní správa písem je klíčová při vytváření konzistentních a profesionálně vypadajících prezentací, zejména pokud chcete, aby vaše dokumenty vypadaly jednotně na různých platformách a zařízeních. Tento tutoriál poskytuje komplexní návod, jak načítat, zobrazovat a vkládat písma do prezentace v PowerPointu pomocí Aspose.Slides pro Javu.
@@ -180,11 +175,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně využívat Aspose
    - Velikost souborů se může zvětšit, proto vkládejte pouze nezbytné znaky a písma.
 5. **Je možné automatizovat správu písem napříč více prezentacemi?**
    - Ano, integrací tohoto kódu do skriptů nebo aplikací pro dávkové zpracování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

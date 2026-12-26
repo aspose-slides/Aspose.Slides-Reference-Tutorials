@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε μοναδικά αναγνωριστικά σχήματος στο .NET χρησιμοποιώντας το Aspose.Slides: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με την εφαρμογή αυτού του οδηγού, είστε πλέον εξοπλισμένοι για να χειρίζεστε την αναγνώριση σχημάτων σε εφαρμογές .NET με το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

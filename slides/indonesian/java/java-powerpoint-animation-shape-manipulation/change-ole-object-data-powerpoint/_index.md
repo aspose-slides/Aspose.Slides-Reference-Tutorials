@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Data Objek OLE di PowerPoint
 
 ## Perkenalan
@@ -108,11 +102,3 @@ Ya, jika objek OLE adalah lembar kerja Excel, Anda memerlukan Aspose.Cells untuk
 Ya, Anda bisa mendapatkannya [uji coba gratis](https://releases.aspose.com/) untuk menguji fitur Aspose.Slides.
 ### Di mana saya dapat menemukan dokumentasi untuk Aspose.Slides?
 Anda dapat menemukan dokumentasi terperinci di [Halaman dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

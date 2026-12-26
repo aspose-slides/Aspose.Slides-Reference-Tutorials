@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में कुशल स्लाइड क्रमांकन
 
 आज के तेज़-तर्रार पेशेवर माहौल में, प्रस्तुतियाँ आवश्यक संचार उपकरण हैं। स्लाइड संख्याओं का प्रभावी प्रबंधन प्रस्तुति की स्पष्टता और क्रम को महत्वपूर्ण रूप से बढ़ा सकता है। यह ट्यूटोरियल आपको सिखाएगा कि Aspose.Slides for Python का उपयोग करके स्लाइड संख्याएँ कैसे सेट और रेंडर करें, यह सुनिश्चित करते हुए कि आपकी PowerPoint प्रस्तुतियाँ अपने इच्छित अनुक्रम को बनाए रखें।
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और अपनी प्रस्तुतियों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

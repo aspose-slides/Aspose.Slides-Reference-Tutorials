@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε γέμισμα με διαβάθμιση σε σχήματα χρησιμοποιώντας το Aspose.Slides για .NET
 
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας στο σημερινό ψηφιακό τοπίο. Είτε προετοιμάζετε διαφάνειες για επαγγελματικές συναντήσεις είτε για εκπαιδευτικούς σκοπούς, η προσθήκη γεμισμάτων με διαβάθμιση μπορεί να αναβαθμίσει τα σχήματα του PowerPoint σας από συνηθισμένα σε εξαιρετικά. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Slides για .NET για την εφαρμογή γεμίσματος με διαβάθμιση σε ένα σχήμα έλλειψης σε μια παρουσίαση PowerPoint.
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να δημιουργήσετε εκπληκτικές παρουσιάσεις αξιοποιώντας τη δύναμη του Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

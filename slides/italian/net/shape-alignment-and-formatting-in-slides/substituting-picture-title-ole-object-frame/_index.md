@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guida all'incorporamento di oggetti OLE con Aspose.Slides per .NET
 
 ## Introduzione
@@ -91,11 +85,3 @@ partire dall'ultima versione, Aspose.Slides si concentra sull'incorporamento e s
 Certamente. Hai il pieno controllo programmatico sugli oggetti OLE, che ti consente di modificarne le proprietà e l'aspetto a seconda delle tue esigenze.
 ### Esistono limitazioni alla dimensione degli oggetti OLE incorporati?
 Sebbene esistano limiti di dimensione, questi sono generalmente generosi. Si consiglia di testare il sistema con il proprio caso d'uso specifico per garantire prestazioni ottimali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod na animaci v Javě Slides
-
 
 # Úvod do převodu animací v Javě pomocí Aspose.Slides pro Javu
 
@@ -138,12 +131,3 @@ Ano, formát souboru exportovaných snímků si můžete přizpůsobit. V našem
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Rozsáhlou dokumentaci a zdroje pro Aspose.Slides pro Javu naleznete na [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/) strana.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

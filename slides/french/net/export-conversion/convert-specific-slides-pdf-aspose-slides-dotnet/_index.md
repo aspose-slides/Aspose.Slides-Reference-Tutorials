@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des diapositives spécifiques au format PDF avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -149,11 +144,3 @@ Pour une exploration et un soutien plus approfondis :
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage avec Aspose.Slides .NET et transformez la façon dont vous gérez les présentations dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

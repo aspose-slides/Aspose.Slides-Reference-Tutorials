@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los gráficos circulares en Java con Aspose.Slides
 
 ## Introducción
@@ -181,11 +176,3 @@ Ya dominas la creación y personalización de gráficos circulares con Aspose.Sl
 - **Compra**:Adquirir una licencia a través de [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Comience con una prueba gratuita o solicite una licencia temporal para uso extendido.
 - **Apoyo**:Busque ayuda en los foros de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

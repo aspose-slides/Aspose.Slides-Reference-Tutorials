@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Render Emoji di PowerPoint ke PDF menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Siap untuk mencobanya? Pelajari implementasinya dan lihat bagaimana Anda dapat m
 - **Uji Coba Gratis**: [Mulai di sini](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Sekarang](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

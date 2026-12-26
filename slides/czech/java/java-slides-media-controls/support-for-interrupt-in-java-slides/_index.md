@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora přerušení v Javě Slides
 
 # Úvod do podpory přerušení v Javě Slides s Aspose.Slides pro Javu
@@ -141,11 +135,3 @@ Ošetření přerušení je obzvláště užitečné v situacích, kdy potřebuj
 ### Kde mohu získat další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci, návody a příklady pro Aspose.Slides pro Javu naleznete na [Webové stránky Aspose](https://reference.aspose.com/slides/java/)Kromě toho se můžete obrátit na tým podpory Aspose, který vám s vaším konkrétním případem použití pomůže.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

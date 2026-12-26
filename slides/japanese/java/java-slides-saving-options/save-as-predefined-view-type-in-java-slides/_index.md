@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで定義済みのビュータイプとして保存
-
 
 ## Javaスライドで定義済みのビュータイプとして保存する方法の紹介
 
@@ -117,11 +110,3 @@ Aspose.Slides for Javaは、PPTX、PDF、TIFF、HTMLなど、様々な出力形�
 ### Aspose.Slides for Java の詳細情報やドキュメントはどこで入手できますか?
 
 Aspose.Slides for Java に関する包括的なドキュメントとリファレンスについては、次のドキュメント Web サイトをご覧ください。 [Aspose.Slides for Java ドキュメント](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 图表中的字体自定义
 
 ## 如何使用 Aspose.Slides .NET 设置图表文本的字体属性
@@ -189,11 +184,3 @@ A：访问 `ChartDataTable` 并将格式应用于选定部分。
 - **免费试用**：试用 [免费试用版](https://releases。aspose.com/slides/net/).
 - **临时执照**：获得更多时间探索能力 [临时许可](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入讨论或提问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

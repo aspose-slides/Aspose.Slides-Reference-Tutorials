@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s textovými poli v PowerPointu v Javě
 
 ## Zavedení
@@ -60,11 +54,3 @@ Naučte se, jak přizpůsobit úhly natočení textových rámečků v PowerPoin
 Naučte se, jak používat formáty odrážek v PowerPointu v Javě pomocí Aspose.Slides pro Javu. Ovládněte styly odrážek a vylepšete své prezentace.
 ### [Efekt textového pole odstavce v Javě PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Naučte se, jak vylepšit prezentace v PowerPointu v Javě dynamickými textovými efekty pomocí Aspose.Slides pro bezproblémovou integraci a přizpůsobení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片评论操作
-
 
 ## 介绍
 
@@ -35,11 +28,3 @@
 使用 Aspose.Slides API 为您的演示文稿增添深度和互动性。了解如何使用 .NET 轻松地将注释集成到幻灯片中。增强参与度，吸引观众。
 ### [现代评论管理](./modern-comments/)
 使用 Aspose.Slides 的现代化评论管理功能，增强协作和反馈流程。了解如何简化演示文稿中的沟通并最大程度地提高工作效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

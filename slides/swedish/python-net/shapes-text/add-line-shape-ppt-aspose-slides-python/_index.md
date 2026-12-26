@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en linjeform till PowerPoint-bilder med hjälp av Aspose.Slides för Python
 
 ### Introduktion
@@ -149,11 +144,3 @@ Redo att ta det ett steg längre? Försök att implementera dessa tekniker i din
 - **Supportforum**: https://forum.aspose.com/c/slides/11
 
 Genom att använda Aspose.Slides för Python kan du automatisera och förbättra dina PowerPoint-presentationer effektivt. Börja integrera dessa tekniker i ditt arbetsflöde idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

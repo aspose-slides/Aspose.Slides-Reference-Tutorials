@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Tablo En Boy Oranı Nasıl Kilitlenir
 
 ## giriiş
@@ -162,11 +157,3 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint sunumlarında tablo
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bugünden itibaren Python için Aspose.Slides ile sunumlarınızı zenginleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

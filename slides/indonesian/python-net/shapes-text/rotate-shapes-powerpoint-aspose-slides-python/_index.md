@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -166,11 +161,3 @@ A5: Mengatur `shape.rotation` ke nilai derajat yang Anda inginkan, pastikan bera
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Pelajari sumber daya ini untuk memperdalam pemahaman dan memperluas keterampilan Anda dengan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

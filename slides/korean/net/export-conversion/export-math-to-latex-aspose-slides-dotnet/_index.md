@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 수학 표현식을 LaTeX로 내보내기
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Slides for .NET을 사용하여 수학 문단을 LaTeX로 변환하는 �
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET으로 수학적 프레젠테이션을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

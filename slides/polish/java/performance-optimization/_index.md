@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki optymalizacji wydajności programu PowerPoint dla Aspose.Slides Java
 
 Dowiedz się, jak tworzyć wydajne aplikacje do przetwarzania w programie PowerPoint dzięki naszym samouczkom optymalizacji Aspose.Slides dla języka Java. Te praktyczne przewodniki przedstawiają techniki efektywnego zarządzania pamięcią, usprawnienia czasu wykonywania i strategie efektywnego obsługiwania dużych prezentacji. Każdy samouczek zawiera szczegółowe przykłady kodu Java i najlepsze praktyki optymalizacji krytycznych aspektów wydajności, zapewniając, że Twoje aplikacje pozostaną responsywne i niezawodne nawet podczas pracy z dużymi ilościami danych prezentacyjnych.
@@ -41,11 +36,3 @@ Dowiedz się, jak usprawnić prezentacje PowerPoint, usuwając nieużywane slajd
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Sunumlarını Otomatikleştirin
 
 ## giriiş
@@ -180,11 +175,3 @@ Olası hataları etkili bir şekilde yönetmek ve yanıtlamak için Python'un is
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer lettertype-fall-back in Java met Aspose.Slides: een complete gids
 
 ## Invoering
@@ -186,11 +181,3 @@ A: Concentreer u op het efficiënt beheren van geheugen door ongebruikte bronnen
 
 **V: Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides?**
 A: Ontdek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen, codevoorbeelden en tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

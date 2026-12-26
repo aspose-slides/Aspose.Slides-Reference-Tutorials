@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Warna Rangkaian Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih cangg
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda kini siap membuat bagan berwarna dan profesional dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

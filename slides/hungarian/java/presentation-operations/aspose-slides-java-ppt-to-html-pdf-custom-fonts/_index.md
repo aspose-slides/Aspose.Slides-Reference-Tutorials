@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása HTML/PDF-be egyéni betűtípusokkal az Aspose.Slides for Java használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja, hogyan használhatod az Aspose.Slides for Java programot PowerPoint prezentációk HTML és PDF formátumba konvertálásához, alapértelmezett betűtípus megadásával. Akár a platformokon átívelő egységes tipográfiára törekszel, akár a dokumentumkezelési munkafolyamatodat szeretnéd egyszerűsíteni, ez az oktatóanyag segít könnyedén kihasználni az Aspose.Slides erejét.
@@ -146,11 +141,3 @@ Próbáld meg megvalósítani ezeket a konverziókat a projektjeidben, vagy fede
 - **Letöltés:** Szerezd meg a könyvtárat innen [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlási és próbalicencek:** Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) további részletekért.
 - **Támogatás:** Nyújtsd ki a kapcsolatot a [Támogatási fórum](https://forum.aspose.com/c/slides/11) ha segítségre van szükséged.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

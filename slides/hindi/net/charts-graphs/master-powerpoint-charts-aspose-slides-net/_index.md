@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ पावरपॉइंट चार्ट में महारत हासिल करें
 
 ## परिचय
@@ -276,11 +271,3 @@ class Program
 ## निष्कर्ष
 
 इस व्यापक गाइड का पालन करके, आप PowerPoint चार्ट बनाने और अनुकूलित करने में महारत हासिल कर सकते हैं **.NET के लिए Aspose.Slides**इस ट्यूटोरियल में आपके परिवेश को सेट करने से लेकर चार्ट विज़ुअल्स को बढ़ाने और आपकी प्रस्तुति को सहेजने तक सब कुछ शामिल किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

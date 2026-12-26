@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan exportálhatunk PowerPoint prezentációkat HTML-be egyéni CSS-sel az Aspose.Slides használatával Java-ban
 
 A mai digitális világban a platformok közötti kompatibilitás biztosítása kulcsfontosságú a prezentációk megosztásakor. A PowerPoint fájlok HTML-be konvertálása javítja az online akadálymentesítést. Ez az oktatóanyag végigvezeti Önt a PPTX fájlok HTML-ként történő exportálásán az Aspose.Slides for Java használatával, egyéni CSS-stílusok használatával.
@@ -160,11 +155,3 @@ Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/sli
 - **Vásárlás**: Vásároljon licencet az Aspose.Slides funkcióinak teljes eléréséhez a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki az Aspose.Slides alkalmazást ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**Kérdésekért és közösségi támogatásért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

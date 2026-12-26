@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Grafik Çizim Alanı Düzenini Ayarlama
 
 ## giriiş
@@ -150,11 +145,3 @@ Aspose.Slides yeteneklerini daha fazla keşfetmek için ek grafik türlerini den
 - **Destek Forumu**: Toplulukla etkileşime geçin ve destek alın [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimle artık Aspose.Slides .NET kullanarak sunumlarınızı zenginleştirmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

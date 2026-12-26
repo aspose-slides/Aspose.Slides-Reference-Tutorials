@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak importować HTML do slajdów programu PowerPoint za pomocą Aspose.Slides w Pythonie
 W dzisiejszym szybkim świecie skuteczne prezentowanie danych jest kluczowe. Czy kiedykolwiek stanąłeś przed wyzwaniem przekształcenia treści internetowych w dopracowaną prezentację? Ten samouczek przeprowadzi Cię przez importowanie tekstu HTML do slajdów programu PowerPoint za pomocą Aspose.Slides dla Pythona, oszczędzając czas i wysiłek przy jednoczesnym zachowaniu integralności formatowania.
 ## Czego się nauczysz:
@@ -124,11 +119,3 @@ Gotowy na więcej? Rozważ głębsze zanurzenie się w dokumentacji Aspose lub e
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby ulepszyć swoje prezentacje za pomocą treści HTML. Miłej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

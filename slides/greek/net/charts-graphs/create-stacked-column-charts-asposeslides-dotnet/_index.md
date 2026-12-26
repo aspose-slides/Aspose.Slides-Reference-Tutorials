@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε ένα γράφημα στοιβαγμένων στηλών με βάση το ποσοστό χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ A2: Υποστηρίζει διάφορα γραφήματα όπως πίτα, 
 
 **Ε3: Πώς μπορώ να ξεκινήσω με το Aspose.Slides για .NET;**
 A3: Εγκαταστήστε τη βιβλιοθήκη χρησιμοποιώντας NuGet ή .NET CLI όπως περιγράφεται παραπάνω. Ακολουθήστε την τεκμηρίωσή μας για να δημιουργήσετε το πρώτο σας γράφημα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

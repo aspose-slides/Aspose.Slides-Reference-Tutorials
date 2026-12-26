@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez Aspose.Slides .NET : accédez et manipulez efficacement vos diapositives de présentation
 
 ## Introduction
@@ -171,11 +166,3 @@ Pour une exploration plus approfondie et une documentation détaillée, visitez 
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous serez parfaitement équipé pour exploiter les fonctionnalités d'Aspose.Slides pour .NET et transformer votre façon de travailler avec les fichiers de présentation dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

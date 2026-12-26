@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε φακέλους γραμματοσειρών σε Python χρησιμοποιώντας το Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ def get_fonts_folder():
 - **Υποστήριξη**: [Γίνετε μέλος του φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να διαχειρίζεστε αποτελεσματικά τους καταλόγους γραμματοσειρών χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

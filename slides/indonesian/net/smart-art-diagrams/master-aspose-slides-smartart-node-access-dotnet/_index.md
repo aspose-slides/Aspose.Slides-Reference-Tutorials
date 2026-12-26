@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides: Akses Node SmartArt di .NET
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Anda telah mempelajari cara memuat dan menelusuri presentasi, mengakses simpul S
 - **Mendukung**: [Forum Aspose untuk Slide](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk .NET untuk meningkatkan kemampuan otomatisasi presentasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

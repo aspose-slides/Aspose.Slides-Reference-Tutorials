@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniky klonování slajdů v PowerPointu v Javě
 
 ##  Zavedení
@@ -57,11 +51,3 @@ Naučte se, jak klonovat snímky mezi prezentacemi v Javě pomocí Aspose.Slides
 Klonujte snímky v rámci stejné prezentace pomocí Aspose.Slides pro Javu s naším průvodcem. Ideální pro vývojáře, kteří chtějí zefektivnit práci v PowerPointu.
 ### [Klonovat snímek na konec v rámci stejné prezentace](./clone-slide-end-within-same-presentation-powerpoint/)
 Naučte se, jak naklonovat snímek na konec prezentace pomocí Aspose.Slides pro Javu s tímto podrobným návodem. Ideální pro vývojáře v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

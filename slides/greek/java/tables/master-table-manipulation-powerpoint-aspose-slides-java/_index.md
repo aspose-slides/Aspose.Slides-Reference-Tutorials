@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό πινάκων στο PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -249,11 +244,3 @@ public class SavePresentationToFile {
 - **Παρουσιάσεις Ανάλυσης Δεδομένων**: Αποτελεσματική εμφάνιση σύνθετων συνόλων δεδομένων.
 
 Αυτοματοποιώντας αυτές τις εργασίες, εξοικονομείτε χρόνο και διασφαλίζετε τη συνέπεια σε όλες τις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

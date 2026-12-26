@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint स्लाइड्स को EMF में बदलें
 ## परिचय
 क्या आप PowerPoint स्लाइड्स को उच्च गुणवत्ता वाली प्रिंटिंग या अनुप्रयोगों में एम्बेड करने के लिए एन्हांस्ड मेटाफ़ाइल (EMF) जैसे बहुमुखी प्रारूप में आसानी से परिवर्तित करना चाहते हैं? यह ट्यूटोरियल आपको उपयोग करने के तरीके के बारे में मार्गदर्शन करता है **.NET के लिए Aspose.Slides** अपनी प्रस्तुति की पहली स्लाइड को EMF फ़ाइल में बदलने के लिए।
@@ -132,11 +127,3 @@ Aspose.Slides की अधिक उन्नत सुविधाओं, ज�
 - **खरीदना**: यहां से वाणिज्यिक लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: 30-दिन के परीक्षण के साथ आरंभ करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस का अनुरोध करें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

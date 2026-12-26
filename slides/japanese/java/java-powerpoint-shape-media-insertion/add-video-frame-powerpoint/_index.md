@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointにビデオフレームを追加する
 
 ## 導入
@@ -68,11 +62,3 @@ Aspose.Slides は、AVI、WMV、MP4 など、さまざまなビデオ形式を�
 はい、ビデオ フレームの再生モードと音量は好みに応じて設定できます。
 ### Aspose.Slides の詳細なサポートやリソースはどこで見つかりますか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 支援、ドキュメント、コミュニティ サポート。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

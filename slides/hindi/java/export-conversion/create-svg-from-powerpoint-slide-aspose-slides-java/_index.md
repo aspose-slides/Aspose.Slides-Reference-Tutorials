@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स को SVG में कैसे बदलें
 
 ## परिचय
@@ -191,11 +186,3 @@ A4: आम समस्याओं में गलत पथ विनिर�
 
 **प्रश्न 5: मैं Aspose.Slides के साथ उच्च प्रदर्शन कैसे सुनिश्चित करूं?**
 A5: कुशल मेमोरी प्रबंधन प्रथाओं का उपयोग करें, जैसे कि कार्य पूरा हो जाने पर ऑब्जेक्ट्स का निपटान करना और फ़ाइल संचालन के लिए बफर्ड स्ट्रीम्स का उपयोग करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

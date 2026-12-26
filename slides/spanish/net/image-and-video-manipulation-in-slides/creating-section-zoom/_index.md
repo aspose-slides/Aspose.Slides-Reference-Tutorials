@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sección Zoom de Aspose.Slides: Mejora tus presentaciones
 
 ## Introducción
@@ -78,11 +72,3 @@ Sí, Aspose.Slides se integra perfectamente con Visual Studio para el desarrollo
 Sí, puedes explorar las funciones de Aspose.Slides usando el [prueba gratuita](https://releases.aspose.com/).
 ### ¿Dónde puedo obtener ayuda para consultas relacionadas con Aspose.Slides?
 Para cualquier ayuda o consulta, visite el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i formatowanie autokształtów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -186,11 +181,3 @@ W tym samouczku przyjrzeliśmy się, jak tworzyć i formatować Autokształty w 
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do tworzenia i dostosowywania Autokształtów w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握簡報中的正常視圖狀態
 ## 介紹
 有效地管理演示視圖對於增強使用者參與度和簡化工作流程至關重要。本教學將示範如何使用 Aspose.Slides for Python 自訂正常視圖設置，從而更輕鬆地調整水平和垂直條狀態、配置頂部恢復屬性以及管理輪廓圖示可見性。
@@ -119,11 +114,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 - **免費試用**： [開始免費試用](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

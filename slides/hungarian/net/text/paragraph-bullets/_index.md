@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni felsoroláspontok létrehozása PowerPoint-bemutatókban
 
 Az Aspose.Slides for .NET robusztus képességeket biztosít PowerPoint-bemutatók programozott létrehozásához és kezeléséhez. Ez a példa kifejezetten az egyéni felsorolásjelek szövegkeretekben való megvalósítására összpontosít, bemutatva, hogyan lehet szabályozni a felsorolásjelek típusát, színét, behúzását és méretét. A kód egy téglalap alakú bemutatót hoz létre, amely két bekezdést tartalmaz - az egyiket szimbólumjellel, a másikat pedig számozott felsorolásjel stílussal.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítse az Aspose.Slides .NET-hez készült verzióját a NuGet csomagkezelővel:
@@ -44,11 +33,3 @@ Az Aspose.Slides for .NET robusztus képességeket biztosít PowerPoint-bemutat�
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

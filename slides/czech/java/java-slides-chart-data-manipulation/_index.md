@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s daty v grafech a slidech v Javě
 
 Jste připraveni posunout své prezentace v Javě na další úroveň? S Aspose.Slides pro Javu můžete bez námahy manipulovat s daty v grafech a vytvářet vizuálně ohromující a poutavé prezentace, které zaujmou vaše publikum. V tomto článku se podíváme na to, jak Aspose.Slides umožňuje vývojářům v Javě vdechnout život grafům založeným na datech.
@@ -62,11 +56,3 @@ Vytvořte normální grafy v Javě pomocí Aspose.Slides pro Javu. Podrobný ná
 Naučte se, jak vytvářet úžasné organizační diagramy v Java Slides s podrobnými tutoriály Aspose.Slides. Přizpůsobte si a vizualizujte svou organizační strukturu bez námahy.
 ### [Koláčový graf v Javě Slides](./pie-chart-java-slides/)
 Naučte se, jak vytvářet úžasné koláčové grafy v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu. Podrobný návod se zdrojovým kódem pro vývojáře v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

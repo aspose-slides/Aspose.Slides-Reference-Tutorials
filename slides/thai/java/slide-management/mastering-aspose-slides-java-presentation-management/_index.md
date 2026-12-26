@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides Java: จัดการและเพิ่มประสิทธิภาพการนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ try {
 
 1. **ถาม: ฉันจะจัดการข้อยกเว้นอย่างไรเมื่อทำงานกับ Aspose.Slides?**
    - ตอบ: ใช้บล็อก try-catch-finally เพื่อจัดการข้อยกเว้นและให้แน่ใจว่าทรัพยากรถูกกำจัดอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

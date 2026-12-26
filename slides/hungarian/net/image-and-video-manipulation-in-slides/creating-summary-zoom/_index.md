@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Mastering Summary zooms in .NET
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Természetesen! Belefoglalhatsz hiperhivatkozásokat a diáidba, és azok zökke
 A legújabb verziótól kezdve nincsenek szigorú korlátozások a prezentációhoz hozzáadható szakaszok számára vonatkozóan.
 ### Van elérhető próbaverzió az Aspose.Slides-hoz?
 Igen, az Aspose.Slides funkcióit a letöltéssel fedezheted fel. [ingyenes próbaverzió](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

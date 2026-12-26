@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen vullen met een effen kleur in PowerPoint
 
 ## Invoering
@@ -93,11 +87,3 @@ Ja, met Aspose.Slides voor Java kunt u bestaande PowerPoint-presentaties openen,
 Ja, u kunt een gratis proefversie downloaden van de [Aspose-website](https://releases.aspose.com/).
 ### Waar kan ik meer documentatie en ondersteuning vinden?
 Gedetailleerde documentatie is beschikbaar op de [Aspose-website](https://reference.aspose.com/slides/java/), en u kunt ondersteuning zoeken op de [Aspose-forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

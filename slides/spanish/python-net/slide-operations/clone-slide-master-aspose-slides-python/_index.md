@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar una diapositiva con una diapositiva maestra usando Aspose.Slides para Python
 
 ## Introducción
@@ -162,11 +157,3 @@ Los próximos pasos incluyen explorar otras funciones de Aspose.Slides, como tra
 - **Prueba gratuita**:Comience con una prueba gratuita para probar las funciones en [Descargas de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Licencia temporal**:Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase al foro de la comunidad para preguntas y debates en [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

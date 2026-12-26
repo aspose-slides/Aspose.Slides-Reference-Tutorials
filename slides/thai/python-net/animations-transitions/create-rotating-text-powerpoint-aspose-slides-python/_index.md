@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างข้อความหมุนใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A: รูปร่างขนาดใหญ่จะส่งผลกระ�
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความเชี่ยวชาญของคุณใน Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

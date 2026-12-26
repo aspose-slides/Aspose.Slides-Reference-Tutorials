@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ PowerPoint हेडर और फ़ुटर प्रबंधित करें
 
 ## परिचय
@@ -181,11 +176,3 @@ A5: प्रस्तुतियों को प्रोग्रामे�
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides for Python का उपयोग करके प्रस्तुतिकरण तत्वों को कुशलतापूर्वक प्रबंधित कर सकते हैं और आसानी से पेशेवर स्लाइड बना सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

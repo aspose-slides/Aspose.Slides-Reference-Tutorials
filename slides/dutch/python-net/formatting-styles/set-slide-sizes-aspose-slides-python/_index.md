@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagroottes instellen met Aspose.Slides voor Python
 
 Wilt u de diagroottes van uw PowerPoint-presentaties programmatisch aanpassen met Python? Deze uitgebreide handleiding begeleidt u bij het instellen van diagroottes in PowerPoint-bestanden met Aspose.Slides voor Python. Door deze tutorial te volgen, kunt u de lay-outs van uw presentaties precies afstemmen op uw behoeften.
@@ -141,11 +136,3 @@ Deze tutorial behandelde het instellen van diaformaten in PowerPoint met Aspose.
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/python-net/)
 
 Ontdek deze bronnen om uw vaardigheden op het gebied van presentatie-automatisering met Aspose.Slides voor Python verder te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

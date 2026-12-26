@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les macros VBA de PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ Prêt à l'essayer ? Rendez-vous sur [Documentation Aspose](https://reference.as
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

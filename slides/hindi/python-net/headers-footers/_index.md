@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint हेडर और फूटर ट्यूटोरियल
 
 हमारे हेडर और फ़ुटर ट्यूटोरियल आपको दिखाते हैं कि पायथन में Aspose.Slides का उपयोग करके स्लाइड्स में सुसंगत ब्रांडिंग और जानकारी कैसे लागू की जाए। ये व्यापक गाइड प्रदर्शित करते हैं कि कंपनी के लोगो, पेज नंबर, दिनांक/समय की जानकारी और कस्टम मेटाडेटा को प्रोग्रामेटिक रूप से प्रस्तुतियों में कैसे जोड़ा जाए। प्रत्येक ट्यूटोरियल सामान्य हेडर और फ़ुटर परिदृश्यों के लिए कार्यशील पायथन कोड उदाहरण प्रदान करता है, जिससे आपको ऐसे एप्लिकेशन बनाने में मदद मिलती है जो सभी स्लाइड्स में प्रदर्शित सुसंगत जानकारी के साथ पेशेवर रूप से ब्रांडेड प्रस्तुतियाँ बनाते हैं।
@@ -38,11 +33,3 @@ Aspose.Slides for Python का उपयोग करके हेडर, फ�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

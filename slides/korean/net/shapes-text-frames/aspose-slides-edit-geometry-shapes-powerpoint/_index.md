@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 기하학 모양 편집 마스터하기 | C# 튜토리얼
 
 ## 소개
@@ -213,11 +208,3 @@ A: 전화할 수 있어요 `RemoveAt` 루프나 시퀀스에서 여러 인덱스
 - **무료 체험**: [무료 체험판을 받아보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **커뮤니티 지원**: [Aspose Slides 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podświetlanie tekstu za pomocą Regex w programie Java PowerPoint
 
 ## Wstęp
@@ -70,11 +64,3 @@ Możesz zapoznać się ze szczegółowymi przykładami i kompleksową dokumentac
 Oczywiście, oferuje rozbudowane funkcje edycji tekstu wykraczające poza podświetlanie, w tym stylizację czcionki, wyrównanie i wiele innych.
 ### Czy mogę wypróbować Aspose.Slides dla Java przed zakupem?
 Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/) aby ocenić jego możliwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

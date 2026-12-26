@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar Excel en PowerPoint con Aspose.Slides para .NET: una guía completa sobre marcos de objetos OLE
 
 ## Introducción
@@ -22,7 +17,6 @@ Incrustar documentos complejos, como hojas de cálculo de Excel, en presentacion
 - Técnicas para sustituir una imagen de icono predeterminada por una personalizada.
 - Métodos para establecer subtítulos en los íconos de objetos OLE para mejorar la claridad y la calidad de la presentación.
   
-
 Antes de sumergirnos en el código, describamos lo que necesitas para comenzar.
 
 ## Prerrequisitos
@@ -211,11 +205,3 @@ Siguiendo este tutorial, aprendió a agregar y personalizar marcos de objetos OL
    - Si bien puede interactuar con el documento incrustado, para editarlo es necesario abrir el formato de archivo original.
 5. **¿Puedo usar Aspose.Slides para .NET sin una licencia?**
    - Puedes probarlo con limitaciones; al adquirir una licencia se eliminan las marcas de agua y se desbloquea la funcionalidad completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

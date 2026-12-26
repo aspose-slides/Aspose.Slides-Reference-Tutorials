@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja tworzenia wykresów za pomocą Aspose.Slides w Pythonie: kompletny przewodnik
 
 ## Jak utworzyć i sprawdzić poprawność układu wykresu za pomocą Aspose.Slides dla języka Python
@@ -157,11 +152,3 @@ W tym samouczku nauczyłeś się, jak tworzyć i sprawdzać układ wykresu za po
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Zacznij już dziś poznawać Aspose.Slides dla języka Python i przenieś swoje umiejętności prezentacyjne na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

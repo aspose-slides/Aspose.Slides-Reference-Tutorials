@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 從 PowerPoint 超連結中提取音頻
 
 ## 介紹
@@ -164,11 +159,3 @@ finally {
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for Java 之旅，充分發揮以程式設計方式處理 PowerPoint 簡報的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

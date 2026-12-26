@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra presentationer - Formatera rektangulära former med Aspose.Slides
 
 ## Introduktion
@@ -84,11 +78,3 @@ För stöd och diskussioner, besök [Aspose.Slides-forum](https://forum.aspose.c
 Ja, du kan få tillgång till gratis provperioden [här](https://releases.aspose.com/).
 ### F5: Var kan jag köpa Aspose.Slides för .NET?
 Du kan köpa Aspose.Slides för .NET [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

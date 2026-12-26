@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een digitale handtekening toevoegen aan PowerPoint-presentaties met behulp van Java en Aspose.Slides
 
 In het digitale tijdperk van vandaag is het cruciaal om de authenticiteit en integriteit van uw documenten te waarborgen. Of u nu gevoelige informatie presenteert of samenwerkt met andere teams, het toevoegen van een digitale handtekening aan uw PowerPoint-presentaties kan een extra beveiligingslaag bieden. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor Java om digitale handtekeningen in uw PowerPoint-bestanden te implementeren.
@@ -169,11 +164,3 @@ Je hebt nu geleerd hoe je een digitale handtekening toevoegt aan PowerPoint-pres
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 Omarm veilige documentverwerking met Aspose.Slides en verbeter uw presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellen maken en aanpassen in PowerPoint met Aspose.Slides voor Java
 
 In de snelle digitale omgeving van vandaag de dag is het snel creëren van dynamische presentaties cruciaal voor professionals in alle sectoren. Het toevoegen van tabellen kan de helderheid van gegevens in zowel bedrijfsrapporten als educatieve presentaties aanzienlijk verbeteren. Het handmatig invoegen en opmaken van tabellen in PowerPoint kan echter tijdrovend zijn. Deze tutorial maakt gebruik van Aspose.Slides voor Java om het maken en aanpassen van tabellen in PowerPoint-presentaties te automatiseren, waardoor u kostbare tijd en moeite bespaart.
@@ -199,11 +194,3 @@ Experimenteer met verschillende tabelstijlen en -indelingen, integreer grafieken
 - "Aspose.Slides voor Java"
 - "PowerPoint-tabellen maken"
 - "PowerPoint-presentaties programmatisch aanpassen"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

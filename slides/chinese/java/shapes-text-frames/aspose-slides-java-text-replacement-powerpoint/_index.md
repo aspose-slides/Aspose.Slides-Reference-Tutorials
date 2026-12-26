@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 自动替换 PowerPoint 幻灯片中的文本
 **解锁 PowerPoint 自动化的强大功能：了解如何使用 Aspose.Slides for Java 高效替换幻灯片中的文本**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for Java 自动执行您的 PowerPoint 任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

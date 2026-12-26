@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ShapeUtil で幾何学図形をマスターする - Aspose.Slides .NET
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Slides は主に.NET言語をサポートしています。ただし、As
 コミュニティサポートフォーラムにアクセスしてください [ここ](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for .NET の一時ライセンスを購入できますか?
 はい、臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

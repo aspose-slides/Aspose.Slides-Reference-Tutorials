@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ställer in diagramdataintervall i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -192,11 +187,3 @@ Redo att implementera? Kasta dig in och börja förvandla dina PowerPoint-presen
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra Aspose.Slides idag och höj dina PowerPoint-presentationer med dynamisk dataintegration!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

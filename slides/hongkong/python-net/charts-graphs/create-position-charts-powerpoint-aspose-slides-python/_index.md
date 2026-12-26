@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中建立和定位圖表
 
 ## 介紹
@@ -163,11 +158,3 @@ pres.save(
 - **免費試用和臨時許可證**：透過取得免費試用版或臨時授權來無限制地測試功能 [Aspose 免費試用](https://releases.aspose.com/slides/python-net/) 或者 [臨時許可證](https://purchase。aspose.com/temporary-license/).
 
 繪製圖表愉快！如果您有任何疑問，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

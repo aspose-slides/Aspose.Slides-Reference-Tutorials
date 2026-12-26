@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá szegmenseket geometriai alakzatokhoz az Aspose.Slides .NET-hez készült verziójában: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -153,11 +148,3 @@ A5: Látogatás [Az Aspose kiadási oldala](https://releases.aspose.com/slides/n
 - **Ingyenes próbaverzió**: Kezdje el a felfedezést egy ingyenes próbaverzióval a következőn: [Az Aspose kiadási oldala](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**Kérd meg [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

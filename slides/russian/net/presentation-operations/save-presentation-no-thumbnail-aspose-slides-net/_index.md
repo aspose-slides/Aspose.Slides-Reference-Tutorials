@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить презентацию без создания новой миниатюры с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -155,11 +150,3 @@ The `RefreshThumbnail` свойство установлено в `false` ука
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучая эти ресурсы, вы сможете углубить свое понимание и использовать весь потенциал Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

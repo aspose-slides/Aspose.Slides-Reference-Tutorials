@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraia e manipule propriedades do Light Rig no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -175,11 +170,3 @@ Pronto para agir? Experimente implementar esta solução no seu próximo projeto
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este tutorial, você estará bem equipado para aproveitar o poder do Aspose.Slides para Python em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

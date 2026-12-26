@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Graphiques à bulles dynamiques dans .NET avec Aspose.Slides : guide complet
 
 ## Introduction
@@ -150,11 +145,3 @@ Prêt à améliorer vos compétences en présentation ? Mettez en œuvre ces te
 - **Forum d'assistance**: [Rejoignez la communauté](https://forum.aspose.com/c/slides/11)
 
 Plongez dans la création de graphiques dynamiques avec Aspose.Slides et débloquez dès aujourd'hui de nouvelles possibilités en matière de visualisation de données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

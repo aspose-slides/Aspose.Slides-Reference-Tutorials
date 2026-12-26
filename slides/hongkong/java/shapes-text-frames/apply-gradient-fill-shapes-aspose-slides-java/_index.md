@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 對形狀套用漸層填充
 無論您是在提出想法還是展示您的工作，創建具有視覺吸引力的簡報都至關重要。增強 PowerPoint 投影片效果的一種方法是對形狀套用漸層填滿。在本教學中，我們將深入探討如何使用 Aspose.Slides for Java 函式庫在 PowerPoint 簡報中對橢圓形套用令人驚嘆的漸層填滿。
 
@@ -168,11 +163,3 @@ A5：透過 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 尋求�
 - **文件:** 詳細了解 Aspose.Slides 功能，請造訪 [Aspose 文檔](https://reference。aspose.com/slides/java/).
 - **下載：** 取得最新版本 [發布](https://releases。aspose.com/slides/java/).
 - **購買許可證：** 購買商業用途許可證 [Aspose的購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

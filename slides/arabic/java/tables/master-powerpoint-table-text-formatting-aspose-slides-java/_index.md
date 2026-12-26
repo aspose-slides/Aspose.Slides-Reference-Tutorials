@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق نصوص جداول PowerPoint باستخدام Aspose.Slides لـ Java
 ## مقدمة
 هل واجهتَ صعوبةً في تنسيق نصٍّ داخل جدول PowerPoint برمجيًا؟ سواءً كان الأمر يتعلق بمحاذاة النص، أو تعديل حجم الخط، أو ضبط الهوامش، فإن القيام بذلك يدويًا قد يكون مُملًا وعرضةً للأخطاء. بفضل قوة Aspose.Slides لجافا، يمكنك أتمتة هذه المهام بدقة وسهولة.
@@ -155,11 +150,3 @@ A3: استخدم كتل try-catch لإدارة IOExceptions أو استثناء�
 ج٤: مع أن هذا غير مُقيّد صراحةً، إلا أن الأداء قد يتراجع مع العروض التقديمية الكبيرة جدًا. حسّن الأداء بمعالجة أجزاء أصغر إذا لزم الأمر.
 **س5: كيف يمكنني المساهمة في تحسين Aspose.Slides؟**
 أ5: انضم إلى [منتدى أسبوزي](https://forum.aspose.com/c/slides/11) لمناقشة الميزات أو الإبلاغ عن الأخطاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

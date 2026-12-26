@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides for .NET 中建立可變超鏈接
-
 
 在現代軟體開發領域，創建具有互動式超連結的動態簡報對於吸引觀眾至關重要。 Aspose.Slides for .NET 是一個強大的工具，它允許您操作和自訂 PowerPoint 簡報，包括建立可變的超連結。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 建立可變超連結的過程。 
 
@@ -104,11 +97,3 @@ Aspose.Slides for .NET 支援多個版本的 .NET Framework，包括 2.0、3.5�
 
 ### 5. Aspose.Slides for .NET 適合創建互動式電子學習內容嗎？
 是的，Aspose.Slides for .NET 是一個多功能工具，可用於建立互動式電子學習內容，包括超連結、測驗和多媒體元素。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

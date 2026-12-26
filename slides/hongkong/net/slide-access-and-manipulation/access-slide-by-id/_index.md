@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過唯一識別碼存取投影片
-
 
 ## Aspose.Slides for .NET簡介
 
@@ -120,11 +113,3 @@ Aspose.Slides 支援投影片索引和投影片 ID 作為識別碼。您可以�
 ### 在哪裡可以找到更詳細的文件和資源？
 
 您可以在 Aspose.Slides for .NET 中找到全面的文件、程式碼範例、教學等 [文件](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

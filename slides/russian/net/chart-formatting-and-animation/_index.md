@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование и анимация диаграмм
-
 
 ## Введение
 
@@ -43,11 +36,3 @@
 Узнайте, как анимировать ряды диаграмм с помощью Aspose.Slides для .NET. Создавайте динамичные презентации с захватывающими визуализациями данных.
 ### [Анимация элементов серии в диаграмме](./animating-series-elements/)
 Научитесь анимировать ряды диаграмм с помощью Aspose.Slides для .NET. Создавайте увлекательные презентации с динамическими визуальными эффектами. Экспертное руководство с примерами кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

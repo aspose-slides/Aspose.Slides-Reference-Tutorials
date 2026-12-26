@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste onderliggende knooppunten toevoegen in SmartArt met behulp van Java
 
 ## Invoering
@@ -87,11 +81,3 @@ Absoluut! Met Aspose.Slides voor Java kunt u het uiterlijk, de grootte, de kleur
 Ja, u kunt uitgebreide documentatie en toegang tot community-ondersteuningsforums vinden op de Aspose-website.
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie van Aspose.Slides voor Java downloaden van de website om de functies en mogelijkheden ervan te verkennen voordat u een aankoop doet. [hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

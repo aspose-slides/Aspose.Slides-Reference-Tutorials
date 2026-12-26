@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bentuk Sketsa yang Menakjubkan dengan Aspose.Slides
 
 ## Perkenalan
@@ -82,11 +76,3 @@ Untuk bantuan atau pertanyaan, kunjungi [Forum Aspose.Slides](https://forum.aspo
 Untuk membeli Aspose.Slides untuk .NET, kunjungi [halaman pembelian](https://purchase.aspose.com/buy).
 ### 5. Apakah Anda menawarkan lisensi sementara?
 Ya, lisensi sementara tersedia [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

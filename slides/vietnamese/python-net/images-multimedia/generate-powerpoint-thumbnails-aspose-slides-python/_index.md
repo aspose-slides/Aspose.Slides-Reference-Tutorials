@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hình thu nhỏ cho slide PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides for Python để khai phá tiềm năng mới trong các dự án thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

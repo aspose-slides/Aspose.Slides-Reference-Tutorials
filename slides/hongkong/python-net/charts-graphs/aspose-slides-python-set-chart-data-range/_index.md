@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中設定圖表資料範圍
 
 ## 介紹
@@ -192,11 +187,3 @@ Aspose.Slides 為各個領域提供多種解決方案：
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上掌握 Aspose.Slides 的旅程，並透過動態資料整合提升您的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

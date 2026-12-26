@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε PowerPoint με εξωτερικά γραφήματα Excel χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Πώς να ενσωματώσετε γραφήματα Excel σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Λήψη Aspose.Slides για Python](https://releases.aspose.com/slides/python-net/)
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

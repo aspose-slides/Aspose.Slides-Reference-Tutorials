@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มไฮเปอร์ลิงก์และจัดรูปแบบข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -216,11 +211,3 @@ def create_and_format_text():
    - ใช่ คุณสามารถใช้ไฮเปอร์ลิงก์กับองค์ประกอบข้อความต่างๆ ภายใน PowerPoint ได้โดยใช้ Aspose.Slides
 3. **ปัญหาทั่วไปบางประการเมื่อตั้งค่า Aspose.Slides สำหรับ Python มีอะไรบ้าง**
    - ตรวจสอบให้แน่ใจว่าคุณมี Python เวอร์ชันที่ถูกต้องและมีการติดตั้งส่วนที่ต้องมีทั้งหมดอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

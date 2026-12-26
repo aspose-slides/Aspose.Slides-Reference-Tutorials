@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट फ़ॉन्ट प्रबंधन
 
 ## परिचय
@@ -80,11 +74,3 @@ Aspose.Slides का उपयोग करके Java PowerPoint प्रस�
 Aspose.Slides for Java के साथ Java PowerPoint प्रेजेंटेशन में टेक्स्ट फ़्रेम को फ़ॉर्मेट करना सीखें। अपनी स्लाइड्स की विज़ुअल अपील को सहजता से बढ़ाएँ।
 ### [जावा पावरपॉइंट में प्रभावी टेक्स्ट स्टाइल डेटा](./effective-text-style-data-java-powerpoint/)
 Aspose.Slides for Java के साथ Java PowerPoint प्रस्तुतियों में टेक्स्ट स्टाइल में हेरफेर करना सीखें। प्रभावशाली सामग्री निर्माण के लिए स्वरूपण को गतिशील रूप से अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

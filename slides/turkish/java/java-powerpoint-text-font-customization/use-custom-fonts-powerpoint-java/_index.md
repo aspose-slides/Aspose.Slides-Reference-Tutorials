@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint'te Özel Yazı Tiplerini Kullanma
 
 ## giriiş
@@ -78,11 +72,3 @@ Sunumlarınızla birlikte gelen özel yazı tiplerini dağıtmak için uygun lis
 Java için Aspose.Slides, çok çeşitli özel yazı tiplerinin kullanımını destekler ve kütüphane tarafından dayatılan doğal bir sınırlama yoktur.
 ### Aspose.Slides for Java kullanarak özel yazı tiplerini doğrudan PowerPoint dosyasına gömebilir miyim?
 Evet, Aspose.Slides for Java, kusursuz dağıtım için özel yazı tiplerini sunum dosyasının kendisine yerleştirmenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

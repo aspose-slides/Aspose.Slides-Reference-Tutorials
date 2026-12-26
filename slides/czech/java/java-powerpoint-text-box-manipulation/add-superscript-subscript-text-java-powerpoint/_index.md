@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání horního a dolního indexu v PowerPointu v Javě
 
 ## Zavedení
@@ -97,11 +91,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Pro podporu a diskuzi navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

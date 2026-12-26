@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyelaraskan dan Mengelompokkan Bentuk dalam Presentasi PowerPoint
 
 Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara menyelaraskan bentuk dalam slide dan bekerja dengan bentuk yang dikelompokkan dalam presentasi PowerPoint. Anda akan mempelajari cara memosisikan persegi panjang pada koordinat tertentu, menyelaraskannya relatif terhadap slide atau satu sama lain, dan menyelaraskan bentuk secara selektif dalam kelompok.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET menggunakan salah satu metode berikut:
@@ -54,11 +43,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat dan memanipul
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

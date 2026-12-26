@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में लाइट रिग प्रभावी डेटा प्राप्त करें
 
 ## परिचय
@@ -74,11 +68,3 @@ Aspose.Slides for Java, Java का उपयोग करके PowerPoint फ�
 दस्तावेज़ यहां उपलब्ध है [इस लिंक](https://reference.aspose.com/slides/java/).
 ### मैं Aspose.Slides के लिए समर्थन कैसे प्राप्त करूं?
 आप Aspose.Slides सहायता मंच से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

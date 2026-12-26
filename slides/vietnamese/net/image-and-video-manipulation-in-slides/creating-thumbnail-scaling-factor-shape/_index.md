@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ với hệ số tỷ lệ cho hình dạng trong Aspose.Slides
 
 ## Giới thiệu
@@ -63,11 +57,3 @@ Bạn có thể có được giấy phép tạm thời cho Aspose.Slides bằng 
 Nếu có bất kỳ thắc mắc hoặc hỗ trợ nào, vui lòng truy cập diễn đàn hỗ trợ Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
 ### Câu hỏi 5: Tôi có thể mua Aspose.Slides cho .NET không?
 Chắc chắn rồi! Để mua Aspose.Slides cho .NET, vui lòng truy cập trang mua hàng [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

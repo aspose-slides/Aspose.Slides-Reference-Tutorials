@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูแผนภูมิโดนัทในสไลด์ Java
-
 
 ## การแนะนำแผนภูมิโดนัทที่มีรูในสไลด์ Java
 
@@ -102,11 +95,3 @@ finally
 ### สามารถเพิ่มชื่อเรื่องให้กับแผนภูมิได้หรือไม่?
 
 แน่นอน! คุณสามารถเพิ่มชื่อเรื่องให้กับแผนภูมิได้โดยใช้ `setTitle` วิธีการบน `IChart` วัตถุและจัดเตรียมข้อความชื่อเรื่องที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

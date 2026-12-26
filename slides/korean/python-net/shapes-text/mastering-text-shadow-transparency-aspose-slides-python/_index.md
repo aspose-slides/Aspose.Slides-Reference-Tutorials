@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 그림자 투명도 조정
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides에서 다른 효과를 실험해 보거나 이 기능을 더 큰 �
 - **임시 면허**: 여기서 하나 구입하세요: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 가이드는 Aspose.Slides for Python을 사용하여 파워포인트 프레젠테이션을 효과적으로 개선하는 방법을 알려드립니다. 멋진 비주얼을 손쉽게 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

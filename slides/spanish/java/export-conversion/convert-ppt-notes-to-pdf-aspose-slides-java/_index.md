@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir notas de PowerPoint a PDF con Aspose.Slides Java
 
 ## Introducción
@@ -175,11 +170,3 @@ Ya aprendió a convertir notas de diapositivas de PowerPoint a PDF con Aspose.Sl
 - **Prueba gratuita**: https://releases.aspose.com/slides/java/
 - **Licencia temporal**: https://purchase.aspose.com/licencia-temporal/
 - **Apoyo**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

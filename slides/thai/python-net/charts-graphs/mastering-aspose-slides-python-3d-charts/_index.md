@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides ใน Python: สร้างและปรับแต่งแผนภูมิ 3 มิติสำหรับการนำเสนอแบบไดนามิก
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ def set_series_overlap_and_save(presentation):
 ## ส่วนคำถามที่พบบ่อย
 1. **ฉันจะติดตั้ง Aspose.Slides สำหรับ Python ได้อย่างไร?**
    - ใช้ `pip install aspose.slides` เพื่อเพิ่มมันเข้าสู่สภาพแวดล้อมของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

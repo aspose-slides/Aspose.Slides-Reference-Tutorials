@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint konvertálása PDF-be Handout Layout segítségével Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V: Az elrendezési beállítások lehetővé teszik, hogy oldalanként négy vag
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag felvértezi Önt azzal a tudással, amellyel kifinomult prezentációkonvertálási funkciókat valósíthat meg az Aspose.Slides for Java használatával. Kezdjen kísérletezni és integrálja ezeket a képességeket projektjeibe még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

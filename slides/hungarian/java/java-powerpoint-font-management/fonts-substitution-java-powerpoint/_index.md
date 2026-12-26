@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok helyettesítése Java PowerPointban
 
 ## Bevezetés
@@ -98,11 +92,3 @@ Az Aspose.Slides teljesítményre optimalizált, hatékony betűtípus-helyettes
 
 ### Elérhető a technikai támogatás az Aspose.Slides felhasználók számára?
 Igen, az Aspose átfogó technikai támogatást kínál az Aspose.Slides felhasználóknak dedikált fórumain keresztül, segítséget és útmutatást nyújtva a megvalósításhoz és a hibaelhárításhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

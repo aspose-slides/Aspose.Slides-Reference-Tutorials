@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengisi Bentuk dengan Gambar di PowerPoint
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Anda dapat mengubah ukuran gambar di dalam bentuk dengan menyesuaikan dimensi be
 Aspose.Slides untuk Java mendukung berbagai format gambar, termasuk JPEG, PNG, GIF, BMP, dan TIFF, antara lain.
 ### Bisakah saya menerapkan efek pada bentuk yang diisi?
 Ya, Aspose.Slides untuk Java menyediakan API komprehensif untuk menerapkan berbagai efek, seperti bayangan, pantulan, dan rotasi 3D, ke bentuk yang diisi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

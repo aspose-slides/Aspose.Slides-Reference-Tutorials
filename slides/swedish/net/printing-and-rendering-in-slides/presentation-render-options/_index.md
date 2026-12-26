@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides renderingsalternativ – Förhöj dina presentationer
 
 Att skapa fantastiska presentationer innebär ofta att finjustera renderingsalternativen för att uppnå önskad visuell effekt. I den här handledningen fördjupar vi oss i renderingsalternativen för presentationsbilder med Aspose.Slides för .NET. Följ med för att upptäcka hur du optimerar dina presentationer med detaljerade steg och exempel.
@@ -78,11 +72,3 @@ A: Ja, utforska Aspose.Slides-dokumentationen för en omfattande lista över lay
 A: Ja, ange sökvägen till teckensnittsfilen med hjälp av `AddFonts` metod i `FontsLoader` klass.
 ### F: Var kan jag söka hjälp eller få kontakt med samhället?
 A: Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och samhällsengagemang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

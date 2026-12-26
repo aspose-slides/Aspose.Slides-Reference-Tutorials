@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में बाहरी छाया प्रभाव लागू करें
 
 ## परिचय
@@ -122,11 +116,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [Aspose वेबसाइट](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Slides के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ यहाँ पा सकते हैं [Aspose.Slides दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

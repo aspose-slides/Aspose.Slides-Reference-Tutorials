@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حساب زوايا خطوط الموصل في PowerPoint باستخدام Aspose.Slides لـ Python
 ## مقدمة
 هل واجهتَ يومًا تحدي تحديد زوايا خطوط التوصيل بدقة في عرض تقديمي على PowerPoint؟ سواءً كنتَ تُؤتمت تصميمات الشرائح أو تُنشئ عروضًا تقديمية ديناميكية، فإن حساب هذه الزوايا بدقة قد يكون مُرهقًا بدون الأدوات المناسبة. أدخل **Aspose.Slides لـ Python**مكتبة قوية تبسط هذه العملية بسهولة.
@@ -155,11 +150,3 @@ def connector_line_angle():
    - يركز هذا البرنامج التعليمي على الخطوط والموصلات؛ وقد تتطلب الأشكال الأخرى طرقًا مختلفة.
 4. **كيف يمكنني دمج هذا مع الأنظمة الأخرى؟**
    - استخدم مكتبات بايثون مثل `requests` أو `smtplib` لمشاركة البيانات المحسوبة مع التطبيقات الخارجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

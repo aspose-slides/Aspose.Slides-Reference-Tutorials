@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter presentaties - Formatteer rechthoekige vormen met Aspose.Slides
 
 ## Invoering
@@ -84,11 +78,3 @@ Voor ondersteuning en discussies kunt u terecht op de [Aspose.Slides forum](http
 Ja, u kunt deelnemen aan de gratis proefperiode [hier](https://releases.aspose.com/).
 ### V5: Waar kan ik Aspose.Slides voor .NET kopen?
 U kunt Aspose.Slides voor .NET kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

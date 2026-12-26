@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 识别 PowerPoint 表格中的合并单元格
 
 ## 介绍
@@ -168,11 +163,3 @@ for (int i = 0; i < table.Rows.Count; i++)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您现在就能自信地处理 PowerPoint 表格中的合并单元格了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

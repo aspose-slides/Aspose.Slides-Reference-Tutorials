@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพสไลด์ PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณได้รับความรู้ในการปรับขนาดสไลด์ให้เหมาะสมโดยใช้ Aspose.Slides .NET แล้ว ไปสร้างงานนำเสนอที่โดดเด่นได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

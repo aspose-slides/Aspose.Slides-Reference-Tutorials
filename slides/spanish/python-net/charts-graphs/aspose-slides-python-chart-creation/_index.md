@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear gráficos en diapositivas de PowerPoint con Aspose.Slides para Python
 ## Introducción
 Crear presentaciones visualmente atractivas es crucial para una comunicación eficaz, ya sea que estés presentando una idea a inversores o compartiendo ideas en una conferencia. A menudo, la visualización de datos mediante gráficos puede mejorar significativamente el impacto de tu presentación. Sin embargo, agregar y gestionar manualmente estos elementos puede llevar mucho tiempo. Con Aspose.Slides para Python, puedes automatizar este proceso eficientemente.
@@ -120,11 +115,3 @@ Para explorar más a fondo lo que Aspose.Slides puede hacer por usted, considere
 - **Prueba gratuita**: [Comience su prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Obtener acceso temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Únase al soporte de la comunidad](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

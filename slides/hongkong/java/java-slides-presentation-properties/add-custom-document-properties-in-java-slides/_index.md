@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中新增自訂文件屬性
-
 
 ## Java Slides 中新增自訂文件屬性的簡介
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 此程式碼將顯示簡報中所有自訂屬性的名稱和值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java でテキスト ボックスに列を追加する
 
 ## 導入
@@ -90,11 +84,3 @@ TextFrame 内の列間の間隔を設定します。
 いいえ、Aspose.Slides では、マシンに Microsoft Office がインストールされている必要はありません。
 ### Aspose.Slides for Java に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントが利用可能です [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

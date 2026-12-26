@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekopmaak en animatie in Aspose.Slides
-
 
 Het maken van boeiende presentaties met dynamische grafieken en animaties kan de impact van uw boodschap aanzienlijk vergroten. Aspose.Slides voor .NET maakt dit mogelijk. In deze tutorial begeleiden we u bij het animeren en opmaken van grafieken met Aspose.Slides voor .NET. We verdelen de stappen in overzichtelijke secties om ervoor te zorgen dat u het concept grondig begrijpt.
 
@@ -179,13 +172,3 @@ Ja, u kunt een tijdelijke licentie kopen bij [https://purchase.aspose.com/tijdel
 ### 5. Waar kan ik ondersteuning krijgen of vragen stellen over Aspose.Slides voor .NET?
 
 Voor ondersteuning en vragen kunt u terecht op het Aspose.Slides-forum op [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

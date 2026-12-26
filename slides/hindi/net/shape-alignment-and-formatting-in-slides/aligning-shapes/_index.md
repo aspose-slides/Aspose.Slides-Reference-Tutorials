@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ आकार संरेखण में महारत हासिल करें
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Slides विभिन्न संरेखण विकल्प प्
 Aspose.Slides for .NET मुख्य रूप से Windows अनुप्रयोगों के लिए डिज़ाइन किया गया है, लेकिन Aspose Java और अन्य प्लेटफ़ॉर्म के लिए भी लाइब्रेरी प्रदान करता है।
 ### मैं आगे सहायता या समर्थन कैसे प्राप्त कर सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다른 프레젠테이션에서 지정된 위치로 슬라이드 복제
-
 
 ## 다양한 프레젠테이션에서 지정된 위치로 슬라이드 복제 소개
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### Aspose.Slides for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 참조할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/slides/net/) Aspose.Slides for .NET과 관련된 자세한 정보, 예제 및 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

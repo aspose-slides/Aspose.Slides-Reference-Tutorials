@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie angażujących prezentacji z znacznikami obrazów w Aspose.Slides Java
 
 ## Wstęp
@@ -221,11 +216,3 @@ Wykonując te kroki, możesz tworzyć wizualnie angażujące prezentacje z dosto
 - „Tworzenie angażujących prezentacji”
 - „Znaczniki obrazu na wykresach”
 - „Aspose.Slides dla Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

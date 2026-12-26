@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hiệu ứng After-Animation trong PowerPoint với Aspose.Slides
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Tham khảo tài liệu [đây](https://reference.aspose.com/slides/net/) để 
 Aspose.Slides hỗ trợ nhiều định dạng khác nhau, bao gồm PPTX, PPT, PDF, v.v. Kiểm tra tài liệu để biết danh sách đầy đủ.
 ### Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi liên quan đến Aspose.Slides ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để hỗ trợ và tương tác cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

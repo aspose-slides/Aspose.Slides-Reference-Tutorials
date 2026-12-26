@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में तालिका के अंदर टेक्स्ट फ़ॉर्मेटिंग सेट करें
 
 ## परिचय
@@ -88,11 +82,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 प्रस्तुतिकरण में हेरफेर के दौरान अपवादों को प्रभावी ढंग से प्रबंधित करने के लिए try-catch ब्लॉक जैसी त्रुटि प्रबंधन तकनीकों को लागू करें।
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) और [सहयता मंच](https://forum.aspose.com/c/slides/11) व्यापक मार्गदर्शिका, उदाहरण और सामुदायिक सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

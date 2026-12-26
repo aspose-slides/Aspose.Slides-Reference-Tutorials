@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D 효과 마스터하기: Java용 Aspose.Slides를 사용하여 도형에 3D 회전 적용
 
 오늘날의 역동적인 프레젠테이션 환경에서 깊이와 차원감을 더하면 슬라이드가 더욱 돋보일 수 있습니다. 숙련된 개발자든 프로그래밍 초보자든 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 도형에 3D 회전 효과를 적용하면 시각적인 매력을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 사각형 도형에 매력적인 3D 효과를 만드는 과정을 안내합니다.
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [무료 체험](https://releases.aspose.com/slides/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

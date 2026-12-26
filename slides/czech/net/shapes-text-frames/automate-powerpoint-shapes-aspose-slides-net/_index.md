@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace tvarů v PowerPointu pomocí Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // Příklad: Console.WriteLine("\ Typ pro bod {0} je \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

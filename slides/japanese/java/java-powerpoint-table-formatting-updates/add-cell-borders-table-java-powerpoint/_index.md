@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで表にセルの罫線を追加する
 
 ## 導入
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 はい、スライドをループし、各スライドにテーブル作成ロジックを適用することで、プロセスを自動化できます。
 ### Aspose.Slides はどのようなファイル形式をサポートしていますか?
 Aspose.Slides は、PPT、PPTX、PDF などさまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

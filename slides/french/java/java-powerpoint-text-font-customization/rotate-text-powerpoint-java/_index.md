@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faire pivoter le texte dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -83,11 +77,3 @@ Vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides à partir
 Pour une documentation détaillée, visitez [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/). Vous pouvez également obtenir du soutien de la communauté à [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Comment obtenir une licence temporaire pour Aspose.Slides ?
 Vous pouvez obtenir une licence temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/) pour évaluer Aspose.Slides sans limitations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

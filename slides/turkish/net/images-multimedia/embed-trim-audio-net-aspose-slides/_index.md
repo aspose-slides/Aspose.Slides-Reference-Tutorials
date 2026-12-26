@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET Sunumlarına Ses Nasıl Eklenir ve Kırpılır
 
 ## giriiş
@@ -170,11 +165,3 @@ Aspose topluluk forumu mükemmel bir kaynaktır. Ziyaret edin [destek forumu](ht
 - **Ücretsiz Deneme**: [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Bu kapsamlı kılavuz, Aspose.Slides kullanarak .NET uygulamalarınıza ses entegre etmenizi sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

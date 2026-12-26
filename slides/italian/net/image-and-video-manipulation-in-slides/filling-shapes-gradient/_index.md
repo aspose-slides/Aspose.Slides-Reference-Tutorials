@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea sfumature straordinarie in PowerPoint con Aspose.Slides
 
 ## Introduzione
@@ -81,11 +75,3 @@ A: Sì, puoi accedere a una prova gratuita [Qui](https://releases.aspose.com/).
 A: Cerca assistenza e interagisci con la comunità su [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### D: Posso acquistare una licenza temporanea per Aspose.Slides per .NET?
 A: Certamente, puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

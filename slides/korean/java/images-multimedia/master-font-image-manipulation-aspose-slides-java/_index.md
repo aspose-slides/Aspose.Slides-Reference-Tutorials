@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 글꼴 및 이미지 조작 마스터하기
 
 오늘날 디지털 시대에 시각적으로 매력적인 프레젠테이션을 만드는 것은 효과적인 커뮤니케이션에 필수적입니다. 흔히 겪는 어려움 중 하나는 사용할 수 없는 글꼴을 처리하거나 슬라이드에서 이미지를 효율적으로 추출하는 것입니다. 이 튜토리얼에서는 다음을 사용하여 글꼴을 교체하고 이미지를 추출하는 방법을 안내합니다. **Java용 Aspose.Slides**귀하의 프레젠테이션이 전문적이고 세련되도록 보장합니다.
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [다운로드](https://releases.aspose.com/slides/java/)
 - [구입](https://purchase.aspose.com/buy)
 - [무료 체험](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

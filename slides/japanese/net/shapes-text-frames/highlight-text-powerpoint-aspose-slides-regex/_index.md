@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Regex を使用して PowerPoint でテキストの強調表示を自動化する
 
 ## 導入
@@ -159,11 +154,3 @@ Aspose.Slides for .NET の強力なツールを活用すれば、正規表現パ
 - [無料トライアルを受ける](https://releases.aspose.com/slides/net/)
 - [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

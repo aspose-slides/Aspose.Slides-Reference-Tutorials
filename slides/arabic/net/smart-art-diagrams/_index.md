@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint SmartArt والرسوم البيانية لـ Aspose.Slides .NET
 
 أتقن إنشاء SmartArt والمخططات مع دروسنا الشاملة على Aspose.Slides لمطوري .NET. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء أنواع مختلفة من SmartArt، وتخصيص العقد والوصلات، وتنفيذ المخططات التنظيمية، وبرمجة التسلسلات الهرمية المرئية المعقدة. يوفر كل درس أمثلة عملية على أكواد C# للعمل مع تخطيطات مخططات مختلفة، مما يساعدك على إنشاء عروض تقديمية ذات علاقات وعمليات مرئية واضحة واحترافية تُعزز وضوح المعلومات.
@@ -86,11 +81,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les données d'un classeur à partir du cache de graphiques dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -149,11 +144,3 @@ Prêt à l'essayer ? Implémentez cette solution dans vos projets et constatez 
 - [Essai gratuit](https://releases.aspose.com/slides/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

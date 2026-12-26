@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление верхними и нижними колонтитулами PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -185,11 +180,3 @@ public static void UpdateHeaderFooterText(IBaseSlide master) {
 - [Бесплатная пробная загрузка](https://releases.aspose.com/slides/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

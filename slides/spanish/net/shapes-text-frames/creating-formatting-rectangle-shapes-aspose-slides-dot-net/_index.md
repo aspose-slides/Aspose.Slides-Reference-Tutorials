@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y formatear un rectángulo en PowerPoint con Aspose.Slides para .NET
 ## Introducción
 Crear presentaciones visualmente atractivas puede mejorar significativamente el impacto de tu mensaje, ya sea que estés presentando una presentación comercial o datos complejos. Una forma de que tus diapositivas destaquen es incorporando formas personalizadas con un formato preciso, como rectángulos que llaman la atención por su color y estilo de borde.
@@ -131,11 +126,3 @@ Aprendió a crear y formatear un rectángulo en PowerPoint con Aspose.Slides par
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje para automatizar la creación y el formato de PowerPoint con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen vullen met verloop in PowerPoint
 
 ## Invoering
@@ -114,11 +108,3 @@ Verloopstops zijn specifieke punten binnen een verloop die de kleur en de positi
 Voor ondersteuning, bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Waar kan ik de nieuwste versie van Aspose.Slides voor Java downloaden?
 U kunt de nieuwste versie downloaden van de [Aspose.Slides downloadpagina](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

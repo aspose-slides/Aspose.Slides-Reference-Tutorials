@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lijndiagrammen met afbeeldingsmarkeringen maken met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -218,11 +213,3 @@ Je weet nu hoe je lijndiagrammen met afbeeldingsmarkeringen kunt maken met Aspos
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken verbeteren: lettertype en assen aanpassen met Aspose.Slides voor Java
 
 Het maken van visueel aantrekkelijke grafieken is cruciaal bij het presenteren van gegevens, maar het is net zo belangrijk dat ze leesbaar zijn en de beoogde boodschap nauwkeurig overbrengen. **Aspose.Slides voor Java**U kunt uw grafieken in PowerPoint-presentaties eenvoudig aanpassen door de lettergrootte van legenda's aan te passen en aswaarden te configureren. Deze tutorial begeleidt u bij het verbeteren van de esthetiek van grafieken met behulp van deze functies.
@@ -184,11 +179,3 @@ Door de legenda's en aswaarden van uw diagrammen aan te passen, kunt u de effect
 - Ondersteuningsforum: [Aspose.Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 We moedigen u aan om met deze functies te experimenteren en de verdere verbeteringen van Aspose.Slides voor Java te verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

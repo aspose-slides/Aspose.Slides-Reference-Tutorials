@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-be konvertálás rejtett diákkal Java Slides-ben
-
 
 ## Bevezetés a PowerPoint prezentációk PDF-be konvertálásához rejtett diákkal az Aspose.Slides for Java használatával
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Hogyan tölthetem le az Aspose.Slides programot Java-hoz?
 
 Az Aspose.Slides Java-verzióját az Aspose weboldaláról töltheti le. Látogassa meg a [Aspose.Slides Java letöltési oldalhoz](https://releases.aspose.com/slides/java/) hogy a legújabb verziót szerezd be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

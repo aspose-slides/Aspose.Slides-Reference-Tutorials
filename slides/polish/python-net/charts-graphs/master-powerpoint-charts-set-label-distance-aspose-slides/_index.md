@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów PowerPoint: Ustawianie odległości etykiet osi kategorii za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -185,11 +180,3 @@ Kolejne kroki mogą obejmować zbadanie innych opcji dostosowywania wykresów lu
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z mocy Aspose.Slides, aby ulepszyć swoje prezentacje i nie wahaj się odkrywać dalszych możliwości dzięki temu wszechstronnemu narzędziu. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट में वर्डआर्ट बनाएं
 
 ## परिचय
@@ -93,11 +87,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 हां, आप निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Slides for Java के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?
 आप Aspose मंचों पर समुदाय और विशेषज्ञों से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

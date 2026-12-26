@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint プレゼンテーションをレスポンシブ HTML にエクスポートする
 
 ## 導入
@@ -176,11 +171,3 @@ public class ExportToHTMLWithResponsiveLayout {
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドを使えば、プレゼンテーションをレスポンシブHTML形式にエクスポートする準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

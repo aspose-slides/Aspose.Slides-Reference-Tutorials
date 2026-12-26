@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe Arbeitsmappe mit aktualisierten Diagrammdaten in Java-Folien einrichten
-
 
 ## Einführung in das Festlegen einer externen Arbeitsmappe mit aktualisierten Diagrammdaten in Java-Folien
 
@@ -107,11 +100,3 @@ Ja, Sie können das Erscheinungsbild des Diagramms, einschließlich Titel, Besch
 ### Wo finde ich weitere Dokumentation und Ressourcen für Aspose.Slides für Java?
 
 Ausführliche Dokumentation und zusätzliche Ressourcen finden Sie in der Aspose.Slides-Dokumentation für Java unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

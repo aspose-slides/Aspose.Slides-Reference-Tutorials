@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tô màu hình dạng bằng Gradient trong PowerPoint
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Bạn có thể sử dụng Aspose.Slides với [dùng thử miễn phí](https:
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể tải xuống phiên bản mới nhất của Aspose.Slides cho Java ở đâu?
 Bạn có thể tải xuống phiên bản mới nhất từ [Trang tải xuống Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

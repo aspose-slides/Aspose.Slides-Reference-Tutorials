@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Etkili Veri Yönetimi için Aspose.Slides Java'da CAD Ölçülü Özelliklerinin Uygulanması
 
 ## giriiş
@@ -206,11 +201,3 @@ Sonraki adımlar arasında kütüphanenin daha gelişmiş işlevlerini keşfetme
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides Java'nın gücünden ve ölçümleme özelliklerinden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

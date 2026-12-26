@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ वीडियो फ्रेम एम्बेड करने का ट्यूटोरियल
 
 ## परिचय
@@ -83,11 +77,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 हां, आप एक स्लाइड में अतिरिक्त वीडियो फ्रेम जोड़कर एकाधिक वीडियो एम्बेड कर सकते हैं।
 ### मैं Aspose.Slides-संबंधित प्रश्नों के लिए समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audio aus der PowerPoint-Zeitleiste extrahieren
-
 
 In der Welt der Multimedia-Präsentationen kann Ton ein wirkungsvolles Werkzeug sein, um Ihre Botschaft effektiv zu vermitteln. Aspose.Slides für .NET bietet eine nahtlose Lösung zum Extrahieren von Audio aus PowerPoint-Präsentationen. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie mit Aspose.Slides für .NET Audio aus einer PowerPoint-Präsentation extrahieren.
 
@@ -118,11 +111,3 @@ Ja, Aspose.Slides bietet umfangreiche Funktionen zur Audiomanipulation und -bear
 ### 5. Wo finde ich eine umfassende Dokumentation für Aspose.Slides für .NET?
 
 Sie finden eine ausführliche Dokumentation und Beispiele für Aspose.Slides für .NET [Hier](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

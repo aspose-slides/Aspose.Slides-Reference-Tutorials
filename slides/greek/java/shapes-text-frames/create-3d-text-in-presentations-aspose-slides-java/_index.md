@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε κείμενο 3D σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ Presentation pres = new Presentation();
 - "Aspose.Slides για Java"
 - "Τρισδιάστατο κείμενο σε παρουσιάσεις PowerPoint"
 - "Βιβλιοθήκη Java PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /el/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε εφέ μετάβασης σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -307,11 +303,3 @@ A: Check the official [Aspose.Slides for Java documentation](https://docs.aspose
 - [java βιβλιοθήκη powerpoint: μεταβάσεις διαφανειών με Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Προηγμένες κινούμενες διαφάνειες Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Πώς να ορίσετε μεταβάσεις σε διαφάνειες PowerPoint χρησιμοποιώντας Aspose.Slides για Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

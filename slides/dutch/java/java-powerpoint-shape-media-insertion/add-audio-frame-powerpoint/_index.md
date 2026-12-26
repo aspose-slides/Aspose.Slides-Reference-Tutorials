@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audioframe toevoegen in PowerPoint
 
 ## Invoering
@@ -83,11 +77,3 @@ Ja, u kunt PowerPoint-presentaties maken met ingesloten audioframes die compatib
 Aspose.Slides voor Java biedt uitgebreide aanpassingsopties, waarmee u het uiterlijk van de audiospeler kunt aanpassen aan uw voorkeuren.
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie van Aspose.Slides voor Java downloaden van hun website. [website](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

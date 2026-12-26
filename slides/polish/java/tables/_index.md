@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki zarządzania tabelami programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 Odkryj, jak efektywnie pracować z tabelami w prezentacjach PowerPoint dzięki naszym kompleksowym samouczkom Aspose.Slides Java. Te przewodniki krok po kroku nauczą Cię, jak tworzyć tabele, formatować komórki i obramowania, łączyć komórki, stosować style i wypełniać tabele danymi programowo. Każdy samouczek zawiera praktyczne przykłady kodu Java dla typowych zadań związanych z manipulacją tabelami, pomagając Ci tworzyć wydajniejsze aplikacje, które mogą prezentować dane tabelaryczne w sposób przejrzysty i profesjonalny w Twoich prezentacjach.
@@ -74,11 +69,3 @@ Dowiedz się, jak programowo aktualizować tabele programu PowerPoint za pomocą
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

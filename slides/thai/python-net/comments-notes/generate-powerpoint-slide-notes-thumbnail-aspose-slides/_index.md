@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างภาพขนาดย่อจากบันทึกย่อสไลด์โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ def generate_thumbnail():
 - [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/python-net/)
 - [ใบอนุญาตชั่วคราวสำหรับ Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Sunumlarına Videolar Nasıl Gömülür
 
 ## giriiş
@@ -184,11 +179,3 @@ A5: Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net/) Ay
 - **Destek**: Tartışmalara katılın veya sorular sorun [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 PowerPoint sunumlarınızı otomatikleştirme ve geliştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Diagrammerstellung in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -219,11 +214,3 @@ A: Ja, mit Aspose.Slides erstellte Diagramme sind mit verschiedenen Versionen vo
 
 **F: Wie kann ich das Erscheinungsbild meines Diagramms weiter anpassen?**
 A: Sehen Sie sich die Aspose.Slides-Dokumentation für erweiterte Anpassungsoptionen wie Farbschemata und Datenbeschriftungsformatierung an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

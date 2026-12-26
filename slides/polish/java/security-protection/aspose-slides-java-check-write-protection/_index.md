@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik: Wdrażanie kontroli ochrony zapisu prezentacji przy użyciu Aspose.Slides Java
 
 ## Wstęp
@@ -171,12 +166,3 @@ Teraz nauczyłeś się, jak sprawdzić ochronę prezentacji przed zapisem za pom
    Możesz dodać go jako zależność Maven lub Gradle albo pobrać pliki JAR bezpośrednio ze strony z wersjami.
 3. **Czy mogę osobno sprawdzić ochronę hasłem dla operacji otwierania i zapisywania?**  
    Tak, użyj `IPresentationInfo` dla otwartych haseł i `IProtectionManager` aby zarządzać ochroną przed zapisem związaną z zapisywaniem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

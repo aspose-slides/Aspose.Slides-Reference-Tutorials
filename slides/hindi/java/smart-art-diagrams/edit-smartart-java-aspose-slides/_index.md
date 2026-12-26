@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके Java में स्मार्टआर्ट संपादित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -215,11 +210,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **डाउनलोड करना:** [Java के लिए Aspose.Slides प्राप्त करें](https://releases.aspose.com/slides/java/)
 - **खरीदना:** [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **लाइसेंस प्राप्ति:** [Aspose लाइसेंस विकल्प](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

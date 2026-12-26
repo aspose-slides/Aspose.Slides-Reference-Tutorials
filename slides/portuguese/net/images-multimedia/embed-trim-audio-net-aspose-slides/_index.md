@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar e cortar áudio em apresentações .NET usando Aspose.Slides
 
 ## Introdução
@@ -170,11 +165,3 @@ O fórum da comunidade Aspose é um excelente recurso. Visite o [fórum de supor
 - **Teste grátis**: [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Este guia completo prepara você para integrar áudio em seus aplicativos .NET usando o Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

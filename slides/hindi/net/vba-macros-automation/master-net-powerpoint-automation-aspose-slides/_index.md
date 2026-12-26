@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET PowerPoint मैनिपुलेशन में महारत हासिल करें
 
 ## परिचय
@@ -202,11 +197,3 @@ A2: हाँ, Aspose.Slides PPT और PPTX सहित PowerPoint फ़ा�
 
 **प्रश्न 3: .NET में Aspose.Slides के कुछ सामान्य उपयोग क्या हैं?**
 A3: सामान्य उपयोग के मामलों में रिपोर्ट निर्माण को स्वचालित करना, प्रस्तुति टेम्पलेट बनाना, डेटाबेस से डेटा के साथ स्लाइड्स को अपडेट करना और स्मार्टआर्ट और अन्य दृश्य तत्वों के साथ प्रस्तुतियों को बढ़ाना शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

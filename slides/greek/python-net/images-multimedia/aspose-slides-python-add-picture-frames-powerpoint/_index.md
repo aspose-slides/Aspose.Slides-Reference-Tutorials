@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη και μορφοποίηση πλαισίων εικόνων στο PowerPoint χρησιμοποιώντας τη βιβλιοθήκη Python Aspose.Slides
 
 ## Εισαγωγή
@@ -196,11 +191,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/python-net/).
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο να αγοράσετε μια άδεια χρήσης για εκτεταμένη χρήση στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε το Aspose.Slides με τη δωρεάν δοκιμαστική ή προσωρινή άδεια χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中取得燈光裝備有效數據
 
 ## 介紹
@@ -74,11 +68,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，用於使用 Java 建
 該文檔可在以下位置取得： [此連結](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides 的支持？
 您可以從 Aspose.Slides 支援論壇獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

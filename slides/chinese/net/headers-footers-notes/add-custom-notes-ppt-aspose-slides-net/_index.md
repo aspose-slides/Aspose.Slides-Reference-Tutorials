@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 为 PowerPoint 幻灯片添加自定义注释：综合指南
 ## 介绍
 通过无缝添加自定义注释来增强您的 PowerPoint 演示文稿。无论您是经验丰富的开发人员还是刚刚入门，本指南都将帮助您使用 Aspose.Slides for .NET 嵌入个性化注释。
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [免费试用版下载](https://releases.aspose.com/slides/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

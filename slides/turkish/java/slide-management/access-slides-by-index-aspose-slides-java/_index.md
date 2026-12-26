@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Dizinle Slaytlara Erişim: Aspose.Slides Kullanarak Tam Kılavuz
 
 ## Java'da Aspose.Slides Kullanarak Dizinle Bir Slayta Nasıl Erişilir
@@ -153,11 +148,3 @@ Slayt klonlama veya program aracılığıyla multimedya öğeleri ekleme gibi di
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bugün Aspose.Slides for Java ile yolculuğunuza başlayın ve programlı sunum yönetiminin gücünden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

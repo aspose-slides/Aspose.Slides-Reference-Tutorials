@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PPTX를 PDF로 변환하는 방법: 완전한 가이드
 
 ## 소개
@@ -153,11 +148,3 @@ Aspose.Slides for .NET을 사용하여 PPTX 파일을 PDF로 변환하는 기능
 - [무료 평가판 및 임시 라이센스](https://releases.aspose.com/slides/net/)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 프레젠테이션을 변환하는 데 필요한 모든 준비를 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

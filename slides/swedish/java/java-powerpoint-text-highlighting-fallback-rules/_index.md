@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textmarkering och reservregler i Java PowerPoint
-
 
 ## Introduktion
 
@@ -34,11 +27,3 @@ Genom att följa dessa handledningar kommer du att vara väl rustad för att fö
 Lär dig hur du markerar text i PowerPoint med Aspose.Slides för Java. Automatisera och förbättra presentationer utan ansträngning med vår detaljerade guide.
 ### [Samling av reservregler i Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Lär dig hur du hanterar alternativa teckensnittsregler i PowerPoint-presentationer med Aspose.Slides för Java. Förbättra kompatibiliteten mellan enheter utan ansträngning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

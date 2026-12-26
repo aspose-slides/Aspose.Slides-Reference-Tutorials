@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Export- und Konvertierungs-Tutorials für Aspose.Slides .NET
 
 Unsere Export- und Konvertierungs-Tutorials bieten umfassende Anleitungen zur Konvertierung von PowerPoint-Präsentationen in verschiedene Ausgabeformate mit Aspose.Slides in .NET. Diese Schritt-für-Schritt-Anleitungen behandeln die Konvertierung in PDF, HTML, SVG, Bildformate, Video und andere Dokumenttypen mit präziser Kontrolle der Ausgabeeinstellungen. Jedes Tutorial enthält funktionierende C#-Codebeispiele für gängige Konvertierungsszenarien und unterstützt Sie beim Aufbau flexibler Exportfunktionen, die die Präsentationstreue über verschiedene Verteilungsformate hinweg gewährleisten.
@@ -155,11 +150,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET PowerPoint-Präsentationen mit
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

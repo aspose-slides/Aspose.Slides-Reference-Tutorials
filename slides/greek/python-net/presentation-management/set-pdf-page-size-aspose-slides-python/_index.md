@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε το μέγεθος σελίδας PDF χρησιμοποιώντας το Aspose.Slides σε Python: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ presentation.save(output_path, slides.export.SaveFormat.PDF, pdf_options)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Εφαρμόστε αυτήν τη λύση σήμερα και βελτιώστε τις δυνατότητες διαχείρισης παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

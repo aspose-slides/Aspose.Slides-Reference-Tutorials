@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace ukládání v PowerPointu v Javě
-
 
 ## Zavedení
 
@@ -40,11 +33,3 @@ Naučte se, jak programově ukládat prezentace v PowerPointu do souborů pomoc�
 Naučte se, jak ukládat prezentace PowerPointu do streamu pomocí Aspose.Slides pro Javu. Pro bezproblémovou integraci postupujte podle našeho podrobného návodu.
 ### [Uložení PowerPointu s heslem](./save-powerpoint-with-password/)
 Naučte se, jak přidat ochranu heslem do prezentací v PowerPointu pomocí Aspose.Slides pro Javu. Zabezpečte své snímky snadno.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat formátování textu uvnitř řádku tabulky PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -180,11 +175,3 @@ Tento tutoriál poskytl podrobný návod na formátování textu v řádcích ta
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Posuňte tyto zdroje na další úroveň a začněte snadno vytvářet úžasné prezentace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

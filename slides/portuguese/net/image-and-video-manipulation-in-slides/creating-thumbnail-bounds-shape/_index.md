@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando Miniatura com Limites para Forma no Aspose.Slides
 
 ## Introdução
@@ -68,11 +62,3 @@ Sim, você pode acessar um teste gratuito [aqui](https://releases.aspose.com/) p
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para se conectar com a comunidade e buscar assistência de desenvolvedores experientes.
 ### Posso obter uma licença temporária para o Aspose.Slides?
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/) para necessidades de projetos de curto prazo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

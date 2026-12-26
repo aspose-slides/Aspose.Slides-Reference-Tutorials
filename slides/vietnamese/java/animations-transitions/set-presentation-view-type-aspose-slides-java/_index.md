@@ -15,11 +15,6 @@ url: /vi/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thay Đổi Chế Độ Xem Slide Master trong PowerPoint Theo Chương Trình Sử Dụng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ A: Kiểm tra xem hằng số loại chế độ xem có khớp với chế đ�
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

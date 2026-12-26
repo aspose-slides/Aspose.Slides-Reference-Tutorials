@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中取得形狀斜面有效數據
 
 ## 介紹
@@ -66,11 +60,3 @@ Aspose.Slides 確保與各種版本的 PowerPoint 相容，讓您在不同的環
 當然，您可以完全控制斜角效果屬性，並可以根據您的要求進行自訂。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 如有任何問題、支援或需要額外資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

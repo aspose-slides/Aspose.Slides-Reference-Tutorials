@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace série grafů s Aspose.Slides pro .NET
-
 
 Chcete svým prezentacím dodat trochu šmrncu pomocí animovaných grafů? Aspose.Slides pro .NET je tu, aby vaše grafy ožily. V tomto podrobném návodu vám ukážeme, jak animovat řady v grafu pomocí Aspose.Slides pro .NET. Než se ale pustíme do samotné práce, pojďme si probrat předpoklady.
 
@@ -31,7 +24,6 @@ Ujistěte se, že máte nainstalovanou knihovnu Aspose.Slides pro .NET. Pokud ji
 Připravte si prezentaci v PowerPointu (PPTX) s existujícím grafem, který chcete animovat.
 
 Nyní, když máme pokryty předpoklady, rozdělme si proces do série kroků pro animaci série grafů.
-
 
 ## Krok 1: Importujte potřebné jmenné prostory
 
@@ -117,11 +109,3 @@ Ano, knihovnu si můžete vyzkoušet s bezplatnou zkušební verzí od [Web Aspo
 
 ### Kde si mohu zakoupit licenci pro Aspose.Slides pro .NET?
 Licenci pro Aspose.Slides pro .NET můžete získat na stránce nákupu. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

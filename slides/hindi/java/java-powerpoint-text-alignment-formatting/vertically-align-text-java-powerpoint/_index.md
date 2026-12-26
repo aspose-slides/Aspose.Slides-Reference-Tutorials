@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेक्स्ट को लंबवत रूप से संरेखित करें
 
 ## परिचय
@@ -99,11 +93,3 @@ Aspose.Slides उन प्रस्तुतियों को बनाने
 दौरा करना [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) व्यापक गाइड, एपीआई संदर्भ और कोड नमूनों के लिए.
 ### मैं Aspose.Slides के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 तकनीकी सहायता और सामुदायिक समर्थन के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

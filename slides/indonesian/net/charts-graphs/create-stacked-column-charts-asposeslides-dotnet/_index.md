@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Kolom Bertumpuk Berbasis Persentase menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -186,11 +181,3 @@ A2: Mendukung berbagai grafik seperti pai, batang, kolom, garis, dan banyak lagi
 
 **Q3: Bagaimana cara memulai dengan Aspose.Slides untuk .NET?**
 A3: Instal pustaka menggunakan NuGet atau .NET CLI seperti dijelaskan di atas. Ikuti dokumentasi kami untuk membuat bagan pertama Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

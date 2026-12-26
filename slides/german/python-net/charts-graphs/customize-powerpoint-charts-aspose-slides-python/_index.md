@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Diagramme mit Aspose.Slides für Python anpassen: Legenden und Achsen anpassen
 
 ## Einführung
@@ -212,11 +207,3 @@ Um Ihre Präsentationsfähigkeiten zu erweitern, können Sie sich mit den erweit
 - **Kostenlose Testversion**: [Beginnen Sie mit der kostenlosen Testversion von Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie niestandardowej geometrii w języku C# z Aspose.Slides dla .NET
 
 ## Wstęp
@@ -102,11 +96,3 @@ Tak, możesz eksplorować [bezpłatny okres próbny](https://releases.aspose.com
 Poszukaj pomocy i zaangażuj się w społeczność na [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Gdzie mogę kupić Aspose.Slides dla .NET?
 Możesz kupić Aspose.Slides dla .NET [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

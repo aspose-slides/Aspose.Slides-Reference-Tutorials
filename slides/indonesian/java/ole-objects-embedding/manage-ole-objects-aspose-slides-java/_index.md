@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Objek OLE yang Efisien dalam Presentasi PowerPoint menggunakan Aspose.Slides untuk Java
 ## Perkenalan
 Kesulitan dengan objek biner tertanam dalam presentasi PowerPoint Anda? Menangani objek Object Linking and Embedding (OLE) bisa jadi rumit, tetapi tutorial ini menyederhanakan prosesnya. Kami akan memandu Anda memanfaatkan Aspose.Slides untuk Java guna memuat presentasi, menghapus biner tertanam, dan menghitung bingkai objek OLE secara efektif.
@@ -155,11 +150,3 @@ Anda telah mempelajari cara memuat presentasi dengan opsi untuk mengelola biner 
 - **Uji Coba Gratis**: https://releases.aspose.com/slides/java/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
 - **Mendukung**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

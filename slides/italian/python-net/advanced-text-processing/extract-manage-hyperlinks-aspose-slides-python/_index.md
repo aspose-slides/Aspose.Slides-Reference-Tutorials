@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre e gestire i collegamenti ipertestuali in PowerPoint con Aspose.Slides per Python: una guida completa
 
 ## Introduzione
@@ -168,11 +163,3 @@ Vi invitiamo a sperimentare queste tecniche nei vostri progetti!
 - **Prova gratuita:** [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

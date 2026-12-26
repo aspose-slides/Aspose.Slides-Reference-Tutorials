@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Laden und Anzeigen von Diagrammdaten mit Aspose.Slides .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -149,11 +144,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Diagrammdatenpunkte laden und anze
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Schritten und Ressourcen sind Sie auf dem besten Weg, die Bearbeitung von Diagrammen in PowerPoint-Präsentationen mit Aspose.Slides für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

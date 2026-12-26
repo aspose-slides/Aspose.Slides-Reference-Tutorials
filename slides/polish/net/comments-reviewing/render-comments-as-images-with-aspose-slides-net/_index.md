@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak renderować komentarze prezentacji jako obrazy za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -102,11 +97,3 @@ Teraz wyrenderuj slajd z komentarzami do formatu obrazu.
 ```csharp
 string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

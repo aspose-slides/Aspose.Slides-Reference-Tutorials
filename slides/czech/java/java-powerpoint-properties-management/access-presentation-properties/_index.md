@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti prezentace přístupu
 
 ## Zavedení
@@ -72,11 +66,3 @@ Ano, funkce Aspose.Slides si můžete prohlédnout využitím bezplatné zkušeb
 V případě jakýchkoli dotazů nebo potřeby pomoci můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11), kde jsou odborníci a komunita snadno k dispozici, aby vám pomohli.
 ### Mohu získat dočasnou licenci pro Aspose.Slides?
 Ano, dočasné licence jsou k dispozici pro účely hodnocení nebo testování. Dočasnou licenci můžete získat od [stránka nákupu](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

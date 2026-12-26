@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление элементами управления ActiveX в PowerPoint
 
 Элементы управления ActiveX — это мощные элементы, которые могут улучшить функциональность и интерактивность ваших презентаций PowerPoint. Эти элементы управления позволяют вам встраивать и управлять объектами, такими как мультимедийные проигрыватели, формы ввода данных и т. д., непосредственно в слайдах. В этой статье мы рассмотрим, как управлять элементами управления ActiveX в PowerPoint с помощью Aspose.Slides для .NET, универсальной библиотеки, которая обеспечивает бесшовную интеграцию и управление файлами PowerPoint в ваших приложениях .NET.
@@ -157,11 +151,3 @@ Aspose.Slides for .NET упрощает процесс работы с элем�
 ### Можно ли удалить элемент управления ActiveX со слайда?
 
 Да, вы можете удалить элемент управления ActiveX со слайда с помощью `Remove` Метод `Shapes` Коллекция. Передайте ссылку на `IOleObjectFrame` представление элемента управления в качестве аргумента для `Remove` метод, и элемент управления будет удален со слайда.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

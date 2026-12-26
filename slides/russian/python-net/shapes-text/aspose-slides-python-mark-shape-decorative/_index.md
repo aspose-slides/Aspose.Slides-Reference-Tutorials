@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как пометить фигуры как декоративные в Aspose.Slides для Python: подробное руководство
 
 В быстро меняющемся мире презентаций контроль над каждой деталью имеет решающее значение. Независимо от того, готовите ли вы слайды для конференции или совещания команды, визуально привлекательный контент может иметь решающее значение. Одной из часто упускаемых из виду, но мощных функций в дизайне презентаций является маркировка определенных фигур как декоративных. Это руководство проведет вас через использование Aspose.Slides для Python для бесшовного создания и маркировки фигур как декоративных, что улучшит эстетику ваших слайдов без изменения их основных функций.
@@ -138,11 +133,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/DecorativeDemo.pptx', slides.export.SaveFormat.
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Цель этого руководства — предоставить всестороннее понимание маркировки фигур как декоративных с помощью Aspose.Slides для Python. Попробуйте и посмотрите, как это может улучшить ваши дизайны презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

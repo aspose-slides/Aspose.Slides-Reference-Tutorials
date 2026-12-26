@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ văn bản phẳng trong Java PowerPoint
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Thăm nom [đây](https://releases.aspose.com/) để tải xuống bản dùng 
 Có, bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể nhận được sự hỗ trợ từ cộng đồng cho Aspose.Slides for Java ở đâu?
 Tham gia diễn đàn cộng đồng Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

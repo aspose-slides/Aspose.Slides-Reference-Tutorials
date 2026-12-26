@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et personnaliser des graphiques en nuage de points dans PowerPoint avec Python et Aspose.Slides
 
 Créer des présentations visuellement attrayantes est essentiel pour transmettre efficacement des informations basées sur les données. Avec l'essor de la visualisation des données, intégrer des graphiques dynamiques comme des nuages de points dans vos présentations n'a jamais été aussi simple grâce à des outils comme Aspose.Slides pour Python. Ce tutoriel vous guidera dans la création et la personnalisation de nuages de points dans vos présentations PowerPoint avec Python.
@@ -203,11 +198,3 @@ Dans ce tutoriel, vous avez appris à créer et personnaliser des graphiques en 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce tutoriel, vous serez sur la bonne voie pour créer des présentations dynamiques et visuellement attrayantes avec Python et Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

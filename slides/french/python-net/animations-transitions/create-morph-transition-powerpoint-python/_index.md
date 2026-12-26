@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer une transition morphing dans PowerPoint avec Aspose.Slides pour Python
 ## Introduction
 Vous souhaitez ajouter des transitions dynamiques à vos présentations PowerPoint ? La transition « Morph », introduite par Microsoft, anime de manière fluide les changements entre les diapositives, idéale pour créer des présentations attrayantes et professionnelles. Ce tutoriel vous guidera dans la mise en œuvre de cette fonctionnalité à l'aide de la puissante bibliothèque Aspose.Slides et de Python.
@@ -82,11 +77,3 @@ Enregistrez votre travail :
     # Enregistrez la présentation dans le répertoire de sortie spécifié.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

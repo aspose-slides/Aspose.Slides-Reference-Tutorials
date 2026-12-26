@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入大型视频
 
 ## 介绍
@@ -156,11 +151,3 @@ pres.Slides[0].Shapes.AddVideoFrame(0, 0, 480, 270, video);
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 开始创建引人入胜、多媒体丰富的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

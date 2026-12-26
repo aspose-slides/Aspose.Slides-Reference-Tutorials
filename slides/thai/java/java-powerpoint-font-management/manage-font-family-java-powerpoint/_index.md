@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตระกูลฟอนต์ใน Java PowerPoint
 
 ## การแนะนำ
@@ -74,11 +68,3 @@ pres.save(dataDir + "pptxFont_out.pptx", SaveFormat.Pptx);
 ใช่ Aspose.Slides มี API เพื่อสร้าง แก้ไข และจัดการการนำเสนอ PowerPoint ผ่านทางโค้ดเท่านั้น
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลด Aspose.Slides รุ่นทดลองใช้งานฟรีสำหรับ Java ได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

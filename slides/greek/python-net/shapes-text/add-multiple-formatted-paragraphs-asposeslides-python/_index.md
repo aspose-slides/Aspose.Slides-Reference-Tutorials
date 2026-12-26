@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε και να μορφοποιήσετε πολλές παραγράφους στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Η δημιουργία δυναμικών και οπτικά ελκυστικών παρουσιάσεων PowerPoint μπορεί να βελτιωθεί σημαντικά με την προσθήκη και μορφοποίηση κειμένου μέσω προγραμματισμού. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για Python για να προσθέσετε πολλαπλές παραγράφους με προσαρμοσμένη μορφοποίηση στις διαφάνειές σας, βελτιστοποιώντας τη δημιουργία παρουσιάσεων ή την ενσωμάτωση εφαρμογών.
@@ -177,11 +172,3 @@ A5: Χρησιμοποιήστε τεχνικές διαχείρισης πόρ�
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Παραδείγματα GitHub**Εξερευνήστε παραδείγματα κώδικα στο αποθετήριο GitHub του Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

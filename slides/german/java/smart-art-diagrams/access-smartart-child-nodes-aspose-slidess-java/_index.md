@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf SmartArt-Unterknoten mit Aspose.Slides für Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -176,11 +171,3 @@ A5: Ja, es unterstützt eine große Bandbreite an PowerPoint-Formaten aus versch
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides für Java-Referenz](https://reference.aspose.com/slides/java/)
 - **Herunterladen**: [Neuerscheinungen](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

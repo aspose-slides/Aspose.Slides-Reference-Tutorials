@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie stylowego formatowania notatek za pomocą Aspose.Slides dla .NET
-
 
 W świecie prezentacji nie chodzi tylko o treść, którą przekazujesz, ale także o sposób jej prezentacji. Stylowe formatowanie notatek może znacząco wpłynąć na odbiór prezentacji. Dzięki Aspose.Slides for .NET możesz łatwo ulepszyć swoje prezentacje PowerPoint, dodając stylowe notatki z punktami wypunktowania i symbolami. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces dodawania stylowego formatowania notatek do slajdów PowerPoint.
 
@@ -117,11 +110,3 @@ Tak, możesz uzyskać tymczasową licencję do celów testowych i ewaluacyjnych 
 
 ### Czy istnieje forum społecznościowe lub pomoc techniczna dla Aspose.Slides dla .NET?
 Tak, możesz szukać pomocy i uczestniczyć w dyskusjach na forum społeczności Aspose.Slides for .NET [Tutaj](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

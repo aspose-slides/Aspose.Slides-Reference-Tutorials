@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 텍스트 정렬 마스터하기
 
 ## 소개
@@ -229,11 +224,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Python에서 Aspose.Slides를 사용하여 PowerPoint 텍스트 정렬을 완벽하게 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

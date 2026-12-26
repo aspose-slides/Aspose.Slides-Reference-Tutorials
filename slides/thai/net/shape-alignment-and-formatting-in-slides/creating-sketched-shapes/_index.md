@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปทรงที่ร่างไว้อย่างน่าทึ่งด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 หากต้องการซื้อ Aspose.Slides สำหรับ .NET โปรดไปที่ [หน้าการซื้อ](https://purchase-aspose.com/buy).
 ### 5. คุณมีใบอนุญาตชั่วคราวหรือไม่?
 ใช่ มีใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

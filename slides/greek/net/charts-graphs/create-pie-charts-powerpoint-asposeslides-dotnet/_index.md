@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσαρμόσετε γραφήματα πίτας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - Χρήση `IsColorVaried` στο `ParentSeriesGroup` για να ενεργοποιήσετε ποικίλα χρώματα τομών.
 3. **Τι γίνεται αν η παρουσίασή μου είναι αργή όταν χειρίζομαι πολλά γραφήματα;**
    - Βελτιστοποιήστε μειώνοντας την πολυπλοκότητα των δεδομένων και επαναχρησιμοποιώντας αντικείμενα γραφήματος όπου είναι δυνατόν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

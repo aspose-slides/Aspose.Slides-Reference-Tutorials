@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ hình bánh rán trong PowerPoint bằng Aspose.Slides cho .NET
 Tạo biểu đồ hấp dẫn trực quan là điều cần thiết để trình bày dữ liệu hiệu quả. Biểu đồ hình bánh rán hoàn hảo để minh họa các phần của tổng thể, khiến chúng trở nên lý tưởng để trực quan hóa dữ liệu dựa trên phần trăm. Hướng dẫn này sẽ hướng dẫn bạn cách tạo biểu đồ hình bánh rán động trong PowerPoint bằng thư viện Aspose.Slides for .NET mạnh mẽ.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu đồ hình bánh rán động trong PowerPoint bằng Aspose.Slides for .NET. Thư viện mạnh mẽ này cho phép tùy chỉnh rộng rãi, cho phép bạn điều chỉnh biểu đồ chính xác theo nhu cầu trình bày của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

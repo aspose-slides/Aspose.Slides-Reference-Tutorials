@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中设置笔记幻灯片的页眉和页脚
 
 欢迎阅读这份关于如何使用 Aspose.Slides for Java 设置笔记幻灯片页眉和页脚的综合指南。无论您是为团队还是客户准备演示文稿，在所有幻灯片中使用一致的页眉和页脚信息都能显著提升文档的专业性。
@@ -177,11 +172,3 @@ if (notesSlide != null) {
 - **下载**： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)
 - **购买**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用**： [免费试用 Aspose.Slides](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

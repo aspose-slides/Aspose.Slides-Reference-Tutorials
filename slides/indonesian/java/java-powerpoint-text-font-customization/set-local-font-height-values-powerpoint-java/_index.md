@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nilai Tinggi Font Lokal di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -73,11 +67,3 @@ Ya, Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/
 Untuk dukungan, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Di mana saya dapat membeli lisensi Aspose.Slides untuk Java?
 Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

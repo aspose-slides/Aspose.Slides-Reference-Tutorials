@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animuj serię wykresów PowerPoint za pomocą Pythona
 
 ## Wstęp
@@ -158,11 +153,3 @@ A5: Sprawdź indeksy elementów i typy efektów. Sprawdź konfigurację środowi
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego na [Pobieranie Aspose](https://releases.aspose.com/slides/python-net/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na ich [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Uzyskaj pomoc od społeczności na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

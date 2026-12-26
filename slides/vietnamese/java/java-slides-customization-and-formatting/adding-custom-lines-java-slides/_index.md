@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các dòng tùy chỉnh trong Java Slides
-
 
 ## Giới thiệu về cách thêm dòng tùy chỉnh trong Java Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Đặt độ dày của đường thẳng 
 ### Có thể thêm nhiều dòng vào một slide không?
 
 Có, bạn có thể thêm nhiều dòng vào một slide bằng cách lặp lại các bước được đề cập trong hướng dẫn này. Mỗi dòng có thể được tùy chỉnh độc lập.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

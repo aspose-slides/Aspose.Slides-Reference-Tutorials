@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स में टेक्स्ट प्रतिस्थापन को स्वचालित करें
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Slides' API का उपयोग करके अन्य प्रण
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ स्वचालन की शक्ति को अपनाएं और आज ही अपने प्रस्तुतीकरणों के प्रबंधन के तरीके में बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

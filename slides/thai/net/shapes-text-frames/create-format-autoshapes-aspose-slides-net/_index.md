@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและการจัดรูปแบบรูปร่างอัตโนมัติใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ Aspose.Slides สำหรับ .NET สามารถใช้ได้ใน
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 หากปฏิบัติตามคำแนะนำนี้ คุณจะสามารถสร้างและปรับแต่ง AutoShapes ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ได้อย่างพร้อมสรรพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

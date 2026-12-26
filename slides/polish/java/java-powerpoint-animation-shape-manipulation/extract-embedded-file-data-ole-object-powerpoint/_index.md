@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij osadzone dane pliku z obiektu OLE w programie PowerPoint
-
 
 ## Wstęp
 W dziedzinie programowania Java wyodrębnianie osadzonych danych plików z obiektów OLE (Object Linking and Embedding) w prezentacjach PowerPoint jest zadaniem, które często się pojawia, szczególnie w aplikacjach do zarządzania dokumentami lub ekstrakcji danych. Aspose.Slides for Java oferuje solidne rozwiązanie do obsługi prezentacji PowerPoint programowo. W tym samouczku przyjrzymy się, jak wyodrębniać osadzone dane plików z obiektów OLE przy użyciu Aspose.Slides for Java.
@@ -95,11 +88,3 @@ Tak, do komercyjnego wykorzystania Aspose.Slides wymagana jest ważna licencja. 
 Oczywiście, Aspose.Slides udostępnia kompleksowe interfejsy API do automatyzacji zadań, takich jak wyodrębnianie osadzonych danych plików, co pozwala na wydajne i usprawnione przetwarzanie dokumentów.
 ### Gdzie mogę znaleźć dalszą pomoc lub wsparcie dotyczące Aspose.Slides?
 W przypadku pytań, pomocy technicznej lub wsparcia społeczności możesz odwiedzić forum Aspose.Slides lub zapoznać się z dokumentacją [Aspose.Slajdy](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

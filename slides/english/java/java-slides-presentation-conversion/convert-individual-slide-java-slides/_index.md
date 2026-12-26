@@ -7,14 +7,7 @@ weight: 12
 url: /java/presentation-conversion/convert-individual-slide-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Individual Slide in Java Slides
-
 
 ## Introduction to Convert Individual Slide in Java Slides
 
@@ -178,11 +171,3 @@ Yes, you can modify the code to loop through multiple presentation files and con
 ### How do I handle additional formatting for shapes and text within slides?
 
 You can extend the `CustomFormattingController` class to handle shape-specific formatting by implementing the `writeShapeStart` and `writeShapeEnd` methods and applying custom formatting logic within them.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

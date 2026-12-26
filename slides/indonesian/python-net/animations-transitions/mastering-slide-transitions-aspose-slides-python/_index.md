@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Jenis Transisi Slide dengan Aspose.Slides untuk Python
 
 Selamat datang di panduan lengkap ini untuk menyempurnakan presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Python! Tutorial ini akan memandu Anda menerapkan berbagai transisi slide, yang sempurna untuk membuat slide Anda lebih dinamis dan menarik.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Simpan presentasi
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

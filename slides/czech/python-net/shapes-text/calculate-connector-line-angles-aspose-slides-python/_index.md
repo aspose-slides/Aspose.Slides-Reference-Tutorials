@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výpočet úhlů spojovací čáry v PowerPointu pomocí Aspose.Slides pro Python
 ## Zavedení
 Už jste někdy čelili výzvě s určením přesných úhlů spojovacích čar v prezentaci v PowerPointu? Ať už automatizujete návrhy snímků nebo vytváříte dynamické prezentace, přesný výpočet těchto úhlů může být bez správných nástrojů náročný. Enter **Aspose.Slides pro Python**—robustní knihovna, která tento proces snadno zjednodušuje.
@@ -155,11 +150,3 @@ Díky tomuto tutoriálu jste se naučili, jak efektivně vypočítat úhly spojo
    - Tento tutoriál se zaměřuje na čáry a spojnice; jiné tvary mohou vyžadovat odlišné přístupy.
 4. **Jak to mohu integrovat s jinými systémy?**
    - Používejte knihovny Pythonu jako například `requests` nebo `smtplib` sdílet vypočítaná data s externími aplikacemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

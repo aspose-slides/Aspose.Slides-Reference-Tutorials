@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea-lettertype-eigenschappen beheren in Java PowerPoint
 
 ## Invoering
@@ -121,11 +115,3 @@ Ja, elk deel van een alinea kan zijn eigen lettertype-eigenschappen hebben.
 Ja, Aspose.Slides voor Java ondersteunt verloopvulling voor tekst.
 ### Wat als ik de wijzigingen ongedaan wil maken?
 Laad de originele presentatie opnieuw of maak een back-up voordat u wijzigingen aanbrengt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

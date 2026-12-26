@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una casella di testo con un'ombra interna utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -174,11 +169,3 @@ Hai imparato come aggiungere una casella di testo con un effetto ombra interna u
 - **Forum di supporto**: [Supporto per Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai sulla buona strada per creare presentazioni straordinarie con effetti visivi avanzati utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

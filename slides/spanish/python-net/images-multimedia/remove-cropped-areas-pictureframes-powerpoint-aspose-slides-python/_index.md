@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar áreas recortadas de marcos de imagen en PowerPoint con Aspose.Slides para Python
 
 ¿Tiene problemas con secciones recortadas no deseadas en imágenes de PowerPoint? Este tutorial le guía para eliminar estas áreas con la biblioteca Aspose.Slides para Python. Siguiendo este proceso paso a paso, mejorará su capacidad para manipular imágenes en diapositivas de PowerPoint de forma eficaz.
@@ -111,11 +106,3 @@ A5: Utilice las herramientas de depuración de Python y consulte la documentaci�
 - [Licencia de prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

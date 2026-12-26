@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać i zoptymalizować właściwości fazowania kształtu za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -150,11 +145,3 @@ Poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje p
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek pomoże Ci skutecznie używać Aspose.Slides dla .NET w Twoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Steg-för-steg-guide: Konvertera SVG till EMF med Aspose.Slides för .NET
 
 ## Introduktion
@@ -173,11 +168,3 @@ Du har nu lärt dig hur du konverterar SVG-filer till EMF-format med Aspose.Slid
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://releases.aspose.com/slides/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

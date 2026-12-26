@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la creazione di presentazioni in Java con Aspose.Slides: una guida passo passo
 
 ### Introduzione
@@ -157,11 +152,3 @@ Seguendo questo tutorial, hai imparato a creare una presentazione con sfondi dia
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

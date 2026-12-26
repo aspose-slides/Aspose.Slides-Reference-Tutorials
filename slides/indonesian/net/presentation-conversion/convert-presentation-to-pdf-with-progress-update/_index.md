@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke PDF dengan Progress Update
-
 
 Di era digital saat ini, mengonversi presentasi ke PDF merupakan kebutuhan umum, terutama di sektor bisnis dan pendidikan. Aspose.Slides for .NET menyediakan solusi hebat untuk menyelesaikan tugas ini dengan mudah. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses mengonversi presentasi ke PDF sambil memantau kemajuan konversi.
 
@@ -93,11 +86,3 @@ A: Ya, Anda dapat mengakses uji coba gratis di [https://releases.aspose.com/](ht
 
 ### T: Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides for .NET?
 A: Anda dapat menemukan dukungan dan diskusi komunitas di [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

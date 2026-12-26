@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για τη διαχείριση σχημάτων και κειμένου στο PowerPoint για το Aspose.Slides .NET
 
 Τα σεμινάριά μας για τα σχήματα και τον χειρισμό κειμένου παρέχουν λεπτομερείς οδηγίες για τη δημιουργία και την τροποποίηση στοιχείων παρουσίασης με το .NET. Ακολουθήστε αυτούς τους πρακτικούς οδηγούς για να μάθετε πώς να προσθέτετε διάφορα σχήματα, να δημιουργείτε και να μορφοποιείτε πλαίσια κειμένου, να εφαρμόζετε εφέ κειμένου και να υλοποιείτε δυναμικό περιεχόμενο κειμένου. Αυτά τα σεμινάρια περιλαμβάνουν πλήρη παραδείγματα κώδικα C# για συνήθεις λειτουργίες σχήματος και κειμένου, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να ελέγχουν με ακρίβεια το περιεχόμενο του PowerPoint με επαγγελματικά στοιχεία τυπογραφίας και σχεδίασης.
@@ -290,11 +285,3 @@
 - [Λήψη Aspose.Slides για το Διαδίκτυο](https://releases.aspose.com/slides/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

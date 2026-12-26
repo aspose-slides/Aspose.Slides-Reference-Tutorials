@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar hiperlinks no PowerPoint usando Aspose.Slides para Python
 
 Criar apresentações envolventes e interativas é crucial no cenário digital atual, seja você um profissional da área de negócios ou um educador. Adicionar hiperlinks melhora significativamente a interatividade. Com o Aspose.Slides para Python, integrar hiperlinks aos seus slides do PowerPoint é simples. Este tutorial guiará você na adição de hiperlinks a textos no PowerPoint usando o Aspose.Slides: Python.

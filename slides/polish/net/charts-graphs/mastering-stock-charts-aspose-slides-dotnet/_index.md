@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów giełdowych w Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -187,11 +182,3 @@ Opanowanie wykresów giełdowych za pomocą Aspose.Slides .NET pozwala tworzyć 
 - „Aspose.Slajdy .NET”
 - „tworzenie wykresów giełdowych”
 - „wizualizacja sprawozdawczości finansowej”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

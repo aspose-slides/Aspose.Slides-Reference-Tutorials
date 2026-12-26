@@ -96,10 +96,6 @@ url: /id/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus titik data pada diagram PowerPoint menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -271,12 +267,3 @@ Dengan sumber daya ini Anda siap mulai menghapus titik data diagram dalam aplika
 - [Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑per‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Menghapus Titik Data Seri Diagram Spesifik dalam Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

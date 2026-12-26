@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по добавлению рамок для фотографий с помощью Aspose.Slides .NET
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides в первую очередь поддерживает языки
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) обратиться за помощью к сообществу и экспертам Aspose.
 ### Где можно приобрести Aspose.Slides для .NET?
 Вы можете купить Aspose.Slides для .NET на сайте [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

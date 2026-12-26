@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и настройки таблиц в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -204,11 +199,3 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 ## Ресурсы
 - [Официальная документация Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Страница продукта Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

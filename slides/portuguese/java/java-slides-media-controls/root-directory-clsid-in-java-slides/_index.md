@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ClsId do diretório raiz em slides Java
-
 
 ## Introdução à configuração do ClsId do diretório raiz no Aspose.Slides para Java
 
@@ -115,11 +108,3 @@ Não, o ClsId do Diretório Raiz normalmente é definido no nível da apresenta�
 ### Há alguma limitação quanto aos CLSIDs que posso usar?
 
 Os CLSIDs que você pode usar são normalmente determinados pelos aplicativos instalados no sistema. Você deve usar CLSIDs que correspondam a aplicativos válidos capazes de lidar com hiperlinks. Esteja ciente de que usar um CLSID inválido pode resultar em comportamento inesperado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí výplní vzorem v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -177,11 +172,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Slides, zvažte experimentování s 
 - **Fórum podpory**: [Fóra Aspose - Prezentace](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě úžasných prezentací s Aspose.Slides pro .NET ještě dnes a nechte svou kreativitu plynout způsoby, které jste nikdy nepovažovali za možné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

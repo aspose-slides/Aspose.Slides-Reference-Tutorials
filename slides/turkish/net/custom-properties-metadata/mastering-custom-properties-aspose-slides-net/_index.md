@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Özel Belge Özelliklerinde Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -175,11 +170,3 @@ Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya daha fazla ür
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzla, Aspose.Slides for .NET'te özel belge özelliklerinde ustalaşmak için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

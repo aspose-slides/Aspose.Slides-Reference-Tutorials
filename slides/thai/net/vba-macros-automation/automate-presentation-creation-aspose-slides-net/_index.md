@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างงานนำเสนอ PowerPoint อัตโนมัติโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - ไลบรารีที่ช่วยให้นักพัฒนาสามารถทำงานกับการนำเสนอ PowerPoint ด้วยโปรแกรมโดยไม่ต้องติดตั้ง Microsoft Office
 2. **ฉันจะรับใบอนุญาตสำหรับ Aspose.Slides ได้อย่างไร**
    - เยี่ยม [ซื้อ aspose.com](https://purchase.aspose.com/buy) เพื่อรับข้อมูลเพิ่มเติมเกี่ยวกับการซื้อหรือการขอใบอนุญาตทดลองใช้งาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

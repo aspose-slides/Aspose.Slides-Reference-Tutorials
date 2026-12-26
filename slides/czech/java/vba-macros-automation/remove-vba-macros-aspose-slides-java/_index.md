@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit makra VBA z prezentací v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -157,11 +152,3 @@ A5: Ano, ale potřebujete příslušnou licenci. Podívejte se na jejich [možno
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Nákup a licencování**Více informací o možnostech nákupu a získání licence naleznete na [Nákup Aspose](https://purchase.aspose.com/buy) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora komunity**Zapojte se do diskuse na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

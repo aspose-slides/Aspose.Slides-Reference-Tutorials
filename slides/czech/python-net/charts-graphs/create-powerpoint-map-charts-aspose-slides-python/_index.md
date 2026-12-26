@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit mapové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -221,11 +216,3 @@ Zkuste tyto techniky implementovat ve svém dalším projektu a odemkněte plný
 - [Stáhnout Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

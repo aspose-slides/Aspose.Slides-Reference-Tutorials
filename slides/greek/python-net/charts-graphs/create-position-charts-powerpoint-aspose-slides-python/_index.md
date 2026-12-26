@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και τοποθέτηση γραφημάτων στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ pres.save(
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε λειτουργίες χωρίς περιορισμούς αποκτώντας μια δωρεάν δοκιμαστική ή προσωρινή άδεια χρήσης από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/slides/python-net/) ή [Προσωρινές άδειες](https://purchase.aspose.com/temporary-license/).
 
 Καλή δημιουργία χαρτών! Αν έχετε ερωτήσεις, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

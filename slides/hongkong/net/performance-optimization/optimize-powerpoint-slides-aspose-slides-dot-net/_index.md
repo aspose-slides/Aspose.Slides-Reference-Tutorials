@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 最佳化 PowerPoint 投影片
 
 ## 介紹
@@ -171,11 +166,3 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 現在您已經掌握了使用 Aspose.Slides .NET 優化投影片大小的知識，請繼續建立引人注目的簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

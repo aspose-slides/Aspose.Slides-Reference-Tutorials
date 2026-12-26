@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเป็น PDF ตามมาตรฐานใน Java Slides
-
 
 ## การแนะนำการแปลงเป็น PDF ให้สอดคล้องกับ Java Slides
 
@@ -122,11 +115,3 @@ PDF/A-2a มีคุณสมบัติที่หลากหลายก�
 ## ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับการปฏิบัติตามมาตรฐาน Java และ PDF ได้จากที่ใด
 
 หากต้องการดูข้อมูลโดยละเอียดเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java และคุณลักษณะต่างๆ รวมถึงการตั้งค่าการปฏิบัติตาม PDF คุณสามารถดูเอกสารประกอบได้ที่ [เอกสารอ้างอิง API ของ Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)นอกจากนี้ คุณยังสามารถสำรวจตัวอย่างโค้ดและบทช่วยสอนเพื่อเพิ่มพูนความรู้เกี่ยวกับไลบรารีของคุณเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

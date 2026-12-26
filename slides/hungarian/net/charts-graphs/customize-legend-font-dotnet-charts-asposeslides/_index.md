@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan testreszabhatjuk a jelmagyarázat betűtípusát .NET diagramokban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Abszolút! A könyvtár zökkenőmentesen integrálható webes alkalmazásokba i
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Lépjen be az útjára, hogy még lebilincselőbb prezentációkat készíthessen a diagramok feliratainak testreszabásával még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cắt & Nhúng Video vào PowerPoint bằng Aspose.Slides Python: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ Bây giờ bạn đã có kiến thức để cắt và nhúng video vào slide 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy tham gia, khám phá các khả năng và nâng cao bài thuyết trình của bạn với Aspose.Slides cho Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

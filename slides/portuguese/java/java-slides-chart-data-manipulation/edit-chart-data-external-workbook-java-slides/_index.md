@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar dados do gráfico em pasta de trabalho externa em slides Java
-
 
 ## Introdução à edição de dados de gráfico em pasta de trabalho externa em slides Java
 
@@ -111,11 +104,3 @@ Você pode adaptar o código para lidar com diferentes formatos de pasta de trab
 ### Como posso automatizar esse processo para múltiplas apresentações?
 
 Você pode criar um loop para processar várias apresentações, carregando cada uma, fazendo as alterações desejadas e salvando as apresentações modificadas uma por uma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

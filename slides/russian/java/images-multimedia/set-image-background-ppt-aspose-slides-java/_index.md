@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить изображение в качестве фона в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -161,11 +156,3 @@ A: Конечно. Вы можете настроить каждый слайд 
 - **Поддерживать:** [Присоединяйтесь к форуму сообщества для получения помощи](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы теперь готовы улучшить свои презентации PowerPoint с помощью Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

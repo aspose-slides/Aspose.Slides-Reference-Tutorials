@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng điền cho nút hình SmartArt trong Java
 
 ## Giới thiệu
@@ -73,11 +67,3 @@ Bạn có thể tìm thấy nhiều nguồn hỗ trợ, bao gồm diễn đàn v
 Chắc chắn rồi! Aspose.Slides for Java cung cấp nhiều tùy chọn tùy chỉnh để điều chỉnh giao diện của các hình dạng SmartArt theo sở thích của bạn.
 ### Aspose.Slides for Java có phù hợp với cả người mới bắt đầu và nhà phát triển có kinh nghiệm không?
 Có, Aspose.Slides for Java phục vụ cho các nhà phát triển ở mọi cấp độ kỹ năng, cung cấp API trực quan và tài liệu toàn diện để tạo điều kiện tích hợp và sử dụng dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

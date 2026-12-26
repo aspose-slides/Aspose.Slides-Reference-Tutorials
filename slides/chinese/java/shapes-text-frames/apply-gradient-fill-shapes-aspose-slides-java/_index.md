@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 对形状应用渐变填充
 无论您是在推介创意还是展示作品，创建视觉上引人入胜的演示文稿都至关重要。增强 PowerPoint 幻灯片效果的一种方法是对形状应用渐变填充。在本教程中，我们将深入探讨如何使用 Aspose.Slides for Java 库在 PowerPoint 演示文稿中的椭圆形状上应用令人惊叹的渐变填充。
 
@@ -168,11 +163,3 @@ A5：通过 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11) 寻求�
 - **文档：** 详细了解 Aspose.Slides 功能，请访问 [Aspose 文档](https://reference。aspose.com/slides/java/).
 - **下载：** 获取最新版本 [发布](https://releases。aspose.com/slides/java/).
 - **购买许可证：** 购买商业用途许可证 [Aspose的购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen eines Dehnungsversatzes nach links in PowerPoint mit Aspose.Slide
 
 ## Einführung
@@ -93,11 +87,3 @@ A: Aspose.Slides wird regelmäßig aktualisiert, um die Kompatibilität mit den 
 A: Erkunden Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/net/) für umfassende Beispiele und Anleitungen.
 ### F: Kann ich mehrere Streckungsversätze auf eine einzelne Form anwenden?
 A: Ja, Sie können mehrere Streckungsversätze kombinieren, um komplexe und individuelle visuelle Effekte zu erzielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animações de gráficos poderosas com Aspose.Slides para .NET
-
 
 No mundo das apresentações, as animações podem dar vida ao seu conteúdo, especialmente quando se trata de gráficos. O Aspose.Slides para .NET oferece uma variedade de recursos poderosos que permitem criar animações impressionantes para seus gráficos. Neste guia passo a passo, mostraremos o processo de animação de elementos de categoria em um gráfico usando o Aspose.Slides para .NET.
 
@@ -131,12 +124,3 @@ Você pode obter uma licença temporária para Aspose.Slides para .NET [aqui](ht
 
 ### 5. Existe um fórum da comunidade para suporte ao Aspose.Slides para .NET?
 Sim, você pode encontrar um fórum de suporte para Aspose.Slides para .NET [aqui](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

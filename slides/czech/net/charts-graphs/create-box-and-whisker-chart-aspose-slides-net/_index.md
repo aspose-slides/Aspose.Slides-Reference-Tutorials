@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit graf s krabicovými a vousy v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Zajistěte si `dataDir` cesta je přesná a přístupná z kontextu spuštění 
 - **Nákup:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Získejte bezplatnou dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s PowerPointem v Javě: Extrakce dat o zkosení tvaru pomocí Aspose.Slides
 
 ## Zavedení
@@ -31,7 +26,6 @@ Nyní se pojďme pojďme podívat na nezbytné předpoklady, než se ponoříme 
 K implementaci této funkce budete potřebovat:
 - **Aspose.Slides pro Javu**Výkonná knihovna navržená speciálně pro správu souborů PowerPointu. Verze použitá v tomto tutoriálu je `25.4` s `jdk16` klasifikátor.
   
-
 ### Požadavky na nastavení prostředí
 
 Ujistěte se, že máte na svém počítači následující nastavení:
@@ -190,11 +184,3 @@ A: I když jsou některé složité efekty nebo vlastní animace výkonné, nemu
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 스타일 추출
 
 ## 소개
@@ -159,11 +154,3 @@ Python에서 Aspose.Slides를 사용할 때 효율적인 성능을 얻으려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 탐색하여 Aspose.Slides for Python에 대한 이해를 높이고 프로젝트에서 이의 잠재력을 극대화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

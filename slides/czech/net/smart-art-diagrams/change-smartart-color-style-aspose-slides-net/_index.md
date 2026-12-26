@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit styl barvy tvaru SmartArt pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ A3: Použijte `SmartArtColorType` výčet předdefinovaných témat a jejich př
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte vylepšovat své prezentace v PowerPointu s Aspose.Slides ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

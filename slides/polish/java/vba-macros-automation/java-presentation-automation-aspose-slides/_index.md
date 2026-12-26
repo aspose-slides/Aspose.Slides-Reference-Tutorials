@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja prezentacji Java z Aspose.Slides: dodawanie i formatowanie kształtów
 
 dzisiejszym dynamicznym środowisku biznesowym tworzenie angażujących prezentacji jest kluczowe dla skutecznego przekazywania idei. Ręczne dodawanie kształtów i szczegółów formatowania w programie PowerPoint może być żmudne i podatne na błędy. Ten samouczek wykorzystuje moc Aspose.Slides for Java, aby skutecznie zautomatyzować te zadania. Postępuj zgodnie z tym przewodnikiem, aby dowiedzieć się, jak tworzyć katalogi, inicjować prezentacje, dodawać autokształty, ustawiać kolory wypełnienia, formatować linie i zapisywać prezentację — wszystko z łatwością.
@@ -215,11 +210,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim następnym projekci
 
 4. **Czy istnieje limit liczby slajdów, które mogę utworzyć za pomocą tej biblioteki?**
    - Choć praktyczne ograniczenia zależą od zasobów systemowych, Aspose.Slides został zaprojektowany tak, aby sprawnie obsługiwać duże prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

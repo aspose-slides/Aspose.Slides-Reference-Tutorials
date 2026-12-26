@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Metin Çerçevesinin Bağlantısını Ayarlama
 
 ## giriiş
@@ -79,11 +73,3 @@ Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-
 Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11) Herhangi bir soru veya yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessar slides por índice em Java: um guia completo usando Aspose.Slides
 
 ## Como acessar um slide por índice em Java usando Aspose.Slides
@@ -153,11 +148,3 @@ Explore mais experimentando outros recursos do Aspose.Slides, como clonagem de s
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para Java hoje mesmo e aproveite o poder do gerenciamento de apresentações programáticas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

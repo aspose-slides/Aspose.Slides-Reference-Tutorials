@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint táblázatformázás és frissítések
-
 
 ## Bevezetés
 
@@ -44,11 +37,3 @@ Tanuld meg, hogyan formázhatod a szöveget a PowerPoint táblázat oszlopaiban 
 Tanuld meg, hogyan formázhatod a szöveget a PowerPoint táblázatsoraiban az Aspose.Slides for Java segítségével. Tegye teljessé prezentációidat lépésről lépésre szóló útmutatónkkal.
 ### [Meglévő táblázat frissítése PowerPointban Java használatával](./update-existing-table-powerpoint-java/)
 Tanuld meg, hogyan frissíthetsz meglévő PowerPoint-táblázatokat Java használatával az Aspose.Slides segítségével. Lépésről lépésre útmutató, részletes utasítások és gyakran ismételt kérdések.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

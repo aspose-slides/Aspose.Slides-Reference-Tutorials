@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-rácsok optimalizálása az Aspose.Slides Python segítségével: lépésről lépésre útmutató
 ## Bevezetés
 Szeretnél megszabadulni a PowerPoint diák alapértelmezett térközeinek korlátaitól? Az optimális rácstulajdonságok elérése jelentősen javíthatja prezentációidat, hatásosabbá és professzionálisabbá téve azokat. Ez az oktatóanyag végigvezet a diarács tulajdonságainak optimalizálásán az Aspose.Slides for Python használatával.
@@ -120,11 +115,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a technikákat, és nézd meg az �
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 Használd ki ezeket az anyagokat, hogy fejleszd PowerPoint prezentációk készítésének mesteri szintjét az Aspose.Slides Python segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε προσαρμοσμένα γραφήματα στο .NET χρησιμοποιώντας το Aspose.Slides
 ## Πώς να δημιουργήσετε και να προσαρμόσετε γραφήματα στο .NET χρησιμοποιώντας το Aspose.Slides
 ### Εισαγωγή
@@ -160,11 +155,3 @@ pres.Dispose();
 ### Πόροι
 - [Τεκμηρίωση για τις διαφάνειες Aspose](https://reference.aspose.com/slides/net/)
 - [Λήψη Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

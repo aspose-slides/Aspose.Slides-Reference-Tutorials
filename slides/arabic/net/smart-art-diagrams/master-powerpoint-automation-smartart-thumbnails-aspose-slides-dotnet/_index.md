@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء الصور المصغرة لـ PowerPoint SmartArt باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ img.Save(dataDir + "/SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ في أتمتة عروض PowerPoint الخاصة بك اليوم وأطلق العنان للإمكانات الكاملة لـ Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Font Fallback di Java PowerPoint
 
 ## Perkenalan
@@ -61,11 +55,3 @@ Ya, Aspose.Slides untuk Java kompatibel dengan IDE Java populer seperti IntelliJ
 Ya, lisensi sementara untuk produk Aspose dapat diperoleh dari [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk Java?
 Untuk dukungan terkait Aspose.Slides untuk Java, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

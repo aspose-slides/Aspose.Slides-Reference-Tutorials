@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégrer des vidéos YouTube dans PowerPoint avec Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -169,11 +164,3 @@ En suivant ce tutoriel, vous avez appris à intégrer efficacement des vidéos Y
 - [Essai gratuit](https://releases.aspose.com/slides/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

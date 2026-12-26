@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Warna ke Titik Data di Java Slides
-
 
 ## Pengantar Menambahkan Warna ke Titik Data di Slide Java
 
@@ -125,11 +118,3 @@ Ya, Anda dapat menyesuaikan berbagai aspek bagan, termasuk font, label, judul, d
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 
 Anda dapat menemukan lebih banyak contoh dan dokumentasi terperinci tentang penggunaan Aspose.Slides untuk Java di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) situs web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

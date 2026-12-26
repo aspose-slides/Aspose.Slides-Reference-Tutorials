@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Målformer för animering i PowerPoint
 
 ## Introduktion
@@ -70,11 +64,3 @@ Du kan söka stöd och hjälp från Aspose.Slides communityforum. [här](https:/
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag köpa Aspose.Slides för Java?
 Du kan köpa Aspose.Slides för Java från webbplatsen [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

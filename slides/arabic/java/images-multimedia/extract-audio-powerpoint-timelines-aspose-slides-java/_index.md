@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الصوت من المخططات الزمنية لشرائح PowerPoint باستخدام Aspose.Slides Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -167,11 +162,3 @@ A5: فكر في تقسيم مهامك ومعالجة الشرائح على دف�
 - **شراء**:احصل على ترخيصك مباشرة من [متجر أسبوس](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بالتجربة باستخدام الترخيص المؤقت المتوفر على موقع الويب الخاص بهم.
 - **منتدى الدعم**:انضم إلى المجتمع واحصل على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in anpassade HTML-rubriker och teckensnitt i Aspose.Slides för .NET
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att testa det? Implementera lösningen i ditt nästa projekt!
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att förbättra dokumentpresentationer med Aspose.Slides och ta full kontroll över hur ditt innehåll visas online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

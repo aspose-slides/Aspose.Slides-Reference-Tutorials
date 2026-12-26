@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java: คู่มือสำหรับผู้เริ่มต้น
 
 ## การแนะนำ
@@ -207,12 +202,3 @@ A5: ใช้ `setTransitionType` วิธีการใช้เอฟเฟ�
 - **เอกสารประกอบ**- [อ้างอิง Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด**- [เวอร์ชั่นล่าสุด](https://releases.aspose.com/slides/java/)
 - **ข้อมูลใบอนุญาต**- [การขอใบอนุญาต](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

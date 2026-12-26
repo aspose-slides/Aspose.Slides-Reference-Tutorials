@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Slaytlar Nasıl Klonlanır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -169,11 +164,3 @@ A: Kodunuzu modüler hale getirin, mümkün olduğunca asenkron işlemleri kulla
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET'i kullanarak sunum yeteneklerinizi önemli ölçüde geliştirebilir ve iş akışlarınızı kolaylaştırabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

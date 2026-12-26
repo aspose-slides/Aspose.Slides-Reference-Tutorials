@@ -70,10 +70,6 @@ url: /id/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggambar bingkai di sekitar teks dan membuat tabel di PowerPoint dengan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -313,17 +309,8 @@ A: API mem-stream data dan melepaskan sumber daya saat `pres.dispose()` dipanggi
 **Diuji Dengan:** Aspose.Slides untuk Java 25.4 (jdk16)  
 **Penulis:** Aspose  
 
-
-
 ## Tutorial terkait
 
 - [Aspose.Slides untuk Java: Menguasai Manipulasi Tabel & Teks PPTX dalam Presentasi PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Cara Membuat Text Frame Dinamis di PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Menambahkan Kolom dalam Text Frame menggunakan Aspose.Slides untuk Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

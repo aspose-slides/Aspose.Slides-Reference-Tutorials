@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosažení shody s PDF/A a PDF/UA pomocí Aspose.Slides
-
 
 ## Zavedení
 
@@ -135,11 +128,3 @@ Pro zajištění přístupnosti v dokumentech PDF/UA můžete využít funkce As
 ### Je shoda s PDF/UA nutná pro všechny dokumenty?
 
 Soulad s PDF/UA je obzvláště důležitý pro dokumenty, které jsou určeny pro uživatele s postižením. Nutnost dodržování standardu PDF/UA však závisí na specifických požadavcích vaší cílové skupiny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

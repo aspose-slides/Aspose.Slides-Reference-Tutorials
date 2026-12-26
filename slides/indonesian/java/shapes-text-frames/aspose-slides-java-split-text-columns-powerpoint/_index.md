@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membagi Teks ke dalam Kolom Secara Efisien di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Pertimbangkan untuk mengeksplorasi lebih jauh fitur-fitur Aspose.Slides atau men
 - **Forum Dukungan:** [Bergabunglah dalam Diskusi](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk bereksperimen dan menjelajah lebih jauh dengan Aspose.Slides untuk Java, menyempurnakan presentasi Anda dengan cara yang tidak pernah Anda duga sebelumnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

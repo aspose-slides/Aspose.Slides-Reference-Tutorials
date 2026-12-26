@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose.Slides .NET لتعيين مصنف خارجي كمصدر بيانات للرسم البياني
 ## مقدمة
 يُعد إنشاء مخططات بيانية جذابة بصريًا في العروض التقديمية أمرًا بالغ الأهمية لتوصيل الأفكار المستندة إلى البيانات بفعالية. قد تكون إدارة بيانات المخططات البيانية بشكل منفصل عن ملفات العروض التقديمية أمرًا مُرهقًا. مع Aspose.Slides لـ .NET، يمكنك ربط مصنف خارجي كمصدر بيانات لمخططاتك البيانية، مما يُبسط سير عملك ويُحافظ على تنظيم بياناتك. سيرشدك هذا البرنامج التعليمي خلال تنفيذ ميزة "تعيين بيانات المخطط البياني من مصنف خارجي" باستخدام Aspose.Slides لـ .NET.
@@ -143,11 +138,3 @@ public class Feature_SetExternalWorkbook {
 - [نسخة تجريبية مجانية للتقييم](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

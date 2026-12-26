@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển tiếp slide: Thiết lập kiểu biến đổi trong PPTX với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Sẵn sàng thử chưa? Hãy áp dụng những thay đổi này vào dự án 
 - **Dùng thử miễn phí**: https://releases.aspose.com/slides/net/
 - **Giấy phép tạm thời**: https://purchase.aspose.com/temporary-license/
 - **Ủng hộ**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in standardteckensnitt i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -154,11 +149,3 @@ A: Besök [dokumentationssida](https://reference.aspose.com/slides/python-net/) 
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een hoofddia-achtergrond in PowerPoint instelt met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -136,11 +131,3 @@ Je beheerst nu het instellen van de achtergrond van de hoofddia met Aspose.Slide
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Nu u over deze kennis beschikt, kunt u deze technieken toepassen op uw volgende presentatieproject!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

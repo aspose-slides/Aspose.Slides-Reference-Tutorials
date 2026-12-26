@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-smartart-manipulation/create-smartart-shape-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create SmartArt Shape in PowerPoint using Java
 
 ## Introduction
@@ -71,11 +65,3 @@ Yes, you can visit the Aspose.Slides community forum [here](https://forum.aspose
 ### Can I try Aspose.Slides for Java before making a purchase?
 Certainly! You can explore the capabilities of Aspose.Slides for Java by downloading a free trial from [here](https://releases.aspose.com/).
 Create dynamic PowerPoint presentations using Java with Aspose.Slides. Learn to add SmartArt shapes programmatically for enhanced visuals.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

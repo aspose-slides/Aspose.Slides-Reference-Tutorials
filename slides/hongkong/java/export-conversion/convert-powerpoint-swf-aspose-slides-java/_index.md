@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 綜合指南：使用 Java 中的 Aspose.Slides 將 PowerPoint 轉換為 SWF
 
 ## 介紹
@@ -175,11 +170,3 @@ A5：當然！ Aspose.Slides 支援多種轉換選項，包括 PDF、影像格�
 - **免費試用**：從免費試用版開始 [這裡](https://releases.aspose.com/slides/java/)
 - **臨時執照**：取得一個用於擴展評估 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 - **支援**加入討論 [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

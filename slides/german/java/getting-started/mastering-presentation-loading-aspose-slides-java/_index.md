@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Automatisierung mit Aspose.Slides Java meistern: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -168,11 +163,3 @@ Bereit, es selbst auszuprobieren? Beginnen Sie mit der Umsetzung dieser Schritte
 - **Kostenlose Testversion**: [Hier beginnen](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

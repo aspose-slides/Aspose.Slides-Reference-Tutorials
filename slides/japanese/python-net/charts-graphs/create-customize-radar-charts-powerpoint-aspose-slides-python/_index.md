@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でレーダー チャートを作成し、カスタマイズする
 
 ## 導入
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### 結論
 
 このガイドでは、Aspose.Slides for Pythonを使用してPowerPointでレーダーチャートを作成、設定、カスタマイズする方法を学習しました。これらのスキルは、複雑なデータをより効果的に提示し、プレゼンテーションをより魅力的で情報豊かなものにするのに役立ちます。さらにカスタマイズオプションについては、 [Aspose.Slides ドキュメント](https://docs。aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中实现 3D 旋转
 
 ## 介绍
@@ -191,11 +186,3 @@ pres.save("shapes_apply_3d_rotation_to_line_out.pptx", slides.export.SaveFormat.
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides Python 创建视觉震撼的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

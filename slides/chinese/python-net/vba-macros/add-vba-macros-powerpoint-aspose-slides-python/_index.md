@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 和 Python 将 VBA 宏添加到 PowerPoint
 
 ## 介绍
@@ -200,11 +195,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 - **购买**：探索许可选项 [Aspose 购买页面](https://purchase。aspose.com/buy).
 - **免费试用**：免费试用功能 [Aspose 免费试用](https://releases。aspose.com/slides/python-net/).
 - **临时执照**：在 Aspose 网站上申请临时许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

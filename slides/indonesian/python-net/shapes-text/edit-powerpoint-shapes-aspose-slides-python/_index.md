@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Edit Bentuk PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -204,11 +199,3 @@ Cobalah terapkan apa yang telah Anda pelajari pada proyek nyata atau buat templa
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Pembelian dan Lisensi**Mengunjungi [Aspose Pembelian](https://purchase.aspose.com/buy) untuk pilihan lisensi.
 - **Forum Dukungan**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

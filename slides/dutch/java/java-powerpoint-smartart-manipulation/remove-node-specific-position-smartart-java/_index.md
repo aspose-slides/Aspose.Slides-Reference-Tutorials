@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunt op specifieke positie in SmartArt verwijderen
 
 ## Invoering
@@ -70,11 +64,3 @@ Ja, u kunt een tijdelijke licentie verkrijgen bij [hier](https://purchase.aspose
 Om Aspose.Slides voor Java te kopen, gaat u naar de aankooppagina [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik gedetailleerde documentatie vinden voor Aspose.Slides voor Java?
 U kunt toegang krijgen tot de uitgebreide documentatie [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

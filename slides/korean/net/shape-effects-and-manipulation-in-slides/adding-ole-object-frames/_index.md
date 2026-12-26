@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션에 OLE 개체 프레임 추가
 
 ## 소개
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 답변: 물론입니다. 사용자의 선호도에 따라 OLE 개체 프레임의 크기, 위치 및 기타 속성을 조정할 수 있습니다.
 ### 질문: 구현 과정에서 어려움을 겪을 경우 어디에서 도움을 받을 수 있나요?
 A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 지침을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

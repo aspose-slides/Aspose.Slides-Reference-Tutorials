@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение аудио из временной шкалы PowerPoint
-
 
 В мире мультимедийных презентаций звук может быть мощным инструментом для эффективной передачи вашего сообщения. Aspose.Slides for .NET предлагает бесшовное решение для извлечения звука из презентаций PowerPoint. В этом пошаговом руководстве мы покажем вам, как извлечь звук из презентации PowerPoint с помощью Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Aspose.Slides для .NET разработан с учетом совмести�
 ### 5. Где я могу найти полную документацию по Aspose.Slides для .NET?
 
 Подробную документацию и примеры для Aspose.Slides для .NET вы можете найти [здесь](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

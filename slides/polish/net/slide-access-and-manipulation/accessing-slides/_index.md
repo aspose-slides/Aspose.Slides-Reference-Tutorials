@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do slajdów w Aspose.Slides
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -142,11 +135,3 @@ Dostęp do notatek mówcy można uzyskać za pomocą `NotesSlideManager` klasa d
 ### Czy Aspose.Slides nadaje się do tworzenia prezentacji od podstaw?
 
 Oczywiście! Aspose.Slides umożliwia tworzenie nowych prezentacji od podstaw, dodawanie slajdów, ustawianie układów i wypełnianie ich treścią, zapewniając pełną kontrolę nad procesem tworzenia prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

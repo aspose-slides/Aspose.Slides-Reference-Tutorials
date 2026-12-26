@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-knooppunttekst in PowerPoint wijzigen met Python en Aspose.Slides
 
 ## Invoering
@@ -133,11 +128,3 @@ A: Ontdek extra functies zoals animaties, overgangen en multimedia-integratie om
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 De implementatie van deze oplossing verbetert niet alleen uw PowerPoint-presentaties, maar stroomlijnt ook het proces voor het bijwerken van de content, waardoor u tijd en moeite bespaart. Probeer het vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

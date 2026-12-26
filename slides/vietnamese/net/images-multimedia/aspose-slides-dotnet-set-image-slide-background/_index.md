@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sử dụng Aspose.Slides cho .NET để đặt hình ảnh làm nền cho trang chiếu PowerPoint
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

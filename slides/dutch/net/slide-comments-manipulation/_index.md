@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulatie van dia-opmerkingen
-
 
 ## Invoering
 
@@ -35,11 +28,3 @@ Leer hoe u uw presentaties kunt verbeteren met interactieve elementen door ouder
 Voeg diepte en interactie toe aan je presentaties met de Aspose.Slides API. Leer hoe je eenvoudig opmerkingen in je dia's kunt integreren met .NET. Vergroot de betrokkenheid en boei je publiek.
 ### [Modern commentaarbeheer](./modern-comments/)
 Verbeter samenwerking en feedbackprocessen met modern opmerkingenbeheer met Aspose.Slides. Leer hoe u de communicatie in uw presentaties kunt stroomlijnen en de productiviteit kunt maximaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

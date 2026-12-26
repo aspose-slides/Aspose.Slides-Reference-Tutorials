@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar opções de renderização de slides em Python com Aspose.Slides
 
 ## Introdução
@@ -166,11 +161,3 @@ Considere explorar outros recursos do Aspose.Slides, como transições de slides
 - **Licença de compra**: [Compre produtos Aspose](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Experimente o Aspose gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

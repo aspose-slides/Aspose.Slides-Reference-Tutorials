@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření tvaru SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -71,11 +65,3 @@ Ano, můžete navštívit komunitní fórum Aspose.Slides [zde](https://forum.as
 ### Mohu si před nákupem vyzkoušet Aspose.Slides pro Javu?
 Jistě! Možnosti Aspose.Slides pro Javu si můžete prohlédnout stažením bezplatné zkušební verze z [zde](https://releases.aspose.com/).
 Vytvářejte dynamické prezentace v PowerPointu pomocí Javy s Aspose.Slides. Naučte se programově přidávat tvary SmartArt pro vylepšení vizuální stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

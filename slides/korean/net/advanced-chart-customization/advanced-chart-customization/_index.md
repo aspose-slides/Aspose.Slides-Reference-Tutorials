@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides의 고급 차트 사용자 정의
-
 
 시각적으로 매력적이고 유익한 차트를 만드는 것은 많은 애플리케이션에서 데이터 표현의 필수적인 부분입니다. Aspose.Slides for .NET은 차트 사용자 지정을 위한 강력한 도구를 제공하여 차트의 모든 측면을 세부적으로 조정할 수 있도록 합니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 활용한 고급 차트 사용자 지정 기술을 살펴보겠습니다.
 
@@ -312,11 +305,3 @@ Aspose.Slides for .NET은 .NET Framework 및 .NET Core를 포함한 다양한 .N
 
 ### Aspose.Slides for .NET에 대한 더 많은 튜토리얼과 예제는 어디에서 찾을 수 있나요?
 Aspose.Slides에서 다양한 튜토리얼, 코드 예제 및 문서를 찾을 수 있습니다. [웹사이트](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

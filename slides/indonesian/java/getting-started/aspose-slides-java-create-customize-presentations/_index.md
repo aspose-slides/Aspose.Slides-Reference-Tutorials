@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Kustomisasi Presentasi dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -203,11 +198,3 @@ Untuk memastikan kinerja optimal, pertimbangkan hal berikut:
 - Memantau penggunaan memori selama manipulasi presentasi.
 
 Dengan menerapkan pengoptimalan ini, Anda dapat meningkatkan kecepatan dan efisiensi dalam aplikasi presentasi berbasis Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके प्रेजेंटेशन कैसे बनाएं और सेव करें
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Slides for .NET विभिन्न परिदृश्यों म�
 - **लाइसेंस खरीदें:** उत्पादन उपयोग के लिए लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण का प्रयास करें:** सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [एस्पोज ट्रायल्स](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

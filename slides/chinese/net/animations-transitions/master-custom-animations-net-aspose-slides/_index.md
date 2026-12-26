@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握演示文稿中的自定义动画效果
 
 ## 介绍
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [下载](https://releases.aspose.com/slides/net/)
 - [购买](https://purchase.aspose.com/buy)
 - [免费试用](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

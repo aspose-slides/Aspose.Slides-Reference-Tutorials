@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Görüntü ve Video Düzenleme
-
 
 ## Aspose.Slides'ta Görüntü ve Video İşlemeye Giriş
 
@@ -34,7 +27,6 @@ Bu eğitim boyunca, .NET için Aspose.Slides kullanarak görüntü ve video düz
 - Animasyon ve Geçiş: Animasyon ve geçişlerin dünyasına dalın ve görsellerin ve videoların büyüleyici görsel diziler oluşturmak için nasıl kullanılabileceğini görün.
 
 Bu eğitimin sonunda, sunumlarınızdaki görselleri ve videoları düzenlemek için Aspose.Slides'ı kullanma konusunda sağlam bir temele sahip olacak ve içeriğinizin görsel çekiciliğini ve etkileşim faktörünü yükselteceksiniz. İster iş sunumlarını geliştirmeyi amaçlayan bir geliştirici olun, ister kavramları iletmenin yenilikçi yollarını arayan bir eğitimci olun, bu eğitim slaytlardaki multimedyanın potansiyelini açığa çıkarmanız için bir kapıdır.
-
 
 ## Slaytlarda Görüntü ve Video Düzenleme Eğitimleri
 ### [Aspose.Slides'ta Şekil için Sınırlarla Küçük Resim Oluşturma](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Aspose.Slides for .NET kullanarak gömülü video kareleri ekleyerek sunum slayt
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki OLE nesnelerinden gömülü dosya verilerini nasıl çıkaracağınızı öğrenin. Gömülü verileri sorunsuz bir şekilde almak ve işlemek için kaynak koduyla bu adım adım kılavuzu izleyin.
 ### [Aspose.Slides kullanarak Sunum Slaytlarında Şekilleri Gradyanla Doldurma](./filling-shapes-gradient/)
 Aspose.Slides for .NET kullanarak sunum slaytlarınızı büyüleyici gradyanlarla nasıl zenginleştireceğinizi öğrenin. Şekilleri doğrusaldan radyale kadar gradyanlarla doldurmak, derinlik ve boyut eklemek için eksiksiz kaynak koduyla bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

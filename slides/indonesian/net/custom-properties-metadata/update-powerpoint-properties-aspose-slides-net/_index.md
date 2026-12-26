@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memperbarui Properti PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Anda telah mempelajari cara memperbarui properti PowerPoint secara efisien mengg
 - **Uji Coba Gratis:** Cobalah dengan [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** Minta satu di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Birden Fazla Paragraf Nasıl Eklenir ve Biçimlendirilir
 
 Dinamik ve görsel olarak çekici PowerPoint sunumları oluşturmak, programatik olarak metin ekleyerek ve biçimlendirerek önemli ölçüde geliştirilebilir. Bu eğitim, slaytlarınıza özel biçimlendirmeyle birden fazla paragraf eklemek, sunum oluşturmayı veya uygulama entegrasyonunu kolaylaştırmak için Aspose.Slides for Python'ı kullanmanıza rehberlik eder.
@@ -177,11 +172,3 @@ C5: Performansı optimize etmek için artık ihtiyaç duyulmayan nesneleri elden
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/python/)
 - **GitHub Örnekleri**: Aspose'un GitHub deposundaki kod örneklerini inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

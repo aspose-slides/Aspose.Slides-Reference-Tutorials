@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lỗ biểu đồ hình tròn trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ hình tròn có lỗ trong Java Slides
 
@@ -102,11 +95,3 @@ Có, bạn có thể thêm nhãn vào các phân đoạn biểu đồ hình trò
 ### Có thể thêm tiêu đề vào biểu đồ không?
 
 Chắc chắn rồi! Bạn có thể thêm tiêu đề vào biểu đồ bằng cách sử dụng `setTitle` phương pháp trên `IChart` đối tượng và cung cấp văn bản tiêu đề mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

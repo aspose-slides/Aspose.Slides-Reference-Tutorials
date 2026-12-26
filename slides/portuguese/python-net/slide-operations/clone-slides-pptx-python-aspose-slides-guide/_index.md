@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a clonagem de slides no PowerPoint PPTX com Aspose.Slides e Python
 
 ## Introdução
@@ -153,11 +148,3 @@ Pronto para dar o próximo passo? Experimente implementar essas técnicas em seu
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para Python e transforme a maneira como você lida com apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

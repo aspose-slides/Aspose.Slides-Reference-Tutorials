@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 在 PowerPoint 中创建和格式化表格：综合指南
 
 ## 介绍
@@ -187,11 +182,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/MergeCells_out.pptx", SaveFormat.Pptx
 - **支持**： [Aspose 社区论坛](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助。祝您编程愉快，并享受使用 Aspose.Slides for Java 增强您的 PowerPoint 演示文稿的乐趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

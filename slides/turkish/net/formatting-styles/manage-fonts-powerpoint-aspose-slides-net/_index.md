@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Yazı Tipleri Nasıl Yönetilir
 ## Biçimlendirme ve Stiller Kılavuzu
 
@@ -157,11 +152,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri projelerinizde uygul
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Artık tüm araçlara ve bilgiye sahip olduğunuza göre, PowerPoint sunumlarında yazı tipi yönetimini kolaylaştırmak için Aspose.Slides'ı .NET uygulamalarınızda uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

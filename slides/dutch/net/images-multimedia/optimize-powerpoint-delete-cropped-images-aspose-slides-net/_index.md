@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bijgesneden afbeeldingsgebieden in PowerPoint verwijderen met Aspose.Slides .NET
 
 ## Invoering
@@ -160,11 +155,3 @@ Je hebt nu geleerd hoe je efficiënt bijgesneden afbeeldingsgebieden uit PowerPo
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Voel je vrij om deze bronnen te verkennen en stel vragen in het supportforum als je problemen ondervindt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบรูปร่างออกจากสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/RemoveShape_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีจาก [ดาวน์โหลด Aspose](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราวผ่านทาง [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:ร่วมพูดคุยกันได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) เพื่อความช่วยเหลือเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

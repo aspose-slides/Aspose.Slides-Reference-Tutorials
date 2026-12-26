@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà del carattere per la legenda individuale nelle diapositive Java
-
 
 ## Introduzione alle proprietà dei caratteri per le singole legende nelle diapositive Java
 
@@ -121,11 +114,3 @@ Ricordati di eliminare l'oggetto presentazione una volta terminato di rilasciare
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides pro dynamické tvary v PowerPointu
 ## Vytváření a stylování snímků v Pythonu: Komplexní průvodce
 ### Zavedení
@@ -152,11 +147,3 @@ Zvládnutí tvorby a stylování tvarů pomocí Aspose.Slides pro Python vám um
    - Ano, použijte `FillType.GRADIENT` namísto `FILL_TYPE.SOLID`.
 3. **Co když se mé tvary překrývají?**
    - Upravte polohy tvarů nebo pořadí vrstev pomocí vlastnosti z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

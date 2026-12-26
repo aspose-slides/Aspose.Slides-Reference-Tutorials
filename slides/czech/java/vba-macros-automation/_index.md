@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro makra a automatizaci VBA v PowerPointu pro Aspose.Slides v Javě
 
 Zvládněte automatizaci prezentací s našimi tutoriály Aspose.Slides pro práci s VBA a makry v Javě. Tyto komplexní průvodce ukazují, jak pracovat s existujícími makry, implementovat automatizaci prezentací, vytvářet skriptované sekvence a programově ovládat chování PowerPointu. Každý tutoriál obsahuje podrobné příklady kódu Java pro běžné scénáře automatizace, které vám pomohou vytvářet aplikace, jež mohou využít stávající automatizaci PowerPointu a zároveň rozšiřovat možnosti nad rámec nativních omezení PowerPointu.
@@ -50,11 +45,3 @@ Naučte se, jak automatizovat prezentace v PowerPointu pomocí Aspose.Slides v J
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

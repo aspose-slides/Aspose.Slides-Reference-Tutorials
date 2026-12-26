@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την κλιμάκωση γραφημάτων φυσαλίδων στο Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ chart.ChartData.SeriesGroups[0].BubbleSizeScale = 150;
 - **Αγοράστε μια άδεια χρήσης:** [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Ξεκινήστε](https://releases.aspose.com/slides/net/) & [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

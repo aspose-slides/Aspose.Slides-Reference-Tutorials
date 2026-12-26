@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides .NET 中访问和操作 SmartArt 子节点 | 指南和教程
 
 ## 如何使用 Aspose.Slides .NET 以编程方式访问特定的 SmartArt 子节点
@@ -167,11 +162,3 @@ A5：通过检查 `ChildNodes` 访问前收集。
 - **支持论坛：** [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 按照本指南，您可以使用 Aspose.Slides .NET 有效地访问和操作演示文稿中的 SmartArt 子节点。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

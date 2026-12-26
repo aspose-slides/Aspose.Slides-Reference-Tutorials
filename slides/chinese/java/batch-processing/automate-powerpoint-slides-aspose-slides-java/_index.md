@@ -70,11 +70,6 @@ url: /zh/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 实现 PowerPoint 幻灯片自动化
 
 ## 介绍
@@ -309,12 +304,3 @@ A: 可以，使用 `Slide.getThumbnail()` 方法将每张幻灯片渲染为 PNG�
 - [批量处理 PowerPoint Java - Aspose.Slides 教程](/slides/java/batch-processing/)
 - [在 Java 中以编程方式创建演示文稿 - 使用 Aspose.Slides 自动化 PowerPoint 过渡](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

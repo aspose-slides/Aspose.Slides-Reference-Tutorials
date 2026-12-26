@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Шаблоны PowerPoint и руководства по составлению отчетов для Aspose.Slides Python
 
 Научитесь создавать мощные решения для создания отчетов с помощью наших учебных пособий по шаблонам Aspose.Slides для Python. Эти подробные руководства показывают, как создавать и использовать шаблоны PowerPoint, внедрять привязку данных, генерировать динамические презентации и создавать автоматизированные системы создания отчетов программным способом. Каждое руководство включает рабочие примеры кода Python для распространенных сценариев создания отчетов, помогая вам создавать гибкие системы создания документов, которые создают согласованные, профессионально выглядящие отчеты PowerPoint из данных вашего приложения.
@@ -26,11 +21,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

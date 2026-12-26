@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して Excel を PowerPoint に埋め込む: ステップバイステップ ガイド
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルを完了すれば、Aspose.Slides for .NET を使ったプレゼンテーション自動化をマスターする準備が整います。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

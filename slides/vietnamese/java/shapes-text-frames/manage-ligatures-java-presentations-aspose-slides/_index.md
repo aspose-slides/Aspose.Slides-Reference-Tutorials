@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý các chữ ghép trong các bài thuyết trình Java với Aspose.Slides
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về cách quản lý các chữ ghép trong các bài thuyết trình Java bằng cách sử dụng **Aspose.Slides**. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu, hướng dẫn này sẽ hướng dẫn bạn cách khởi tạo và tùy chỉnh các bài thuyết trình với các thiết lập ghép nối. Khám phá cách tận dụng các tính năng này để nâng cao đầu ra bài thuyết trình.
@@ -178,12 +173,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý c�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã thành thạo việc quản lý các chữ ghép trong bài thuyết trình của mình, tại sao không thử nghiệm những kỹ năng này? Khám phá thêm những gì Aspose.Slides cung cấp và nâng cao khả năng thuyết trình của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

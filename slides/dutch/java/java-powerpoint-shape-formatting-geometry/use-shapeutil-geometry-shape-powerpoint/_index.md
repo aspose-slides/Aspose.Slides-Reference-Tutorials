@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik ShapeUtil voor geometrische vormen in PowerPoint
 
 ## Invoering
@@ -83,11 +77,3 @@ Aspose.Slides biedt een gratis proefversie aan, die u kunt downloaden van [hier]
 De `ShapeUtil` klasse in Aspose.Slides biedt nuttige methoden voor het werken met vormen, zoals het omzetten van grafische paden naar geometrische paden.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning krijgen van de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

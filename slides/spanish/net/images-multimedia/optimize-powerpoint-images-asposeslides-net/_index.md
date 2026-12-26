@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo optimizar imágenes de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -83,11 +78,3 @@ Esta función le permite comprimir imágenes dentro de una presentación de Powe
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

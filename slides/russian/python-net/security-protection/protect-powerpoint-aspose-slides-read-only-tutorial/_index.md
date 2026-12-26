@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сделать презентацию PowerPoint доступной только для чтения с помощью Aspose.Slides в Python
 
 ## Введение
@@ -147,11 +142,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь изучать эти ресурсы, чтобы углубить свои знания и использовать весь потенциал Aspose.Slides в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

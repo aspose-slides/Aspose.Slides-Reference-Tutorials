@@ -65,11 +65,6 @@ url: /el/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας την Προσαρμογή Διαγραμμάτων σε Παρουσιάσεις .NET με Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -243,17 +238,8 @@ A: Φορτώστε το αρχείο με `new Presentation("existing.pptx")`, 
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Διαγράμματα Στοίβακτης Στήλης με Ποσοστό σε .NET χρησιμοποιώντας το Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Δημιουργία και Διαχείριση Σειρών Διαγράμματος με το Aspose.Slides .NET για Αποτελεσματική Οπτικοποίηση Δεδομένων](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Καθαρισμός Συγκεκριμένων Σημείων Δεδομένων Σειράς Διαγράμματος με το Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

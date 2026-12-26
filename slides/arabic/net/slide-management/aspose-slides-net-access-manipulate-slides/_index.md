@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: الوصول إلى شرائح العرض التقديمي ومعالجتها بكفاءة
 
 ## مقدمة
@@ -171,11 +166,3 @@ System.Console.WriteLine("Slide Number: " + slide.SlideNumber);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من إمكانيات Aspose.Slides لـ .NET وتطوير طريقة عملك مع ملفات العروض التقديمية في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

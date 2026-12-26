@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 하이퍼링크를 추가하는 방법
 
 오늘날의 디지털 환경에서는 비즈니스 전문가든 교육자든 매력적이고 인터랙티브한 프레젠테이션을 만드는 것이 매우 중요합니다. 하이퍼링크를 추가하면 인터랙티브 기능이 크게 향상됩니다. Aspose.Slides for Python을 사용하면 PowerPoint 슬라이드에 하이퍼링크를 간편하게 통합할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides: Python을 사용하여 PowerPoint에서 텍스트에 하이퍼링크를 추가하는 방법을 안내합니다.

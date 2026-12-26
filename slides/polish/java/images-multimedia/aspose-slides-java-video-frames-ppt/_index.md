@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie klatek wideo do slajdów programu PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -194,11 +189,3 @@ Opanowałeś już podstawy dodawania ramek wideo do prezentacji PowerPoint za po
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

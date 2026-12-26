@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel in PowerPoint insluiten met Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -177,11 +172,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u OLE-objectkaders in PowerPoin
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met het voltooien van deze tutorial bent u goed op weg om presentatie-automatisering onder de knie te krijgen met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में लाइन स्पेसिंग प्रबंधित करें
 
 ## परिचय
@@ -70,11 +64,3 @@ Aspose.Slides पावरपॉइंट प्रस्तुतियों �
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Slides के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?
 तकनीकी सहायता के लिए, Aspose.Slides पर जाएँ [सहयता मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

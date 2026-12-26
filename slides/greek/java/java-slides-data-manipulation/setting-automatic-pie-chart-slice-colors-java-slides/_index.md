@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση αυτόματων χρωμάτων τεμαχίων γραφήματος πίτας σε διαφάνειες Java
-
 
 ## Εισαγωγή στη ρύθμιση των χρωμάτων των αυτόματων τομών σε γράφημα πίτας σε διαφάνειες Java
 
@@ -206,11 +199,3 @@ chart.getChartTitle().getTextFrameForOverriding().getParagraphs().get_Item(0).ge
 ```
 
 Μπορείτε να προσαρμόσετε το μέγεθος της γραμματοσειράς, την έντονη γραφή και την πλάγια γραφή όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

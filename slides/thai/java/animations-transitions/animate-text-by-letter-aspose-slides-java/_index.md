@@ -55,10 +55,6 @@ url: /th/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำให้ข้อความเคลื่อนไหวตามตัวอักษรใน Java ด้วย Aspose.Slides
 
 การสร้างงานนำเสนอที่ดึงดูดสายตานั้นจำเป็นในสภาพแวดล้อมธุรกิจที่เคลื่อนที่อย่างรวดเร็วในปัจจุบัน, และ **วิธีทำให้ข้อความเคลื่อนไหว** อย่างมีประสิทธิภาพสามารถทำให้สไลด์ของคุณโดดเด่นได้ ในบทเรียนนี้คุณจะได้ค้นพบวิธีทำให้ข้อความเคลื่อนไหวตามตัวอักษรเพื่อให้แต่ละอักขระปรากฏต่อเนื่องกัน, ทำให้งานนำเสนอของคุณดูเรียบหรูและเป็นมืออาชีพ
@@ -268,10 +264,3 @@ A: เรียก `presentation.save("output.pptx", SaveFormat.Pptx);` ตา�
 - [การพึ่งพา Maven ของ Aspose Slides – ทำให้ PowerPoint เคลื่อนไหวด้วย Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [บันทึก PowerPoint พร้อมแอนิเมชันโดยใช้ Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - เชี่ยวชาญการเคลื่อนไหวสไลด์ขั้นสูงใน Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

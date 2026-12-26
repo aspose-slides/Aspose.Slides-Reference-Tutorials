@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रभावी डेटा विज़ुअलाइज़ेशन के लिए Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में चार्ट कैसे एम्बेड करें
 
 ## परिचय
@@ -99,11 +94,3 @@ using Aspose.Slides;
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

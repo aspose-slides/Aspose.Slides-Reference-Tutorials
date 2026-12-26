@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimera PowerPoint-bilder med Aspose.Slides .NET
 
 ## Introduktion
@@ -171,11 +166,3 @@ Försök att implementera dessa tekniker i ditt nästa projekt för att se skill
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Nu när du är utrustad med kunskapen för att optimera bildstorlekar med Aspose.Slides .NET, fortsätt och skapa presentationer som sticker ut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

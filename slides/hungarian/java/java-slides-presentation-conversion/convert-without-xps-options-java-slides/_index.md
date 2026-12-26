@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-beállítások nélküli konvertálás Java Slides-ben
-
 
 ## Bevezetés PowerPoint konvertálása XPS-be XPS-beállítások nélkül az Aspose.Slides for Java programban
 
@@ -101,11 +94,3 @@ Igen, az Aspose.Slides for Java az XPS mellett számos kimeneti formátumot is k
 ### Hogyan kezelhetem a kivételeket az átalakítási folyamat során?
 
 Kivételkezelést valósíthat meg a konverziós folyamat során előforduló hibák szabályos kezeléséhez. Ahogy a kódban látható, egy `try` és `finally` A blokkokat arra használják, hogy biztosítsák az erőforrások megfelelő eltávolítását, még kivétel esetén is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

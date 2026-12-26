@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تداخل سلسلة المخططات في شرائح Java
-
 
 ## مقدمة إلى تداخل سلسلة مخططات المجموعات في شرائح Java
 
@@ -118,11 +111,3 @@ finally
 ### أين يمكنني العثور على المزيد من الموارد والأمثلة لـ Aspose.Slides for Java؟
 
 للحصول على توثيق شامل وأمثلة، تفضل بزيارة صفحة مرجع Aspose.Slides لـ Java: [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

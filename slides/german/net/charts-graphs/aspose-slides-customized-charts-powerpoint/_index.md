@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Angepasste PowerPoint-Diagramme in .NET mit Aspose.Slides
 
 ## Einführung
@@ -226,11 +221,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PowerPoint-Präsentationen mit As
 
 5. **Welche Lizenzoptionen gibt es für die Verwendung von Aspose.Slides in einem kommerziellen Projekt?**
    - Sie können mit einer kostenlosen Test- oder Zeitlizenz beginnen und eine Volllizenz für die kommerzielle Nutzung erwerben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

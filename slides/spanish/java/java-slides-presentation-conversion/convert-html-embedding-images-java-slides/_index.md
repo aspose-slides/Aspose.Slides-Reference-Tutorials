@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir imágenes incrustadas en HTML en diapositivas de Java
-
 
 ## Introducción a la conversión de imágenes incrustadas en HTML en diapositivas de Java
 
@@ -133,12 +126,3 @@ Sí, puedes personalizar la plantilla HTML modificando los archivos HTML y CSS g
 ### ¿Cómo manejo los errores durante la conversión?
 
 Puede envolver el código de conversión en un bloque try-catch para manejar excepciones que puedan ocurrir durante el proceso de conversión.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

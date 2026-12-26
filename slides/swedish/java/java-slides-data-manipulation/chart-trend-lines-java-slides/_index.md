@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramtrendlinjer i Java-bilder
-
 
 ## Introduktion till diagramtrendlinjer i Java-bilder: En steg-för-steg-guide
 
@@ -198,11 +191,3 @@ Ja, du kan anpassa visningen av trendlinjens ekvation med hjälp av `setDisplayE
 ### Hur kan jag få tillgång till fler resurser och exempel för Aspose.Slides för Java?
 
 Du kan få tillgång till ytterligare resurser, dokumentation och exempel för Aspose.Slides för Java på [Asposes webbplats](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 차트 만들기 및 서식 지정
 
 ## 소개
@@ -211,11 +206,3 @@ Aspose.Slides를 사용하면 프레젠테이션에 차트를 추가하고 서�
 3. **프로젝트 프레젠테이션:** 차트를 사용하여 프로젝트 진행 상황과 결과를 효과적으로 보여줍니다.
 
 이 가이드를 따르면 Python용 Aspose.Slides를 활용하여 눈길을 끄는 인상적인 프레젠테이션을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

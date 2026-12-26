@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PPT ke PDF/A-1a, PDF/A-1b, dan PDF/UA Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Dalam tutorial ini, kami mengeksplorasi cara menyimpan presentasi PowerPoint seb
 - **Dokumentasi:** [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh Aspose.Slides:** [Dapatkan Perpustakaan](https://downloads.aspose.com/slides/net)
 - **Forum Dukungan:** [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/15) dan mendapatkan dukungan dari masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

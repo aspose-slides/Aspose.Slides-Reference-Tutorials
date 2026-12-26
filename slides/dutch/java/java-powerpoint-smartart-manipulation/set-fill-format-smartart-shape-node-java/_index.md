@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vulopmaak instellen voor SmartArt-vormknooppunt in Java
 
 ## Invoering
@@ -73,11 +67,3 @@ Uitgebreide ondersteuningsbronnen, waaronder forums en documentatie, vindt u op 
 Absoluut! Aspose.Slides voor Java biedt een breed scala aan aanpassingsopties om het uiterlijk van SmartArt-vormen aan te passen aan uw voorkeuren.
 ### Is Aspose.Slides voor Java geschikt voor zowel beginners als ervaren ontwikkelaars?
 Ja, Aspose.Slides voor Java is geschikt voor ontwikkelaars van alle niveaus en biedt intuïtieve API's en uitgebreide documentatie om eenvoudige integratie en gebruik te vergemakkelijken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

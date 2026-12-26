@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Node SmartArt di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -151,11 +146,3 @@ Kini Anda memiliki keterampilan untuk memanipulasi SmartArt di PowerPoint menggu
 - **Beli Lisensi**: [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara**: [Memulai](https://releases.aspose.com/slides/python-net/)
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

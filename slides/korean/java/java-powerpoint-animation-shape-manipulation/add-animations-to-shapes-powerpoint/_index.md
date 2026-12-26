@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형에 애니메이션 추가
 
 ## 소개
@@ -116,11 +110,3 @@ Aspose.Slides는 Java SE 6 이상을 지원합니다.
 각 모양에 대해 단계를 반복하고 필요에 따라 다른 효과를 지정하여 여러 모양에 다양한 애니메이션을 추가할 수 있습니다.
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/slides/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 더 많은 예와 도움말을 보려면 여기를 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

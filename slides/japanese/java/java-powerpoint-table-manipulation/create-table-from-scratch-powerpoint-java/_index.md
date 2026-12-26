@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使ってPowerPointでゼロから表を作成する
 
 ## 導入
@@ -94,11 +88,3 @@ Asposeは [無料トライアル](https://releases.aspose.com/) ライセンス�
 Aspose.Slides は Java SE 6 以降と互換性があります。
 ### Aspose.Slides のドキュメントはどこにありますか?
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

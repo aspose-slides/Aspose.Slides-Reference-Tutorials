@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides में महारत हासिल करना: गतिशील प्रस्तुतियों के लिए 3D चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -206,11 +201,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 1. **मैं Python के लिए Aspose.Slides कैसे स्थापित करूं?**
    - उपयोग `pip install aspose.slides` इसे अपने परिवेश में जोड़ने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握演示文稿管理：使用 Aspose.Slides for Java 加载和转换演示文稿
 
 ## 介绍
@@ -156,11 +151,3 @@ opts.setSaveMetafilesAsPng(true);
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/slides/11)
 
 拥抱 Aspose.Slides for Java 的强大功能并开启演示管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

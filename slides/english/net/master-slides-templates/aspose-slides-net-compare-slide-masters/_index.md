@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comparing Slide Masters Using Aspose.Slides .NET: A Complete Guide
 
 ## Introduction
@@ -170,11 +165,3 @@ Experiment with additional features provided by Aspose.Slides like merging prese
 - [Free Trial Version](https://releases.aspose.com/slides/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

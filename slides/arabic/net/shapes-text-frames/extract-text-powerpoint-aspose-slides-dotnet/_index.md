@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج النص الخام من PowerPoint باستخدام Aspose.Slides .NET - دليل شامل
 
 ### مقدمة
@@ -150,11 +145,3 @@ using Aspose.Slides;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 سيساعدك هذا الدليل الشامل على دمج استخراج النصوص بسلاسة في تطبيقات .NET باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

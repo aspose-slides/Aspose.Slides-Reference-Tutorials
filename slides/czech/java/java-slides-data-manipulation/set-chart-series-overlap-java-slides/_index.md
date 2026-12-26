@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení překrývání řad grafů v Javě Slides
-
 
 ## Úvod do nastavení překrývání řad grafů v Javě Slides
 
@@ -118,11 +111,3 @@ Rozhodně! Aspose.Slides pro Javu poskytuje API pro vytváření prezentací od 
 ### Kde najdu další zdroje a příklady pro Aspose.Slides pro Javu?
 
 Úplnou dokumentaci a příklady naleznete na referenční stránce Aspose.Slides pro Javu: [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

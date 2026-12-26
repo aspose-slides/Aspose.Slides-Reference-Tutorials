@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat snímek podle sekvenčního indexu
-
 
 ## Úvod do mazání snímku podle sekvenčního indexu
 
@@ -94,11 +87,3 @@ Snímky samozřejmě můžete mazat na základě podmínek, jako je obsah snímk
 ### Jak se dozvím více o Aspose.Slides pro .NET?
 
 Podrobnou dokumentaci a referenci API pro Aspose.Slides pro .NET si můžete prohlédnout na [stránka s dokumentací](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /fr/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la création de répertoires en Java avec Aspose.Slides : guide complet
 
 ## Introduction
@@ -255,12 +250,3 @@ R : Consultez la [Aspose Documentation](https://reference.aspose.com/slides/ja
 - [Java : créer un répertoire et ajouter une forme rectangle avec Aspose.Slides | Guide complet](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Automatiser les présentations PowerPoint avec Aspose.Slides pour Java : guide complet du traitement par lots](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Automatiser les tâches PowerPoint avec Aspose.Slides pour Java : guide complet du traitement par lots des fichiers PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

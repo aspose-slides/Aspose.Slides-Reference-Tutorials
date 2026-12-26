@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta filformatinformation i Java Slides
-
 
 ## Introduktion till att hämta filformatinformation i Java-presentationer
 
@@ -121,11 +114,3 @@ Aspose.Slides för Java är ett kommersiellt bibliotek, men det erbjuder en grat
 ### Hur kan jag kontakta Aspose support för hjälp?
 
 Du kan kontakta Aspose support via deras webbplats. De erbjuder dedikerade supportkanaler för att hjälpa dig med eventuella frågor eller problem du kan stöta på när du använder deras produkter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

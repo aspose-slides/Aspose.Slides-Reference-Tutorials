@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Schriftarten in HTML mit Aspose.Slides für Java ein: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -167,11 +162,3 @@ Obwohl es hauptsächlich für das Web verwendet wird, können Sie es auch in Des
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversionen](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

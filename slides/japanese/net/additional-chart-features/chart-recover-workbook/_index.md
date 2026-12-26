@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET を使用してチャートからワークブックを復元する方法
-
 
 .NETでPowerPointプレゼンテーションを操作したいとお考えなら、Aspose.Slides for .NETは目標達成に役立つ強力なライブラリです。このチュートリアルでは、Aspose.Slides for .NETを使用して、PowerPointプレゼンテーション内のグラフからブックを復元する手順を解説します。この強力な機能は、プレゼンテーション内のグラフからデータを抽出する必要がある場合に役立ちます。このプロセスを分かりやすい手順に分解することで、このタスクの達成方法を明確に理解できるようになります。
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET のライセンスを購入するには、Aspose Web サ�
 ### 5. SEO 最適化におけるタイトルの最大長はどれくらいですか?
 
 SEO を最適化するには、検索エンジンの結果にタイトルが適切に表示されるように、タイトルを 60 文字未満に抑えることをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

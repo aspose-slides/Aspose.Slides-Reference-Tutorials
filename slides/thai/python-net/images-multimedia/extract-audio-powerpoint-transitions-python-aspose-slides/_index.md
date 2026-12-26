@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกเสียงจากการเปลี่ยนสไลด์ของ PowerPoint โดยใช้ Python และ Aspose.Slides
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ Aspose.Slides รองรับองค์ประกอบมัลติม
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) 
 
 ร่วมออกเดินทางของคุณด้วย Aspose.Slides วันนี้และปลดล็อกศักยภาพของการนำเสนอ PowerPoint ใน Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

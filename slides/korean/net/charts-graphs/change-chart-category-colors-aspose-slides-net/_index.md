@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 차트 범주 색상 변경
 
 ## 소개
@@ -166,11 +161,3 @@ Aspose.Slides를 사용할 때 애플리케이션의 성능을 최적화하기 �
 - [무료 체험판 액세스](https://releases.aspose.com/slides/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

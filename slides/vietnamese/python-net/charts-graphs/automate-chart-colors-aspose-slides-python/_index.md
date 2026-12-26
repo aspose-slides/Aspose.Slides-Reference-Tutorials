@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa màu chuỗi biểu đồ PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ A4: Sử dụng vòng lặp để thêm chuỗi động và áp dụng màu bằ
 
 **Câu hỏi 5: Nếu dữ liệu biểu đồ của tôi đến từ nguồn bên ngoài như cơ sở dữ liệu thì sao?**
 A5: Tích hợp Aspose.Slides với các trình kết nối cơ sở dữ liệu của Python (ví dụ: SQLAlchemy, PyODBC) để lấy và chèn dữ liệu trực tiếp vào biểu đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

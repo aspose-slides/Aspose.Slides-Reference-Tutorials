@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir slide via referência
-
 
 Como redator experiente em SEO, estou aqui para fornecer um guia completo sobre como usar o Aspose.Slides para .NET para excluir um slide de uma apresentação do PowerPoint. Neste tutorial passo a passo, dividiremos o processo em etapas fáceis de gerenciar, garantindo que você possa acompanhar facilmente. Então, vamos começar!
 
@@ -109,11 +102,3 @@ Se você encontrar algum problema ou tiver dúvidas, pode buscar ajuda na comuni
 
 ### Posso desfazer a exclusão de um slide usando o Aspose.Slides para .NET?
 Depois que um slide é removido, ele não pode ser desfeito facilmente. É aconselhável manter backups das suas apresentações antes de fazer tais alterações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

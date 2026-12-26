@@ -37,11 +37,6 @@ url: /id/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Diagram Pai ke Presentasi Menggunakan Aspose.Slides Java
 
 ## Pendahuluan
@@ -240,12 +235,3 @@ A: Ya, artefak Maven `aspose-slides` berisi mesin diagram lengkap.
 - [Cara Menyesuaikan Warna Diagram Pai di Java dengan Aspose.Slides – Panduan Lengkap](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Buat Diagram Pai dalam Pai di Java dengan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animasi Diagram PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah‑per‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

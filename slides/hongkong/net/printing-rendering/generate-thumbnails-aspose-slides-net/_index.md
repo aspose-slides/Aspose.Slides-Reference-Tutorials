@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 產生 PowerPoint 投影片形狀的縮圖
 
 ## 介紹
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 在您的專案中實作 Aspose.Slides for .NET 會帶來無數的可能性。試試看並立即開始增強您的應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

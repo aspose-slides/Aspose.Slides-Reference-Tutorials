@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер настройки диаграмм PowerPoint с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение
@@ -178,11 +173,3 @@ def save_presentation():
    - Использовать `pip install aspose.slides` чтобы добавить его в свою среду.
 2. **Могу ли я использовать эту библиотеку с другими типами диаграмм?**
    - Да, Aspose.Slides поддерживает различные типы диаграмм; более подробную информацию см. в документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

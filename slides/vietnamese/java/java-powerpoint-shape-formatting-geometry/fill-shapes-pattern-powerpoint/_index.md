@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tô hình dạng bằng hoa văn trong PowerPoint
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](
 Có, Aspose.Slides for Java cho phép bạn mở, chỉnh sửa và lưu các bản trình bày PowerPoint hiện có.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

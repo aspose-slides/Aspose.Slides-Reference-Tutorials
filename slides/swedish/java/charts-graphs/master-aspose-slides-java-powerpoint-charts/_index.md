@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Skapa och förbättra PowerPoint-presentationer
 
 ## Introduktion
@@ -177,11 +172,3 @@ Genom den här handledningen har du lärt dig hur du skapar PowerPoint-presentat
 - Utforska automatisering av bildskapande för återkommande rapporter eller dashboards.
 
 Redo att ta ditt presentationsspel till nästa nivå?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

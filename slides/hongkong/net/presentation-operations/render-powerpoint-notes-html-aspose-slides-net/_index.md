@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 將 PowerPoint 簡報註解轉換為 HTML
 ## 介紹
 使用 Aspose.Slides .NET 可以輕鬆地將您的 PowerPoint 簡報及其隨附的註解轉換為易於共享的 HTML 格式。本綜合指南將引導您渲染簡報投影片和筆記，輕鬆地將 .pptx 檔案轉換為 HTML 文件。
@@ -117,11 +112,3 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - **免費試用**： [開始](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 社區幫助](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

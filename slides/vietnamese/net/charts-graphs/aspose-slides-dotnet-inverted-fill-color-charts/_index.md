@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đảo ngược màu tô trong biểu đồ .NET với Aspose.Slides: Hướng dẫn dành cho nhà phát triển
 ## Giới thiệu
 Việc tạo các bài thuyết trình hấp dẫn về mặt hình ảnh thường đòi hỏi phải thêm các biểu đồ truyền đạt hiệu quả thông tin chi tiết về dữ liệu. Nếu bạn đang phát triển các bài thuyết trình bằng Aspose.Slides cho .NET, hướng dẫn này sẽ chỉ cho bạn cách tạo một biểu đồ cơ bản và triển khai tính năng tô màu đảo ngược—một công cụ mạnh mẽ để làm nổi bật các giá trị âm trong tập dữ liệu của bạn. Hướng dẫn này được thiết kế cho các nhà phát triển muốn cải thiện bài thuyết trình của mình bằng cách tận dụng các tính năng mạnh mẽ của Aspose.Slides.
@@ -141,11 +136,3 @@ Bây giờ bạn đã biết cách thiết lập biểu đồ và triển khai t
 - **Mua**: Mua giấy phép trực tiếp thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Kiểm tra các tính năng thông qua [trang dùng thử](https://releases.aspose.com/slides/net/) hoặc xin giấy phép tạm thời trên [trang giấy phép](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

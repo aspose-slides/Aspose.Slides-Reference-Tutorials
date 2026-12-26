@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'i Duyarlı HTML'ye Aktarma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -141,11 +136,3 @@ A: Dokümantasyonu veya forumları kontrol edin [Aspose Destek Forumu](https://f
 - **Satın almak**: Lisanslama seçenekleri şu adreste bulunmaktadır: [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose İndirmeleri](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: Tam özellikli erişim için geçici bir lisans talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

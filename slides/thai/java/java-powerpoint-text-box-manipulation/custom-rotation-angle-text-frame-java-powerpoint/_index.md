@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # มุมการหมุนแบบกำหนดเองสำหรับกรอบข้อความใน Java PowerPoint
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 ใช่ Aspose.Slides ได้รับการออกแบบมาเพื่อจัดการกับความต้องการระดับองค์กรในการสร้างและจัดการงานนำเสนอ PowerPoint
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 สำหรับการสนับสนุนด้านเทคนิคและการโต้ตอบกับชุมชน โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

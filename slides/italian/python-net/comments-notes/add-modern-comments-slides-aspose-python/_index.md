@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere commenti moderni nelle diapositive di PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -172,11 +167,3 @@ Esplora le funzionalità aggiuntive di Aspose.Slides, come l'aggiunta di element
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora, vai avanti e applica queste tecniche per migliorare le tue presentazioni con moderne funzionalità di commento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

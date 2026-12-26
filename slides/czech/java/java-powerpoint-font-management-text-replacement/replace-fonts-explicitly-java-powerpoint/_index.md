@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explicitní nahrazení písem v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -94,11 +88,3 @@ Aspose.Slides pro Javu je komerční knihovna, ale bezplatnou zkušební verzi s
 Ne, jakmile si stáhnete a zahrnete knihovnu Aspose.Slides do svého projektu, můžete ji používat offline.
 ### Kde mohu získat podporu, pokud narazím na problémy s Aspose.Slides?
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

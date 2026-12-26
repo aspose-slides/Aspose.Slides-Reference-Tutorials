@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đảo ngược nếu âm cho từng chuỗi riêng lẻ trong Java Slides
-
 
 ## Giới thiệu về Invert If Negative cho từng chuỗi riêng lẻ trong Java Slides
 
@@ -139,11 +132,3 @@ Có, bạn có thể tùy chỉnh giao diện của các điểm dữ liệu b�
 ### Tôi có thể truy cập tài liệu Aspose.Slides for Java ở đâu?
 
 Bạn có thể truy cập tài liệu về Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

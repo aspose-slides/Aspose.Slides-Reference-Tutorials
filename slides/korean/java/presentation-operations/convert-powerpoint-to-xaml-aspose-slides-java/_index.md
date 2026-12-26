@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 최신 UI 개발을 위해 Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션을 XAML로 변환하는 방법
 
 ## 소개
@@ -173,11 +168,3 @@ PowerPoint 슬라이드를 XAML로 변환하면 다음과 같은 여러 가지 �
 - **무료 체험**: Aspose.Slides의 기능을 테스트하려면 무료 체험판을 시작하세요.
 - **임시 면허**장기간 사용하려면 임시 라이센스를 받으세요.
 - **지원하다**: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지역사회 및 전문가의 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

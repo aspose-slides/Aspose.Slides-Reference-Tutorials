@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby grafů v Javě s Aspose.Slides
 
 ## Grafy a tabulky
@@ -207,11 +202,3 @@ Pro další čtení a zdroje navštivte:
 - **Bezplatná zkušební verze:** [Začněte s hodnocením](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

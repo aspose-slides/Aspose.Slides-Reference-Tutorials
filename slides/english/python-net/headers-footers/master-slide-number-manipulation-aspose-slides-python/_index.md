@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficient Slide Numbering in PowerPoint Using Aspose.Slides for Python
 
 In today's fast-paced professional environment, presentations are essential communication tools. Effective management of slide numbers can significantly enhance presentation clarity and order. This tutorial will teach you how to set and render slide numbers using Aspose.Slides for Python, ensuring your PowerPoint presentations maintain their intended sequence.
@@ -165,11 +160,3 @@ Ready to try it out? Dive into the code, tweak it for your needs, and explore ho
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey with Aspose.Slides for Python and transform how you handle presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint Slaytlarını Klonlayın: Slayt Yönetimi için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -159,11 +154,3 @@ Aspose.Slides for .NET ile slaytları klonlamak, üretkenliğinizi artırmak iç
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ı daha fazla keşfetmek ve sunumlarınızı geliştirmek için bu kaynaklardan yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

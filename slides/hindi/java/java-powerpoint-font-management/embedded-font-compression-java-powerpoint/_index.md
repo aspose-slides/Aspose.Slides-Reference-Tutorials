@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में एम्बेडेड फ़ॉन्ट संपीड़न
 
 ## परिचय
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 ज़रूर! आप समर्पित के माध्यम से Aspose.Slides समुदाय से समर्थन प्राप्त कर सकते हैं [मंच](https://forum.aspose.com/c/slides/11) या प्राथमिकता सहायता के लिए अस्थायी लाइसेंस प्राप्त करने पर विचार करें।
 ### मैं Java के लिए Aspose.Slides का लाइसेंस प्राप्त संस्करण कैसे खरीद सकता हूं?
 आप दिए गए निर्देशों का उपयोग करके वेबसाइट से Aspose.Slides for Java का लाइसेंस प्राप्त संस्करण खरीद सकते हैं। [खरीदें लिंक](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des présentations PowerPoint en vidéos avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ Prêt à aller plus loin ? Implémentez cette conversion dans votre prochain pr
 - [Accès d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

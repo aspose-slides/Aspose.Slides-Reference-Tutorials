@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 비밀번호로 PowerPoint 프레젠테이션 암호화
 
 ## 소개
@@ -148,11 +143,3 @@ Aspose.Slides가 제공하는 슬라이드 조작 및 변환 도구 등 더 많�
 - **무료 체험판 라이센스**: [무료 체험판을 받아보세요](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

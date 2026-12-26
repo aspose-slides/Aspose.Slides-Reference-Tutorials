@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 모양을 SVG로 내보내는 방법: 단계별 가이드
 
 ## 소개
@@ -215,11 +210,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 포괄적인 설명서�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 리소스를 탐색하여 Aspose.Slides for Java에 대한 이해를 높이고 잠재력을 최대한 활용하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

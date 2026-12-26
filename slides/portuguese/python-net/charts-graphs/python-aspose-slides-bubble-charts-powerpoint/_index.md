@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e personalize gráficos de bolhas no PowerPoint usando Python e Aspose.Slides
 
 ## Introdução

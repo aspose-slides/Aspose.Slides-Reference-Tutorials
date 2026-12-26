@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak exportovat prezentaci do PDF v rozvržení podkladů pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -166,12 +161,3 @@ A5: Ano, výstup PDF můžete přizpůsobit vodoznaky pomocí dalších možnost
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka by vám měla pomoci efektivně implementovat Aspose.Slides: Export PPT do PDF Handout v C#. Vyzkoušejte si ji a uvidíte, jaký rozdíl to může udělat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

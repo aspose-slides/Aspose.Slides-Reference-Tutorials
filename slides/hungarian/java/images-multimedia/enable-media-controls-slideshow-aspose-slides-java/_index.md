@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Médiavezérlők engedélyezése diavetítés módban az Aspose.Slides for Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató hasznos volt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra SmartArt-formfärgstil med Java
 
 ## Introduktion
@@ -71,11 +65,3 @@ Absolut, du kan integrera den här koden i batchbehandlingsskript för att hante
 Ja, Aspose.Slides stöder en mängd olika PowerPoint-versioner, vilket säkerställer kompatibilitet med de flesta presentationsfiler.
 ### Var kan jag få support för Aspose.Slides-relaterade frågor?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för hjälp från samhället och Asposes supportpersonal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

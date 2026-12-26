@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni jegyzetek hozzáadása PowerPoint diákhoz az Aspose.Slides for .NET használatával: Átfogó útmutató
 ## Bevezetés
 Dobd fel PowerPoint prezentációidat egyéni jegyzetek zökkenőmentes hozzáadásával. Akár tapasztalt fejlesztő vagy, akár most kezded, ez az útmutató segít személyre szabott jegyzetek beágyazásában az Aspose.Slides for .NET segítségével.
@@ -124,11 +119,3 @@ Megtanultad, hogyan adhatsz hozzá egyéni jegyzeteket PowerPoint diákhoz az As
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

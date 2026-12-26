@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA-macro's en automatiseringstutorials voor Aspose.Slides Java
 
 Beheers presentatieautomatisering met onze Aspose.Slides-tutorials voor VBA en macroverwerking in Java. Deze uitgebreide handleidingen laten zien hoe u met bestaande macro's kunt werken, presentatieautomatisering kunt implementeren, scriptsequenties kunt maken en PowerPoint-gedrag programmatisch kunt beheren. Elke tutorial bevat gedetailleerde Java-codevoorbeelden voor veelvoorkomende automatiseringsscenario's, waarmee u applicaties kunt bouwen die gebruikmaken van bestaande PowerPoint-automatisering en tegelijkertijd de mogelijkheden uitbreiden die verder gaan dan de beperkingen van standaard PowerPoint.
@@ -50,11 +45,3 @@ Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides Java, va
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

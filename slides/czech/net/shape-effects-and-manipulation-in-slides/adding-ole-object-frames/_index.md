@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání rámců objektů OLE do prezentace pomocí Aspose.Slides
 
 ## Zavedení
@@ -92,11 +86,3 @@ A: Ano, Aspose.Slides podporuje nejnovější formáty souborů PowerPointu, vč
 A: Jistě, velikost, polohu a další vlastnosti rámce objektu OLE můžete upravit podle svých preferencí.
 ### Otázka: Kam mohu hledat pomoc, pokud se během implementace setkám s problémy?
 A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a vedení komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

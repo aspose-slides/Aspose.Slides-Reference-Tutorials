@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 SmartArt 모양 노드의 채우기 형식 설정
 
 ## 소개
@@ -73,11 +67,3 @@ Aspose 웹사이트에서 포럼과 문서를 포함한 광범위한 지원 리�
 물론입니다! Aspose.Slides for Java는 SmartArt 도형의 모양을 사용자의 취향에 맞게 조정할 수 있는 다양한 사용자 지정 옵션을 제공합니다.
 ### Aspose.Slides for Java는 초보자와 숙련된 개발자 모두에게 적합합니까?
 네, Aspose.Slides for Java는 모든 수준의 개발자를 대상으로 하며 직관적인 API와 포괄적인 설명서를 제공하여 쉽게 통합하고 사용할 수 있도록 돕습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح الشريحة حسب الفهرس التسلسلي
-
 
 ## مقدمة لمسح الشريحة بواسطة الفهرس التسلسلي
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### كيف يمكنني معرفة المزيد عن Aspose.Slides لـ .NET؟
 
 يمكنك استكشاف الوثائق التفصيلية ومرجع واجهة برمجة التطبيقات لـ Aspose.Slides لـ .NET على [صفحة التوثيق](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

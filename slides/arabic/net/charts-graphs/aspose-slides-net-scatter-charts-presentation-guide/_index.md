@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة مخططات التشتت إلى العروض التقديمية باستخدام Aspose.Slides .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## خاتمة
 لقد نجحت الآن في إضافة مخططات التشتت إلى عروضك التقديمية باستخدام Aspose.Slides لـ .NET. واصل استكشاف الميزات والتخصيصات الإضافية المتاحة في المكتبة لتحسين مهاراتك في تصور البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

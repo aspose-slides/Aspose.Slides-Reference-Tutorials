@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Şablon Olarak Başka Bir Sunuyu Kullanarak Sunu Özelliklerini Güncelleme
-
 
 ## Java Slaytlarında Şablon Olarak Başka Bir Sunuyu Kullanarak Sunu Özelliklerini Güncellemeye Giriş
 
@@ -130,11 +123,3 @@ Evet, gereksinimlerinize göre belirli özellikleri güncellemek için kodu öze
 ### Güncellenebilecek sunumların türü konusunda herhangi bir sınırlama var mı?
 
 Hayır, PPTX, ODP ve PPT dahil olmak üzere çeşitli formatlardaki sunumların özelliklerini güncelleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

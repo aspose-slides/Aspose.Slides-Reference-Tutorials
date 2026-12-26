@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用して PowerPoint の図形に影の効果を追加する
 ## 導入
 Pythonと強力なAspose.Slidesライブラリを使って、図形に視覚的に魅力的な影効果を追加し、PowerPointプレゼンテーションをより魅力的に演出しましょう。このチュートリアルでは、プログラムで動的な影を適用し、美しさとエンゲージメントの両方を向上させる方法を説明します。
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

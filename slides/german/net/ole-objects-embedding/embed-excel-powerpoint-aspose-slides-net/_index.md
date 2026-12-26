@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel in PowerPoint einbetten mit Aspose.Slides für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -177,11 +172,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie OLE-Objektrahmen mit Aspose.Slides
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Tutorial sind Sie auf dem besten Weg, die Präsentationsautomatisierung mit Aspose.Slides für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

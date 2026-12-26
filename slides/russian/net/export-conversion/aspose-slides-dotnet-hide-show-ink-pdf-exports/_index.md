@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides .NET: скрытие или отображение рукописных примечаний в экспортируемых PDF-файлах
 
 ## Введение
@@ -188,11 +183,3 @@ Presentation pres = new Presentation();
 - **Покупка**: https://purchase.aspose.com/buy
 - **Бесплатная пробная версия**: https://releases.aspose.com/slides/net/
 - **Временная лицензия**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

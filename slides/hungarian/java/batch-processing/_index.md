@@ -78,10 +78,6 @@ url: /hu/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPTX konvertálása PDF-re Java kötegelt feldolgozással
 
 Ha **PPTX konvertálása PDF-re** kell, és nagy léptékben kötegelt módon szeretné feldolgozni a PowerPoint Java prezentációkat, jó helyen jár. Ez a központ gyakorlati oktatóanyagokat gyűjt, amelyek megmutatják, hogyan automatizálhatja a tömeges konverziókat, programozottan manipulálhatja a diákot, és ütemezheti az ismétlődő feladatokat – mindezt az Aspose.Slides for Java használatával. Akár szerver‑oldali szolgáltatást, asztali segédprogramot vagy vállalati munkafolyamatot épít, ezek az útmutatók megadják a szükséges kódot a gyors és megbízható kezdéshez.
@@ -204,11 +200,3 @@ Igen. A API-n keresztül hozzáférhet a diák jegyzeteihez és a rejtett alakza
 - [PPTX konvertálása PDF-re Aspose.Slides Java-val: Átfogó útmutató](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Hogyan konvertáljunk specifikus PowerPoint diákot PDF-re az Aspose.Slides for Java segítségével | Export & Conversion Guide](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [PPT konvertálása PDF-re kézikönyv elrendezéssel az Aspose.Slides Java-val | Export & Conversion Guide](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Light Rig Özelliklerini Ayıklayın ve Düzenleyin
 
 ## giriiş
@@ -175,11 +170,3 @@ Harekete geçmeye hazır mısınız? Bu çözümü bir sonraki projenizde uygula
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimi takip ederek projelerinizde Aspose.Slides for Python'ın gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

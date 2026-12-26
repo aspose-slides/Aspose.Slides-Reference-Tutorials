@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างเรขาคณิตแบบกำหนดเองใน C# ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ private static GeometryPath CreateStarGeometry(float outerRadius, float innerRad
 ขอความช่วยเหลือและมีส่วนร่วมกับชุมชนที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### 5. ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 คุณสามารถซื้อ Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

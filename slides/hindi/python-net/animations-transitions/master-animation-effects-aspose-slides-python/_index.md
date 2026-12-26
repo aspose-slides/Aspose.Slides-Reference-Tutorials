@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में एनीमेशन प्रभावों में महारत हासिल करना
 
 ## परिचय
@@ -153,11 +148,3 @@ print(f"Is Ascend: {is_ascend}, Is Float Up: {is_float_up}")
 - [निःशुल्क परीक्षण जानकारी](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस विवरण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurando a visualização normal no Aspose.Slides .NET: um guia completo para apresentações
 
 ## Introdução
@@ -168,11 +163,3 @@ Dominar a configuração normal do estado de exibição com o Aspose.Slides apri
 - [Acesso de teste gratuito](https://releases.aspose.com/slides/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

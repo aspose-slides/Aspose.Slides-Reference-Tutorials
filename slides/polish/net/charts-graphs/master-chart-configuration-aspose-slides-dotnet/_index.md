@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie konfiguracji wykresów w .NET z Aspose.Slides
 
 ## Wstęp
@@ -207,11 +202,3 @@ Dzięki tym krokom nauczyłeś się, jak skutecznie konfigurować wykresy za pom
 - „Aspose.Slides dla .NET”
 - „konfiguracja wykresu w .NET”
 - „Dostosowywanie wykresu Aspose.Slides”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

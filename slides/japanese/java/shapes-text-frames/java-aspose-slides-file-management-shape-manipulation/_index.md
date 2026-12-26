@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java でのマスター ファイル管理と図形操作
 
 ## 導入
@@ -212,11 +207,3 @@ Aspose.Slides を使用すると、PowerPoint プレゼンテーションをプ�
 
 **Q3: Aspose.Slides で Presentation オブジェクトを破棄し忘れた場合はどうなりますか?**
 破棄を忘れると、メモリ リークやリソースの非効率的な使用につながり、アプリケーションのパフォーマンスに影響する可能性があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Dynamic Columns in PowerPoint Text Using Aspose.Slides for .NET
 
 **Introduction**
@@ -170,11 +165,3 @@ You've learned how to dynamically add and configure columns in PowerPoint text u
 - **Free Trial:** [Get Started](https://releases.aspose.com/slides/net/)
 - **Temporary License:** [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides में फ़ॉन्ट फ़ॉलबैक लागू करना: एक व्यापक गाइड
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides की क्षमताओं का और अधिक पत�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.Slides का उपयोग करके अपने .NET अनुप्रयोगों में फ़ॉन्ट फ़ॉलबैक को प्रभावी ढंग से संभालने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

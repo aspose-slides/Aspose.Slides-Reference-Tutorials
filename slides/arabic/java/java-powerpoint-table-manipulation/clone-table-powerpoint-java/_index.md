@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الجدول في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 نعم، تحتاج إلى ترخيص للاستخدام الإنتاجي. يمكنك الحصول على ترخيص مؤقت. [هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides؟
 يمكنك الحصول على الدعم من Aspose.Slides [منتدى الدعم](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

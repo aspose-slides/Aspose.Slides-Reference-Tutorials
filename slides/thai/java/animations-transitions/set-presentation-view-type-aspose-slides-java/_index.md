@@ -14,11 +14,6 @@ url: /th/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเปลี่ยนมุมมอง Slide Master ใน PowerPoint อย่างโปรแกรมโดยใช้ Aspose.Slides for Java
 
 ## บทนำ
@@ -196,11 +191,3 @@ A: ตรวจสอบว่าค่าคงที่ของประเ�
 **อัปเดตล่าสุด:** 2026-04-12  
 **ทดสอบด้วย:** Aspose.Slides 25.4 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

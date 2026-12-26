@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงคุณสมบัติในตัวของ PowerPoint
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Slides รองรับ PowerPoint เวอร์ชันต่าง
 ใช่ คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและเข้าถึงฟอรัมสนับสนุนได้ที่ [เว็บไซต์อาโพส](https://reference-aspose.com/slides/java/).
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

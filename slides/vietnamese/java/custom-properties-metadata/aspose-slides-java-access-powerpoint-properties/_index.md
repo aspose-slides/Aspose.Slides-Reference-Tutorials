@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập thuộc tính PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử triển khai giải pháp này vào
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy tận dụng sức mạnh của Aspose.Slides Java cho nhu cầu quản lý bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

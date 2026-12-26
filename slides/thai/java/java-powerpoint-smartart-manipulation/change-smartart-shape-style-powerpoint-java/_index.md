@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนรูปแบบรูปทรง SmartArt ใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ presentation.save(dataDir + "ChangeSmartArtStyle_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ Java ได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดสำหรับ Aspose.Slides สำหรับ Java ได้ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

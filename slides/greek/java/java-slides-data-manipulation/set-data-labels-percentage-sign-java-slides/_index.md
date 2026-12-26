@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ετικετών δεδομένων Ποσοστό Σύνδεση Διαφάνειες Java
-
 
 ## Εισαγωγή στο Ορισμός ετικετών δεδομένων Ποσοστό Σύνδεση Aspose.Slides για Java
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### Πώς μπορώ να προσθέσω περισσότερες σειρές στο γράφημα;
 
 Μπορείτε να προσθέσετε επιπλέον σειρές στο γράφημα χρησιμοποιώντας το `add` μέθοδος στο `IChartSeriesCollection` αντικείμενο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

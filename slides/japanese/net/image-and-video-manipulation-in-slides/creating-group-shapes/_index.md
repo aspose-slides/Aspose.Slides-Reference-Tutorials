@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET でグループ図形を作成する
 
 ## 導入
@@ -106,12 +100,3 @@ Aspose.Slidesをご覧ください [フォーラム](https://forum.aspose.com/c/
 臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides のフル ライセンスはどこで購入できますか?
 ライセンスは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

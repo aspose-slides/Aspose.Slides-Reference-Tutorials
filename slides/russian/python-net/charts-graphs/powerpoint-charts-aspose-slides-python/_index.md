@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте создание диаграмм PowerPoint с помощью Aspose.Slides для Python — пошаговое руководство
 
 Автоматизация создания диаграмм в PowerPoint может значительно улучшить визуальное воздействие вашей презентации, экономя время на ручных задачах визуализации данных. Это всеобъемлющее руководство фокусируется на использовании Aspose.Slides для Python для создания и настройки диаграмм в презентациях PowerPoint, идеально подходит для разработчиков, желающих оптимизировать свой рабочий процесс.
@@ -185,11 +180,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - [Скачать Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

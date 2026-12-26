@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyíl alakú vonal hozzáadása a diához
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Az Aspose.Slides számos PowerPoint formátumot támogat, biztosítva a kompatib
 Igen, szöveget adhatsz a sorhoz egy TextFrame létrehozásával és a tulajdonságainak megfelelő beállításával.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) támogatásért és a felfedezésért [dokumentáció](https://reference.aspose.com/slides/java/) részletes információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε μια μικρογραφία διαφάνειας PowerPoint χρησιμοποιώντας Java και Aspose.Slides
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ A4: Το Aspose.Slides λειτουργεί κυρίως με μορφές δι�
 
 **Ε5: Τι γίνεται αν συναντήσω ένα `MemoryLeakException` κατά την επεξεργασία μεγάλων αρχείων;**
 A5: Βεβαιωθείτε ότι διαθέτετε όλους τους πόρους σωστά και εξετάστε το ενδεχόμενο αύξησης του μεγέθους της στοίβας που έχει εκχωρηθεί στην JVM σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

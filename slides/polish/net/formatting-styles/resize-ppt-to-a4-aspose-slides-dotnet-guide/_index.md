@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zmiana rozmiaru programu PowerPoint do formatu A4 za pomocą Aspose.Slides dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -183,11 +178,3 @@ tym przewodniku dowiesz się, jak zmienić rozmiar prezentacji PowerPoint do for
 
 5. **Jak zintegrować to z innymi systemami?**
    - Użyj funkcji interoperacyjności .NET lub interfejsów API REST, aby nawiązać połączenie z usługami zewnętrznymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

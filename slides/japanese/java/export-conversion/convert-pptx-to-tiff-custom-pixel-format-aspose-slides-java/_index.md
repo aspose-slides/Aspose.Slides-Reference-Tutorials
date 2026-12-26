@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでPPTXをTIFFに変換する：Aspose.Slidesでカスタムピクセル形式を作成する
 
 ## 導入
@@ -169,11 +164,3 @@ Aspose.Slides for Java でカスタムピクセル形式を使用して PPTX プ
    - ピクセル形式または解像度の設定を調整する `TiffOptions` ファイルサイズを小さくします。
 4. **変換中に例外を処理するにはどうすればよいですか?**
    - 例外を効果的に管理するには、try-catch ブロックを実装します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

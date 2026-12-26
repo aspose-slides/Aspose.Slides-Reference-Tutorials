@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív zoom keretek létrehozása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Mostanra már alaposan el kell ismerned, hogyan hozhatsz létre zoom kereteket a
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió igénylése](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides) - Kérj segítséget, és oszd meg a tapasztalataidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में तालिकाएँ बनाएँ और प्रारूपित करें
 
 ## .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में तालिका कैसे बनाएं और प्रारूपित करें
@@ -171,11 +166,3 @@ PowerPoint कार्यों को स्वचालित करने �
 - **मुफ्त परीक्षण:** [Aspose.Slides निःशुल्क आज़माएँ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता फ़ोरम:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

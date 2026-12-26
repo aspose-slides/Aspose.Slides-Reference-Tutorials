@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja manipulacji wykresami PowerPoint za pomocą Aspose.Slides w Pythonie
 
 Odblokuj moc zautomatyzowanego zarządzania wykresami w prezentacjach PowerPoint, wykorzystując Aspose.Slides dla Pythona. Niezależnie od tego, czy jesteś analitykiem danych, czy programistą, ten przewodnik pokaże Ci, jak sprawnie uzyskiwać dostęp, modyfikować i bezproblemowo ulepszać wykresy w plikach PPTX.
@@ -188,11 +183,3 @@ A: Sprawdź, czy nie występują typowe pułapki, takie jak nieprawidłowe indek
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z potencjału Aspose.Slides dla języka Python i zrewolucjonizuj swoje możliwości manipulowania wykresami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

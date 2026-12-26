@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fájlok beágyazása OLE objektumként PowerPointban Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -84,11 +79,3 @@ Olvasd el a beágyazni kívánt fájl bináris tartalmát. Ez magában foglalja 
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

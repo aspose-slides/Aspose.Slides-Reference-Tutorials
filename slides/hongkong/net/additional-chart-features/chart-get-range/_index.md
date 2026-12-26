@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Slides for .NET 中取得圖表資料範圍
-
 
 您是否希望使用 Aspose.Slides for .NET 從 PowerPoint 簡報中的圖表中提取資料範圍？你來對地方了。在本逐步指南中，我們將引導您完成從簡報中取得圖表資料範圍的過程。 Aspose.Slides for .NET 是一個功能強大的函式庫，可讓您以程式設計方式處理 PowerPoint 文檔，而取得圖表資料範圍只是它可以幫助您完成的眾多任務之一。
 
@@ -101,11 +94,3 @@ Aspose.Slides for .NET 設計用於與各種 PowerPoint 文件格式（包括最
 
 ### Aspose.Slides for .NET 使用者可以獲得哪些支援選項？
 您可以從 Aspose 社區獲得支持和幫助 [支援論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

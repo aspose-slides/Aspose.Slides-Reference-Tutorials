@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le cartelle dei font in Python usando Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -144,11 +139,3 @@ In questo tutorial, abbiamo spiegato come recuperare le cartelle dei font utiliz
 - **Supporto**: [Unisciti al forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a gestire efficacemente le directory dei font utilizzando Aspose.Slides per Python. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

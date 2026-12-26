@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-készítés és elrendezésmódosítások elsajátítása az Aspose.Slides .NET segítségével
 
 A vizuálisan vonzó prezentációk készítése elengedhetetlen a hatékony kommunikációhoz, akár üzleti ötletet mutat be, akár műszaki szemináriumot tart. A diák fejlesztésének egyik hatékony módja a SmartArt grafikák beépítése – ez a PowerPoint funkció lehetővé teszi professzionális megjelenésű diagramok egyszerű hozzáadását. De mi van akkor, ha ezeket a grafikákat még jobban testre szeretné szabni? Ez az oktatóanyag bemutatja, hogyan hozhat létre és módosíthat SmartArt elrendezéseket az Aspose.Slides .NET segítségével, amely egy fejlett könyvtár a prezentációs fájlok programozott kezeléséhez.
@@ -149,11 +144,3 @@ Miért ne próbálnád ki ezeket a technikákat a következő prezentációdban 
 - "Vásárlás": https://purchase.aspose.com/buy
 - **Ingyenes próbaverzió**https://releases.aspose.com/slides/net/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

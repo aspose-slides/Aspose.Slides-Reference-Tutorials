@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonować slajdy między sekcjami za pomocą Aspose.Slides dla Pythona: kompleksowy przewodnik
 
 ## Wstęp
@@ -156,11 +151,3 @@ A5: Obsługuje wiele formatów, w tym PPTX, PDF oraz formaty obrazów, takie jak
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/python-net/)
 
 Aby uzyskać dalszą pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Parola Olmadan Sunum Meta Verilerine Erişim
 
 ## giriiş
@@ -104,11 +99,3 @@ Bu özellik, parolaya ihtiyaç duymadan sunumlardan meta verileri almanıza olan
    // Belirtilen yükleme seçenekleriyle sunum dosyasını açma
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

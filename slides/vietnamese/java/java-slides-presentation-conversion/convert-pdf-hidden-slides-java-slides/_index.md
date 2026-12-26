@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang PDF với Hidden Slides trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bản trình bày PowerPoint sang PDF với Slide ẩn bằng Aspose.Slides cho Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Làm thế nào để tải xuống Aspose.Slides cho Java?
 
 Bạn có thể tải xuống Aspose.Slides cho Java từ trang web Aspose. Truy cập [Trang tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/) để có phiên bản mới nhất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

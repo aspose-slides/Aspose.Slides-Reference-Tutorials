@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów TreeMap w programie PowerPoint z Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -194,11 +189,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak tworzyć i dostoso
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom będziesz dobrze przygotowany do dalszego odkrywania możliwości pakietu Aspose.Slides i ulepszania prezentacji PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

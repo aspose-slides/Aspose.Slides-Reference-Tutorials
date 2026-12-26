@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides pro Javu: Automatizujte manipulaci s PowerPointem a úpravy SmartArt
 
 ## Zavedení
@@ -256,11 +251,3 @@ Tento kód extrahuje text z každého tvaru v rámci prvku SmartArt.
 ## Závěr
 
 Dodržováním tohoto návodu můžete efektivně automatizovat manipulaci s PowerPointem pomocí Aspose.Slides pro Javu. To zahrnuje načítání prezentací, přístup k určitým snímkům a tvarům, manipulaci s prvky SmartArt a extrakci textových dat. Tyto funkce jsou nezbytné pro vývojáře, kteří chtějí zefektivnit svůj pracovní postup pomocí automatizované správy prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

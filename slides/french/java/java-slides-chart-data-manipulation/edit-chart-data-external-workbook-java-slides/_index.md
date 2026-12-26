@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les données du graphique dans un classeur externe dans Java Slides
-
 
 ## Introduction à la modification des données d'un graphique dans un classeur externe en Java (diapositives)
 
@@ -111,11 +104,3 @@ Vous pouvez adapter le code pour gérer différents formats de classeur externes
 ### Comment puis-je automatiser ce processus pour plusieurs présentations ?
 
 Vous pouvez créer une boucle pour traiter plusieurs présentations, charger chacune d'elles, apporter les modifications souhaitées et enregistrer les présentations modifiées une par une.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Properti Font di Java Slides
-
 
 ## Pengantar Pengaturan Properti Font di Slide Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Akses dan sesuaikan properti font elemen teks di sini
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

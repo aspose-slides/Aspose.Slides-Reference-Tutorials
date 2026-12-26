@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slide ile PowerPoint'te Sola Germe Ofseti Ekleme
 
 ## giriiş
@@ -93,11 +87,3 @@ C: Aspose.Slides, en son .NET framework sürümleriyle uyumluluğun sağlanması
 A: Keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/net/) Kapsamlı örnekler ve rehberlik için.
 ### S: Tek bir şekle birden fazla germe ofseti uygulayabilir miyim?
 C: Evet, karmaşık ve özelleştirilmiş görsel efektler elde etmek için birden fazla germe ofsetini birleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

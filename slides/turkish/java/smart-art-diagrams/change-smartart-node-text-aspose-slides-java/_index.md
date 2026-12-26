@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak SmartArt Düğümünde Metin Nasıl Değiştirilir
 
 Bir PowerPoint sunumunda SmartArt grafiğinin belirli bir düğümündeki metni zahmetsizce nasıl değiştireceğinizi keşfedin **Java için Aspose.Slides**.
@@ -173,11 +168,3 @@ Sunum düzenlemelerinizi otomatikleştirmeye başlamaya hazır mısınız? Bu ç
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 PowerPoint otomasyon becerilerinizi yeni zirvelere taşımak için Aspose.Slides for Java'nın gücünden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

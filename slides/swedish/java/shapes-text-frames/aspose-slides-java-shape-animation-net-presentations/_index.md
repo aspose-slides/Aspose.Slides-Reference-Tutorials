@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides för Java: Skapa och animera former i .NET-presentationer
 
 Välkommen till den här omfattande guiden där vi fördjupar oss i de kraftfulla funktionerna i Aspose.Slides för Java, med fokus på att skapa och animera former i dina presentationer. Oavsett om du förbereder en affärspresentation eller designar ett bildspel för utbildning, kan det avsevärt förbättra dina resultat att bemästra dessa funktioner.
@@ -188,11 +183,3 @@ A5: Gå med i [Aspose-forumet](https://forum.aspose.com/c/slides/11) för hjälp
 - **Gratis provperiod:** [Börja nu](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

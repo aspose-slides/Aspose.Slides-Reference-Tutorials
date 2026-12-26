@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Font Fallback trong bài thuyết trình bằng cách sử dụng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Sẵn sàng áp dụng những gì bạn đã học? Hãy tìm hiểu sâu hơn 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu áp dụng các kỹ thuật này ngay hôm nay và nâng cao khả năng thuyết trình của bạn với Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

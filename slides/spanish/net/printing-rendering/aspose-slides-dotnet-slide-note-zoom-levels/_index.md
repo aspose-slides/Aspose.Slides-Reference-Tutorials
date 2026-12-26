@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar las vistas de diapositivas y notas: configurar y personalizar niveles de zoom en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -178,11 +173,3 @@ Ya aprendió a personalizar los niveles de zoom en presentaciones de PowerPoint 
 - **Prueba gratuita**:Pruebe las funciones con el [versión de prueba gratuita](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Obtener una licencia temporal para evaluación de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para obtener ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

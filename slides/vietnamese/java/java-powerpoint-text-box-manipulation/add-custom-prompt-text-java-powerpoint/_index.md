@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm văn bản nhắc nhở tùy chỉnh trong Java PowerPoint
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/sli
 Bạn có thể nhận được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá đầy đủ các tính năng của Aspose.Slides.
 ### Aspose.Slides for Java có hỗ trợ thêm hoạt ảnh tùy chỉnh vào slide không?
 Có, Aspose.Slides cung cấp API để quản lý hoạt ảnh slide theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

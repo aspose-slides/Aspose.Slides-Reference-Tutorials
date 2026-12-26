@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar una presentación como HTML con fuentes personalizadas usando Aspose.Slides .NET
 
 ## Introducción
@@ -154,11 +149,3 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Slides para .NET y transforme su forma de gestionar las conversiones de presentaciones con confianza!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

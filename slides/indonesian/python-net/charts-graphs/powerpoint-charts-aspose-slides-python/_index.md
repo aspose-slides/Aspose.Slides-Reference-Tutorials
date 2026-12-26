@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Bagan PowerPoint dengan Aspose.Slides untuk Python - Panduan Langkah demi Langkah
 
 Mengotomatiskan pembuatan bagan di PowerPoint dapat meningkatkan dampak visual presentasi Anda secara signifikan sekaligus menghemat waktu untuk tugas visualisasi data manual. Panduan lengkap ini berfokus pada penggunaan Aspose.Slides untuk Python guna membuat dan menyesuaikan bagan dalam presentasi PowerPoint, ideal bagi pengembang yang ingin menyederhanakan alur kerja mereka.
@@ -185,11 +180,3 @@ Anda telah mempelajari cara menginisialisasi presentasi PowerPoint, menambahkan 
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

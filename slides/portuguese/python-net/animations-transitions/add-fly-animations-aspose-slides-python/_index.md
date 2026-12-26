@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar animações de mosca no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -186,11 +181,3 @@ Pronto para começar a animar? Experimente implementar essas técnicas no seu pr
    - Otimize processando seções menores individualmente ou ajuste o conteúdo dos slides conforme necessário.
 5. **Como posso automatizar tarefas repetitivas com o Aspose.Slides?**
    - Use scripts Python para automatizar tarefas comuns e otimizar seu fluxo de trabalho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

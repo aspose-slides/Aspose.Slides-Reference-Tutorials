@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создавайте динамичные презентации с помощью Aspose.Slides Zoom Frames
 
 ## Введение
@@ -97,11 +91,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### В: Где я могу приобрести полную версию Aspose.Slides для .NET?
 Вы можете приобрести полную версию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

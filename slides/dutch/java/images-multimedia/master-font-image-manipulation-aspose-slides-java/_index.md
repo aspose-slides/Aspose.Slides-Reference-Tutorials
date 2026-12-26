@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van lettertype- en beeldmanipulatie in PowerPoint met Aspose.Slides voor Java
 
 In het digitale tijdperk van vandaag is het maken van visueel aantrekkelijke presentaties cruciaal voor effectieve communicatie. Een veelvoorkomende uitdaging is het efficiënt omgaan met niet-beschikbare lettertypen of het extraheren van afbeeldingen uit dia's. Deze tutorial begeleidt je bij het vervangen van lettertypen en het extraheren van afbeeldingen met behulp van **Aspose.Slides voor Java**, zodat uw presentaties professioneel en verzorgd zijn.
@@ -185,11 +180,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u efficiënt lettertypen kun
 - [Download](https://releases.aspose.com/slides/java/)
 - [Aankoop](https://purchase.aspose.com/buy)
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

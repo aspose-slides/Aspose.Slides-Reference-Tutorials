@@ -60,11 +60,6 @@ url: /hi/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में सटीक लाइन चार्ट के लिए चार्ट डेटा लेबल कैसे फ़ॉर्मेट करें
 
 ## परिचय
@@ -241,11 +236,3 @@ Aspose.Slides for Java की चार्टिंग क्षमताएँ 
 - [Aspose.Slides for Java का उपयोग करके डिफ़ॉल्ट मार्कर्स के साथ लाइन चार्ट बनाएं](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Aspose.Slides का उपयोग करके जावा में चार्ट बनाएं और फ़ॉर्मेट करें: एक व्यापक गाइड](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ना और कॉन्फ़िगर करना](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

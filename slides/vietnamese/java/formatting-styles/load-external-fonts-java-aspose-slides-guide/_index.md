@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải phông chữ bên ngoài trong Java bằng Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Khi làm việc với các tài nguyên bên ngoài như phông chữ, hãy cân
 
 ## Phần kết luận
 Bây giờ bạn đã biết cách tải phông chữ bên ngoài vào Aspose.Slides for Java, tăng cường sức hấp dẫn trực quan cho bài thuyết trình của bạn. Bằng cách làm theo các bước này, bạn có thể tích hợp các kiểu chữ tùy chỉnh một cách liền mạch, thêm nét chuyên nghiệp vào tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

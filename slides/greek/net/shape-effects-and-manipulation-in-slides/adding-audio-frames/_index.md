@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ηχητικών πλαισίων σε διαφάνειες παρουσίασης χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -71,11 +65,3 @@ pres.Save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) να ζητήσουν βοήθεια και να έρθουν σε επαφή με την κοινότητα.
 ### Πώς μπορώ να αγοράσω το Aspose.Slides για .NET;
 Μπορείτε να αγοράσετε τη βιβλιοθήκη από το [Κατάστημα Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

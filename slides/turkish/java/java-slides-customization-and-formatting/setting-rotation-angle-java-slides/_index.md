@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Dönme Açısını Ayarlama
-
 
 ## Java Slaytlarında Dönme Açısını Ayarlamaya Giriş
 
@@ -108,11 +101,3 @@ Java için Aspose.Slides, yazı tipi stilleri, renkler ve hizalama dahil olmak �
 ### Bir grafik eksen başlığındaki metnin dönüşünü canlandırmak mümkün müdür?
 
 Evet, Aspose.Slides for Java kullanarak grafik eksen başlıkları dahil olmak üzere metin öğelerine animasyon efektleri ekleyebilirsiniz. Sunularınıza animasyon ekleme hakkında bilgi için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

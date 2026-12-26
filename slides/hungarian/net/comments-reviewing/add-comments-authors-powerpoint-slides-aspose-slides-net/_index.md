@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk megjegyzéseket és szerzőket PowerPoint diákhoz az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -87,11 +82,3 @@ Hozz létre egy szerzői objektumot a következő használatával: `CommentAutho
 // Szerző hozzáadása a hozzászólásokhoz
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

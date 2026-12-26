@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ PowerPoint में स्क्रैच से टेबल बनाएं
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose एक प्रदान करता है [मुफ्त परी�
 Aspose.Slides Java SE 6 और इसके बाद के संस्करण के साथ संगत है।
 ### मैं Aspose.Slides दस्तावेज़ कहां पा सकता हूं?
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

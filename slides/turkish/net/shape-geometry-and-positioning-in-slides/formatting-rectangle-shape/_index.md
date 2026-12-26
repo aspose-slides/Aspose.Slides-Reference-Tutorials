@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumları Geliştirin - Aspose.Slides ile Dikdörtgen Şekilleri Biçimlendirin
 
 ## giriiş
@@ -84,11 +78,3 @@ Destek ve tartışmalar için şu adresi ziyaret edin: [Aspose.Slides forumu](ht
 Evet, ücretsiz denemeye erişebilirsiniz [Burada](https://releases.aspose.com/).
 ### S5: Aspose.Slides for .NET'i nereden satın alabilirim?
 .NET için Aspose.Slides'ı satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

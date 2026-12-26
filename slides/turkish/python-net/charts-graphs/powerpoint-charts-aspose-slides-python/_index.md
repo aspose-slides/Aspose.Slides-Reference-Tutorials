@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Grafikleri Oluşturmayı Otomatikleştirin - Adım Adım Kılavuz
 
 PowerPoint'te grafik oluşturmayı otomatikleştirmek, manuel veri görselleştirme görevlerinde zamandan tasarruf sağlarken sunumunuzun görsel etkisini önemli ölçüde artırabilir. Bu kapsamlı kılavuz, iş akışlarını kolaylaştırmak isteyen geliştiriciler için ideal olan PowerPoint sunumlarında grafikler oluşturmak ve özelleştirmek için Python için Aspose.Slides'ı kullanmaya odaklanır.
@@ -185,11 +180,3 @@ Aspose.Slides for Python kullanarak bir PowerPoint sunumunu nasıl başlatacağ�
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ sưu tập quy tắc dự phòng trong Java PowerPoint
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Có, bạn có thể nhận được phiên bản dùng thử miễn phí [đây
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Slides cho Java?
 Để được hỗ trợ, hãy truy cập diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

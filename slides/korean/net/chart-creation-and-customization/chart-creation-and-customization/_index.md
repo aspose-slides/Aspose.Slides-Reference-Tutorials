@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 차트 생성 및 사용자 지정
-
 
 ## 소개
 
@@ -118,11 +111,3 @@ Aspose 지원 포럼을 방문하세요 [여기](https://forum.aspose.com/) 질�
 
 ### Aspose.Slides for .NET에 대한 임시 라이선스를 구매할 수 있나요?
 네, Aspose 웹사이트에서 임시 라이센스를 얻을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

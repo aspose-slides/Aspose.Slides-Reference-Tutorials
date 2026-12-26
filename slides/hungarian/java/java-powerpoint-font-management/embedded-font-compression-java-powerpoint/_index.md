@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott betűtípus-tömörítés Java PowerPointban
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Igen, hozzáférhetsz az Aspose.Slides ingyenes próbaverziójához a mellékelt
 Természetesen! Az Aspose.Slides közösségétől kérhetsz támogatást a dedikált felületen keresztül. [fórum](https://forum.aspose.com/c/slides/11) vagy fontolja meg egy ideiglenes engedély beszerzését a kiemelt segítségnyújtáshoz.
 ### Hogyan vásárolhatom meg az Aspose.Slides licencelt verzióját Java-hoz?
 Az Aspose.Slides Java licencelt verzióját a mellékelt webhelyről vásárolhatja meg. [vásárlási link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

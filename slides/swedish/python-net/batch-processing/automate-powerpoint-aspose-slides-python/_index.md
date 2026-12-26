@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint-presentationer med Aspose.Slides Python: En guide till batchbehandling
 
 ## Introduktion
@@ -158,11 +153,3 @@ A5: En giltig licens krävs för att låsa upp alla funktioner; det finns dock e
 - **Gratis provperiod**Testa funktioner gratis med testversionen på [Asposes lanseringssida](https://releases.aspose.com/slides/python-net/).
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få hjälp från communityn i Asposes supportforum på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

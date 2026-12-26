@@ -81,10 +81,6 @@ url: /hu/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsunk be átmeneti effektusokat Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -305,11 +301,3 @@ Most már tudod, hogyan **add hozzá az Aspose Slides Maven függőséget**, **h
 - [java powerpoint könyvtár: diaátmenetek az Aspose.Slides segítségével](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Haladó diaanimációk Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Hogyan állítsunk be átmeneteket PowerPoint diákban az Aspose.Slides for Java használatával](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

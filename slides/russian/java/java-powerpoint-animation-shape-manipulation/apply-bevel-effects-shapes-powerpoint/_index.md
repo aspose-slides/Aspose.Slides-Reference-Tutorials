@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффектов скоса к фигурам в PowerPoint
 
 ## Введение
@@ -100,11 +94,3 @@ Aspose.Slides предлагает бесплатную пробную верс�
 Да, Aspose.Slides для Java позволяет применять различные 3D-эффекты, включая эффекты глубины, освещения и камеры.
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку от сообщества Aspose и службы поддержки на их сайте [форум поддержки](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

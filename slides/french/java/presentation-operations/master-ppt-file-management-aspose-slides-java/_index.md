@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des fichiers PowerPoint avec Aspose.Slides pour Java
 
 À l'ère du numérique, les présentations sont essentielles à la communication professionnelle et académique. Une gestion efficace de ces fichiers est essentielle, notamment pour garantir leur sécurité et des performances optimales. Découvrez « Aspose.Slides pour Java », un outil puissant qui vous permet de créer, de manipuler et de sécuriser vos fichiers de présentation en toute simplicité.
@@ -187,11 +182,3 @@ Pour une exploration et un soutien plus approfondis :
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Forums communautaires](https://forum.aspose.com/c/slides/)
 - [Référence de l'API](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

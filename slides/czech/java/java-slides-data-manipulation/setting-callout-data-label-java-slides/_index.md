@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení popisku pro datový štítek v Java Slides
-
 
 ## Úvod do nastavení popisku pro datový štítek v Aspose.Slides pro Javu
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Zde jsou některé běžné možnosti přizpůsobení pro popisky dat a popisky v Aspose.Slides pro Javu. Vzhled si můžete dále přizpůsobit svým specifickým potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /ar/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عرض تقديمي برمجيًا في جافا: أتمتة انتقالات PowerPoint باستخدام Aspose.Slides
 
 ## المقدمة
@@ -271,12 +267,3 @@ try {
 - [إضافة انتقالات الشرائح – دروس Aspose.Slides for Java](/slides/java/animations-transitions/)
 - [كيفية إنشاء انتقالات عرض تقديمي في جافا باستخدام Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [كيفية إنشاء PowerPoint متحرك باستخدام Aspose.Slides في جافا - تحميل وعرض العروض بسهولة](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

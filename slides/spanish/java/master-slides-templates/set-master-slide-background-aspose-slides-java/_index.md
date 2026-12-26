@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Establecer el fondo de la diapositiva maestra con Aspose.Slides para Java
 
 ## Introducción
@@ -170,11 +165,3 @@ Configurar un fondo de diapositiva maestra con Aspose.Slides Java es sencillo y 
 - **Prueba gratuita:** Comience con una prueba gratuita para probar Aspose.Slides [aquí](https://releases.aspose.com/slides/java/).
 - **Licencia temporal:** Solicitar una licencia temporal de [Licencias de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte:** Únase a la comunidad para obtener apoyo en [Soporte de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

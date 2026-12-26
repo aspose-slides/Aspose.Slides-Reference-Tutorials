@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegformázás mestere PowerPoint-táblázatokban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet elmél
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével felkészült leszel a táblázat oszlopaiban található szöveg formázására az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

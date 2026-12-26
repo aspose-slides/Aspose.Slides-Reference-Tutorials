@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シーケンシャルインデックスでスライドにアクセス
-
 
 ## シーケンシャルインデックスによるアクセススライドの紹介
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NETは、プレゼンテーションの作成、スライド�
 ### Aspose.Slides を使用した PowerPoint 自動化について詳しく知るにはどうすればよいですか?
 
 Aspose.Slidesを使用したPowerPointの自動化の詳細については、次のリンク先にある詳細なドキュメントとコードサンプルを参照してください。 [ドキュメント](https://reference.aspose.com/slides/net/) ページ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

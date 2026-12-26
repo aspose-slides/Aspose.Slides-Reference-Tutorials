@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 教學：使用 Aspose.Slides for Java 將 PowerPoint 轉換為 PDF 並進行進度更新
 
 ## 介紹
@@ -174,11 +169,3 @@ class ExportProgressHandler implements IProgressCallback {
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您就可以更深入地了解 Aspose.Slides for Java 並發掘其全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

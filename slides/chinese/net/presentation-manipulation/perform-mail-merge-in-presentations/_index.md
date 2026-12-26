@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在演示文稿中执行邮件合并
 
 ## 介绍
@@ -158,11 +152,3 @@ Aspose.Slides for .NET 支持多种图表，包括我们示例中所示的折线
 当然！您可以免费试用 Aspose.Slides for .NET，网址： [这里](https://releases。aspose.com/).
 ## 结论
 在本教程中，我们探索了 Aspose.Slides for .NET 在演示文稿中执行邮件合并的强大功能。按照分步指南操作，您可以轻松创建动态且个性化的演示文稿。使用 Aspose.Slides 实现无缝演示文稿生成，提升您的 .NET 开发体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

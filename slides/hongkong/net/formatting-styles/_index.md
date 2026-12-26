@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Aspose.Slides .NET 格式和樣式教學
 
 了解如何使用我們的 Aspose.Slides .NET 格式化教學課程建立專業風格的 PowerPoint 簡報。這些全面的指南示範如何應用和管理簡報主題、使用配色方案、實現一致的樣式以及以程式方式控制佈局元素。每個教學都包含實用的 C# 程式碼範例，展示如何建立具有一致格式的視覺吸引力的投影片，以增強訊息呈現並保持品牌形象。
@@ -77,11 +72,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

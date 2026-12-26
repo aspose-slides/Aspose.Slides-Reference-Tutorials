@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bagan Kotak dan Kumis di Python Menggunakan Aspose.Slides
 
 ## Cara Membuat Bagan Kotak dan Kumis Menggunakan Aspose.Slides untuk Python
@@ -221,11 +216,3 @@ Mengintegrasikan Aspose.Slides dengan Python memungkinkan pembuatan presentasi P
 - **Memperlancar Input Data:** Pastikan kumpulan data Anda bersih dan terstruktur dengan baik sebelum membuat bagan untuk menghindari kesalahan selama visualisasi.
 - **Optimalkan Kustomisasi Bagan:** Gunakan opsi penyesuaian Aspose.Slides secara bijak untuk meningkatkan keterbacaan bagan tanpa membebani presentasi dengan elemen yang berlebihan.
 - **Otomatisasi Tugas Repetitif:** Memanfaatkan skrip Python untuk mengotomatiskan tugas berulang seperti pemformatan data dan pembuatan bagan, menghemat waktu dan mengurangi kesalahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

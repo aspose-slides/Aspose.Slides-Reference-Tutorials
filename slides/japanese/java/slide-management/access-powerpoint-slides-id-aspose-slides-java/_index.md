@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して ID で PowerPoint スライドにアクセスする: 包括的なガイド
 
 ### 導入
@@ -144,11 +139,3 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 - **サポートフォーラム**： [Aspose スライドのサポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java のパワーを活用して、今すぐプレゼンテーション管理タスクを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

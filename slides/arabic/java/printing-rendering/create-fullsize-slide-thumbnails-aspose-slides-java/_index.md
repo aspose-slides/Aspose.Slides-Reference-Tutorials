@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور مصغرة للشرائح بالحجم الكامل باستخدام Aspose.Slides لـ Java: دليل كامل
 
 ## مقدمة
@@ -184,11 +179,3 @@ finally {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ باستكشاف الإمكانات الكاملة لـ Aspose.Slides for Java اليوم وخذ معالجة العرض التقديمي الخاص بك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

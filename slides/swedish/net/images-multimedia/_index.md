@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bilder och multimediahandledningar för Aspose.Slides .NET
 
 Våra handledningar för bilder och multimedia visar hur du förbättrar PowerPoint-presentationer med rikt media med hjälp av Aspose.Slides i .NET. Dessa praktiska guider går igenom hur du infogar och formaterar bilder, lägger till ljud- och videoklipp, skapar bildalbum och hanterar inställningar för medieuppspelning. Varje handledning innehåller detaljerade C#-kodexempel för vanliga multimediascenarier, vilket hjälper dig att bygga mer engagerande presentationsapplikationer som effektivt kombinerar bilder med visuella och ljudelement.
@@ -131,11 +126,3 @@ Lär dig hur du effektivt konverterar SVG-filer till EMF-format med Aspose.Slide
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

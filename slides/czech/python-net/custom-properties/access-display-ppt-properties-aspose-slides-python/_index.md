@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přistupovat k vlastnostem dokumentu PowerPoint a zobrazovat je pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.Slides nebo in
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Stránka s vydáním Aspose](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: Pro pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

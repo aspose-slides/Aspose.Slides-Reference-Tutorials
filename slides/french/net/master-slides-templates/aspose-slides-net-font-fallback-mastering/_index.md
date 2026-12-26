@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la récupération des polices dans les présentations avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -204,11 +199,3 @@ Prêt à mettre en pratique vos connaissances ? Approfondissez vos connaissance
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à mettre en œuvre ces techniques dès aujourd'hui et améliorez votre jeu de présentation avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

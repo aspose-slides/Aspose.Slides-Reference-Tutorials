@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di tabelle e forme in PowerPoint con Aspose.Slides per .NET: una guida passo passo
 
 ## Introduzione
@@ -89,11 +84,3 @@ Infine, salva la presentazione:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/CreateTable_Out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

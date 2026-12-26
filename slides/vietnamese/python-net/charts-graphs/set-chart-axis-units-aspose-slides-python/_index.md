@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập đơn vị trục biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -142,11 +137,3 @@ Thử nghiệm với các loại biểu đồ và cấu hình khác nhau để n
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides for Python, bạn có thể cải thiện bài thuyết trình PowerPoint của mình bằng các đơn vị trục biểu đồ tùy chỉnh, đảm bảo dữ liệu của bạn vừa dễ truy cập vừa chuyên nghiệp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bubbeldiagramsskalning i Aspose.Slides för .NET
 
 ## Introduktion
@@ -163,11 +158,3 @@ För vidare läsning och resurser:
 - **Köp en licens:** [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Kom igång](https://releases.aspose.com/slides/net/) & [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

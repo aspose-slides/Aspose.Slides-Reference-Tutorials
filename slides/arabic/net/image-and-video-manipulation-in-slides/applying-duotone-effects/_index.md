@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تأثيرات Duotone في Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -89,11 +83,3 @@ Console.WriteLine("Duotone effective color2: " + duotoneEffective.Color2);
 بالتأكيد. استكشف وثائق Aspose.Slides للتعرف على خيارات التخصيص المتقدمة.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

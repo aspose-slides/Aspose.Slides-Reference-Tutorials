@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εξωτερικού βιβλίου εργασίας με ενημέρωση δεδομένων γραφήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Ορισμός Εξωτερικού Βιβλίου Εργασίας με Ενημέρωση Δεδομένων Γραφήματος σε Διαφάνειες Java
 
@@ -107,11 +100,3 @@ finally
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους για το Aspose.Slides για Java;
 
 Για λεπτομερή τεκμηρίωση και πρόσθετους πόρους, επισκεφθείτε την τεκμηρίωση Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

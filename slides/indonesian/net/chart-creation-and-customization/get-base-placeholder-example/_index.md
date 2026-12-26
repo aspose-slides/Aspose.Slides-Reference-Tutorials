@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Contoh Placeholder Dasar
-
 
 Dalam dunia pengembangan .NET, membuat presentasi PowerPoint yang dinamis dan menarik merupakan persyaratan umum. Aspose.Slides untuk .NET adalah pustaka canggih yang memungkinkan pengembang untuk bekerja dengan file PowerPoint dengan lancar. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses memulai Aspose.Slides untuk .NET, dengan membagi setiap contoh menjadi beberapa langkah. Di akhir tutorial ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan kemampuan Aspose.Slides untuk .NET guna membuat presentasi yang memukau. Mari kita mulai!
 
@@ -136,11 +129,3 @@ Jika Anda memerlukan lisensi sementara, Anda dapat memintanya [Di Sini](https://
 
 ### 5. Di mana saya bisa mendapatkan dukungan atau mengajukan pertanyaan tentang Aspose.Slides untuk .NET?
 Untuk dukungan dan diskusi, Anda dapat mengunjungi forum Aspose.Slides untuk .NET [Di Sini](https://forum.aspose.com/)Ini adalah tempat yang bagus untuk mendapatkan bantuan dan terhubung dengan komunitas Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

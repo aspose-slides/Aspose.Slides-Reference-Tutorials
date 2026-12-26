@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatértékek kinyerése PowerPointból az Aspose.Slides Python használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Próbáld ki ezeket a technikákat a következő projektedben, és tárj fel új
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve hatékonyan kezelheted és kinyerheted az értékes adatokat a PowerPoint prezentációidból az Aspose.Slides Python használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel로 차트 내보내기 및 Aspose.Slides로 차트 만들기
 
 **Aspose.Slides for Java와 함께하는 마스터 데이터 시각화 기술**
@@ -303,16 +298,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Java에서 Aspose.Slides로 차트 만들기 – 차트 추가 및 검증]( /slides/java/charts-graphs/aspose-slides-java-create-validate-charts/ )
 - [Aspose.Slides Java를 사용하여 PowerPoint 차트에서 워크북 데이터 복구]( /slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/ )
 - [Aspose.Slides for Java를 사용하여 PowerPoint 차트 데이터 범위 업데이트 방법]( /slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การจัดรูปแบบข้อความภายในแถวตาราง PowerPoint โดยใช้ Aspose.Slides Python
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 นำทรัพยากรเหล่านี้ไปสู่อีกระดับและเริ่มสร้างงานนำเสนอที่สวยงามได้อย่างง่ายดาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

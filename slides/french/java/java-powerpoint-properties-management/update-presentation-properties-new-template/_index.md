@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour les propriétés de la présentation avec un nouveau modèle
 
 ## Introduction
@@ -83,11 +77,3 @@ En effet, Aspose.Slides offre des fonctionnalités et une fiabilité de niveau e
 Certes, Aspose.Slides offre de nombreuses options de personnalisation pour les propriétés de présentation, vous permettant de les adapter à vos besoins spécifiques.
 ### Où puis-je trouver du support et des ressources supplémentaires pour Aspose.Slides ?
 Vous pouvez explorer la documentation Aspose.Slides, rejoindre les forums communautaires ou contacter le support Aspose pour toute assistance ou demande de renseignements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

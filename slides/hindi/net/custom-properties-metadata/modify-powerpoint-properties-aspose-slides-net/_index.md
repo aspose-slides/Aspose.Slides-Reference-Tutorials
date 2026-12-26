@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint प्रस्तुति गुणों को कैसे संशोधित करें
 
 ## परिचय
@@ -167,11 +162,3 @@ presentation.Save(outputDir + "/DocumentProperties_out.pptx", SaveFormat.Pptx);
 - **सहयता मंच:** [Aspose समर्थन फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ पावरपॉइंट प्रस्तुतियों को स्वचालित और उन्नत बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf Formanimationseffekte in Python mit Aspose.Slides
 
 ## Einführung
@@ -155,11 +150,3 @@ Für weitere Informationen und weitere Erkundungen:
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Tutorial verfügen Sie nun über eine solide Grundlage für die Arbeit mit Präsentationsanimationen mit Aspose.Slides für Python. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

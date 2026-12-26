@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعديل نص عقدة SmartArt في PowerPoint باستخدام Python و Aspose.Slides
 
 ## مقدمة
@@ -133,11 +128,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_frame_text_out.pptx", 
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 تطبيق هذا الحل لا يُحسّن عروض PowerPoint التقديمية فحسب، بل يُبسّط أيضًا عملية تحديث المحتوى، موفرًا لك الوقت والجهد. جرّبه اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

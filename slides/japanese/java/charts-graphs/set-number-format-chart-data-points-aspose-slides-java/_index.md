@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してグラフのデータ ポイントの数値書式を設定する方法
 
 Java を使用してグラフのデータ ポイントを書式設定するのに苦労していませんか? プレゼンテーションを準備している場合でも、正確な数値形式が必要な場合でも、このチュートリアルでは、Aspose.Slides を使用してグラフのデータ ポイントを設定およびカスタマイズする方法について説明します。 
@@ -215,11 +210,3 @@ Aspose.Slides でグラフのデータポイントに数値書式を設定し、
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

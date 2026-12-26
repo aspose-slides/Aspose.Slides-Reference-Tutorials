@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai kifejezések létrehozása és exportálása MathML formátumban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -210,11 +205,3 @@ Győződjön meg arról, hogy minden függőség megfelelően van beállítva, �
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

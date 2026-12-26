@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menetapkan Aturan Penggantian Font di Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -115,11 +110,3 @@ Ini mendefinisikan rentang Unicode untuk emoji.
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

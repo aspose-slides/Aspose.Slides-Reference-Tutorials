@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm dấu đầu dòng đoạn văn trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Có, bạn có thể áp dụng các kiểu dấu đầu dòng độc đáo cho 
 Có, Aspose.Slides hỗ trợ Java 11 và các phiên bản cao hơn.
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Thăm nom [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

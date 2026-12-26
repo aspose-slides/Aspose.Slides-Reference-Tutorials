@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 애니메이션 타겟 마스터하기
 
 ## 소개
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 네, Aspose.Slides는 각 애니메이션의 지속 시간과 타이밍을 사용자 정의하는 옵션을 제공합니다.
 ### Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 탐색하다 [.NET용 Aspose.Slides 설명서](https://reference.aspose.com/slides/net/) 자세한 정보와 예를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

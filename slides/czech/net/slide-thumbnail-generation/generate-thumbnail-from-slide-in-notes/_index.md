@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování miniatury ze snímku v poznámkách
-
 
 Ve světě moderních prezentací je vizuální obsah klíčový. Vytváření poutavých snímků je nezbytné pro efektivní komunikaci. Jedním ze způsobů, jak vylepšit své prezentace, je generování miniatur ze snímků, zejména pokud chcete zdůraznit konkrétní detaily nebo sdílet přehled. Aspose.Slides for .NET je výkonný nástroj, který vám s tím může bez problémů pomoci. V tomto podrobném návodu vás provedeme procesem generování miniatur ze snímků v sekci poznámek prezentace pomocí Aspose.Slides for .NET.
 
@@ -122,11 +115,3 @@ Rozhodně! Aspose.Slides pro .NET nabízí možnosti pro přizpůsobení vzhledu
 
 ### Kde mohu získat podporu nebo další pomoc s Aspose.Slides pro .NET?
 Pomoc a možnost zapojení se do komunity Aspose můžete najít na adrese [Fórum podpory Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

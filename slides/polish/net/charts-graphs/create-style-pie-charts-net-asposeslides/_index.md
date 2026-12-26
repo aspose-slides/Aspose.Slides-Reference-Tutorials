@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i dostosowywać wykresy kołowe w prezentacjach .NET przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -241,11 +236,3 @@ Teraz wiesz, jak tworzyć i dostosowywać wykresy kołowe w prezentacjach .NET p
 Aby jeszcze lepiej poznać możliwości pakietu Aspose.Slides dla platformy .NET, warto zapoznać się z dodatkowymi funkcjami, takimi jak tworzenie innych typów wykresów lub integrowanie bardziej złożonych elementów projektu ze slajdami.
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan generáljunk bélyegképet diajegyzetekből az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -148,11 +143,3 @@ következő lépések magukban foglalhatják az Aspose.Slides további funkciói
 - [Az Aspose.Slides ingyenes próbaverziója](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes licenc az Aspose.Slides-hez](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

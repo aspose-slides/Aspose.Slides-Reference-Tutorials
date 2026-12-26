@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη επεξήγησης ντόνατ σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Επεξήγησης Ντόνατ σε Διαφάνειες Java χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να προσαρμόσω τη θέση και το μέγεθος του γραφήματος Doughnut στη διαφάνεια;
 
 Μπορείτε να αλλάξετε τη θέση και το μέγεθος του γραφήματος Doughnut τροποποιώντας τις παραμέτρους στο `addChart` μέθοδος. Οι τέσσερις αριθμοί σε αυτήν τη μέθοδο αντιστοιχούν στις συντεταγμένες X και Y της επάνω αριστερής γωνίας του γραφήματος και στο πλάτος και ύψος του, αντίστοιχα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

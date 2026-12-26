@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Grafik Serisi Çakışması Nasıl Ayarlanır
 
 ## giriiş
@@ -175,11 +170,3 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz!
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuz, Aspose.Slides for .NET kullanarak sunumlarınızdaki grafik serilerinin çakışmasını etkili bir şekilde yönetmenize yardımcı olacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

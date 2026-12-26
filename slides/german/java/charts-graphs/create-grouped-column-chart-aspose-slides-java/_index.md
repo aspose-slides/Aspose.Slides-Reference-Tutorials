@@ -51,10 +51,6 @@ url: /de/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein gruppiertes Säulendiagramm in PowerPoint mit Aspose.Slides für Java hinzufügt
 
 ## Einleitung
@@ -233,11 +229,3 @@ A5: Die Bibliothek unterstützt über **50 Diagrammtypen** und fügt kontinuierl
 - [Erstellen Sie einen Diagrammerstellungsleitfaden in Java mit Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Wie man ein Diagramm zu PowerPoint mit Aspose.Slides für Java hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animation zu PowerPoint‑Diagramm mit Aspose.Slides für Java hinzufügen – Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

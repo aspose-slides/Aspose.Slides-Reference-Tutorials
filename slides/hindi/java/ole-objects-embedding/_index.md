@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के लिए PowerPoint OLE ऑब्जेक्ट्स और एम्बेडिंग ट्यूटोरियल
 
 OLE ऑब्जेक्ट्स और Java में एम्बेडिंग के लिए हमारे Aspose.Slides ट्यूटोरियल के साथ जटिल प्रेजेंटेशन घटकों को मास्टर करें। ये विस्तृत गाइड प्रदर्शित करते हैं कि एम्बेडेड ऑब्जेक्ट्स को कैसे सम्मिलित, निकालें और हेरफेर करें, लिंक की गई फ़ाइलों को प्रबंधित करें और प्रोग्रामेटिक रूप से मिश्रित प्रेजेंटेशन के साथ काम करें। प्रत्येक ट्यूटोरियल में कार्यशील Java कोड उदाहरण शामिल हैं जो दिखाते हैं कि विभिन्न स्रोतों से एम्बेडेड सामग्री वाले समृद्ध PowerPoint दस्तावेज़ों को कैसे लागू किया जाए, इंटरैक्टिव तत्वों और बाहरी एप्लिकेशन कार्यक्षमता के साथ अपनी स्लाइड्स को कैसे बढ़ाया जाए।
@@ -44,11 +39,3 @@ Aspose.Slides for Java के साथ कस्टम CLSID सेट कर�
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

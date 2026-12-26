@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint Slaytlarında Metin Değiştirmeyi Otomatikleştirme
 **PowerPoint Otomasyonunun Gücünü Açığa Çıkarın: Aspose.Slides for Java Kullanarak Slaytlardaki Metni Verimli Şekilde Nasıl Değiştireceğinizi Öğrenin**
 
@@ -149,11 +144,3 @@ Bu kılavuzu takip ederek artık Aspose.Slides for Java kullanarak PowerPoint sl
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile PowerPoint görevlerinizi bugün otomatikleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

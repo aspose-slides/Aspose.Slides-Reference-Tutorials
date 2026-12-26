@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java 中的字體回退：逐步指南
 
 您是否正在努力確保您的簡報顯示正確的字體，尤其是在處理不同的字元集時？使用 Aspose.Slides for Java，您可以實現針對特定 Unicode 範圍自訂的自訂字體回退規則，確保無縫文字渲染。在本綜合指南中，我們將探討如何在 Aspose.Slides for Java 中設定和使用這些強大的功能。
@@ -170,11 +165,3 @@ IFontFallBackRule secondRule = new FontFallBackRule(0x3040, 0x309F, "MS Mincho, 
 - **下載**：從取得最新版本 [Aspose.Slides for Java 發布](https://releases。aspose.com/slides/java/).
 - **購買和試用**：了解如何取得許可證或試用版 [購買](https://purchase.aspose.com/buy) 和 [臨時許可證連結](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群討論 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a personalização de fontes em slides do PowerPoint usando Aspose.Slides para Python
 Descubra o poder de aprimorar os estilos de texto da sua apresentação sem esforço usando a biblioteca Aspose.Slides para Python. Este guia completo orientará você na configuração de propriedades de fonte em formas para tornar seus slides visualmente atraentes.
 
@@ -171,11 +166,3 @@ Tente implementar o que aprendeu personalizando uma apresentação para um proje
 ## Recursos
 - [Documentação do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Baixe Aspose.Slides para Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

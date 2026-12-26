@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flera stycken i Java PowerPoint
 
 ## Introduktion
@@ -121,11 +115,3 @@ Aspose.Slides stöder olika PowerPoint-format, vilket säkerställer kompatibili
 Ja, du kan ladda ner en gratis testversion [här](https://releases.aspose.com/).
 ### Hur kan jag få teknisk support om det behövs?
 Du kan få support från Aspose.Slides-communityn [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

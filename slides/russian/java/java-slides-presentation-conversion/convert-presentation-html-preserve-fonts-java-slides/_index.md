@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование презентации в HTML с сохранением оригинальных шрифтов в Java Slides
-
 
 ## Введение в преобразование презентации в HTML с сохранением исходных шрифтов в Java Slides
 
@@ -119,11 +112,3 @@ finally
 ### Как можно дополнительно настроить вывод HTML?
 
 Вы можете исследовать `HtmlOptions` класс для настройки различных аспектов вывода HTML, таких как размер слайда, качество изображения и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

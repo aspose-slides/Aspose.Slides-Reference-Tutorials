@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Folienklontechniken
 
 ##  Einführung
@@ -57,11 +51,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides Folien zwischen Präsentationen in Java 
 Klonen Sie Folien innerhalb derselben Präsentation mit Aspose.Slides für Java und unserer Anleitung. Ideal für Entwickler, die PowerPoint-Manipulationen optimieren möchten.
 ### [Folie bis zum Ende innerhalb derselben Präsentation klonen](./clone-slide-end-within-same-presentation-powerpoint/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Slides für Java eine Folie ans Ende einer Präsentation klonen. Perfekt für Java-Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

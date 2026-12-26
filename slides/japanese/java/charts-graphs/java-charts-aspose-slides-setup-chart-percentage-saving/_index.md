@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java プレゼンテーションでグラフを作成およびカスタマイズする
 
 ## 導入
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **メモリ管理**：処分する `Presentation` オブジェクトをすぐに削除してリソースを解放します。
 - **チャートの読み込みを最適化**可能な場合は、必須のグラフ要素のみをメモリに読み込みます。
 - **バッチ処理**複数のプレゼンテーションを処理する場合は、リソースの消費を効率的に管理するために、それらをバッチで処理することを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Slides를 사용하여 조직도 만들기: 종합 가이드
 조직도를 수동으로 만드는 것은 특히 대규모 팀이나 복잡한 구조의 경우 번거로울 수 있습니다. **.NET용 Aspose.Slides**이 프로세스를 효율적이고 정확하게 자동화할 수 있습니다. 이 가이드에서는 Aspose.Slides for .NET을 사용하여 기본적인 조직도를 만드는 방법을 안내합니다.
 
@@ -135,11 +130,3 @@ Aspose.Slides for .NET을 사용하여 조직도를 만드는 것은 다양한 �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 사용해 볼 준비가 되셨나요? 먼저 환경을 설정하고 Aspose.Slides를 다음 프로젝트에 통합하여 원활한 조직도를 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

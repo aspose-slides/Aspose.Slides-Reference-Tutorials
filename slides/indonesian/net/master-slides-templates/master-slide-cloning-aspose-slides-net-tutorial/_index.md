@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengkloning Slide di .NET Menggunakan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -169,11 +164,3 @@ A: Modularisasikan kode Anda, gunakan operasi asinkron jika memungkinkan, dan pa
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan Aspose.Slides untuk .NET, Anda dapat meningkatkan kemampuan presentasi dan menyederhanakan alur kerja secara signifikan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la substitution de polices dans les présentations Java avec Aspose.Slides
 
 ## Introduction
@@ -180,11 +175,3 @@ A5 : L'essai gratuit peut imposer certaines limitations de fonctionnalités, co
 - **Essai gratuit**: [Commencez ici](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Demande un](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

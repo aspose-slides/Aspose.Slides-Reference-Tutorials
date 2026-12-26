@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報投影片轉換為 GIF 格式
-
 
 ## Aspose.Slides for .NET簡介
 
@@ -141,11 +134,3 @@ class Program
 ### 在哪裡可以找到更多程式碼範例和文件？
 
 您可以在以下位置找到有關使用 Aspose.Slides for .NET 的更多程式碼範例和詳細文檔 [文件](https://reference。aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

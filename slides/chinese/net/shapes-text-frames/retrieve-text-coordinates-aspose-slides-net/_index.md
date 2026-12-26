@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 检索文本部分坐标：综合指南
 
 ## 介绍
@@ -170,11 +165,3 @@ A5：虽然 Aspose.Slides 非常强大，但非常大的文件可能需要额外
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 开始在您的项目中实施这些解决方案并探索 Aspose.Slides for .NET 的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

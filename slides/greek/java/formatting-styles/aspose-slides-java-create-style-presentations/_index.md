@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγός βήμα προς βήμα για τη δημιουργία και τη διαμόρφωση παρουσιάσεων με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **Αυτοματοποιημένη δημιουργία αναφορών**: Αυτόματη δημιουργία και διανομή αναφορών με δυναμικά δεδομένα.
 2. **Εκπαιδευτικά Εργαλεία**Αναπτύξτε εφαρμογές που δημιουργούν προσαρμοσμένες παρουσιάσεις για εκπαιδευτικούς σκοπούς.
 3. **Καμπάνιες μάρκετινγκ**Σχεδιάστε οπτικά ελκυστικές παρουσιάσεις για να υποστηρίξετε τις προσπάθειες μάρκετινγκ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

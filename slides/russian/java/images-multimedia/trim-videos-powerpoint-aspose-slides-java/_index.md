@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обрезка и добавление видео в PowerPoint с помощью Aspose.Slides для Java
 
 В сегодняшнюю цифровую эпоху создание увлекательных презентаций имеет решающее значение для привлечения внимания аудитории. Один из эффективных способов сделать это — добавить мультимедийные элементы, такие как видео. Однако интеграция видеоконтента в презентацию может быть сложной, особенно при наличии особых требований, таких как обрезка времени начала и окончания. Это руководство проведет вас через процесс использования Aspose.Slides для Java для бесшовного добавления и обрезки видео в ваши презентации PowerPoint.
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [Бесплатный пробный доступ](https://releases.aspose.com/slides/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

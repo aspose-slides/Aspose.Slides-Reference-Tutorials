@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tingkatkan Presentasi PowerPoint Anda dengan Aspose.Slides .NET: Menerapkan Efek Bevel ke Bentuk
 
 ## Perkenalan
@@ -185,12 +180,3 @@ Dalam tutorial ini, kami mengeksplorasi cara menerapkan efek bevel pada bentuk d
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis di [Uji Coba Aspose](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara:** Dapatkan lisensi sementara dari [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Forum Dukungan:** Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

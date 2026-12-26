@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Layoutformate in Java-Folien
-
 
 ## Einführung in Access-Layoutformate in Java-Folien
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Greifen Sie auf die erste
 ```
 
 Sie können dann die `IFillFormat` Und `ILineFormat` Methoden wie in den vorherigen Antworten gezeigt, um die Füll- und Linienformate der Form zu ändern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

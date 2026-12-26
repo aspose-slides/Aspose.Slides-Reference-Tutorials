@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में डेटा लेबल के लिए कॉलआउट सेट करना
-
 
 ## Aspose.Slides for Java में डेटा लेबल के लिए कॉलआउट सेट करने का परिचय
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Aspose.Slides for Java में डेटा लेबल और कॉलआउट के लिए ये कुछ सामान्य अनुकूलन विकल्प हैं। आप अपनी विशिष्ट आवश्यकताओं के अनुसार उपस्थिति को और भी अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ cột nhóm trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -246,11 +242,3 @@ A: Tham khảo tài liệu chính thức và kho mẫu: [Aspose.Slides Documenta
 - [Tạo biểu đồ PowerPoint Java – Lưu bản trình bày với biểu đồ bằng Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven dependency: Thêm và cấu hình biểu đồ trong bản trình bày bằng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Thêm hoạt ảnh cho biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

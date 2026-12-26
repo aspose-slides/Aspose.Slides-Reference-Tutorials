@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงและแก้ไขคุณสมบัติที่กำหนดเองของ PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/UpdatedProperties.pptx", SaveFormat.P
 - **เอกสารประกอบ**- [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **ซื้อ**:ซื้อลิขสิทธิ์ได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

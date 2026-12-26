@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Szöveg kiemelése PowerPointban regex használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja, hogyan manipulálhatod a PowerPoint prezentációkat az Aspose.Slides Java segítségével szövegkiemeléssel reguláris kifejezésekkel (regex). Ez az oktatóanyag végigvezet a prezentációk betöltésén, a reguláris kifejezések mintáinak összeállításán, alkalmazásukon a diákon belüli szöveg kiemelésére és a frissített fájl mentésén. A lépésről lépésre haladó útmutató követésével értékes betekintést nyerhetsz a prezentációk módosításának automatizálásába.
@@ -182,11 +177,3 @@ További kutatáshoz érdemes lehet megfontolni az Aspose.Slides Java által kí
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Kísérletezz az Aspose.Slides Java-val, és fedezd fel, hogyan alakíthatja át a munkafolyamatodat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートのデフォルトマーカー
-
 
 ## Javaスライドのチャートのデフォルトマーカーの紹介
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### データ ポイントにラベルを追加できますか?
 
 はい、データポイントにラベルを追加できます。 `IDataPoint.getLabel()` 方法を選択し、必要に応じてカスタマイズします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

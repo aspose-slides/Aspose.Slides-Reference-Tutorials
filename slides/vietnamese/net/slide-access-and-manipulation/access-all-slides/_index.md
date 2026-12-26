@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy lại tất cả các trang trình bày trong một bài thuyết trình
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -147,11 +140,3 @@ Hoàn toàn có thể. Bạn có thể thêm văn bản, hình ảnh, hình dạ
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?
 
 Để biết thêm thông tin chi tiết, tham chiếu API và ví dụ mã, bạn có thể truy cập [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

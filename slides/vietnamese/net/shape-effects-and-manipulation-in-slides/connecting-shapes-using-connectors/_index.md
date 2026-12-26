@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Kết nối các hình dạng một cách liền mạch trong .NET
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Aspose.Slides for .NET hỗ trợ kết nối nhiều hình dạng khác nhau, b
 Khám phá tài liệu Aspose.Slides để biết các phương pháp tùy chỉnh giao diện của trình kết nối, chẳng hạn như kiểu đường kẻ và màu sắc.
 ### Có diễn đàn cộng đồng nào hỗ trợ Aspose.Slides không?
 Có, bạn có thể tìm thấy sự hỗ trợ và chia sẻ kinh nghiệm của mình trong [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

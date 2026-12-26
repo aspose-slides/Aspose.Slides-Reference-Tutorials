@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar audio en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -153,11 +148,3 @@ R: ¡Por supuesto! Puedes programar y automatizar estos procesos en aplicaciones
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação do PowerPoint em Java: Extraia dados de chanfro de forma com Aspose.Slides
 
 ## Introdução
@@ -31,7 +26,6 @@ Agora, vamos passar para os pré-requisitos necessários antes de nos aprofundar
 Para implementar esse recurso, você precisará:
 - **Aspose.Slides para Java**: Uma biblioteca poderosa projetada especificamente para gerenciar arquivos do PowerPoint. A versão usada neste tutorial é `25.4` com um `jdk16` classificador.
   
-
 ### Requisitos de configuração do ambiente
 
 Certifique-se de ter a seguinte configuração em sua máquina:
@@ -190,11 +184,3 @@ R: Embora poderosos, certos efeitos complexos ou animações personalizadas pode
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

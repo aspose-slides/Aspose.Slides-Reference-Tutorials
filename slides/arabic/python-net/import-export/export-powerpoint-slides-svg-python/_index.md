@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير شرائح PowerPoint إلى SVG باستخدام Python
 ## مقدمة
 هل تبحث عن تحويل شرائح PowerPoint إلى ملفات SVG عالية الجودة برمجيًا؟ سواء كنت مطورًا تُنشئ أدوات إعداد تقارير آلية أو تحتاج إلى رسومات متجهية قابلة للتطوير للعروض التقديمية، فإن Aspose.Slides لـ Python هو الحل الأمثل لك. سيوضح لك هذا الدليل الشامل كيفية تصدير شرائح العرض التقديمي إلى SVG باستخدام Aspose.Slides، وهي مكتبة فعّالة للتعامل مع ملفات PowerPoint في Python.
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

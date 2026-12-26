@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Java Hyperlinks zu Formen in PowerPoint hinzu
 
 ## Einführung
@@ -205,11 +200,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Java Hyperlinks zu Formen in P
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieses Tutorial war hilfreich. Viel Spaß beim Programmieren und Präsentieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

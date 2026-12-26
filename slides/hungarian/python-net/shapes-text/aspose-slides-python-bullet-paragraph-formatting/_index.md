@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python elsajátítása: Diák javítása felsorolásjeles behúzással és bekezdésformázással
 
 ## Bevezetés
@@ -203,11 +198,3 @@ Következő lépések? Próbáld meg integrálni ezeket a készségeket a projek
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el útját lenyűgöző prezentációk készítéséhez még ma az Aspose.Slides segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

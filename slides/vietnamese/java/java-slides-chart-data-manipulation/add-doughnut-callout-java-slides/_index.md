@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Doughnut Callout vào Java Slides
-
 
 ## Giới thiệu về Thêm chú thích hình bánh rán trong Java Slides bằng Aspose.Slides cho Java
 
@@ -188,11 +181,3 @@ Có, bạn có thể thêm bao nhiêu điểm dữ liệu tùy ý vào biểu đ
 ### Làm thế nào để điều chỉnh vị trí và kích thước của biểu đồ Doughnut trên trang chiếu?
 
 Bạn có thể thay đổi vị trí và kích thước của biểu đồ Doughnut bằng cách sửa đổi các tham số trong `addChart` phương pháp. Bốn số trong phương pháp đó tương ứng với tọa độ X và Y của góc trên cùng bên trái của biểu đồ, chiều rộng và chiều cao của biểu đồ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 演示文稿中创建和保存自定义星形
 
 融入星形等独特形状，可以让您的演示文稿从平凡变得非凡。本教程将指导您使用 Aspose.Slides for .NET 创建和保存自定义星形几何图形，让您的演示文稿更具吸引力和视觉吸引力。
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

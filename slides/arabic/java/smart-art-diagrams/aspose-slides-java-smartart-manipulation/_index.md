@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إضافة SmartArt والتلاعب به في العروض التقديمية
 
 ## مقدمة
@@ -205,11 +200,3 @@ try {
 - [معلومات عن النسخة التجريبية المجانية](https://releases.aspose.com/slides/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

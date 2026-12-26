@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert PowerPoint to Responsive HTML with Aspose.Slides .NET: A Step-by-Step Guide
 
 ## Introduction

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat obrázky EMF do PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -144,11 +139,3 @@ Jste připraveni jít ještě dál? Prozkoumejte pokročilejší funkce Aspose.S
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k tvorbě úžasných prezentací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

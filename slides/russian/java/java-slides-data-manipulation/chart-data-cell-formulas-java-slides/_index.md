@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формулы ячеек данных диаграммы в слайдах Java
-
 
 ## Введение в формулы ячеек данных диаграммы в Aspose.Slides для Java
 
@@ -130,11 +123,3 @@ finally
 ### Как изменить тип диаграммы?
 
 Вы можете изменить тип диаграммы, используя `setChartType` метод на `IChart` объект и указание желаемого `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

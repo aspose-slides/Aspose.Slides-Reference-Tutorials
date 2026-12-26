@@ -81,10 +81,6 @@ url: /th/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าเอฟเฟกต์การเปลี่ยนสไลด์ใน Java ด้วย Aspose.Slides
 
 ## บทนำ
@@ -301,11 +297,3 @@ The `License` class loads a license file to unlock the full Aspose.Slides featur
 - [ไลบรารี Java PowerPoint: การเปลี่ยนสไลด์ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [แอนิเมชันสไลด์ขั้นสูง Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [วิธีตั้งค่าการเปลี่ยนสไลด์ใน PowerPoint ด้วย Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

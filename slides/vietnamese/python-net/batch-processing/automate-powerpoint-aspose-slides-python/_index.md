@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa bài thuyết trình PowerPoint bằng Aspose.Slides Python: Hướng dẫn xử lý hàng loạt
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A5: Cần có giấy phép hợp lệ để mở khóa đầy đủ chức năng
 - **Dùng thử miễn phí**: Hãy dùng thử các tính năng miễn phí bằng cách sử dụng phiên bản dùng thử trên [Trang phát hành của Aspose](https://releases.aspose.com/slides/python-net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nhận trợ giúp từ cộng đồng trong diễn đàn hỗ trợ của Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

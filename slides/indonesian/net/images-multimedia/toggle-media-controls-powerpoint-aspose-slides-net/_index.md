@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kontrol Media di PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan solusi ini 
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

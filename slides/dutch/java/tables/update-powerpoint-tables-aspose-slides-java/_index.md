@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabellen laden en bijwerken met Aspose.Slides in Java
 
 ## Invoering
@@ -181,11 +176,3 @@ Klaar om te beginnen? Implementeer deze oplossingen in uw projecten en zie het v
 - **Download Aspose.Slides**: Download de nieuwste versie van [hier](https://releases.aspose.com/slides/java/).
 - **Aankoop en licenties**: Voor aankoopopties, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy)Vraag een gratis proefversie of tijdelijke licentie aan om aan de slag te gaan.
 - **Steun**: Hulp nodig? Neem deel aan discussies op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

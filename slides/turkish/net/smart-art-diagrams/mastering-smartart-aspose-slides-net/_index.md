@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile SmartArt Oluşturma ve Düzen Değişikliklerinde Ustalaşma
 
 İster bir iş fikri sunuyor olun ister teknik bir seminer veriyor olun, görsel olarak çekici sunumlar oluşturmak etkili iletişim için çok önemlidir. Slaytlarınızı geliştirmenin etkili bir yolu, SmartArt grafiklerini dahil etmektir; bu, PowerPoint'te profesyonel görünümlü diyagramları zahmetsizce eklemenize olanak tanıyan bir özelliktir. Ancak, bu grafikleri daha da özelleştirmek isterseniz ne olur? Bu eğitim, sunum dosyalarını programatik olarak düzenlemek için gelişmiş bir kütüphane olan Aspose.Slides .NET'i kullanarak SmartArt düzenlerinin nasıl oluşturulacağını ve değiştirileceğini inceler.
@@ -149,11 +144,3 @@ Bu teknikleri bir sonraki sunumunuzda uygulamaya ne dersiniz? Sonuçlarınızı 
 - "Satın al": https://purchase.aspose.com/buy
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/net/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

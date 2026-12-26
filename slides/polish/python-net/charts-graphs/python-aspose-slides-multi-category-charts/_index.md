@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wielokategoriowych wykresów kolumnowych w Pythonie za pomocą Aspose.Slides
 
 ## Wstęp
@@ -199,11 +194,3 @@ A5: Wydajność może się różnić w zależności od zasobów systemowych. Aby
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem atrakcyjnych prezentacji z Aspose.Slides i Pythonem już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

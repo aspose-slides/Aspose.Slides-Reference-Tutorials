@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nó assistente ao SmartArt no Java PowerPoint
 
 ## Introdução
@@ -78,11 +72,3 @@ O Aspose.Slides é compatível com versões do PowerPoint de 97 a 2003 até a ve
 Sim, você pode personalizar a aparência usando várias propriedades e métodos fornecidos pelo Aspose.Slides.
 ### Existe algum limite para o número de nós em um SmartArt?
 O SmartArt no PowerPoint suporta um grande número de nós, mas é recomendável mantê-lo razoável para melhor legibilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

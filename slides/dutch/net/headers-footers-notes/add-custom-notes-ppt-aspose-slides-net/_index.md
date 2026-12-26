@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste notities toevoegen aan PowerPoint-dia's met Aspose.Slides voor .NET: een uitgebreide handleiding
 ## Invoering
 Verbeter je PowerPoint-presentaties door naadloos aangepaste notities toe te voegen. Of je nu een ervaren ontwikkelaar bent of net begint, deze handleiding helpt je bij het invoegen van gepersonaliseerde notities met Aspose.Slides voor .NET.
@@ -124,11 +119,3 @@ Je hebt geleerd hoe je aangepaste notities toevoegt aan PowerPoint-dia's met Asp
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

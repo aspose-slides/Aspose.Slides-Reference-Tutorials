@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a istogramma in Java Slides
-
 
 ## Introduzione al grafico a istogramma in Java Slides utilizzando Aspose.Slides
 
@@ -120,11 +113,3 @@ Un grafico a istogramma viene utilizzato per visualizzare la distribuzione dei d
 ### Posso personalizzare l'aspetto del grafico istogramma?
 
 Sì, puoi personalizzare l'aspetto del grafico, inclusi i suoi colori, le etichette e gli assi, utilizzando l'API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

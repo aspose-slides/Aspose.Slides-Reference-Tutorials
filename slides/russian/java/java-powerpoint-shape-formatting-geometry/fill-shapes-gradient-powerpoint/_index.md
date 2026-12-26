@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заливка фигур градиентом в PowerPoint
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Slides для Java — это мощный API для программн�
 Для получения поддержки посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Где можно скачать последнюю версию Aspose.Slides для Java?
 Последнюю версию можно скачать с сайта [Страница загрузки Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

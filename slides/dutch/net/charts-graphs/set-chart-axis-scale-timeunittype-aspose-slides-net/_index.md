@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de schaal van een grafiekas instelt met behulp van TimeUnitType in Aspose.Slides .NET voor tijdgebaseerde datavisualisatie
 
 ## Invoering
@@ -154,11 +149,3 @@ Experimenteer met verschillende `TimeUnitType` waarden en verken de extra functi
 - **Gratis proefperiode:** [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) 
 
 Nu u een goed begrip heeft van het instellen van de schaal van grafiekassen met behulp van TimeUnitType in Aspose.Slides voor .NET, kunt u deze kennis in uw projecten implementeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

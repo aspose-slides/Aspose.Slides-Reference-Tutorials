@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása SVG objektumból Java diákban
-
 
 ## Bevezetés a kép SVG objektumból való hozzáadásához Java Slides-ben
 
@@ -128,11 +121,3 @@ Az Aspose.Slides Java-ban számos SVG-képet képes kezelni. Azonban a nagyon na
 ### Testreszabhatom az SVG kép megjelenését, például a színeket vagy a stílusokat, miután hozzáadtam a diához?
 
 Igen, testreszabhatod az SVG kép megjelenését az Aspose.Slides for Java kiterjedt API-jával. Módosíthatod a színeket, alkalmazhatsz stílusokat és egyéb szükséges beállításokat is végezhetsz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

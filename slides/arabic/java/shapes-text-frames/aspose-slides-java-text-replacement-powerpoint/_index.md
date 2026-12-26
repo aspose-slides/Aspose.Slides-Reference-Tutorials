@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة استبدال النص في شرائح PowerPoint باستخدام Aspose.Slides لـ Java
 **إطلاق العنان لقوة أتمتة PowerPoint: تعلم كيفية استبدال النص في الشرائح بكفاءة باستخدام Aspose.Slides لـ Java**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ بأتمتة مهام PowerPoint الخاصة بك اليوم باستخدام Aspose.Slides لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modifier les couleurs des catégories de graphiques dans PowerPoint à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -166,11 +161,3 @@ Vous devriez désormais maîtriser la modification des couleurs des catégories 
 - [Accès d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

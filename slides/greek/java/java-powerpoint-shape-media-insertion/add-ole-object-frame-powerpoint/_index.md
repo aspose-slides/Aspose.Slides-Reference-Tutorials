@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου αντικειμένου OLE στο PowerPoint
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ pres.save(outPath + "OleEmbed_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να ζητήσετε υποστήριξη και βοήθεια από το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

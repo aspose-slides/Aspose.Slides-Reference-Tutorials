@@ -15,11 +15,6 @@ url: /es/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cambiar la vista de patrón de diapositivas en PowerPoint programáticamente usando Aspose.Slides para Java
 
 ## Introducción
@@ -208,11 +203,3 @@ R: Verifica que la constante del tipo de vista coincida con el modo deseado y qu
 **Última actualización:** 2026-04-12  
 **Probado con:** Aspose.Slides 25.4 para Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的檔案管理和形狀操作
 
 ## 介紹
@@ -212,11 +207,3 @@ Aspose.Slides 讓您可以輕鬆地以程式設計方式建立、編輯和操作
 
 **Q3：如果我忘記處理 Aspose.Slides 中的 Presentation 物件會發生什麼？**
 忘記處理可能會導致記憶體洩漏和資源使用效率低下，從而影響應用程式效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

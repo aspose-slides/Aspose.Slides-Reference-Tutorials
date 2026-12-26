@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاحظات معالجة الشريحة
 
 ## مقدمة
@@ -47,11 +41,3 @@
 تعرّف على كيفية إزالة الملاحظات من شريحة معينة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. اتبع دليلنا المفصل خطوة بخطوة، والذي يتضمن شفرة المصدر الكاملة، للتعامل بسلاسة مع شرائحك برمجيًا.
 ### [إزالة الملاحظات من جميع الشرائح](./remove-notes-from-all-slides/)
 تعرّف على كيفية إزالة الملاحظات من جميع شرائح عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. اتبع هذا الدليل المفصل مع أمثلة كاملة على الكود المصدري لتحقيق هدفك بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

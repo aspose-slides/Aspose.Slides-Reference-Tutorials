@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här säkrar du PDF-filer med Aspose.Slides för Java: En guide till åtkomstbehörigheter
 
 ## Introduktion
@@ -164,11 +159,3 @@ För att fortsätta utforska, överväg att experimentera med olika inställning
 - **Gratis provperiod och tillfällig licens**: [Prova Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 
 Börja säkra dina PDF-filer med trygghet med Aspose.Slides för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

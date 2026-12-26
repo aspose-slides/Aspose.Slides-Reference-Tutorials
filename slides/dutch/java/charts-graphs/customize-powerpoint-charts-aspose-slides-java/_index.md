@@ -62,10 +62,6 @@ url: /nl/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe aangepaste lijnen toe te voegen aan een Aspose Slides-diagram in Java
 
 ## Inleiding
@@ -251,11 +247,3 @@ A5: De proefversie kan watermerken toevoegen en bepaalde premium‑functies bepe
 - [Maak aangepaste grafiektrendlijnen Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Hoe PowerPoint-grafiekgegevens bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Hoe grafiektitelas rotaties in PowerPoint met Aspose.Slides voor Java: Een stapsgewijze handleiding](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

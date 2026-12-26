@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как импортировать слайды PDF в PowerPoint с помощью Python и Aspose.Slides
 
 ## Введение
@@ -151,11 +146,3 @@ with slides.Presentation() as pres:
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Надеемся, это руководство было полезным. Если у вас есть дополнительные вопросы, не стесняйтесь изучать ресурсы или взаимодействовать с сообществом Aspose на их форуме поддержки. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

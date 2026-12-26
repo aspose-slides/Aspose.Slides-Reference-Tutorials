@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลมใน PowerPoint โดยใช้ Aspose.Slides
 
 Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถสร้าง แก้ไข และจัดการการนำเสนอ PowerPoint ได้อย่างราบรื่น ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการสร้างแผนภูมิวงกลมแบบกำหนดเองใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำครอบคลุมทุกอย่างตั้งแต่การเริ่มต้นการนำเสนอไปจนถึงการเพิ่มจุดข้อมูล การจัดรูปแบบป้ายกำกับ และการบันทึกการนำเสนอขั้นสุดท้าย หากปฏิบัติตามคำแนะนำทีละขั้นตอนนี้ คุณจะสามารถสร้างแผนภูมิ PowerPoint ที่น่าสนใจได้ในเวลาไม่นาน สำหรับเอกสารประกอบโดยละเอียด
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 หากต้องการเริ่มต้นใช้งาน Aspose.Slides สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:
 
@@ -51,11 +40,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 ## ทรัพยากร
 [เอกสารประกอบ Aspose.Slides](https://docs.aspose.com/slides/net/)
 [เอกสารอ้างอิง API ของ Aspose.Slides](https://reference-aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

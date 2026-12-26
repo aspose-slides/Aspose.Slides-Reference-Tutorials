@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการจัดรูปแบบข้อความภายในตารางใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ presentation.save(dataDir + "result.pptx", SaveFormat.Pptx);
 นำเทคนิคการจัดการข้อผิดพลาด เช่น บล็อก try-catch มาใช้ในการจัดการข้อยกเว้นอย่างมีประสิทธิภาพในระหว่างการจัดการการนำเสนอ
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 เยี่ยมชม [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) และ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) สำหรับคำแนะนำ ตัวอย่าง และความช่วยเหลือจากชุมชนที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

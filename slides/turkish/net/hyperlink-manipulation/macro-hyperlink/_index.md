@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET'te Makro Köprü Tıklaması Nasıl Ayarlanır
-
 
 Modern yazılım geliştirme dünyasında, dinamik ve etkileşimli sunumlar oluşturmak önemli bir husustur. Aspose.Slides for .NET, sunumlarla sorunsuz bir şekilde çalışmanıza olanak tanıyan güçlü bir kütüphanedir. İster bir iş sunumu ister eğitim amaçlı bir slayt gösterisi oluşturuyor olun, makro köprü metni tıklamaları ayarlama yeteneği kullanıcı deneyimini büyük ölçüde iyileştirebilir. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bir makro köprü metni tıklaması ayarlama sürecinde size yol göstereceğiz. 
 
@@ -114,11 +107,3 @@ Evet, boyut, renk ve yazı tipi gibi özelliklerini ayarlayarak Otomatik Şeklin
 
 ### Aspose.Slides for .NET için yardım veya desteği nereden alabilirim?
 Sorunlarla karşılaşırsanız veya sorularınız varsa Aspose destek forumunda yardım isteyebilirsiniz [Burada](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

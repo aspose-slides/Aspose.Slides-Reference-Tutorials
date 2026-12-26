@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất âm thanh từ dòng thời gian của trang trình bày PowerPoint bằng Aspose.Slides Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A5: Hãy cân nhắc việc chia nhỏ các nhiệm vụ và xử lý các slide
 - **Mua**: Nhận giấy phép trực tiếp tại [Cửa hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**:Bắt đầu thử nghiệm với giấy phép tạm thời có sẵn trên trang web của họ.
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng và nhận hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

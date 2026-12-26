@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire les polices de PowerPoint avec Aspose.Slides pour Java : guide étape par étape
 
 À l'ère du numérique, gérer efficacement les styles de présentation est essentiel à la réussite professionnelle. Que vous souhaitiez automatiser la génération de rapports ou garantir la cohérence de votre présentation, l'extraction des polices de vos fichiers PowerPoint est essentielle. Ce guide complet vous explique comment utiliser Aspose.Slides pour Java, une bibliothèque performante conçue pour gérer les présentations PowerPoint.
@@ -184,11 +179,3 @@ A : Jeter `Presentation` objets immédiatement après utilisation et envisagez d
 - **Forum d'assistance :** Obtenez de l'aide de la communauté sur [Forums Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous améliorerez vos compétences en manipulation de fichiers PowerPoint par programmation avec Java et Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

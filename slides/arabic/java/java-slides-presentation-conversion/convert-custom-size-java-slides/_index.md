@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل باستخدام الحجم المخصص في شرائح Java
-
 
 ## مقدمة للتحويل باستخدام الحجم المخصص في شرائح Java
 
@@ -145,11 +138,3 @@ finally
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ Java؟
 
 للحصول على توثيق مفصل ومعلومات إضافية حول Aspose.Slides لـ Java، يرجى زيارة التوثيق: [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

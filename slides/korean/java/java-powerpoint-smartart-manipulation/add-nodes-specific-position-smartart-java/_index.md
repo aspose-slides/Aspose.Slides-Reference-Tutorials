@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 SmartArt의 특정 위치에 노드 추가
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Slides는 다양한 PowerPoint 형식을 지원하므로 대부분 버전
 네, Aspose.Slides는 .NET과 Python을 포함한 여러 프로그래밍 언어에 대한 라이브러리를 제공합니다.
 ### Aspose.Slides의 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

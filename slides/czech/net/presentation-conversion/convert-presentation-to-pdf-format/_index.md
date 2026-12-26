@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu PDF
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -115,11 +108,3 @@ Ano, Aspose.Slides poskytuje podporu pro mnoho animací a přechodů v PowerPoin
 ### Je k dispozici zkušební verze?
 
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro .NET z [zde](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

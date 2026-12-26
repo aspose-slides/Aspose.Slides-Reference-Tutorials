@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation des licences mesurées dans Aspose.Slides pour .NET : Guide du développeur
 
 ## Introduction
@@ -169,11 +164,3 @@ Pourquoi ne pas essayer d'implémenter des licences mesurées dans votre prochai
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide complet, vous êtes désormais prêt à implémenter des licences mesurées dans Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

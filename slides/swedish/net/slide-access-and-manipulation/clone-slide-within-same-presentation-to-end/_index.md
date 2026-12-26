@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplicera bild till slutet av befintlig presentation
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -104,11 +97,3 @@ Ja, Aspose.Slides stöder olika PowerPoint-format, inklusive PPT, PPTX, PPS med 
 ### Kan jag ändra bildinnehåll med Aspose.Slides?
 
 Absolut! Med Aspose.Slides kan du inte bara duplicera bilder utan även manipulera deras innehåll, såsom text, bilder, former och animationer, programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

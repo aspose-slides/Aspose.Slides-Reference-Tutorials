@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형 축소판 만들기
 
 ## 소개
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 물론입니다! Aspose.Slides 무료 체험판을 다음에서 다운로드할 수 있습니다. [여기](https://releases.aspose.com/) 그 특징과 역량을 평가합니다.
 ### Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose.Slides에 대한 질문이 있거나 도움이 필요하면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

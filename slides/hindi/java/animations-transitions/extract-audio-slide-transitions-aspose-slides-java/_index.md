@@ -37,11 +37,6 @@ url: /hi/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # स्लाइड ट्रांज़िशन से Aspose Slides का उपयोग करके ऑडियो PowerPoint निकालें
 
 यदि आपको स्लाइड ट्रांज़िशन से **extract audio PowerPoint** फ़ाइलें निकालनी हैं, तो आप सही जगह पर हैं। इस ट्यूटोरियल में हम Aspose Slides for Java का उपयोग करके ट्रांज़िशन से जुड़ी ध्वनि को निकालने के सटीक चरणों को दिखाएंगे। अंत तक, आप प्रोग्रामेटिक रूप से उन ऑडियो बाइट्स को प्राप्त कर किसी भी Java एप्लिकेशन में पुन: उपयोग कर सकेंगे।
@@ -205,11 +200,3 @@ A: सुनिश्चित करें कि PPTX फ़ाइल भ्�
 - [Aspose.Slides for Java का उपयोग करके PowerPoint हाइपरलिंक से ऑडियो निकालें: एक पूर्ण गाइड](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Aspose.Slides Java का उपयोग करके PowerPoint टाइमलाइन से ऑडियो निकालें: चरण‑दर‑चरण गाइड](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [स्लाइड ट्रांज़िशन जोड़ें – Aspose.Slides for Java ट्यूटोरियल्स](/slides/java/animations-transitions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

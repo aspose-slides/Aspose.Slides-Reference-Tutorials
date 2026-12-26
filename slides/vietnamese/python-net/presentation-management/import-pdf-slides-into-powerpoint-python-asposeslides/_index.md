@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhập các slide PDF vào PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Slides, chẳng 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Nếu bạn có thêm câu hỏi, hãy thoải mái khám phá các tài nguyên hoặc tham gia cộng đồng Aspose trên diễn đàn hỗ trợ của họ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

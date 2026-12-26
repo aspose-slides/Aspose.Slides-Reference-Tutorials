@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső árnyékeffektusok alkalmazása Java PowerPointban
 
 ## Bevezetés
@@ -122,11 +116,3 @@ Igen, az Aspose.Slides for Java-t bármilyen Java IDE-vel használhatod, példá
 Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 ### Hol találok további példákat és dokumentációt az Aspose.Slides-hez?
 További példákat és részletes dokumentációt talál a következő címen: [Aspose.Slides dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

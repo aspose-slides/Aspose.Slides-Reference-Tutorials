@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к слайду по последовательному индексу
-
 
 ## Введение в слайд Access по последовательному индексу
 
@@ -94,11 +87,3 @@ Aspose.Slides для .NET предлагает широкий спектр фу�
 ### Как я могу узнать больше об автоматизации PowerPoint с помощью Aspose.Slides?
 
 Чтобы узнать больше об автоматизации PowerPoint с помощью Aspose.Slides, вы можете изучить подробную документацию и примеры кода, доступные на их сайте. [документация](https://reference.aspose.com/slides/net/) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

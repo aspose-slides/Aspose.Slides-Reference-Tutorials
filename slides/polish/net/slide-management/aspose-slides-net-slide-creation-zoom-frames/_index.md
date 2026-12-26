@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia slajdów i ramek powiększania za pomocą Aspose.Slides .NET dla ulepszonych prezentacji
 
 ## Wstęp
@@ -189,11 +184,3 @@ A: Aby zapewnić zgodność, testuj prezentację w różnych wersjach programu P
 - [Zakup](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

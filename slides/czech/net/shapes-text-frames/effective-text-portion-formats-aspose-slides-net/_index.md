@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí textových a porčních formátů v PowerPointu s Aspose.Slides pro .NET
 ## Tvary a textové rámečky
 **Aktuální URL:** mastering-text-part-formátů-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides podporuje různé formáty jako PPT, PPTX a další, což zajišť
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro .NET a získejte plnou kontrolu nad prezentacemi v PowerPointu programově!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

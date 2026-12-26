@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides för Java: Implementera bildmanipulation
 
 ## Introduktion
@@ -33,7 +28,6 @@ Innan vi går in på kod, låt oss gå igenom vad du behöver för att konfigure
 ### Nödvändiga bibliotek och versioner
 - **Aspose.Slides för Java**Se till att du har version 25.4 eller senare, kompatibel med JDK16.
   
-
 ### Krav för miljöinstallation
 - Du bör ha ett Java Development Kit (JDK) installerat på din maskin (helst JDK16 för att matcha bibliotekets krav).
 - En integrerad utvecklingsmiljö (IDE) som IntelliJ IDEA eller Eclipse kan vara fördelaktig.
@@ -193,12 +187,3 @@ I den här handledningen har vi utforskat grunderna i att konfigurera Aspose.Sli
 - [Ladda ner](https://releases.aspose.com/slides/java/)
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et personnaliser des formes et des cadres de texte dans .NET avec Aspose.Slides
 
 ## Introduction
@@ -140,11 +135,3 @@ Pour explorer davantage les capacités d'Aspose.Slides, pensez à vous plonger d
    
 2. **Comment enregistrer la présentation après avoir apporté des modifications ?**
    - Utilisez `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

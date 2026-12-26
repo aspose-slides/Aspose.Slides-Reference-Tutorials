@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Data Visualization: Creating a Bubble Chart with Error Bars Using Aspose.Slides .NET
 
 ## Introduction
@@ -221,11 +216,3 @@ For optimal performance when working with Aspose.Slides:
 By following this guide, you've learned how to create and customize a bubble chart with error bars in PowerPoint using Aspose.Slides and C#. This skill will enhance your ability to present data effectively, making your presentations more informative and engaging. Explore further by experimenting with different chart types and customization options offered by the Aspose.Slides library.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将数学表达式导出为 LaTeX
 
 ## 介绍
@@ -165,11 +160,3 @@ string latexString = mathParagraph.ToLatex();
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 开始掌握数学演示的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε ενσωματωμένες ιδιότητες στο PowerPoint
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ System.out.println("Title : " + documentProperties.getTitle());
 Ναι, μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και να αποκτήσετε πρόσβαση σε φόρουμ υποστήριξης στο [Ιστότοπος Aspose](https://reference.aspose.com/slides/java/).
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides για Java;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

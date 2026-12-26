@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálás egyéni mérettel Java Slides-ben
-
 
 ## Bevezetés az Egyéni mérettel konvertálásba Java Slides-ben
 
@@ -145,11 +138,3 @@ Természetesen! Egyéni képméretet is beállíthat a használatával `setImage
 ### Hol találok további információt az Aspose.Slides for Java-ról?
 
 A részletes dokumentációért és az Aspose.Slides for Java programról további információkért kérjük, látogassa meg a dokumentációt: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

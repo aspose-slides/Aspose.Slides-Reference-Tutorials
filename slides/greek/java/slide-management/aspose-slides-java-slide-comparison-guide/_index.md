@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μάθετε να συγκρίνετε διαφάνειες σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -155,11 +150,3 @@ for (int i = 0; i < presentation1.getMasters().size(); i++) {
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中保持文本平整
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides for Java 是一个 Java API，使开发人员能够以编程方式
 是的，您可以购买许可证 [这里](https://purchase。aspose.com/buy).
 ### 我可以在哪里获得 Aspose.Slides for Java 的社区支持？
 加入 Aspose.Slides 社区论坛 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

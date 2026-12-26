@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák klónozása az Aspose.Slides for Python használatával
 
 ## Hogyan klónozhatunk egy diát egyik prezentációból a másikba az Aspose.Slides segítségével Pythonban
@@ -157,11 +152,3 @@ Készen állsz a következő lépésre? Kísérletezz különböző konfiguráci
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezen technikák elsajátításával fejleszteni fogod a prezentációk hatékony és precíz kezelésének képességét. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

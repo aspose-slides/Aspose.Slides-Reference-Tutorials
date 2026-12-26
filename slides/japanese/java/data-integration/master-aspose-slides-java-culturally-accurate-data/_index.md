@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: 優先カルチャの設定と、カルチャの正確性を確保するためのスプレッドシートの数式計算
 
 ## 導入
@@ -184,11 +179,3 @@ A: 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/java/)
 - **ダウンロード**最新バージョンを入手する [Aspose.Slides リリース](https://releases。aspose.com/slides/java/).
 - **購入**ライセンスを購入する [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアル**Aspose をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

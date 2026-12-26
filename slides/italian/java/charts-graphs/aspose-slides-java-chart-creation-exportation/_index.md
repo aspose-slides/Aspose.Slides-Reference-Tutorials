@@ -71,11 +71,6 @@ url: /it/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Esporta il grafico in Excel e crea grafici con Aspose.Slides
 
 **Padroneggia le tecniche di visualizzazione dei dati con Aspose.Slides per Java**
@@ -304,16 +299,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Crea grafico in Java con Aspose.Slides – Aggiungi e valida i grafici](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Recupera dati della cartella di lavoro dai grafici PowerPoint usando Aspose.Slides Java](/slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/)
 - [Come aggiornare l'intervallo dati di un grafico PowerPoint usando Aspose.Slides per Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

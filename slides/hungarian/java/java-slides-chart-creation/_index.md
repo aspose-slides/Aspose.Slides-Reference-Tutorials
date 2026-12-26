@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák diagram létrehozása
-
 
 Készen állsz arra, hogy felszabadítsd a dinamikus diagramok erejét a Java diáidban? Az Aspose.Slides for Java segítségével könnyedén készíthetsz lebilincselő diagramokat. Ez az átfogó útmutató végigvezet a legfontosabb lépéseken, a telepítéstől a diagram tökéletesítéséig.
 
@@ -43,11 +36,3 @@ Tanuld meg, hogyan hozhatsz létre szóródási diagramokat Java nyelven az Aspo
 Tanuld meg, hogyan szabhatsz testre diagramokat Java Slides-ben az Aspose.Slides for Java használatával. Fedezd fel a második diagram lehetőségeit és javítsd a prezentációidat.
 ### [Fa térképdiagram Java diákban](./tree-map-chart-java-slides/)
 Fatérképes diagramok létrehozása Java diákban az Aspose.Slides for Java használatával. Lépésről lépésre útmutató forráskóddal a hierarchikus adatok vizualizálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

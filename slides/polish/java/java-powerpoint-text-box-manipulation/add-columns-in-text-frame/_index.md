@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie kolumn w ramce tekstowej za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -89,11 +83,3 @@ Tak, możesz pobrać bezpłatną wersję próbną [Tutaj](https://releases.aspos
 Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/slides/java/).
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Możesz szukać wsparcia w społeczności [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

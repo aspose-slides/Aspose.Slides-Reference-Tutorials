@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trimma ljud i PowerPoint med Aspose.Slides för Java
 
 Förbättra dina PowerPoint-presentationer genom att effektivt trimma ljudklipp med Aspose.Slides för Java. Oavsett om du skapar företagspresentationer eller utbildningsmaterial är det viktigt att hantera ljud smidigt för att bibehålla publikens engagemang.
@@ -163,11 +158,3 @@ A: Besök [Asposes webbplats](https://purchase.aspose.com/temporary-license/) oc
 - **Stöd:** Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för stöd från samhället och myndigheterna.
 
 Nu när du är utrustad kan du tryggt trimma ljudklipp i PowerPoint-presentationer med Aspose.Slides för Java. Lycka till med presentationerna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

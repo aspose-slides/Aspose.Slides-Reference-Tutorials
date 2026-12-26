@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Mini Catatan Anak SmartArt
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Ya, Aspose.Slides dirancang untuk menangani tugas otomatisasi PowerPoint tingkat
 Tentu saja! Aspose.Slides menyediakan dukungan komprehensif untuk membuat dan memanipulasi diagram SmartArt dengan berbagai tingkat kerumitan.
 ### Apakah Aspose.Slides menawarkan dukungan teknis untuk pengembang?
 Ya, Aspose.Slides menyediakan dukungan teknis khusus untuk pengembang melalui [forum](https://forum.aspose.com/c/slides/11) dan saluran lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikuj slajd na końcu istniejącej prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -104,11 +97,3 @@ Tak, Aspose.Slides obsługuje różne formaty PowerPoint, w tym PPT, PPTX, PPS i
 ### Czy mogę modyfikować zawartość slajdów za pomocą Aspose.Slides?
 
 Oczywiście! Aspose.Slides pozwala nie tylko duplikować slajdy, ale także programowo manipulować ich zawartością, taką jak tekst, obrazy, kształty i animacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

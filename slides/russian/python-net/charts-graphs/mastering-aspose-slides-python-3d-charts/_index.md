@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides на Python: создание и настройка 3D-диаграмм для динамических презентаций
 
 ## Введение
@@ -206,11 +201,3 @@ def set_series_overlap_and_save(presentation):
 ## Раздел часто задаваемых вопросов
 1. **Как установить Aspose.Slides для Python?**
    - Использовать `pip install aspose.slides` чтобы добавить его в свою среду.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

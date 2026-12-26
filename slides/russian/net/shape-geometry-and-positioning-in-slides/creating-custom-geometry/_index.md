@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательской геометрии на C# с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -102,11 +96,3 @@ private static GeometryPath CreateStarGeometry(float outerRadius, float innerRad
 Обратитесь за помощью и взаимодействуйте с сообществом [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Где я могу купить Aspose.Slides для .NET?
 Вы можете купить Aspose.Slides для .NET [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

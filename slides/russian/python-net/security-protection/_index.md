@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по безопасности и защите PowerPoint для Aspose.Slides Python
 
 Научитесь защищать документы PowerPoint с помощью наших всеобъемлющих учебных пособий по безопасности Aspose.Slides для разработчиков Python. Эти подробные руководства показывают, как реализовать защиту паролем, применять цифровые подписи, управлять шифрованием документов и контролировать разрешения на редактирование программным способом. Каждое учебное пособие содержит рабочие примеры кода Python для распространенных сценариев безопасности, помогая вам создавать приложения, которые поддерживают конфиденциальность и целостность данных, поддерживая при этом надлежащее сотрудничество в области контента презентации.
@@ -53,11 +48,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

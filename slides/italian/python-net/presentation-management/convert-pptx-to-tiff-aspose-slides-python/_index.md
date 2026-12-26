@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti PPTX in TIFF con Aspose.Slides per Python
 
 ## Introduzione
@@ -86,11 +81,3 @@ Converti e salva la presentazione in formato TIFF utilizzando Aspose `save` meto
 ```python
 presentation.save(output_directory + "convert_to_tiff_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

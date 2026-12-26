@@ -74,11 +74,6 @@ url: /el/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε το χρώμα γραμματοσειράς του υπομνήματος στο Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -263,12 +258,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Βελτιώνοντας τα γραφήματα PowerPoint: Προσαρμογή γραμματοσειράς & άξονα με Aspose.Slides for Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: Οδηγός Δυναμικών Πλαισίων Κειμένου & Προσαρμογής Γραμματοσειράς](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Κινούμενα Γραφήματα PowerPoint με Aspose.Slides for Java – Οδηγός Βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

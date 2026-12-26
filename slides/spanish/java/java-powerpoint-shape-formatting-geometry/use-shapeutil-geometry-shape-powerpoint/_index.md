@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilice ShapeUtil para formas geométricas en PowerPoint
 
 ## Introducción
@@ -83,11 +77,3 @@ Aspose.Slides ofrece una versión de prueba gratuita, que puedes descargar desde
 El `ShapeUtil` La clase en Aspose.Slides proporciona métodos de utilidad para trabajar con formas, como convertir rutas gráficas en rutas geométricas.
 ### ¿Dónde puedo obtener soporte para Aspose.Slides?
 Puede obtener ayuda de la [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

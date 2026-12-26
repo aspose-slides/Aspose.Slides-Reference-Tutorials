@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG-exporten onder de knie krijgen met Aspose.Slides voor .NET: handleiding voor het opmaken van vormen en tekst
 
 ## Invoering
@@ -177,11 +172,3 @@ A: Let op ontbrekende lettertypen en zorg ervoor dat alle bronnen (afbeeldingen,
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog aan uw SVG-reis met Aspose.Slides en verbeter de kwaliteit van uw presentatieprojecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

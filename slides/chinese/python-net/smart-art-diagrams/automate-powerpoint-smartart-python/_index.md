@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 通过 Python 自动创建和修改 PowerPoint SmartArt
 ## 介绍
 想要通过自动化 SmartArt 图形来提升 PowerPoint 演示文稿的质量吗？本教程将指导您使用 Aspose.Slides for Python，这是一个功能强大的库，可以简化 Microsoft Office 自动化。学习完本指南后，您将了解如何轻松地在 SmartArt 图表中添加和修改节点。
@@ -135,11 +130,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **免费试用：** [Aspose 免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

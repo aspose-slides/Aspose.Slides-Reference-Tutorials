@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des valeurs de police efficaces dans Java PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ Vous pouvez implémenter des mécanismes de gestion des erreurs, tels que des bl
 Oui, Aspose.Slides vous permet d'accéder aux valeurs de police à partir de présentations protégées par mot de passe, à condition que vous fournissiez les informations d'identification correctes.
 ### Existe-t-il des limitations concernant les propriétés de police qui peuvent être récupérées ?
 Aspose.Slides offre des fonctionnalités étendues pour la récupération des propriétés des polices, couvrant la plupart des aspects courants du formatage. Cependant, certaines fonctionnalités avancées ou spécialisées des polices peuvent ne pas être accessibles par cette méthode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

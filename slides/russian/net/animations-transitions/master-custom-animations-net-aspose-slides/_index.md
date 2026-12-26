@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение пользовательских эффектов анимации в презентациях с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [Скачать](https://releases.aspose.com/slides/net/)
 - [Покупка](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

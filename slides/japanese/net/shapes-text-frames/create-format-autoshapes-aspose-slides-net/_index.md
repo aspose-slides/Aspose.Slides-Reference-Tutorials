@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint でのオートシェイプの作成と書式設定: ステップバイステップ ガイド
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションでオートシェイプを作成およびカスタマイズできるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

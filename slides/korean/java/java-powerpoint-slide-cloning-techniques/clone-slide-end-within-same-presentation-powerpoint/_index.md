@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동일한 프레젠테이션 내에서 슬라이드를 끝까지 복제
 
 ## 소개
@@ -72,11 +66,3 @@ Aspose.Slides for Java는 유료 라이브러리이지만 다운로드할 수 �
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java를 사용하여 프레젠테이션을 PDF로 변환할 수 있나요?
 네, Aspose.Slides for Java는 프레젠테이션을 PDF를 포함한 다양한 형식으로 변환하는 기능을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

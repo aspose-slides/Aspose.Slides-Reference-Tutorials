@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer des objets OLE dans PowerPoint à l'aide d'Aspose.Slides .NET : Guide du développeur
 
 ## Introduction
@@ -116,11 +111,3 @@ Découvrez comment enregistrer votre présentation modifiée dans un format souh
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 pres.Save(outputDir + "SetFileTypeForAnEmbeddingObject.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

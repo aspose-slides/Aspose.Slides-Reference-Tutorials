@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドに矢印型の線を追加する
 
 ## 導入
@@ -82,11 +76,3 @@ Aspose.Slides はさまざまな PowerPoint 形式をサポートし、異なる
 はい、TextFrame を作成し、それに応じてプロパティを設定することで、行にテキストを追加できます。
 ### Aspose.Slides に関するその他のリソースやサポートはどこで見つかりますか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) サポートと探索のために [ドキュメント](https://reference.aspose.com/slides/java/) 詳細情報については。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

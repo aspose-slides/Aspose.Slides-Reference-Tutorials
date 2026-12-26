@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 在 HTML 中嵌入字體
 
 ## 介紹
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持或聯繫 Aspose 支援尋求專業協助。
 ### 我可以購買 Aspose.Slides for Java 的臨時授權嗎？
 是的，你可以從 [購買頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

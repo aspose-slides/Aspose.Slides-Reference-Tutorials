@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonovat snímek a jeho hlavní snímek v jiné prezentaci pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -189,11 +184,3 @@ Neváhejte a použijte toto řešení ve svých projektech a uvidíte, jak vylep
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

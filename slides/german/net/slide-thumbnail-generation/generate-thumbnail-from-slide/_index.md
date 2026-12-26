@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generieren Sie Folienminiaturen mit Aspose.Slides für .NET
-
 
 In der Welt digitaler Präsentationen ist die Erstellung ansprechender und informativer Folienvorschaubilder unerlässlich, um die Aufmerksamkeit Ihres Publikums zu gewinnen. Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, mit der Sie in Ihren .NET-Anwendungen Vorschaubilder aus Folien erstellen können. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie dies mit Aspose.Slides für .NET erreichen.
 
@@ -114,12 +107,3 @@ Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET erhalten
 
 ### Wie erhalte ich Support für Aspose.Slides für .NET, wenn ich auf Probleme stoße oder Fragen habe?
 Sie können Hilfe suchen und an Diskussionen im Aspose Community Support Forum teilnehmen [Hier](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

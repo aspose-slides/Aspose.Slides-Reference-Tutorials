@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a optimalizovat vlastnosti zkosení tvaru pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -150,11 +145,3 @@ Prozkoumejte další funkce Aspose.Slides pro další přizpůsobení vašich pr
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomůže efektivně používat Aspose.Slides pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

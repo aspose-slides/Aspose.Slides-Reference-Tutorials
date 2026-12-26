@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pemformatan PowerPoint dengan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -132,11 +127,3 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

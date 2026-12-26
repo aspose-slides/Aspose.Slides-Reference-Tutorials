@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 사용자 정의 및 서식
-
 
 이 글에서는 Aspose.Slides for Java를 사용하여 Java 슬라이드를 사용자 정의하고 서식을 지정하는 방법을 자세히 알아보겠습니다. 숙련된 개발자든 Java 프레젠테이션을 처음 접하는 초보자든, 이 튜토리얼 목록은 Aspose.Slides의 잠재력을 최대한 활용하는 데 도움이 될 것입니다. |
 
@@ -57,11 +50,3 @@ Aspose.Slides for Java를 사용하여 Java 슬라이드의 글꼴 속성을 설
 Aspose.Slides for Java로 차트를 더욱 멋지게 만들어 보세요. Java 슬라이드에서 위치 축을 설정하고, 멋진 프레젠테이션을 만들고, 차트 레이아웃을 간편하게 맞춤 설정하는 방법을 알아보세요.
 ### [Java 슬라이드에서 회전 각도 설정](./setting-rotation-angle-java-slides/)
 Aspose.Slides for Java를 사용하여 Java 슬라이드를 최적화하세요. 텍스트 요소의 회전 각도를 설정하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में बहु-स्तरीय बुलेट पॉइंट कैसे बनाएं
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Slides का उपयोग करते समय, इन प्रद
 ## संसाधन
 
 - **प्रलेखन**विस्तृत गाइड और API संदर्भ यहां देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

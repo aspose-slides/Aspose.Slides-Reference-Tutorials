@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Durchlaufen von SmartArt in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -164,11 +159,3 @@ Entdecken Sie im nächsten Schritt weitere Funktionen von Aspose.Slides, indem S
 - **Support-Forum**: [Aspose.Slides Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, das volle Potenzial von Aspose.Slides in Ihren Python-Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

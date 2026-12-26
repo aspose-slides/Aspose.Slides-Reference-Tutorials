@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia háttérszínének beállítása Aspose.Slides Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -156,11 +151,3 @@ V5: Igen, iterálja a diákat a következővel: `pres.getSlides().get_Item(index
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezen technikák elsajátításával jó úton haladsz afelé, hogy kihasználd az Aspose.Slides Java előnyeit a prezentációk hatékony automatizálásához és testreszabásához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επαληθεύσετε τη μορφή του PowerPoint χωρίς φόρτωση χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ else
 - **Δωρεάν δοκιμή**Ξεκινήστε με τη δωρεάν δοκιμαστική περίοδο που είναι διαθέσιμη στο [Λήψεις Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια για εκτεταμένες δοκιμές από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Για τυχόν ερωτήσεις ή προβλήματα, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

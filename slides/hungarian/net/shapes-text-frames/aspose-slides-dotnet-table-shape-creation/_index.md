@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok és alakzatok létrehozása PowerPointban az Aspose.Slides for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -89,11 +84,3 @@ Végül mentsd el a prezentációdat:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/CreateTable_Out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como alterar o eixo da categoria do gráfico no PowerPoint usando Aspose.Slides para Python: um guia passo a passo
 
 ## Introdução
@@ -160,11 +155,3 @@ Experimente implementar essas mudanças no seu próximo projeto do PowerPoint e 
 - **Comprar uma licença:** [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Comece aqui](https://releases.aspose.com/slides/python-net/) / [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

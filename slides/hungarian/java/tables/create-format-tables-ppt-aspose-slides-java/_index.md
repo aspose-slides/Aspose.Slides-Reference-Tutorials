@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és formázhat táblázatot PowerPointban az Aspose.Slides for Java használatával
 A táblázatok létrehozása a PowerPoint-prezentációkban elengedhetetlen készség az adatok világos és hatékony rendszerezéséhez. Az Aspose.Slides Java-verziójának erejével programozottan automatizálhatja ezt a folyamatot, így időt takaríthat meg, és biztosíthatja a prezentációk egységességét. Ez a lépésről lépésre szóló útmutató végigvezeti Önt egy táblázat létrehozásán, a szegélyek testreszabásán és PPTX fájlként történő mentésén az Aspose.Slides segítségével.
 
@@ -167,11 +162,3 @@ További információkért tekintse meg ezeket a forrásokat:
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió letöltés](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

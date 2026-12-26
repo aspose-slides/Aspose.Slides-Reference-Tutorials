@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεση σχημάτων χρησιμοποιώντας τοποθεσίες σύνδεσης στο PowerPoint
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ if (ellipse.getConnectionSiteCount() > (wantedIndex & 0xFFFFFFFFL))
 Ναι, διατίθενται προσωρινές άδειες για σκοπούς δοκιμών και αξιολόγησης. Μπορείτε να αποκτήσετε μία [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Slides για Java;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από τον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

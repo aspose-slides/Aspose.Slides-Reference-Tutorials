@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 表格中的文本垂直对齐
 
 ## 介绍
@@ -162,11 +157,3 @@ A5：始终有效地管理资源并利用社区论坛获得支持 [Aspose 论坛
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for Python 创建引人注目的演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

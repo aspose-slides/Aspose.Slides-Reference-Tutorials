@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 및 Aspose.Slides를 사용한 PowerPoint 메타데이터 자동화: 단계별 가이드
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides를 .NET 애플리케이션과 통합하면 프레젠테이션 속�
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

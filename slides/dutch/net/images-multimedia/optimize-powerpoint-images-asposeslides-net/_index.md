@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-afbeeldingen optimaliseren met Aspose.Slides .NET
 
 ## Invoering
@@ -83,11 +78,3 @@ Met deze functie kunt u afbeeldingen in een PowerPoint-presentatie comprimeren d
 ```csharp
 string presentationName = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: PowerPoint prezentációk animálása Pythonban
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Most már felvértezve magad az Aspose.Slides Pythonhoz való hatékony használ
 ### Következő lépések
 - Kísérletezz animációk és effektek hozzáadásával a diákhoz.
 - Fedezze fel az Aspose.Slides további funkcióit, hogy még jobbá tegye prezentációit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

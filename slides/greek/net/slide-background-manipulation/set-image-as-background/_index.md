@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εικόνας ως φόντου διαφάνειας χρησιμοποιώντας το Aspose.Slides
-
 
 Στον κόσμο του σχεδιασμού και της αυτοματοποίησης παρουσιάσεων, το Aspose.Slides για .NET είναι ένα ισχυρό και ευέλικτο εργαλείο που επιτρέπει στους προγραμματιστές να χειρίζονται εύκολα παρουσιάσεις PowerPoint. Είτε δημιουργείτε προσαρμοσμένες αναφορές, είτε εκπληκτικές παρουσιάσεις, είτε αυτοματοποιείτε τη δημιουργία διαφανειών, το Aspose.Slides για .NET είναι ένα πολύτιμο πλεονέκτημα. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας δείξουμε πώς να ορίσετε μια εικόνα ως φόντο διαφάνειας χρησιμοποιώντας αυτήν την αξιοσημείωτη βιβλιοθήκη.
 
@@ -123,11 +116,3 @@ pres.Save(dataDir + "ContentBG_Img_out.pptx", SaveFormat.Pptx);
 ### 5. Προσφέρει το Aspose.Slides για .NET δοκιμαστική έκδοση;
 
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET από τον ιστότοπο στη διεύθυνση [αυτός ο σύνδεσμος](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

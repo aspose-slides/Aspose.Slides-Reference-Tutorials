@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขข้อมูลแผนภูมิในเวิร์กบุ๊กภายนอกใน Java Slides
-
 
 ## บทนำเกี่ยวกับการแก้ไขข้อมูลแผนภูมิในเวิร์กบุ๊กภายนอกใน Java Slides
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### ฉันจะทำให้กระบวนการนี้เป็นแบบอัตโนมัติสำหรับการนำเสนอหลาย ๆ ครั้งได้อย่างไร
 
 คุณสามารถสร้างลูปในการประมวลผลการนำเสนอหลายรายการ โหลดแต่ละรายการ ทำการเปลี่ยนแปลงตามต้องการ และบันทึกการนำเสนอที่แก้ไขทีละรายการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní ověřování formátu PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -168,11 +163,3 @@ tomto tutoriálu jste se naučili, jak efektivně ověřovat formáty prezentac�
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste nyní vybaveni k efektivnější práci s formáty prezentací ve vašich projektech v Javě pomocí Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

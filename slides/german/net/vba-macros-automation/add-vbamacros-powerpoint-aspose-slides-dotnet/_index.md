@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides .NET VBA-Makros zu PowerPoint hinzu: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +165,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für .NET VBA-M
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Dieser Leitfaden ermöglicht Ihnen die effektive Integration von VBA-Makros in PowerPoint-Präsentationen mit Aspose.Slides für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

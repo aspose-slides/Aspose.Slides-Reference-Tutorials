@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 FODP 格式轉換為其他演示格式
-
 
 在當今數位時代，處理各種演示格式是一項常見的任務，效率是關鍵。 Aspose.Slides for .NET 提供了強大的 API，使這一過程變得無縫。在本逐步教學中，我們將指導您使用 Aspose.Slides for .NET 將 FODP 格式轉換為其他簡報格式的過程。無論您是經驗豐富的開發人員還是剛入門，本指南都將幫助您充分利用這個強大的工具。
 
@@ -95,11 +88,3 @@ Aspose.Slides for .NET 支援各種簡報格式，包括 PPTX、PPT、ODP、PDF 
 ### 6. 在哪裡可以找到 Aspose.Slides for .NET API 的詳細文件？
 
 您可以在 API 文件網站上找到有關 Aspose.Slides for .NET API 的綜合文件： [Aspose.Slides for .NET API 文檔](https://reference.aspose.com/slides/net/)。該文件提供了有關 API 的深入信息，包括類別、方法、屬性和使用範例，對於希望充分利用 Aspose.Slides for .NET 的全部功能的開發人員來說，它是寶貴的資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

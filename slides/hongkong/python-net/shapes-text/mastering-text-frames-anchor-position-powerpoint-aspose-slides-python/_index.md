@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中設定文字方塊的錨點位置
 
 ## 介紹
@@ -148,11 +143,3 @@ portion.text = "A quick brown fox jumps over the lazy dog. A quick brown fox jum
 ```python
 # 定義輸出目錄並儲存簡報\presentation.save(“YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

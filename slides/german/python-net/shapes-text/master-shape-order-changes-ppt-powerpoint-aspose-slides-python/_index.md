@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen von Formreihenfolgeänderungen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -175,11 +170,3 @@ A5: Verwenden Sie APIs, um die Aspose.Slides-Funktionalität mit Ihrer vorhanden
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

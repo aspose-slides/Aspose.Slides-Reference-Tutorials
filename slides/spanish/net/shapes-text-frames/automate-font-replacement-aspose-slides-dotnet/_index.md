@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar el reemplazo de fuentes en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -172,11 +167,3 @@ A5: ¡Por supuesto! Visita [Foro de soporte de Aspose](https://forum.aspose.com/
 - **Prueba gratuita**Pruebe Aspose.Slides con una prueba de 30 días [aquí](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Adquirir una licencia temporal para realizar pruebas extendidas [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**: Obtenga ayuda de la comunidad Aspose en [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

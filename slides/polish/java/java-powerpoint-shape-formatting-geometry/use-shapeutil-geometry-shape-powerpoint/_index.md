@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj ShapeUtil do kształtu geometrycznego w programie PowerPoint
 
 ## Wstęp
@@ -83,11 +77,3 @@ Aspose.Slides oferuje bezpłatną wersję próbną, którą można pobrać ze st
 Ten `ShapeUtil` Klasa w Aspose.Slides udostępnia metody narzędziowe do pracy z kształtami, takie jak konwersja ścieżek graficznych na ścieżki geometryczne.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides?
 Możesz uzyskać wsparcie od [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

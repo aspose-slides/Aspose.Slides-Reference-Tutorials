@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งแผนภูมิแบบกระจายใน PowerPoint โดยใช้ Python และ Aspose.Slides
 
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการถ่ายทอดข้อมูลเชิงลึกที่ขับเคลื่อนด้วยข้อมูลอย่างมีประสิทธิภาพ ด้วยการเพิ่มขึ้นของการแสดงภาพข้อมูล การผสานรวมแผนภูมิแบบไดนามิก เช่น แผนภูมิแบบกระจายในงานนำเสนอของคุณจึงไม่เคยง่ายอย่างนี้มาก่อนด้วยเครื่องมือเช่น Aspose.Slides สำหรับ Python บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและปรับแต่งแผนภูมิแบบกระจายในงานนำเสนอ PowerPoint ด้วย Python
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามบทช่วยสอนนี้ คุณก็สามารถสร้างงานนำเสนอที่มีชีวิตชีวาและดึงดูดสายตาด้วย Python โดยใช้ Aspose.Slides ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

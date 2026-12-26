@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình ngôi sao tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Java
 ## Giới thiệu
 Việc tạo các bài thuyết trình PowerPoint hấp dẫn về mặt thị giác thường liên quan đến các hình dạng tùy chỉnh thu hút sự chú ý và truyền tải hiệu quả thông điệp của bạn. Nếu bạn đang muốn kết hợp các đường dẫn hình ngôi sao độc đáo vào các slide của mình bằng Java, hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình với thư viện Aspose.Slides mạnh mẽ.
@@ -164,11 +159,3 @@ A3: Lặp qua các slide bằng cách sử dụng `pres.getSlides()` và áp d�
 
 **Câu hỏi 4: Làm thế nào để thay đổi màu sắc của hình ngôi sao?**
 A4: Sử dụng cài đặt định dạng điền của Aspose.Slides để tùy chỉnh màu sắc và kiểu dáng sau khi tạo hình dạng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

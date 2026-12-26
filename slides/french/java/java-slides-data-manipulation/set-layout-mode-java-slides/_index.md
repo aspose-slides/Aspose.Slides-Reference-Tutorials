@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le mode de mise en page dans les diapositives Java
-
 
 ## Introduction à la définition du mode de mise en page dans les diapositives Java
 
@@ -103,11 +96,3 @@ Oui, vous pouvez personnaliser la position et la taille du graphique dans la dia
 ### Où puis-je trouver plus d'informations sur Aspose.Slides pour Java ?
 
 Vous pouvez trouver plus d'informations sur Aspose.Slides pour Java dans le [documentation](https://reference.aspose.com/slides/java/)Il comprend des références API détaillées et des exemples pour vous aider à travailler efficacement avec des diapositives et des graphiques en Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

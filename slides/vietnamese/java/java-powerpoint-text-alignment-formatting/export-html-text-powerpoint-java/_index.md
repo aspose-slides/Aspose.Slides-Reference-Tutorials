@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất văn bản HTML trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Có, bạn có thể chỉ định slide theo chỉ mục hoặc phạm vi cho h
 Có, bạn cần có giấy phép hợp lệ để sử dụng Aspose.Slides trong các ứng dụng thương mại.
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Slides ở đâu?
 Ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

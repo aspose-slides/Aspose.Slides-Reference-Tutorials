@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć tabele w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -171,11 +166,3 @@ Gratulacje! Teraz wiesz, jak tworzyć i dostosowywać tabele w programie PowerPo
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for .NET i przenieś swoje prezentacje na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí písem v PowerPointu: Komplexní průvodce úpravou odstavců pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -171,11 +166,3 @@ A: Ujistěte se, že jsou zadaná písma nainstalována ve vašem systému nebo 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento návod pomohl. Pokud máte jakékoli dotazy nebo potřebujete další pomoc, neváhejte se na nás obrátit prostřednictvím fóra podpory!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

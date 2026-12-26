@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen maken en opmaken in Java met Aspose.Slides
 
 **Beheers presentatieautomatisering met Aspose.Slides voor Java: maak efficiënt mappen, instantiëer presentaties en voeg professioneel geformatteerde ellipsvormen toe**
@@ -213,11 +208,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Slides voor Java inst
 - "Aspose.Slides voor Java"
 - "Mappen aanmaken in Java"
 - "Vormen opmaken met Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

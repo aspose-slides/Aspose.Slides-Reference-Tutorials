@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Gambar sebagai Latar Belakang Slide menggunakan Aspose.Slides
-
 
 Dalam dunia desain dan otomatisasi presentasi, Aspose.Slides for .NET adalah alat yang hebat dan serbaguna yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint dengan mudah. Baik Anda membuat laporan yang disesuaikan, membuat presentasi yang memukau, atau mengotomatiskan pembuatan slide, Aspose.Slides for .NET adalah aset yang berharga. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara mengatur gambar sebagai latar belakang slide menggunakan pustaka yang luar biasa ini.
 
@@ -123,11 +116,3 @@ Aspose.Slides untuk .NET terutama dirancang untuk lingkungan Windows. Untuk macO
 ### 5. Apakah Aspose.Slides untuk .NET menawarkan versi uji coba?
 
 Ya, Anda bisa mendapatkan uji coba gratis Aspose.Slides untuk .NET dari situs web di [tautan ini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Δημιουργία και βελτίωση παρουσιάσεων PowerPoint
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - Εξερευνήστε την αυτοματοποίηση της δημιουργίας διαφανειών για επαναλαμβανόμενες αναφορές ή πίνακες ελέγχου.
 
 Είστε έτοιμοι να πάτε το παιχνίδι των παρουσιάσεών σας στο επόμενο επίπεδο;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

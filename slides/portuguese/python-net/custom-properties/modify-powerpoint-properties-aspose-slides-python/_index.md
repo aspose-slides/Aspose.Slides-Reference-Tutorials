@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como modificar as propriedades de uma apresentação do PowerPoint usando Aspose.Slides em Python
 
 ## Introdução
@@ -148,11 +143,3 @@ Explore recursos adicionais do Aspose.Slides, como manipulação de slides ou co
 - **Licença de compra:** [Compre Aspose.Slides](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Iniciar teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

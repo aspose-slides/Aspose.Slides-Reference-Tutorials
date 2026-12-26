@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere fotogrammi audio alle diapositive della presentazione utilizzando Aspose.Slides
 
 ## Introduzione
@@ -71,11 +65,3 @@ Sì, puoi esplorare le funzionalità di Aspose.Slides per .NET con [prova gratui
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per cercare assistenza e interagire con la comunità.
 ### Come posso acquistare Aspose.Slides per .NET?
 Puoi acquistare la biblioteca da [Negozio Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

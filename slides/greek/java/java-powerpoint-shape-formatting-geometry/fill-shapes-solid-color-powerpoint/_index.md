@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γέμισμα σχημάτων με συμπαγές χρώμα στο PowerPoint
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ presentation.save(dataDir + "RectShpSolid_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Ιστότοπος Aspose](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και υποστήριξη;
 Λεπτομερής τεκμηρίωση είναι διαθέσιμη στο [Ιστότοπος Aspose](https://reference.aspose.com/slides/java/)και μπορείτε να αναζητήσετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

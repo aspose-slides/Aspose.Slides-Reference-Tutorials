@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SWF formátumba konvertálás Java Slides-ben
-
 
 ## Bevezetés a PowerPoint prezentációk SWF formátumba konvertálásához Java-ban az Aspose.Slides használatával
 
@@ -132,11 +125,3 @@ Igen, az Aspose.Slides különféle kimeneti formátumokat támogat, beleértve 
 ### Hogyan kezelhetem a konvertálás során fellépő hibákat?
 
 A konverziós folyamat során esetlegesen előforduló kivételek kezelésére try-catch blokkokat használhatsz. A konkrét hibakezelési ajánlásokért mindenképpen ellenőrizd az Aspose.Slides dokumentációját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Préserver les polices d'origine - Convertir une présentation en HTML
-
 
 Dans ce guide complet, nous vous expliquerons comment conserver les polices d'origine lors de la conversion d'une présentation au format HTML avec Aspose.Slides pour .NET. Nous vous fournirons le code source C# nécessaire et vous expliquerons chaque étape en détail. À la fin de ce tutoriel, vous serez en mesure de garantir que les polices de votre document HTML converti restent fidèles à la présentation d'origine.
 
@@ -106,12 +99,3 @@ Aspose.Slides pour .NET est principalement destiné aux présentations PowerPoin
 ### Q5 : Où puis-je accéder à des ressources et à un soutien supplémentaires ?
 
 Vous trouverez davantage de documentation, de tutoriels et d'assistance sur le site web d'Aspose. Visitez [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/) pour des informations détaillées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

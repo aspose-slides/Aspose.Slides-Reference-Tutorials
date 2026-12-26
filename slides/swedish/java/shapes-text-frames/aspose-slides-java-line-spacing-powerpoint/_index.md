@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra radavstånd i PowerPoint-presentationer med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -142,11 +137,3 @@ A5: Övervaka minnesanvändningen, optimera antalet bilder som laddas samtidigt 
 - **Ladda ner**Hämta de senaste biblioteksversionerna från [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/java/).
 - **Köpa**Läs mer om köpalternativ på [Köp Aspose.Slides](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa funktioner med en tillfällig licens genom att besöka [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

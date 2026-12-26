@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Bir PowerPoint Slaydından Light Rig Verilerini Nasıl Alırsınız
 
 ## giriiş
@@ -154,11 +149,3 @@ Aspose.Slides for Java'yı kullanarak PowerPoint slaytlarından ışık teçhiza
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java anlayışınızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastera Aspose.Slides för dynamiska PowerPoint-former
 ## Skapa och formatera bilder i Python: En omfattande guide
 ### Introduktion
@@ -152,11 +147,3 @@ Att bemästra skapandet och formateringen av former med Aspose.Slides för Pytho
    - Ja, använd `FillType.GRADIENT` i stället för `FILL_TYPE.SOLID`.
 3. **Vad händer om mina former överlappar varandra?**
    - Justera formens positioner eller lagerordningen med hjälp av z-ordningsegenskapen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

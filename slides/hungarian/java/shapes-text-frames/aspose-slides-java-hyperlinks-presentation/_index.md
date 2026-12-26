@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Java-ban: Hiperhivatkozások hozzáadása prezentációkban
 
 Üdvözlünk átfogó útmutatónkban, amely bemutatja, hogyan használhatod ki az Aspose.Slides for Java erejét hiperhivatkozások létrehozásához és formázásához PowerPoint-bemutatókon belül. Akár tapasztalt fejlesztő vagy, akár most kezded, ez az oktatóanyag mindent felvértez veled, amire szükséged van a diák programozott fejlesztéséhez.
@@ -210,11 +205,3 @@ A: Gyakori problémák közé tartozik a helytelen URL-formázás és a színbe�
 
 **K: Hol találok további példákat az Aspose.Slides Java-beli használatára?**
 A: Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és kódmintákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

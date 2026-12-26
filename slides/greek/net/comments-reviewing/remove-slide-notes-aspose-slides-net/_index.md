@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε σημειώσεις από μια συγκεκριμένη διαφάνεια χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -138,11 +133,3 @@ mgr.RemoveNotesSlide();
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για .NET σήμερα και μεταμορφώστε τον τρόπο που διαχειρίζεστε τις παρουσιάσεις PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

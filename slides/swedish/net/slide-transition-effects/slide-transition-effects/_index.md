@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Övergångseffekter för bild i Aspose.Slides
 
 # Övergångseffekter för bild i Aspose.Slides
@@ -126,11 +120,3 @@ Har du frågor eller behöver du support? Besök Aspose.Slides-forumet: [Stöd](
 
 ### Finns det en gratis testversion av Aspose.Slides för .NET?
    Ja, du kan prova Aspose.Slides för .NET genom att ladda ner en gratis testversion från den här länken: [Gratis provperiod](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

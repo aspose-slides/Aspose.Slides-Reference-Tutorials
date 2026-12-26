@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí dynamických tabulek v PowerPointu pomocí Aspose.Slides pro Javu: Podrobný návod
 
 V dnešním světě založeném na datech může schopnost vytvářet vizuálně poutavé prezentace výrazně zlepšit sdělení. Ať už prezentujete prodejní zprávy nebo aktualizace projektů, uspořádání informací do dynamických tabulek zajišťuje přehlednost a efektivní komunikaci. Tato podrobná příručka vás provede používáním Aspose.Slides pro Javu k snadnému vytváření a formátování tabulek v PowerPointových snímcích.
@@ -222,11 +217,3 @@ V tomto tutoriálu jste se naučili, jak vytvářet a formátovat tabulky v Powe
 ## Zdroje
 - [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)
 - [Stáhněte si Aspose.Slides pro verze Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

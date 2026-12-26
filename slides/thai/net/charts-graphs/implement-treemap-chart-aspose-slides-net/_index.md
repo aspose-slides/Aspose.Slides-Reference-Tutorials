@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการนำแผนภูมิ TreeMap มาใช้งานในงานนำเสนอของคุณโดยใช้ Aspose.Slides .NET
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตาเป็นสิ่งสำคัญสำหรับการดึงดูดความสนใจของผู้ชมและถ่ายทอดข้อมูลที่ซับซ้อนได้อย่างมีประสิทธิภาพ เครื่องมืออันทรงพลังอย่างหนึ่งสำหรับจุดประสงค์นี้คือแผนภูมิ TreeMap ซึ่งสามารถช่วยให้คุณนำเสนอข้อมูลตามลำดับชั้นในรูปแบบที่เข้าใจง่าย ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการเพิ่มแผนภูมิ TreeMap ลงในงานนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides .NET ซึ่งเป็นไลบรารีอเนกประสงค์ที่ออกแบบมาเพื่อลดความซับซ้อนในการทำงานกับงานนำเสนอด้วยโปรแกรม
@@ -166,11 +161,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/Treemap.pptx", SaveFormat.Pptx);
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้งานแผนภูมิ TreeMap ในการนำเสนอโดยใช้ Aspose.Slides .NET ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

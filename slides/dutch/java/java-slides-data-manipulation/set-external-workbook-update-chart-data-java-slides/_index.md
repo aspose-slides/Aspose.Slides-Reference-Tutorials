@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe werkmap instellen met bijgewerkte grafiekgegevens in Java-dia's
-
 
 ## Inleiding tot het instellen van een externe werkmap met bijgewerkte grafiekgegevens in Java-dia's
 
@@ -107,11 +100,3 @@ Ja, u kunt het uiterlijk van de grafiek aanpassen, inclusief de titel, labels, k
 ### Waar kan ik meer documentatie en bronnen vinden voor Aspose.Slides voor Java?
 
 Voor gedetailleerde documentatie en aanvullende bronnen, bezoek de Aspose.Slides voor Java-documentatie op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

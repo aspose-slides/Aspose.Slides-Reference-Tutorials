@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Воронкообразная диаграмма в слайдах Java
-
 
 ## Введение в создание воронкообразной диаграммы в Aspose.Slides для Java
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### Могу ли я экспортировать диаграмму в другие форматы, например PDF или изображение?
 
 Да, Aspose.Slides для Java позволяет экспортировать презентацию с диаграммой Funnel Chart в различные форматы, включая PDF, форматы изображений и т. д. Вы можете использовать `SaveFormat` параметры для указания желаемого выходного формата при сохранении презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

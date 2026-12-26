@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Thuộc tính tùy chỉnh và Siêu dữ liệu của PowerPoint cho Aspose.Slides .NET
 
 Hướng dẫn về thuộc tính tùy chỉnh của chúng tôi trình bày cách quản lý siêu dữ liệu tài liệu bằng Aspose.Slides trong .NET. Những hướng dẫn thực tế này chỉ cho bạn cách đọc và viết các thuộc tính tài liệu tích hợp, tạo các trường siêu dữ liệu tùy chỉnh, triển khai các hệ thống phân loại và tận dụng siêu dữ liệu để quản lý tài liệu. Mỗi hướng dẫn bao gồm các ví dụ mã C# đang hoạt động cho các tình huống siêu dữ liệu phổ biến, giúp bạn xây dựng các ứng dụng duy trì thông tin trình bày toàn diện để tổ chức và tìm kiếm tốt hơn.
@@ -59,11 +54,3 @@ Tìm hiểu cách cập nhật theo chương trình các thuộc tính trình b�
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

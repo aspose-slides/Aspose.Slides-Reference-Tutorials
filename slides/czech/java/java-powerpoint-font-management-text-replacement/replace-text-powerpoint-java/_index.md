@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahrazení textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -88,11 +82,3 @@ Stáhněte si soubor JAR z [stránka ke stažení](https://releases.aspose.com/s
 Ano, Aspose.Slides pro Javu je navržen tak, aby efektivně zvládal velké a složité prezentace.
 ### Kde najdu další příklady a dokumentaci?
 Podrobnou dokumentaci a příklady naleznete na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

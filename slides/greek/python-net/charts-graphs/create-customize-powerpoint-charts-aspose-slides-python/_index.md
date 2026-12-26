@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τη δημιουργία και την προσαρμογή γραφημάτων στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - "Προσαρμογή γραφήματος PowerPoint"
 - "δημιουργία γραφημάτων στο PowerPoint χρησιμοποιώντας Python"
 - "Βελτίωση παρουσίασης σε Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

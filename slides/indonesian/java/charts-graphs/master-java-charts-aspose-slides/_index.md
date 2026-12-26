@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Pengelolaan Bagan dalam Presentasi Java dengan Aspose.Slides
 
 **Perkenalan**
@@ -200,11 +195,3 @@ A4: Gunakan struktur data yang efisien, minimalkan pembuatan objek yang tidak di
 
 **Q5: Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**
 A5: Itu [Dokumentasi Aspose](https://reference.aspose.com/slides/java) menawarkan panduan dan contoh yang komprehensif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

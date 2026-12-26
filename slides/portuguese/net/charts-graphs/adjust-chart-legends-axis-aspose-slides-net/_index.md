@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ajustar legendas de gráficos e valores de eixo usando Aspose.Slides .NET
 
 Deseja aprimorar o apelo visual das suas apresentações do PowerPoint ajustando as legendas dos gráficos e os valores dos eixos? Seja você um desenvolvedor que deseja criar relatórios dinâmicos ou alguém encarregado de aprimorar a estética das apresentações, dominar esses recursos do Aspose.Slides para .NET pode ser transformador. Este tutorial o guiará pelo uso do Aspose.Slides .NET para ajustar o tamanho da fonte das legendas e configurar os valores mínimos e máximos dos eixos verticais em seus gráficos.
@@ -173,11 +168,3 @@ Pronto para levar suas habilidades de apresentação para o próximo nível? Exp
 - [Teste grátis](https://releases.aspose.com/slides/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

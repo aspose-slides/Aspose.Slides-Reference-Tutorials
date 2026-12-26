@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्टआर्ट में विशिष्ट स्थान पर चाइल्ड नोड तक पहुँचें
 
 ## परिचय
@@ -106,11 +100,3 @@ Aspose.Slides विभिन्न स्मार्टआर्ट लेआ�
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose समुदाय मंच](https://forum.aspose.com/c/slides/11) या व्यापक संदर्भ लें [प्रलेखन](https://reference.aspose.com/slides/java/).
 ### क्या मैं Aspose.Slides for Java के लिए पूर्ण लाइसेंस खरीद सकता हूँ?
 हां, आप यहां से पूर्ण लाइसेंस खरीद सकते हैं। [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

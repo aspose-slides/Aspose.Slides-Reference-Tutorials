@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Presentasi PowerPoint dengan Teks Berformat
 
 Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat, memanipulasi, dan mengonversi presentasi PowerPoint tanpa memerlukan Microsoft PowerPoint. Contoh ini menunjukkan cara membuat presentasi sederhana yang berisi bentuk persegi panjang dengan paragraf teks yang diformat.
@@ -19,11 +13,6 @@ Kode tersebut membuat presentasi baru, menambahkan bentuk persegi panjang ke sli
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -53,11 +42,3 @@ Kode tersebut membuat presentasi baru, menambahkan bentuk persegi panjang ke sli
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

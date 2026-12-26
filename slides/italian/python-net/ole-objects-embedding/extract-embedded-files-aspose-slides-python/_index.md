@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre file incorporati da oggetti OLE in PowerPoint utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -189,11 +184,3 @@ Sì, Aspose.Slides supporta vari ambienti Python. Consulta la documentazione per
 - [Download di prova gratuito](https://releases.aspose.com/slides/python-net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

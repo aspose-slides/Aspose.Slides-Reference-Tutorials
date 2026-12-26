@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でスタイリッシュなノート書式設定を追加する
-
 
 プレゼンテーションの世界では、伝える内容だけでなく、どのように提示するかも重要です。スタイリッシュな注釈の書式設定は、プレゼンテーションのインパクトを大きく左右します。Aspose.Slides for .NET を使えば、箇条書きや記号を使ったスタイリッシュな注釈を追加することで、PowerPoint プレゼンテーションを簡単に魅力的にすることができます。このステップバイステップガイドでは、PowerPoint スライドにスタイリッシュな注釈の書式設定を追加する手順を詳しく説明します。
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NETは商用ライブラリであり、フル機能を使用�
 
 ### Aspose.Slides for .NET 用のコミュニティ フォーラムやサポートはありますか?
 はい、Aspose.Slides for .NETコミュニティフォーラムでヘルプを求めたり、ディスカッションに参加したりできます。 [ここ](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

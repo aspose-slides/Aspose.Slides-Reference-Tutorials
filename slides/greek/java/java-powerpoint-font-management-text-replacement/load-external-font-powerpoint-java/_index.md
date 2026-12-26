@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση εξωτερικής γραμματοσειράς στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -71,11 +65,3 @@ finally
 Εφόσον το αρχείο γραμματοσειράς είναι σε μορφή TrueType (.ttf) και εντός εύλογων ορίων μεγέθους, θα πρέπει να μπορείτε να το φορτώσετε με επιτυχία.
 ### Επηρεάζει η φόρτωση εξωτερικών γραμματοσειρών τη συμβατότητα της παρουσίασης με διαφορετικές εκδόσεις του PowerPoint;
 Όχι, η παρουσίαση παραμένει συμβατή σε διαφορετικές εκδόσεις του PowerPoint, εφόσον οι γραμματοσειρές είναι ενσωματωμένες ή φορτωμένες εξωτερικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

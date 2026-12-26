@@ -7,12 +7,6 @@ weight: 16
 url: /net/shape-geometry-and-positioning-in-slides/removing-segments-geometry-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Shape Segments - Aspose.Slides .NET Tutorial
 
 ## Introduction
@@ -76,11 +70,3 @@ Implement proper error handling using try-catch blocks.
 No, the changes are irreversible after saving. Consider saving backups before modification.
 ### Where can I seek additional support or assistance?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

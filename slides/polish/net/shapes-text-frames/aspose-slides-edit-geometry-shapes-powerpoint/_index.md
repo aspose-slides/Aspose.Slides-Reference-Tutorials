@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj edycję kształtów geometrycznych w programie PowerPoint za pomocą Aspose.Slides dla .NET | Samouczek C#
 
 ## Wstęp
@@ -213,11 +208,3 @@ O: Aspose.Slides obsługuje szeroką gamę kształtów, jednak niektóre niestan
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie społeczności**: [Forum slajdów Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

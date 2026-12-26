@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مستطيل منسق في PowerPoint
 
 ## مقدمة
@@ -99,11 +93,3 @@ Aspose.Slides for Java هي مكتبة تسمح للمطورين بإنشاء ع
 نعم التخلص منها `Presentation` يساعد الكائن على تحرير الموارد وتجنب تسرب الذاكرة.
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Slides لـ Java؟
 الوثائق متاحة [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

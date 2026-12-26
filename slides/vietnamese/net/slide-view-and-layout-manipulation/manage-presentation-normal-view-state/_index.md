@@ -7,18 +7,10 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bài thuyết trình ở trạng thái xem bình thường
-
 
 Cho dù bạn đang tạo một bài thuyết trình bán hàng năng động, một bài giảng giáo dục hay một hội thảo trên web hấp dẫn, thì các bài thuyết trình là nền tảng của giao tiếp hiệu quả. Microsoft PowerPoint từ lâu đã là phần mềm được sử dụng để tạo các bản trình chiếu tuyệt đẹp. Tuy nhiên, khi nói đến việc quản lý các bài thuyết trình theo chương trình, thư viện Aspose.Slides for .NET chứng tỏ là một công cụ vô giá. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng Aspose.Slides for .NET để quản lý các bài thuyết trình ở trạng thái xem bình thường, cho phép bạn tạo, sửa đổi và cải thiện các bài thuyết trình của mình một cách liền mạch.
 
-   
 ## Thiết lập môi trường phát triển
 
 Trước khi đi sâu vào những phức tạp của việc quản lý bài thuyết trình bằng Aspose.Slides cho .NET, bạn sẽ cần thiết lập môi trường phát triển của mình. Sau đây là những gì bạn cần làm:
@@ -129,11 +121,3 @@ Bạn có thể truy cập tài liệu toàn diện về Aspose.Slides cho .NET 
 
 ## Phần kết luận
 Trong hướng dẫn này, chúng tôi đã khám phá cách quản lý các bài thuyết trình ở trạng thái xem bình thường bằng Aspose.Slides for .NET. Với các tính năng mạnh mẽ của nó, bạn có thể tạo, sửa đổi và cải thiện các bài thuyết trình theo chương trình, đảm bảo nội dung của bạn thu hút khán giả một cách hiệu quả. Cho dù bạn là người thuyết trình chuyên nghiệp hay nhà phát triển làm việc trên các ứng dụng liên quan đến thuyết trình, Aspose.Slides for .NET là cổng thông tin của bạn để quản lý bài thuyết trình liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

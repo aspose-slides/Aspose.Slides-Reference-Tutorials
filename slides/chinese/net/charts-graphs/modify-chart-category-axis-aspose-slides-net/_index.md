@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 修改 PowerPoint 中的图表分类轴
 
 ## 介绍
@@ -111,11 +106,3 @@ using (Presentation presentation = new Presentation(dataDir + "/ExistingChart.pp
     // 保存更新的演示文稿
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε την εφεδρική γραμματοσειρά σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python
 ## Εισαγωγή
 Κατά τη δημιουργία παρουσιάσεων, είναι ζωτικής σημασίας να διασφαλίσετε ότι το κείμενό σας εμφανίζεται σωστά σε διαφορετικές γλώσσες και σύνολα χαρακτήρων. Αυτό μπορεί να είναι δύσκολο όταν ορισμένες γραμματοσειρές δεν υποστηρίζουν συγκεκριμένα εύρη Unicode. **Aspose.Slides για Python**, μπορείτε να διαχειριστείτε αποτελεσματικά τους κανόνες εφεδρικής γραμματοσειράς για να διατηρήσετε την οπτική ακεραιότητα των διαφανειών σας ανεξάρτητα από τους χαρακτήρες που χρησιμοποιούνται.
@@ -106,11 +101,3 @@ with slides.Presentation() as presentation:
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

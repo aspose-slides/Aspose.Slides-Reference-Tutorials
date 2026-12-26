@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 노트를 TIFF로 변환
-
 
 ## Java 슬라이드 노트를 TIFF로 변환하는 방법 소개
 
@@ -96,11 +89,3 @@ finally
 ### Java용 Aspose.Slides에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java API 참조 페이지에서 포괄적인 문서와 코드 예제를 살펴볼 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

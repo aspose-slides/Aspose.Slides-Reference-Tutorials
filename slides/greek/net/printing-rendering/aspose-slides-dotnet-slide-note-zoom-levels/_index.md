@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις προβολές διαφανειών και σημειώσεων: Ορισμός και προσαρμογή επιπέδων ζουμ στο PowerPoint με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ presentation.Save(outputDir + "/Zoom_out.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή**: Δοκιμή λειτουργιών με το [δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια για αξιολόγηση από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Για βοήθεια, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak łączyć kształty za pomocą łączników w programie PowerPoint z Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ Następne kroki: Rozważ zapoznanie się z zaawansowanymi funkcjami, takimi jak 
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

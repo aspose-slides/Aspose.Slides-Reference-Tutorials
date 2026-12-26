@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة التوقيعات الرقمية إلى PowerPoint باستخدام Aspose.Slides
 
 ## مقدمة
@@ -70,11 +64,3 @@ using (Presentation pres = new Presentation())
 الوثائق متاحة [هنا](https://reference.aspose.com/slides/net/).
 ### هل تحتاج إلى الدعم أو لديك أسئلة إضافية؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

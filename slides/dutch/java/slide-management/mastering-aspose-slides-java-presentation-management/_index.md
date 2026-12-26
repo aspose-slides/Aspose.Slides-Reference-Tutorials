@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: PowerPoint-presentaties beheren en optimaliseren
 
 ## Invoering
@@ -213,11 +208,3 @@ Ontdek meer geavanceerde functies door in de [Aspose.Slides-documentatie](https:
 
 1. **V: Hoe ga ik om met uitzonderingen bij het werken met Aspose.Slides?**
    - A: Gebruik try-catch-finally-blokken om uitzonderingen te beheren en ervoor te zorgen dat bronnen correct worden verwijderd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

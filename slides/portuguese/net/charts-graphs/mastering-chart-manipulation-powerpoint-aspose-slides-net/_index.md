@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de gráficos no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -163,11 +158,3 @@ Explore outros recursos, como transições de slides ou animações, para aprimo
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para dominar a manipulação de gráficos no PowerPoint com o Aspose.Slides .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

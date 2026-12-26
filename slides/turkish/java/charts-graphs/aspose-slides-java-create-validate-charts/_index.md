@@ -62,11 +62,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.Slides kullanarak kümelenmiş sütun grafiği ekleme
 
 Bugünün veri odaklı dünyasında, bilgiyi grafiklerle görselleştirmek, ham sayıları net içgörülere dönüştürmek için gereklidir. Programlı olarak bir PowerPoint sunusuna **kümelenmiş sütun grafiği** eklemeniz gerekiyorsa, Aspose.Slides for Java, PowerPoint'i hiç açmadan grafik oluşturmanıza, yapılandırmanıza ve doğrulamanıza olanak tanıyan temiz, tamamen yönetilen bir API sunar. Raporlama motoru, eğitim uygulaması veya gerçek zamanlı bir gösterge paneli oluşturuyor olsanız da, bu öğretici sizi kütüphane kurulumundan sununun son halini kaydetmeye kadar her adımda yönlendirir.
@@ -251,17 +246,8 @@ C: Java sürümü çapraz platformdur ve Windows, Linux ve macOS'ta çalışır.
 **Test Edildi:** Aspose.Slides for Java 25.4  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.Slides ile Grafik Oluşturma: Kapsamlı Rehber](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'te Grafik Düzenleri Oluşturma ve Doğrulama | SEO Optimize Rehber](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Aspose.Slides for Java Kullanarak Sunularda Grafik Ekleme ve Yapılandırma](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

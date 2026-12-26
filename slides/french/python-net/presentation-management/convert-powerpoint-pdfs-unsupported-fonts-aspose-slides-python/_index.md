@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir des présentations PowerPoint en PDF avec des polices non prises en charge avec Aspose.Slides pour Python
 
 ## Introduction
@@ -170,11 +165,3 @@ Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus
    - Oui, Aspose.Slides prend en charge divers formats d'exportation tels que PPTX, XLSX, etc.
 4. **Que faire si ma présentation contient des images ou des fichiers multimédias ?**
    - Aspose.Slides gère efficacement les médias intégrés dans les présentations lors de la conversion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

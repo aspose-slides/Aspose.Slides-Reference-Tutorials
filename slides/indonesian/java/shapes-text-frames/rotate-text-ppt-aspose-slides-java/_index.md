@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Teks di PowerPoint menggunakan Aspose.Slides untuk Java: Panduan Lengkap
 ## Perkenalan
 Ingin menambahkan sentuhan kreatif pada presentasi PowerPoint Anda? Memutar teks dapat membuat slide Anda lebih menarik dan memikat secara visual, terutama saat Anda perlu memasukkan lebih banyak informasi ke dalam ruang terbatas atau menyorot bagian tertentu. Dalam tutorial ini, kami akan memandu Anda memutar teks di PowerPoint menggunakan Aspose.Slides untuk Java.
@@ -171,11 +166,3 @@ A5: Aplikasi dapat berjalan pada platform apa pun yang mendukung Java, termasuk 
 - **Uji Coba Gratis:** [Coba Sekarang](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

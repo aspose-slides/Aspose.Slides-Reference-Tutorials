@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 擷取段落矩形座標
 
 ## 介紹
@@ -131,11 +126,3 @@ RectangleF rect = paragraph.GetRect();
 - [免費試用版](https://releases.aspose.com/slides/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

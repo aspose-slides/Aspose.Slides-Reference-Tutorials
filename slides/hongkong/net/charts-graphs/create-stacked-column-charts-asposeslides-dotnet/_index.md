@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 建立基於百分比的堆積長條圖
 
 ## 介紹
@@ -186,11 +181,3 @@ A2：它支援餅圖、長條圖、長條圖、折線圖等各種圖表。
 
 **問題 3：如何開始使用 Aspose.Slides for .NET？**
 A3：依照上面所述使用 NuGet 或 .NET CLI 安裝程式庫。按照我們的文件建立您的第一個圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

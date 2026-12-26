@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sorok és oszlopok váltása egy diagramban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Fedezze fel az Aspose.Slides további funkcióit, például animációk hozzáad
 - Ingyenes próbaverzió: [Próbáld ki az Aspose.Slides-t Java-ban](https://releases.aspose.com/slides/java/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

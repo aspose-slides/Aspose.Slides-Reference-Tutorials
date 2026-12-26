@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csúszdahozzáférés és -kezelés
 
 ## Bevezetés:
@@ -52,11 +46,3 @@ Tanuld meg, hogyan állíthatod be a diák pozícióját a prezentációkban az 
 Tanuld meg, hogyan törölhetsz PowerPoint diákat lépésről lépésre az Aspose.Slides for .NET segítségével. Útmutatónk világos utasításokat és teljes forráskódot tartalmaz, amely segít programozottan eltávolítani a diákat a szekvenciális indexük alapján.
 ### [Dia törlése hivatkozáson keresztül](./remove-slide-using-reference/)
 Tanulja meg, hogyan törölhet diákat programozottan PowerPoint-bemutatókban az Aspose.Slides for .NET használatával. Egyszerűsítse a prezentációk kezelését ezzel a lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

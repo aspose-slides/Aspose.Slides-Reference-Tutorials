@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でスライドの箇条書きをカスタマイズする
 
 ## 導入
@@ -208,11 +203,3 @@ Aspose.Slides for .NET を使用して、箇条書きの有効なデータを取
 - **ドキュメント:** [Aspose.Slides .NET リファレンス](https://reference.aspose.com/slides/net/)
 - **ダウンロード：** [Aspose.Slides リリース](https://releases.aspose.com/slides/net/)
 - **購入：** [Aspose 購入ページ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

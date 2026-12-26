@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Ağaç Haritası Grafiği
-
 
 ## Java Slaytlarında Ağaç Harita Grafiğine Giriş
 
@@ -160,11 +153,3 @@ Evet, aynı adımları izleyerek ve farklı slayt konumlarını belirleyerek tek
 ### Ağaç Haritası grafiğiyle sunumu nasıl kaydederim?
 
 Kullanın `pres.save()` Ağaç Haritası grafiğini içeren sunumu istenilen formatta (örneğin PPTX) kaydetme yöntemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

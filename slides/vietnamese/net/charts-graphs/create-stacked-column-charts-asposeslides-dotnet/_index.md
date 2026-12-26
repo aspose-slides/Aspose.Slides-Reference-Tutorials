@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ cột xếp chồng theo phần trăm bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ A2: Hỗ trợ nhiều loại biểu đồ như biểu đồ tròn, biểu đồ
 
 **Câu hỏi 3: Làm thế nào để bắt đầu sử dụng Aspose.Slides cho .NET?**
 A3: Cài đặt thư viện bằng NuGet hoặc .NET CLI như mô tả ở trên. Làm theo tài liệu của chúng tôi để tạo biểu đồ đầu tiên của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

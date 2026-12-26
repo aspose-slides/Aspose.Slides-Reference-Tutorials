@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte burzovní grafy pomocí Aspose.Slides v Pythonu
 
 V dnešním světě založeném na datech je vizualizace finančních informací klíčová pro informovaná rozhodnutí. Ať už prezentujete investiční příležitosti nebo analyzujete tržní trendy, akciové grafy poskytují jasný a stručný způsob, jak reprezentovat složité datové sady. Tato podrobná příručka vám pomůže vytvořit akciový graf pomocí výkonné knihovny Aspose.Slides v Pythonu.
@@ -162,11 +157,3 @@ Vytváření burzovních grafů pomocí Aspose.Slides pro Python je jednoduchý,
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

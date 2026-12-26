@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux diapositives par ID dans PowerPoint avec Aspose.Slides pour .NET : Guide d'implémentation complet
 
 ## Introduction
@@ -152,11 +147,3 @@ Explorez les autres fonctionnalités d'Aspose.Slides pour améliorer encore vos 
 - **Essai gratuit**: [Télécharger ici](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

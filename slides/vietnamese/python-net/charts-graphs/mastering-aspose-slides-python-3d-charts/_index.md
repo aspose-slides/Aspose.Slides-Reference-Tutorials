@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides trong Python: Tạo và tùy chỉnh biểu đồ 3D cho bài thuyết trình động
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ Hãy thử triển khai các giải pháp này vào dự án thuyết trình ti�
 ## Phần Câu hỏi thường gặp
 1. **Làm thế nào để cài đặt Aspose.Slides cho Python?**
    - Sử dụng `pip install aspose.slides` để thêm nó vào môi trường của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

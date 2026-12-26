@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do HTML se zachováním původních písem v Java Slides
-
 
 ## Úvod do převodu prezentací do HTML se zachováním původních písem v Javě Slides
 
@@ -119,11 +112,3 @@ Tento příklad kódu je určen pro soubory PPTX. Pokud potřebujete převést s
 ### Jak mohu dále přizpůsobit HTML výstup?
 
 Můžete prozkoumat `HtmlOptions` třída pro úpravu různých aspektů HTML výstupu, jako je velikost snímku, kvalita obrázku a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

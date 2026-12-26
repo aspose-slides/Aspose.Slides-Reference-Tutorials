@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط الفيديو عبر عنصر التحكم ActiveX في PowerPoint
 
 ربط مقطع فيديو عبر عنصر تحكم ActiveX في عرض تقديمي باستخدام Aspose.Slides لـ .NET
@@ -88,11 +82,3 @@ presentation.Save(outputPresentationPath, SaveFormat.Pptx);
 باتباع الخطوات الموضحة في هذا الدليل، يمكنك بسهولة ربط فيديو عبر عنصر تحكم ActiveX في عرض تقديمي باستخدام Aspose.Slides لـ .NET. تُمكّنك هذه الميزة من إنشاء عروض تقديمية جذابة وتفاعلية تتضمن محتوى الوسائط المتعددة بسلاسة.
 
 لمزيد من التفاصيل والخيارات المتقدمة، يمكنك الرجوع إلى [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

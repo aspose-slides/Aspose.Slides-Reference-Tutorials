@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel beágyazása OLE objektumként PowerPointban Pythonnal
 
 ## Bevezetés
@@ -162,11 +157,3 @@ V3: Teljesen biztos! Az Aspose.Slides támogatja többek között a .NET, Java �
 - **Letöltés**: [Aspose.Slides letöltések](https://releases.aspose.com/slides/python-net/)
 - **Licenc vásárlása**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

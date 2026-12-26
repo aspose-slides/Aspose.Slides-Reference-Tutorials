@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حساب وحذف إطارات كائنات OLE باستخدام Aspose.Slides لـ Python
 
 في عالمنا الرقمي الحديث، تُعدّ إدارة العروض التقديمية الفعّالة أمرًا بالغ الأهمية. سيُعلّمك هذا البرنامج التعليمي كيفية استخدام **Aspose.Slides لـ Python** لحساب وحذف إطارات OLE (ربط الكائنات وتضمينها) في عروض PowerPoint، مما يؤدي إلى تحسين جودة المحتوى وأداء الملف.
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [تنزيل Aspose.Slides لـ Python](https://releases.aspose.com/slides/python-net/)
 - [شراء الترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de gráficos de columnas agrupadas con Aspose.Slides para .NET
 
 Aspose.Slides para .NET ofrece potentes funciones para crear y manipular presentaciones de PowerPoint mediante programación. Este ejemplo muestra cómo crear un gráfico de columnas agrupadas con categorías y series de datos personalizadas.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/multi-category-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instalación
 
@@ -40,11 +28,3 @@ O agregue la siguiente referencia a su archivo de proyecto:
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

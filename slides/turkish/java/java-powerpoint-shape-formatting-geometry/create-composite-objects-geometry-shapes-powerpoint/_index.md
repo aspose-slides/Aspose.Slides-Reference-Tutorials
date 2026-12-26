@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri Şekillerinde Bileşik Nesneler Oluşturun
 
 ## giriiş
@@ -103,11 +97,3 @@ Evet, ancak bir lisans satın almanız gerekecek. Daha fazla ayrıntıyı şu ad
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
 ### Daha fazla doküman ve desteği nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/slides/java/) Ve [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

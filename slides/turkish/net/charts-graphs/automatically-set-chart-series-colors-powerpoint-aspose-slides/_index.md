@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Grafik Serisi Renklerini Otomatikleştirin
 
 ## giriiş
@@ -191,11 +186,3 @@ Daha sonra Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi veya onu
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarında renkli ve profesyonel grafikler oluşturmak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

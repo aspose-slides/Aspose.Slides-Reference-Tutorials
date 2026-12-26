@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint の表のアスペクト比を固定する: 包括的なガイド
 ## 導入
 今日のプレゼンテーションの世界では、プロフェッショナルなスライドを作成するには、デザインの一貫性を維持することが不可欠です。C#でPowerPointを操作する際に開発者が直面する一般的な課題の一つは、表のアスペクト比を維持しながら調整することです。このガイドでは、Aspose.Slides .NETを使用してPowerPointプレゼンテーション内の表のアスペクト比を固定または固定解除する方法を説明し、表が常に完璧な外観になるようにします。
@@ -108,11 +103,3 @@ A5: 必要な要素のみを処理することで最適化し、適切な廃棄�
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/slides/11)
 Aspose.Slides を使用してプロフェッショナルなプレゼンテーションを作成し、その強力な機能をすべて探索してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

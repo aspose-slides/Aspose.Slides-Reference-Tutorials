@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके प्रेजेंटेशन कैसे लोड करें
 
 ## परिचय
@@ -150,11 +145,3 @@ Aspose.Slides को डेटाबेस और वेब सेवाओं �
 - **दस्तावेज़ीकरण:** व्यापक गाइड और API संदर्भ यहां उपलब्ध हैं [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
 - **डाउनलोड करना:** Aspose.Slides के नवीनतम संस्करण तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **खरीदना:** व्यावसायिक उपयोग के लिए खरीद विकल्प तलाशें [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

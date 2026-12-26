@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanuj animacje slajdów dzięki Aspose.Slides dla .NET
 
 ## Wstęp
@@ -85,11 +79,3 @@ Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzys
 Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę kupić Aspose.Slides dla platformy .NET?
 Kup bibliotekę [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

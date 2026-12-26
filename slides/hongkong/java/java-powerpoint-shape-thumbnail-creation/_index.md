@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 形狀與縮圖創建
 
 ## 介紹
@@ -60,11 +54,3 @@
  透過本全面的逐步教學學習如何使用 Aspose.Slides for Java 在 PowerPoint 中建立摘要縮放。
 ### [在 PowerPoint 中建立縮放框](./create-zoom-frame-powerpoint/)
 了解如何使用 Aspose.Slides for Java 在 PowerPoint 中建立引人入勝的縮放框架。按照我們的指南為您的簡報添加互動元素。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

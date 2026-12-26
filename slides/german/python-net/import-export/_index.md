@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zum Importieren und Exportieren von PowerPoint-Daten für Aspose.Slides Python
 
 Unsere Import- und Export-Tutorials bieten detaillierte Anleitungen zum Datenaustausch zwischen PowerPoint und externen Quellen mit Aspose.Slides in Python. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie aus Datenbanken, CSV-Dateien und anderen Datenquellen importieren und Präsentationsinhalte in verschiedene Formate exportieren. Jedes Tutorial enthält vollständige Python-Codebeispiele für gängige Datenaustauschszenarien und unterstützt Sie beim Erstellen robuster Integrationen, die Ihre Präsentationen mit Ihrem Datenökosystem verbinden.
@@ -26,11 +21,3 @@ Erfahren Sie, wie Sie PowerPoint-Folien mit Aspose.Slides für Python in hochwer
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

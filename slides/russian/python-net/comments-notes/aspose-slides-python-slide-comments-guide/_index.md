@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять и отображать комментарии на слайдах PowerPoint с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение
@@ -80,11 +75,3 @@ with slides.Presentation() as presentation:
 # Добавить комментарий автора
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

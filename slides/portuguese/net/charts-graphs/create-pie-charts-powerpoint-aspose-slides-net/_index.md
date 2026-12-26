@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de pizza no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -164,11 +159,3 @@ Para mais exploração:
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial ajude você a aprimorar suas apresentações com o Aspose.Slides. Experimente implementar esses recursos e explore as possibilidades!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đánh số trang chiếu hiệu quả trong PowerPoint bằng Aspose.Slides cho Python
 
 Trong môi trường làm việc bận rộn ngày nay, các bài thuyết trình là công cụ giao tiếp thiết yếu. Quản lý hiệu quả số trang trình bày có thể cải thiện đáng kể tính rõ ràng và trật tự của bài thuyết trình. Hướng dẫn này sẽ hướng dẫn bạn cách thiết lập và hiển thị số trang trình bày bằng Aspose.Slides for Python, đảm bảo các bài thuyết trình PowerPoint của bạn duy trì được trình tự mong muốn.
@@ -160,11 +155,3 @@ Sẵn sàng dùng thử chưa? Hãy tìm hiểu mã, điều chỉnh theo nhu c�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides for Python và thay đổi cách bạn xử lý bài thuyết trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

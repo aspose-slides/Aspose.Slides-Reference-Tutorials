@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट आकृतियों को संशोधित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -141,11 +136,3 @@ Aspose.Slides for Python के साथ आकार समायोजन स
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides और Python के साथ PowerPoint प्रस्तुतियों में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

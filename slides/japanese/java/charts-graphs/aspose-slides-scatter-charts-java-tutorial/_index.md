@@ -42,11 +42,6 @@ url: /ja/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java で Aspose の散布図をカスタマイズする
 
 このチュートリアルでは、強力な Aspose.Slides for Java ライブラリを使用して、**チャートのカスタマイズ方法** — 特に散布図 — を学びます。プロジェクトのセットアップ、散布図の作成、シリーズタイプやマーカーの調整、そして最終的にプレゼンテーションを保存する手順を順に説明します。最後まで実行すれば、プログラムでプロフェッショナルな外観の散布図を生成し、ブランドやレポートの要件に合わせてすべてのビジュアル詳細を調整できるようになります。
@@ -226,17 +221,8 @@ A: Aspose.Slides はアニメーション効果をサポートしています。
 **テスト対象:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Slides を使用した Java での PowerPoint チャートの作成とカスタマイズ](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Aspose.Slides for Java を使用した PowerPoint のバブルチャート作成方法（チュートリアル）](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java でトレンドライン付きチャートの作成とカスタマイズ](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

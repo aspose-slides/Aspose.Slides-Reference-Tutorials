@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Tampilan Slide Catatan ke Slide Java
-
 
 ## Pengantar untuk Mengonversi Tampilan Slide Catatan dalam Slide Java Menggunakan Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides dirancang untuk bekerja dengan berbagai format PowerPoint, termasu
 ### Di mana saya dapat menemukan lebih banyak contoh kode dan tutorial untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan banyak contoh kode dan tutorial di [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)Jelajahi dokumentasi untuk mempelajari lebih lanjut tentang kemampuan pustaka hebat ini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

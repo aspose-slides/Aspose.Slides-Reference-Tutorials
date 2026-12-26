@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 更新演示文稿属性
 
 ## 介绍
@@ -209,11 +204,3 @@ Aspose.Slides Java 高效管理文档属性的能力可应用于各种场景：
 ## 结论
 
 按照本指南，您可以使用 Aspose.Slides Java 高效地更新演示文稿属性。无论您是管理少量演示文稿还是处理大量批量文件，此工具都能简化流程，节省时间并确保文档的一致性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

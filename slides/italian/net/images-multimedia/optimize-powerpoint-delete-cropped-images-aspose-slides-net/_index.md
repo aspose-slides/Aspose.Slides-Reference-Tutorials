@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come eliminare le aree ritagliate delle immagini in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -160,11 +155,3 @@ Ora hai imparato come eliminare in modo efficiente le aree ritagliate delle imma
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Sentiti libero di esplorare queste risorse e di porre domande nel forum di supporto se riscontri difficoltà. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

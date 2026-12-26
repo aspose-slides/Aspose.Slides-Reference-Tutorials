@@ -7,12 +7,6 @@ weight: 10
 url: /net/shape-alignment-and-formatting-in-slides/aligning-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Shape Alignment with Aspose.Slides for .NET
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolutely! Aspose.Slides provides methods to distribute shapes evenly, both hor
 Aspose.Slides for .NET is primarily designed for Windows applications, but Aspose provides libraries for Java and other platforms as well.
 ### How can I get further assistance or support?
 Visit the [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

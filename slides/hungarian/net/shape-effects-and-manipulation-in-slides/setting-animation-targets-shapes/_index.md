@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animációs célpontok elsajátítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Nem, az Aspose.Slides lehetővé teszi gyakorlatilag korlátlan számú alakzat 
 Igen, az Aspose.Slides lehetőséget biztosít az egyes animációk időtartamának és időzítésének testreszabására.
 ### Hol találok további példákat és dokumentációt az Aspose.Slides-hez?
 Fedezze fel a [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/) részletes információkért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

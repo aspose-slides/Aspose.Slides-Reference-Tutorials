@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn biểu đồ thứ hai cho biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Tùy chọn Biểu đồ Thứ hai cho Biểu đồ trong Java Slides
 
@@ -101,11 +94,3 @@ Các `PieSplitBy` thuộc tính kiểm soát cách biểu đồ hình tròn đư
 ### Làm thế nào để thiết lập vị trí chia tách trong biểu đồ Pie of Pie?
 
 Bạn có thể thiết lập vị trí chia tách trong biểu đồ Pie of Pie bằng cách sử dụng `setPieSplitPosition` phương pháp. Điều chỉnh giá trị để xác định vị trí mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

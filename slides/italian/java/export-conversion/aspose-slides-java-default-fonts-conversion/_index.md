@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: impostazione dei font predefiniti e conversione delle presentazioni
 
 ## Introduzione
@@ -206,11 +201,3 @@ In questo tutorial, hai imparato come impostare i font predefiniti nelle present
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio con Aspose.Slides per Java e migliora subito le tue capacità di presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

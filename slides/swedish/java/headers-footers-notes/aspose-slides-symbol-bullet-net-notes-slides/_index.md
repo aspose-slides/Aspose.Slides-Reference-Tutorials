@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in punktformat för symboler i .NET Notes-bilder med hjälp av Aspose.Slides för Java
 
 ### Introduktion
@@ -164,11 +159,3 @@ I den här guiden har du lärt dig hur du ställer in symbolpunkter i anteckning
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: Engagera dig med samhället på [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

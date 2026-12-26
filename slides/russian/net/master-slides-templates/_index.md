@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер-слайды и шаблоны PowerPoint Учебники для Aspose.Slides .NET
 
 Наши руководства по основным слайдам и шаблонам предоставляют подробные рекомендации по созданию согласованных дизайнов презентаций с использованием Aspose.Slides в .NET. Эти пошаговые руководства показывают, как создавать и изменять образцы слайдов, внедрять пользовательские макеты, разрабатывать повторно используемые шаблоны и поддерживать согласованность форматирования в презентациях. Каждое руководство включает подробные примеры кода C# для создания презентаций на основе шаблонов, помогая вам создавать приложения, которые создают профессионально оформленные слайды с согласованным брендингом и макетами.
@@ -68,11 +63,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

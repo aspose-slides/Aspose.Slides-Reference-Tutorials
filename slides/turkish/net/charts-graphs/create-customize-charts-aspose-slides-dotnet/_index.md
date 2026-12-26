@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile Grafikler Nasıl Oluşturulur ve Özelleştirilir: Yüzdeleri Etiket Olarak Görüntüleme
 
 ## giriiş
@@ -191,11 +186,3 @@ C2: Evet, ASP.NET uygulamalarına entegre edilebilir. Optimum performans için u
 
 **S3: Aspose.Slides ile oluşturulan grafikleri diğer formatlara aktarmak mümkün müdür?**
 A3: Kesinlikle! Özelleştirilmiş grafiklerinizi içeren sunumları, kütüphanenin yeteneklerini kullanarak PDF ve resim dosyaları gibi çeşitli formatlara aktarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

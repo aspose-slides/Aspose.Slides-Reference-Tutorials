@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här lägger du till rundade kanter i PowerPoint-diagram med hjälp av Aspose.Slides .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -174,11 +169,3 @@ Redo att prova? Implementera dessa tekniker i ditt nästa projekt och se dina pr
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint में टेक्स्ट फ़्रेम में महारत हासिल करें
 
 ## Aspose.Slides .NET का उपयोग करके PowerPoint में टेक्स्ट फ़्रेम बनाना और कॉन्फ़िगर करना
@@ -150,11 +145,3 @@ presentation.Save(dataDir + "AnchorText_out.pptx");
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ परिष्कृत, स्वचालित पावरपॉइंट प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

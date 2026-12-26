@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tegelafbeeldingen toevoegen aan dia's met Aspose.Slides voor Java
 
 ## Invoering
@@ -186,11 +181,3 @@ A: Ja, het ondersteunt verschillende formaten, waaronder PPTX, PDF en meer.
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11) 
 
 Probeer Aspose.Slides voor Java vandaag nog uit en verbeter uw presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

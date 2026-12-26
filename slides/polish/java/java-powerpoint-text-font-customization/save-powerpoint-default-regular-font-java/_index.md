@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie programu PowerPoint z domyślną zwykłą czcionką za pomocą języka Java
 
 ## Wstęp
@@ -77,11 +71,3 @@ Przeglądaj kompleksową dokumentację [Tutaj](https://reference.aspose.com/slid
 Tak, możesz uzyskać wsparcie społeczności [Tutaj](https://forum.aspose.com/c/slides/11).
 ### Czy mogę wypróbować Aspose.Slides for Java za darmo?
 Tak, pobierz bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

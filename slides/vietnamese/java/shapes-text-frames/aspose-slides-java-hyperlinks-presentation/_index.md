@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Thêm siêu liên kết vào bài thuyết trình
 
 Chào mừng bạn đến với hướng dẫn toàn diện của bạn về cách tận dụng sức mạnh của Aspose.Slides for Java để tạo và định dạng siêu liên kết trong các bài thuyết trình PowerPoint. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu, hướng dẫn này sẽ trang bị cho bạn mọi thứ bạn cần để nâng cao các slide của mình theo chương trình.
@@ -210,11 +205,3 @@ A: Các vấn đề thường gặp bao gồm định dạng URL không đúng v
 
 **H: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**
 A: Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mẫu mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

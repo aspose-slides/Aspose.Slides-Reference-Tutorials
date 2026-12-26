@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folien in Präsentationen klonen mit Aspose.Slides .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -164,11 +159,3 @@ A: Optimieren Sie die Speichernutzung, indem Sie Ressourcen verwalten und effizi
 - **Support-Forum**: Engagieren Sie sich in der Community oder suchen Sie Unterstützung unter [Asposes Forum](https://forum.aspose.com/c/slides/11).
 
 Wir hoffen, dieses Tutorial war hilfreich. Viel Spaß beim Programmieren und viel Spaß mit Aspose.Slides für Ihre Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

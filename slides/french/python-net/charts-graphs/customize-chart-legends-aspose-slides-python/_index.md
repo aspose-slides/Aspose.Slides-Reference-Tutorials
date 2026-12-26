@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment personnaliser les légendes des graphiques dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -140,11 +135,3 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage pour créer des présentations plus dynamiques et visuellement attrayantes avec Aspose.Slides pour Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で SVG を図形に変換する: 完全ガイド
 ## 導入
 SVG画像を編集可能な図形のグループとして統合することで、プレゼンテーションの質を高めたいとお考えですか？Aspose.Slides for Javaを使えば、複雑なSVGグラフィックを柔軟な図形グループに簡単に変換できます。このガイドでは、JavaベースのプレゼンテーションアプリケーションでSVG画像を図形コレクションに変換する手順を説明します。
@@ -146,11 +141,3 @@ Aspose.Slides を使用する場合は、パフォーマンスを最適化する
 - **無料トライアル:** [無料版を試す](https://releases.aspose.com/slides/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

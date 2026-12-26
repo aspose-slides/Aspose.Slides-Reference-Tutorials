@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Bình Luận Vào Bài Thuyết Trình Sử Dụng Aspose.Slides Java
 
 ## Giới thiệu
@@ -255,11 +250,3 @@ try {
 ## Phần kết luận
 
 Thêm bình luận vào bài thuyết trình bằng Aspose.Slides Java là một cách mạnh mẽ để tăng cường cơ chế cộng tác và phản hồi. Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các công cụ cần thiết để quản lý hiệu quả các bình luận trong bài thuyết trình. Tiếp tục khám phá các tính năng của Aspose.Slides để cải thiện hơn nữa quy trình làm việc thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

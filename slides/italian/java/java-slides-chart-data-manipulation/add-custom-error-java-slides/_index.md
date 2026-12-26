@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi errore personalizzato in Java Slides
-
 
 ## Introduzione all'aggiunta di barre di errore personalizzate in Java Slides utilizzando Aspose.Slides
 
@@ -158,11 +151,3 @@ Sì, puoi aggiungere barre di errore a vari tipi di grafici supportati da Aspose
 ### È possibile nascondere le barre di errore per punti dati specifici?
 
 Sì, puoi controllare la visibilità delle barre di errore per i singoli punti dati impostando `setVisible` proprietà del `IErrorBarsFormat` oggetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صور HTML المضمنة في شرائح Java
-
 
 ## مقدمة لتحويل صور HTML المضمنة في شرائح Java
 
@@ -133,12 +126,3 @@ try {
 ### كيف أتعامل مع الأخطاء أثناء التحويل؟
 
 يمكنك تغليف كود التحويل في كتلة try-catch للتعامل مع الاستثناءات التي قد تحدث أثناء عملية التحويل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

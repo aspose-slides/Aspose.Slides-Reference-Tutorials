@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt góc đường kết nối trong PowerPoint
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Aspose.Slides cố gắng hỗ trợ hầu hết các tính năng của PowerPoi
 Chắc chắn rồi! Aspose.Slides cung cấp nhiều tùy chọn để tùy chỉnh các đường kết nối, bao gồm kiểu dáng, độ dày và điểm cuối, cho phép bạn tạo các bài thuyết trình hấp dẫn về mặt hình ảnh.
 ### Tôi có thể tìm thấy hỗ trợ cho các truy vấn liên quan đến Aspose.Slides ở đâu?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ giải đáp mọi thắc mắc hoặc vấn đề bạn gặp phải trong quá trình phát triển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

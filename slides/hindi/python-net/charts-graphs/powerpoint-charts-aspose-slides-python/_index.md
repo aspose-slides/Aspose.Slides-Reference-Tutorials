@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट चार्ट निर्माण को स्वचालित करें - चरण-दर-चरण मार्गदर्शिका
 
 पावरपॉइंट में चार्ट निर्माण को स्वचालित करने से आपके प्रेजेंटेशन के दृश्य प्रभाव में उल्लेखनीय वृद्धि हो सकती है, जबकि मैन्युअल डेटा विज़ुअलाइज़ेशन कार्यों पर समय की बचत होती है। यह व्यापक गाइड पावरपॉइंट प्रेजेंटेशन के भीतर चार्ट बनाने और अनुकूलित करने के लिए पायथन के लिए Aspose.Slides का उपयोग करने पर ध्यान केंद्रित करता है, जो डेवलपर्स के लिए अपने वर्कफ़्लो को सुव्यवस्थित करने के लिए आदर्श है।
@@ -185,11 +180,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - [Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

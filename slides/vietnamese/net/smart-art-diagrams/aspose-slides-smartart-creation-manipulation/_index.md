@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và thao tác SmartArt với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Thử nghiệm nhiều bố cục và thao tác nút khác nhau để khám phá
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn tạo ra đồ họa SmartArt tuyệt đẹp trong bài thuyết trình của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

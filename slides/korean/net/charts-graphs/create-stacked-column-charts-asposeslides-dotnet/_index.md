@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 백분율 기반 누적 막대형 차트를 만드는 방법
 
 ## 소개
@@ -186,11 +181,3 @@ A2: 파이형, 막대형, 세로형, 선형 등 다양한 차트를 지원합니
 
 **질문 3: Aspose.Slides for .NET을 시작하려면 어떻게 해야 하나요?**
 A3: 위에서 설명한 대로 NuGet 또는 .NET CLI를 사용하여 라이브러리를 설치하세요. 설명서를 따라 첫 번째 차트를 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

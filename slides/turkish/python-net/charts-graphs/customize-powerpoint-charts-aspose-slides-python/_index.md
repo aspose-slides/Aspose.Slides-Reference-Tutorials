@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Grafiklerini Özelleştirin: Efsaneleri ve Eksenleri Özelleştirin
 
 ## giriiş
@@ -212,11 +207,3 @@ Daha fazla keşif için Aspose.Slides'ın daha gelişmiş özelliklerini inceley
 - **Ücretsiz Deneme**: [Aspose.Slides Ücretsiz Deneme Sürümüne Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

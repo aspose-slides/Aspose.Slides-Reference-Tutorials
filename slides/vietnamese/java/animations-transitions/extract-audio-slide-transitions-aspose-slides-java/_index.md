@@ -37,11 +37,6 @@ url: /vi/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất âm thanh PowerPoint từ các chuyển đổi bằng Aspose Slides
 
 Nếu bạn cần **trích xuất âm thanh PowerPoint** từ các chuyển đổi slide, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn chi tiết các bước để lấy âm thanh được gắn vào một chuyển đổi bằng Aspose Slides cho Java. Khi hoàn thành, bạn sẽ có thể lấy các byte âm thanh một cách lập trình và tái sử dụng chúng trong bất kỳ ứng dụng Java nào.
@@ -206,12 +201,3 @@ Bây giờ bạn đã có một phương pháp hoàn chỉnh, sẵn sàng cho s�
 - [Trích xuất âm thanh từ liên kết PowerPoint bằng Aspose.Slides cho Java&#58; Hướng dẫn đầy đủ](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Cách trích xuất âm thanh từ dòng thời gian PowerPoint bằng Aspose.Slides Java&#58; Hướng dẫn từng bước](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [Thêm chuyển đổi slide – Hướng dẫn Aspose.Slides cho Java](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

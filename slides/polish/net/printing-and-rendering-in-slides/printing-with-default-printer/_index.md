@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie prezentacji przy użyciu domyślnej drukarki w Aspose.Slides
 
 ## Wstęp
@@ -59,11 +53,3 @@ Przeglądaj dokumentację [Tutaj](https://reference.aspose.com/slides/net/) aby 
 Tak, możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) do testowania i oceny.
 ### Gdzie mogę uzyskać pomoc lub nawiązać kontakt ze społecznością Aspose.Slides?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby zadawać pytania, dzielić się spostrzeżeniami i nawiązywać kontakty z innymi programistami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

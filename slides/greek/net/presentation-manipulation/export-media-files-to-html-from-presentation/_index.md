@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή αρχείων πολυμέσων σε HTML από παρουσίαση
-
 
 Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία εξαγωγής αρχείων πολυμέσων σε HTML από μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για .NET. Το Aspose.Slides είναι ένα ισχυρό API που σας επιτρέπει να εργάζεστε με παρουσιάσεις PowerPoint μέσω προγραμματισμού. Μέχρι το τέλος αυτού του οδηγού, θα μπορείτε να μετατρέψετε τις παρουσιάσεις σας σε μορφή HTML με ευκολία. Ας ξεκινήσουμε, λοιπόν!
 
@@ -92,11 +85,3 @@ A4: Μπορείτε να βρείτε υποστήριξη και να κάνε
 A5: Μπορείτε να αγοράσετε μια άδεια χρήσης από [αυτός ο σύνδεσμος](https://purchase.aspose.com/buy).
 
 Τώρα που ολοκληρώσατε αυτό το σεμινάριο, έχετε τις δεξιότητες για να εξάγετε αρχεία πολυμέσων σε HTML από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Απολαύστε την κοινή χρήση των παρουσιάσεών σας, πλούσιες σε πολυμέσα, στο διαδίκτυο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

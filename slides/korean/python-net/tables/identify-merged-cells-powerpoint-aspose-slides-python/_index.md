@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 표에서 병합된 셀을 식별하고 관리하는 방법
 
 ## 소개
@@ -143,11 +138,3 @@ presentation = slides.Presentation()
 - **구입:** https://purchase.aspose.com/buy
 - **무료 체험:** https://releases.aspose.com/slides/python-net/
 - **임시 면허:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

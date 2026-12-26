@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة الأشكال وتنسيقها في الشرائح
-
 
 ## مقدمة
 
@@ -52,11 +45,3 @@
 تعرّف على كيفية إضافة إزاحة امتداد إلى اليسار لإطار صورة في PowerPoint باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع مثال كامل على الكود المصدري.
 ### [استبدال عنوان الصورة لإطار كائن OLE في شرائح العرض التقديمي](./substituting-picture-title-ole-object-frame/)
 تعلّم كيفية استبدال عناوين الصور لإطارات كائنات OLE في شرائح العرض التقديمي باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع شيفرة المصدر الكاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

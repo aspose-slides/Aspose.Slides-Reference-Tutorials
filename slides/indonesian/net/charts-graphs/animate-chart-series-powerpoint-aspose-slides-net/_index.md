@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menganimasikan Rangkaian Bagan di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Q5: Verifikasi referensi objek bagan Anda dan pastikan semua animasi dikonfigura
 - **Uji Coba Gratis**: [Coba Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose - Slide](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

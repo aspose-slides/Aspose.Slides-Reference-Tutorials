@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でジオメトリ図形にセグメントを追加する方法: ステップバイステップガイド
 
 ## 導入
@@ -153,11 +148,3 @@ A5: 訪問 [Aspose のリリースページ](https://releases.aspose.com/slides/
 - **無料トライアル**無料トライアルで探索を始めましょう [Aspose のリリースページ](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**リクエストする [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

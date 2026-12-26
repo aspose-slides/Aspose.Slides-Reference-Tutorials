@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un fotogramma video da una sorgente Web in PowerPoint
 
 ## Introduzione
@@ -92,11 +86,3 @@ Assolutamente sì! Aspose.Slides offre ampie opzioni per personalizzare l'aspett
 Aspose.Slides supporta un'ampia gamma di versioni di PowerPoint, garantendo la compatibilità su diverse piattaforme.
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Slides?
 Puoi visitare il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per assistenza, documentazione e supporto della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

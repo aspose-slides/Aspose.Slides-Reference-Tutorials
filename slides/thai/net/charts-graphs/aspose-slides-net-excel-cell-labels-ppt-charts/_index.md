@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีใช้ Aspose.Slides สำหรับ .NET: ค่าเซลล์ Excel เป็นป้ายชื่อแผนภูมิ PPT
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ pres.Save(dataDir + "resultchart.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/net/)
 
 พร้อมที่จะยกระดับการนำเสนอของคุณหรือยัง ลองใช้ Aspose.Slides สำหรับ .NET วันนี้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

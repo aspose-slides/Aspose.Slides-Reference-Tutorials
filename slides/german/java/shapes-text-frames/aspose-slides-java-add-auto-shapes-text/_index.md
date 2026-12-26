@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: AutoFormen und Text zu PowerPoint-Folien hinzufügen
 
 ## Einführung
@@ -198,11 +193,3 @@ Entdecken Sie erweiterte Funktionen von Aspose.Slides, wie Animationen und Folie
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

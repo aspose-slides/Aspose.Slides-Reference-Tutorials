@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات الحفظ في Java PowerPoint
-
 
 ## مقدمة
 
@@ -40,11 +33,3 @@
 تعرّف على كيفية حفظ عروض PowerPoint التقديمية في بث مباشر باستخدام Aspose.Slides لجافا. اتبع دليلنا خطوة بخطوة للتكامل السلس.
 ### [حفظ PowerPoint بكلمة مرور](./save-powerpoint-with-password/)
 تعرّف على كيفية إضافة حماية بكلمة مرور لعروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. وفّر الحماية لعروضك التقديمية بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

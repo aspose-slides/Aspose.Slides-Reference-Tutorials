@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET を使用した楕円の書式設定チュートリアル
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slidesは、最新バージョンを含むさまざまなPowerPointバー
 コミュニティからの支援を求める [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for .NET を直接購入するオプションはありますか?
 はい、ライブラリを直接購入できます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

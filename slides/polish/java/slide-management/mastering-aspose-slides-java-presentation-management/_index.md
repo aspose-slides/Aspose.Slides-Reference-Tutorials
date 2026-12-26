@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: zarządzanie i optymalizacja prezentacji PowerPoint
 
 ## Wstęp
@@ -213,11 +208,3 @@ Odkryj bardziej zaawansowane funkcje, zagłębiając się w [Dokumentacja Aspose
 
 1. **P: Jak radzić sobie z wyjątkami podczas pracy z Aspose.Slides?**
    - A: Użyj bloków try-catch-finally, aby zarządzać wyjątkami i mieć pewność, że zasoby są usuwane poprawnie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

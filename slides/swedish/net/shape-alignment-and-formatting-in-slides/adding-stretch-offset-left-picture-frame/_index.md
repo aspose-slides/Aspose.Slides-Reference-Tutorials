@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till stretchoffset till vänster i PowerPoint med Aspose.Slide
 
 ## Introduktion
@@ -93,11 +87,3 @@ A: Aspose.Slides uppdateras regelbundet för att säkerställa kompatibilitet me
 A: Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/) för omfattande exempel och vägledning.
 ### F: Kan jag tillämpa flera sträckningsförskjutningar på en enda form?
 A: Ja, du kan kombinera flera stretchoffsets för att uppnå komplexa och anpassade visuella effekter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

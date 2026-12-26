@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sträckningsförskjutning för bildfyllning i PowerPoint
 
 ## Introduktion
@@ -72,11 +66,3 @@ Aspose.Slides för Java kan hantera bilder i olika storlekar, men det rekommende
 Ja, du kan tillämpa en mängd olika effekter och transformationer på bilder med hjälp av Aspose.Slides för Javas omfattande API.
 ### Var kan jag hitta fler resurser och support för Aspose.Slides för Java?
 Du kan besöka [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) för detaljerade guider och utforska [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för samhällsstöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

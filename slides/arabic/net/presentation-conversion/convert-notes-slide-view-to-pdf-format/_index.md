@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل عرض شرائح الملاحظات إلى تنسيق PDF
-
 
 في هذا الدليل الشامل، سنشرح لك عملية تحويل عرض شرائح الملاحظات إلى صيغة PDF باستخدام Aspose.Slides لـ .NET. ستجد تعليمات مفصلة ومقاطع برمجية لإنجاز هذه المهمة بسهولة.
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 يمكنك استكشاف دروس تعليمية وأمثلة إضافية على [توثيق Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/).
 
 بعد أن نجحت في تحويل عرض شرائح الملاحظات إلى صيغة PDF، يمكنك استكشاف المزيد من ميزات وإمكانات Aspose.Slides for .NET لتحسين مهام أتمتة PowerPoint. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

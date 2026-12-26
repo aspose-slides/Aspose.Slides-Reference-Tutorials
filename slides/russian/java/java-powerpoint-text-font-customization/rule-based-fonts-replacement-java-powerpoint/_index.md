@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена шрифтов на основе правил в Java PowerPoint
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Slides предоставляет API-интерфейсы для про�
 Да, Aspose.Slides предлагает надежную поддержку приложений Java, обеспечивая беспрепятственную интеграцию и обработку файлов PowerPoint.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Для получения дополнительных ресурсов, документации и поддержки посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

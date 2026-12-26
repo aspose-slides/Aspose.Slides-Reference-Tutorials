@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramsorozatok színeinek automatizálása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Ezután érdemes lehet az Aspose.Slides fejlettebb funkcióit is felfedezni, vag
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve most már képes leszel színes és professzionális diagramokat készíteni PowerPoint prezentációkban az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

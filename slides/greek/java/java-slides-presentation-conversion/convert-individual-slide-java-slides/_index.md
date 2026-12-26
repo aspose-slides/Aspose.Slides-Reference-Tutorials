@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή μεμονωμένων διαφανειών σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή μεμονωμένων διαφανειών σε διαφάνειες Java
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### Πώς μπορώ να χειριστώ την πρόσθετη μορφοποίηση για σχήματα και κείμενο μέσα σε διαφάνειες;
 
 Μπορείτε να επεκτείνετε το `CustomFormattingController` κλάση για να χειριστεί τη μορφοποίηση που αφορά συγκεκριμένα σχήματα εφαρμόζοντας την `writeShapeStart` και `writeShapeEnd` μεθόδους και εφαρμογή προσαρμοσμένης λογικής μορφοποίησης μέσα σε αυτές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドをメモ付きPDFに変換する
-
 
 # Aspose.Slides for .NET を使用してスライドをノート付き PDF に変換する手順を段階的に説明するチュートリアル ガイドを作成します。
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 はい、一時ライセンスは以下からご購入いただけます。 [https://purchase.aspose.com/temporary-license/](https://purchase。aspose.com/temporary-license/).
 
 結論として、Aspose.Slides for .NET を使えば、PowerPoint スライドを注釈をそのままに PDF 形式に簡単に変換できます。重要なコンテキストを失わずに同僚やクライアントとプレゼンテーションを共有する必要があるプロフェッショナルにとって、Aspose.Slides for .NET は貴重なツールです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

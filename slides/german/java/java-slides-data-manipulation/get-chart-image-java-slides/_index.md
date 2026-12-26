@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammbild in Java-Folien abrufen
-
 
 ## Einführung zum Abrufen von Diagrammbildern in Java-Folien
 
@@ -100,11 +93,3 @@ Ja, Aspose.Slides für Java kann kommerziell genutzt werden. Es bietet Lizenzopt
 ### Kann ich das Diagrammbild in einem anderen Format speichern?
 
 Sicher! Sie können das Diagrammbild in verschiedenen Formaten wie JPEG oder GIF speichern, indem Sie die entsprechende Dateierweiterung im `ImageIO.write` Verfahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

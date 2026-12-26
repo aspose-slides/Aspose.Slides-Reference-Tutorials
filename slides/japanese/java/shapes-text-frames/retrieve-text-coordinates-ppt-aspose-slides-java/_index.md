@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint スライドのテキスト部分の座標を取得する
 
 ## 導入
@@ -146,11 +141,3 @@ Aspose.Slides for Java でテキスト部分の座標を取得することで、
 - **ダウンロード：** ライブラリを入手する [Aspose.Slides リリース](https://releases.aspose.com/slides/java/)
 - **購入とライセンス:** 購入とライセンスの詳細については、 [Aspose 購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** 無料トライアルを始める [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

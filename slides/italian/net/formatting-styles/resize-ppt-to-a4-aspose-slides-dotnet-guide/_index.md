@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ridimensionare PowerPoint in formato A4 utilizzando Aspose.Slides per .NET: guida passo passo
 
 ## Introduzione
@@ -183,11 +178,3 @@ In questa guida, hai imparato come ridimensionare una presentazione PowerPoint i
 
 5. **Come posso integrarlo con altri sistemi?**
    - Utilizza le funzionalità di interoperabilità di .NET o le API REST per connetterti a servizi esterni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

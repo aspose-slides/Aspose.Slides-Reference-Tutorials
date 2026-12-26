@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como abrir apresentações protegidas por senha em Java com Aspose.Slides
 
 ## Introdução
@@ -159,11 +154,3 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos hoje mesmo
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial tenha sido útil. Para mais dicas e truques sobre como usar o Aspose.Slides, fique ligado no nosso blog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

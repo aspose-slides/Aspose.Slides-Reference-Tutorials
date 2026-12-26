@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके स्लाइड शो मोड में मीडिया नियंत्रण कैसे सक्षम करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -161,11 +156,3 @@ Aspose.Slides का उपयोग करने के लिए, आपको
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड आपके लिए मददगार साबित होगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

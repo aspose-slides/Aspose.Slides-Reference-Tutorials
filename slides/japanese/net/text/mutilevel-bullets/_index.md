@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint で多段階の箇条書きを作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための強力な API を提供します。この例では、複数レベルの箇条書きを含むプレゼンテーションを作成する方法を紹介します。テキストフレーム付きのオートシェイプを追加し、段落ごとに異なる箇条書きスタイルとインデントレベルを設定する方法を示します。インデントレベルごとにカスタマイズされた箇条書き記号を使用することで、階層化されたコンテンツを簡単に作成できます。Microsoft PowerPoint をインストールすることなく、構造化されたプロフェッショナルなプレゼンテーションを作成するのに最適です。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -47,11 +36,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

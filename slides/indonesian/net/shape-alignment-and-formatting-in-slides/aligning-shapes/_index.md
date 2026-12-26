@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Penyelarasan Bentuk dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -90,11 +84,3 @@ Tentu saja! Aspose.Slides menyediakan metode untuk mendistribusikan bentuk secar
 Aspose.Slides untuk .NET terutama dirancang untuk aplikasi Windows, tetapi Aspose juga menyediakan pustaka untuk Java dan platform lainnya.
 ### Bagaimana saya bisa mendapatkan bantuan atau dukungan lebih lanjut?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

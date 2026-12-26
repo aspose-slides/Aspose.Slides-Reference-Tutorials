@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java API を使用してプレゼンテーション間でスライドを効率的に複製する
 
 ## 導入
@@ -193,11 +188,3 @@ destPres.save("YOUR_OUTPUT_DIRECTORY/Aspose_CloneToEnd_out.pptx", SaveFormat.Ppt
 - [Aspose.Slides サブスクリプションを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンスの情報](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

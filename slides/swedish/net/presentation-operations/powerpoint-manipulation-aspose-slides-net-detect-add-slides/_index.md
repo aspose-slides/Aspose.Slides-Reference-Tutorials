@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-filhantering med Aspose.Slides .NET: Identifiera format och lägg till bilder enkelt
 
 ## Introduktion
@@ -198,11 +193,3 @@ Redo att ta din PowerPoint-hantering till nästa nivå? Börja implementera dess
 - **Stöd:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Med den här omfattande guiden är du väl rustad att utnyttja Aspose.Slides för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเชื่อมต่อรูปทรงใน Aspose.Slides .NET: เทคนิคการนำเสนอแบบไดนามิก
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ A5: ปรึกษา [ฟอรั่มสนับสนุนของ Aspo
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มเลยตอนนี้](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

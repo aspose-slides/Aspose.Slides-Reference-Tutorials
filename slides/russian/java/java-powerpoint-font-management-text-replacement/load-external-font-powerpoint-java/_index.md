@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка внешнего шрифта в PowerPoint с помощью Java
 
 ## Введение
@@ -71,11 +65,3 @@ Aspose.Slides для Java в настоящее время поддержива�
 Если файл шрифта имеет формат TrueType (.ttf) и его размер находится в разумных пределах, вы сможете успешно его загрузить.
 ### Влияет ли загрузка внешних шрифтов на совместимость презентации с различными версиями PowerPoint?
 Нет, презентация остается совместимой с различными версиями PowerPoint, если шрифты встроены или загружены извне.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

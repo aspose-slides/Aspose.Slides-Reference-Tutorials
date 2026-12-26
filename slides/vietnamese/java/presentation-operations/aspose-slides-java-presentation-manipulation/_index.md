@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tự động hóa quản lý PowerPoint
 
 ## Giới thiệu
@@ -97,11 +92,3 @@ Sau khi sửa đổi, hãy lưu bản trình bày trở lại vào đĩa:
 // Lưu bài thuyết trình vào đĩa
 pres.save(outputDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

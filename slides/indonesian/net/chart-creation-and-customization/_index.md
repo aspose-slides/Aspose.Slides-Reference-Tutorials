@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan dan Kustomisasi Bagan
-
 
 ## Perkenalan:
 
@@ -35,11 +28,3 @@ Pelajari cara membandingkan slide dalam presentasi menggunakan Aspose.Slides for
 Pelajari cara menggunakan Aspose.Slides untuk .NET untuk membuat presentasi PowerPoint yang dinamis dengan placeholder dasar.
 ### [Kelola Header dan Footer di Slide](./header-footer-manager/)
 Pelajari cara mengelola header dan footer dalam slide menggunakan Aspose.Slides for .NET. Sesuaikan presentasi Anda dengan mudah dan tepat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

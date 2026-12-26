@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Sunumlara Şekil Ekleme ve Gizleme
 
 PowerPoint sunumlarınızı dinamik şekiller ekleyerek veya görünürlüklerini programatik olarak kontrol ederek geliştirmek mi istiyorsunuz? Bu eğitim, PowerPoint dosyalarını kolaylıkla oluşturmak ve düzenlemek için tasarlanmış sağlam bir kütüphane olan Java için Aspose.Slides'ı kullanma konusunda size rehberlik eder. İster slayt oluşturmayı otomatikleştirin ister içerik görünürlüğünü özelleştirin, bu becerilerde ustalaşmak iş akışınızı önemli ölçüde kolaylaştırabilir.
@@ -189,11 +184,3 @@ Bu teknikleri bugün projelerinize uygulamaya çalışın!
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java'da ustalaşma yolculuğunuza bugün başlayın ve sunum içeriklerini işleme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

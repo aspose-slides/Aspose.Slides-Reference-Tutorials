@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint opslaan in stream
 
 ## Invoering
@@ -73,11 +67,3 @@ Absoluut! Met Aspose.Slides voor Java kunt u dia-indelingen bewerken, thema's to
 Ja, u kunt een gratis proefversie downloaden van de [website](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides voor Java?
 Voor technische assistentie en community-ondersteuning kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

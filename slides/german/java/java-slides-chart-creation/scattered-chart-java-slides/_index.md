@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Streudiagramm in Java-Folien
-
 
 ## Einführung in Streudiagramme in Aspose.Slides für Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Weitere Anpassungsoptionen finden Sie in der Dokumentation zu Aspose.Slides für Java.
 
 Denken Sie daran, zu ersetzen `"Your Document Directory"` durch den tatsächlichen Pfad, in dem Sie die Präsentation speichern möchten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

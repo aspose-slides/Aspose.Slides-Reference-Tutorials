@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で画像の箇条書きを追加する: 包括的なガイド
 
 ## 導入
@@ -221,11 +216,3 @@ Aspose.Slides は、PPTX、PPT、PDF などさまざまな形式をサポート�
 - **ドキュメント:** [Aspose.Slides for Java リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/slides/java/)
 - **購入：** フルライセンスを購入する [ここ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

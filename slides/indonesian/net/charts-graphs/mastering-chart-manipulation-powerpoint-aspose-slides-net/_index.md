@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Jelajahi fitur lain seperti transisi slide atau animasi untuk lebih menyempurnak
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi bagan di PowerPoint dengan Aspose.Slides .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

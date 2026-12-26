@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kutu Grafiği
-
 
 ## Java için Aspose.Slides'da Kutu Grafiğine Giriş
 
@@ -156,11 +149,3 @@ Evet, ek veri serileri oluşturarak Kutu Grafiğine birden fazla veri serisi ekl
 ### QuartileMethodType.Exclusive ne anlama geliyor?
 
 The `QuartileMethodType.Exclusive` ayar, çeyrek hesaplamalarının münhasır yöntem kullanılarak yapılması gerektiğini belirtir. Verilerinize ve gereksinimlerinize bağlı olarak farklı çeyrek hesaplama yöntemleri seçebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

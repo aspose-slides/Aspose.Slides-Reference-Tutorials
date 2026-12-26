@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Node Anak Kustom SmartArt di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Dalam lingkungan bisnis dan pendidikan yang serba cepat saat ini, menciptakan grafik yang menarik secara visual dan terstruktur dengan baik sangat penting untuk komunikasi yang efektif. Baik Anda seorang profesional perusahaan atau pendidik, menguasai alat seperti PowerPoint dapat meningkatkan keterampilan presentasi Anda secara signifikan. Memanipulasi simpul anak dalam grafik SmartArt dapat menjadi tantangan dan memakan waktu. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python untuk menyederhanakan proses ini, memungkinkan kustomisasi SmartArt yang lancar.
@@ -173,11 +168,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek pres
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan menguasai manipulasi SmartArt di PowerPoint menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

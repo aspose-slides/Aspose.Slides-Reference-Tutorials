@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس التعليقات والملاحظات في PowerPoint لـ Aspose.Slides Python
 
 توضح لك دروسنا التعليمية حول التعليقات والملاحظات كيفية تطبيق ميزات التعاون في مستندات PowerPoint باستخدام Aspose.Slides للغة بايثون. تغطي هذه الأدلة خطوة بخطوة إنشاء ملاحظات المحاضر وتنسيقها، وإدارة تعليقات المراجعة، والتحكم في ظهور الملاحظات والتعليقات، والعمل مع أدوات التعاون برمجيًا. يتضمن كل درس أمثلة عملية على أكواد بايثون توضح كيفية تحسين عروضك التقديمية باستخدام ملاحظات توضيحية وآليات تغذية راجعة لدعم التعاون الجماعي.
@@ -44,11 +39,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

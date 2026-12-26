@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint से एम्बेडेड वीडियो कैसे निकालें
 ## परिचय
 क्या आपको कभी PowerPoint प्रेजेंटेशन में एंबेडेड वीडियो निकालने की ज़रूरत पड़ी है? चाहे वह सामग्री को फिर से इस्तेमाल करने के लिए हो या संग्रहित करने के लिए, इन मीडिया फ़ाइलों को निकालने से समय की बचत होती है और मूल्यवान जानकारी सुरक्षित रहती है। इस विस्तृत गाइड में, हम .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रेजेंटेशन से एंबेडेड वीडियो को कुशलतापूर्वक निकालने का तरीका जानेंगे।
@@ -133,11 +128,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

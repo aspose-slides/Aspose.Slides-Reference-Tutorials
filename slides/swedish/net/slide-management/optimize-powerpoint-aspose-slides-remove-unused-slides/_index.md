@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort oanvända master- och layoutbilder i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -177,11 +172,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort oanv
 - **Supportforum:** [Gå med i gemenskapen](https://forum.aspose.com/c/slides/11)
 
 Redo att optimera dina PowerPoint-presentationer? Börja med att implementera dessa lösningar med Aspose.Slides för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

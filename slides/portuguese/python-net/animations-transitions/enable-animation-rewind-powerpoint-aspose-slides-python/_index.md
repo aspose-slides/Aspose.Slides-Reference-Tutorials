@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como habilitar o retrocesso de animação no PowerPoint com Aspose.Slides para Python
 
 ## Dominando o Aspose.Slides para Python: Habilitando o retrocesso de animação em slides do PowerPoint
@@ -112,11 +107,3 @@ Salve suas alterações em um novo arquivo.
 ```python
 # Salve a apresentação modificada\presentation.save(SEU_DIRETÓRIO_DE_SAÍDA + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

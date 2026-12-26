@@ -73,10 +73,6 @@ url: /th/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการเคลื่อนไหวให้แผนภูมิ PowerPoint ด้วย Aspose.Slides for Java
 
 ## คำตอบอย่างรวดเร็ว
@@ -295,10 +291,3 @@ A: ตั้งค่าคุณสมบัติ `Timing` ของอ็อ�
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [สร้าง Powerpoint แบบไดนามิกด้วย Java – คู่มือประเภทแอนิเมชัน Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [วิธีแปลง PowerPoint เป็น GIF ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

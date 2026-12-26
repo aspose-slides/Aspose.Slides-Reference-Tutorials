@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή δεδομένων αντικειμένου OLE σε παρουσίαση με το Aspose.Slides
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ pres.Save(dataDir + "OleEdit_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να έχετε πρόσβαση στη δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides για .NET;
 Για υποστήριξη και συζητήσεις, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

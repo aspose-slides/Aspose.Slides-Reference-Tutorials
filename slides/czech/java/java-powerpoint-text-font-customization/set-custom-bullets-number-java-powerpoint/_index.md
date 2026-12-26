@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastního počtu odrážek v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -90,11 +84,3 @@ Návštěva [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro tec
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Kde si mohu koupit Aspose.Slides?
 Aspose.Slides si můžete zakoupit od [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

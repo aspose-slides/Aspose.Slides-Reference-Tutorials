@@ -81,10 +81,6 @@ url: /hi/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Slides के साथ ट्रांज़िशन इफ़ेक्ट्स कैसे सेट करें
 
 ## परिचय
@@ -304,11 +300,3 @@ A: एक व्यापक सूची के लिए आधिकारि
 - [java powerpoint लाइब्रेरी: Aspose.Slides के साथ स्लाइड ट्रांज़िशन](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [उन्नत स्लाइड एनीमेशन Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड्स में ट्रांज़िशन कैसे सेट करें](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

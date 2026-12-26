@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint में एनीमेशन के बाद के प्रभावों में महारत हासिल करें
 
 ## परिचय
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Aspose.Slides विभिन्न प्रारूपों का समर्थन करता है, जिसमें PPTX, PPT, PDF, और बहुत कुछ शामिल है। पूरी सूची के लिए दस्तावेज़ देखें।
 ### मैं Aspose.Slides से संबंधित सहायता कहां से प्राप्त कर सकता हूं या प्रश्न कहां पूछ सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन और सामुदायिक संपर्क के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में टेक्स्ट और फ़ॉन्ट फ़ॉर्मेटिंग में महारत हासिल करें
 
 आज के डिजिटल युग में, दिखने में आकर्षक प्रेजेंटेशन बनाना बहुत ज़रूरी है - चाहे वह व्यावसायिक मीटिंग, शैक्षणिक व्याख्यान या व्यक्तिगत प्रोजेक्ट के लिए हो। प्रभावी प्रेजेंटेशन डिज़ाइन अक्सर आयतों या वृत्तों जैसी आकृतियों में टेक्स्ट को फ़ॉर्मेट करने की क्षमता पर निर्भर करता है। यह ट्यूटोरियल आपको इसका उपयोग करने में मार्गदर्शन करेगा **.NET के लिए Aspose.Slides** कस्टम टेक्स्ट और फ़ॉन्ट शैलियों के साथ अपनी स्लाइड्स को बेहतर बनाने के लिए।
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

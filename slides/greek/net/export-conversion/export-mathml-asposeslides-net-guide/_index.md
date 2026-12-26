@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε MathML από παρουσιάσεις χρησιμοποιώντας το Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ using (Stream stream = new FileStream(outMathMlFileName, FileMode.Create))
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο οδηγός στοχεύει να σας εξοπλίσει με τις δεξιότητες που απαιτούνται για την απρόσκοπτη εξαγωγή μαθηματικών εκφράσεων χρησιμοποιώντας το Aspose.Slides για .NET, βελτιώνοντας τη λειτουργικότητα και την εμβέλεια των έργων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Foliengröße mit Aspose.Slides für .NET fest: Eine vollständige Anleitung
 
 ## Einführung
@@ -175,11 +170,3 @@ Erkunden Sie die Umgebung mit diesen Ressourcen noch weiter:
 - **Herunterladen**: [Neueste Versionen von Aspose.Slides für .NET](https://releases.aspose.com/slides/net/)
 - **Kauf und Lizenzierung**: [Kaufen oder erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Bewertung](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

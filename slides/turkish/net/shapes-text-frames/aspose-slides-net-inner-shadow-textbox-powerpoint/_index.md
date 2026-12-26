@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak İç Gölgeli Bir Metin Kutusu Nasıl Eklenir
 
 ## giriiş
@@ -174,11 +169,3 @@ Aspose.Slides for .NET kullanarak iç gölge efektine sahip bir metin kutusu ekl
 - **Destek Forumu**: [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak gelişmiş görsel efektlere sahip çarpıcı sunumlar oluşturma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

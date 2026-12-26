@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PDF Erişim İzinleri Nasıl Ayarlanır
 
 Günümüzün dijital çağında, belgelerinizi güvence altına almak her zamankinden daha önemlidir. İster bir iş profesyoneli ister serbest çalışan olun, hassas bilgilerin gizli kalmasını sağlarken gerekli erişime izin vermek zor olabilir. Bu kapsamlı kılavuz, Python'da Aspose.Slides kullanılarak bir PowerPoint sunumundan oluşturulan bir PDF belgesi için erişim izinlerini ayarlama konusunda size yol gösterecektir.
@@ -167,11 +162,3 @@ Bu teknikleri projelerinizde uygulamaya hazır mısınız? Bugün deneyin ve bel
 - **İndirmek**: En son sürüme şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Satın Alma ve Lisanslama**: Satın alma seçeneklerini keşfedin veya geçici bir lisans talep edin [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/)Sırasıyla.
 - **Destek**: Ek yardım için Aspose destek forumuna danışın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

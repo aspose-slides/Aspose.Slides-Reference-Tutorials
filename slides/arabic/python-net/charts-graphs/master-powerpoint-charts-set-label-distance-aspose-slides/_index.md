@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مخططات PowerPoint: ضبط مسافة تسمية محور الفئة باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لتحسين عروضك التقديمية، ولا تتردد في استكشاف المزيد من الإمكانيات مع هذه الأداة متعددة الاستخدامات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

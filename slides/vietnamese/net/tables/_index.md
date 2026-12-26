@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Giới thiệu 
  
 Bảng trong PowerPoint rất cần thiết để trình bày dữ liệu có cấu trúc theo cách rõ ràng và có tổ chức. Chúng cho phép bạn hiển thị thông tin như số liệu thống kê, so sánh hoặc các điểm chi tiết theo định dạng hấp dẫn về mặt thị giác. PowerPoint cung cấp các công cụ thiết kế bảng đa năng cho phép bạn tùy chỉnh màu sắc, đường viền và kiểu để phù hợp với chủ đề bài thuyết trình của mình. Cho dù bạn đang xây dựng báo cáo kinh doanh, bài thuyết trình học thuật hay mốc thời gian dự án, việc thành thạo các bảng có thể cải thiện đáng kể độ rõ ràng và tác động của các slide của bạn.  
 
 Từ việc chèn lưới đơn giản đến thiết kế bảng dữ liệu phức tạp, PowerPoint cung cấp các tính năng mạnh mẽ để đáp ứng nhu cầu của bạn. Bạn có thể dễ dàng thêm tiêu đề, điều chỉnh khoảng cách giữa các ô, hợp nhất các ô và áp dụng định dạng để cải thiện khả năng đọc. Bằng cách tận dụng các công cụ này, bạn có thể đảm bảo bảng của mình vừa mang tính thông tin vừa hấp dẫn về mặt hình ảnh, giúp đối tượng của bạn nắm bắt được những hiểu biết quan trọng một cách dễ dàng.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Thêm hình ảnh vào ô bảng trong PowerPoint bằng Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Tạo và định dạng bảng trong PowerPoint với Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Tạo bảng chuẩn trong PowerPoint với Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Thiết lập độ trong suốt của bảng trong PowerPoint với Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Tạo bảng không có đường viền trong bài thuyết trình PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Tạo bảng có văn bản dọc trong bài thuyết trình PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Thêm hướng dẫn
 
@@ -104,11 +86,3 @@ Tìm hiểu cách làm chủ định dạng văn bản trong bảng PowerPoint b
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

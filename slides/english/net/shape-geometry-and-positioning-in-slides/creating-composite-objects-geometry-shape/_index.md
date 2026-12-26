@@ -7,12 +7,6 @@ weight: 14
 url: /net/shape-geometry-and-positioning-in-slides/creating-composite-objects-geometry-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Composite Geometry Shapes in Presentations
 
 ## Introduction
@@ -92,11 +86,3 @@ Yes, you can try Aspose.Slides for .NET with the [free trial](https://releases.a
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and assistance.
 ### Q: Can I purchase a temporary license?
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,11 +60,6 @@ url: /nl/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van mappen in Java met Aspose.Slides: Een volledige gids
 
 ## Introductie
@@ -249,12 +244,3 @@ Parameters en methode‑doel
 - [Java: map maken & rechthoekvorm toevoegen met Aspose.Slides | Uitgebreide gids](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [PowerPoint‑presentaties automatiseren met Aspose.Slides voor Java: Een uitgebreide gids voor batchverwerking](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [PowerPoint‑taken automatiseren met Aspose.Slides voor Java: Een complete gids voor batchverwerking van PPTX‑bestanden](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng biểu đồ vào bài thuyết trình .NET bằng Aspose.Slides để trực quan hóa dữ liệu hiệu quả
 
 ## Giới thiệu
@@ -99,11 +94,3 @@ Chúng ta hãy cùng tìm hiểu các bước để tạo và thêm biểu đồ
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

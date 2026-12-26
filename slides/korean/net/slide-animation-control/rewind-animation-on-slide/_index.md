@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션에서 되감기 애니메이션 마스터하기
 
 ## 소개
@@ -88,11 +82,3 @@ Aspose.Slides for .NET은 최신 .NET 프레임워크 버전과의 호환성을 
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 도움을 구하고 지역 사회에 참여합니다.
 ### Aspose.Slides for .NET에 대한 임시 라이선스를 구매할 수 있나요?
 네, 임시 면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

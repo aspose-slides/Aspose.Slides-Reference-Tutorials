@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint टेक्स्ट प्रतिस्थापन को स्वचालित करें: Python के लिए Aspose.Slides के साथ खोजें और बदलें
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.Slides की अन्य कार्यक्षमताओं का
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

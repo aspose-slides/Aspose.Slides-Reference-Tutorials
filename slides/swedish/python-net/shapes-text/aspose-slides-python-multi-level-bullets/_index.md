@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar flernivåpunkter i presentationer med Aspose.Slides för Python
 
 ## Introduktion
@@ -194,11 +189,3 @@ Du har lärt dig hur du skapar punktlistor i flera nivåer i en presentation med
 ## Resurser
 
 - **Dokumentation**Utforska detaljerade guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

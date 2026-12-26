@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε διαφάνειες χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός
 
 Καλώς ορίσατε στον λεπτομερή οδηγό μας για **χρησιμοποιώντας το Aspose.Slides για Python** για να αφαιρέσετε διαφάνειες από μια παρουσίαση μέσω προγραμματισμού μέσω αναφοράς. Είτε αυτοματοποιείτε τη διαχείριση διαφανειών του PowerPoint είτε την ενσωματώνετε με άλλα συστήματα, αυτή η λειτουργία είναι απαραίτητη.
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτός ο οδηγός σας βοήθησε στην εκμάθηση της αφαίρεσης διαφανειών με το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

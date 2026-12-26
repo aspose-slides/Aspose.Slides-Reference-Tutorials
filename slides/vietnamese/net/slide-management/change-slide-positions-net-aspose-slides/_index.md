@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi vị trí Slide trong .NET bằng Aspose.Slides cho PowerPoint
 
 ## Giới thiệu
@@ -139,11 +134,3 @@ A5: Ngoài việc thao tác trên slide, bạn có thể thêm hình ảnh độ
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

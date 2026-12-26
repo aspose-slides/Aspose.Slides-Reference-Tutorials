@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で PowerPoint の表の書式設定をマスターする: 総合ガイド
 
 Aspose.Slides for Java のパワーを活用して、PowerPoint プレゼンテーションから効果的な表書式を簡単に抽出し、適用しましょう。このガイドでは、塗りつぶし書式などの書式設定プロパティを取得するための包括的な手順を解説し、プレゼンテーションを美しく、プロフェッショナルな仕上がりに仕上げます。
@@ -174,11 +169,3 @@ Aspose.Slides は階層的なテーブル構造をサポートしており、必
 - **ダウンロード**： [Aspose.Slides for Java リリース](https://releases.aspose.com/slides/java/)
 - **購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [無料トライアルから始める](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

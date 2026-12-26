@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u schuine effecten op vormen in PowerPoint toepast met Aspose.Slides en Python
 
 ## Invoering
@@ -175,11 +170,3 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Probeer dez
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek vandaag nog de enorme mogelijkheden van Aspose.Slides voor Python en verbeter uw presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

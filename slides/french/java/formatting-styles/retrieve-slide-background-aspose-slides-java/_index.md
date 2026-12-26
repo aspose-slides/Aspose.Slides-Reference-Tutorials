@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer l'arrière-plan des diapositives PowerPoint avec Aspose.Slides pour Java
 
 Bienvenue dans ce guide complet sur la récupération des valeurs d'arrière-plan des diapositives de présentations PowerPoint avec Aspose.Slides pour Java. Que vous automatisiez des rapports, créiez des présentations dynamiques ou souhaitiez simplement gérer vos fichiers PowerPoint par programmation, ce tutoriel vous aidera à maîtriser l'extraction des informations essentielles des diapositives.
@@ -162,11 +157,3 @@ Explorez d'autres fonctionnalités d'Aspose.Slides en plongeant dans ses nombreu
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour automatiser et améliorer vos présentations PowerPoint avec Aspose.Slides pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

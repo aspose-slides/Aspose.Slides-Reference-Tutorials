@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aanpassing en opmaak van Java-dia's
-
 
 In dit artikel duiken we in de wereld van het aanpassen en opmaken van Java-dia's met Aspose.Slides voor Java. Of je nu een ervaren ontwikkelaar bent of net begint met Java-presentaties, onze tutorials zijn je gids om het volledige potentieel van Aspose.Slides te benutten. |
 
@@ -57,11 +50,3 @@ Leer hoe je lettertype-eigenschappen in Java-dia's instelt met Aspose.Slides voo
 Verbeter uw grafieken met Aspose.Slides voor Java. Leer hoe u de positie-as in Java-dia's instelt, verbluffende presentaties maakt en eenvoudig grafieklay-outs aanpast.
 ### [Rotatiehoek instellen in Java-dia's](./setting-rotation-angle-java-slides/)
 Optimaliseer je Java-dia's met Aspose.Slides voor Java. Leer hoe je rotatiehoeken voor tekstelementen instelt. Stapsgewijze handleiding met broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

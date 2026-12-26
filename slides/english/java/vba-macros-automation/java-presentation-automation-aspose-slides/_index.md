@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Presentation Automation with Aspose.Slides: Adding and Formatting Shapes
 
 In today's fast-paced business environment, creating engaging presentations is crucial for conveying ideas effectively. Manually adding shapes and formatting details in PowerPoint can be tedious and error-prone. This tutorial leverages the power of Aspose.Slides for Java to automate these tasks efficiently. Follow this guide to learn how to create directories, initialize presentations, add auto-shapes, set fill colors, format lines, and save your presentation—all with ease.
@@ -220,11 +215,3 @@ Ready to try it out? Implement this solution in your next project and see how mu
 
 4. **Is there a limit on how many slides I can create with this library?**
    - While practical limits depend on your system resources, Aspose.Slides is designed to handle large presentations efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

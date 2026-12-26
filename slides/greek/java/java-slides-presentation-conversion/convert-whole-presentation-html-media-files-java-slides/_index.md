@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή ολόκληρης παρουσίασης σε HTML με αρχεία πολυμέσων σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή ολόκληρης παρουσίασης σε HTML με αρχεία πολυμέσων σε διαφάνειες Java
 
@@ -133,11 +126,3 @@ finally
 ### Πώς μπορώ να έχω πρόσβαση στην παρουσίαση HTML που έχει μετατραπεί;
 
 Μόλις ολοκληρώσετε τη μετατροπή, μπορείτε να αποκτήσετε πρόσβαση στην παρουσίαση HTML εντοπίζοντας το αρχείο που καθορίζεται στο `htmlDocumentFileName` μεταβλητός.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

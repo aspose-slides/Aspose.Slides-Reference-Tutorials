@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'e Özel HTML Başlıkları ve Yazı Tiplerini Yerleştirme
 
 ## giriiş
@@ -162,11 +157,3 @@ Denemeye hazır mısınız? Çözümü bir sonraki projenizde uygulayın!
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile belge sunumlarınızı geliştirme yolculuğunuza çıkın ve içeriğinizin çevrimiçi olarak nasıl görüntülendiği konusunda tam kontrole sahip olun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

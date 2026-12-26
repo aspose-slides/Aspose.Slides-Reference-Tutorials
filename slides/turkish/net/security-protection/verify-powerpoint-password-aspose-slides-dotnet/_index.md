@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Sunum Parolaları Nasıl Doğrulanır
 
 ## giriiş
@@ -164,11 +159,3 @@ A: Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/net
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Projelerinizde Aspose.Slides for .NET'in potansiyelini ortaya çıkarmak için bu adımları uygulamayı deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

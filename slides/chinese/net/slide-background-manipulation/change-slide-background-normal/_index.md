@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Slides .NET 中更改幻灯片的背景
-
 
 在演示文稿设计领域，创建引人注目且引人入胜的幻灯片至关重要。Aspose.Slides for .NET 是一款功能强大的工具，可让您以编程方式操作 PowerPoint 演示文稿。在本分步指南中，我们将向您展示如何使用 Aspose.Slides for .NET 更改幻灯片的背景。这可以帮助您增强演示文稿的视觉吸引力，使其更具影响力。 
 
@@ -107,11 +100,3 @@ Aspose.Slides for .NET 旨在与各种 PowerPoint 版本兼容，包括最新版
 ### 5. 如何获得 Aspose.Slides for .NET 的临时许可证？
 
 如果您的项目需要临时许可证，您可以从 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

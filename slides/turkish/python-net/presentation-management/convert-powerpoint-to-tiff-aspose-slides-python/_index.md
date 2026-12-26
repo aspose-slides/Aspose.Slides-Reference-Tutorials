@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ı Python'da Kullanarak PowerPoint Sunumlarını TIFF Görüntülerine Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -162,11 +157,3 @@ Sonraki adımlar arasında Aspose.Slides'ın diğer işlevlerini keşfetmek ve f
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı dönüştürmeye başlamaya hazır mısınız? Bu öğreticiyi deneyin ve Python için Aspose.Slides'ın tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

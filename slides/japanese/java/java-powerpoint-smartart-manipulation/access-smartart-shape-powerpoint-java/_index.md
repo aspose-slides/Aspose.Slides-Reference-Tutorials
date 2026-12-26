@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointのSmartArt図形にアクセスする
 
 ## 導入
@@ -92,11 +86,3 @@ finally {
 はい、Asposeコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for Java の一時ライセンスを取得するにはどうすればよいですか?  
 臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

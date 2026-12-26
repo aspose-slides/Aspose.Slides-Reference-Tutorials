@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint छवियाँ कैसे बनाएँ और उनका मापन करें
 
 **परिचय**
@@ -31,7 +26,6 @@
 ### आवश्यक लाइब्रेरी और संस्करण
 - **.NET के लिए Aspose.Slides**: PowerPoint फ़ाइलों में हेरफेर करने के लिए मुख्य लाइब्रेरी। सुनिश्चित करें कि संस्करण 22.10 या बाद का संस्करण स्थापित है।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - **विकास पर्यावरण**: Visual Studio (2019 या बाद का संस्करण) जैसे .NET विकास वातावरण का उपयोग करें।
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

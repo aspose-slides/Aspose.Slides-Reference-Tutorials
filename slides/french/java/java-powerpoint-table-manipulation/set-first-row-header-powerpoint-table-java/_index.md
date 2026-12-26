@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la première ligne comme en-tête dans un tableau PowerPoint avec Java
 
 ## Introduction
@@ -84,11 +78,3 @@ Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 Une documentation détaillée est disponible [ici](https://reference.aspose.com/slides/java/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir le soutien de la communauté [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

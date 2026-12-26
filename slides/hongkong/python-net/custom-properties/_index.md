@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Aspose.Slides Python 自訂屬性教學課程
 
 我們的自訂屬性教學為使用 Python 中的 Aspose.Slides 管理簡報元資料提供了全面的指導。這些實用指南示範如何新增、編輯和檢索標準和自訂文件屬性、實作文件追蹤系統以及將元資料與外部系統整合。每個教程都包含常見元資料管理場景的完整 Python 程式碼範例，可協助您建立強大的應用程序，在 PowerPoint 檔案的整個生命週期內維護有關其關鍵資訊。
@@ -50,11 +45,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

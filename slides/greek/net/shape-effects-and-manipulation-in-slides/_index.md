@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ σχήματος και χειρισμός σε διαφάνειες
-
 
 ## Εισαγωγή
 
@@ -71,11 +64,3 @@
 Βελτιώστε την ικανότητά σας στις παρουσιάσεις μαθαίνοντας πώς να συνδέετε σχήματα χρησιμοποιώντας συνδέσμους σε διαφάνειες παρουσίασης με το Aspose.Slides. Αναβαθμίστε την οπτική σας αφήγηση σήμερα!
 ### [Σύνδεση σχήματος χρησιμοποιώντας Connection Site σε διαφάνειες παρουσίασης με Aspose.Slides](./connecting-shape-using-connection-site/)
 Βελτιώστε τις δεξιότητές σας στην παρουσίαση μαθαίνοντας πώς να συνδέετε σχήματα χρησιμοποιώντας τοποθεσίες σύνδεσης σε διαφάνειες παρουσίασης με το Aspose.Slides. Ακολουθήστε τον λεπτομερή οδηγό μας και τα παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

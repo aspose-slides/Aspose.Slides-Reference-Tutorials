@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 텍스트 프레임 마스터하기
 
 ## Aspose.Slides .NET을 사용하여 PowerPoint에서 텍스트 프레임 만들기 및 구성
@@ -150,11 +145,3 @@ A: 물론입니다! Aspose.Slides는 전체 프로세스를 자동화하는 포�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 세련되고 자동화된 PowerPoint 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

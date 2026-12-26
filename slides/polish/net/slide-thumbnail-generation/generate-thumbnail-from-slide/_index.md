@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj miniatury slajdów za pomocą Aspose.Slides dla .NET
-
 
 świecie prezentacji cyfrowych tworzenie atrakcyjnych i informacyjnych miniatur slajdów jest istotną częścią przyciągania uwagi odbiorców. Aspose.Slides for .NET to potężna biblioteka, która umożliwia generowanie miniatur ze slajdów w aplikacjach .NET. W tym przewodniku krok po kroku pokażemy, jak to osiągnąć za pomocą Aspose.Slides for .NET.
 
@@ -114,12 +107,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną Aspose.Slides dla .NET na st
 
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides dla platformy .NET, jeśli napotkam problemy lub będę miał pytania?
 Możesz szukać pomocy i dołączać do dyskusji na forum wsparcia społeczności Aspose [Tutaj](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

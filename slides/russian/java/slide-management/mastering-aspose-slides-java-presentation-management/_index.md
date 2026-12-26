@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: управление и оптимизация презентаций PowerPoint
 
 ## Введение
@@ -213,11 +208,3 @@ try {
 
 1. **В: Как обрабатывать исключения при работе с Aspose.Slides?**
    - A: Используйте блоки try-catch-finally для управления исключениями и обеспечения корректной утилизации ресурсов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

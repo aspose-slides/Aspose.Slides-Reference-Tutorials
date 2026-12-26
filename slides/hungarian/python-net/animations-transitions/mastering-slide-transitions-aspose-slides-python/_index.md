@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaátmenet-típusok elsajátítása Aspose.Slides for Python segítségével
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja, hogyan teheted tökéletessé PowerPoint prezentációidat az Aspose.Slides for Python segítségével! Ez az oktatóanyag végigvezet a különböző diaátmenetek alkalmazásán, amelyek tökéletesek ahhoz, hogy diákat dinamikusabbá és lebilincselőbbé tedd.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Mentse el a prezentációt
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

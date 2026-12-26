@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσαρμόσετε σχήματα και πλαίσια κειμένου σε .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -140,11 +135,3 @@ ellipse.TextFrame.Text = "Your Text Here";
    
 2. **Πώς μπορώ να αποθηκεύσω την παρουσίαση αφού κάνω αλλαγές;**
    - Χρησιμοποιήστε την `presentation.Save("όνομααρχείου.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh góc của đường kết nối trong PowerPoint bằng Aspose.Slides
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Tài liệu có sẵn [đây](https://reference.aspose.com/slides/net/).
 Bạn có thể nhận được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Có diễn đàn hỗ trợ nào cho Aspose.Slides không?
 Có, bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

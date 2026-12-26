@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में ऑडियो ट्रिम करें
 
 Aspose.Slides for Java के साथ ऑडियो क्लिप को कुशलतापूर्वक ट्रिम करके अपने PowerPoint प्रेजेंटेशन को बेहतर बनाएँ। चाहे आप कॉर्पोरेट प्रेजेंटेशन बना रहे हों या शैक्षणिक सामग्री, ऑडियो को सहजता से प्रबंधित करना दर्शकों की सहभागिता बनाए रखने की कुंजी है।
@@ -163,11 +158,3 @@ Aspose.Slides द्वारा प्रस्तुत अन्य सुव
 - **सहायता:** दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/slides/11) सामुदायिक और आधिकारिक समर्थन के लिए।
 
 अब जब आप सुसज्जित हैं, तो Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में ऑडियो क्लिप को आत्मविश्वास से ट्रिम करें। खुश प्रस्तुति!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

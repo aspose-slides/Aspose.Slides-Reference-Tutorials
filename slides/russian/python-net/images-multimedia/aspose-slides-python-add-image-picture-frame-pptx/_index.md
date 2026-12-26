@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить изображение в качестве рамки рисунка в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -197,12 +192,3 @@ total_presentation.save('YOUR_OUTPUT_DIRECTORY/shapes_add_stretch_offset_out.ppt
 - **Покупка**: [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

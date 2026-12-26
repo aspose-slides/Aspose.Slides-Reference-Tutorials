@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as propriedades da fonte do parágrafo no PowerPoint com Aspose.Slides para Python
 
 Aprimore suas apresentações do PowerPoint personalizando dinamicamente as fontes dos parágrafos usando Python. Este tutorial orienta você no gerenciamento das propriedades das fontes dos parágrafos em slides do PowerPoint utilizando a poderosa biblioteca Aspose.Slides, permitindo que você crie apresentações visualmente atraentes e com estilo profissional sem esforço.
@@ -190,11 +185,3 @@ R: Embora este exemplo modifique slides específicos, você pode iterar em todos
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você concluiu este tutorial, comece a experimentar o Aspose.Slides para dar vida ao conteúdo da sua apresentação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

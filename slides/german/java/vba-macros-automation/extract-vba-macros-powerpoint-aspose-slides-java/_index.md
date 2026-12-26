@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie VBA-Makros aus PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -178,11 +173,3 @@ Weitere Informationen und Ressourcen:
 - **Kostenlose Testversion**: [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz für Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

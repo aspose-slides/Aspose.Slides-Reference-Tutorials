@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Objek Komposit dalam Bentuk Geometri
 
 ## Perkenalan
@@ -103,11 +97,3 @@ Ya, tetapi Anda harus membeli lisensi. Anda dapat menemukan informasi lebih lanj
 Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dokumentasi dan dukungan lebih lanjut?
 Lihat di sini [dokumentasi](https://reference.aspose.com/slides/java/) Dan [forum dukungan](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

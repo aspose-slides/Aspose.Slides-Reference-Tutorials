@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hiển thị chân trang chính trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu cải thiện bài thuyết trình PowerPoint của mình bằng Aspose.Slides for .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

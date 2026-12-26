@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके स्लाइड नोट्स से थंबनेल छवियाँ उत्पन्न करें
 ## परिचय
 जब आपको थंबनेल फॉर्म में स्लाइड नोट्स जैसी विस्तृत जानकारी की आवश्यकता होती है, तो प्रस्तुतियों से दृश्य सामग्री बनाना आवश्यक है। यह व्यापक गाइड प्रदर्शित करेगा कि Aspose.Slides for .NET का उपयोग करके स्लाइड नोट्स की थंबनेल छवियाँ कैसे उत्पन्न करें, एक शक्तिशाली लाइब्रेरी जो प्रस्तुति प्रबंधन कार्यों को सरल बनाती है।
@@ -118,11 +113,3 @@ The `GetImage` विधि स्लाइड के नोट्स का द
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

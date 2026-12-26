@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear gráficos de embudo en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -161,11 +156,3 @@ A5: Si bien son robustas, algunas funciones pueden requerir una licencia complet
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial te proporciona las herramientas y los conocimientos necesarios para empezar a crear impactantes gráficos de embudo en PowerPoint con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

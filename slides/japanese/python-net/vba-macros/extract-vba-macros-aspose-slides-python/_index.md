@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って PowerPoint から VBA マクロを抽出する方法
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションからV
 - **ライセンスを購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [試用版ダウンロード](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

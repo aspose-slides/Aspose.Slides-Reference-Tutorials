@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 애니메이션 및 모양 조작
-
 
 ## 소개
 
@@ -98,11 +91,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 이미지에 듀오톤 효과�
 이 단계별 튜토리얼을 통해 Aspose.Slides for Java를 사용하여 PowerPoint에 비디오 프레임을 삽입하는 방법을 알아보세요. 프레젠테이션을 더욱 쉽게 개선해 보세요.
 ### [PowerPoint에서 OLE 개체에서 내장 파일 데이터 추출](./extract-embedded-file-data-ole-object-powerpoint/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 내장된 파일 데이터를 추출하는 방법을 알아보고 문서 관리 기능을 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

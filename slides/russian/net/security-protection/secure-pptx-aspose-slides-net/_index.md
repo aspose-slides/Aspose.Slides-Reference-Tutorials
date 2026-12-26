@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как безопасно сохранять и защищать файлы PPTX с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -165,11 +160,3 @@ The `Save` Метод позволяет вам указать как место
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

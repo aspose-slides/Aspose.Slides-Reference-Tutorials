@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k předdefinovaným vlastnostem v PowerPointu
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ano, kromě vestavěných vlastností můžete také načíst a upravit vlastní
 Ano, komplexní dokumentaci a přístup k fórům podpory naleznete na [Webové stránky Aspose](https://reference.aspose.com/slides/java/).
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

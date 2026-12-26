@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 및 Aspose.Slides를 사용하여 PowerPoint 슬라이드에 비디오를 포함하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -162,11 +157,3 @@ Aspose.Slides의 더 많은 기능을 알아보려면 다음을 방문하세요.
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie wykresów bąbelkowych w programie PowerPoint za pomocą języka Python i Aspose.Slides
 
 ## Wstęp

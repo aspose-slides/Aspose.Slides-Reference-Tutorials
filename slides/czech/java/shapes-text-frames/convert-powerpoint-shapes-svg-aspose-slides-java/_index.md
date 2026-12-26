@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod tvarů PowerPointu do SVG pomocí Aspose.Slides v Javě: Kompletní průvodce
 
 ## Zavedení
@@ -212,11 +207,3 @@ A5: Pro pomoc komunity využijte fóra Aspose nebo kontaktujte jejich tým podpo
 - **Dokumentace**Prozkoumejte podrobné průvodce a reference API na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Stáhnout**Získejte nejnovější verzi z [Aspose.Slides pro verze Java](https://releases.aspose.com/slides/java/).
 - **Nákup**Zvažte zakoupení licence pro plný přístup k funkcím na adrese [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

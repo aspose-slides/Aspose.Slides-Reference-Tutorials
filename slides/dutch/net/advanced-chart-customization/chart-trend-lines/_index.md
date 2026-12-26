@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trendlijnen in grafieken verkennen in Aspose.Slides voor .NET
-
 
 In de wereld van datavisualisatie en -presentatie kan het integreren van grafieken een krachtige manier zijn om informatie effectief over te brengen. Aspose.Slides voor .NET biedt een uitgebreide set tools om met grafieken te werken, waaronder de mogelijkheid om trendlijnen toe te voegen. In deze tutorial gaan we stap voor stap in op het toevoegen van trendlijnen aan een grafiek met behulp van Aspose.Slides voor .NET. 
 
@@ -153,11 +146,3 @@ Om Aspose.Slides voor .NET te kopen, gaat u naar de aankooppagina [hier](https:/
 
 ### Heb ik een tijdelijke licentie nodig voor Aspose.Slides voor .NET?
 U kunt een tijdelijke licentie voor Aspose.Slides voor .NET verkrijgen via [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

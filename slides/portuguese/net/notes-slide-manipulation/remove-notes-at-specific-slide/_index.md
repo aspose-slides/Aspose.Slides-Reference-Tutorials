@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como remover notas em um slide específico com Aspose.Slides .NET
-
 
 Neste guia passo a passo, mostraremos o processo de remoção de notas em um slide específico de uma apresentação do PowerPoint usando o Aspose.Slides para .NET. O Aspose.Slides é uma biblioteca poderosa que permite trabalhar com arquivos do PowerPoint programaticamente. Seja você um desenvolvedor ou alguém que busca automatizar tarefas em apresentações do PowerPoint, este tutorial ajudará você a fazer isso com facilidade.
 
@@ -90,11 +83,3 @@ Embora algum conhecimento de programação seja útil, o Aspose.Slides fornece d
 
 ### Existe uma versão de teste do Aspose.Slides para .NET disponível?
 Sim, você pode explorar o Aspose.Slides baixando uma versão de avaliação gratuita em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné animace tvarů s Aspose.Slides
 
 ## Zavedení
@@ -89,11 +83,3 @@ Prozkoumejte [dokumentace](https://reference.aspose.com/slides/net/) a vyhledejt
 Ano, můžete získat licenci [zde](https://purchase.aspose.com/buy) abyste odemkli plný potenciál Aspose.Slides.
 ### Mohu si Aspose.Slides vyzkoušet před zakoupením?
 Jistě! Využijte [bezplatná zkušební verze](https://releases.aspose.com/) vyzkoušet si možnosti Aspose.Slides, než se k nim zavážete.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

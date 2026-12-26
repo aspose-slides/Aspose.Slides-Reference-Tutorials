@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình dạng toán học vào bài thuyết trình Java bằng Aspose.Slides cho Java
 
 **Cải thiện bài thuyết trình Java của bạn bằng cách thêm biểu thức toán học với Aspose.Slides cho Java**
@@ -197,11 +192,3 @@ Bạn đã sẵn sàng tạo các slide toán học tuyệt đẹp chưa? Hãy b
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/java/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

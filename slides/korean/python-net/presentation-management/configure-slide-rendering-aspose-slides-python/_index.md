@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 슬라이드 렌더링 옵션을 구성하는 방법
 
 ## 소개
@@ -166,11 +161,3 @@ Aspose.Slides를 사용하는 경우:
 - **라이센스 구매**: [Aspose 제품 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose Free를 사용해 보세요](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarında 3B Metin Nasıl Oluşturulur
 
 ## giriiş
@@ -209,11 +204,3 @@ Ek özellikleri keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com
 - "Java için Aspose.Slides"
 - "PowerPoint sunumlarında 3D metin"
 - "Java PowerPoint kütüphanesi"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

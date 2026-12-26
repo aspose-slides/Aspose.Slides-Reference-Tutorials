@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Automatizando la gestión de PowerPoint
 
 ## Introducción
@@ -97,11 +92,3 @@ Después de realizar las modificaciones, guarde la presentación nuevamente en e
 // Guardar la presentación en el disco
 pres.save(outputDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

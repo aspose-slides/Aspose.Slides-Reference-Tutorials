@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε υπερσυνδέσμους σε σχήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Καλή κωδικοποίηση και καλή παρουσίαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

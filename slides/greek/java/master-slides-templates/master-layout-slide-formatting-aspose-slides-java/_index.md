@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη μορφοποίηση διαφανειών διάταξης στο Aspose.Slides Java
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ A5: Επίσκεψη [Τεκμηρίωση Aspose.Slides](https://reference.aspo
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να βελτιώσετε περαιτέρω τις δεξιότητές σας στο Aspose.Slides και να αξιοποιήσετε στο έπακρο τις ισχυρές δυνατότητές του!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

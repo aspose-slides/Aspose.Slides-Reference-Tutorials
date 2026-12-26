@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaweergave en lay-outmanipulatie
-
 
 ## Invoering
 
@@ -37,11 +30,3 @@ Leer hoe u presentaties in de normale weergave kunt beheren met Aspose.Slides vo
 Leer hoe u video's koppelt aan PowerPoint-dia's met Aspose.Slides voor .NET. Deze stapsgewijze handleiding bevat broncode en tips voor het maken van interactieve en boeiende presentaties met gekoppelde video's.
 ### [ActiveX-besturingselement beheren in presentatie](./manage-activex-control/)
 Leer hoe u PowerPoint-presentaties kunt verbeteren met ActiveX-besturingselementen met Aspose.Slides voor .NET. Onze stapsgewijze handleiding behandelt het invoegen, bewerken, aanpassen, gebeurtenisafhandeling en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

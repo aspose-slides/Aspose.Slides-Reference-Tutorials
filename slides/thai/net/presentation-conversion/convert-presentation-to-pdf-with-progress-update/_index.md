@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็น PDF ด้วย Progress Update
-
 
 ในยุคดิจิทัลทุกวันนี้ การแปลงงานนำเสนอเป็น PDF ถือเป็นข้อกำหนดทั่วไป โดยเฉพาะอย่างยิ่งในภาคธุรกิจและการศึกษา Aspose.Slides สำหรับ .NET นำเสนอโซลูชันอันทรงพลังที่ช่วยให้บรรลุภารกิจนี้ได้อย่างง่ายดาย ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการแปลงงานนำเสนอเป็น PDF พร้อมทั้งติดตามความคืบหน้าในการแปลง
 
@@ -93,11 +86,3 @@ A: ใช่ คุณสามารถเข้าถึงการทดล�
 
 ### ถาม: ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 A: คุณสามารถค้นหาการสนับสนุนและการสนทนาของชุมชนได้ที่ [https://forum.aspose.com/](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

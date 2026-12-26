@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplir des formes avec des motifs dans PowerPoint
 
 ## Introduction
@@ -102,11 +96,3 @@ Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.as
 Oui, Aspose.Slides pour Java vous permet d'ouvrir, de modifier et d'enregistrer des présentations PowerPoint existantes.
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

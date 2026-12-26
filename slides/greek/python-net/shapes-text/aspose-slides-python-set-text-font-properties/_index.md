@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Python: Ορισμός ιδιοτήτων γραμματοσειράς κειμένου σε παρουσιάσεις PowerPoint
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ def save_presentation(presentation, output_directory):
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε εκπληκτικές παρουσιάσεις με το Aspose.Slides και την Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

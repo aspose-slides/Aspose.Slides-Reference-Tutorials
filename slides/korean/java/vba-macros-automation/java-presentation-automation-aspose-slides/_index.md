@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 Java 프레젠테이션 자동화: 도형 추가 및 서식 지정
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 아이디어를 효과적으로 전달하려면 매력적인 프레젠테이션을 만드는 것이 매우 중요합니다. PowerPoint에서 도형을 수동으로 추가하고 세부 정보를 서식 지정하는 것은 번거롭고 오류가 발생하기 쉽습니다. 이 튜토리얼에서는 Aspose.Slides for Java의 강력한 기능을 활용하여 이러한 작업을 효율적으로 자동화합니다. 이 가이드를 따라 디렉터리 생성, 프레젠테이션 초기화, 자동 도형 추가, 채우기 색 설정, 선 서식 지정, 프레젠테이션 저장 등의 작업을 손쉽게 수행하는 방법을 알아보세요.
@@ -215,11 +210,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 4. **이 라이브러리를 사용하여 만들 수 있는 슬라이드 수에 제한이 있나요?**
    - 실제적인 제한은 시스템 리소스에 따라 다르지만 Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리하도록 설계되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

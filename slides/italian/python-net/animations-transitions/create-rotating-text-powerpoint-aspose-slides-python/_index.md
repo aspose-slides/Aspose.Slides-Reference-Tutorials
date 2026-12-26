@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare testo rotante in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -163,11 +158,3 @@ R: Le forme grandi possono influire sulle prestazioni, quindi ottimizza le dimen
 - **Forum di supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Approfitta di queste risorse per approfondire la tua comprensione e padronanza di Aspose.Slides per Python. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

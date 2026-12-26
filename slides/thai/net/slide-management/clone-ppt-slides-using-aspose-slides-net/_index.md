@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โคลนสไลด์ PowerPoint ด้วย Aspose.Slides .NET: คู่มือครอบคลุมสำหรับการจัดการสไลด์
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อสำรวจ Aspose.Slides เพิ่มเติมและปรับปรุงการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

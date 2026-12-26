@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tillämpar en inre skuggeffekt på text i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -143,11 +138,3 @@ För att utforska vad Aspose.Slides erbjuder ytterligare, överväg att experime
 - **Gratis provperiod**Testa den kostnadsfria testversionen genom att ladda ner från [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/)
 
 Nu när du är utrustad med denna kunskap kan du börja experimentera med Aspose.Slides för Python för att skapa fantastiska PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

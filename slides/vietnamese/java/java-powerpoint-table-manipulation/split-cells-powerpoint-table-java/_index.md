@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tách ô trong bảng PowerPoint bằng Java
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể xin giấy phép tạm thời cho Aspose.Slides cho Java không?
 Có, bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

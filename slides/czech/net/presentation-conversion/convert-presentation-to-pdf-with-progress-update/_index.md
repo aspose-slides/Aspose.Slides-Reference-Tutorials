@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do PDF s aktualizací průběhu
-
 
 dnešní digitální době je převod prezentací do PDF běžným požadavkem, zejména v obchodním a vzdělávacím sektoru. Aspose.Slides pro .NET poskytuje výkonné řešení pro snadné splnění tohoto úkolu. V tomto podrobném tutoriálu vás provedeme procesem převodu prezentace do PDF a zároveň budeme sledovat průběh převodu.
 
@@ -93,11 +86,3 @@ A: Ano, můžete využít bezplatnou zkušební verzi na adrese [https://release
 
 ### Otázka: Kde mohu získat podporu pro Aspose.Slides pro .NET?
 A: Podporu a diskuze v komunitě najdete na [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

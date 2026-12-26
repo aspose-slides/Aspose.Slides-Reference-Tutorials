@@ -70,10 +70,6 @@ url: /ko/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java를 사용하여 버블 차트 파워포인트 만들기
 
 ## 소개
@@ -244,11 +240,3 @@ A: 물론입니다. 차트의 `ChartSeries`와 `ChartTitle` 객체를 통해 색
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하는 방법: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides를 사용한 Java 파워포인트 차트 만들기](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Java에서 PowerPoint 차트 만들기 – Aspose.Slides를 사용한 차트가 포함된 프레젠테이션 저장](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

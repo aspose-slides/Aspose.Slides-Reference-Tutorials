@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать пользовательское изображение маркера в SmartArt с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь мощью Aspose.Slides для .NET, чтобы создавать презентации, которые выделяются и эффективно передают ваше сообщение. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

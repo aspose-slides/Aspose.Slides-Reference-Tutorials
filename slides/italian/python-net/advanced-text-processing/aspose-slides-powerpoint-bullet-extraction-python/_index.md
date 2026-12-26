@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'estrazione del formato di riempimento dei punti elenco in PowerPoint con Aspose.Slides per sviluppatori Python
 
 ## Introduzione
@@ -171,11 +166,3 @@ A4: Assolutamente sì. Aspose.Slides consente di impostare e aggiornare gli stil
 
 **D5: Esiste un limite al numero di diapositive che posso elaborare con questo metodo?**
 R5: Il limite pratico dipende dalla memoria e dalle prestazioni del sistema, soprattutto per presentazioni molto grandi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

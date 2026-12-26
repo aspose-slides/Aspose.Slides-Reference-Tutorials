@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassning av teckensnitt i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
 Upptäck kraften i att enkelt förbättra textstilarna i din presentation med hjälp av Aspose.Slides-biblioteket för Python. Den här omfattande guiden guidar dig genom hur du ställer in teckensnittsegenskaper i former för att göra dina bilder visuellt tilltalande.
 
@@ -171,11 +166,3 @@ Försök att implementera det du lärt dig genom att anpassa en presentation fö
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Ladda ner Aspose.Slides för Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

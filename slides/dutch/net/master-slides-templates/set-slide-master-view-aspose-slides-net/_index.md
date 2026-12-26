@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diamasterweergave instellen in PPTX met Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -155,11 +150,3 @@ Omhul uw code met try-catch-blokken om mogelijke fouten op een elegante manier t
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u klaar om de kracht van Aspose.Slides voor .NET in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

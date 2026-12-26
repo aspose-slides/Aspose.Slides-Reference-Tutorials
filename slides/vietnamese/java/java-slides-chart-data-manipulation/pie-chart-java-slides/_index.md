@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ hình tròn trong Java Slides
-
 
 ## Giới thiệu về cách tạo biểu đồ hình tròn trong Java Slides bằng Aspose.Slides
 
@@ -291,11 +284,3 @@ Có, Aspose.Slides for Java hỗ trợ nhiều loại biểu đồ, bao gồm Bi
 ### Tôi có thể tìm thêm thông tin và ví dụ về cách làm việc với Aspose.Slides cho Java ở đâu?
 
 Để biết thêm thông tin, tài liệu chi tiết và các ví dụ bổ sung, bạn có thể truy cập [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/). Nó cung cấp các nguồn tài nguyên toàn diện giúp bạn sử dụng thư viện hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

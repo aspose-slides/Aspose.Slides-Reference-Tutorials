@@ -55,11 +55,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose Slides Maven 依赖项：为图表添加图像标记
 
 ## 介绍
@@ -316,17 +311,8 @@ A: Aspose.Slides for Java 支持 JDK 8 到 JDK 21。示例使用 JDK 16，
 **测试环境：** Aspose.Slides for Java 25.4 (jdk16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Slides 在 Java 中创建图表 – 添加和验证图表](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [使用 Aspose.Slides for Java 创建带默认标记的折线图](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [使用 Aspose.Slides Java 用自定义线条增强 PowerPoint 图表](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

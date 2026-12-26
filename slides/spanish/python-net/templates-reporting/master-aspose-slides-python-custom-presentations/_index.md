@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Python: Crea y personaliza tus diapositivas de presentación
 
 ## Introducción
@@ -183,11 +178,3 @@ R: Por supuesto. Aspose.Slides se integra perfectamente con bibliotecas de anál
 - **Descargar**: [Lanzamientos de diapositivas de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Compra**: [Comprar licencia de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Comience su prueba gratuita](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मीटर्ड लाइसेंसिंग उपयोग
-
 
 ## परिचय
 
@@ -122,11 +115,3 @@ Aspose.Slides for .NET एक शक्तिशाली लाइब्रे�
 
 ### क्या Aspose.Slides समर्थन और चर्चा के लिए कोई मंच है?
 हां, आप Aspose.Slides फोरम पर समर्थन पा सकते हैं और चर्चा में शामिल हो सकते हैं [इस लिंक](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

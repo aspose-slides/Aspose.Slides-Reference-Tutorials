@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Schriftverwaltung in Präsentationen mit Aspose.Slides .NET
 
 ## Einführung
@@ -165,11 +160,3 @@ Sind Sie bereit, diese Techniken umzusetzen? Springen Sie in die [Dokumentation]
 - **Kostenlose Testversion:** [Kostenlos testen](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

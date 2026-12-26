@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建和自定义演示文稿：初学者指南
 
 ## 介绍
@@ -207,12 +202,3 @@ A5：使用 `setTransitionType` 方法在幻灯片上应用不同的过渡效果
 - **文档**： [Aspose.Slides for Java 参考](https://reference.aspose.com/slides/java/)
 - **下载**： [最新版本](https://releases.aspose.com/slides/java/)
 - **许可证信息**： [获取许可证](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

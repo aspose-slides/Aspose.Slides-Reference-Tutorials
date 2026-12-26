@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Animasyonları ve Geçişleri Eğitimleri
 
 Animasyon eğitimlerimiz, Aspose.Slides for .NET kullanarak dinamik sunumların nasıl oluşturulacağını gösterir. Bu ayrıntılı kılavuzlar, slayt geçişlerini uygulama, giriş ve çıkış efektleri uygulama, özel animasyon dizileri oluşturma ve zamanlama ve tetikleyicileri programatik olarak kontrol etme konularını kapsar. Her eğitim, profesyonel hareket efektleriyle ilgi çekici, etkileşimli PowerPoint sunumları üreten uygulamalar oluşturmanıza yardımcı olan yaygın animasyon senaryoları için çalışan C# kod örnekleri içerir.
@@ -71,11 +66,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarında dinamik slayt geçiş
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyelarasan dan Pemformatan Bentuk dalam Slide
-
 
 ## Perkenalan
 
@@ -52,11 +45,3 @@ Pelajari cara membuat slide presentasi yang menarik dengan bentuk sketsa menggun
 Pelajari cara menambahkan stretch offset di sebelah kiri untuk bingkai gambar di PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan contoh kode sumber lengkap.
 ### [Mengganti Judul Gambar Bingkai Objek OLE di Slide Presentasi](./substituting-picture-title-ole-object-frame/)
 Pelajari cara mengganti judul gambar pada bingkai objek OLE dalam slide presentasi menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan kode sumber lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

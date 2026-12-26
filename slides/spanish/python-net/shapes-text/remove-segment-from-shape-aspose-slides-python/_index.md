@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar un segmento de formas usando Aspose.Slides en Python
 
 ## Introducción
@@ -96,11 +91,3 @@ shape.set_geometry_path(path)
 # Guardar la presentación actualizada en un directorio de salida
 pres.save("YOUR_OUTPUT_DIRECTORY/shapes_geometry_path_remove_at_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

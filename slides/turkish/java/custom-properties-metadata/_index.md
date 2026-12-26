@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Özel Özellikler ve Meta Veri Eğitimleri
 
 Özel özellik eğitimlerimiz, Java'da Aspose.Slides kullanarak belge meta verilerinin nasıl yönetileceğini gösterir. Bu pratik kılavuzlar, yerleşik belge özelliklerini nasıl okuyup yazacağınızı, özel meta veri alanları nasıl oluşturacağınızı, kategorizasyon sistemlerini nasıl uygulayacağınızı ve belge yönetimi için meta verileri nasıl kullanacağınızı gösterir. Her eğitim, daha iyi organizasyon ve aranabilirlik için kapsamlı sunum bilgilerini koruyan uygulamalar oluşturmanıza yardımcı olan yaygın meta veri senaryoları için çalışan Java kod örnekleri içerir.
@@ -53,11 +48,3 @@ Aspose.Slides for Java kullanarak sunum meta verilerini nasıl etkili bir şekil
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

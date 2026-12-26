@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit miniatury tvarů v Javě pomocí Aspose.Slides: Podrobný návod
 
 Vytváření vizuálních reprezentací snímků v PowerPointu může zlepšit přístupnost a použitelnost vaší prezentace, zejména pokud potřebujete miniatury nebo náhledy. Tento tutoriál se zabývá tím, jak vygenerovat miniaturu tvaru v rámci snímku v PowerPointu pomocí výkonné knihovny Aspose.Slides pro Javu.
@@ -164,11 +159,3 @@ Jste připraveni implementovat toto řešení do svých projektů? Vyzkoušejte 
 - [Informace o bezplatné zkušební verzi](https://releases.aspose.com/slides/java/)
 - [Podrobnosti o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

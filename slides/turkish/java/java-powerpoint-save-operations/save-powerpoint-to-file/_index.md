@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'i Dosyaya Kaydet
 
 ## giriiş
@@ -72,11 +66,3 @@ Kesinlikle! Aspose.Slides for Java, sunumları PDF, resim, HTML ve daha birçok 
 Evet, Aspose.Slides for Java'nın sunduğu zengin özellikleri kullanarak slaytlarınıza dinamik olarak animasyonlar, geçişler ve diğer görsel efektler ekleyebilirsiniz.
 ### Aspose.Slides for Java ile ilgili herhangi bir sorunla karşılaşırsam nereden yardım veya destek alabilirim?
 Aspose.Slides for Java'yı kullanırken herhangi bir sorunuz varsa veya sorunlarla karşılaşırsanız, topluluk forumlarından yardım isteyebilirsiniz. [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

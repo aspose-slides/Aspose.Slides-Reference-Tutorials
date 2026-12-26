@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie czcionek głównych w wykresach programu PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Jak ustawić właściwości czcionki dla tekstów wykresów za pomocą Aspose.Slides .NET
@@ -189,11 +184,3 @@ O: Aspose.Slides nie nakłada żadnych ograniczeń, ale należy zwrócić uwagę
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje z [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj więcej czasu na eksplorację możliwości za pośrednictwem [Licencjonowanie tymczasowe](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

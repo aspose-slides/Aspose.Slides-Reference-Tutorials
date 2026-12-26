@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia's converteren naar PDF met notities
-
 
 # Schrijf een stapsgewijze handleiding voor het converteren van dia's naar PDF met notities met Aspose.Slides voor .NET
 
@@ -106,11 +99,3 @@ U kunt ondersteuning en discussies in de community vinden op [https://forum.aspo
 Ja, u kunt een tijdelijke licentie kopen bij [https://purchase.aspose.com/tijdelijke-licentie/](https://purchase.aspose.com/temporary-license/).
 
 Kortom, met Aspose.Slides voor .NET kunt u PowerPoint-dia's eenvoudig converteren naar PDF-formaat, inclusief notities. Het is een waardevolle tool voor professionals die presentaties willen delen met collega's en klanten, zonder dat belangrijke context verloren gaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

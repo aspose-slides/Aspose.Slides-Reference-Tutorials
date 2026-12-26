@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildövergångar i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -140,11 +135,3 @@ Du har lärt dig hur du använder dynamiska bildövergångar med Aspose.Slides f
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Förbättra dina presentationer med Aspose.Slides för Python och höj din presentationsförmåga idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

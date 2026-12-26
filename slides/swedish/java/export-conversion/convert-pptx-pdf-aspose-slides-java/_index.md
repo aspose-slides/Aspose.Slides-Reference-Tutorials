@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PPTX till PDF med Aspose.Slides Java
 
 ## Hur man renderar en PowerPoint-presentation till PDF med hjälp av Aspose.Slides Java
@@ -148,11 +143,3 @@ A5: Ja, Aspose.Slides tillåter anpassning av utseende och säkerhetsfunktioner 
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kan du effektivt integrera Aspose.Slides Java i dina projekt för att rendera PowerPoint-presentationer som PDF-filer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

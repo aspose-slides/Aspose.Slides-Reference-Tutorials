@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el hiperhivatkozásokat a PowerPoint prezentációkból az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben, és nézd 
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, amely elérhető a következő címen: [Letöltések oldal](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [Aspose licencelés](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Tegyen fel kérdéseket és kérjen támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Metered Licensing in Aspose.Slides for .NET: A Developer's Guide
 
 ## Introduction
@@ -174,11 +169,3 @@ Why not try implementing metered licensing in your next project? Dive deeper int
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 By following this comprehensive guide, you’re now equipped to implement metered licensing in Aspose.Slides for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

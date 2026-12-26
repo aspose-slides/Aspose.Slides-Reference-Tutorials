@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить и оптимизировать свойства скоса формы с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -150,11 +145,3 @@ double height = threeDEffectiveData.BevelTop.Height;
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Мы надеемся, что этот урок поможет вам эффективно использовать Aspose.Slides для .NET в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

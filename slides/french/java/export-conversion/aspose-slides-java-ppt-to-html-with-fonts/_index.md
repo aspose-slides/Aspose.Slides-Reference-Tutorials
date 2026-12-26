@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir un PPT en HTML avec des polices intégrées avec Aspose.Slides pour Java
 
 ## Introduction
@@ -182,11 +177,3 @@ Prêt à l'essayer ? Implémentez cette solution dans vos projets dès aujourd'
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
 - **Achat et essai**:Accédez aux options d'achat et démarrez un essai gratuit sur [Achat Aspose](https://purchase.aspose.com/buy) et [Essai gratuit](https://releases.aspose.com/slides/java/).
 - **Forum d'assistance**:Rejoignez la communauté Aspose pour des questions et du soutien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

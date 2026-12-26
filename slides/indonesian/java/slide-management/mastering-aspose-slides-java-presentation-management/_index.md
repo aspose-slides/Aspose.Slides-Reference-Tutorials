@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Mengelola dan Mengoptimalkan Presentasi PowerPoint
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Jelajahi fitur yang lebih canggih dengan menyelami [Dokumentasi Aspose.Slides](h
 
 1. **T: Bagaimana cara menangani pengecualian saat bekerja dengan Aspose.Slides?**
    - A: Gunakan blok try-catch-finally untuk mengelola pengecualian dan memastikan sumber daya dibuang dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

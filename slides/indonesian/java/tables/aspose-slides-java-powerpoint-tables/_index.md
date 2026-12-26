@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Tabel di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Dalam lingkungan digital yang serba cepat saat ini, membuat presentasi yang dinamis dengan cepat sangat penting bagi para profesional di berbagai industri. Menambahkan tabel dapat meningkatkan kejelasan data secara signifikan baik dalam laporan bisnis maupun presentasi pendidikan. Namun, memasukkan dan memformat tabel secara manual di PowerPoint dapat memakan waktu. Tutorial ini memanfaatkan Aspose.Slides for Java untuk mengotomatiskan pembuatan dan penyesuaian tabel dalam presentasi PowerPoint, sehingga menghemat waktu dan tenaga Anda.
@@ -199,11 +194,3 @@ Bereksperimenlah dengan berbagai gaya dan tata letak tabel, integrasikan bagan k
 - "Aspose.Slides untuk Java"
 - "Membuat tabel PowerPoint"
 - "Sesuaikan presentasi PowerPoint secara terprogram"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

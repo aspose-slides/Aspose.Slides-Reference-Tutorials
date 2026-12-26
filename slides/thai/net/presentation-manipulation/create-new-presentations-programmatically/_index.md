@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการนำเสนอใหม่ด้วยโปรแกรม
-
 
 หากคุณต้องการสร้างงานนำเสนอด้วยโปรแกรมใน .NET Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่จะช่วยให้คุณทำงานนี้ได้อย่างมีประสิทธิภาพ บทช่วยสอนแบบทีละขั้นตอนนี้จะแนะนำคุณตลอดกระบวนการสร้างงานนำเสนอใหม่โดยใช้โค้ดต้นฉบับที่ให้มา
 
@@ -95,11 +88,3 @@ pres.Write("outAsposeSlides.ppt");
 
 4. ### ฉันสามารถทดลองใช้ Aspose.Slides สำหรับ .NET ก่อนซื้อได้หรือไม่
    ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีของ Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://releases.aspose.com/)เวอร์ชันทดลองใช้มีข้อจำกัด ดังนั้นโปรดตรวจสอบว่าตรงตามความต้องการของคุณหรือไม่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

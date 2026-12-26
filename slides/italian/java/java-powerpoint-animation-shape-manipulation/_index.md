@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animazione e manipolazione delle forme in Java PowerPoint
-
 
 ## Introduzione
 
@@ -98,11 +91,3 @@ Scopri come applicare effetti bicromia alle immagini in PowerPoint utilizzando A
 Scopri come incorporare fotogrammi video in PowerPoint utilizzando Aspose.Slides per Java con questo tutorial passo passo. Migliora le tue presentazioni facilmente.
 ### [Estrarre i dati dei file incorporati dall'oggetto OLE in PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Scopri come estrarre dati di file incorporati da presentazioni PowerPoint utilizzando Aspose.Slides per Java, migliorando le funzionalità di gestione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

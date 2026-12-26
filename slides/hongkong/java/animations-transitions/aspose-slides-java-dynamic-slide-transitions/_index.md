@@ -77,10 +77,6 @@ url: /zh-hant/java/animations-transitions/aspose-slides-java-dynamic-slide-trans
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Slides 設定轉場效果
 
 ## 簡介
@@ -308,11 +304,3 @@ A: Check the official [Aspose.Slides for Java documentation](https://docs.aspose
 - [java powerpoint library: slide transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Advanced Slide Animations Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

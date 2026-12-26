@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.Slides के साथ PPTX को कस्टम PDF में बदलें
 
 ## परिचय
@@ -181,11 +176,3 @@ Aspose.Slides Java की रूपांतरण क्षमताओं क�
 - **मुफ्त परीक्षण**: [Aspose.Slides निःशुल्क आज़माएँ](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose.Slides समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

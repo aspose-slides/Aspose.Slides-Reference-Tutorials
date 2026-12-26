@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der Schriftart-Fallbackfunktion in Java PowerPoint
 
 ## Einführung
@@ -61,11 +55,3 @@ Ja, Aspose.Slides für Java ist mit gängigen Java-IDEs wie IntelliJ IDEA und Ec
 Ja, temporäre Lizenzen für Aspose-Produkte erhalten Sie von [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich Unterstützung für Aspose.Slides für Java?
 Für Support im Zusammenhang mit Aspose.Slides für Java besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

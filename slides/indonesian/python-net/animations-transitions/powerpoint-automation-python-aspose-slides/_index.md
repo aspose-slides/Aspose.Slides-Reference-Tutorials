@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Presentasi PowerPoint dengan Python: Menambahkan Bentuk dan Animasi Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -229,11 +224,3 @@ Berikut ini beberapa kasus penggunaan di dunia nyata:
 Dalam tutorial ini, Anda telah mempelajari cara mengotomatiskan presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Kini Anda dapat menambahkan bentuk dengan teks, menerapkan efek animasi, dan membuat elemen interaktif dengan animasi jalur kustom. Untuk lebih mengeksplorasi fitur-fitur ini, pertimbangkan untuk bereksperimen dengan berbagai jenis bentuk dan efek animasi.
 
 **Langkah Berikutnya**:Coba terapkan teknik ini pada proyek Anda sendiri dan bagikan pengalaman Anda di kolom komentar di bawah ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

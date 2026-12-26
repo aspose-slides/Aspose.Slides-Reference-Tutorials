@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Stock Charts with Aspose.Slides in Python
 
 In today's data-driven world, visualizing financial information is crucial for making informed decisions. Whether you're presenting investment opportunities or analyzing market trends, stock charts provide a clear and concise way to represent complex datasets. This step-by-step guide will help you create a stock chart using the powerful Aspose.Slides library in Python.
@@ -167,11 +162,3 @@ Creating stock charts using Aspose.Slides for Python is a straightforward yet po
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://releases.aspose.com/slides/python-net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

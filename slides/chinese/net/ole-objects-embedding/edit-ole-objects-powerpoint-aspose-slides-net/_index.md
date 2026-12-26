@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在 PowerPoint 中编辑 OLE 对象：分步指南
 
 ## 介绍
@@ -200,11 +195,3 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 - [Aspose 文档](https://reference.aspose.com/slides/net/)
 - [下载 Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [社区论坛](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

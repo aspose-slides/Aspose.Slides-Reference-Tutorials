@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте PowerPoint с помощью Aspose.Slides .NET
 
 Освойте эффективное управление слайдами PowerPoint с помощью мощной библиотеки Aspose.Slides в .NET. Это руководство проведет вас через автоматизацию задач, таких как открытие существующих презентаций для получения количества слайдов и создание новых с нуля.
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к освоению автоматизации PowerPoint с помощью Aspose.Slides для .NET и повысьте свою производительность уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

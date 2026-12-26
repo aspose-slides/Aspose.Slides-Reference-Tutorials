@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format de données de cadre de texte efficace dans Java PowerPoint
 
 ## Introduction
@@ -80,11 +74,3 @@ En effet, Aspose.Slides pour Java prend en charge l'exportation de présentation
 Oui, vous pouvez appliquer des animations aux cadres de texte et à d’autres éléments de vos présentations PowerPoint à l’aide d’Aspose.Slides pour Java.
 ### Un support technique est-il disponible pour Aspose.Slides pour Java ?
 Oui, le support technique pour Aspose.Slides pour Java est disponible via le [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

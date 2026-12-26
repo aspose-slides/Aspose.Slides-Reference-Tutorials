@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een presentatie maken en opslaan met Aspose.Slides .NET
 
 ## Invoering
@@ -148,11 +143,3 @@ A: Raadpleeg de documentatie en communityforums voor oplossingen of raadpleeg [A
 - **Koop een licentie:** Koop een licentie voor productiegebruik via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Probeer een gratis proefperiode:** Begin met een gratis proefperiode om de functies te evalueren [Aspose-proeven](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan bij [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Text Alignment in PowerPoint Using Aspose.Slides Python
 
 ## Introduction
@@ -234,11 +229,3 @@ Next steps could include exploring other features of Aspose.Slides or integratin
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you're well on your way to mastering PowerPoint text alignment with Aspose.Slides in Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

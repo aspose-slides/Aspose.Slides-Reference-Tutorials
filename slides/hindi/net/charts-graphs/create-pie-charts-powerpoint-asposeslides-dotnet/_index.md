@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में पाई चार्ट कैसे बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Slides का उपयोग करके PowerPoint में पाई
    - उपयोग `IsColorVaried` पर `ParentSeriesGroup` विभिन्न स्लाइस रंगों को सक्षम करने के लिए.
 3. **यदि कई चार्टों को संभालने के दौरान मेरी प्रस्तुति धीमी हो जाए तो क्या होगा?**
    - डेटा जटिलता को कम करके और जहां संभव हो, चार्ट ऑब्जेक्ट्स का पुनः उपयोग करके अनुकूलन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

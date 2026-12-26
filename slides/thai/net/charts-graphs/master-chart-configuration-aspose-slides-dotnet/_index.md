@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การกำหนดค่าแผนภูมิใน .NET ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - "Aspose.Slides สำหรับ .NET"
 - "การกำหนดค่าแผนภูมิใน .NET"
 - "การปรับแต่งแผนภูมิ Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

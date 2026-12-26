@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka Presentasi yang Dilindungi Kata Sandi di Java Slides
-
 
 ## Pengantar untuk Membuka Presentasi yang Dilindungi Kata Sandi di Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides menyediakan kemampuan untuk menetapkan dan mengubah kata sandi unt
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan contoh tambahan di [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) dan di [Forum Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

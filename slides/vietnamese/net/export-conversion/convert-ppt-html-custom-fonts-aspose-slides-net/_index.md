@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu bài thuyết trình dưới dạng HTML với phông chữ tùy chỉnh bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Bạn đã sẵn sàng thử chưa? Hãy khám phá các tài nguyên bên dư�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình cùng Aspose.Slides cho .NET ngay hôm nay và tự tin thay đổi cách bạn quản lý chuyển đổi bài thuyết trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

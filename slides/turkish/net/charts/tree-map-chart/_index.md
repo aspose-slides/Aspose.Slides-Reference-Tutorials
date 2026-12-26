@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Aspose.Slides kullanarak PowerPoint'te bir Treemap Grafiği Oluşturun
   
 Aspose.Slides for .NET ile PowerPoint'te bir Treemap grafiği oluşturmak zahmetsiz olabilir. Bu güçlü API, kod kullanarak çarpıcı görsel sunumlar tasarlamanıza olanak tanır. Bu eğitimde, verileri etkili bir şekilde temsil etmek için hiyerarşik dallar, gövdeler ve yapraklar içeren bir Treemap grafiği oluşturmayı öğreneceksiniz. İster dinamik raporlar üretiyor olun ister karmaşık veri kümelerini görselleştiriyor olun, Aspose.Slides bunu basit ve etkili hale getirir. Bu çözümü .NET uygulamanızda uygulamak için aşağıdaki adım adım kılavuzu izleyin.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları:  
 Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:  
@@ -46,11 +34,3 @@ Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 [Aspose.Slides for .NET API referansı](https://reference.aspose.com/slides/net/)
 
 Destek ve sorularınız için şu adresi ziyaret edin: [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

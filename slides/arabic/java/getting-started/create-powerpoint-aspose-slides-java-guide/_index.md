@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء عروض PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 مرحبًا بكم في هذا الدليل الشامل لإنشاء عروض تقديمية فعّالة على PowerPoint باستخدام Aspose.Slides لجافا. سواءً كنتَ مبتدئًا أو ترغب في تحسين مهاراتك، اتبع هذه الخطوات لإنشاء شرائح جذابة.
@@ -189,11 +184,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/presentation-out.pptx", SaveFormat.Pptx
 - **يدعم**:انضم إلى مناقشات المجتمع واحصل على الدعم [منتدى Aspose](https://forum.aspose.com/c/slides/11).
 
 نأمل أن يكون هذا الدليل مفيدًا. الآن، أنشئ عروض PowerPoint التقديمية الديناميكية بثقة باستخدام Aspose.Slides لجافا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

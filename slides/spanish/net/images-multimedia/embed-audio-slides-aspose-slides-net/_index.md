@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar audio en diapositivas con Aspose.Slides para .NET: guía paso a paso
 
 ## Introducción
@@ -166,11 +161,3 @@ Para más lecturas y recursos:
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje para automatizar la incrustación de audio en presentaciones con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

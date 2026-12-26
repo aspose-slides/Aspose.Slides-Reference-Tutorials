@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-kommentarer och anteckningar handledning för Aspose.Slides Python
 
 Våra handledningar för kommentarer och anteckningar visar hur du implementerar samarbetsfunktioner i PowerPoint-dokument med Aspose.Slides för Python. Dessa steg-för-steg-guider täcker hur du skapar och formaterar talaranteckningar, hanterar granskningskommentarer, kontrollerar synligheten av anteckningar och kommentarer och arbetar med samarbetsverktyg programmatiskt. Varje handledning innehåller praktiska Python-kodexempel som visar hur du förbättrar dina presentationer med förklarande anteckningar och feedbackmekanismer för att stödja teamsamarbete.
@@ -44,11 +39,3 @@ Lär dig hur du effektivt hanterar kommentarhierarkier i PowerPoint-presentation
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

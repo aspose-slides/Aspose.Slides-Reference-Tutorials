@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить заметки на определенном слайде с помощью Aspose.Slides .NET
-
 
 В этом пошаговом руководстве мы проведем вас через процесс удаления заметок на определенном слайде презентации PowerPoint с помощью Aspose.Slides для .NET. Aspose.Slides — это мощная библиотека, которая позволяет вам работать с файлами PowerPoint программным способом. Независимо от того, являетесь ли вы разработчиком или тем, кто хочет автоматизировать задачи в презентациях PowerPoint, это руководство поможет вам добиться этого с легкостью.
 
@@ -90,11 +83,3 @@ Aspose.Slides для .NET — это коммерческая библиотек
 
 ### Доступна ли пробная версия Aspose.Slides для .NET?
 Да, вы можете изучить Aspose.Slides, загрузив бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

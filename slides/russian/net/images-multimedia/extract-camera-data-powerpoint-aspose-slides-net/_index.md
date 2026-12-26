@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение эффективного извлечения данных с камеры в PowerPoint с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -159,11 +154,3 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides для .NET и измените свой подход к работе с презентациями PowerPoint уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

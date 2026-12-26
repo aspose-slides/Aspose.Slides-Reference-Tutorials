@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair texto de nós SmartArt usando Aspose.Slides para .NET
 
 ## Introdução
@@ -157,11 +152,3 @@ Para aprimorar ainda mais seu aplicativo, considere explorar recursos adicionais
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você agora está preparado para automatizar a extração de texto de nós SmartArt em apresentações do PowerPoint usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

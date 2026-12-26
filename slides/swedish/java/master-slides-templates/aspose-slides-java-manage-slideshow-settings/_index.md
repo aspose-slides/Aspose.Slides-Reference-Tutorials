@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides för Java: Hantera bildspelsinställningar och mallar effektivt
 
 ## Introduktion
@@ -193,11 +188,3 @@ När du arbetar med Aspose.Slides, tänk på dessa tips för optimal prestanda:
 
 ## Slutsats
 I den här handledningen har du lärt dig hur du effektivt hanterar bildspelsinställningar med Aspose.Slides för Java. Från att konfigurera tider och pennfärger till att klona bilder och ställa in specifika visningsområden, ger dessa tekniker utvecklare möjlighet att förbättra presentationskvaliteten och automatiseringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

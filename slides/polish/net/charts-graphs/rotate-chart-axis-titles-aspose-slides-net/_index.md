@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obróć tytuły osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla .NET: przewodnik krok po kroku
 ## Wstęp
 Tworzenie wizualnie atrakcyjnych prezentacji często wiąże się z dostosowywaniem wykresów w celu lepszego przekazania historii danych. Jednym z powszechnych wyzwań jest dostosowanie orientacji tytułów osi wykresu, szczególnie w przypadku ograniczonej przestrzeni lub dążenia do określonej estetyki projektu. Ten samouczek koncentruje się na tym, jak można bez wysiłku ustawić kąt obrotu tytułu osi wykresu za pomocą Aspose.Slides dla .NET.
@@ -117,11 +112,3 @@ Ustawiając kąt obrotu tytułu osi wykresu za pomocą Aspose.Slides dla .NET, m
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa công thức biểu đồ trong Python với Aspose.Slides: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Hãy thoải mái tìm hiểu sâu hơn về các nguồn tài nguyên và tài 
 - **Giấy phép mua hàng:** [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

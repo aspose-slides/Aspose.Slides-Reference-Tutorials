@@ -67,10 +67,6 @@ url: /zh/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建动态 PowerPoint Java – Aspose.Slides 动画类型指南
 
 ## 介绍
@@ -280,11 +276,3 @@ Aspose.Slides 支持 **50+** 输入和输出格式，能够在不将整个文件
 - [在 Aspose Slides Java 中添加飞入动画](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [掌握 Aspose Slides Java 中的 PowerPoint 动画](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [检索 Aspose Slides Java 中的 PowerPoint 动画](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

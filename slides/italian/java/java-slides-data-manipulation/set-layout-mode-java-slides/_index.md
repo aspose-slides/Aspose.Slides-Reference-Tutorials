@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la modalità di layout in Java Slides
-
 
 ## Introduzione alla modalità di impostazione del layout in Java Slides
 
@@ -103,11 +96,3 @@ Sì, puoi personalizzare la posizione e le dimensioni del grafico all'interno de
 ### Dove posso trovare maggiori informazioni su Aspose.Slides per Java?
 
 Puoi trovare maggiori informazioni su Aspose.Slides per Java in [documentazione](https://reference.aspose.com/slides/java/)Include riferimenti API dettagliati ed esempi per aiutarti a lavorare efficacemente con diapositive e grafici in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

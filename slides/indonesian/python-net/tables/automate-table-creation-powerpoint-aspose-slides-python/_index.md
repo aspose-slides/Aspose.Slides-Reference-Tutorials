@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Tabel di PowerPoint dengan Aspose.Slides untuk Python
 
 Membuat tabel terstruktur di PowerPoint dapat meningkatkan kejelasan dan dampak penyajian data. Dengan "Aspose.Slides for Python," Anda dapat mengotomatiskan proses ini secara terprogram menggunakan Python. Panduan ini akan membantu Anda menyiapkan Aspose.Slides, membuat tabel dari awal, dan menyesuaikannya dengan opsi pemformatan tertentu.
@@ -170,11 +165,3 @@ A4: Pastikan semua jalur file sudah benar dan Anda memiliki izin menulis yang di
 
 **Q5: Bisakah Aspose.Slides bekerja dengan pustaka Python lain secara bersamaan?**
 A5: Ya, dapat diintegrasikan dengan pustaka lain selama dependensi dikelola dengan baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

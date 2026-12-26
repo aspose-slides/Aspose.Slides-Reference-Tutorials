@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides — Создание групповых фигур в .NET
 
 ## Введение
@@ -106,12 +100,3 @@ pres.Save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу приобрести полную лицензию на Aspose.Slides?
 Вы можете купить лицензию у [страница покупки](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

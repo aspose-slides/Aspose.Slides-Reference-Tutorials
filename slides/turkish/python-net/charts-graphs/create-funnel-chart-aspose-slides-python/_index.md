@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Huni Grafikleri Oluşturun
 
 ## giriiş
@@ -179,11 +174,3 @@ Python için Aspose.Slides ile bir huni grafiği oluşturduğunuz için tebrikle
 - **Lisans Satın Al**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Erişim için Başvuruda Bulunun](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

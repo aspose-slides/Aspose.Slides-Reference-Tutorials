@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดำเนินการบันทึก Java PowerPoint
-
 
 ## การแนะนำ
 
@@ -40,11 +33,3 @@
 เรียนรู้วิธีบันทึกการนำเสนอ PowerPoint ลงในสตรีมโดยใช้ Aspose.Slides สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อการผสานรวมที่ราบรื่น
 ### [บันทึก PowerPoint ด้วยรหัสผ่าน](./save-powerpoint-with-password/)
 เรียนรู้วิธีเพิ่มการป้องกันด้วยรหัสผ่านให้กับงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java รักษาความปลอดภัยให้กับสไลด์ของคุณได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

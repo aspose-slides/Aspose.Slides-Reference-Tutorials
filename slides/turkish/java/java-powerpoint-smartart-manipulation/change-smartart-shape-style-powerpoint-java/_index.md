@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te SmartArt Şekil Stilini Java ile Değiştirme
 
 ## giriiş
@@ -77,11 +71,3 @@ Java için Aspose.Slides desteğini şurayı ziyaret ederek alabilirsiniz: [foru
 Evet, Aspose.Slides for Java için geçici bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java için detaylı dokümanları nerede bulabilirim?
 Java için Aspose.Slides'a ilişkin ayrıntılı belgeleri bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

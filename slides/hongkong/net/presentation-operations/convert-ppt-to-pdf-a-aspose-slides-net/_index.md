@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PPT 轉換為 PDF/A-1a、PDF/A-1b 和 PDF/UA
 
 ## 介紹
@@ -166,11 +161,3 @@ presentation.Save(outPdfUaFile, SaveFormat.Pdf,
 - **文件:** [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)
 - **下載 Aspose.Slides：** [取得圖書館](https://downloads.aspose.com/slides/net)
 - **支援論壇：** [提出問題](https://forum.aspose.com/c/slides/15) 並獲得社區的支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

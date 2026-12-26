@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo
 ## Introduzione
 Creare presentazioni visivamente accattivanti spesso implica la personalizzazione dei grafici per trasmettere al meglio la storia dei dati. Una sfida comune è la regolazione dell'orientamento dei titoli degli assi dei grafici, soprattutto quando si ha a disposizione poco spazio o si punta a un'estetica specifica. Questo tutorial si concentra su come impostare facilmente l'angolo di rotazione del titolo di un asse di un grafico utilizzando Aspose.Slides per .NET.
@@ -117,11 +112,3 @@ Impostando l'angolo di rotazione del titolo di un asse di un grafico utilizzando
 - **Prova gratuita**: [Prove gratuite di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

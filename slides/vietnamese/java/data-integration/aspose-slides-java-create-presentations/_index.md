@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Tạo bài thuyết trình động
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A: Tải xuống thư viện thông qua Maven/Gradle hoặc trực tiếp và b�
 - **Tài liệu**: Đi sâu hơn vào các tính năng tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose.Slides cho bản phát hành Java](https://releases.aspose.com/slides/java/)
 - **Mua**: Khám phá các tùy chọn mua hàng tại [Mua Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

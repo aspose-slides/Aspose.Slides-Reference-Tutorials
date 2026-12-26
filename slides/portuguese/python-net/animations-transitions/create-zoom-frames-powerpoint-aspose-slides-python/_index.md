@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie quadros de zoom interativos no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -191,11 +186,3 @@ Agora, você já deve ter uma sólida compreensão de como criar quadros de zoom
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides) - Peça ajuda e compartilhe suas experiências.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

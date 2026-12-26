@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ phông chữ đậm trong biểu đồ PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -129,11 +124,3 @@ Cuối cùng, hãy lưu bài thuyết trình với những thay đổi đã áp 
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

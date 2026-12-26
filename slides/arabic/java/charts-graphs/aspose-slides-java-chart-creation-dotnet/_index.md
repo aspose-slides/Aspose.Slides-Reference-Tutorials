@@ -67,11 +67,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات في .NET باستخدام Aspose.Slides for Java
 
 ## مقدمة
@@ -362,17 +357,8 @@ try {
 **تم الاختبار مع:** Aspose.Slides for Java 25.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تضمين المخططات في عروض .NET باستخدام Aspose.Slides لتصور البيانات الفعال](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [كيفية استرجاع نوع مصدر بيانات المخطط باستخدام Aspose.Slides لـ .NET - المخططات والرسوم البيانية](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [إتقان إنشاء وتعديل سلاسل المخططات مع Aspose.Slides .NET لتصور البيانات الفعال](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

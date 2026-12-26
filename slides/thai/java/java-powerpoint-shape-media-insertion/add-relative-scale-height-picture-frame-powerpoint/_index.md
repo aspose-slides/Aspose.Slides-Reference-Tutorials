@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกรอบรูปความสูงตามมาตราส่วนสัมพันธ์ใน PowerPoint
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ Aspose.Slides สำหรับ Java เข้ากันได้กับ Po
 ใช่ Aspose.Slides สำหรับ Java รองรับรูปแบบภาพต่างๆ รวมถึง PNG, GIF, BMP และอื่นๆ อีกมากมาย
 ### มีฟอรัมชุมชนหรือช่องสนับสนุนสำหรับผู้ใช้ Aspose.Slides หรือไม่
 ใช่ คุณสามารถเยี่ยมชมฟอรัม Aspose.Slides หากมีคำถาม การอภิปราย หรือความช่วยเหลือใดๆ เกี่ยวกับห้องสมุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

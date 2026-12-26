@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خطوط اتجاه الرسم البياني في شرائح Java
-
 
 ## مقدمة إلى خطوط اتجاه الرسم البياني في شرائح Java: دليل خطوة بخطوة
 
@@ -198,11 +191,3 @@ pres.save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 ### كيف يمكنني الوصول إلى المزيد من الموارد والأمثلة لـ Aspose.Slides لـ Java؟
 
 يمكنك الوصول إلى الموارد الإضافية والوثائق والأمثلة لـ Aspose.Slides for Java على [موقع Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animációvá konvertálás Java diákban
-
 
 # Bevezetés az animációvá konvertálásba Java diákban az Aspose.Slides for Java segítségével
 
@@ -138,12 +131,3 @@ Igen, testreszabhatja az exportált keretek fájlformátumát. Példánkban PNG 
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides for Java programhoz kiterjedt dokumentációt és forrásokat találhat a következő címen: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/) oldal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

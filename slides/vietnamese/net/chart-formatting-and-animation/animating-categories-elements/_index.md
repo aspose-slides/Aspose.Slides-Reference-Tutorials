@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt ảnh biểu đồ mạnh mẽ với Aspose.Slides cho .NET
-
 
 Trong thế giới thuyết trình, hoạt ảnh có thể làm cho nội dung của bạn trở nên sống động, đặc biệt là khi xử lý biểu đồ. Aspose.Slides for .NET cung cấp một loạt các tính năng mạnh mẽ cho phép bạn tạo hoạt ảnh tuyệt đẹp cho biểu đồ của mình. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hoạt ảnh cho các thành phần danh mục trong biểu đồ bằng Aspose.Slides for .NET.
 
@@ -131,12 +124,3 @@ Bạn có thể có được giấy phép tạm thời cho Aspose.Slides cho .NE
 
 ### 5. Có diễn đàn cộng đồng nào dành cho Aspose.Slides để hỗ trợ .NET không?
 Có, bạn có thể tìm thấy diễn đàn cộng đồng hỗ trợ cho Aspose.Slides dành cho .NET [đây](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

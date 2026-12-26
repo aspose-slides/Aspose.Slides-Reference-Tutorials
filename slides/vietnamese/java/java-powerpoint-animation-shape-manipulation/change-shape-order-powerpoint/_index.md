@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi thứ tự hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Có, Aspose.Slides for Java hỗ trợ PPT, PPTX và các định dạng PowerPo
 Bạn có thể tải xuống bản dùng thử miễn phí từ [Trang tải xuống Aspose.Slides cho Java](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm tài liệu về Aspose.Slides cho Java ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết về [Trang tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

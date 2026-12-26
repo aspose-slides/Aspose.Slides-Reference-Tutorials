@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中設定自動系列填滿顏色
-
 
 ## Java Slides 中設定自動系列填滿顏色的介紹
 
@@ -134,11 +127,3 @@ finally
 ### 在哪裡可以找到更多資源和文件？
 
 您可以在以下位置存取 Aspose.Slides for Java 的綜合文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

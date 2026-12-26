@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pas grafieklettertypen aan in PowerPoint met Aspose.Slides voor .NET
 ## Master Presentatie Ontwerp
 
@@ -140,11 +135,3 @@ Het aanpassen van grafieklettertypen in PowerPoint-presentaties met Aspose.Slide
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Nu u beschikt over de kennis om grafieklettertypen in PowerPoint aan te passen met Aspose.Slides voor .NET, is het tijd om deze vaardigheden toe te passen en overtuigende presentaties te maken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-text-paragraph-management/manage-line-spacing-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Line Spacing in Java PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ You can explore detailed documentation [here](https://reference.aspose.com/slide
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
 ### How can I get technical support for Aspose.Slides?
 For technical assistance, visit the Aspose.Slides [support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

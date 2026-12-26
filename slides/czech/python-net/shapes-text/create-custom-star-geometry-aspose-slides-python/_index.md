@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte vlastní geometrii hvězdy v Pythonu pomocí Aspose.Slides pro prezentace
 
 ## Zavedení
@@ -203,11 +198,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Slides, zvažte ponoření se do pok
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni vyzkoušet si vytváření vlastních geometrií ve vašich prezentacích? Začněte ještě dnes s Aspose.Slides pro Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

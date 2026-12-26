@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile Parola Korumalı PPT'lerin Kilidini Açın: Adım Adım Kılavuz
 
 ## giriiş
@@ -145,11 +140,3 @@ Aspose.Slides'ın daha fazla özelliğini keşfetmek için kapsamlı dokümanlar
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuz, Aspose.Slides for Python'ı etkili bir şekilde kullanmanız için ihtiyacınız olan her şeyi sunarak, parola korumalı sunumları yönetmenizi her zamankinden daha kolay hale getiriyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

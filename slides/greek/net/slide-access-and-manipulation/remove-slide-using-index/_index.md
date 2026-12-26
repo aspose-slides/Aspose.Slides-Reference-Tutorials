@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή διαφάνειας κατά διαδοχικό ευρετήριο
-
 
 ## Εισαγωγή στη διαγραφή διαφάνειας με διαδοχικό δείκτη
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### Πώς μπορώ να μάθω περισσότερα για το Aspose.Slides για .NET;
 
 Μπορείτε να εξερευνήσετε την λεπτομερή τεκμηρίωση και την αναφορά API για το Aspose.Slides για .NET στο [σελίδα τεκμηρίωσης](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

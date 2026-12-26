@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الارتباطات التشعبية من الشرائح باستخدام Aspose.Slides .NET
-
 
 في عالم العروض التقديمية الاحترافية، يُعدّ التأكد من أن شرائحك تبدو أنيقة ومرتبة أمرًا بالغ الأهمية. ومن العناصر الشائعة التي غالبًا ما تُسبب ازدحامًا في الشرائح الروابط التشعبية. سواء كنت تتعامل مع روابط لمواقع إلكترونية أو مستندات أو شرائح أخرى ضمن عرضك التقديمي، فقد ترغب في إزالتها للحصول على مظهر أكثر تنظيمًا وتركيزًا. مع Aspose.Slides for .NET، يمكنك تحقيق هذه المهمة بسهولة. في هذا الدليل التفصيلي، سنشرح لك عملية إزالة الروابط التشعبية من الشرائح باستخدام Aspose.Slides for .NET.
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### هل يتوفر الدعم الفني لـ Aspose.Slides لـ .NET؟
 نعم، يمكنك طلب الدعم الفني والتواصل مع مجتمع Aspose على [منتدى Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

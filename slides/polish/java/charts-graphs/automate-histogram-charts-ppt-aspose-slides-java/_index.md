@@ -62,11 +62,6 @@ url: /pl/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać wykres histogramu w PowerPoint przy użyciu Aspose.Slides
 
 ## Wprowadzenie
@@ -296,17 +291,8 @@ A: Aspose.Slides potrafi odczytywać i zapisywać zarówno `.ppt`, jak i `.pptx`
 **Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Jak dodać wykres kołowy do PowerPoint przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Animowanie wykresów w PowerPoint przy użyciu Aspose.Slides for Java – przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

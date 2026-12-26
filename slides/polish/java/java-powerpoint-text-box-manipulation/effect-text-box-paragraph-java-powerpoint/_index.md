@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekt pola tekstowego akapitu w programie Java PowerPoint
 
 ## Wstęp
@@ -68,11 +62,3 @@ Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/s
 Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy Aspose.Slides for Java obsługuje formaty plików PowerPoint inne niż .pptx?
 Tak, obsługuje różne formaty PowerPoint, w tym .ppt, .pptx, .pptm itp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 格式和樣式教學（Aspose.Slides Python）
 
 了解如何使用我們的 Aspose.Slides Python 格式教學建立專業風格的 PowerPoint 簡報。這些詳細的指南示範如何應用和管理簡報主題、使用投影片母版、實現一致的格式、自訂配色方案以及控製文字和物件樣式。每個教學都包含可用的 Python 程式碼範例，展示如何建立具有一致樣式的視覺吸引力的簡報，以增強內容的可讀性和視覺衝擊力。
@@ -107,11 +102,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

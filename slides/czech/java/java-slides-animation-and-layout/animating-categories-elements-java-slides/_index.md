@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace prvků kategorií v Javě Slides
-
 
 ## Úvod do animace prvků kategorií v Javě - Slides
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Nakonec uložte upravenou prezentaci s animovaným grafem do nového souboru. Nahraďte `"AnimatingCategoriesElements_out.pptx"` s požadovaným názvem výstupního souboru.
 
-
 ## Kompletní zdrojový kód pro animaci prvků kategorií v Javě Slides
 ```java
 // Cesta k adresáři s dokumenty.
@@ -125,12 +117,3 @@ Ano, podobné animace můžete použít i na jiné typy grafů úpravou kódu ta
 ### Jak se dozvím více o Aspose.Slides pro Javu?
 
 Pro komplexní dokumentaci a další zdroje navštivte [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/)Knihovnu si také můžete stáhnout z [zde](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

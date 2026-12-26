@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải phông chữ bên ngoài vào bài thuyết trình bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -125,12 +120,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides hoặc tích hợp các
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák diagram adatkezelés
 
 Készen állsz arra, hogy a Java-alapú diavetítéseidet a következő szintre emeld? Az Aspose.Slides Java-alapú verziójával könnyedén manipulálhatod a diagramadatokat, vizuálisan lenyűgöző és informatív prezentációkat hozhatsz létre, amelyek lenyűgözik a közönségedet. Ebben a cikkben azt vizsgáljuk meg, hogyan teszi lehetővé az Aspose.Slides a Java-fejlesztők számára, hogy életre keltsék az adatvezérelt diagramokat.
@@ -62,11 +56,3 @@ Normál diagramok létrehozása Java diákban az Aspose.Slides for Java segíts�
 Tanuld meg, hogyan készíthetsz lenyűgöző szervezeti diagramokat Java Slides-ben lépésről lépésre bemutatott Aspose.Slides oktatóanyagokkal. Testreszabhatod és vizualizálhatod szervezeti struktúrádat könnyedén.
 ### [Kördiagram Java diákban](./pie-chart-java-slides/)
 Tanuld meg, hogyan készíthetsz lenyűgöző kördiagramokat PowerPoint prezentációkban az Aspose.Slides for Java segítségével. Lépésről lépésre útmutató forráskóddal Java fejlesztők számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

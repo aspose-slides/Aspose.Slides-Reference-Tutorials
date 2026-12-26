@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertierung von Excel in PowerPoint: Aspose.Slides & Cells für .NET
 
 ## Einführung
@@ -170,11 +165,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

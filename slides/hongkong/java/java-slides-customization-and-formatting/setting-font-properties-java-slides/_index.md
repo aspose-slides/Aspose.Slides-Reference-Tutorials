@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定字型屬性
-
 
 ## Java 投影片中字型屬性設定簡介
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // 在此處存取和自訂文字元素的字體屬性
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

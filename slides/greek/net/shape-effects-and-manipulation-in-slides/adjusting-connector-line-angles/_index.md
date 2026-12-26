@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση γωνιών γραμμής σύνδεσης στο PowerPoint με το Aspose.Slides
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ public static double getDirection(float w, float h, bool flipH, bool flipV)
 Μπορείτε να λάβετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Υπάρχει κάποιο φόρουμ υποστήριξης για το Aspose.Slides;
 Ναι, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

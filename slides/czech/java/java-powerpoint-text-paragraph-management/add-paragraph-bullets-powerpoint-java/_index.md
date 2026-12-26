@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání odrážek odstavců v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -97,11 +91,3 @@ Ano, na různé snímky můžete programově použít jedinečné styly odráže
 Ano, Aspose.Slides podporuje Javu 11 a vyšší verze.
 ### Kde najdu další příklady a dokumentaci?
 Návštěva [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) pro komplexní návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

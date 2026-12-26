@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Hướng dẫn toàn diện để quản lý Slide và hình ảnh hiệu quả
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Bây giờ bạn đã có nền tảng vững chắc để quản lý slide và 
    - Có, bạn có thể mở, chỉnh sửa và lưu các tệp PPTX hiện có bằng Aspose.Slides.
 3. **Tôi phải xử lý các tập tin hình ảnh lớn như thế nào?**
    - Tối ưu hóa hình ảnh bằng cách thay đổi kích thước để cải thiện hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

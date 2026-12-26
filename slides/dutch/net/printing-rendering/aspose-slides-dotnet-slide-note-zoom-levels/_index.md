@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia- en notitieweergaven onder de knie krijgen: zoomniveaus in PowerPoint instellen en aanpassen met Aspose.Slides .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ Je hebt nu geleerd hoe je zoomniveaus in PowerPoint-presentaties kunt aanpassen 
 - **Gratis proefperiode**: Test functies met de [gratis proefversie](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor evaluatie van [Aspose Tijdelijke Licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إدارة جداول PowerPoint باستخدام Aspose.Slides للغة Python
 
 اكتشف كيفية التعامل بكفاءة مع الجداول في PowerPoint من خلال دروسنا الشاملة لـ Aspose.Slides Python. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إنشاء الجداول، وإضافة الصفوف والأعمدة وتنسيقها، وتخصيص مظهر الخلايا، ودمج الخلايا، وملء الجداول بالبيانات. يوفر كل درس أمثلة عملية على أكواد Python لمهام التعامل الشائعة مع الجداول، مما يساعدك على بناء تطبيقات أكثر كفاءة لمعالجة البيانات الجدولية وعرضها بفعالية في عروض PowerPoint التقديمية.
@@ -80,11 +75,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

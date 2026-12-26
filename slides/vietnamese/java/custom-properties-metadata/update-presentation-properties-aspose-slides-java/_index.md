@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cập nhật thuộc tính trình bày bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những mẹo sau để đ
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn có thể cập nhật hiệu quả các thuộc tính trình bày bằng Aspose.Slides Java. Cho dù bạn đang quản lý một vài bản trình bày hay xử lý các lô lớn, công cụ này sẽ hợp lý hóa quy trình, tiết kiệm thời gian và đảm bảo tính nhất quán trên các tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

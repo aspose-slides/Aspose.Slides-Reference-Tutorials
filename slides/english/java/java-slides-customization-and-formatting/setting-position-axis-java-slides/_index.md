@@ -7,14 +7,7 @@ weight: 16
 url: /java/customization-and-formatting/setting-position-axis-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Position Axis in Java Slides
-
 
 ## Introduction to Setting Position Axis in Aspose.Slides for Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 That's it for this tutorial. You've learned how to set the position axis in a chart using Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

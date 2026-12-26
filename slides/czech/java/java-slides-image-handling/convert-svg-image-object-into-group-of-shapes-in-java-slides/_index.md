@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod objektu obrázku SVG do skupiny tvarů v Java Slides
-
 
 ## Úvod do převodu obrazového objektu SVG do skupiny tvarů v aplikaci Java Slides
 
@@ -137,11 +130,3 @@ Ano, Aspose.Slides vyžaduje platnou licenci pro komerční použití. Licenci m
 ### Mohu si přizpůsobit vzhled převedených tvarů?
 
 Jistě! Vzhled, velikost a umístění převedených tvarů si můžete přizpůsobit podle svých požadavků. Aspose.Slides poskytuje rozsáhlá API pro manipulaci s tvary.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

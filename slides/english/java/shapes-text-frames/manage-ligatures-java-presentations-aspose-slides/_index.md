@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Ligatures in Java Presentations with Aspose.Slides
 
 Welcome to our comprehensive guide on managing ligatures in Java presentations using **Aspose.Slides**. Whether you're a seasoned developer or just starting, this tutorial will walk you through initializing and customizing presentations with ligature settings. Discover how to leverage these features for enhanced presentation outputs.
@@ -183,12 +178,3 @@ By following this guide, you've learned how to manage ligatures in Java presenta
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Now that you've mastered managing ligatures in your presentations, why not put these skills to the test? Explore more of what Aspose.Slides has to offer and elevate your presentation game!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

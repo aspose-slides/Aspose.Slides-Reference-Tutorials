@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Video uit een dia extraheren met Aspose.Slides voor .NET
-
 
 Aspose.Slides voor .NET is een krachtige bibliotheek waarmee u PowerPoint-presentaties kunt gebruiken in een .NET-omgeving. Een van de handige functies is de mogelijkheid om video's uit dia's te halen. In deze stapsgewijze handleiding laten we u zien hoe u een video uit een PowerPoint-dia haalt met Aspose.Slides voor .NET.
 
@@ -118,11 +111,3 @@ U kunt een tijdelijke vergunning aanvragen bij [deze link](https://purchase.aspo
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor .NET?
 U kunt ondersteuning vinden op de [Aspose.Slides forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

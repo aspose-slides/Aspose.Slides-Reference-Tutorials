@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera rader i PowerPoint
 
 ## Introduktion
@@ -95,11 +89,3 @@ Ja, Aspose.Slides för Java stöder en mängd olika former, och du kan formatera
 Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 ### Var kan jag hitta mer detaljerad dokumentation?
 Detaljerad dokumentation finns tillgänglig på [dokumentationssida](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

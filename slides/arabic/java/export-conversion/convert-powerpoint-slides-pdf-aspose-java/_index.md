@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل شرائح PowerPoint محددة إلى PDF باستخدام Aspose.Slides لـ Java
 ## مقدمة
 هل ترغب في مشاركة شرائح محددة فقط من عرض تقديمي على PowerPoint بصيغة PDF؟ سواءً كان ذلك لإعداد تقارير مُخصصة، أو لمشاركة معلومات مُنتقاة، أو لإدارة حجم المستندات بكفاءة، فإن تحويل شرائح مُحددة إلى ملف PDF أمرٌ بالغ الأهمية. في هذا البرنامج التعليمي، سنوضح كيفية تحقيق ذلك باستخدام Aspose.Slides for Java، وهي مكتبة فعّالة مُصممة للعمل مع ملفات PowerPoint برمجيًا.
@@ -132,11 +127,3 @@ try {
 - **نسخة تجريبية مجانية**:استكشف الميزات المتوفرة من خلال النسخة التجريبية المجانية [هنا](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت عن طريق [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:التفاعل مع المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

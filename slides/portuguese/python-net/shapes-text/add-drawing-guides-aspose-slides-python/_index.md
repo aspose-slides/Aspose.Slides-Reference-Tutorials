@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar guias de desenho verticais e horizontais no PowerPoint usando Aspose.Slides e Python
 ## Introdução
 Criar apresentações visualmente atraentes geralmente exige alinhamento preciso e ajustes de layout. Com o Aspose.Slides para Python, você pode adicionar guias de desenho verticais e horizontais aos seus slides programaticamente, simplificando o processo de design. Este tutorial guiará você pela configuração e uso deste recurso.
@@ -113,11 +108,3 @@ Agora você sabe como adicionar guias de desenho verticais e horizontais no Powe
 - [Acesso de teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

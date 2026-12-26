@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Drehen Sie Textrahmen in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -154,11 +149,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Text in PowerPoint mit Aspose.Sli
 - **Kostenlose Testversion:** [Beginnen Sie mit der kostenlosen Testversion von Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

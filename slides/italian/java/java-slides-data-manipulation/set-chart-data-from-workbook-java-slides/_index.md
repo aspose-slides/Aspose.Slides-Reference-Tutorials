@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta i dati del grafico dalla cartella di lavoro in Java Slides
-
 
 ## Introduzione all'impostazione dei dati del grafico dalla cartella di lavoro in Java Slides
 
@@ -150,11 +143,3 @@ Sì, è possibile aggiornare dinamicamente i dati del grafico in una presentazio
 ### Dove posso trovare altri esempi e risorse per lavorare con Aspose.Slides per Java?
 
 Puoi esplorare ulteriori esempi e risorse su [Sito web di Aspose](https://www.aspose.com/)Inoltre, la documentazione di Aspose.Slides per Java fornisce una guida completa su come lavorare con la libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

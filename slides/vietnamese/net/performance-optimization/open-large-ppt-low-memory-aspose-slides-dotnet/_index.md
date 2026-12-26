@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách mở các bài thuyết trình PowerPoint lớn một cách hiệu quả bằng Aspose.Slides cho .NET: Giải pháp bộ nhớ thấp
 ## Giới thiệu
 Việc mở các bài thuyết trình PowerPoint cực lớn có thể trở nên khó khăn do tiêu thụ nhiều bộ nhớ, khiến hệ thống chậm lại hoặc sập. Hướng dẫn này trình bày cách xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides for .NET bằng cách tận dụng các cấu hình cụ thể giúp giảm thiểu việc sử dụng bộ nhớ.
@@ -128,11 +123,3 @@ A5. Có, bạn có thể tìm thấy sự hỗ trợ thông qua diễn đàn c�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Việc triển khai quản lý bộ nhớ hiệu quả cho các bài thuyết trình lớn có thể cải thiện đáng kể hiệu suất ứng dụng của bạn, đặc biệt là trong các môi trường sử dụng nhiều tài nguyên. Với Aspose.Slides for .NET, bạn có một công cụ mạnh mẽ để đạt được điều đó!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

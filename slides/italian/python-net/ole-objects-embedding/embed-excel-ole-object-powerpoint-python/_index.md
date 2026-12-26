@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora Excel come oggetto OLE in PowerPoint con Python
 
 ## Introduzione
@@ -162,11 +157,3 @@ A5: Aggiorna il file Excel di origine ed esegui nuovamente lo script di incorpor
 - **Scaricamento**: [Download di Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Acquista licenza**: [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

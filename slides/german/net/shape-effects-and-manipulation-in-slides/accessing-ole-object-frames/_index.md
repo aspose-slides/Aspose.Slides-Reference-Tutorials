@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf OLE-Objektrahmen in Präsentationsfolien mit Aspose.Slides
-
 
 ## Einführung
 
@@ -107,11 +100,3 @@ Ja, Sie können Interaktionen und Verhaltensweisen von OLE-Objekten in Ihren Pr�
 In der Welt der Präsentationen kann die Nutzung der Leistungsfähigkeit von OLE-Objektrahmen Ihren Inhalten ein neues Niveau an Interaktivität und Engagement verleihen. Aspose.Slides für .NET vereinfacht den Zugriff auf und die Bearbeitung von OLE-Objektrahmen. So können Sie Inhalte aus anderen Anwendungen nahtlos integrieren und Ihre Präsentationen bereichern. Folgen Sie der Schritt-für-Schritt-Anleitung und nutzen Sie die bereitgestellten Codebeispiele, um eine Welt voller Möglichkeiten für dynamische und fesselnde Folien zu eröffnen.
 
 Schöpfen Sie mit Aspose.Slides das Potenzial von OLE-Objektrahmen aus und verwandeln Sie Ihre Präsentationen in interaktive Erlebnisse, die die Aufmerksamkeit Ihres Publikums fesseln.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

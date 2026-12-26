@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een digitale handtekening toevoegen aan PowerPoint-presentaties met Aspose.Slides voor Python
 
 ## Invoering
@@ -175,11 +170,3 @@ Klaar om het uit te proberen? Duik erin en begin vandaag nog met het vastleggen 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Het implementeren van digitale handtekeningen met Aspose.Slides voor Python is een eenvoudige manier om de beveiliging en integriteit van uw PowerPoint-presentaties te verbeteren. Ontdek, integreer en beveilig uw documenten vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

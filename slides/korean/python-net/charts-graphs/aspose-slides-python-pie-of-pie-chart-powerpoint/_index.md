@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 원형 차트를 만드는 방법
 
 '원형 대 원형' 차트처럼 시각적으로 매력적인 차트를 만들면 복잡한 정보를 더 이해하기 쉽게 만들어 파워포인트 프레젠테이션을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 '원형 대 원형' 차트를 만드는 방법을 안내합니다.
@@ -152,11 +147,3 @@ A: 예, 데이터 세트를 반복하고 다음을 사용합니다. `add_chart` 
 - **다운로드**: 최신 버전을 받으세요 [출시](https://releases.aspose.com/slides/python-net/).
 - **구매 및 무료 체험**: 액세스 라이센스 옵션 [Aspose 구매](https://purchase.aspose.com/buy) 또는 시도해보세요 [무료 체험](https://releases.aspose.com/slides/python-net/).
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

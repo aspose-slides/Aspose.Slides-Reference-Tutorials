@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で図形アニメーションを簡単に作成
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slides はさまざまな PowerPoint バージョンとの互換性を確
 はい、ライセンスを取得できます [ここ](https://purchase.aspose.com/buy) Aspose.Slides の潜在能力を最大限に引き出します。
 ### 購入前に Aspose.Slides を試すことはできますか?
 もちろんです！ [無料トライアル](https://releases.aspose.com/) 契約する前に Aspose.Slides の機能を体験してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

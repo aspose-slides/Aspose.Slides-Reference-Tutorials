@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε βίντεο σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose](https://referenc
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 
 Ξεκινήστε το ταξίδι σας για να αυτοματοποιήσετε και να βελτιώσετε τις παρουσιάσεις PowerPoint σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

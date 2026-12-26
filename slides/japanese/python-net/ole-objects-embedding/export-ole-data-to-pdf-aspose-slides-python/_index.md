@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して OLE データを PDF にエクスポートする: ステップバイステップガイド
 
 ## 導入
@@ -165,11 +160,3 @@ OLE データを PDF にエクスポートすると、さまざまな実際の�
 - **サポート**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Python の Aspose.Slides を使用して OLE データを PDF にエクスポートし、ドキュメント管理プロセスを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

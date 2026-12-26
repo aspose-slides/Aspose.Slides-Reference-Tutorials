@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gandakan Slide ke Akhir Presentasi yang Ada
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -104,11 +97,3 @@ Ya, Aspose.Slides mendukung berbagai format PowerPoint, termasuk PPT, PPTX, PPS,
 ### Bisakah saya mengubah konten slide menggunakan Aspose.Slides?
 
 Tentu saja! Aspose.Slides memungkinkan Anda tidak hanya menduplikasi slide tetapi juga memanipulasi kontennya, seperti teks, gambar, bentuk, dan animasi, secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

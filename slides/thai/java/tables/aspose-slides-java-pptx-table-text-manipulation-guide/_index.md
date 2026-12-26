@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides สำหรับ Java: เรียนรู้การจัดการตาราง PPTX และข้อความในงานนำเสนอ PowerPoint
 
 ทำให้งาน PowerPoint ของคุณเป็นระบบอัตโนมัติได้อย่างง่ายดายโดยใช้ **Aspose.Slides สำหรับ Java** ในการจัดการตารางและข้อความภายในไฟล์ PPTX บทช่วยสอนนี้จะแนะนำคุณตั้งแต่การเริ่มการนำเสนอ การเข้าถึงสไลด์ การเพิ่มและปรับแต่งตาราง การจัดการข้อความในเซลล์ การโคลนแถวและคอลัมน์ และการบันทึกการเปลี่ยนแปลงของคุณอย่างมีประสิทธิภาพ
@@ -216,11 +211,3 @@ Aspose.Slides สำหรับ Java นำเสนอแอปพลิเค
 - "Aspose.Slides สำหรับ Java"
 - "การจัดการตาราง PPTX"
 - “การทำงานอัตโนมัติของ PowerPoint ด้วย Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

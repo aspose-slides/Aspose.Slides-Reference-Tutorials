@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к изменяемым свойствам в слайдах Java
-
 
 ## Введение в доступ к изменяемым свойствам в слайдах Java
 
@@ -125,11 +118,3 @@ Aspose.Slides for Java — это коммерческая библиотека,
 ### Где я могу найти больше документации и примеров?
 
 Подробную документацию и примеры кода для Aspose.Slides для Java можно найти по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

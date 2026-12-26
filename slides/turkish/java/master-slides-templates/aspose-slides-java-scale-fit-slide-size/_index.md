@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ta Slayt Boyutu ve Ölçek Uyumunu Ustalaştırma
 ## giriiş
 Sunum içeriğini belirli slayt boyutlarına sığdırma konusunda zorluk mu çekiyorsunuz? Java için Aspose.Slides ile slayt boyutlarını kolayca ayarlayabilir ve içeriğinizin mükemmel bir şekilde uymasını sağlamak için "Ölçek Uyumu" özelliğini kullanabilirsiniz. Bu kapsamlı kılavuz, bu ayarları sunumlarınızda etkili bir şekilde nasıl uygulayacağınızı gösterecektir.
@@ -128,11 +123,3 @@ C5: Evet, projenizi Aspose.Slides ve bağımlılıklarıyla doğru şekilde yap�
 - **Satın Alma Seçenekleri**: Kesintisiz erişim için bir lisans satın almayı düşünün [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Lisanslama**: Ücretsiz denemeyle başlayın veya geçici bir lisans talep edin [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/java/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek Topluluğu**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

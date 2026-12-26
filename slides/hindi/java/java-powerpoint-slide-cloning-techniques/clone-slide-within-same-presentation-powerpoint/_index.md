@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक ही प्रस्तुति में स्लाइड क्लोन करें
 
 ## परिचय
@@ -75,11 +69,3 @@ Aspose.Slides for Java, जावा अनुप्रयोगों में
 Aspose.Slides for Java का दस्तावेज़ यहाँ उपलब्ध है [Aspose वेबसाइट](https://reference.aspose.com/slides/java/).
 ### मैं Java के लिए Aspose.Slides कैसे खरीद सकता हूँ?
 आप यहाँ जाकर Java के लिए Aspose.Slides खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

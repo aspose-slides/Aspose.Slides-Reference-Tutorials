@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在圖表上顯示百分比標籤
 
 ## 介紹
@@ -135,11 +130,3 @@ def save_presentation(presentation, output_directory):
     # 儲存您的簡報並進行修改
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

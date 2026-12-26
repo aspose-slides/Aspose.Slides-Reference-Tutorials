@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementing Metered Licensing in Aspose.Slides for Python: A Comprehensive Guide
 
 ## Introduction
@@ -187,11 +182,3 @@ For further assistance:
 - **Free Trial:** Try it out from the [Releases Page](https://releases.aspose.com/slides/python-net/)
 - **Temporary License:** Apply at [Aspose's Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** Join discussions on [Aspose’s Support Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

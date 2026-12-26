@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 .NET의 동적 버블 차트: 완벽한 가이드
 
 ## 소개
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **지원 포럼**: [커뮤니티에 가입하세요](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 사용하여 동적인 차트를 만드는 방법을 배우고 오늘부터 데이터 시각화의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

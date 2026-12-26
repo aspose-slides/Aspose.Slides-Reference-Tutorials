@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de propriedades personalizadas do PowerPoint para Aspose.Slides Python
 
 Nossos tutoriais de propriedades personalizadas oferecem orientações abrangentes para o gerenciamento de metadados de apresentações usando o Aspose.Slides em Python. Estes guias práticos demonstram como adicionar, editar e recuperar propriedades de documentos padrão e personalizadas, implementar sistemas de rastreamento de documentos e integrar metadados com sistemas externos. Cada tutorial inclui exemplos completos de código Python para cenários comuns de gerenciamento de metadados, ajudando você a criar aplicativos robustos que mantêm informações críticas sobre seus arquivos do PowerPoint durante todo o seu ciclo de vida.
@@ -50,11 +45,3 @@ Aprenda a gerenciar e personalizar as propriedades de documentos do PowerPoint u
 - [Baixe Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarındaki Grafiklerde Varsayılan İşaretleyiciler
-
 
 ## Java Slaytlarında Grafikteki Varsayılan İşaretleyicilere Giriş
 
@@ -150,11 +143,3 @@ Tablonun renklerini değiştirmek için şunu kullanabilirsiniz: `IChartSeriesFo
 ### Veri noktalarına etiket ekleyebilir miyim?
 
 Evet, veri noktalarına etiketler ekleyebilirsiniz. `IDataPoint.getLabel()` yöntemini kullanın ve ihtiyaç duyduğunuzda özelleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

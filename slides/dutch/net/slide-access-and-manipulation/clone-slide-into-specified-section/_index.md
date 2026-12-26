@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia dupliceren in aangewezen sectie binnen presentatie
-
 
 In de wereld van dynamische presentaties is Aspose.Slides voor .NET een betrouwbare tool voor ontwikkelaars. Of u nu boeiende diavoorstellingen maakt of diabewerking automatiseert, Aspose.Slides voor .NET biedt een robuust platform om uw presentatieprojecten te stroomlijnen. In deze tutorial duiken we in het proces van het dupliceren van dia's binnen een specifieke sectie van een presentatie. Deze stapsgewijze handleiding helpt u de vereisten te begrijpen, naamruimten te importeren en het proces onder de knie te krijgen.
 
@@ -117,11 +110,3 @@ Als u een tijdelijke licentie nodig hebt voor een specifiek project, bezoek dan 
 ### 5. Waar kan ik hulp en ondersteuning vinden voor Aspose.Slides voor .NET?
 
 Voor vragen of problemen kunt u terecht op de [Aspose.Slides voor .NET-ondersteuningsforum](https://forum.aspose.com/)De community en experts daar kunnen u helpen met uw vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

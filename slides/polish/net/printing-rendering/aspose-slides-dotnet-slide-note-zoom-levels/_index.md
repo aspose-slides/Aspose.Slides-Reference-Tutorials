@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie widoków slajdów i notatek: ustawianie i dostosowywanie poziomów powiększenia w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -178,11 +173,3 @@ Teraz wiesz, jak dostosować poziomy powiększenia w prezentacjach PowerPoint za
 - **Bezpłatna wersja próbna**:Testuj funkcje za pomocą [bezpłatna wersja próbna](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na ocenę od [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Aby uzyskać pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

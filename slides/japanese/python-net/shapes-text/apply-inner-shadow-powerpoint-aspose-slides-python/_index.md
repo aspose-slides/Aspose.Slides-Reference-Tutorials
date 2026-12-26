@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint に内側の影を適用する
 
 ## 導入
@@ -186,11 +181,3 @@ A5: 使用 `pres.save()` 適切なファイル パスと形式を使用したメ
 - **購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

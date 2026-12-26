@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides-animatie en -indeling
-
 
 Wil je je presentaties nieuw leven inblazen en boeiende dia's maken met Java? Aspose.Slides voor Java is dé oplossing. In deze uitgebreide gids leggen we uit hoe je Java-dia's animeert en opmaakt, zodat je presentaties zich onderscheiden van de rest.
 
@@ -50,11 +43,3 @@ Optimaliseer je Java-presentaties met Aspose.Slides voor Java. Leer stap voor st
 Optimaliseer je presentaties met serie-animaties in Aspose.Slides voor Java. Volg onze stapsgewijze handleiding met broncodevoorbeelden om boeiende PowerPoint-animaties te maken.
 ### [Animeren van serie-elementen in Java-dia's](./animating-series-elements-java-slides/)
 Leer hoe je serie-elementen in PowerPoint-dia's kunt animeren met Aspose.Slides voor Java. Volg deze uitgebreide stapsgewijze handleiding met broncode om je presentaties te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

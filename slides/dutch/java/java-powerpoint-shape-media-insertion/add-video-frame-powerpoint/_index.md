@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videoframe toevoegen in PowerPoint
 
 ## Invoering
@@ -68,11 +62,3 @@ U kunt de afmetingen en coördinaten van het videoframe aanpassen door de parame
 Ja, u kunt de afspeelmodus en het volume van het videoframe naar wens instellen.
 ### Waar kan ik meer ondersteuning en bronnen voor Aspose.Slides vinden?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor hulp, documentatie en ondersteuning van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

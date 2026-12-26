@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tömörítsünk képeket PowerPointban az Aspose.Slides Python segítségével
 ## Optimalizálja a PowerPoint prezentációkat a képek hatékony tömörítésével
 ### Bevezetés
@@ -123,11 +118,3 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy tovább javítsa prezent�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezen források felhasználásával elmélyítheted a megértésedet, és hatékonyan használhatod az Aspose.Slides for Python programot PowerPoint-prezentációk kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

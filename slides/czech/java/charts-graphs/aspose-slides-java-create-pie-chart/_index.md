@@ -82,11 +82,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání koláčového grafu PowerPoint pomocí Aspose.Slides pro Java
 
 ## Úvod
@@ -241,17 +236,8 @@ A: Podívejte se na oficiální [Aspose.Slides Documentation](https://reference.
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přidat grafy do PowerPointu pomocí Aspose.Slides pro Java: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animace grafů v PowerPointu pomocí Aspose.Slides pro Java – Průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Vytvoření a ověření rozvržení grafů v PowerPointu pomocí Aspose.Slides pro Java | SEO‑optimalizovaný průvodce](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

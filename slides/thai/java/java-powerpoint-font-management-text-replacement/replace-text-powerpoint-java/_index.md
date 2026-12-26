@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทนที่ข้อความใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ Aspose นำเสนอเวอร์ชันทดลองใช้งา�
 ใช่ Aspose.Slides สำหรับ Java ได้รับการออกแบบมาเพื่อจัดการกับการนำเสนอขนาดใหญ่และซับซ้อนอย่างมีประสิทธิภาพ
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดและตัวอย่างได้ที่ [หน้าเอกสาร Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

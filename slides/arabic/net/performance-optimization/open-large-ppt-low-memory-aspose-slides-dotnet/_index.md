@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية فتح عروض PowerPoint كبيرة الحجم بكفاءة باستخدام Aspose.Slides لـ .NET: حل مشكلة انخفاض الذاكرة
 ## مقدمة
 قد يكون فتح عروض PowerPoint التقديمية كبيرة الحجم أمرًا صعبًا نظرًا لاستهلاك الذاكرة المرتفع، مما يتسبب في تباطؤ النظام أو تعطله. يوضح هذا البرنامج التعليمي كيفية التعامل بكفاءة مع العروض التقديمية الكبيرة باستخدام Aspose.Slides لـ .NET، وذلك بالاستفادة من إعدادات محددة تُقلل من استخدام الذاكرة.
@@ -128,11 +123,3 @@ A3. تشمل المشكلات الشائعة الاستخدام المفرط ل�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 إن تطبيق إدارة ذاكرة فعّالة للعروض التقديمية الكبيرة يُحسّن أداء تطبيقك بشكل ملحوظ، خاصةً في البيئات كثيفة الموارد. مع Aspose.Slides لـ .NET، لديك أداة فعّالة لتحقيق ذلك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

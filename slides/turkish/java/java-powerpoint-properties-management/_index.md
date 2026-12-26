@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Özellikleri Yönetimi
-
 
 ## giriiş
 
@@ -46,11 +39,3 @@ Java için Aspose.Slides'ın gücünü açığa çıkarın. Bu eğitimle sunum y
 Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki yerleşik özellikleri nasıl değiştireceğinizi öğrenin. Sunumlarınızı programatik olarak geliştirin.
 ### [Yeni Şablonla Sunum Özelliklerini Güncelle](./update-presentation-properties-new-template/)
 Aspose.Slides for Java kullanarak sunum özelliklerinin nasıl güncelleneceğini öğrenin. Sorunsuz meta veri değişikliğiyle Java projelerinizi geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

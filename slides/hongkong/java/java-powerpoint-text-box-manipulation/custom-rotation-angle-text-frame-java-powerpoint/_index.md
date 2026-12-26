@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中文字方塊的自訂旋轉角度
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Slides for Java 的詳細文件現已發布 [這裡](https://reference。
 是的，Aspose.Slides 旨在滿足建立和管理 PowerPoint 簡報的企業級需求。
 ### 如何獲得 Aspose.Slides for Java 的支援？
 如需技術支援和社區互動，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereken formules in Java-dia's
-
 
 ## Inleiding tot het berekenen van formules in Java-dia's met Aspose.Slides
 
@@ -122,12 +115,3 @@ kunt waarden voor grafiekgegevenscellen instellen met behulp van de `setValue` m
 ### Hoe bereken ik formules in een werkmap?
 
 U kunt formules in een werkmap berekenen met behulp van de `calculateFormulas` methode van `IChartDataWorkbook` in Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

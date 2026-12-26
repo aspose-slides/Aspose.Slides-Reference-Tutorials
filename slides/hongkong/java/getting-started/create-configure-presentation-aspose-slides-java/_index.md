@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 建立和設定簡報
 
 以程式設計方式建立動態簡報可以簡化工作流程，尤其是在處理圖表等資料視覺化時。在本教程中，您將學習如何使用 Aspose.Slides for Java 建立和配置簡報，從而實現視覺吸引力強且資訊豐富的簡報產生的自動化。
@@ -194,11 +189,3 @@ A5：確保所有資源都妥善處置，並檢查保存方法中的相容性設
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

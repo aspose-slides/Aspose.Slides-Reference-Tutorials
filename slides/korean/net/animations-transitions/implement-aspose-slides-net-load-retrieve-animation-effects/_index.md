@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Slides 사용 방법: PowerPoint 프레젠테이션에서 애니메이션 효과 로드 및 검색
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 프레젠테이션은 정보를 효과적으로 전달하는 데 필수적인 도구입니다. 하지만 이러한 프레젠테이션을 프로그래밍 방식으로 관리하고 조작하는 것은 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 로드하고 도형에서 애니메이션 효과를 가져오는 방법을 안내합니다. 이를 통해 워크플로를 간소화하고 프레젠테이션 관리의 새로운 가능성을 열어줍니다.
@@ -169,11 +164,3 @@ Aspose.Slides for .NET을 사용하여 애니메이션 효과를 로드하고 �
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼을 통해 Aspose.Slides for .NET을 효과적으로 사용하는 데 필요한 도구와 지식을 갖추었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a upravujte tabulky v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -127,11 +122,3 @@ Nakonec uložte prezentaci do souboru na disku. Tímto krokem zajistíte zachov�
 // Uložte prezentaci se zadaným názvem souboru a formátem.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

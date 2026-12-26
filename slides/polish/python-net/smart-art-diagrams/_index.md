@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące grafiki SmartArt i diagramów w programie PowerPoint dla Aspose.Slides Python
 
 Opanuj tworzenie diagramów wizualnych dzięki naszym szczegółowym samouczkom Aspose.Slides SmartArt dla Pythona. Te przewodniki krok po kroku pokazują, jak generować różne typy SmartArt, dostosowywać elementy diagramu, wdrażać schematy organizacyjne i programowo tworzyć wizualizacje procesów. Każdy samouczek zawiera kompletne przykłady kodu Pythona do pracy z tymi potężnymi funkcjami programu PowerPoint, pomagając Ci tworzyć prezentacje, które skutecznie komunikują złożone relacje i informacje hierarchiczne za pomocą diagramów wizualnych.
@@ -86,11 +81,3 @@ Dowiedz się, jak zmienić tekst węzła SmartArt w prezentacjach PowerPoint za 
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: PowerPoint ActiveX vezérlők módosítása
 
 A mai dinamikus digitális környezetben a Microsoft PowerPoint prezentációk testreszabása elengedhetetlen a lebilincselő tartalom létrehozásához. Akár interaktív képzési modulokat fejleszt, akár üzleti prezentációkat bővít felhasználói beviteli lehetőségekkel, a PowerPoint ActiveX-vezérlők módosítása jelentősen növelheti a prezentáció funkcionalitását. Ez az oktatóanyag az Aspose.Slides Pythonhoz való használatát mutatja be a TextBox szövegének és gombfeliratainak módosításához, képek helyettesítéséhez, áthelyezéséhez vagy ActiveX-vezérlők eltávolításához diákról.
@@ -191,11 +186,3 @@ Ezt az útmutatót követve hatékonyan módosíthatja a PowerPoint ActiveX-vez�
 - "Aspose.Slides Pythonhoz"
 - "Szövegmező szövegének módosítása PowerPointban"
 - "Képek helyettesítése az ActiveX-vezérlőkben"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mejore sus diapositivas de PowerPoint con Aspose.Slides .NET: agregue y formatee marcos de imagen
 
 ## Cómo agregar y formatear un marco de imagen en PowerPoint con Aspose.Slides para .NET
@@ -173,11 +168,3 @@ Para más aprendizaje y apoyo:
 - **Prueba gratuita:** [Empezar](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

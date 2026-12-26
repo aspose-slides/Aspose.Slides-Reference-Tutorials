@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een ringdiagram maken in PowerPoint met Aspose.Slides voor .NET
 Het maken van visueel aantrekkelijke diagrammen is essentieel voor een effectieve datapresentatie. Ringdiagrammen zijn perfect om delen van een geheel te illustreren, waardoor ze ideaal zijn voor percentagegebaseerde datavisualisatie. Deze tutorial begeleidt je bij het maken van een dynamisch ringdiagram in PowerPoint met behulp van de krachtige Aspose.Slides voor .NET-bibliotheek.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Conclusie
 Door deze handleiding te volgen, hebt u geleerd hoe u een dynamische ringdiagram in PowerPoint maakt met Aspose.Slides voor .NET. Deze krachtige bibliotheek biedt uitgebreide mogelijkheden voor aanpassing, zodat u uw diagrammen precies kunt afstemmen op uw presentatiebehoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

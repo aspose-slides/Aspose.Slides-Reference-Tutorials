@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'teki Resim Çerçevelerinden Kırpılmış Alanlar Nasıl Kaldırılır
 
 PowerPoint görsellerindeki istenmeyen kırpılmış bölümlerle mi mücadele ediyorsunuz? Bu eğitim, Python için Aspose.Slides kütüphanesini kullanarak bu alanları kaldırmanız konusunda size rehberlik eder. Bu adım adım süreci takip ederek, PowerPoint slaytlarındaki görselleri etkili bir şekilde düzenleme yeteneğinizi geliştireceksiniz.
@@ -111,11 +106,3 @@ C5: Python'un hata ayıklama araçlarını kullanın ve hata mesajlarını etkil
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

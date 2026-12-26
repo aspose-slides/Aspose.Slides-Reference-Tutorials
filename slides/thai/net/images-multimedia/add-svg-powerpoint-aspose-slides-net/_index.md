@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปภาพ SVG ลงใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A3: แน่นอน โหลดการนำเสนอที่มีอ
 
 **คำถามที่ 4: ฉันสามารถรวม Aspose.Slides เข้ากับระบบหรือ API อื่นได้หรือไม่**
 A4: ใช่ สามารถรวม Aspose.Slides เข้ากับแอปพลิเคชันหรือบริการเว็บเป็นส่วนหนึ่งของลอจิกแบ็กเอนด์ของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

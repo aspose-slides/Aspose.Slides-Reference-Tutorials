@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Modifikasi Properti di Java Slides
-
 
 ## Pengantar Akses Modifikasi Properti di Slide Java
 
@@ -125,11 +118,3 @@ Anda dapat menangani kesalahan dengan menggunakan mekanisme penanganan pengecual
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Anda dapat menemukan dokumentasi lengkap dan contoh kode untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

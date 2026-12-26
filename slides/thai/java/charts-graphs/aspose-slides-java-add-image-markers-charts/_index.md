@@ -57,11 +57,6 @@ url: /th/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีใช้ Aspose Slides Maven Dependency สำหรับ Java: เพิ่มตัวทำเครื่องหมายรูปภาพในแผนภูมิ
 
 ## บทนำ
@@ -319,17 +314,8 @@ By following this guide you now know **how to use the Aspose Slides Maven Depend
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างแผนภูมิใน Java ด้วย Aspose.Slides – เพิ่มและตรวจสอบแผนภูมิ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [สร้างแผนภูมิเส้นด้วยตัวทำเครื่องหมายเริ่มต้นโดยใช้ Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [เพิ่มประสิทธิภาพแผนภูมิ PowerPoint ด้วยเส้นกำหนดเองโดยใช้ Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

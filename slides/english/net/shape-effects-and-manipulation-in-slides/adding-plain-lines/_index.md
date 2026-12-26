@@ -7,12 +7,6 @@ weight: 16
 url: /net/shape-effects-and-manipulation-in-slides/adding-plain-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Plain Lines to Presentation Slides using Aspose.Slides
 
 ## Introduction
@@ -75,11 +69,3 @@ A: Explore the documentation [here](https://reference.aspose.com/slides/net/).
 A: Visit [here](https://purchase.aspose.com/temporary-license/) for temporary licenses.
 ### Q: Facing issues? Where can I get support?
 A: Seek assistance on the [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

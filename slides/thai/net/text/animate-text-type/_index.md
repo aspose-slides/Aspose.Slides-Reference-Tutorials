@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพเคลื่อนไหวข้อความตามตัวอักษรใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 Aspose.Slides สำหรับ .NET มีความสามารถอันทรงพลังในการสร้างแอนิเมชั่นขั้นสูงในงานนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างแอนิเมชั่นข้อความที่แสดงข้อความทีละตัวอักษรพร้อมกำหนดเวลาที่ปรับแต่งได้ระหว่างการปรากฏของตัวอักษรแต่ละตัว
@@ -19,11 +13,6 @@ Aspose.Slides สำหรับ .NET มีความสามารถอั
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET ผ่านทางตัวจัดการแพ็กเกจ NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides สำหรับ .NET มีความสามารถอั
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

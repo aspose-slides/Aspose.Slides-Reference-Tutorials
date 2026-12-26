@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation et formatage des diapositives Java
-
 
 Dans cet article, nous allons explorer le monde de la personnalisation et de la mise en forme des diapositives Java avec Aspose.Slides pour Java. Que vous soyez un développeur expérimenté ou que vous débutiez avec les présentations Java, nos tutoriels vous guideront pour exploiter tout le potentiel d'Aspose.Slides.
 
@@ -57,11 +50,3 @@ Apprenez à définir les propriétés de police dans les diapositives Java avec 
 Améliorez vos graphiques avec Aspose.Slides pour Java. Apprenez à définir l'axe de position dans les diapositives Java, à créer des présentations époustouflantes et à personnaliser facilement la mise en page de vos graphiques.
 ### [Définition de l'angle de rotation dans les diapositives Java](./setting-rotation-angle-java-slides/)
 Optimisez vos diapositives Java avec Aspose.Slides pour Java. Apprenez à définir les angles de rotation des éléments de texte. Guide étape par étape avec code source.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

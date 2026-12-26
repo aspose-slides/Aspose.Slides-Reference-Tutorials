@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar sammansatta anpassade former i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -148,11 +143,3 @@ För att ytterligare förbättra dina färdigheter kan du utforska andra funktio
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

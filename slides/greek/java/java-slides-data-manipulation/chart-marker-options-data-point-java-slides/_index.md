@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές δείκτη γραφήματος σε σημείο δεδομένων σε διαφάνειες Java
-
 
 ## Εισαγωγή στις επιλογές δείκτη γραφήματος σε σημείο δεδομένων σε διαφάνειες Java
 
@@ -162,11 +155,3 @@ pres.save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 ### Πού μπορώ να έχω πρόσβαση στο Aspose.Slides για τεκμηρίωση και λήψεις Java;
 
 Μπορείτε να βρείτε την τεκμηρίωση στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/) και κατεβάστε τη βιβλιοθήκη από τη διεύθυνση [εδώ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

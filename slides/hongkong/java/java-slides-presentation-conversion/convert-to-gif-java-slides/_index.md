@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中轉換為 GIF
-
 
 ## Java Slides 中 GIF 轉換簡介
 
@@ -119,11 +112,3 @@ try {
 ### 在哪裡可以存取 Aspose.Slides for Java 函式庫？
 
 您可以從 Aspose 網站下載 Aspose.Slides for Java： [下載 Aspose.Slides for Java](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

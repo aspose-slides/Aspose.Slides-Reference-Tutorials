@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में कस्टम त्रुटि जोड़ें
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में कस्टम त्रुटि बार जोड़ने का परिचय
 
@@ -158,11 +151,3 @@ finally
 ### क्या विशिष्ट डेटा बिंदुओं के लिए त्रुटि बार को छिपाना संभव है?
 
 हां, आप अलग-अलग डेटा बिंदुओं के लिए त्रुटि बार की दृश्यता को नियंत्रित कर सकते हैं `setVisible` की संपत्ति `IErrorBarsFormat` वस्तु।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

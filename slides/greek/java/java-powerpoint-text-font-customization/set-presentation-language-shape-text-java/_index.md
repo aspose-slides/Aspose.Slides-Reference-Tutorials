@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γλώσσας παρουσίασης και σχήματος κειμένου σε Java
 
 ## Εισαγωγή
@@ -77,11 +71,3 @@ pres.dispose();
 Διατίθεται λεπτομερής τεκμηρίωση [εδώ](https://reference.aspose.com/slides/java/).
 ### Ποιες επιλογές υποστήριξης είναι διαθέσιμες για το Aspose.Slides για Java;
 Μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11) για την υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

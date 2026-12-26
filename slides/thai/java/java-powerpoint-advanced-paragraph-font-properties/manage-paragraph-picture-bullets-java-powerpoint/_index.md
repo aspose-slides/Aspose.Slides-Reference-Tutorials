@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการย่อหน้า รูปภาพ หัวข้อย่อยใน Java PowerPoint
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Slides สำหรับ Java ต้องมีใบอนุญาต
 ใช่ คุณสามารถเพิ่มย่อหน้าหลายย่อหน้าด้วยรูปแบบหัวข้อย่อยที่ต่างกันลงใน AutoShape เดียวได้โดยการสร้างและกำหนดค่าแต่ละย่อหน้าทีละรายการ
 ### ฉันสามารถหาตัวอย่างและการสนับสนุนเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมได้ใน [เอกสารประกอบ](https://reference.aspose.com/slides/java/) และรับการสนับสนุนจากชุมชน Aspose บน [ฟอรั่ม](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

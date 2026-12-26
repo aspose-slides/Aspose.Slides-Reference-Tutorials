@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 克隆 PowerPoint 幻灯片
 
 ## 如何使用 Python 中的 Aspose.Slides 将幻灯片从一个演示文稿克隆到另一个演示文稿
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 - **支持**： [Aspose 论坛支持](https://forum.aspose.com/c/slides/11)
 
 掌握这些技巧，你将提升高效精准地管理演示文稿的能力。祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como clonar slides em apresentações Java usando Aspose.Slides para Java
 
 ## Introdução
@@ -167,11 +162,3 @@ R: Sim, percorra a coleção de slides de origem e adicione clones ao seu destin
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para Java e aprimore seu gerenciamento de apresentações hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ डुओटोन रंगों को पुनः प्राप्त करें और प्रदर्शित करें
 
 ## परिचय
@@ -150,11 +145,3 @@ print("Duotone effective color2: " + str(duotone_effective.color2))
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपके लिए मददगार साबित होगा! समाधान को लागू करके देखें कि यह आपकी प्रस्तुतियों को कैसे बदल सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

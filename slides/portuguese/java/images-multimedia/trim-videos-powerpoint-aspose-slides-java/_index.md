@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cortar e adicionar vídeos no PowerPoint usando Aspose.Slides para Java
 
 Na era digital atual, criar apresentações envolventes é crucial para capturar a atenção do seu público. Uma maneira eficaz de fazer isso é adicionar elementos multimídia, como vídeos. No entanto, integrar conteúdo de vídeo a uma apresentação pode ser desafiador, especialmente quando se trata de requisitos específicos, como o corte dos horários de início e término. Este tutorial guiará você pelo processo de uso do Aspose.Slides para Java para adicionar e cortar vídeos em suas apresentações do PowerPoint sem problemas.
@@ -191,11 +186,3 @@ Pronto para levar suas habilidades de apresentação para o próximo nível? Exp
 - [Acesso de teste gratuito](https://releases.aspose.com/slides/java/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

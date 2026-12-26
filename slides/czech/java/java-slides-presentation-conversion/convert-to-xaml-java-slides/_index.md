@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do XAML v Java Slides
-
 
 ## Úvod Převod do XAML v Javě Slides
 
@@ -169,11 +162,3 @@ Chcete-li během převodu exportovat skryté snímky, nastavte `setExportHiddenS
 ### Podporuje Aspose.Slides nějaké další výstupní formáty?
 
 Ano, Aspose.Slides podporuje širokou škálu výstupních formátů, včetně PDF, HTML, obrázků a dalších. Tyto možnosti si můžete prohlédnout v dokumentaci k API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

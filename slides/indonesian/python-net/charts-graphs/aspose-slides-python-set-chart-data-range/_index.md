@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Rentang Data Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -192,11 +187,3 @@ Siap untuk menerapkannya? Terjunlah dan mulailah mengubah presentasi PowerPoint 
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Slides hari ini, dan tingkatkan presentasi PowerPoint Anda dengan integrasi data yang dinamis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

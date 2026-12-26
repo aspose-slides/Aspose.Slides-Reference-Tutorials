@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace nahrazování textu v PowerPointových slidech pomocí Aspose.Slides pro Javu
 **Odemkněte sílu automatizace PowerPointu: Naučte se, jak efektivně nahrazovat text ve slidech pomocí Aspose.Slides pro Javu**
 
@@ -149,11 +144,3 @@ Dodržováním tohoto návodu nyní máte dovednosti automatizovat nahrazování
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte automatizovat své úkoly v PowerPointu ještě dnes s Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

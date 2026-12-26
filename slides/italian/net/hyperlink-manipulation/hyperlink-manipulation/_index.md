@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei collegamenti ipertestuali in Aspose.Slides
-
 
 I collegamenti ipertestuali sono elementi essenziali nelle presentazioni, poiché consentono di navigare comodamente tra le diapositive o di accedere a risorse esterne. Aspose.Slides per .NET offre potenti funzionalità per aggiungere e rimuovere collegamenti ipertestuali nelle diapositive della presentazione. In questo tutorial, vi guideremo attraverso il processo di manipolazione dei collegamenti ipertestuali utilizzando Aspose.Slides per .NET. Vedremo come aggiungere e rimuovere collegamenti ipertestuali da una diapositiva. Cominciamo subito!
 
@@ -129,11 +122,3 @@ Per una documentazione approfondita e il supporto della comunità, visita il [Do
 
 ### Come posso ottenere una licenza temporanea per Aspose.Slides?
 Se hai bisogno di una licenza temporanea per Aspose.Slides, puoi ottenerne una [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

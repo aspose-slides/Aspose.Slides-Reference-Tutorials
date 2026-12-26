@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट रिकवर वर्कबुक
-
 
 ## जावा स्लाइड्स में चार्ट रिकवर वर्कबुक का परिचय
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java को वेबसाइट से लाइब्रे
 ### मैं Aspose.Slides for Java के लिए आगे के दस्तावेज़ों तक कैसे पहुँच सकता हूँ?
 
 Aspose.Slides for Java पर विस्तृत दस्तावेज़ीकरण और संदर्भों के लिए, दस्तावेज़ीकरण पृष्ठ पर जाएँ [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

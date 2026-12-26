@@ -11,11 +11,6 @@ url: /hi/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके प्रस्तुति में चार्ट कैसे जोड़ें
 
 ## परिचय
@@ -273,11 +268,3 @@ Aspose.Slides के साथ शून्य से एक प्रस्त�
 **अंतिम अपडेट:** 2026-03-20  
 **टेस्टेड विद:** Aspose.Slides for Java 25.4 (JDK 16)  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

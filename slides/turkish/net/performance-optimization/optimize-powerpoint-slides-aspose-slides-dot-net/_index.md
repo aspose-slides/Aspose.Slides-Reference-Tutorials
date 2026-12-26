@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Slaytlarını Optimize Edin
 
 ## giriiş
@@ -171,11 +166,3 @@ Farkı görmek için bu teknikleri bir sonraki projenizde uygulamayı deneyin!
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Artık Aspose.Slides .NET kullanarak slayt boyutlarını optimize etme bilgisine sahip olduğunuza göre, öne çıkan sunumlar oluşturmaya devam edin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

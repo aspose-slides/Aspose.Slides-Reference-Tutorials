@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar SVG con identificadores de formas personalizados en presentaciones
-
 
 ¿Quieres aprovechar la potencia de Aspose.Slides para .NET y generar archivos SVG con identificadores de formas personalizados? ¡Estás en el lugar correcto! En este tutorial paso a paso, te guiaremos a través del proceso usando el siguiente fragmento de código fuente. Al finalizar, estarás bien preparado para crear archivos SVG con identificadores de formas personalizados en tus presentaciones.
 
@@ -86,12 +79,3 @@ Asegúrese de reemplazar `"pptxFileName.svg"` con el nombre de archivo de salida
    Para obtener documentación adicional, visite el [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
 
 Ahora, explora las infinitas posibilidades de generación de SVG con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

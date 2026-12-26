@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các sửa đổi biểu đồ Java: Hướng dẫn toàn diện về cách sử dụng Aspose.Slides cho Java
 
 Trong thế giới năng động của việc trình bày dữ liệu, biểu đồ là công cụ không thể thiếu để truyền tải thông tin phức tạp theo định dạng dễ hiểu. Tuy nhiên, việc sửa đổi các biểu đồ hiện có trong bài thuyết trình có thể là một nhiệm vụ khó khăn nếu không có đúng công cụ. Đây là nơi **Aspose.Slides cho Java** tỏa sáng, cung cấp một cách liền mạch để tải, sửa đổi và lưu biểu đồ trong bài thuyết trình của bạn. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn sử dụng Aspose.Slides để quản lý dữ liệu biểu đồ trong tệp PowerPoint một cách dễ dàng.
@@ -158,11 +153,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sửa đổi 
 - **Ủng hộ**: Để được trợ giúp, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
 
 Chúc bạn viết mã và chỉnh sửa biểu đồ vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

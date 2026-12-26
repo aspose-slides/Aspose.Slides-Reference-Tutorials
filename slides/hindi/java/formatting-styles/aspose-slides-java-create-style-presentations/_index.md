@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ प्रस्तुतियाँ बनाने और स्टाइल करने के लिए चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **स्वचालित रिपोर्ट निर्माण**: गतिशील डेटा के साथ स्वचालित रूप से रिपोर्ट बनाएं और वितरित करें।
 2. **शैक्षिक उपकरण**ऐसे अनुप्रयोग विकसित करना जो शैक्षिक उद्देश्यों के लिए कस्टम प्रस्तुतियाँ तैयार करें।
 3. **विपणन अभियान**विपणन प्रयासों का समर्थन करने के लिए दृश्य रूप से आकर्षक प्रस्तुतियाँ डिज़ाइन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

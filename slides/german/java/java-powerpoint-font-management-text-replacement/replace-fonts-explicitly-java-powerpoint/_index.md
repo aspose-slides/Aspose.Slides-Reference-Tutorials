@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersetzen Sie Schriftarten explizit in Java PowerPoint
 
 ## Einführung
@@ -94,11 +88,3 @@ Aspose.Slides für Java ist eine kommerzielle Bibliothek, aber Sie können eine 
 Nein, sobald Sie die Aspose.Slides-Bibliothek heruntergeladen und in Ihr Projekt eingebunden haben, können Sie sie offline verwenden.
 ### Wo erhalte ich Unterstützung, wenn ich Probleme mit Aspose.Slides habe?
 Unterstützung erhalten Sie von der [Aspose.Slides Support-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

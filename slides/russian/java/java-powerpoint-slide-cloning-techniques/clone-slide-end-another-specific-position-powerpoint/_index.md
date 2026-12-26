@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд в конце другой презентации в определенном месте
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Slides для Java предлагает бесплатную пробну
 Для больших презентаций обеспечьте эффективное управление памятью, правильно утилизируя презентации и рассмотрев возможность использования расширенных функций Aspose для обработки больших файлов.
 ### Могу ли я настраивать клонированные слайды?
 Конечно. После клонирования вы можете манипулировать слайдами с помощью обширного API Aspose.Slides for Java в соответствии со своими потребностями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

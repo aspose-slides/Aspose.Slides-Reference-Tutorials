@@ -51,10 +51,6 @@ url: /id/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan diagram kolom berkelompok di PowerPoint menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -233,10 +229,3 @@ A5: The library supports over **50 chart types** and continuously adds new ones;
 - [Panduan Pembuatan Diagram di Java dengan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑ demi‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Tambahkan animasi ke diagram PowerPoint menggunakan Aspose.Slides untuk Java – Panduan Langkah‑ demi‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

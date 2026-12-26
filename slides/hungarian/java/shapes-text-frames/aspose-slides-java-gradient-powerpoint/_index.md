@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Java-ban: Lenyűgöző színátmenetes hátterek létrehozása PowerPoint diákban
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/j
 - **Ideiglenes engedély:** https://purchase.aspose.com/temporary-license/
 
 Reméljük, hogy ez az oktatóanyag segít abban, hogy lebilincselőbb és professzionálisabb prezentációkat készíts. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

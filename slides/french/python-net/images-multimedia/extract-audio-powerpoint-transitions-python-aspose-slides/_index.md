@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire l'audio des transitions de diapositives PowerPoint avec Python et Aspose.Slides
 
 ## Introduction
@@ -174,11 +169,3 @@ Visitez leur site officiel [documentation](https://reference.aspose.com/slides/p
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/slides/11) 
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides et exploitez tout le potentiel des présentations PowerPoint en Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

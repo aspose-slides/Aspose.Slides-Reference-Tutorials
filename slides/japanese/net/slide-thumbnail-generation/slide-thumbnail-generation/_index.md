@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのスライドサムネイル生成
-
 
 Aspose.Slides を使用して .NET アプリケーションでスライドのサムネイルを生成したいとお考えなら、まさにうってつけのガイドです。スライドのサムネイルの作成は、カスタム PowerPoint ビューアーの構築やプレゼンテーションの画像プレビューの生成など、様々なシナリオで役立つ機能です。この包括的なガイドでは、そのプロセスをステップごとに解説します。前提条件、名前空間のインポート、そして各例を複数のステップに分解することで、スライドのサムネイル生成をシームレスに実装できるようになります。
 
@@ -119,11 +112,3 @@ A: はい、パラメータを変更することで寸法を調整できます�
 A: はい、Aspose.Slides は個人用アプリケーションと商用アプリケーションの両方に適した堅牢なソリューションです。ライセンスの詳細は Aspose の Web サイトをご覧ください。
 
 さらに詳しいサポートやご質問については、 [Aspose.Slides サポートフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

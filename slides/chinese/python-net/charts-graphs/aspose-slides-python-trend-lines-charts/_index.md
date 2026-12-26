@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：在演示文稿的图表中添加趋势线
 
 ## 介绍
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### 结论
 
 通过本指南，您学习了如何使用 Aspose.Slides for Python 在演示文稿的图表中创建和自定义趋势线。这些技巧可以显著增强数据驱动幻灯片的视觉吸引力和分析深度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

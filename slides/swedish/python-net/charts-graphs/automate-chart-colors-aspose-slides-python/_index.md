@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera färger i PowerPoint-diagramserier med Aspose.Slides för Python
 
 ## Introduktion
@@ -194,11 +189,3 @@ A4: Använd en loop för att lägga till serier dynamiskt och tillämpa färger 
 
 **F5: Vad händer om mina diagramdata kommer från en extern källa, som en databas?**
 A5: Integrera Aspose.Slides med Pythons databaskopplingar (t.ex. SQLAlchemy, PyODBC) för att hämta och infoga data direkt i diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

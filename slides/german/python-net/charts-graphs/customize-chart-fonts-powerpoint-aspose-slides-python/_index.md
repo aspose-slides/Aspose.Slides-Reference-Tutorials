@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie Diagrammschriftarten in PowerPoint mit Aspose.Slides für Python an
 
 ## Einführung
@@ -90,11 +85,3 @@ Speichern Sie Ihre Präsentation abschließend am gewünschten Ort:
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็นรูปแบบ HTML5
 
 ## แปลงงานนำเสนอเป็นรูปแบบ HTML5 โดยใช้ Aspose.Slides สำหรับ .NET
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### มี Aspose.Slides เวอร์ชันทดลองใช้งานหรือไม่
 
 ใช่ คุณสามารถรับ Aspose.Slides รุ่นทดลองใช้งานฟรีสำหรับ .NET ได้จาก [หน้าดาวน์โหลด](https://releases-aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

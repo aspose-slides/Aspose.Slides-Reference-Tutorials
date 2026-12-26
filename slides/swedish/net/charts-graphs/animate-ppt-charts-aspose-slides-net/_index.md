@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animera PowerPoint-diagram med Aspose.Slides .NET: En omfattande guide
 
 Ge dina PowerPoint-presentationer liv genom att effektivt animera diagramserier med Aspose.Slides för .NET. Den här steg-för-steg-handledningen guidar dig genom processen att ladda en presentation, komma åt dess bilder och tillämpa dynamiska animationer på diagramdatapunkter.
@@ -172,11 +167,3 @@ Ja, den stöder både personlig och kommersiell användning. Licensinformation f
 - **Köplicens**: [Köp en licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Prova Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

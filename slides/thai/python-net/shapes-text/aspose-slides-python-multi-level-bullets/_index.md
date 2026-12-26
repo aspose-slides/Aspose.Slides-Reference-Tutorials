@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างจุดหัวข้อแบบหลายระดับในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ def create_presentation():
 ## ทรัพยากร
 
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดและการอ้างอิง API ได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

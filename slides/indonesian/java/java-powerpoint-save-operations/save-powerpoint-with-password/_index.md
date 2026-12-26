@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PowerPoint dengan Kata Sandi
 
 ## Perkenalan
@@ -75,11 +69,3 @@ Ya, Aspose.Slides memungkinkan Anda untuk mengatur kata sandi terpisah untuk izi
 Ya, Anda dapat mengunduh uji coba gratis dari Aspose [situs web](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Slides?
 Anda dapat mengunjungi forum Aspose.Slides untuk mendapatkan bantuan teknis dari komunitas dan staf dukungan Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

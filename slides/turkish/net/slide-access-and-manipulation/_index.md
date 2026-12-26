@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Erişimi ve Manipülasyonu
 
 ## Giriiş:
@@ -52,11 +46,3 @@ Aspose.Slides for .NET kullanarak sunumlardaki slayt konumlarını nasıl ayarla
 Aspose.Slides for .NET kullanarak PowerPoint slaytlarını adım adım nasıl sileceğinizi öğrenin. Kılavuzumuz, slaytları sıralı dizinlerine göre programlı olarak kaldırmanıza yardımcı olmak için net talimatlar ve eksiksiz kaynak kodu sağlar.
 ### [Referans Üzerinden Slayt Sil](./remove-slide-using-reference/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki slaytları programatik olarak nasıl sileceğinizi öğrenin. Bu adım adım kılavuzla sunum düzenlemeyi basitleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

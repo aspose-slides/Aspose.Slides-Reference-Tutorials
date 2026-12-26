@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση και χειρισμός θυγατρικών κόμβων SmartArt στο Aspose.Slides .NET | Οδηγός & Εκμάθηση
 
 ## Πώς να αποκτήσετε πρόσβαση μέσω προγραμματισμού σε έναν συγκεκριμένο θυγατρικό κόμβο SmartArt χρησιμοποιώντας το Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Βεβαιωθείτε ότι το ευρετήριο είναι εντός 
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αποκτήσετε αποτελεσματική πρόσβαση και να χειριστείτε τους θυγατρικούς κόμβους SmartArt στις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

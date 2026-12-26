@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 외부 Excel 통합 문서를 PowerPoint 차트에 연결하는 방법
 
 ## 소개
@@ -173,11 +168,3 @@ A4: 일반적인 문제로는 파일 경로 오류나 데이터 업데이트 실
 
 **질문 5: 프레젠테이션에 많은 데이터 세트가 연결된 대용량 Excel 파일을 어떻게 처리합니까?**
 A5: 성능 최적화를 위해 광범위한 데이터 세트를 여러 개의 통합 문서로 분할하고 각 차트에 필요한 시트만 연결하는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

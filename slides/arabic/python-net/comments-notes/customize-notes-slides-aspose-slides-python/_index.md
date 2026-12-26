@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص شرائح ملاحظات PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -193,11 +188,3 @@ create_directory_if_not_exists("YOUR_OUTPUT_DIRECTORY")
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 انطلق في رحلتك لإنشاء عروض تقديمية احترافية ومخصصة مع Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

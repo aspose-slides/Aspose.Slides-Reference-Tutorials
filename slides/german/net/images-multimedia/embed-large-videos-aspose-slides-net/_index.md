@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie große Videos mit Aspose.Slides für .NET in PowerPoint ein
 
 ## Einführung
@@ -156,11 +151,3 @@ Erkunden Sie als nächste Schritte andere Funktionen wie Folienübergänge oder 
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um ansprechende, multimediale Präsentationen mit Aspose.Slides für .NET zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Font Fallback in Presentations Using Aspose.Slides for .NET
 
 ## Introduction
@@ -209,11 +204,3 @@ Ready to apply what you’ve learned? Dive deeper by experimenting with more com
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 Start implementing these techniques today and elevate your presentation game with Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

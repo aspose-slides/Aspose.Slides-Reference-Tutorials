@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してチャートからワークブックデータを復元する方法
 
 ## 導入
@@ -133,11 +128,3 @@ PythonでAspose.Slidesを使用して、チャートキャッシュからワー�
 - **無料トライアル:** [試用版ダウンロード](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

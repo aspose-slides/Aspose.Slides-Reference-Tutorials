@@ -76,10 +76,6 @@ url: /ko/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java를 사용하여 전환이 포함된 PowerPoint 저장
 ## 단계별 가이드
 
@@ -260,10 +256,3 @@ A: 슬라이드 인덱스가 존재하는지 확인하십시오(예: 슬라이�
 - [Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 전환 설정하는 방법](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Java에서 고급 슬라이드 애니메이션 마스터](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint library: Aspose.Slides를 사용한 슬라이드 전환](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

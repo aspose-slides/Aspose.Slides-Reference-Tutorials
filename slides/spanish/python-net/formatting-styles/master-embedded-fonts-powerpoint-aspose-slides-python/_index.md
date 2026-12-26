@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo administrar fuentes incrustadas en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -169,11 +164,3 @@ Te animamos a implementar estas técnicas en tus proyectos y explorar más funci
 - **Prueba gratuita:** [Descargas de Aspose.Slides Python .NET](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

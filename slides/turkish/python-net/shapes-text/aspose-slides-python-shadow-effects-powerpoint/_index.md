@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint'teki Şekillere Gölge Efektleri Ekleme
 ## giriiş
 Python ve güçlü Aspose.Slides kütüphanesini kullanarak şekillere görsel olarak çekici gölge efektleri ekleyerek PowerPoint sunumlarınızı geliştirin. Bu eğitim, dinamik gölgeleri programatik olarak uygulayarak hem estetiği hem de etkileşimi geliştirmenize rehberlik edecektir.
@@ -109,11 +104,3 @@ Sununuzu belirtilen çıktı dizinindeki bir dosyaya kaydedin:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации PowerPoint с помощью .NET: загрузка и анимация с помощью Aspose.Slides
 
 ## Введение
@@ -161,11 +156,3 @@ A5: Изучите официальный [Документация Aspose.Slide
 - **Поддерживать**: [Форум Aspose для слайдов](https://forum.aspose.com/c/slides/11)
 
 Удачной автоматизации! Изучите возможности Aspose.Slides и оживите свои презентации программным способом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

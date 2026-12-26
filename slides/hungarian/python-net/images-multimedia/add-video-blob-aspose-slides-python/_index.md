@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videoblob hozzáadása PowerPointhoz Aspose.Slides for Python használatával: Átfogó útmutató
 
 Üdvözlünk ebben a részletes útmutatóban, amely bemutatja, hogyan integrálhatsz zökkenőmentesen videofájlokat PowerPoint-bemutatóidba az Aspose.Slides for Python segítségével. Akár tapasztalt fejlesztő vagy, akár most kezded, ez az oktatóanyag felvértezi a multimédiás elemek hatékony hozzáadásához szükséges készségekkel.
@@ -164,11 +159,3 @@ További információkért és támogatásért:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Lépj be az utadra, hogy még dinamikusabb és lebilincselőbb prezentációkat készíthess!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

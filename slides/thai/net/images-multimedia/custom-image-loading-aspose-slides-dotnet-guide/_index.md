@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโหลดรูปภาพแบบกำหนดเองด้วย Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ Presentation presentation = new Presentation(Path.Combine(dataDir, "presentation
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление столбцов в текстовые поля с помощью Aspose.Slides для Java
 
 ## Введение
@@ -90,11 +84,3 @@ try {
 Нет, Aspose.Slides не требует установки Microsoft Office на компьютере.
 ### Где я могу найти дополнительную документацию по Aspose.Slides для Java?
 Подробная документация доступна [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

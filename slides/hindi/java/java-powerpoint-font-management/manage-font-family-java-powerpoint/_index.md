@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में फ़ॉन्ट परिवार प्रबंधित करें
 
 ## परिचय
@@ -74,11 +68,3 @@ Aspose.Slides for Java के साथ Java PowerPoint प्रस्तुत
 हां, Aspose.Slides पूरी तरह से कोड के माध्यम से पावरपॉइंट प्रस्तुतियों को बनाने, संशोधित करने और हेरफेर करने के लिए API प्रदान करता है।
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप Java के लिए Aspose.Slides का निःशुल्क परीक्षण संस्करण यहां से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření eliptických tvarů v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvářet, číst, psát, upravovat a převádět prezentace v PowerPointu bez nutnosti používat Microsoft PowerPoint. Tento příklad ukazuje, jak vytvořit eliptický tvar v prezentaci, použít formátování včetně barvy výplně a vlastností čáry a uložit výsledek jako soubor PPTX. Kód ukazuje schopnost Aspose.Slides manipulovat s tvary s přesnou kontrolou nad jejich vzhledem a umístěním.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/formatted-ellipse" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -53,11 +42,3 @@ Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvá�
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

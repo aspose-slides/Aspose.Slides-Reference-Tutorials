@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất hình dạng PowerPoint sang SVG bằng Aspose.Slides .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Triển khai giải pháp này vào dự án của bạn ngay hôm nay để c�
 - **Mua & Cấp phép**Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để biết các tùy chọn cấp phép.
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra Aspose.Slides [đây](https://releases.aspose.com/slides/net/).
 - **Ủng hộ**: Tham gia cộng đồng hoặc đặt câu hỏi tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

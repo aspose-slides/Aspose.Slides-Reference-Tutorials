@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกเสียงจากไทม์ไลน์สไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาที่จะมีประสิทธิภาพ **สกัดเสียง** จากไทม์ไลน์ของสไลด์ PowerPoint ของคุณหรือไม่ ไม่ว่าจะเพื่อนำเนื้อหามัลติมีเดียมาใช้ใหม่หรือผสานการนำเสนอสไลด์เข้ากับแอปพลิเคชันอื่น การแยกเสียงอาจเป็นประโยชน์อย่างยิ่ง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ .NET** เพื่อบรรลุภารกิจนี้
@@ -128,11 +123,3 @@ A: ประมวลผลไฟล์ในส่วนที่เล็ก�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**: ขอได้จาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

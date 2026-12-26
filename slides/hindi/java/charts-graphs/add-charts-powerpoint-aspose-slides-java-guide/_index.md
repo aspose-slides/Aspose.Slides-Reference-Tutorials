@@ -66,11 +66,6 @@ url: /hi/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट जोड़ने की चरण‑दर‑चरण गाइड
 
 ## परिचय
@@ -249,17 +244,8 @@ A: प्रति चार्ट डेटा पॉइंट्स की स
 **परीक्षण किया गया:** Aspose.Slides for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [PowerPoint में चार्ट अक्ष शीर्षक घुमाने की गाइड (Aspose.Slides for Java)](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [Aspose.Slides for Java के साथ PowerPoint में चार्ट एनीमेट करें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides के साथ Java में पाई चार्ट रंग कस्टमाइज़ करने की पूरी गाइड](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

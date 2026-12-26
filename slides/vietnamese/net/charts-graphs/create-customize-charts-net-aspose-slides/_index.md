@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh biểu đồ trong bài thuyết trình .NET bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Bây giờ bạn đã học cách tạo và tùy chỉnh biểu đồ trong bả
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để bắt đầu sử dụng Aspose.Slides để tạo các bài thuyết trình chuyên nghiệp với biểu đồ động trong .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

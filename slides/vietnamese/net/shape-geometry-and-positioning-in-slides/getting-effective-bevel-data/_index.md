@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật mí sự kỳ diệu của việc truy xuất dữ liệu vát hiệu quả trong các slide
 
 ## Giới thiệu
@@ -77,11 +71,3 @@ Xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary
 Có, bạn có thể mua Aspose.Slides cho .NET [đây](https://purchase.aspose.com/buy) để mở khóa các tính năng cao cấp cho các dự án thương mại.
 ### Tôi phải làm sao nếu gặp vấn đề trong quá trình triển khai?
 Tìm kiếm sự hỗ trợ từ cộng đồng Aspose.Slides cho .NET trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để có giải pháp nhanh chóng và hữu ích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

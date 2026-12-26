@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή διαφανειών παρουσίασης σε μορφή GIF
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -141,11 +134,3 @@ class Program
 ### Πού μπορώ να βρω περισσότερα παραδείγματα κώδικα και τεκμηρίωση;
 
 Μπορείτε να βρείτε περισσότερα παραδείγματα κώδικα και λεπτομερή τεκμηρίωση σχετικά με τη χρήση του Aspose.Slides για .NET στο [απόδειξη με έγγραφα](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

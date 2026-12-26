@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie SVG-Bildobjekte in eine Gruppe von Formen in Java-Folien
-
 
 ## Einführung in die Konvertierung von SVG-Bildobjekten in Gruppen von Formen in Java-Folien
 
@@ -137,11 +130,3 @@ Ja, Aspose.Slides erfordert für die kommerzielle Nutzung eine gültige Lizenz. 
 ### Kann ich das Erscheinungsbild der konvertierten Formen anpassen?
 
 Natürlich! Sie können Aussehen, Größe und Positionierung der konvertierten Formen nach Ihren Wünschen anpassen. Aspose.Slides bietet umfangreiche APIs zur Formbearbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

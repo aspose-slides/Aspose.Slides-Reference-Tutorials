@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 프레젠테이션에 도형 추가 및 숨기기
 
 동적 도형을 추가하거나 프로그래밍 방식으로 가시성을 제어하여 PowerPoint 프레젠테이션을 더욱 돋보이게 하고 싶으신가요? 이 튜토리얼은 PowerPoint 파일을 손쉽게 만들고 조작할 수 있도록 설계된 강력한 라이브러리인 Aspose.Slides for Java를 사용하는 방법을 안내합니다. 슬라이드 생성을 자동화하거나 콘텐츠 가시성을 맞춤 설정하는 등, 이러한 기술을 숙달하면 워크플로우를 크게 간소화할 수 있습니다.
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for Java를 마스터하는 여정을 시작하고 프레젠테이션 콘텐츠를 처리하는 방식을 바꿔보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

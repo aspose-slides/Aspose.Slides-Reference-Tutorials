@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 SWF로 변환
-
 
 ## Aspose.Slides를 사용하여 Java에서 PowerPoint 프레젠테이션을 SWF로 변환하는 방법 소개
 
@@ -132,11 +125,3 @@ SWF 파일의 기본 노트 위치는 "없음"입니다. 필요에 따라 "아�
 ### 변환 중에 오류가 발생하면 어떻게 처리할 수 있나요?
 
 변환 과정에서 발생할 수 있는 예외를 처리하려면 try-catch 블록을 사용할 수 있습니다. 구체적인 오류 처리 권장 사항은 Aspose.Slides 문서를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

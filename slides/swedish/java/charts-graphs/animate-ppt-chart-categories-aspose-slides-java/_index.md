@@ -62,11 +62,6 @@ url: /sv/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man animerar diagram i PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -252,12 +247,3 @@ A: Animationerna lagras i PPTX‑formatet och stöds av moderna skrivbords‑Pow
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hur man skapar och formaterar PowerPoint‑diagram med Aspose.Slides för Java: En omfattande guide](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [Skapa dynamisk PowerPoint Java – Aspose.Slides guide för animationstyper](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

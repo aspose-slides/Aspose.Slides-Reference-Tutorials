@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des repères de dessin verticaux et horizontaux dans PowerPoint à l'aide d'Aspose.Slides et de Python
 ## Introduction
 Créer des présentations visuellement attrayantes nécessite souvent des ajustements précis de l'alignement et de la mise en page. Avec Aspose.Slides pour Python, vous pouvez ajouter par programmation des repères de dessin verticaux et horizontaux à vos diapositives, simplifiant ainsi le processus de conception. Ce tutoriel vous guidera dans la configuration et l'utilisation de cette fonctionnalité.
@@ -113,11 +108,3 @@ Vous savez désormais comment ajouter des repères de dessin verticaux et horizo
 - [Accès d'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

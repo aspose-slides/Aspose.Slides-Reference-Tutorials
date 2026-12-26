@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中创建组形状
 
 ## 介绍
@@ -83,11 +77,3 @@ Aspose.Slides for Java 生成与各种版本兼容的 PowerPoint 演示文稿，
 Aspose.Slides for Java 对于可以添加到组形状中的形状数量没有严格的限制。
 ### 我可以使用 Aspose.Slides for Java 将动画应用于组形状吗？
 是的，Aspose.Slides for Java 为将动画应用于组形状提供了全面的支持，从而实现了动态演示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

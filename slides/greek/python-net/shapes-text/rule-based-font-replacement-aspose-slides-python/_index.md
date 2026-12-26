@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε αντικατάσταση γραμματοσειράς βάσει κανόνων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να εφαρμόσετε τις νέες σας δεξιότητες; Ξεκινήστε να εξερευνάτε όλες τις δυνατότητες του Aspose.Slides για Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

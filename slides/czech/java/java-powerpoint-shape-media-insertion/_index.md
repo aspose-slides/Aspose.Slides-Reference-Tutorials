@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání tvarů a médií v PowerPointu v Javě
-
 
 ## Zavedení
 
@@ -61,11 +54,3 @@ Naučte se, jak přidat roztažení pro výplň obrázku v prezentacích PowerPo
 Naučte se, jak bezproblémově integrovat video obsah do prezentací v PowerPointu pomocí Aspose.Slides pro Javu. Vaše slajdy s multimediálními prvky zaujmou vaše publikum.
 ### [Přidání videorámečku z webového zdroje v PowerPointu](./add-video-frame-web-source-powerpoint/)
 Naučte se, jak vylepšit své prezentace v PowerPointu přidáním video snímků z webových zdrojů pomocí Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

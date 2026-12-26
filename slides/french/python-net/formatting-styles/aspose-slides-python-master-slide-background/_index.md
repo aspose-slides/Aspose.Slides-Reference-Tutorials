@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la couleur d'arrière-plan d'une diapositive principale avec Aspose.Slides en Python
 
 ## Introduction
@@ -165,11 +160,3 @@ Prêt à aller plus loin ? Implémentez cette solution dans vos projets dès au
 - [Essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

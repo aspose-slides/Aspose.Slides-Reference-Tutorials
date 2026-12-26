@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية فتح العروض التقديمية المحمية بكلمة مرور في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. لمزيد من النصائح والحيل حول استخدام Aspose.Slides، تابعوا مدونتنا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

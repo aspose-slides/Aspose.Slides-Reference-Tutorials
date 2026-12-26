@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat HTML dengan Tata Letak Responsif dari Presentasi
 
-
 Di era digital saat ini, membuat konten web yang responsif merupakan keterampilan penting bagi pengembang dan desainer web. Untungnya, alat seperti Aspose.Slides for .NET memudahkan pembuatan HTML dengan tata letak responsif dari presentasi. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses untuk mencapainya menggunakan kode sumber yang disediakan.
-
 
 ## 1. Pendahuluan
 Di era presentasi yang kaya akan multimedia, penting untuk dapat mengubahnya menjadi HTML responsif untuk berbagi daring. Aspose.Slides untuk .NET adalah alat canggih yang memungkinkan pengembang untuk mengotomatiskan proses ini, menghemat waktu dan memastikan pengalaman pengguna yang lancar di semua perangkat.
@@ -80,11 +72,3 @@ Meskipun pengetahuan pemrograman dasar sangat membantu, Aspose.Slides untuk .NET
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 
 Sekarang setelah Anda memiliki panduan lengkap untuk membuat HTML responsif dari presentasi, Anda sudah berada di jalur yang tepat untuk meningkatkan aksesibilitas dan daya tarik konten web Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile Slayt Oluşturma ve Biçimlendirme
 
 ## giriiş
@@ -199,11 +194,3 @@ Daha fazla araştırma ve sorun giderme için şu kaynaklara bakın:
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/java/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek Forumu**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

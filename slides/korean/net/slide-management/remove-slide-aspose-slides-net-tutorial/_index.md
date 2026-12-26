@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 슬라이드를 제거하는 방법: 단계별 가이드
 
 ## 소개
@@ -155,11 +150,3 @@ Aspose.Slides를 사용하여 성능을 최적화하려면:
 - [무료 체험판](https://releases.aspose.com/slides/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

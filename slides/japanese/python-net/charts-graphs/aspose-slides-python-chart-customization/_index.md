@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でチャートのカスタマイズをマスターする: 情報の非表示とスタイル設定シリーズ
 
 ## 導入
@@ -207,11 +202,3 @@ def customize_series_style():
 - **リソースの最適化**パフォーマンスの問題が発生することなく大規模なデータセットを処理できる効率的なコードであることを確認します。
 - **エラー処理**ファイル アクセスやデータ操作に関する潜在的な問題を管理するためにエラー処理を実装します。
 - **スケーラビリティ**追加のグラフのカスタマイズなど、将来のニーズに合わせて拡張可能なスクリプトを設計します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

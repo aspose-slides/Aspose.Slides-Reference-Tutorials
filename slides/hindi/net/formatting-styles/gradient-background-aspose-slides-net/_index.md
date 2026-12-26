@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में ग्रेडिएंट पृष्ठभूमि कैसे बनाएं
 
 ## परिचय
@@ -145,11 +140,3 @@ Aspose.Slides को अपने वर्कफ़्लो के साथ �
 - **खरीदें और निःशुल्क परीक्षण करें:** [Aspose.Slides को निःशुल्क खरीदें या आज़माएँ](https://purchase.aspose.com/buy)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [स्लाइड्स के लिए एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

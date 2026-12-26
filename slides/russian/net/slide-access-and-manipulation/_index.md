@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к слайдам и манипуляции с ними
 
 ## Введение:
@@ -52,11 +46,3 @@
 Узнайте, как стирать слайды PowerPoint шаг за шагом с помощью Aspose.Slides для .NET. Наше руководство содержит четкие инструкции и полный исходный код, которые помогут вам программно удалять слайды по их последовательному индексу.
 ### [Удалить слайд по ссылке](./remove-slide-using-reference/)
 Узнайте, как программно удалять слайды в презентациях PowerPoint с помощью Aspose.Slides для .NET. Упростите манипуляции с презентациями с помощью этого пошагового руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

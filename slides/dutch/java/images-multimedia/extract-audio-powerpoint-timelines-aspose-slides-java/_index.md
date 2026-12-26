@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u audio uit PowerPoint-diatijdlijnen kunt extraheren met Aspose.Slides Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,11 +162,3 @@ A5: Overweeg om uw taken op te splitsen en dia's in batches te verwerken om het 
 - **Aankoop**: Haal uw licentie direct bij [Aspose Winkel](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Experimenteer met een tijdelijke licentie die beschikbaar is op hun website.
 - **Ondersteuningsforum**: Word lid van de community en ontvang ondersteuning op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

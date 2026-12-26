@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke GIF di Java Slides
-
 
 ## Pengantar Konversi ke GIF di Java Slides
 
@@ -119,11 +112,3 @@ Ya, Aspose.Slides untuk Java sangat cocok untuk tugas konversi batch. Anda dapat
 ### Di mana saya dapat mengakses pustaka Aspose.Slides untuk Java?
 
 Anda dapat mengunduh Aspose.Slides untuk Java dari situs web Aspose: [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's maken met AutoVormen met Aspose.Slides voor Java
 ## Invoering
 Het programmatisch creëren van dynamische presentaties kan tijd besparen en de consistentie tussen projecten verbeteren. Of het nu gaat om het automatiseren van rapporten of het direct genereren van diapresentaties, het beheersen van het maken van dia's in Java is van onschatbare waarde. Deze handleiding begeleidt u bij het aanmaken van mappen, het genereren van PowerPoint-presentaties, het toevoegen van AutoVormen, het opmaken van tekst met opsommingstekens en het opslaan van uw werk met Aspose.Slides voor Java.
@@ -147,11 +142,3 @@ Voor meer gedetailleerde informatie en ondersteuning:
 - **Gratis proefversie en tijdelijke licentie:** [Aspose-downloads](https://releases.aspose.com/slides/java/) & [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Stel vragen op het Aspose Forum](https://forum.aspose.com/c/slides/11)
 Experimenteer met deze technieken en ontdek hoe ze in jouw projecten passen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

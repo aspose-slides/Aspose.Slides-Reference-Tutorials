@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 시각적 요소 마스터하기 - .NET에서 Aspose.Slides를 사용하여 세그먼트 추가
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Slides for .NET은 개발자가 고급 프레젠테이션 제작 기능�
 탐색하다 [선적 서류 비치](https://reference.aspose.com/slides/net/) 포괄적인 가이드와 예시를 확인하세요.
 ### 구매하기 전에 Aspose.Slides를 무료로 사용해 볼 수 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

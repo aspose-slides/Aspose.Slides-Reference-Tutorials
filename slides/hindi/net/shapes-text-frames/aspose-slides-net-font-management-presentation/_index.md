@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ प्रस्तुतियों में फ़ॉन्ट प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -165,11 +160,3 @@ Aspose.Slides के साथ फ़ॉन्ट्स का प्रबं�
 - **मुफ्त परीक्षण:** [मुफ्त कोशिश](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

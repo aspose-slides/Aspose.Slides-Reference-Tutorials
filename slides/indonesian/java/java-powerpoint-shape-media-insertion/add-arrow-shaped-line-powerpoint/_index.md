@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Garis Berbentuk Panah di PowerPoint
 
 ## Perkenalan
@@ -84,11 +78,3 @@ Anda dapat menjelajahi dokumentasi, mengunduh pustaka, dan mengakses forum dukun
 Dokumentasi: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 Unduh: [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 Mendukung: [Forum Dukungan Aspose.Slides untuk Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

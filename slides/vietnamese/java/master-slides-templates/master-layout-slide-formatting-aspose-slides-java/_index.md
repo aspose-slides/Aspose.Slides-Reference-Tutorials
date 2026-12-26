@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng Slide trong Aspose.Slides Java
 
 ## Giới thiệu
@@ -144,11 +139,3 @@ A5: Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/j
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Khám phá những tài nguyên này để nâng cao hơn nữa kỹ năng Aspose.Slides của bạn và tận dụng tối đa các tính năng mạnh mẽ của nó!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

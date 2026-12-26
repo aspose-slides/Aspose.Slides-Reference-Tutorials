@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에 레이아웃 슬라이드 추가
-
 
 오늘날 디지털 시대에 효과적인 프레젠테이션을 만드는 것은 필수적인 기술입니다. 잘 구성되고 시각적으로 매력적인 프레젠테이션은 메시지를 효과적으로 전달할 수 있습니다. Aspose.Slides for .NET은 멋진 프레젠테이션을 빠르게 제작할 수 있도록 도와주는 강력한 도구입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션에 레이아웃 슬라이드를 추가하는 방법을 살펴보겠습니다. 개념을 완벽하게 이해할 수 있도록 과정을 따라 하기 쉬운 단계로 나누어 설명하겠습니다. 자, 시작해 볼까요!
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET은 개발자가 PowerPoint 프레젠테이션을 프로�
 
 ### Aspose.Slides for .NET에 대한 지원이나 도움말은 어디에서 받을 수 있나요?
 질문이 있거나 도움이 필요하면 Aspose.Slides for .NET 포럼을 방문하세요. [Aspose 커뮤니티 포럼](https://forum.aspose.com/)커뮤니티는 활발하게 운영되며 사용자 질의에 답변하는 데 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

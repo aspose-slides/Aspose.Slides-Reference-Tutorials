@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak HTML'e Fontlar Nasıl Gömülür: Adım Adım Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ Hariç tutma listenizin doğru şekilde yapılandırıldığından ve proje kuru
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

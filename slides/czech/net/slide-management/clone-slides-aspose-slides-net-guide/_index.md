@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonovat snímky v PowerPointu pomocí Aspose.Slides .NET: Kompletní průvodce
 
 ## Zavedení
@@ -164,11 +159,3 @@ Prozkoumejte další funkce v Aspose.Slides a vylepšete si své dovednosti v ob
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka vás vybaví znalostmi a nástroji pro efektivní klonování snímků v prezentacích pomocí Aspose.Slides pro .NET, což zvýší vaši produktivitu a kvalitu prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

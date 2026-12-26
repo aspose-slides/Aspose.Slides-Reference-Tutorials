@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกงานนำเสนอเป็น HTML ด้วยไฟล์ CSS
-
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอแบบโต้ตอบและไดนามิกถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ Aspose.Slides สำหรับ .NET ช่วยให้ผู้พัฒนาสามารถส่งออกงานนำเสนอไปยัง HTML ด้วยไฟล์ CSS ช่วยให้คุณสามารถแชร์เนื้อหาของคุณได้อย่างราบรื่นบนแพลตฟอร์มต่างๆ ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดขั้นตอนการใช้ Aspose.Slides สำหรับ .NET เพื่อให้บรรลุสิ่งนี้
 
@@ -81,12 +74,3 @@ Aspose.Slides สำหรับ .NET นั้นมีไว้สำหรั
 ด้วย Aspose.Slides สำหรับ .NET คุณสามารถแปลงงานนำเสนอ PowerPoint ของคุณเป็น HTML ด้วยไฟล์ CSS ได้อย่างง่ายดาย ช่วยให้ผู้ชมของคุณได้รับประสบการณ์การรับชมที่ราบรื่น
 
 ตอนนี้ไปสร้างการนำเสนอ HTML ที่น่าทึ่งด้วย Aspose.Slides สำหรับ .NET ได้เลย!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

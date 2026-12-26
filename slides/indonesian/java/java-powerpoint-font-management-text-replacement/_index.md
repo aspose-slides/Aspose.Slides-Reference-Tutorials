@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Font dan Penggantian Teks PowerPoint Java
 
 ## Perkenalan
@@ -43,11 +37,3 @@ Kelola font yang disematkan dalam presentasi PowerPoint Java dengan mudah menggu
 Ganti font dengan mudah dalam presentasi PowerPoint menggunakan Java dengan Aspose.Slides. Ikuti panduan terperinci kami untuk proses transisi font yang lancar.
 ### [Mengganti Teks di PowerPoint menggunakan Java](./replace-text-powerpoint-java/)
 Pelajari cara mengganti teks dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah ini untuk mengotomatiskan pembaruan presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

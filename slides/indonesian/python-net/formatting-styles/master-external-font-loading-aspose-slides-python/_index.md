@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat Font Eksternal dalam Presentasi Python dengan Aspose.Slides
 
 Menyesuaikan font dapat meningkatkan dampak visual presentasi Anda secara signifikan. Panduan lengkap ini akan mengajarkan Anda cara memuat font eksternal menggunakan Aspose.Slides untuk Python, memastikan slide Anda profesional dan unik.
@@ -141,11 +136,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur lanjuta
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda siap untuk menyempurnakan presentasi Anda dengan font khusus, memanfaatkan potensi penuh Aspose.Slides untuk Python. Cobalah dan lihat bagaimana ia mengubah proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

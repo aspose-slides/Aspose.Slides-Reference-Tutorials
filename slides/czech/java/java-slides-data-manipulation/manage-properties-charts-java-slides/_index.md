@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa vlastností grafů v Javě Slides
-
 
 ## Úvod do správy vlastností a grafů v Java Slides pomocí Aspose.Slides
 
@@ -206,11 +199,3 @@ Chcete-li nastavit jiný úhel natočení pro osy X a Y, použijte `chart.getRot
 ### Jaké další 3D vlastnosti si mohu přizpůsobit?
 
 Další 3D vlastnosti grafu, jako je hloubka, perspektiva a osvětlení, si můžete prohlédnout v dokumentaci k Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

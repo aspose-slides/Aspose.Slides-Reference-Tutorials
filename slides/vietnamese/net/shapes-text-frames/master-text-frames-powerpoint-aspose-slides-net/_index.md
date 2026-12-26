@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ khung văn bản trong PowerPoint với Aspose.Slides .NET
 
 ## Tạo và cấu hình khung văn bản trong PowerPoint bằng Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Thực hiện các biện pháp tốt nhất như loại bỏ các đối tư
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo các bài thuyết trình PowerPoint tự động và hoàn hảo với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

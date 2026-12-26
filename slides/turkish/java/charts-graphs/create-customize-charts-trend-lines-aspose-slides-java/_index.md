@@ -94,10 +94,6 @@ url: /tr/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java kullanarak kümelenmiş sütun grafiği oluşturma ve eğri çizgileri ekleme
 
 Etkileyici sunumlar oluşturmak genellikle verilerinizin net bir görselle başlamasını gerektirir. Bu rehberde **kümelenmiş sütun grafiği** nesnelerini oluşturacak, ardından güçlü Aspose.Slides for Java API'si ile üstel, doğrusal, logaritmik, hareketli ortalama, polinom ve güç gibi çeşitli eğri çizgeleri ekleyerek zenginleştireceksiniz.
@@ -278,11 +274,3 @@ C: Evet, satın alınmış bir Aspose.Slides lisansı değerlendirme sınırlama
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

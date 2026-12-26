@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u bijgesneden gebieden uit fotolijsten in PowerPoint verwijdert met Aspose.Slides voor Python
 
 Heb je moeite met ongewenste bijgesneden delen in PowerPoint-afbeeldingen? Deze tutorial helpt je bij het verwijderen van deze delen met behulp van de Aspose.Slides-bibliotheek voor Python. Door dit stapsgewijze proces te volgen, kun je afbeeldingen in PowerPoint-dia's effectiever bewerken.
@@ -111,11 +106,3 @@ A5: Gebruik de foutopsporingshulpmiddelen van Python en raadpleeg de Aspose-docu
 - [Gratis proeflicentie](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

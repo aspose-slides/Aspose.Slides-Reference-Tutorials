@@ -65,11 +65,6 @@ url: /sv/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar munkdiagram i Java med Aspose.Slides för presentationer
 
 ## Introduktion
@@ -234,12 +229,3 @@ A: Ja. Hämta data från en databas eller REST‑API, uppdatera `ChartData`‑sa
 
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hur man skapar diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการยกเว้นฟอนต์เริ่มต้นจากการแปลง HTML โดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 เมื่อแปลงงานนำเสนอเป็น HTML การรักษาแบบอักษรที่กำหนดเองของคุณถือเป็นสิ่งสำคัญเนื่องจากการตั้งค่าแบบอักษรเริ่มต้น คู่มือนี้สาธิตว่า Aspose.Slides สำหรับ Java ช่วยให้คุณหลีกเลี่ยงค่าเริ่มต้นเหล่านี้และรับรองการพิมพ์ที่สอดคล้องกันบนแพลตฟอร์มต่างๆ ได้อย่างไร
@@ -123,11 +118,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

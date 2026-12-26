@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić surowy tekst z programu PowerPoint za pomocą Aspose.Slides .NET — kompleksowy przewodnik
 
 ### Wstęp
@@ -150,11 +145,3 @@ Wypróbuj to rozwiązanie w swoich projektach już dziś!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik pomoże Ci bezproblemowo zintegrować ekstrakcję tekstu z aplikacjami .NET przy użyciu Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

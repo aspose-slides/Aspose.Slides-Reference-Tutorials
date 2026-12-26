@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ridimensionare le diapositive di PowerPoint in formato A4 utilizzando Aspose.Slides in Python: una guida completa
 
 ## Introduzione
@@ -192,11 +187,3 @@ Seguendo questa guida, hai imparato a ridimensionare le diapositive di PowerPoin
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/)
 - **Scarica Aspose.Slides**: Ottieni l'ultima versione da [Il sito web di Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

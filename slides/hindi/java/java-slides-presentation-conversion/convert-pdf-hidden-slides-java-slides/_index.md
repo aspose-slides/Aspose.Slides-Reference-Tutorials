@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में छिपी हुई स्लाइड्स को पीडीएफ में बदलें
-
 
 ## जावा के लिए Aspose.Slides का उपयोग करके छिपी हुई स्लाइड्स के साथ पावरपॉइंट प्रेजेंटेशन को पीडीएफ में बदलने का परिचय
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### मैं Java के लिए Aspose.Slides कैसे डाउनलोड करूं?
 
 आप Aspose.Slides for Java को Aspose वेबसाइट से डाउनलोड कर सकते हैं। [Aspose.Slides for Java डाउनलोड पृष्ठ](https://releases.aspose.com/slides/java/) नवीनतम संस्करण प्राप्त करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

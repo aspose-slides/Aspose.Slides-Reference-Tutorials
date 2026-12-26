@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 形状和文本操作教程（Aspose.Slides Python）
 
 我们的形状和文本教程提供了使用 Python 操作 PowerPoint 演示文稿中视觉元素的详细指南。遵循这些实用指南，学习如何创建、格式化和定位各种形状，在形状中添加和设置文本样式，使用文本框以及实现高级文本格式。这些教程包含常见形状和文本操作的完整 Python 代码示例，可帮助您构建能够精确控制演示文稿内容（直至单个视觉元素）的应用程序。
@@ -257,11 +252,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

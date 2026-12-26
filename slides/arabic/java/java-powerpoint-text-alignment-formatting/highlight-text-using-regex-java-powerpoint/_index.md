@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمييز النص باستخدام Regex في Java PowerPoint
 
 ## مقدمة
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 بالتأكيد، فهو يوفر ميزات واسعة النطاق لمعالجة النصوص تتجاوز التمييز، بما في ذلك تصميم الخط، والمحاذاة، والمزيد.
 ### هل يمكنني تجربة Aspose.Slides لـJava قبل الشراء؟
 نعم يمكنك البدء بـ [نسخة تجريبية مجانية](https://releases.aspose.com/) لتقييم قدراتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

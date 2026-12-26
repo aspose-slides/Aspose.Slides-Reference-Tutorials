@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera styckebilder i Java PowerPoint
 
 ## Introduktion
@@ -112,11 +106,3 @@ Aspose.Slides för Java kräver en licens för full funktionalitet. Du kan få e
 Ja, du kan lägga till flera stycken med olika punktformat till en enda autofigur genom att skapa och konfigurera varje stycke individuellt.
 ### Var kan jag hitta fler exempel och stöd?
 Du kan hitta fler exempel i [dokumentation](https://reference.aspose.com/slides/java/) och få stöd från Aspose-communityn på [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

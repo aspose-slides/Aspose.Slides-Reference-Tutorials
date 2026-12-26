@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik Saham di Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Menguasai grafik saham dengan Aspose.Slides .NET memungkinkan Anda membuat prese
 - "Apose.Slides .NET"
 - "pembuatan grafik saham"
 - "visualisasi pelaporan keuangan"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

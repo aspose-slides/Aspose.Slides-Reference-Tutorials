@@ -69,11 +69,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-modify-chart-data-range/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java में महारत: PowerPoint प्रस्तुतियों में चार्ट डेटा रेंज तक पहुँच और संशोधित करें
 
 ## परिचय
@@ -244,17 +239,8 @@ Aspose.Slides for Java कई संभावनाएँ खोलता है
 **परीक्षित संस्करण:** Aspose.Slides for Java 25.4 (JDK 16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा को कैसे संपादित करें: एक व्यापक गाइड](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java – PowerPoint में चार्ट एनीमेट करें: चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

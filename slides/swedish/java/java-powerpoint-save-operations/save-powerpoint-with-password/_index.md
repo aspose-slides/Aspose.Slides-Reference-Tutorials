@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PowerPoint med lösenord
 
 ## Introduktion
@@ -75,11 +69,3 @@ Ja, Aspose.Slides låter dig ange separata lösenord för redigerings- och visni
 Ja, du kan ladda ner en gratis provversion från Aspose [webbplats](https://releases.aspose.com/).
 ### Hur kan jag få teknisk support för Aspose.Slides?
 Du kan besöka Aspose.Slides-forumet för teknisk hjälp från communityn och Asposes supportpersonal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

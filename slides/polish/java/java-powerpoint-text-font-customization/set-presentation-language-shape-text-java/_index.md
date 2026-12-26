@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw język prezentacji i kształt tekstu w Java
 
 ## Wstęp
@@ -77,11 +71,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/slides/java/).
 ### Jakie opcje wsparcia są dostępne dla Aspose.Slides for Java?
 Możesz odwiedzić forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11) o wsparcie społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

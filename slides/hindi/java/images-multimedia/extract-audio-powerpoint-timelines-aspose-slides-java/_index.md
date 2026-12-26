@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint स्लाइड टाइमलाइन से ऑडियो कैसे निकालें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -167,11 +162,3 @@ A5: मेमोरी उपयोग को बेहतर ढंग से �
 - **खरीदना**: अपना लाइसेंस सीधे प्राप्त करें [एस्पोज स्टोर](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: उनकी वेबसाइट पर उपलब्ध अस्थायी लाइसेंस के साथ प्रयोग करना शुरू करें।
 - **सहयता मंच**: समुदाय में शामिल हों और समर्थन प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

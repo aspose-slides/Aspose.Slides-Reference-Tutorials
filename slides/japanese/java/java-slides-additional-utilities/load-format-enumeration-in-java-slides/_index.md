@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでのフォーマット列挙の読み込み
-
 
 ## Javaスライドでのプレゼンテーション形式の読み込みの概要
 
@@ -76,12 +69,3 @@ Aspose.Slides for Javaのサポートを受けるには、Asposeサポートフ�
 ### Aspose.Slides for Java は商用プロジェクトに適していますか?
 
 はい、Aspose.Slides for Javaは商用プロジェクトに適しています。JavaアプリケーションでPowerPointプレゼンテーションを操作するための堅牢な機能セットを備えており、商用環境とエンタープライズ環境の両方で広く使用されています。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint képek és multimédiás oktatóanyagok az Aspose.Slides .NET-hez
 
 Kép- és multimédiás oktatóanyagaink bemutatják, hogyan gazdagíthatja PowerPoint-bemutatóit gazdag médiatartalmakkal az Aspose.Slides segítségével .NET-ben. Ezek a gyakorlati útmutatók végigvezetik a képek beszúrásán és formázásán, hang- és videoklipek hozzáadásán, képalbumok létrehozásán és a médialejátszási beállítások kezelésén. Minden oktatóanyag részletes C# kódpéldákat tartalmaz a gyakori multimédiás forgatókönyvekhez, segítve Önt abban, hogy lebilincselőbb prezentációs alkalmazásokat készítsen, amelyek hatékonyan ötvözik a diákat vizuális és hangelemekkel.
@@ -131,11 +126,3 @@ Tanulja meg, hogyan konvertálhat SVG fájlokat hatékonyan EMF formátumba az A
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

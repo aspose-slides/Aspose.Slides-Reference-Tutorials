@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint में डिजिटल हस्ताक्षर जोड़ें
 
 ## परिचय
@@ -70,11 +64,3 @@ Aspose.Slides डिजिटल हस्ताक्षरों को प्
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/slides/net/).
 ### क्या आपको सहायता की आवश्यकता है या आपके पास अतिरिक्त प्रश्न हैं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

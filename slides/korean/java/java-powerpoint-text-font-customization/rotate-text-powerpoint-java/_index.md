@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 회전
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides의 무료 평가판을 다운로드할 수 있습니다. [여기](
 자세한 문서는 다음을 방문하세요. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/). 또한 커뮤니티에서 지원을 받을 수도 있습니다. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides에 대한 임시 라이선스를 얻으려면 어떻게 해야 하나요?
 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 제한 없이 Aspose.Slides를 평가해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

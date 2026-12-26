@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將筆記投影片檢視轉換為 PDF 格式
-
 
 在本綜合指南中，我們將引導您完成使用 Aspose.Slides for .NET 將 Notes Slide View 轉換為 PDF 格式的過程。您將找到詳細的說明和程式碼片段，以輕鬆完成此任務。
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 您可以在 [Aspose.Slides for .NET API 文檔](https://reference。aspose.com/slides/net/).
 
 現在您已成功將 Notes Slide View 轉換為 PDF 格式，您可以探索 Aspose.Slides for .NET 的更多特性和功能，以增強您的 PowerPoint 自動化任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des présentations PowerPoint en HTML5 avec des notes en Java à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -193,11 +188,3 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui et découvrez de n
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

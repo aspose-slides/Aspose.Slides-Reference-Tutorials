@@ -77,10 +77,6 @@ url: /vi/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PowerPoint với chuyển đổi bằng Aspose.Slides cho Java
 ## Hướng dẫn từng bước
 
@@ -260,11 +256,3 @@ Khi xử lý các bộ slide lớn, hãy nhớ những lời khuyên sau:
 - [Cách thiết lập chuyển đổi trong slide PowerPoint bằng Aspose.Slides cho Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Nâng cao hoạt ảnh slide trong Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [thư viện java powerpoint: chuyển đổi slide với Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

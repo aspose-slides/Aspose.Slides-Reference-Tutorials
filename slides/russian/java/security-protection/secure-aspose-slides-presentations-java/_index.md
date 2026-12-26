@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как защитить презентации Aspose.Slides с помощью защиты от записи с помощью Java
 
 Добро пожаловать в это всеобъемлющее руководство по защите ваших презентаций с помощью мощной библиотеки Aspose.Slides в Java! Сегодня мы углубимся в настройку каталогов, создание экземпляров объектов презентации, применение паролей защиты от записи и безопасное сохранение ваших презентаций. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете, это руководство даст вам необходимые навыки для защиты конфиденциальной информации в ваших презентациях.
@@ -170,11 +165,3 @@ A5: Убедитесь, что каталог существует и у вас 
 - **Лицензия на покупку**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'e Gömülü Video Çerçevesi Ekleme
 
 ## giriiş
@@ -101,11 +95,3 @@ Aspose.Slides, MP4, AVI ve WMV dahil olmak üzere çeşitli video formatlarını
 Evet, Aspose.Slides'ı kullanmak için geçerli bir lisansa ihtiyacınız var. Değerlendirme için geçici bir lisans alabilirsiniz.
 ### Video karesinin boyutunu ve konumunu özelleştirebilir miyim?
 Evet, video karesini eklerken uygun parametreleri ayarlayarak boyutu ve konumu özelleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

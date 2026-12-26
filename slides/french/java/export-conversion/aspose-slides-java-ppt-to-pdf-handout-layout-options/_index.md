@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint en PDF avec mise en page de document à l'aide d'Aspose.Slides Java
 
 ## Introduction
@@ -163,11 +158,3 @@ R : Les options de mise en page permettent des configurations de quatre ou neuf 
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce tutoriel vous permet d'acquérir les connaissances nécessaires pour implémenter des fonctionnalités sophistiquées de conversion de présentations avec Aspose.Slides pour Java. Commencez à expérimenter et à intégrer ces fonctionnalités à vos projets dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

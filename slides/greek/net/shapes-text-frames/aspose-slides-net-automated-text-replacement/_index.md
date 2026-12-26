@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση αντικατάστασης κειμένου σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ foreach (ISlide slide in pres.Slides)
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του αυτοματισμού με το Aspose.Slides για .NET και μεταμορφώστε τον τρόπο που διαχειρίζεστε τις παρουσιάσεις σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

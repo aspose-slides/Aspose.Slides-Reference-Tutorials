@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى SmartArt بتخطيط محدد في Java PowerPoint
 
 ## مقدمة
@@ -102,11 +96,3 @@ Aspose.Slides for Java هي مكتبة تسمح للمطورين بإنشاء ع
 يمكنك الحصول على الدعم من [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) حيث يمكن للمجتمع والمطورين مساعدتك.
 ### هل من الممكن أتمتة إنشاء SmartArt في PowerPoint باستخدام Aspose.Slides لـ Java؟
 بالتأكيد، يوفر Aspose.Slides for Java أدوات شاملة لإنشاء SmartArt ومعالجته برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

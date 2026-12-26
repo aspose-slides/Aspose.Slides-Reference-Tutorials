@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hiệu ứng văn bản động trong PowerPoint với Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo hiệu ứng văn bản động trong các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách tạo hộp văn bản có hiệu ứng động, bao gồm đường dẫn chuyển động tùy chỉnh được kích hoạt bằng cách nhấp vào nút. Mã tạo bản trình bày có hình chữ nhật chứa văn bản, áp dụng hoạt ảnh PathFootball và thêm đường dẫn chuyển động tùy chỉnh do người dùng xác định có thể được kích hoạt theo cách tương tác.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt Aspose.Slides cho .NET bằng một trong các phương pháp sau:
@@ -53,11 +42,3 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo hiệ
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,11 +47,6 @@ url: /ja/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # プレゼンテーション Aspose Slides の初期化と、Java でカスタム エラーバー付きバブルチャートの作成
 
 ## はじめに
@@ -319,12 +314,3 @@ A: はい、プラットフォームに依存せず、サポートされてい�
 - [Aspose.Slides for Java で PowerPoint のバブルチャートを作成する方法 (チュートリアル)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Aspose.Slides – Java でチャートを作成・検証する](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Aspose.Slides を使用した Java のチャート作成完全ガイド](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

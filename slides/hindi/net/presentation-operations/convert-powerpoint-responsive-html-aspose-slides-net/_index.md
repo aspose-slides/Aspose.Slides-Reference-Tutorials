@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint को Responsive HTML में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय

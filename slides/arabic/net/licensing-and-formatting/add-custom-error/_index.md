@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أشرطة خطأ مخصصة إلى الرسم البياني
-
 
 في عالم العروض التقديمية الديناميكية، تلعب المخططات البيانية دورًا محوريًا في عرض البيانات المعقدة بطريقة مفهومة. يُمكّنك Aspose.Slides for .NET من الارتقاء بعروضك التقديمية إلى مستوى أعلى. في هذا الدليل التفصيلي، سنتعمق في عملية إضافة أشرطة أخطاء مخصصة إلى مخططاتك البيانية باستخدام Aspose.Slides for .NET. سواءً كنت مطورًا محترفًا أو جديدًا، سيرشدك هذا الدليل التعليمي خلال العملية بسلاسة.
 
@@ -136,11 +129,3 @@ presentation.Save(dataDir + "ErrorBars_out.pptx", SaveFormat.Pptx);
 الآن، حان الوقت لاستخدام معرفتك المكتسبة حديثًا وإنشاء عروض تقديمية جذابة تترك انطباعًا دائمًا.
 
 تذكر، مع Aspose.Slides لـ .NET، لا حدود لتخصيص العروض التقديمية والابتكار فيها. عرض تقديمي سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

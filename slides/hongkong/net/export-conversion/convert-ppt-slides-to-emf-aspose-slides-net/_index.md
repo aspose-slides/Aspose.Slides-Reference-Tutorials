@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PowerPoint 投影片轉換為 EMF
 ## 介紹
 想要將 PowerPoint 投影片無縫轉換為增強型圖元檔案 (EMF) 等多功能格式，以實現高品質列印或嵌入應用程式？本教程將指導您使用 **Aspose.Slides for .NET** 將簡報的第一張投影片轉換為 EMF 檔案。
@@ -132,11 +127,3 @@ presentation.Slides[0].WriteAsEmf(fileStream);
 - **購買**：購買商業許可證 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**：立即開始 30 天試用 [免費試用](https://releases.aspose.com/slides/net/)
 - **臨時執照**：申請臨時許可證 [Aspose 許可](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

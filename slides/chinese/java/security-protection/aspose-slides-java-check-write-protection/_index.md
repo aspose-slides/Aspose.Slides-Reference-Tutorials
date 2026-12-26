@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 综合指南：使用 Aspose.Slides Java 实现演示文稿写保护检查
 
 ## 介绍
@@ -171,12 +166,3 @@ if (presentationInfo.isPasswordProtected()) {
    您可以将其添加为 Maven 或 Gradle 依赖项，或直接从其发布页面下载 JAR 文件。
 3. **我可以分别检查打开和保存操作的密码保护吗？**  
    是的，使用 `IPresentationInfo` 打开密码和 `IProtectionManager` 管理与保存相关的写保护。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

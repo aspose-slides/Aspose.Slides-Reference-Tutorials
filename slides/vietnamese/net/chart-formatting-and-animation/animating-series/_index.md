@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo chuỗi biểu đồ động với Aspose.Slides cho .NET
-
 
 Bạn có muốn thêm một chút hấp dẫn vào bài thuyết trình của mình bằng biểu đồ động không? Aspose.Slides for .NET ở đây để làm cho biểu đồ của bạn trở nên sống động. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách tạo hiệu ứng hoạt hình cho chuỗi trong biểu đồ bằng Aspose.Slides for .NET. Nhưng trước khi đi sâu vào hành động, chúng ta hãy cùng tìm hiểu các điều kiện tiên quyết.
 
@@ -31,7 +24,6 @@ Bạn có muốn thêm một chút hấp dẫn vào bài thuyết trình của m
 Chuẩn bị bản trình bày PowerPoint (PPTX) có biểu đồ hiện có mà bạn muốn tạo hiệu ứng động.
 
 Bây giờ chúng ta đã nắm được các điều kiện tiên quyết, hãy chia nhỏ quy trình thành một loạt các bước để tạo hoạt ảnh cho biểu đồ.
-
 
 ## Bước 1: Nhập các không gian tên cần thiết
 
@@ -117,11 +109,3 @@ Có, bạn có thể dùng thử thư viện với bản dùng thử miễn phí
 
 ### Tôi có thể mua giấy phép Aspose.Slides cho .NET ở đâu?
 Bạn có thể mua giấy phép cho Aspose.Slides cho .NET từ trang mua hàng [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

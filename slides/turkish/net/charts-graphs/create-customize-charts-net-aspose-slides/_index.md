@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Sunularında Aspose.Slides for .NET Kullanarak Grafikler Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -190,11 +185,3 @@ Artık Aspose.Slides kullanarak .NET sunumlarında grafiklerin nasıl oluşturul
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, .NET'te dinamik grafiklerle profesyonel sunumlar oluşturmak için Aspose.Slides'ı kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

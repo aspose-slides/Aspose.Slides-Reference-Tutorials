@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX'i Aspose.Slides .NET ile XPS'e Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -146,11 +141,3 @@ C: Evet, Aspose.Slides çıktıları özelleştirmek için kapsamlı seçenekler
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile belge işleme sürecinizi bugün dönüştürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

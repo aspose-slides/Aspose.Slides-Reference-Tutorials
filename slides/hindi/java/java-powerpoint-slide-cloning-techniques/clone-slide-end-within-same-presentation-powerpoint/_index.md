@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक ही प्रस्तुति के अंत में स्लाइड को क्लोन करें
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides for Java एक सशुल्क लाइब्रेरी ह
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
 ### क्या मैं प्रस्तुतियों को PDF में परिवर्तित करने के लिए Aspose.Slides for Java का उपयोग कर सकता हूँ?
 हां, Java के लिए Aspose.Slides पीडीएफ सहित विभिन्न प्रारूपों में प्रस्तुतियों को परिवर्तित करने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

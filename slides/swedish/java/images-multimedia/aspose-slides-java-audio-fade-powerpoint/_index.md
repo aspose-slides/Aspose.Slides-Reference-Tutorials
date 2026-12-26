@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra ljudtonens varaktighet i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -178,11 +173,3 @@ A: Med Aspose.Slides kan du ställa in volymegenskaper på `IAudioFrame` objekt.
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för Java kan du skapa dynamiska och engagerande presentationer med professionella ljudövergångar. Fördjupa dig i bibliotekets funktioner för att frigöra dess fulla potential.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediabesturingen met Aspose.Slides voor Java
-
 
 In het digitale tijdperk van vandaag bestaan presentaties niet langer alleen uit statische dia's met tekst en afbeeldingen. Ze zijn geëvolueerd tot dynamische, interactieve ervaringen die het publiek boeien en boeien. Ben je een Java-ontwikkelaar die een nieuwe dimensie aan je presentaties wilt toevoegen? Dan ben je hier aan het juiste adres. In dit artikel onderzoeken we hoe je mediabediening in Java-dia's kunt implementeren met behulp van de tutorials van Aspose.Slides voor Java.
 
@@ -59,11 +52,3 @@ Leer Java Slides-interruptieafhandeling met Aspose.Slides voor Java. Deze gedeta
 Leer hoe u presentatie-eigenschappen in Java-dia's bijwerkt met Aspose.Slides voor Java. Pas auteur, titel en meer aan voor impactvolle presentaties.
 ### [Presentatie-eigenschappen bijwerken met een andere presentatie als sjabloon in Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Verbeter PowerPoint-presentaties met bijgewerkte metadata met Aspose.Slides voor Java. Leer hoe u eigenschappen zoals auteur, titel en trefwoorden kunt bijwerken met behulp van sjablonen in Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

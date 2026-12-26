@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين وحدات محور الرسم البياني في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides للغة بايثون، يمكنك تحسين عروض PowerPoint التقديمية باستخدام وحدات محاور مخططات مخصصة، مما يضمن سهولة الوصول إلى بياناتك واحترافيتها. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

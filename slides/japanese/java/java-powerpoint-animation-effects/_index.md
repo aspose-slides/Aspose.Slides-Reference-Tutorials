@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint アニメーションと効果
 
 ## 導入
@@ -43,11 +37,3 @@ PowerPointプレゼンテーションをもっと魅力的にしたいと思っ�
 Aspose.Slides を使用して、Java PowerPoint プレゼンテーションの図形に内側の影効果を適用する方法を学びます。このステップバイステップガイドで、スライドの魅力を高めましょう。
 ### [Javaを使用してPowerPointで外側の影を適用する](./apply-outer-shadow-powerpoint-java/)
 Aspose.SlidesとJavaを使って、PowerPointに外側の影効果を適用する方法を学びましょう。プレゼンテーションに奥行きと視覚的な魅力を加え、より魅力的なプレゼンテーションを実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

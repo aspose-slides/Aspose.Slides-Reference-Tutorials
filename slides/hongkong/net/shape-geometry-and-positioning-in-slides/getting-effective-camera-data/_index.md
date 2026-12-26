@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Slides 進行有效的相機資料擷取
 
 ## 介紹
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 可以獲得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪裡購買 Aspose.Slides for .NET？
 要購買 Aspose.Slides，請訪問 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Nastavení preferovaných kultur a výpočet vzorců v tabulkách pro kulturní přesnost
 
 ## Zavedení
@@ -184,11 +179,3 @@ A: Navštivte [Dokumentace Aspose](https://reference.aspose.com/slides/java/) pr
 - **Stáhnout**Získejte nejnovější verzi z [Vydání Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Nákup**Kupte si licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Zkuste Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 기본 제공 속성에 액세스
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Slides는 다양한 플랫폼 간 호환성을 보장하며 광범위한 
 예, 포괄적인 문서를 찾고 지원 포럼에 액세스할 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/slides/java/).
 ### Java용 Aspose.Slides의 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

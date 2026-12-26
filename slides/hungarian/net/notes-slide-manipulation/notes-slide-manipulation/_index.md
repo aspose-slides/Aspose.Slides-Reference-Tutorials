@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diakezelés Aspose.Slides használatával
-
 
 mai digitális korban a lebilincselő prezentációk készítése alapvető készség. Az Aspose.Slides for .NET egy hatékony eszköz, amely lehetővé teszi a prezentációs diák egyszerű kezelését és testreszabását. Ebben a lépésről lépésre bemutatjuk az Aspose.Slides for .NET néhány alapvető feladatát. Bemutatjuk, hogyan kezelheti a fejlécet és a láblécet a jegyzetes diákon, hogyan távolíthat el jegyzeteket adott diákon, és hogyan távolíthat el jegyzeteket az összes diáról.
 
@@ -173,12 +166,3 @@ Igen, beszerezhet ideiglenes engedélyt tesztelési célokra a következő címe
 ### Manipulálhatom a PowerPoint-bemutatók más aspektusait az Aspose.Slides for .NET segítségével?
 
 Igen, az Aspose.Slides for .NET számos funkciót kínál a PowerPoint-bemutatók kezeléséhez, beleértve a diákat, alakzatokat, szöveget és egyebeket. A részletekért tekintse meg a dokumentációt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

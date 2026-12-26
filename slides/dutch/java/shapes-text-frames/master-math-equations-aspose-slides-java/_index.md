@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wiskundige vergelijkingen in presentaties beheersen: uw complete gids voor het gebruik van Aspose.Slides Java
 
 ## Invoering
@@ -204,11 +199,3 @@ Klaar om te beginnen? Bezoek de [Aspose.Slides voor Java-documentatie](https://r
 5. **Hoe kan ik de prestaties optimaliseren bij het werken met grote presentaties?**
    
    Beheer bronnen effectief en verwijder ongebruikte objecten zo snel mogelijk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการเยื้องย่อหน้าใน Java PowerPoint
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 ใช่ คุณสามารถรับการทดลองใช้ฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนจากฟอรั่มชุมชนได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-creatie en -manipulatie onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -160,11 +155,3 @@ Experimenteer met verschillende lay-outs en knooppuntmanipulaties om creatievere
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze gids je helpt om prachtige SmartArt-afbeeldingen te maken in je presentaties. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

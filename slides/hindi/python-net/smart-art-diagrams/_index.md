@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint स्मार्टआर्ट और आरेख ट्यूटोरियल
 
 पायथन के लिए हमारे विस्तृत Aspose.Slides SmartArt ट्यूटोरियल के साथ विज़ुअल आरेखों के निर्माण में महारत हासिल करें। ये चरण-दर-चरण मार्गदर्शिकाएँ विभिन्न स्मार्टआर्ट प्रकारों को उत्पन्न करने, आरेख तत्वों को अनुकूलित करने, संगठनात्मक चार्ट को लागू करने और प्रोग्रामेटिक रूप से प्रक्रिया विज़ुअलाइज़ेशन बनाने का तरीका प्रदर्शित करती हैं। प्रत्येक ट्यूटोरियल में इन शक्तिशाली PowerPoint सुविधाओं के साथ काम करने के लिए पूर्ण पायथन कोड उदाहरण शामिल हैं, जो आपको ऐसे प्रस्तुतियाँ बनाने में मदद करते हैं जो दृश्य आरेखों के माध्यम से जटिल संबंधों और पदानुक्रमित जानकारी को प्रभावी ढंग से संप्रेषित करते हैं।
@@ -86,11 +81,3 @@ Aspose.Slides for Python के साथ PowerPoint प्रस्तुति
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

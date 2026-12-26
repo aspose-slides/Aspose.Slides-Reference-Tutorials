@@ -60,10 +60,6 @@ url: /ko/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 Aspose.Slides for Java로 퍼널 차트 만들기 마스터
 
 ## 소개
@@ -369,11 +365,3 @@ A: 평가용 임시 라이선스로 충분하지만, 프로덕션 배포에는 �
 - [Aspose.Slides for Java를 사용해 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java로 PowerPoint 차트 데이터 편집하기: 종합 가이드](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용해 PowerPoint 차트에 애니메이션 추가하기 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

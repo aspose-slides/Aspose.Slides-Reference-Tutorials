@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج إحداثيات مستطيلة من نص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/python-net/).
 - **شراء وتجربة مجانية**:الوصول إلى المزيد من الموارد من خلال [شراء Aspose](https://purchase.aspose.com/buy) أو ابدأ بفترة تجريبية مجانية على [تنزيلات Aspose](https://releases.aspose.com/slides/python-net/).
 - **يدعم**:انضم إلى المجتمع للحصول على الدعم بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

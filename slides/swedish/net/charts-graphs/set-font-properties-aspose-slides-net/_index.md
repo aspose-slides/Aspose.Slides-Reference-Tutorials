@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassning av huvudteckensnitt i PowerPoint-diagram med hjälp av Aspose.Slides för .NET
 
 ## Så här ställer du in teckensnittsegenskaper för diagramtexter med Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: Det finns inga inneboende begränsningar från Aspose.Slides, men håll ett �
 - **Gratis provperiod**Testa funktioner med [Gratis provversion](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Få mer tid att utforska möjligheter via [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner eller ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

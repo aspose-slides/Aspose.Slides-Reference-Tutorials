@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kartdiagram i Java-presentationer
-
 
 ## Introduktion till kartdiagram i Java Slides med Aspose.Slides för Java
 
@@ -139,11 +132,3 @@ Ja, du kan lägga till så många datapunkter och kategorier som behövs. Använ
 ### Hur integrerar jag Aspose.Slides för Java i mitt projekt?
 
 Ladda ner biblioteket från [här](https://releases.aspose.com/slides/java/) och lägg till den i ditt projekts klassväg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

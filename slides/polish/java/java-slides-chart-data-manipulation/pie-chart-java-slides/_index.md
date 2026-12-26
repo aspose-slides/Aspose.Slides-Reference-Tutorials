@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres kołowy w slajdach Java
-
 
 ## Wprowadzenie do tworzenia wykresu kołowego w slajdach Java przy użyciu Aspose.Slides
 
@@ -291,11 +284,3 @@ Tak, Aspose.Slides dla Java obsługuje różne typy wykresów, w tym wykresy sł
 ### Gdzie mogę znaleźć więcej informacji i przykładów dotyczących pracy z Aspose.Slides dla Java?
 
 Aby uzyskać więcej informacji, szczegółową dokumentację i dodatkowe przykłady, odwiedź stronę [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/). Zawiera kompleksowe zasoby, które pomogą Ci efektywnie korzystać z biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

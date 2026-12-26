@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides .NET: Menyembunyikan atau Menampilkan Anotasi Tinta dalam Ekspor PDF
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah dan lihat bagaimana solusi
 - **Pembelian**: https://purchase.aspose.com/beli
 - **Uji Coba Gratis**: https://releases.aspose.com/slides/net/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

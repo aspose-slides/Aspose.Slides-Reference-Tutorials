@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn kết xuất Aspose.Slides - Nâng cao bài thuyết trình của bạn
 
 Việc tạo ra các bài thuyết trình ấn tượng thường liên quan đến việc tinh chỉnh các tùy chọn kết xuất để đạt được tác động trực quan mong muốn. Trong hướng dẫn này, chúng ta sẽ đi sâu vào thế giới của các tùy chọn kết xuất cho các slide thuyết trình bằng Aspose.Slides cho .NET. Hãy làm theo để khám phá cách tối ưu hóa các bài thuyết trình của bạn với các bước và ví dụ chi tiết.
@@ -78,11 +72,3 @@ A: Có, hãy khám phá tài liệu Aspose.Slides để biết danh sách đầy
 A: Có, hãy chỉ định đường dẫn tệp phông chữ bằng cách sử dụng `AddFonts` phương pháp trong `FontsLoader` lớp học.
 ### H: Tôi có thể tìm kiếm sự trợ giúp hoặc kết nối với cộng đồng ở đâu?
 A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để hỗ trợ và thu hút cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

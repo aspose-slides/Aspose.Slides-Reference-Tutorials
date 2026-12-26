@@ -78,10 +78,6 @@ url: /cs/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PPTX na PDF pomocí dávkového zpracování v Javě
 
 Pokud potřebujete **převést PPTX na PDF** a dávkově zpracovávat PowerPoint prezentace v Javě ve velkém měřítku, jste na správném místě. Tento hub shromažďuje praktické tutoriály, které vám ukážou, jak automatizovat hromadné konverze, programově manipulovat se snímky a plánovat opakující se úkoly – vše pomocí Aspose.Slides for Java. Ať už vytváříte server‑side službu, desktopový nástroj nebo podnikový workflow, tyto průvodce vám poskytnou kód potřebný k rychlému a spolehlivému zahájení.
@@ -192,12 +188,3 @@ A: Ano. Můžete pomocí API přistupovat k poznámkám snímků a skrytým tvar
 - [Převod PPTX na PDF pomocí Aspose.Slides Java: Kompletní průvodce](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Jak převést konkrétní PowerPoint snímky na PDF pomocí Aspose.Slides for Java | Průvodce exportem a konverzí](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Převod PPT na PDF s rozložením handout pomocí Aspose.Slides Java | Průvodce exportem a konverzí](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

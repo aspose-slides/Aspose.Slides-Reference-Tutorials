@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ライセンスとフォーマット
-
 
 ## 導入
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET で従量制ライセンスを効率的に活用する方
 Aspose.Slides for .NET を使ってチャートのビジュアルを強化する方法を学びましょう。データポイントに動的な色を追加して、よりインパクトのあるプレゼンテーションを実現します。
 ### [グラフにカスタムエラーバーを追加する](./add-custom-error/)
 Aspose.Slides for .NET を使用して、グラフにカスタムのエラーバーを追加する方法を学びます。エラーバーを作成、スタイル設定、カスタマイズして、正確なデータ視覚化を実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

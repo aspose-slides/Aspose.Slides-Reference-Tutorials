@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące formatowania i stylizacji programu PowerPoint dla Aspose.Slides Java
 
 Dowiedz się, jak tworzyć profesjonalnie stylizowane prezentacje PowerPoint dzięki naszym samouczkom Aspose.Slides Java formatting. Te kompleksowe przewodniki pokazują, jak stosować i zarządzać motywami prezentacji, pracować ze schematami kolorów, wdrażać spójny styl i programowo kontrolować elementy układu. Każdy samouczek zawiera praktyczne przykłady kodu Java, które pokazują, jak tworzyć atrakcyjne wizualnie slajdy ze spójnym formatowaniem, które wzbogacają prezentację informacji i zachowują tożsamość marki.
@@ -77,11 +72,3 @@ Dowiedz się, jak ustawić kolory tła slajdów w prezentacjach PowerPoint za po
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

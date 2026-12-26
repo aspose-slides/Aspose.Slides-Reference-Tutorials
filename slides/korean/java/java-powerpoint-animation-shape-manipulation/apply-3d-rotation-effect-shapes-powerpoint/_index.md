@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형에 3D 회전 효과 적용
 
 ## 소개
@@ -92,11 +86,3 @@ Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식
 방문할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/slides/11) 도움을 요청하거나 문제점을 논의하려면 로 연락하세요.
 ### 상업용 프로젝트에서 Aspose.Slides for Java를 사용할 수 있나요?
 네, 하지만 라이선스를 구매해야 합니다. 라이선스는 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

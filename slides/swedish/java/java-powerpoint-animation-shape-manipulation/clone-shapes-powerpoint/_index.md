@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona former i PowerPoint
 
 ## Introduktion
@@ -65,11 +59,3 @@ Absolut, när formerna har klonats och lagts till i en bild kan du ändra deras 
 Ja, du kan klona bilder, text, bilder och andra element i en PowerPoint-presentation med hjälp av Aspose.Slides för Java.
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan ladda ner en gratis testversion av Aspose.Slides för Java från [webbplats](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

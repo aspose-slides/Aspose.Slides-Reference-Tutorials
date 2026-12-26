@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات إلى الشريحة
-
 
 في عالم إدارة العروض التقديمية، تُحدث إضافة التعليقات إلى الشرائح نقلة نوعية. فالتعليقات لا تُعزز التعاون فحسب، بل تُساعد أيضًا على فهم محتوى الشرائح ومراجعته. مع مكتبة Aspose.Slides for .NET القوية والمتعددة الاستخدامات، يُمكنك بسهولة دمج التعليقات في شرائح عرضك التقديمي. في هذا الدليل المُفصّل، سنشرح لك عملية إضافة التعليقات إلى شريحة باستخدام Aspose.Slides for .NET. سواءً كنتَ مطورًا مُحنّكًا أو جديدًا في عالم تطوير .NET، سيُوفر لك هذا البرنامج التعليمي جميع المعلومات التي تحتاجها.
 
@@ -112,11 +105,3 @@ using (Presentation pres = new Presentation())
 ### 5. هل يمكنني تجربة Aspose.Slides لـ .NET قبل شرائه؟
 
 نعم، يمكنك استكشاف Aspose.Slides لـ .NET باستخدام نسخة تجريبية مجانية. تفضل بزيارة [صفحة التجربة المجانية لـ Aspose.Slides](https://releases.aspose.com/) للبدء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

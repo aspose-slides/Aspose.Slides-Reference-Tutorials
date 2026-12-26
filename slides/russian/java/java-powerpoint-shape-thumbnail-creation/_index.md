@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание фигур и миниатюр Java PowerPoint
 
 ## Введение
@@ -60,11 +54,3 @@
  Узнайте, как создать Summary Zoom в PowerPoint с помощью Aspose.Slides для Java, воспользовавшись этим подробным пошаговым руководством.
 ### [Создать рамку масштабирования в PowerPoint](./create-zoom-frame-powerpoint/)
 Узнайте, как создавать привлекательные рамки Zoom в PowerPoint с помощью Aspose.Slides для Java. Следуйте нашему руководству, чтобы добавить интерактивные элементы в ваши презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

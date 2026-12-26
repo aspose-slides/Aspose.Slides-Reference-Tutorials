@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพย่อของปัจจัยการปรับขนาด
 
 ## การแนะนำ
@@ -74,11 +68,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Scaling Factor Thumbnail_out.p
 คุณสามารถซื้อ Aspose.Slides สำหรับ Java ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
 ### ฉันต้องมีใบอนุญาตชั่วคราวเพื่อใช้ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir des effets de transition sur une diapositive dans Aspose.Slides pour .NET
-
 
 Dans l'univers des présentations dynamiques et engageantes, les transitions visuelles jouent un rôle essentiel. Aspose.Slides pour .NET offre une plateforme puissante et polyvalente pour créer des présentations aux effets de transition saisissants. Dans ce guide étape par étape, nous découvrirons comment définir des effets de transition sur vos diapositives avec Aspose.Slides pour .NET, transformant ainsi vos présentations en chefs-d'œuvre captivants.
 
@@ -124,11 +117,3 @@ Vous pouvez trouver une documentation détaillée et accéder à la communauté 
 ### 5. Existe-t-il un essai gratuit disponible pour Aspose.Slides pour .NET ?
 
 Oui, vous pouvez explorer Aspose.Slides pour .NET en téléchargeant une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

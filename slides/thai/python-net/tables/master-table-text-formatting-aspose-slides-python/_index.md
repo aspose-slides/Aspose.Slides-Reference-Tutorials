@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดรูปแบบตารางและข้อความใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 2. **ฉันสามารถจัดรูปแบบข้อความภายในรูปร่างได้หรือไม่**
    - ใช่ คุณสามารถเพิ่มและกำหนดรูปแบบข้อความเป็นรูปทรงต่าง ๆ เพื่อเน้นจุดสำคัญได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

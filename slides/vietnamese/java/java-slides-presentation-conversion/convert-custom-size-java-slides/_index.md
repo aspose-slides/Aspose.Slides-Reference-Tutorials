@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi với Kích thước tùy chỉnh trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi với Kích thước tùy chỉnh trong Java Slides
 
@@ -145,11 +138,3 @@ Chắc chắn rồi! Bạn có thể thiết lập kích thước hình ảnh t�
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?
 
 Để biết tài liệu chi tiết và thông tin bổ sung về Aspose.Slides cho Java, vui lòng truy cập tài liệu: [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

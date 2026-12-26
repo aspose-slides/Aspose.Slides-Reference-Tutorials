@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des cadres photo avec une mise à l'échelle relative dans Aspose.Slides .NET : guide étape par étape
 
 ## Introduction

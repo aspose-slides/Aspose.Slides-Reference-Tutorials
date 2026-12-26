@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes dián belüli lekérése egy bemutatón belül
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -147,11 +140,3 @@ Abszolút. Az Aspose.Slides kiterjedt API-jával szöveget, képeket, alakzatoka
 ### Hol találok további információt az Aspose.Slides for .NET-ről?
 
 Részletesebb információkért, API-referenciákért és kódpéldákért látogassa meg a következőt: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

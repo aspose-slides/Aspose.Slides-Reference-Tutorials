@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Blob Görüntülerini PowerPoint'e Gömün
 
 ## giriiş
@@ -179,11 +174,3 @@ Bir sonraki projenizde bu çözümü uygulamaya koyarak faydalarını ilk elden 
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [.NET Sürümleri için Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Satın almak**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

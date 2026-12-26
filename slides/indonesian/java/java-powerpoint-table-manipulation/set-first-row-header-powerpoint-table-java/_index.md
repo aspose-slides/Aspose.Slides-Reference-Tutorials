@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Baris Pertama sebagai Header di Tabel PowerPoint dengan Java
 
 ## Perkenalan
@@ -84,11 +78,3 @@ Ya, Anda bisa mendapatkan uji coba gratis [Di Sini](https://releases.aspose.com/
 Dokumentasi terperinci tersedia [Di Sini](https://reference.aspose.com/slides/java/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan komunitas [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

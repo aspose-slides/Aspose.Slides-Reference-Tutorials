@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從簡報建立響應式 HTML
-
 
 對於希望將 PowerPoint 簡報轉換為網頁友善格式的開發人員來說，使用 Aspose.Slides for .NET 從簡報建立響應式 HTML 是一項寶貴的技能。在本教程中，我們將使用提供的原始程式碼逐步引導您完成整個過程。
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 您可以加入 Aspose 社群論壇尋求支持和討論 [這裡](https://forum。aspose.com/).
 
 現在您已經掌握了將簡報轉換為響應式 HTML 的知識，請繼續讓更廣泛的受眾可以存取您的內容。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

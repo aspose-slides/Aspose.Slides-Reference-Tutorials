@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte Schriftartverknüpfung bei der HTML-Konvertierung mit Aspose.Slides Java meistern
 
 ## Einführung
@@ -181,11 +176,3 @@ A5: Stellen Sie sicher, dass der Server, auf dem die Schriftarten gehostet werde
 - **Unterstützung**: Nehmen Sie an der Diskussion in Asposes teil [Support-Forum](https://forum.aspose.com/c/slides/11) für Fragen oder Hilfe bei der Fehlerbehebung.
 
 Durch die Umsetzung dieser Schritte können Sie Präsentationen mit benutzerdefinierter Schriftartverknüpfung mithilfe von Aspose.Slides Java nahtlos konvertieren und so sicherstellen, dass Ihre Dateien überall gut aussehen, egal wo sie angezeigt werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

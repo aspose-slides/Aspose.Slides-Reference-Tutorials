@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj efekt obrotu 3D do kształtów w programie PowerPoint
 
 ## Wstęp
@@ -92,11 +86,3 @@ Możesz dodawać efekty 3D do różnych kształtów, takich jak prostokąty, lin
 Możesz odwiedzić [forum wsparcia](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy i omówienia wszelkich problemów.
 ### Czy mogę używać Aspose.Slides for Java w projektach komercyjnych?
 Tak, ale musisz kupić licencję. Możesz kupić ją od [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

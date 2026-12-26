@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε στρογγυλεμένα περιγράμματα σε γραφήματα PowerPoint χρησιμοποιώντας το Aspose.Slides .NET: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ using (Presentation presentation = new Presentation())
 - **Δωρεάν δοκιμή**: [Ξεκινήστε](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

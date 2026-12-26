@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında XAML'e Dönüştürme
-
 
 ## Giriş Java Slaytlarında XAML'e Dönüştürme
 
@@ -169,11 +162,3 @@ Dönüştürme sırasında gizli slaytları dışa aktarmak için, `setExportHid
 ### Aspose.Slides tarafından desteklenen başka çıktı biçimleri var mı?
 
 Evet, Aspose.Slides PDF, HTML, resimler ve daha fazlası dahil olmak üzere çok çeşitli çıktı biçimlerini destekler. Bu seçenekleri API belgelerinde inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

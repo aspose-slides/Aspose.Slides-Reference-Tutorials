@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cải thiện biểu đồ PowerPoint: Tùy chỉnh phông chữ và trục với Aspose.Slides cho Java
 
 Việc tạo biểu đồ hấp dẫn về mặt thị giác là rất quan trọng khi trình bày dữ liệu, nhưng điều quan trọng không kém là chúng phải dễ đọc và truyền tải chính xác thông điệp mong muốn. Với **Aspose.Slides cho Java**, bạn có thể dễ dàng tùy chỉnh biểu đồ của mình trong bản trình bày PowerPoint bằng cách điều chỉnh kích thước phông chữ của chú giải và cấu hình giá trị trục. Hướng dẫn này sẽ hướng dẫn bạn cách nâng cao tính thẩm mỹ của biểu đồ bằng các tính năng này.
@@ -184,11 +179,3 @@ Bằng cách tùy chỉnh chú giải biểu đồ và giá trị trục, bạn 
 - Diễn đàn hỗ trợ: [Hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi khuyến khích bạn thử nghiệm các tính năng này và khám phá thêm những cải tiến mà Aspose.Slides for Java cung cấp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

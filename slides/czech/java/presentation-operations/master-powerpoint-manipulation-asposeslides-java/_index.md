@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s průhledností tabulek v PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -210,11 +205,3 @@ A5: Vždy používejte kompatibilní verzi JDK pro vaši verzi knihovny Aspose.S
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ponořte se do těchto zdrojů a prohloubete své znalosti a schopnosti s Aspose.Slides v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

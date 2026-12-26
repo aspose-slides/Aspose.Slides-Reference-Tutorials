@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher formas com imagem no PowerPoint
 
 ## Introdução
@@ -88,11 +82,3 @@ Você pode redimensionar a imagem dentro da forma ajustando as dimensões da for
 Aspose.Slides para Java suporta uma ampla variedade de formatos de imagem, incluindo JPEG, PNG, GIF, BMP e TIFF, entre outros.
 ### Posso aplicar efeitos às formas preenchidas?
 Sim, o Aspose.Slides para Java fornece APIs abrangentes para aplicar vários efeitos, como sombras, reflexos e rotações 3D, a formas preenchidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

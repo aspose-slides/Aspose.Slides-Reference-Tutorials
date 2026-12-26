@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modificare PowerPoint SmartArt con Aspose.Slides e Python: una guida completa
 
 ## Introduzione
@@ -161,11 +156,3 @@ Prossimi passi:
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida fornisce gli strumenti e le conoscenze necessarie per iniziare a modificare gli elementi SmartArt nelle tue presentazioni utilizzando Aspose.Slides per Python. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

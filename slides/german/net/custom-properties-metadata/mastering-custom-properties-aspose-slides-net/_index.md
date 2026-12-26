@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte Dokumenteigenschaften in Aspose.Slides für .NET beherrschen: Ein umfassender Leitfaden
 
 ## Einführung
@@ -175,11 +170,3 @@ Erwägen Sie, erweiterte Funktionen von Aspose.Slides zu erkunden oder diese Fun
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um benutzerdefinierte Dokumenteigenschaften in Aspose.Slides für .NET zu beherrschen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

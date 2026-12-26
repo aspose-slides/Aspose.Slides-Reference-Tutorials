@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 嵌入 OLE 物件指南
 
 ## 介紹
@@ -91,11 +85,3 @@ oof.SubstitutePictureTitle = "Caption example";
 當然。您可以透過程式設計完全控制 OLE 對象，從而可以根據需要修改其屬性和外觀。
 ### 嵌入的 OLE 物件的大小有限制嗎？
 雖然有尺寸限制，但整體來說還是比較寬裕的。建議根據具體用例進行測試以確保最佳效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

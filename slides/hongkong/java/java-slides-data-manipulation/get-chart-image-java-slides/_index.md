@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中取得圖表影像
-
 
 ## Java 投影片中取得圖表影像的介紹
 
@@ -100,11 +93,3 @@ Aspose.Slides for Java 提供了處理 PowerPoint 簡報的多種功能，包括
 ### 我可以以不同的格式儲存圖表圖像嗎？
 
 當然！您可以透過在 `ImageIO.write` 方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

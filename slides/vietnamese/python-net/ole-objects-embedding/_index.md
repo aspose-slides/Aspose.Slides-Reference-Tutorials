@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về Đối tượng OLE PowerPoint và Nội dung nhúng cho Aspose.Slides Python
 
 Hướng dẫn về đối tượng OLE của chúng tôi trình bày cách làm việc với nội dung nhúng trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Các hướng dẫn toàn diện này bao gồm chèn bảng tính Excel, tài liệu Word và các loại tệp khác dưới dạng đối tượng nhúng, quản lý các tệp được liên kết và kiểm soát hành vi của đối tượng theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Python thực tế cho các tình huống nhúng phổ biến, giúp bạn xây dựng các bài thuyết trình phong phú tích hợp liền mạch nội dung từ nhiều nguồn.
@@ -47,11 +42,3 @@ Tìm hiểu cách sửa đổi văn bản TextBox, chú thích nút và hình �
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

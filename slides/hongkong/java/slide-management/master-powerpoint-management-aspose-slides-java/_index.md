@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 頁首和頁尾管理
 
 ## 介紹
@@ -212,11 +207,3 @@ A：使用索引存取所需的母版投影片 `get_Item(index)`。
 - [文件](https://reference.aspose.com/slides/java/)
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [購買許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

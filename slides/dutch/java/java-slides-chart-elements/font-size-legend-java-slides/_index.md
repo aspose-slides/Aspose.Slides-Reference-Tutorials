@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda voor lettergrootte in Java-dia's
-
 
 ## Inleiding tot de legenda van de lettergrootte in Java-dia's
 
@@ -143,11 +136,3 @@ Hier schakelen we automatische asschaling uit en specificeren we de minimum- en 
 ### Waar kan ik meer informatie en documentatie over Aspose.Slides vinden?
 
 Uitgebreide documentatie en API-referenties voor Aspose.Slides voor Java vindt u op de Aspose-documentatiewebsite. Bezoek [hier](https://reference.aspose.com/slides/java/) voor gedetailleerde informatie over het gebruik van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

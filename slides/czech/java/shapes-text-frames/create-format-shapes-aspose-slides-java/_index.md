@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a formátovat tvary v Javě pomocí Aspose.Slides
 
 **Zvládněte automatizaci prezentací s Aspose.Slides pro Javu: Efektivně vytvářejte adresáře, vytvářejte instance prezentací a přidávejte profesionálně formátované elipsy**
@@ -213,11 +208,3 @@ Díky tomuto tutoriálu jste se naučili, jak nastavit Aspose.Slides pro Javu, v
 - „Aspose.Slides pro Javu“
 - "Vytváření adresářů v Javě"
 - Formátování tvarů pomocí Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

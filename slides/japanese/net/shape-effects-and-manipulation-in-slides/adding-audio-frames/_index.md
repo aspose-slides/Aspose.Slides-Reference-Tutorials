@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション スライドにオーディオ フレームを追加する
 
 ## 導入
@@ -71,11 +65,3 @@ Aspose.Slides for .NET は、WAV、MP3 など、様々なオーディオ形式�
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 支援を求め、コミュニティと関わる。
 ### Aspose.Slides for .NET を購入するにはどうすればよいですか?
 ライブラリは以下から購入できます。 [Asposeストア](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में नोट्स स्लाइड्स के लिए हेडर और फूटर कैसे सेट करें
 
 Aspose.Slides for Java का उपयोग करके नोट्स स्लाइड के लिए हेडर और फ़ुटर सेट अप करने के बारे में इस व्यापक गाइड में आपका स्वागत है। चाहे आप अपनी टीम या क्लाइंट के लिए प्रेजेंटेशन तैयार कर रहे हों, सभी स्लाइड में एक समान हेडर और फ़ुटर जानकारी होने से आपके दस्तावेज़ों की व्यावसायिकता में काफ़ी वृद्धि हो सकती है।
@@ -177,11 +172,3 @@ A: मास्टर नोट्स स्लाइड में हेडर 
 - **डाउनलोड करना**: [जावा रिलीज़ के लिए Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **खरीदना**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose.Slides निःशुल्क आज़माएँ](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

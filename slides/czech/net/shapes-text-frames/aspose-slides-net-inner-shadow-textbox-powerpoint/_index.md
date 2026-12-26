@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat textové pole s vnitřním stínem pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -174,11 +169,3 @@ Naučili jste se, jak přidat textové pole s efektem vnitřního stínu pomocí
 - **Fórum podpory**: [Podpora Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k vytváření úžasných prezentací s vylepšenými vizuálními efekty pomocí Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

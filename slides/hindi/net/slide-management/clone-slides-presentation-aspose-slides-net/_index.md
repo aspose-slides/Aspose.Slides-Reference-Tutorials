@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके प्रस्तुतियों में स्लाइड क्लोन करें: एक व्यापक गाइड
 
 ## परिचय
@@ -164,11 +159,3 @@ presentation.Save(Path.Combine(dataDir, "CloneSlideIntoSpecifiedSection.pptx"), 
 - **सहयता मंच**: समुदाय के साथ जुड़ें या समर्थन मांगें [Aspose का मंच](https://forum.aspose.com/c/slides/11).
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। कोडिंग का आनंद लें और अपनी प्रस्तुतियों के लिए Aspose.Slides का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

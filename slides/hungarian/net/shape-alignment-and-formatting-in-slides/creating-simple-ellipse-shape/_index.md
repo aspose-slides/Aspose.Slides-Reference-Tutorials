@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellipszis alakzat létrehozása egyszerűen az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Látogassa meg a [dokumentáció](https://reference.aspose.com/slides/net/) átf
 Kövesd a [ideiglenes licenc link](https://purchase.aspose.com/temporary-license/) ideiglenes engedélyt kérni tesztelési célokra.
 ### Segítségre van szüksége, vagy konkrét kérdései vannak?
 Látogassa meg a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11) hogy segítséget kapjon a közösségtől és a szakértőktől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

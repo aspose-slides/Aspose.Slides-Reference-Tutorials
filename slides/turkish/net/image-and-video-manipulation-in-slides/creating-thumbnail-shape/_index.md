@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint Şekil Küçük Resimleri Oluşturun - Aspose.Slides .NET
 
 ## giriiş
@@ -65,11 +59,3 @@ A: İstisnaları yönetmek için try-catch bloklarını kullanarak hata işleme 
 A: Aspose.Slides, metin kutuları, resimler ve daha fazlası dahil olmak üzere çeşitli şekiller için küçük resimler oluşturma konusunda esneklik sağlar.
 ### S: Oluşturulan küçük resimlerin boyutunu ve çözünürlüğünü özelleştirebilir miyim?
 A: Evet, çağrı sırasında parametreleri ayarlayabilirsiniz. `GetThumbnail` boyutu ve çözünürlüğü kontrol etme yöntemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

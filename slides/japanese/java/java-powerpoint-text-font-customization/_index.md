@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint のテキストとフォントのカスタマイズ
 
 ## 導入
@@ -110,11 +104,3 @@ Aspose.Slides for Javaを使用して、プログラムでPowerPointスライド
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションにカスタムフォントを統合する方法を学びましょう。視覚的な魅力を簡単に高めることができます。
 ### [Javaを使用してPowerPointでワードアートを作成する](./create-wordart-powerpoint-java/)
 Aspose.SlidesとJavaを使って、PowerPointプレゼンテーションに魅力的なワードアートを作成する方法を学びましょう。開発者向けのステップバイステップのチュートリアルです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

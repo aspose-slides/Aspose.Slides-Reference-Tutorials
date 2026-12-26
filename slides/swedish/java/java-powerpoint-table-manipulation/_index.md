@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av tabeller i Java PowerPoint
 
 ## Introduktion
@@ -68,11 +62,3 @@ Lär dig hur du ställer in den första raden som rubrik i PowerPoint-tabeller m
 Lär dig hur du formaterar text i PowerPoint-tabeller med Aspose.Slides för Java. Steg-för-steg-guide med kodexempel för utvecklare.
 ### [Skapa standardtabeller i PowerPoint med Java](./create-standard-tables-powerpoint-java/)
 Lär dig hur du skapar standardtabeller i PowerPoint med Java med hjälp av Aspose.Slides. Följ vår detaljerade steg-för-steg-guide för en smidig upplevelse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

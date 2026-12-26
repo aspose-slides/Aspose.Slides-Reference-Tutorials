@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen opslaan in Java-dia's
-
 
 ## Inleiding tot het opslaan van eigenschappen in Java-dia's
 
@@ -178,11 +171,3 @@ Hiermee voorkomt u geheugenlekken in uw toepassing.
 ### Hoe kan ik meer te weten komen over Aspose.Slides voor Java en de functies ervan?
 
 U kunt de Aspose.Slides voor Java-documentatie bekijken op [hier](https://docs.aspose.com/slides/java/) voor gedetailleerde informatie, tutorials en voorbeelden over het gebruik van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

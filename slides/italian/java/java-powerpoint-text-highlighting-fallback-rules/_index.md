@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evidenziazione del testo e regole di fallback in Java PowerPoint
-
 
 ## Introduzione
 
@@ -34,11 +27,3 @@ Seguendo questi tutorial, sarai pronto a migliorare le tue presentazioni PowerPo
 Scopri come evidenziare il testo in PowerPoint utilizzando Aspose.Slides per Java. Automatizza e migliora le tue presentazioni senza sforzo con la nostra guida dettagliata.
 ### [Raccolta di regole di fallback in Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Scopri come gestire le regole di fallback dei font nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Migliora la compatibilità tra dispositivi senza sforzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

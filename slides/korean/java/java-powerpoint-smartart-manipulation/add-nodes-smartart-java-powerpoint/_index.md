@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 SmartArt에 노드 추가
 
 ## 소개
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 네, Aspose.Slides for Java는 슬라이드 생성, 애니메이션, 모양 관리 등 PowerPoint 조작을 위한 포괄적인 기능 세트를 제공합니다.
 ### Aspose.Slides for Java에 대한 도움이나 지원은 어디에서 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 요청하거나 자세한 지침이 담긴 문서를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

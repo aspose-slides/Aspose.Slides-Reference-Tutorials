@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 SmartArt 모양에 액세스
 
 ## 소개
@@ -92,11 +86,3 @@ finally {
 네, Aspose 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
 ### Java용 Aspose.Slides에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?  
 임시면허를 취득할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

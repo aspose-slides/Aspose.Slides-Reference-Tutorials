@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Τροποποίηση κειμένου κόμβου SmartArt στο PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -133,11 +128,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_frame_text_out.pptx", 
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Η εφαρμογή αυτής της λύσης όχι μόνο βελτιώνει τις παρουσιάσεις PowerPoint σας, αλλά βελτιστοποιεί και τη διαδικασία ενημέρωσης περιεχομένου, εξοικονομώντας σας χρόνο και προσπάθεια. Δοκιμάστε την σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

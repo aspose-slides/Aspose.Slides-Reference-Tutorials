@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření vlastních tvarů čar v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programovou tvorbu a manipulaci s prezentacemi v PowerPointu. Tento příklad ukazuje, jak vytvořit vlastní tvar čáry s různými možnostmi formátování, včetně stylu čáry, šířky, čárkovaného vzoru, šipek a barvy.
@@ -19,11 +13,6 @@ S Aspose.Slides můžete snadno přidávat do svých prezentací profesionálně
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -44,11 +33,3 @@ S Aspose.Slides můžete snadno přidávat do svých prezentací profesionálně
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

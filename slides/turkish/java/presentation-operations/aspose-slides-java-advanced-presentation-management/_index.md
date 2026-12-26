@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Gelişmiş Sunum ve Metin Yönetim Teknikleri
 
 ## giriiş
@@ -233,11 +228,3 @@ Sunumunuzu kaydetmek, tüm değişikliklerin gelecekteki kullanım veya dağıt�
    ```
 
 **Parametreler ve Yöntem Amacı:** The `SaveFormat` numaralandırma, sunumun kaydedileceği biçimi belirtir, örneğin PPTX veya PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

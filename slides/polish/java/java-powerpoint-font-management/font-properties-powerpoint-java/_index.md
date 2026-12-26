@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości czcionki w programie PowerPoint z Java
 
 ## Wstęp
@@ -89,11 +83,3 @@ Tak, Aspose.Slides for Java oferuje różne efekty tekstowe, które uatrakcyjni�
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej pomocy i zasobów dotyczących Aspose.Slides dla Java?
 Możesz odwiedzić forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i dokumentacji [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

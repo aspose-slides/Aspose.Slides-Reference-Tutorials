@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में Duotone प्रभाव में महारत हासिल करना
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Slides ग्रेस्केल, सेपिया और अन्�
 बिल्कुल। उन्नत अनुकूलन विकल्पों के लिए Aspose.Slides दस्तावेज़ देखें।
 ### क्या Aspose.Slides के लिए कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

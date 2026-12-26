@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση γραμμής ή στήλης σε πίνακα PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@ pres.save(dataDir + "ModifiedTablePresentation.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides χρησιμοποιείται ευρέως σε εταιρικά περιβάλλοντα για την αυτοματοποίηση εργασιών PowerPoint λόγω των ισχυρών λειτουργιών και της απόδοσής του.
 ### Μπορώ να δοκιμάσω το Aspose.Slides πριν το αγοράσω;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

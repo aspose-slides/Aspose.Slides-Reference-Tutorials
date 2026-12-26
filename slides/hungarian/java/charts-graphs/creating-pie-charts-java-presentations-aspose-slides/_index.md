@@ -75,11 +75,6 @@ url: /hu/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre kördiagramokat Java prezentációkban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -259,12 +254,3 @@ A: Integrálja az Aspose.Slides-et egy adatforrással (pl. SQL lekérdezés) és
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Create and Customize Charts in Java Presentations Using Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [How to Create and Configure Presentations with Aspose.Slides Java: A Step-by-Step Guide](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

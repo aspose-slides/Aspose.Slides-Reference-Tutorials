@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Kiểm soát Mực trong Xuất PDF với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Bằng cách làm chủ kiểm soát mực với Aspose.Slides for Python, bạn
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thử nghiệm các tính năng này và khám phá thêm các khả năng khác do Aspose.Slides for Python cung cấp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

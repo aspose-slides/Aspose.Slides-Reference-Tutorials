@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG képobjektum konvertálása alakzatok csoportjává Java diákban
-
 
 ## Bevezetés az SVG képobjektum alakzatok csoportjává konvertálásához Java diákban
 
@@ -137,11 +130,3 @@ Igen, az Aspose.Slides kereskedelmi célú felhasználásához érvényes licenc
 ### Testreszabhatom az átalakított alakzatok megjelenését?
 
 Természetesen! Az átalakított alakzatok megjelenését, méretét és elhelyezkedését az igényeid szerint testreszabhatod. Az Aspose.Slides kiterjedt API-kat biztosít az alakzatok manipulálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

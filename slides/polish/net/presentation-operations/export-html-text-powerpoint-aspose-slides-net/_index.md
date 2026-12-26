@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak eksportować tekst HTML ze slajdów programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ A: Sprawdź formatowanie i styl tekstu w oryginalnej prezentacji. Niektóre styl
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby zwiększyć swoje zrozumienie i możliwości Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

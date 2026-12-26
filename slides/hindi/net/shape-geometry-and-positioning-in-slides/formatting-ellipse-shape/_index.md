@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ दीर्घवृत्त आकार स्वरूपण ट्यूटोरियल
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Slides नवीनतम सहित विभिन्न PowerPoint �
 समुदाय से सहायता मांगें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### क्या Aspose.Slides for .NET के लिए कोई प्रत्यक्ष खरीद विकल्प है?
 हां, आप सीधे लाइब्रेरी खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

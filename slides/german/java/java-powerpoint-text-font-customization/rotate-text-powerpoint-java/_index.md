@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drehen Sie Text in PowerPoint mit Java
 
 ## Einführung
@@ -83,11 +77,3 @@ Sie können eine kostenlose Testversion von Aspose.Slides herunterladen von [Hie
 Eine ausführliche Dokumentation finden Sie unter [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/). Sie können auch Unterstützung von der Community erhalten unter [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?
 Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/) um Aspose.Slides ohne Einschränkungen zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

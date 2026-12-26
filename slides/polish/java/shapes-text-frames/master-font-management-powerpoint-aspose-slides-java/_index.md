@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania czcionkami w programie PowerPoint przy użyciu Aspose.Slides Java
 
 Skuteczne zarządzanie czcionkami jest kluczowe podczas tworzenia spójnych i profesjonalnie wyglądających prezentacji, zwłaszcza jeśli chcesz, aby Twoje dokumenty wyglądały jednolicie na różnych platformach i urządzeniach. Ten samouczek zawiera kompleksowy przewodnik dotyczący ładowania, wyświetlania i osadzania czcionek w prezentacji PowerPoint przy użyciu Aspose.Slides for Java.
@@ -180,11 +175,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak wykorzystać Asp
    - Rozmiary plików mogą się zwiększyć, dlatego osadzaj tylko niezbędne znaki i czcionki.
 5. **Czy można zautomatyzować zarządzanie czcionkami w wielu prezentacjach?**
    - Tak, poprzez zintegrowanie tego kodu ze skryptami przetwarzania wsadowego lub aplikacjami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

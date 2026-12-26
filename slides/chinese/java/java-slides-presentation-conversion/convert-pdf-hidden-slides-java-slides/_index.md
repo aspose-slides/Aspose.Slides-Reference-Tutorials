@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java Slides 中的隐藏幻灯片转换为 PDF
-
 
 ## 使用 Aspose.Slides for Java 将 PowerPoint 演示文稿转换为带有隐藏幻灯片的 PDF 的简介
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### 如何下载适用于 Java 的 Aspose.Slides？
 
 您可以从 Aspose 网站下载 Aspose.Slides for Java。访问 [Aspose.Slides for Java下载页面](https://releases.aspose.com/slides/java/) 获取最新版本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

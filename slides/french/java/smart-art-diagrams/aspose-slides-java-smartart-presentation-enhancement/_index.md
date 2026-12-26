@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Améliorez vos présentations Java avec SmartArt grâce à Aspose.Slides
 
 ## Introduction
@@ -191,11 +186,3 @@ A5 : Éliminez rapidement les objets et évitez de conserver les références p
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

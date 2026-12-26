@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra diagramkonfiguration i .NET med Aspose.Slides
 
 ## Introduktion
@@ -207,11 +202,3 @@ Med dessa steg har du lärt dig hur du effektivt konfigurerar diagram med Aspose
 - "Aspose.Slides för .NET"
 - "diagramkonfiguration i .NET"
 - "Anpassning av Aspose.Slides-diagram"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

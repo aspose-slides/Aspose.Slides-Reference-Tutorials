@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและปรับแต่งแผนภูมิใน Java Slides ด้วย Aspose.Slides
 
 ปลดล็อกพลังของการแสดงภาพข้อมูลด้วยการเรียนรู้วิธีสร้างและปรับแต่งแผนภูมิโดยใช้ Aspose.Slides สำหรับ Java บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณตลอดขั้นตอนการสร้าง กำหนดค่า และบันทึกแผนภูมิในสไลด์ PowerPoint เพื่อให้ข้อมูลของคุณน่าสนใจและมีประโยชน์
@@ -219,11 +214,3 @@ Aspose.Slides สำหรับ Java สามารถใช้ได้ใน
 
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

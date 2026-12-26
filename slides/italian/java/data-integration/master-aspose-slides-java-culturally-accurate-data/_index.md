@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: impostazione delle culture preferite e calcolo delle formule del foglio di calcolo per l'accuratezza culturale
 
 ## Introduzione
@@ -184,11 +179,3 @@ A: Visita [Documentazione di Aspose](https://reference.aspose.com/slides/java/) 
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Acquistare**: Acquista una licenza tramite [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Prova Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

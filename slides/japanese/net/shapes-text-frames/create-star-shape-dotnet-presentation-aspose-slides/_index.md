@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET プレゼンテーションでカスタムの星型図形を作成し保存する方法
 
 星のようなユニークな図形を取り入れることで、プレゼンテーションスライドが一変し、より魅力的で視覚的に魅力的なものになります。このチュートリアルでは、Aspose.Slides for .NET を使って、星型のカスタム図形を作成し、保存する方法を解説します。
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

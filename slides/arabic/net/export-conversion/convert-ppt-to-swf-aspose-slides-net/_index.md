@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل عروض PowerPoint التقديمية (PPT) إلى تنسيق SWF باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -188,11 +183,3 @@ presentation.Save(dataDir + "/SaveWithNotes_out.swf", SaveFormat.Swf, swfOptions
 - **نسخة تجريبية مجانية:** اختبر Aspose.Slides مع نسخة تجريبية مجانية [هنا](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة:** تقدم بطلب للحصول عليه [هنا](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** للاستفسارات، قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

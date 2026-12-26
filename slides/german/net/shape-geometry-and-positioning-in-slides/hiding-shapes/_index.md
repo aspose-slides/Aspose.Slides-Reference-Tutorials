@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formen in PowerPoint mit dem Aspose.Slides .NET-Tutorial ausblenden
 
 ## Einführung
@@ -81,11 +75,3 @@ Dokumentation erkunden [Hier](https://reference.aspose.com/slides/net/) für aus
 Ja, Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/) zu Testzwecken.
 ### Wie kann ich Community-Support für Aspose.Slides erhalten?
 Treten Sie der Aspose.Slides-Community bei auf der [Forum](https://forum.aspose.com/c/slides/11) für Diskussionen und Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

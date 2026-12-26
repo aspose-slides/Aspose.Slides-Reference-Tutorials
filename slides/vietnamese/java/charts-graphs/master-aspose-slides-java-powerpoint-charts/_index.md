@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tạo và cải thiện bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo bài thuyết tr�
 - Khám phá tính năng tự động tạo slide cho các báo cáo hoặc bảng thông tin định kỳ.
 
 Bạn đã sẵn sàng đưa khả năng thuyết trình của mình lên một tầm cao mới chưa?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dell'angolo di rotazione in Java Slides
-
 
 ## Introduzione all'impostazione dell'angolo di rotazione in Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides per Java offre diverse opzioni di formattazione per i titoli dei g
 ### È possibile animare la rotazione del testo nel titolo di un asse di un grafico?
 
 Sì, puoi aggiungere effetti di animazione agli elementi di testo, inclusi i titoli degli assi dei grafici, utilizzando Aspose.Slides per Java. Consulta la documentazione per informazioni sull'aggiunta di animazioni alle tue presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

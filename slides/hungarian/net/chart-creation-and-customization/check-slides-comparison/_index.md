@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diák összehasonlítása a prezentáción belül
-
 
 ## Bevezetés a diák összehasonlításába prezentáción belül
 
@@ -151,11 +144,3 @@ Az összehasonlító jelentéseket PDF, DOCX és HTML formátumba exportálhatja
 ### Vannak-e bevált gyakorlatok a prezentációk összehasonlításának teljesítményének optimalizálására?
 
 Igen, a hatékony algoritmusok megvalósítása és a memóriahasználat kezelése kulcsfontosságú a prezentációk összehasonlításának teljesítményének optimalizálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

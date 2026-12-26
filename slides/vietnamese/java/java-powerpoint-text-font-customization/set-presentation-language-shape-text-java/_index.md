@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập ngôn ngữ trình bày và định dạng văn bản trong Java
 
 ## Giới thiệu
@@ -77,11 +71,3 @@ Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### Có những tùy chọn hỗ trợ nào cho Aspose.Slides for Java?
 Bạn có thể ghé thăm diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

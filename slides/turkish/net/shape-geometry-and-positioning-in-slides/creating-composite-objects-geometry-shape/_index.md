@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumlarda Bileşik Geometri Şekillerine Hakim Olma
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, .NET için Aspose.Slides'ı deneyebilirsiniz [ücretsiz deneme](https://re
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplum desteği ve yardımı için.
 ### S: Geçici lisans satın alabilir miyim?
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

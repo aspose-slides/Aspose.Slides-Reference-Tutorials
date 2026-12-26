@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中向 SmartArt 添加助手节点
 
 ## 介绍
@@ -78,11 +72,3 @@ Aspose.Slides 支持 PowerPoint 从 97-2003 版本到最新版本。
 是的，您可以使用 Aspose.Slides 提供的各种属性和方法自定义外观。
 ### SmartArt 中的节点数量有限制吗？
 PowerPoint 中的 SmartArt 支持大量节点，但建议保持合理数量以提高可读性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

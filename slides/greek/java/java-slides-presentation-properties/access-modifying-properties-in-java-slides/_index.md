@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση ιδιοτήτων πρόσβασης σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Access - Τροποποίηση ιδιοτήτων σε διαφάνειες Java
 
@@ -125,11 +118,3 @@ presentation.save(dataDir + "CustomDemoModified_out.pptx", SaveFormat.Pptx);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα κώδικα για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

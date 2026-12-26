@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में पैटर्न भरने में महारत हासिल करें
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - **सहयता मंच**: [Aspose फ़ोरम - स्लाइड्स](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ शानदार प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें, और अपनी रचनात्मकता को उन तरीकों से प्रवाहित होने दें जिनके बारे में आपने कभी सोचा भी नहीं होगा!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,11 +57,6 @@ schemas:
       for titles, axis labels, and data point legends.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to java create area chart in Presentations with Aspose.Slides
 
 ## Introduction
@@ -313,17 +308,8 @@ In this guide you now know how to **java create area chart** objects, read axis 
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create Chart in Java with Aspose.Slides – Mastering Chart Creation and Validation](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Save Presentations with Charts Using Aspose.Slides for Java&#58; A Complete Guide](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Create Dynamic Charts in Java Presentations&#58; Linking to External Workbooks with Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

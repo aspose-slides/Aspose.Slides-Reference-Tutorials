@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διάσπαρτο γράφημα σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Scattered Chart στο Aspose.Slides για Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Μη διστάσετε να εξερευνήσετε περισσότερες επιλογές προσαρμογής στην τεκμηρίωση του Aspose.Slides για Java.
 
 Θυμηθείτε να αντικαταστήσετε `"Your Document Directory"` με την πραγματική διαδρομή όπου θέλετε να αποθηκεύσετε την παρουσίαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las viñetas en PowerPoint: usando Aspose.Slides .NET
 
 Bienvenido a la guía completa sobre cómo crear y personalizar viñetas en PowerPoint con Aspose.Slides para .NET. Tanto si eres un desarrollador que automatiza la creación de presentaciones como si dominas las funciones avanzadas de PowerPoint, este tutorial es perfecto para ti. Descubre cómo Aspose.Slides puede transformar tu forma de gestionar las viñetas en las diapositivas.
@@ -193,12 +188,3 @@ Domina la creación y configuración de viñetas en PowerPoint con Aspose.Slides
    - Usar `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` dónde `yourCharacterCode` es el código Unicode del símbolo deseado.
 3. **¿Qué pasa si la ruta de mi directorio contiene espacios o caracteres especiales?**
    - Encierre su ruta entre comillas, por ejemplo, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение конфигурации диаграмм в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - «Aspose.Slides для .NET»
 - «конфигурация диаграммы в .NET»
 - «Настройка диаграммы Aspose.Slides»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

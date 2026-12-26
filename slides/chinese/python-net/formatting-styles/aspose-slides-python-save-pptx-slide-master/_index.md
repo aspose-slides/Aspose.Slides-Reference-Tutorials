@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 将 PPTX 保存为幻灯片母版
 
 在演示领域，效率和控制至关重要。无论您是在准备商业提案还是教育讲座，能够以编程方式操作幻灯片都能节省时间并确保一致性。本教程将指导您使用 Aspose.Slides for Python 在幻灯片母版视图中保存 PowerPoint 演示文稿。非常适合希望自动化幻灯片管理流程的开发人员。
@@ -130,11 +125,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/save_as_predefined_view_type_out.pptx',
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Slides for Python 深入自动化演示文稿管理的世界，彻底改变您处理幻灯片的方式。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

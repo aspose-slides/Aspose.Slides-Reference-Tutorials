@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen uit PowerPoint-dia's verwijderen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Experimenteer gerust met de meegeleverde code en kijk hoe je deze kunt aanpassen
 - **Gratis proefperiode**: Begin met een gratis proefperiode vanaf [Aspose-downloads](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Doe mee aan de discussie op de [Aspose Forums](https://forum.aspose.com/c/slides/11) voor extra hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

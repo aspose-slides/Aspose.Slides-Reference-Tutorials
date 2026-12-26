@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie den Folienzugriff in PowerPoints mit Aspose.Slides für Python
 ## Einführung
 Die Navigation durch komplexe PowerPoint-Präsentationen kann eine Herausforderung sein, insbesondere bei mehreren Folien und komplexen Designs. Diese Anleitung zeigt, wie Sie den Zugriff auf bestimmte Folieninformationen aus PowerPoint-Dateien automatisieren können, indem Sie **Aspose.Slides für Python**. Durch die Nutzung dieser leistungsstarken Bibliothek können Sie Präsentationsdaten effizient verwalten.
@@ -123,11 +118,3 @@ Sind Sie bereit, Ihre Präsentationsgestaltung auf die nächste Stufe zu heben? 
 - **Temporäre Lizenz**: [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 Begeben Sie sich noch heute auf die Reise, um den Folienzugriff in PowerPoint-Präsentationen mit Aspose.Slides für Python zu meistern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

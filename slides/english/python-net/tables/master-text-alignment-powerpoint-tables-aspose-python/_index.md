@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Text Vertical Alignment in PowerPoint Tables with Aspose.Slides for Python
 
 ## Introduction
@@ -167,11 +162,3 @@ For further exploration, refer to these links:
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to creating compelling presentations with Aspose.Slides for Python today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides로 더욱 간편하게 모양 애니메이션 만들기
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides는 다양한 PowerPoint 버전과의 호환성을 보장하여 여
 네, 라이센스를 취득할 수 있습니다. [여기](https://purchase.aspose.com/buy) Aspose.Slides의 잠재력을 최대한 활용하세요.
 ### 구매하기 전에 Aspose.Slides를 사용해 볼 수 있나요?
 물론입니다! 활용하세요 [무료 체험](https://releases.aspose.com/) Aspose.Slides의 기능을 직접 체험해 보고 결정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

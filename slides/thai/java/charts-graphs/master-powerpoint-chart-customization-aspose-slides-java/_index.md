@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและปรับแต่งแผนภูมิใน PowerPoint ด้วย Aspose.Slides Java
 ## การแนะนำ
 การสร้างแผนภูมิที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการนำเสนอข้อมูลที่มีประสิทธิภาพ อย่างไรก็ตาม การสร้างด้วยตนเองอาจใช้เวลานานและอาจเกิดข้อผิดพลาดได้ ด้วย Aspose.Slides สำหรับ Java คุณสามารถปรับแต่งแผนภูมิอัตโนมัติอย่างมีประสิทธิภาพภายในสไลด์ PowerPoint ของคุณได้ คู่มือนี้จะแนะนำคุณเกี่ยวกับการสร้าง ปรับแต่ง และปรับปรุงแผนภูมิคอลัมน์แบบคลัสเตอร์โดยใช้ Aspose.Slides
@@ -175,11 +170,3 @@ try {
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

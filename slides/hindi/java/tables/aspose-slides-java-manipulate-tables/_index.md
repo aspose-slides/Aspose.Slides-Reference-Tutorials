@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा प्रस्तुतियों में मास्टर टेबल हेरफेर
 
 ## परिचय
@@ -208,11 +203,3 @@ pres.save(outputDir + "ModifiedTestTable_out.pptx", SaveFormat.Pptx);
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप Aspose.Slides for Java के साथ अपनी प्रस्तुतियों को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ile Slayt Klonlama ve Özelleştirmede Ustalaşma
 
 Python için Aspose.Slides kullanarak slayt boyutunu ayarlama ve slaytları klonlama konusunda kesin kılavuza hoş geldiniz! Sunum slaytlarını çoğaltırken tutarlı slayt boyutlarını korumakta zorluk çektiyseniz, bu eğitim size nasıl yapacağınızı gösterecek. Aspose.Slides'ı kullanarak, klonladığınız slaytların boyut açısından kaynakla mükemmel şekilde eşleşmesini sağlayabilir ve herhangi bir PowerPoint otomasyon görevinde kusursuz bir deneyim sağlayabilirsiniz.
@@ -185,11 +180,3 @@ A5: Birçok kütüphane birlikte iyi çalışır. Örneğin, slaytlara eklemeden
 - **Ücretsiz Deneme:** [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

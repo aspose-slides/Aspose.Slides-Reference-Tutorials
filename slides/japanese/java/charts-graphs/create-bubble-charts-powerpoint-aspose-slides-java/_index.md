@@ -70,10 +70,6 @@ url: /ja/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用したバブルチャート PowerPoint の作成
 
 ## 概要
@@ -246,11 +242,3 @@ A: もちろんです。チャートの `ChartSeries` や `ChartTitle` オブジ
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java で Aspose.Slides を使用して PowerPoint チャートを作成する](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [PowerPoint チャートを Java で作成 – Aspose.Slides を使用してチャート付きプレゼンテーションを保存](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

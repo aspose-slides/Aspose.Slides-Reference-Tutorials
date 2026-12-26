@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับภาพแผนภูมิใน Java Slides
-
 
 ## การแนะนำการรับภาพแผนภูมิใน Java Slides
 
@@ -100,11 +93,3 @@ Aspose.Slides สำหรับ Java นำเสนอฟีเจอร์ม
 ### ฉันสามารถบันทึกภาพแผนภูมิในรูปแบบอื่นได้หรือไม่
 
 แน่นอน! คุณสามารถบันทึกภาพแผนภูมิในรูปแบบต่างๆ เช่น JPEG หรือ GIF โดยระบุนามสกุลไฟล์ที่เหมาะสมใน `ImageIO.write` วิธี.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

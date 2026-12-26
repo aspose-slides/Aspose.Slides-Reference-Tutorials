@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पीडीएफ पेज का आकार कैसे सेट करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.Slides for Python का उपयोग करके PDF पेज क�
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इस समाधान को आज ही लागू करें और अपनी प्रस्तुति प्रबंधन क्षमताओं को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

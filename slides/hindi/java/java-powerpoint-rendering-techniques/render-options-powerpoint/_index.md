@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में रेंडर विकल्प
 
 ## परिचय
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 निश्चित रूप से! Aspose.Slides आपको स्लाइड्स को रेंडर करने से पहले उनके लिए कस्टम बैकग्राउंड सेट करने की अनुमति देता है।
 ### क्या स्लाइडों को सीधे पीडीएफ दस्तावेज़ में प्रस्तुत करने का कोई तरीका है?
 हां, Aspose.Slides उच्च विश्वसनीयता के साथ पावरपॉइंट प्रस्तुतियों को सीधे पीडीएफ फाइलों में परिवर्तित करने की कार्यक्षमता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

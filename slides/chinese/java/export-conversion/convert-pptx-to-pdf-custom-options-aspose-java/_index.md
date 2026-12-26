@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 中的 Aspose.Slides 将 PPTX 转换为自定义 PDF
 
 ## 介绍
@@ -181,11 +176,3 @@ Aspose.Slides Java 的转换功能可以在各种场景中利用：
 - **免费试用**： [免费试用 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose.Slides 支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

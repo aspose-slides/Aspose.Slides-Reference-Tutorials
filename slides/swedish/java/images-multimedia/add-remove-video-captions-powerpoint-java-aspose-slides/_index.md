@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till och tar bort videotexter i PowerPoint med hjälp av Java och Aspose.Slides
 
 ## Introduktion
@@ -191,11 +186,3 @@ Redo att ta dina kunskaper vidare? Implementera dessa tekniker i dina projekt id
 
 ## Resurser
 - [Aspose.Slides-dokumentation](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

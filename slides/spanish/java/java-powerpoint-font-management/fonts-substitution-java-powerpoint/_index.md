@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sustitución de fuentes en PowerPoint con Java
 
 ## Introducción
@@ -98,11 +92,3 @@ Aspose.Slides está optimizado para el rendimiento, lo que garantiza procesos de
 
 ### ¿Hay soporte técnico disponible para los usuarios de Aspose.Slides?
 Sí, Aspose ofrece soporte técnico integral para los usuarios de Aspose.Slides a través de sus foros dedicados, brindando asistencia y orientación para la implementación y resolución de problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

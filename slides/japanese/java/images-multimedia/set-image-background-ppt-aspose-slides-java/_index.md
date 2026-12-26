@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の背景に画像を設定する方法
 
 ## 導入
@@ -161,11 +156,3 @@ A: 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com
 - **サポート：** [コミュニティフォーラムに参加して助けを求める](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、Aspose.Slides for Java を使って PowerPoint プレゼンテーションを強化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

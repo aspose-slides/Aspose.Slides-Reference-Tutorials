@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj akapity matematyczne do MathML w prezentacjach
-
 
 świecie nowoczesnych prezentacji, treści matematyczne często odgrywają kluczową rolę w przekazywaniu złożonych idei i danych. Jeśli pracujesz z Aspose.Slides dla .NET, masz szczęście! Ten samouczek przeprowadzi Cię przez proces eksportowania akapitów matematycznych do MathML, umożliwiając bezproblemową integrację treści matematycznych z prezentacjami. Zanurzmy się zatem w świecie MathML i Aspose.Slides.
 
@@ -81,12 +74,3 @@ Nie, nie musisz być ekspertem. Aspose.Slides dla .NET upraszcza ten proces, a s
 Tak, możesz łatwo zintegrować zawartość MathML z istniejącymi prezentacjami, korzystając z Aspose.Slides dla .NET.
 
 Teraz, gdy nauczyłeś się eksportować akapity matematyczne do MathML za pomocą Aspose.Slides dla .NET, jesteś gotowy do tworzenia dynamicznych i angażujących prezentacji z treścią matematyczną. Miłej prezentacji!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

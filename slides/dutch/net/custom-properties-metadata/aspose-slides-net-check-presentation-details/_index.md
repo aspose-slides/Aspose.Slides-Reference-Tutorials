@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe Aspose.Slides .NET te gebruiken om de details van een gemaakte of gewijzigde presentatie te controleren
 
 ## Invoering
@@ -182,11 +177,3 @@ Experimenteer gerust met deze oplossing in uw projecten en ontdek de verdere mog
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

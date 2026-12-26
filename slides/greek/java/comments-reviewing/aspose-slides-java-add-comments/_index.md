@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σχόλια σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -255,11 +250,3 @@ try {
 ## Σύναψη
 
 Η προσθήκη σχολίων σε παρουσιάσεις με το Aspose.Slides Java είναι ένας ισχυρός τρόπος για την ενίσχυση των μηχανισμών συνεργασίας και ανατροφοδότησης. Ακολουθώντας αυτόν τον οδηγό, έχετε πλέον τα εργαλεία που χρειάζεστε για να διαχειρίζεστε αποτελεσματικά τα σχόλια των παρουσιάσεων. Συνεχίστε να εξερευνάτε τις λειτουργίες του Aspose.Slides για να βελτιώσετε περαιτέρω τις ροές εργασίας των παρουσιάσεών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχημάτων με γέμισμα εικόνας σε πλακίδια στο PowerPoint χρησιμοποιώντας το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για τη δημιουργία και τον χειρισμό παρουσιάσεων PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα ορθογώνιο σχήμα και να το γεμίσετε με ένα μοτίβο εικόνας σε πλακάκια. Το γέμισμα εικόνας σε πλακάκια είναι ιδιαίτερα χρήσιμο για τη δημιουργία υφής φόντων, υδατογραφημάτων ή διακοσμητικών στοιχείων στις παρουσιάσεις σας.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-picture" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -42,11 +31,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

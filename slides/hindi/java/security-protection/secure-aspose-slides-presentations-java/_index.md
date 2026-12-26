@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा का उपयोग करके Aspose.Slides प्रस्तुतियों को लेखन सुरक्षा के साथ कैसे सुरक्षित करें
 
 जावा में शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके अपनी प्रस्तुतियों को सुरक्षित करने के बारे में इस व्यापक गाइड में आपका स्वागत है! आज, हम निर्देशिकाएँ सेट अप करने, प्रस्तुति ऑब्जेक्ट को इंस्टेंटिएट करने, लेखन सुरक्षा पासवर्ड लागू करने और अपनी प्रस्तुतियों को सुरक्षित रूप से सहेजने के बारे में विस्तार से जानेंगे। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह ट्यूटोरियल आपको अपनी प्रस्तुतियों में संवेदनशील जानकारी की सुरक्षा के लिए आवश्यक कौशल से लैस करेगा।
@@ -170,11 +165,3 @@ A5: सुनिश्चित करें कि निर्देशिक�
 - **खरीद लाइसेंस**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose.Slides निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 PowerPoint 표 투명도 조작 마스터하기
 
 ## 소개
@@ -210,11 +205,3 @@ A5: 설명서에 지정된 대로 항상 Aspose.Slides 라이브러리 버전과
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides Java에 대한 이해와 역량을 향상하는 데 도움이 되는 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

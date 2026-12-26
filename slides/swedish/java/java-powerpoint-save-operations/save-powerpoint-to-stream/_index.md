@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PowerPoint till ström
 
 ## Introduktion
@@ -73,11 +67,3 @@ Absolut! Med Aspose.Slides för Java kan du manipulera bildlayouter, tillämpa t
 Ja, du kan ladda ner en gratis testversion från [webbplats](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Slides för Java?
 För teknisk hjälp och stöd från communityt, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

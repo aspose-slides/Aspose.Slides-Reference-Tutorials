@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用した効率的なPowerPointセクション管理
 
 Aspose.Slides for Python を使って、PowerPoint プレゼンテーションのセクションを簡単に管理する方法を学びましょう。この詳細なガイドでは、セクションの読み込み、並べ替え、削除、追加、名前の変更、そしてプレゼンテーションの効率的な保存方法について解説します。
@@ -156,11 +151,3 @@ A5: セクションインデックスが正しく参照されていることを�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、PythonでAspose.Slidesを使ってPowerPointのセクションを扱う準備が整います。ぜひこれらのソリューションをあなたのプロジェクトに実装してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

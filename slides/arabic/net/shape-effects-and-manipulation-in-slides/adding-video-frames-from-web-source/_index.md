@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج تعليمي لتضمين إطارات الفيديو باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 نعم، يمكنك تضمين مقاطع فيديو متعددة عن طريق إضافة إطارات فيديو إضافية إلى شريحة واحدة.
 ### أين يمكنني العثور على الدعم للاستعلامات المتعلقة بـ Aspose.Slides؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لدعم المجتمع والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

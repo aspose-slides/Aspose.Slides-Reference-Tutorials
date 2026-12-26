@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή διαφανειών PowerPoint σε SVG χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ using (Stream fileStream = System.IO.File.OpenWrite(dataDir + "/Aspose_out.svg")
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να αξιοποιήσετε αποτελεσματικά το Aspose.Slides για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

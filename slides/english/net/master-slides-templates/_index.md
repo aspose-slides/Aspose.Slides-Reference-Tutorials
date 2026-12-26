@@ -5,11 +5,6 @@ weight: 11
 url: "/net/master-slides-templates/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Master Slides and Templates Tutorials for Aspose.Slides .NET
 
 Our master slides and templates tutorials provide in-depth guidance for creating consistent presentation designs using Aspose.Slides in .NET. These step-by-step guides demonstrate how to create and modify slide masters, implement custom layouts, design reusable templates, and maintain formatting consistency across presentations. Each tutorial includes detailed C# code examples for template-based presentation generation, helping you build applications that produce professionally designed slides with consistent branding and layouts.
@@ -68,11 +63,3 @@ Learn how to programmatically manage slide layouts in presentations using Aspose
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

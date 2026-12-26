@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 既存のプレゼンテーションの最後にスライドを複製する
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -104,11 +97,3 @@ Aspose.Slides for .NETライブラリは以下から入手できます。 [ダ�
 ### Aspose.Slides を使用してスライドのコンテンツを変更できますか?
 
 もちろんです！Aspose.Slides を使用すると、スライドを複製できるだけでなく、テキスト、画像、図形、アニメーションなどのコンテンツをプログラムで操作することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer texto sin formato de PowerPoint con Aspose.Slides .NET: una guía completa
 
 ### Introducción
@@ -150,11 +145,3 @@ Ya aprendiste a extraer texto sin formato de archivos de PowerPoint con Aspose.S
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía completa te ayudará a integrar la extracción de texto en tus aplicaciones .NET con Aspose.Slides. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

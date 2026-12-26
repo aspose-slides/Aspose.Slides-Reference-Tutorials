@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट में टेबल कॉलम के अंदर टेक्स्ट को फॉर्मेट करें
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Slides PowerPoint प्रारूपों की एक विस्�
 आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [Aspose निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/).
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) विस्तृत उदाहरण और मार्गदर्शन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bild via referens
-
 
 Som en skicklig SEO-skribent är jag här för att ge dig en omfattande guide om hur du använder Aspose.Slides för .NET för att ta bort en bild från en PowerPoint-presentation. I den här steg-för-steg-handledningen kommer vi att dela upp processen i hanterbara steg, så att du enkelt kan följa med. Så, låt oss sätta igång!
 
@@ -109,11 +102,3 @@ Om du stöter på problem eller har frågor kan du söka hjälp från Aspose-com
 
 ### Kan jag ångra borttagningen av en bild med hjälp av Aspose.Slides för .NET?
 När en bild har tagits bort kan den inte lätt ångras. Det är lämpligt att säkerhetskopiera dina presentationer innan du gör sådana ändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

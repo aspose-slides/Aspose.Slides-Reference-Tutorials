@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất âm thanh từ các slide PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ A5: Aspose.Slides cho .NET không phụ thuộc vào nền tảng, nhưng hãy l
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình trích xuất âm thanh của bạn ngay hôm nay với Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

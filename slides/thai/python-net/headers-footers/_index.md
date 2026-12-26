@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับส่วนหัวและส่วนท้ายของ PowerPoint สำหรับ Aspose.Slides Python
 
 บทช่วยสอนส่วนหัวและส่วนท้ายของเราจะแสดงให้คุณเห็นถึงวิธีการนำการสร้างแบรนด์และข้อมูลที่สอดคล้องกันไปใช้ในสไลด์ต่างๆ โดยใช้ Aspose.Slides ใน Python คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการเพิ่มโลโก้บริษัท หมายเลขหน้า ข้อมูลวันที่/เวลา และเมตาเดตาที่กำหนดเองลงในงานนำเสนอด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Python ที่ใช้งานได้จริงสำหรับสถานการณ์ส่วนหัวและส่วนท้ายทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สร้างงานนำเสนอที่มีแบรนด์อย่างมืออาชีพพร้อมข้อมูลที่สอดคล้องกันที่แสดงในทุกสไลด์
@@ -38,11 +33,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatbélyegképek létrehozása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -147,11 +142,3 @@ A: A teljesítmény fenntartása érdekében optimalizálja a képméreteket és
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides-szal kapcsolatos ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides: การเข้าถึงโหนด SmartArt ใน .NET
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ Aspose.Slides สามารถใช้งานได้ในสถานก
 - **สนับสนุน**- [ฟอรั่ม Aspose สำหรับสไลด์](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides สำหรับ .NET เพื่อยกระดับความสามารถในการจัดการอัตโนมัติการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

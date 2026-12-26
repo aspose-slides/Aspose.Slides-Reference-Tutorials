@@ -112,10 +112,6 @@ url: /vi/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ cột nhóm trong PowerPoint với Aspose.Slides cho Java
 
 Tạo một biểu đồ cột nhóm trong tệp PowerPoint trước đây đòi hỏi phải chỉnh sửa XML phức tạp hoặc cài đặt đầy đủ Office. Với **Aspose.Slides cho Java** bạn có thể tạo biểu đồ một cách lập trình, điều chỉnh dữ liệu và xuất hình ảnh trong vài giây. Hướng dẫn này sẽ dẫn bạn qua việc xây dựng một bản trình bày, chèn biểu đồ cột nhóm và đọc phạm vi dữ liệu nền để bạn có thể xác thực hoặc ghi lại sau này. Để biết thêm chi tiết, truy cập [trang web Aspose](https://releases.aspose.com/slides/java/).
@@ -290,10 +286,3 @@ Chúc bạn tạo biểu đồ thành công với Aspose.Slides cho Java!
 - [Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Master PowerPoint Slide Automation with Aspose.Slides Java: A Comprehensive Guide for Batch Processing](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Create Sunburst Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Slides का उपयोग करके HTML में फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक सहायता के लिए या पेशेवर सहायता के लिए Aspose समर्थन से संपर्क करें।
 ### क्या मैं Aspose.Slides for Java के लिए अस्थायी लाइसेंस खरीद सकता हूँ?
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

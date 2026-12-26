@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment inverser l'état SmartArt avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -167,11 +162,3 @@ Prochaines étapes ? Explorez d'autres manipulations SmartArt ou approfondissez
 - **Essai gratuit**: [Essayez Aspose.Slides gratuitement](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

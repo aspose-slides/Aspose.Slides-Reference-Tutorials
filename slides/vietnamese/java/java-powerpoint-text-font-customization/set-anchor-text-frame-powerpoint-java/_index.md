@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt neo của khung văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Bạn có thể nhận được giấy phép tạm thời [đây](https://purcha
 Có, bạn có thể tải xuống bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể ghé thăm diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/slides/11) để được giải đáp thắc mắc hoặc hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

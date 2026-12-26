@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod snímků prezentace do formátu GIF
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -141,11 +134,3 @@ Ano, Aspose.Slides pro .NET lze použít v osobních i komerčních projektech. 
 ### Kde najdu další příklady kódu a dokumentaci?
 
 Další příklady kódu a podrobnou dokumentaci k používání Aspose.Slides pro .NET naleznete v [dokumentace](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

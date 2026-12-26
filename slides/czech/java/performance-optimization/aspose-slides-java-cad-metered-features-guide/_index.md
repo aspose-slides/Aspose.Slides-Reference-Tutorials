@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace měřených CAD prvků v Aspose.Slides v Javě pro efektivní správu dat
 
 ## Zavedení
@@ -206,11 +201,3 @@ Dalšími kroky jsou prozkoumání pokročilejších funkcí knihovny nebo integ
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 touto příručkou jste dobře vybaveni k využití síly Aspose.Slides v Javě a jeho funkcí měření. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

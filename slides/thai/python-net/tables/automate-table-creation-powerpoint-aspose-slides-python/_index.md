@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างตารางอัตโนมัติใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 การสร้างตารางที่มีโครงสร้างใน PowerPoint จะช่วยเพิ่มความชัดเจนและผลกระทบของการนำเสนอข้อมูล ด้วย "Aspose.Slides สำหรับ Python" คุณสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติด้วยการเขียนโปรแกรมโดยใช้ Python คู่มือนี้จะช่วยคุณตั้งค่า Aspose.Slides สร้างตารางตั้งแต่ต้น และปรับแต่งด้วยตัวเลือกการจัดรูปแบบเฉพาะ
@@ -170,11 +165,3 @@ A4: ตรวจสอบให้แน่ใจว่าเส้นทาง�
 
 **คำถามที่ 5: Aspose.Slides สามารถทำงานร่วมกับไลบรารี Python อื่นๆ พร้อมๆ กันได้หรือไม่**
 A5: ใช่ สามารถรวมเข้ากับไลบรารีอื่นๆ ได้ ตราบใดที่มีการจัดการการอ้างอิงอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

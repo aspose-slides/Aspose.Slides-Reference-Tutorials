@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Presentasi Menarik Menggunakan Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai jenis bagan dan menge
 ## Bagian FAQ
 **Q1: Apa itu Aspose.Slides untuk Java?**
 A1: Ini adalah pustaka tangguh yang memungkinkan aplikasi Java untuk membuat, memanipulasi, dan mengonversi dokumen presentasi tanpa memerlukan Microsoft PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取 Java Slides 中部分的位置坐标
-
 
 ## Java 幻灯片中获取部分位置坐标的介绍
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java 的文档可在以下位置找到： [Aspose.Slides for J
 ### 我如何获得有关 Aspose.Slides for Java 的进一步支持或帮助？
 
 您可以在 Aspose 网站上获取更多支持和资源。他们为用户提供论坛、文档和高级支持选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi alla diapositiva tramite identificatore univoco
-
 
 ## Introduzione ad Aspose.Slides per .NET
 
@@ -120,11 +113,3 @@ Assolutamente sì. Che tu stia lavorando a una presentazione semplice con poche 
 ### Dove posso trovare documentazione e risorse più dettagliate?
 
 Puoi trovare documentazione completa, esempi di codice, tutorial e altro su Aspose.Slides per .NET in [documentazione](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

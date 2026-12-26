@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty kształtu i manipulacja na slajdach
-
 
 ## Wstęp
 
@@ -71,11 +64,3 @@ Dowiedz się, jak ulepszyć slajdy prezentacji, dostosowując kąty linii łącz
 Zwiększ swoje umiejętności prezentacyjne, ucząc się, jak łączyć kształty za pomocą łączników w slajdach prezentacji za pomocą Aspose.Slides. Podnieś poziom swojego wizualnego opowiadania historii już dziś!
 ### [Łączenie kształtu za pomocą Connection Site w slajdach prezentacji z Aspose.Slides](./connecting-shape-using-connection-site/)
 Udoskonal swoje umiejętności prezentacyjne, ucząc się, jak łączyć kształty za pomocą witryn połączeń w slajdach prezentacji za pomocą Aspose.Slides. Postępuj zgodnie z naszym szczegółowym przewodnikiem i przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

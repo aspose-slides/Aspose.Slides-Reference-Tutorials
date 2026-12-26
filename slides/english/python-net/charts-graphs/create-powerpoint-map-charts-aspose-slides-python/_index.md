@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create PowerPoint Map Charts with Aspose.Slides for Python
 
 ## Introduction
@@ -226,11 +221,3 @@ Try implementing these techniques in your next project and unlock the full poten
 - [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Version](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

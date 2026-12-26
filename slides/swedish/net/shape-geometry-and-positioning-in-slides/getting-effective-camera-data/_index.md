@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra effektiv kameradatautvinning med Aspose.Slides
 
 ## Introduktion
@@ -76,11 +70,3 @@ Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd oc
 En tillfällig licens kan erhållas [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag köpa Aspose.Slides för .NET?
 För att köpa Aspose.Slides, besök [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációs diák konvertálása GIF formátumba
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -141,11 +134,3 @@ Igen, az Aspose.Slides for .NET használható mind személyes, mind kereskedelmi
 ### Hol találok további kódpéldákat és dokumentációt?
 
 További kódpéldákat és részletes dokumentációt az Aspose.Slides .NET-hez való használatáról a következő helyen talál: [dokumentáció](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint till PDF inklusive dolda bilder med Aspose.Slides .NET
 
 ## Introduktion
@@ -153,11 +148,3 @@ Utforska vidare genom att anpassa PdfOptions och experimentera med andra funktio
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Testa att implementera den här lösningen idag och effektivisera din presentationshanteringsprocess!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

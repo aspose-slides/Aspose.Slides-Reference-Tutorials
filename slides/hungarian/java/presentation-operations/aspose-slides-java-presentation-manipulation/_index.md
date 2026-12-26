@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: PowerPoint-kezelés automatizálása
 
 ## Bevezetés
@@ -97,11 +92,3 @@ A módosítások után mentse vissza a prezentációt lemezre:
 // Mentse a prezentációt lemezre
 pres.save(outputDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides : Accès aux nœuds SmartArt dans .NET
 
 ## Introduction
@@ -177,11 +172,3 @@ Vous avez appris à charger et parcourir des présentations, à accéder aux nœ
 - **Soutien**: [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
 
 Bénéficiez dès aujourd’hui de la puissance d’Aspose.Slides pour .NET pour améliorer vos capacités d’automatisation de présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

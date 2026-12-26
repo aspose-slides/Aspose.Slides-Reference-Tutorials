@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में ग्रेडिएंट से आकृतियाँ भरें
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 सहायता के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### मैं Java के लिए Aspose.Slides का नवीनतम संस्करण कहां से डाउनलोड कर सकता हूं?
 आप नवीनतम संस्करण को यहाँ से डाउनलोड कर सकते हैं [Aspose.Slides डाउनलोड पृष्ठ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

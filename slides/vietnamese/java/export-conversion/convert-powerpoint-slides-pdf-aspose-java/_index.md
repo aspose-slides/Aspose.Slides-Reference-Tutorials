@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi các slide PowerPoint cụ thể sang PDF bằng Aspose.Slides cho Java
 ## Giới thiệu
 Bạn có muốn chia sẻ chỉ các slide cụ thể từ bản trình bày PowerPoint ở định dạng PDF không? Cho dù đó là để báo cáo tùy chỉnh, chia sẻ thông tin có chọn lọc hay quản lý kích thước tài liệu hiệu quả, việc chuyển đổi các slide đã chọn thành PDF là rất quan trọng. Trong hướng dẫn này, chúng tôi sẽ trình bày cách thực hiện việc này bằng Aspose.Slides for Java—một thư viện mạnh mẽ được thiết kế để làm việc với các tệp PowerPoint theo chương trình.
@@ -132,11 +127,3 @@ Bạn đã học thành công cách chuyển đổi các slide cụ thể từ t
 - **Dùng thử miễn phí**: Khám phá các tính năng với bản dùng thử miễn phí [đây](https://releases.aspose.com/slides/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

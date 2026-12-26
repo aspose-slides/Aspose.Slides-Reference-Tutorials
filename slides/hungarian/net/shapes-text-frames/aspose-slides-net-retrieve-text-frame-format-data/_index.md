@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Mastering Aspose.Slides .NET: Hatékony szövegkeret-formátumadatok lekérése és kezelése PowerPointban\n\n## Bevezetés\nSzeretné automatizálni a szövegkeret-tulajdonságok kinyerését és kezelését PowerPoint-diáin belül? **Aspose.Slides .NET-hez** megkönnyíti ezt a feladatot. Ebben az oktatóanyagban
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

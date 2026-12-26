@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-animatiebesturing
-
 
 ## Invoering:
 
@@ -44,11 +37,3 @@ Leer hoe u animatietypen in PowerPoint-dia's kunt beheren met Aspose.Slides voor
 Leer hoe je animaties op een dia kunt herhalen met Aspose.Slides voor .NET. Deze stapsgewijze handleiding bevat broncode en duidelijke instructies voor het programmatisch toevoegen van boeiende animaties aan PowerPoint-presentaties.
 ### [Animatie terugdraaien op dia](./rewind-animation-on-slide/)
 Leer hoe u animaties in PowerPoint-dia's kunt terugdraaien met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding met complete broncodevoorbeelden om uw presentaties dynamischer te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

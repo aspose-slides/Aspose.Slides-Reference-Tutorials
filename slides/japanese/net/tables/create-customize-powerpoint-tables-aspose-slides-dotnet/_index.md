@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint テーブルを作成およびカスタマイズする
 
 ## 導入
@@ -127,11 +122,3 @@ cell.CellFormat.BorderRight.Width = 5;
 // 指定されたファイル名と形式でプレゼンテーションを保存します。
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

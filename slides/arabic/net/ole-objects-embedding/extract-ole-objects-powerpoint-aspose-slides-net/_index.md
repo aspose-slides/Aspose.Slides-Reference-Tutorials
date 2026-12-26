@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج كائنات OLE من PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -185,11 +180,3 @@ using Aspose.Slides;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لإدارة واستخراج كائنات OLE بكفاءة من عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

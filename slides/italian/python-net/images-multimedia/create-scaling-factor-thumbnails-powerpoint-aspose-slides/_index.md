@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare miniature con fattore di scala personalizzato in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -128,11 +123,3 @@ prossimi passi includono la sperimentazione di diverse forme e fattori di scala 
 - **Prova gratuita**: [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

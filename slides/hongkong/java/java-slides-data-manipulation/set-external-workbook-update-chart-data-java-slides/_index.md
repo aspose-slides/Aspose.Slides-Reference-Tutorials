@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定外部工作簿並更新圖表數據
-
 
 ## Java 投影片中設定外部工作簿並更新圖表資料的介紹
 
@@ -107,11 +100,3 @@ finally
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多文件和資源？
 
 有關詳細文檔和其他資源，請造訪 Aspose.Slides for Java 文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

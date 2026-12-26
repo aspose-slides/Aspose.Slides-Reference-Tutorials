@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare i valori dell'altezza del carattere locale in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -73,11 +67,3 @@ Sì, puoi ottenere una prova gratuita [Qui](https://releases.aspose.com/).
 Per supporto, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Dove posso acquistare una licenza per Aspose.Slides per Java?
 Puoi acquistare una licenza [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

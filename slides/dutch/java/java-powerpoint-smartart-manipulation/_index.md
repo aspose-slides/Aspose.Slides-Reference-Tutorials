@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt-manipulatie
-
 
 ## Invoering
 
@@ -79,11 +72,3 @@ Beheers de structuur van diagramindelingen in SmartArt met behulp van Java en As
 Leer hoe u knooppunten uit SmartArt in PowerPoint-presentaties op een efficiënte en programmatische manier verwijdert met Aspose.Slides voor Java.
 ### [Knooppunt op specifieke positie in SmartArt verwijderen](./remove-node-specific-position-smartart-java/)
 Leer hoe je een knooppunt op een specifieke positie in SmartArt verwijdert met Aspose.Slides voor Java. Verbeter moeiteloos de personalisatie van je presentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

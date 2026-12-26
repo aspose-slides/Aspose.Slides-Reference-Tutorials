@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überprüfen Sie die Präsentation, ohne sie in Java-Folien zu laden
-
 
 ## Einführung in die Überprüfung der Präsentation ohne Laden in Java-Folien
 
@@ -88,11 +81,3 @@ Absolut! Aspose.Slides für Java bietet eine breite Palette an Funktionen für d
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.Slides für Java zugreifen unter [Hier](https://reference.aspose.com/slides/java/). Diese Dokumentation hilft Ihnen dabei, die API und ihre Funktionen zu beherrschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

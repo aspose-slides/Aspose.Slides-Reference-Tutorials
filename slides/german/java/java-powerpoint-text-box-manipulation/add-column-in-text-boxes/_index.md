@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spalten in Textfeldern hinzufügen mit Aspose.Slides für Java
 
 ## Einführung
@@ -90,11 +84,3 @@ Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.
 Nein, für Aspose.Slides muss Microsoft Office nicht auf dem Computer installiert sein.
 ### Wo finde ich weitere Dokumentation zu Aspose.Slides für Java?
 Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

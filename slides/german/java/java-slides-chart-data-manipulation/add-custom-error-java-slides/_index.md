@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten Fehler in Java-Folien hinzufügen
-
 
 ## Einführung in das Hinzufügen benutzerdefinierter Fehlerbalken in Java-Folien mit Aspose.Slides
 
@@ -158,11 +151,3 @@ Sie können die Datenpunkte durchlaufen und für jeden Punkt benutzerdefinierte 
 ### Ist es möglich, Fehlerbalken für bestimmte Datenpunkte auszublenden?
 
 Ja, Sie können die Sichtbarkeit von Fehlerbalken für einzelne Datenpunkte steuern, indem Sie die `setVisible` Eigentum der `IErrorBarsFormat` Objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

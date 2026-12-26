@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффекты перехода слайдов
-
 
 ## Введение:
 
@@ -45,11 +38,3 @@
 узнайте, как задать тип морфинга перехода на слайдах с помощью Aspose.Slides для .NET. Пошаговое руководство с примерами кода. Улучшите свои презентации сейчас! 
 ### [Простые переходы слайдов](./simple-slide-transitions/)
 Узнайте, как улучшить презентации PowerPoint с помощью простых переходов слайдов с помощью Aspose.Slides для .NET. Пошаговое руководство с исходным кодом. Привлеките свою аудиторию захватывающими визуальными эффектами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

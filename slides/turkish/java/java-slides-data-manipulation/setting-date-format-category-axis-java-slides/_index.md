@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kategori Ekseninin Tarih Biçimini Ayarlama
-
 
 ## Java Slaytlarında Kategori Ekseninde Tarih Biçimini Ayarlamaya Giriş
 
@@ -147,11 +140,3 @@ Evet, aynı sunumdaki farklı grafiklerdeki kategori eksenleri için farklı tar
 ### Grafiğe daha fazla veri noktası nasıl eklerim?
 
 Grafiğe daha fazla veri noktası eklemek için şunu kullanın: `getDataPoints().addDataPointForLineSeries` Veri serisi üzerinde yöntem uygulayın ve veri değerlerini sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

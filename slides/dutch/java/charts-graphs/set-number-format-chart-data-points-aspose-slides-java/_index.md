@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u getalnotaties in grafiekgegevenspunten instelt met Aspose.Slides voor Java
 
 Heb je moeite met het opmaken van datapunten in grafieken met Java? Of je nu presentaties voorbereidt of precieze getalnotaties nodig hebt, deze tutorial helpt je bij het instellen en aanpassen van je grafiekdatapunten met Aspose.Slides. 
@@ -215,11 +210,3 @@ Klaar om dieper te duiken? Bekijk meer bronnen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze gids nuttig is geweest. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides 마스터하기: PowerPoint ActiveX 컨트롤 수정
 
 오늘날의 역동적인 디지털 환경에서 Microsoft PowerPoint 프레젠테이션을 사용자 지정하는 것은 매력적인 콘텐츠를 제작하는 데 필수적입니다. 대화형 교육 모듈을 개발하든 사용자 입력 기능을 통해 비즈니스 프레젠테이션을 개선하든, PowerPoint ActiveX 컨트롤을 수정하면 프레젠테이션의 기능을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 TextBox 텍스트와 버튼 캡션을 변경하고, 이미지를 대체하고, 슬라이드에서 ActiveX 컨트롤의 위치를 변경하거나 제거하는 방법을 살펴봅니다.
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save():
 - "Python용 Aspose.Slides"
 - "PowerPoint에서 텍스트 상자 텍스트 변경"
 - "ActiveX 컨트롤의 이미지 대체"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

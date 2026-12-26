@@ -36,11 +36,6 @@ url: /ko/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 전환에서 오디오 PowerPoint 추출 (Aspose Slides 사용)
 
 슬라이드 전환에서 **오디오 PowerPoint** 파일을 추출해야 한다면, 여기가 바로 정답입니다. 이 튜토리얼에서는 Aspose Slides for Java를 사용해 전환에 연결된 사운드를 추출하는 정확한 단계를 안내합니다. 마지막까지 따라오면 해당 오디오 바이트를 프로그래밍 방식으로 가져와 Java 애플리케이션 어디서든 재사용할 수 있습니다.
@@ -207,12 +202,3 @@ A: PPTX 파일이 손상되지 않았는지, 전환에 실제로 오디오가 �
 - [Aspose.Slides for Java를 사용한 PowerPoint 하이퍼링크에서 오디오 추출&#58; 완전 가이드](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Aspose.Slides Java를 사용한 PowerPoint 타임라인에서 오디오 추출&#58; 단계별 가이드](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [슬라이드 전환 추가 – Aspose.Slides for Java 튜토리얼](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

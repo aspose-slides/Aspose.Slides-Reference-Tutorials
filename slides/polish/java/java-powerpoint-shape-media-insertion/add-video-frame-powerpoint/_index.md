@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj klatkę wideo w programie PowerPoint
 
 ## Wstęp
@@ -68,11 +62,3 @@ Możesz dostosować wymiary i współrzędne klatki wideo, modyfikując parametr
 Tak, możesz ustawić tryb odtwarzania i głośność klatki wideo według własnych preferencji.
 ### Gdzie mogę znaleźć więcej pomocy i zasobów dotyczących Aspose.Slides?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy, dokumentacji i wsparcia społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

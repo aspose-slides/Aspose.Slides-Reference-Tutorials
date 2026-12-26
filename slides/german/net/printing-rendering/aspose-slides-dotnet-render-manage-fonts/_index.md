@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwenden Sie Aspose.Slides für .NET zum Rendern und Verwalten von PowerPoint-Folien
 
 ## Einführung
@@ -175,11 +170,3 @@ Erfahren Sie mehr über Aspose.Slides:
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Experimentieren Sie ruhig und integrieren Sie diese Lösungen in Ihre Projekte. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

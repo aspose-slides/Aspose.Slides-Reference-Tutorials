@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 슬라이드 및 노트 보기 마스터하기: Aspose.Slides .NET을 사용하여 PowerPoint에서 확대/축소 수준 설정 및 사용자 지정
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션의 확대/축�
 - **무료 체험**: 테스트 기능 [무료 체험판](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 평가를 위한 임시 라이센스를 얻으십시오. [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere collegamenti ipertestuali al testo nelle diapositive .NET utilizzando Aspose.Slides per una maggiore interattività
 
 ## Introduzione
@@ -153,11 +148,3 @@ A: Verifica l'URL e assicurati che sia formattato correttamente. Controlla l'acc
 - **Supporto:** [Unisciti al forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti aiuterà ad aggiungere collegamenti ipertestuali in modo efficace, rendendo le tue presentazioni più dinamiche e ricche di risorse. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa đoạn thẳng khỏi hình dạng hình học trong PowerPoint
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](ht
 Có, bạn cần giấy phép để có đầy đủ chức năng. Bạn có thể mua một giấy phép [đây](https://purchase.aspose.com/buy) hoặc xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thêm tài liệu về Aspose.Slides cho Java ở đâu?
 Tài liệu toàn diện có sẵn [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

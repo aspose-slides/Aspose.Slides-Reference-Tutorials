@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Eksenden Değerleri ve Birim Ölçeğini Alın
-
 
 ## Java Slaytlarında Eksenden Değerleri ve Birim Ölçeği Almaya Giriş
 
@@ -130,11 +123,3 @@ Evet, ticari projelerde Aspose.Slides for Java'yı kullanabilirsiniz. Çeşitli 
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Kapsamlı dokümanları ve ek kaynakları şu adreste bulabilirsiniz: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Web sitesi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

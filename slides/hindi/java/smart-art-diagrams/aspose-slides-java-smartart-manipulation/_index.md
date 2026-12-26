@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: प्रस्तुतियों में स्मार्टआर्ट जोड़ना और उसमें बदलाव करना
 
 ## परिचय
@@ -205,11 +200,3 @@ try {
 - [निःशुल्क परीक्षण जानकारी](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

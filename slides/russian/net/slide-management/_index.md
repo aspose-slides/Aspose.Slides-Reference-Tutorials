@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению слайдами PowerPoint для Aspose.Slides .NET
 
 Освойте манипуляцию слайдами с помощью наших подробных учебных пособий Aspose.Slides .NET. Эти пошаговые руководства показывают, как создавать новые слайды, копировать слайды между презентациями, управлять макетом слайдов и мастер-слайдами, а также программно организовывать презентации PowerPoint. Каждое учебное пособие включает рабочие примеры кода C#, заметки по реализации и рекомендации, которые помогут вам создавать приложения, эффективно управляющие многослайдовыми презентациями с помощью чистого, поддерживаемого кода.
@@ -74,11 +69,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

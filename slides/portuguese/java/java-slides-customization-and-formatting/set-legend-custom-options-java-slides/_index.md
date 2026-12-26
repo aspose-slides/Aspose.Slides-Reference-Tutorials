@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir opções personalizadas de legenda em slides Java
-
 
 ## Introdução às opções personalizadas de legendas definidas em slides Java
 
@@ -139,11 +132,3 @@ Você pode ajustar o tamanho da legenda usando o `setWidth` e `setHeight` métod
 ## Posso personalizar outros atributos de legenda?
 
 Sim, você pode personalizar vários atributos da legenda, como estilo da fonte, borda, cor de fundo e muito mais. Explore a documentação do Aspose.Slides para obter informações detalhadas sobre como personalizar ainda mais as legendas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

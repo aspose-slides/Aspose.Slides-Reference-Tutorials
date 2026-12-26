@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustawianie pozycji osi wykresu w Aspose.Slides dla Java
 
 ## Wstęp
@@ -139,11 +134,3 @@ Eksperymentuj z różnymi typami wykresów i konfiguracjami, aby zobaczyć, co n
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Slides za darmo](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

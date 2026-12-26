@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie den Diagrammdatenquellentyp mit Aspose.Slides für .NET ab
 
 ## Einführung
@@ -111,11 +106,3 @@ Speichern Sie die Präsentation abschließend, nachdem Sie alle Änderungen vorg
 ```csharp
 pres.Save(dataDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

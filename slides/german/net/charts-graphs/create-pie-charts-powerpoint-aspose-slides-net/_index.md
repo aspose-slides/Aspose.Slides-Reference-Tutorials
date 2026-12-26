@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Kreisdiagramm in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ Zur weiteren Erkundung:
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieses Tutorial hilft Ihnen, Ihre Präsentationen mit Aspose.Slides zu verbessern. Probieren Sie die Funktionen aus und entdecken Sie die Möglichkeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

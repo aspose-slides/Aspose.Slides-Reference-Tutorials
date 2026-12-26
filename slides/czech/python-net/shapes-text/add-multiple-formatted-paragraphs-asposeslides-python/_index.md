@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat a formátovat více odstavců v PowerPointu pomocí Aspose.Slides pro Python
 
 Vytváření dynamických a vizuálně poutavých prezentací v PowerPointu lze výrazně vylepšit programově přidáváním a formátováním textu. Tento tutoriál vás provede používáním Aspose.Slides pro Python k přidání více odstavců s vlastním formátováním do snímků, což zefektivní tvorbu prezentací nebo integraci aplikací.
@@ -177,11 +172,3 @@ A5: Pro optimalizaci výkonu používejte techniky správy zdrojů, jako je likv
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Příklady na GitHubu**Prozkoumejte příklady kódu v repozitáři GitHub od Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

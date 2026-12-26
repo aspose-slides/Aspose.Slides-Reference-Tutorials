@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide vào cuối bài thuyết trình hiện có
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -104,11 +97,3 @@ Có, Aspose.Slides hỗ trợ nhiều định dạng PowerPoint, bao gồm PPT, 
 ### Tôi có thể chỉnh sửa nội dung slide bằng Aspose.Slides không?
 
 Chắc chắn rồi! Aspose.Slides cho phép bạn không chỉ sao chép các slide mà còn có thể thao tác nội dung của chúng, chẳng hạn như văn bản, hình ảnh, hình dạng và hoạt ảnh, theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

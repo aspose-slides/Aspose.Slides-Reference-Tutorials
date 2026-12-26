@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompozit geometriai alakzatok elsajátítása prezentációkban
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, kipróbálhatod az Aspose.Slides for .NET-et a következővel: [ingyenes p
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért és segítségért.
 ### K: Vásárolhatok ideiglenes jogosítványt?
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

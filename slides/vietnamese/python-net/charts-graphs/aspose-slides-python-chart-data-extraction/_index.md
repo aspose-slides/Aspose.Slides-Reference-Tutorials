@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động trích xuất dữ liệu biểu đồ PowerPoint với Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ A5: Kiểm tra cấu trúc bản trình bày, đảm bảo mọi phụ thuộc �
 - **Dùng thử miễn phí**:Bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng.
 - **Giấy phép tạm thời**: Nhận giấy phép tạm thời để mở khóa tất cả các tính năng.
 - **Ủng hộ**: Truy cập diễn đàn cộng đồng Aspose để được hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

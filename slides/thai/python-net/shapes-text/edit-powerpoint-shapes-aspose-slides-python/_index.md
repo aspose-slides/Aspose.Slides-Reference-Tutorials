@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แก้ไขรูปทรง PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ import aspose.pydrawing as drawing
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/python-net/).
 - **การจัดซื้อและการออกใบอนุญาต**เยี่ยม [การซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับตัวเลือกการออกใบอนุญาต
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

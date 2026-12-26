@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 퍼널 차트
-
 
 ## Java 슬라이드의 퍼널 차트 소개
 
@@ -152,11 +145,3 @@ finally
 ### Java용 Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides 사용에 대한 더 많은 예제와 자세한 문서는 다음에서 찾을 수 있습니다. [선적 서류 비치](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

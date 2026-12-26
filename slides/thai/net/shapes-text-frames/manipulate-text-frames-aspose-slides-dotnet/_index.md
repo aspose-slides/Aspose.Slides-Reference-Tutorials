@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการกรอบข้อความใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 คุณเคยเผชิญกับความท้าทายในการปรับกรอบข้อความภายในโปรแกรมการนำเสนอ PowerPoint หรือไม่ ไม่ว่าจะสร้างรายงานอัตโนมัติหรือปรับแต่งเทมเพลต การปรับแต่งการนำเสนอสามารถประหยัดเวลาและเพิ่มประสิทธิภาพได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ .NET** เพื่อโหลดไฟล์ PowerPoint และปรับคุณสมบัติของกรอบข้อความได้อย่างราบรื่น
@@ -120,11 +115,3 @@ shape2.TextFrame.TextFrameFormat.KeepTextFlat = true;
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace v PowerPointu v Javě a manipulace s tvary
-
 
 ## Zavedení
 
@@ -98,11 +91,3 @@ Naučte se, jak pomocí Aspose.Slides pro Javu aplikovat efekty Duotone na obrá
 Naučte se v tomto podrobném tutoriálu, jak vkládat video snímky do PowerPointu pomocí Aspose.Slides pro Javu. Snadno vylepšete své prezentace.
 ### [Extrahování dat vložených souborů z objektu OLE v PowerPointu](./extract-embedded-file-data-ole-object-powerpoint/)
 Naučte se, jak extrahovat vložená data souborů z prezentací v PowerPointu pomocí Aspose.Slides pro Javu a vylepšit tak možnosti správy dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

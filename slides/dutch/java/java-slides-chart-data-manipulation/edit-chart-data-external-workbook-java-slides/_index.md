@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekgegevens bewerken in een externe werkmap in Java Slides
-
 
 ## Inleiding tot het bewerken van grafiekgegevens in een externe werkmap in Java Slides
 
@@ -111,11 +104,3 @@ U kunt de code aanpassen om verschillende externe werkmapindelingen te verwerken
 ### Hoe kan ik dit proces automatiseren voor meerdere presentaties?
 
 U kunt een lus maken om meerdere presentaties te verwerken, waarbij u iedere presentatie laadt, de gewenste wijzigingen aanbrengt en de gewijzigde presentaties één voor één opslaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

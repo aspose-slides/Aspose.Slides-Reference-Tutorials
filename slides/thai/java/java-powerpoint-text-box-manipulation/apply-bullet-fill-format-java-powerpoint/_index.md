@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้รูปแบบเติมหัวข้อย่อยอย่างมีประสิทธิภาพใน Java PowerPoint
 
 ## การแนะนำ
@@ -98,11 +92,3 @@ if (bulletFormatEffective.getType() != BulletType.None) {
 ใช่ Aspose.Slides สำหรับ Java นำเสนอ API สำหรับการบูรณาการบนคลาวด์
 ### ฉันสามารถทดลองใช้ Aspose.Slides สำหรับ Java ก่อนซื้อได้หรือไม่
 ใช่ คุณสามารถเริ่มต้นด้วย [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อประเมินคุณสมบัติของมัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

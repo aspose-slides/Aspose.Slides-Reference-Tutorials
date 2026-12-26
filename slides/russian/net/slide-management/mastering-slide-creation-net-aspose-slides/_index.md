@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания слайдов в .NET с использованием Aspose.Slides
 
 ## Введение
@@ -250,11 +245,3 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 
 3. **Есть ли поддержка других языков программирования, помимо C#?**  
    Хотя Aspose.Slides изначально разрабатывался для использования с C#, его можно интегрировать в проекты, использующие другие поддерживаемые языки, например VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

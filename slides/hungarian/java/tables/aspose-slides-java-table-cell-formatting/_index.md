@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Táblázatcellák formázásának mesteri lépései PowerPointban
 
 ## Hogyan állítsuk be a táblázatcellák betűmagasságát, szövegigazítását és függőleges típusát az Aspose.Slides for Java használatával?
@@ -213,11 +208,3 @@ Készen állsz arra, hogy ezeket a technikákat a gyakorlatba is átültesd? Kez
 
 1. **Hogyan módosíthatom a táblázatcellákban lévő összes szöveg betűméretét?**
    - Használat `PortionFormat.setFontHeight()` a kívánt betűmagasság beállításához az összes cellában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

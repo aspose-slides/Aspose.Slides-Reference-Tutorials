@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Interruption Token Handling with Aspose.Slides Java
 
 ## Introduction
@@ -173,11 +168,3 @@ Explore further by experimenting with different interruption scenarios or integr
 - **Purchase:** [Buy Aspose.Slides](https://purchase.aspose.com/buy)
 - **Free Trial:** [Get Started with Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

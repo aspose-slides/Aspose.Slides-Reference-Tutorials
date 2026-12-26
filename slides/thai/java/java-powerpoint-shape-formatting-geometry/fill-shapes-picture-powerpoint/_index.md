@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมรูปร่างด้วยรูปภาพใน PowerPoint
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ Aspose.Slides สำหรับ Java สร้างการนำเสนอ
 Aspose.Slides สำหรับ Java รองรับรูปแบบภาพหลากหลาย เช่น JPEG, PNG, GIF, BMP และ TIFF เป็นต้น
 ### ฉันสามารถใช้เอฟเฟ็กต์กับรูปร่างที่เติมสีแล้วได้ไหม
 ใช่ Aspose.Slides สำหรับ Java มี API ที่ครอบคลุมในการใช้เอฟเฟ็กต์ต่างๆ เช่น เงา การสะท้อน และการหมุน 3 มิติ กับรูปทรงที่เต็มไปด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

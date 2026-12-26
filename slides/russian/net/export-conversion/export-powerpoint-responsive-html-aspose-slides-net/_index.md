@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт PowerPoint в адаптивный HTML с помощью Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -141,11 +136,3 @@ A: Проверьте документацию или форумы, наприм
 - **Покупка**: Варианты лицензирования можно найти на [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии от [Загрузки Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: Запросите временную лицензию для доступа к полным функциям по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan alkalmazzunk színátmenetes kitöltést alakzatokra az Aspose.Slides Java használatával
 A vizuálisan vonzó prezentációk készítése elengedhetetlen, akár egy ötletet mutatsz be, akár a munkádat mutatod be. A PowerPoint-diák egyik módja a színátmenetes kitöltések alkalmazása az alakzatokra. Ebben az oktatóanyagban megvizsgáljuk, hogyan használhatod az Aspose.Slides for Java könyvtárat lenyűgöző színátmenetes kitöltések alkalmazásához egy ellipszis alakzatra egy PowerPoint-prezentációban.
 
@@ -168,11 +163,3 @@ A5: Nyújtsd ki a kezed a következőn keresztül: [Aspose Támogatási Fórum](
 - **Dokumentáció:** Tudjon meg többet az Aspose.Slides funkcióiról itt: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Kiadások](https://releases.aspose.com/slides/java/).
 - **Licenc vásárlása:** Vásároljon licencet kereskedelmi használatra a következő címen: [Az Aspose beszerzési oldala](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

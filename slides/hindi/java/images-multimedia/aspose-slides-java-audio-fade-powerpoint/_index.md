@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में ऑडियो फ़ेड अवधि में महारत हासिल करना
 
 ## परिचय
@@ -178,11 +173,3 @@ A: Aspose.Slides आपको वॉल्यूम गुण सेट कर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java का लाभ उठाकर, आप प्रोफेशनल-ग्रेड ऑडियो ट्रांज़िशन के साथ गतिशील और आकर्षक प्रेजेंटेशन बना सकते हैं। लाइब्रेरी की क्षमताओं में गहराई से गोता लगाएँ और इसकी पूरी क्षमता को अनलॉक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

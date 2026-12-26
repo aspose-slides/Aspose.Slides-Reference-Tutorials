@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo convertir presentaciones de PowerPoint (PPT) a formato SWF con Aspose.Slides para .NET
 
 ## Introducción
@@ -188,11 +183,3 @@ Convertir presentaciones de PowerPoint a SWF con Aspose.Slides para .NET ofrece 
 - **Prueba gratuita:** Pruebe Aspose.Slides con una versión de prueba gratuita [aquí](https://releases.aspose.com/slides/net/).
 - **Licencia temporal:** Solicitalo [aquí](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte:** Para consultas, visite el [foro de soporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Font PowerPoint: Panduan Lengkap untuk Memodifikasi Paragraf dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A: Pastikan font yang ditentukan terinstal di sistem Anda atau dapat diakses ole
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat. Jika Anda memiliki pertanyaan atau memerlukan bantuan lebih lanjut, jangan ragu untuk menghubungi kami melalui forum dukungan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

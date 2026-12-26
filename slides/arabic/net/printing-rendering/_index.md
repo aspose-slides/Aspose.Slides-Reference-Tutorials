@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس الطباعة والعرض التقديمي في PowerPoint لـ Aspose.Slides .NET
 
 توفر دروسنا التعليمية للطباعة والعرض التقديمي إرشادات شاملة لتحويل محتوى PowerPoint إلى صيغ إخراج متنوعة باستخدام Aspose.Slides في .NET. توضح هذه الأدلة العملية كيفية عرض الشرائح كصور، وإنشاء مطبوعات عالية الجودة، وإنشاء صور مصغرة، والتحكم في إعدادات دقة وجودة العرض التقديمي. يتضمن كل درس أمثلة كاملة على أكواد C# لحالات العرض التقديمي الشائعة، مما يساعدك على بناء تطبيقات قوية قادرة على إعادة إنتاج صور العروض التقديمية بدقة عبر وسائط إخراج مختلفة.
@@ -44,11 +39,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

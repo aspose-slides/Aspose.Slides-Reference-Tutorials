@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट के लिए दूसरा प्लॉट विकल्प
-
 
 ## जावा स्लाइड्स में चार्ट के लिए द्वितीय प्लॉट विकल्पों का परिचय
 
@@ -101,11 +94,3 @@ The `PieSplitBy` प्रॉपर्टी यह नियंत्रित 
 ### मैं पाई ऑफ पाई चार्ट में विभाजन की स्थिति कैसे निर्धारित करूं?
 
 आप पाई ऑफ पाई चार्ट में विभाजन की स्थिति निर्धारित करने के लिए निम्न का उपयोग कर सकते हैं: `setPieSplitPosition` विधि। वांछित स्थिति निर्दिष्ट करने के लिए मान समायोजित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bố cục trang chiếu PowerPoint với Aspose.Slides cho Python
 Tạo các bài thuyết trình PowerPoint năng động và hấp dẫn về mặt hình ảnh là điều tối quan trọng trong bối cảnh chuyên nghiệp ngày nay, nơi mà giao tiếp hiệu quả có thể tạo nên hoặc phá vỡ thông điệp của bạn. Bằng cách sử dụng các bố cục slide khác nhau một cách chiến lược, bạn có thể cải thiện đáng kể các slide của mình. Nếu bạn đang tìm cách thêm các slide bố cục tùy chỉnh vào các bài thuyết trình PowerPoint của mình bằng Aspose.Slides for Python, hướng dẫn này được thiết kế riêng cho bạn. Hãy cùng tìm hiểu cách bạn có thể sắp xếp hợp lý việc tạo slide một cách dễ dàng và linh hoạt.
 
@@ -144,11 +139,3 @@ Khám phá các tài nguyên này để tìm hiểu sâu hơn về các chức n
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 Hãy thoải mái khám phá những tài nguyên này và nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a imbuto in Java Slides
-
 
 ## Introduzione alla creazione di un grafico a imbuto in Aspose.Slides per Java
 
@@ -145,11 +138,3 @@ Sì, puoi aggiungere ulteriori punti dati e categorie al grafico a imbuto estend
 ### Posso esportare il grafico in formati diversi, come PDF o immagine?
 
 Sì, Aspose.Slides per Java consente di esportare la presentazione con il grafico a imbuto in vari formati, tra cui PDF, formati immagine e altro ancora. È possibile utilizzare `SaveFormat` opzioni per specificare il formato di output desiderato durante il salvataggio della presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

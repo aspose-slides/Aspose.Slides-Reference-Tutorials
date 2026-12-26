@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger, manipuler et enregistrer des présentations PowerPoint avec Aspose.Slides Java
 
 Dans le monde numérique actuel, créer des présentations dynamiques est essentiel pour les professionnels, les enseignants et les créateurs de contenu. Modifier des fichiers PowerPoint par programmation peut s'avérer complexe sans les outils appropriés. Ce guide complet vous explique comment utiliser Aspose.Slides Java pour charger, manipuler et enregistrer des présentations PowerPoint en toute simplicité.
@@ -171,11 +166,3 @@ Envisagez d'explorer des fonctionnalités plus avancées d'Aspose.Slides telles 
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

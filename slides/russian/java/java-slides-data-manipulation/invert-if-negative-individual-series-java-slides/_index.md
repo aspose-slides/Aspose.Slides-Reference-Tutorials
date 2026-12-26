@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Инвертировать, если отрицательно для отдельных серий в Java Slides
-
 
 ## Введение в Invert If Negative для отдельных рядов в Java Slides
 
@@ -139,11 +132,3 @@ finally
 ### Где я могу получить доступ к документации Aspose.Slides для Java?
 
 Документацию по Aspose.Slides для Java можно получить по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

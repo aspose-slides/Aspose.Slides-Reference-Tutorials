@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Boeiende presentaties maken met Aspose.Slides voor Java
 
 In de huidige digitale wereld is het maken van visueel aantrekkelijke en interactieve presentaties cruciaal om het publiek effectief te boeien. Deze uitgebreide gids begeleidt je bij het gebruik ervan. **Aspose.Slides voor Java** om animaties en vormen toe te voegen aan uw presentatieprojecten, waardoor ze dynamischer en boeiender worden.
@@ -229,11 +224,3 @@ Je hebt nu geleerd hoe je presentaties kunt verbeteren met behulp van **Aspose.S
 - "Aspose.Slides voor Java"
 - "Java-presentaties"
 - "dynamische dia's"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

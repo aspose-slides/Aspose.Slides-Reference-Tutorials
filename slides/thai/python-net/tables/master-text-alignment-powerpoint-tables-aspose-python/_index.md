@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดตำแหน่งข้อความแนวตั้งในตาราง PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ A5: จัดการทรัพยากรอย่างมีประส�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางสู่การสร้างงานนำเสนอที่น่าดึงดูดใจด้วย Aspose.Slides สำหรับ Python วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter apresentações do PowerPoint em GIFs usando o Aspose.Slides para Java
 
 ## Introdução
@@ -145,11 +140,3 @@ Explore mais recursos da biblioteca Aspose.Slides para liberar ainda mais potenc
 - **Teste gratuito:** [Versão de avaliação](https://releases.aspose.com/slides/java/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

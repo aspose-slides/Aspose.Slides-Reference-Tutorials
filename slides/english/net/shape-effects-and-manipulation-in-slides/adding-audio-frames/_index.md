@@ -7,12 +7,6 @@ weight: 14
 url: /net/shape-effects-and-manipulation-in-slides/adding-audio-frames/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Audio Frames to Presentation Slides using Aspose.Slides
 
 ## Introduction
@@ -71,11 +65,3 @@ Yes, you can explore the features of Aspose.Slides for .NET with the [free trial
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) to seek assistance and engage with the community.
 ### How do I purchase Aspose.Slides for .NET?
 You can purchase the library from the [Aspose store](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

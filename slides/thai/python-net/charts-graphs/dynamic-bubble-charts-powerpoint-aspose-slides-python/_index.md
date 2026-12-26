@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิฟองแบบไดนามิกที่น่าทึ่งใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะสร้างแผนภูมิฟองแบบไดนามิกที่น่าสนใจซึ่งจะช่วยเพิ่มประสิทธิภาพในการนำเสนอข้อมูลของคุณ ขอให้สนุกกับการสร้างแผนภูมิ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

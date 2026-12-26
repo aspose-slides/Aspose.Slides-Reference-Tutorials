@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videos in PowerPoint mit Aspose.Slides Python zuschneiden und einbetten: Eine vollständige Anleitung
 
 ## Einführung
@@ -158,11 +153,3 @@ Sie wissen nun, wie Sie Videos mit Aspose.Slides für Python zuschneiden und in 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Tauchen Sie ein, erkunden Sie die Möglichkeiten und verbessern Sie Ihre Präsentationen mit Aspose.Slides für Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

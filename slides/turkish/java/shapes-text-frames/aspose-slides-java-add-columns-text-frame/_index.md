@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Metin Çerçevelerine Sütunlar Nasıl Eklenir: Adım Adım Kılavuz
 
 Sunumların dinamik dünyasında, verimliliği ve özelleştirmeyi artırmak hayati önem taşır. PowerPoint'te metin düzenlerini ayarlamak, sunumunuzun etkinliğini önemli ölçüde artırabilir. Bu kılavuz, şunları kullanarak size yol gösterecektir: **Java için Aspose.Slides** Sunum nesnesini elden çıkararak uygun kaynak yönetimini sağlarken bir sunum slaydı içindeki bir metin çerçevesine sütunlar eklemek.
@@ -176,11 +171,3 @@ Uygulamaya hazır mısınız? Dalın, deneyin ve gelişmiş metin düzeni ve etk
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides for Java'yı kullanarak PowerPoint sunumlarınızı geliştirmeye hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

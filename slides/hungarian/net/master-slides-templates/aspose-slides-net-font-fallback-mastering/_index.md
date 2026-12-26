@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-helyettesítés elsajátítása prezentációkban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -204,11 +199,3 @@ Készen állsz alkalmazni a tanultakat? Merülj el mélyebben kísérletezve ös
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el alkalmazni ezeket a technikákat még ma, és emelje prezentációi színvonalát az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

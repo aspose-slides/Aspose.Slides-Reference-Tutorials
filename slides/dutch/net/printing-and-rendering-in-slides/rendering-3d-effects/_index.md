@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-effecten onder de knie krijgen - Aspose.Slides-zelfstudie
 
 ## Invoering
@@ -85,11 +79,3 @@ Verken de Aspose.Slides-documentatie [hier](https://reference.aspose.com/slides/
 Ja, u kunt een gratis proefversie van Aspose.Slides downloaden [hier](https://releases.aspose.com/).
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 Bezoek het Aspose.Slides forum [hier](https://forum.aspose.com/c/slides/11) voor steun en hulp van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć style szkicu w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -200,11 +195,3 @@ Gratulacje! Nauczyłeś się, jak tworzyć kształty w stylu szkicu w programie 
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/java/).
 - **Zakup**:Kup licencję do użytku komercyjnego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

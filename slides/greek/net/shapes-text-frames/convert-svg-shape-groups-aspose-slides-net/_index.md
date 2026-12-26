@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετασχηματισμός των παρουσιάσεών σας: Μετατρέψτε εικόνες SVG σε ομάδες σχημάτων χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -30,7 +25,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εξαρτήσεις
 - **Aspose.Slides για .NET**Αυτή η βιβλιοθήκη είναι απαραίτητη για τον προγραμματιστικό χειρισμό αρχείων PowerPoint. Βεβαιωθείτε ότι έχετε την έκδοση 21.7 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Ένα περιβάλλον ανάπτυξης που υποστηρίζει C# (π.χ., Visual Studio).
 - Βασικές γνώσεις προγραμματισμού .NET.
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/net/).
 - **Αγορά και Δωρεάν Δοκιμή**Επίσκεψη [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy) για περισσότερες πληροφορίες σχετικά με την απόκτηση αδειών χρήσης.
 - **Υποστήριξη**Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

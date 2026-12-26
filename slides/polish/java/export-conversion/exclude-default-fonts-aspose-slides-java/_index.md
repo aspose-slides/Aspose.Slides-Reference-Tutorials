@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wykluczyć domyślne czcionki z konwersji HTML za pomocą Aspose.Slides dla Java
 ## Wstęp
 Podczas konwersji prezentacji do HTML, utrzymanie niestandardowych czcionek jest kluczowe ze względu na domyślne ustawienia czcionek. Ten przewodnik pokazuje, jak Aspose.Slides dla Java może pomóc Ci wykluczyć te ustawienia domyślne i zapewnić spójną typografię na różnych platformach.
@@ -123,11 +118,3 @@ Eksperymentuj z różnymi wykluczeniami czcionek i zobacz, jak wpływają one na
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

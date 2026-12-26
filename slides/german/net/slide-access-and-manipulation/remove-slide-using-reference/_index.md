@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie über Referenz löschen
-
 
 Als erfahrener SEO-Autor biete ich Ihnen hier eine umfassende Anleitung zur Verwendung von Aspose.Slides für .NET zum Löschen einer Folie aus einer PowerPoint-Präsentation. In dieser Schritt-für-Schritt-Anleitung unterteilen wir den Prozess in überschaubare Schritte, damit Sie ihn problemlos nachvollziehen können. Also los geht’s!
 
@@ -109,11 +102,3 @@ Wenn Sie auf Probleme stoßen oder Fragen haben, können Sie Hilfe von der Aspos
 
 ### Kann ich das Löschen einer Folie mit Aspose.Slides für .NET rückgängig machen?
 Sobald eine Folie entfernt wurde, lässt sich dies nicht mehr so einfach rückgängig machen. Es ist ratsam, vor solchen Änderungen Sicherungskopien Ihrer Präsentationen zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,11 +38,6 @@ url: /hu/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjunk hozzá kördiagramot egy prezentációhoz az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -241,12 +236,3 @@ A: Igen, a `aspose-slides` Maven artefaktus a teljes diagrammotorral rendelkezik
 - [Hogyan testre szabjuk a kördiagram színeit Java-ban az Aspose.Slides segítségével – Teljes útmutató](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Kördiagramon belüli kördiagram létrehozása Java-ban az Aspose.Slides segítségével: Átfogó útmutató](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Diagramok animálása PowerPointban az Aspose.Slides for Java segítségével – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

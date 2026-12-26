@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين وحدات الماكرو VBA في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في بيئة الأعمال المتسارعة اليوم، يُمكن لأتمتة المهام المتكررة أن تُحسّن الإنتاجية بشكل كبير وتوفر الوقت. إحدى الطرق الفعّالة لتحقيق ذلك هي تضمين وحدات ماكرو Visual Basic for Applications (VBA) في شرائح PowerPoint باستخدام Aspose.Slides لـ Java. سيرشدك هذا البرنامج التعليمي خلال عملية إنشاء كائن عرض تقديمي، وإضافة مشاريع VBA، وتكوينها بالمراجع اللازمة، وحفظ العرض التقديمي النهائي المُفعّل بوحدات الماكرو بتنسيق PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

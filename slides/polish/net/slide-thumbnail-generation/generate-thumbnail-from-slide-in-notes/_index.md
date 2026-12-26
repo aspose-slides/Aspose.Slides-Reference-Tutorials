@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj miniaturę ze slajdu w notatkach
-
 
 świecie nowoczesnych prezentacji króluje treść wizualna. Tworzenie atrakcyjnych slajdów jest niezbędne do skutecznej komunikacji. Jednym ze sposobów na ulepszenie prezentacji jest generowanie miniatur ze slajdów, zwłaszcza gdy chcesz podkreślić konkretne szczegóły lub udostępnić przegląd. Aspose.Slides for .NET to potężne narzędzie, które może pomóc Ci to osiągnąć bezproblemowo. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces generowania miniatur ze slajdów w sekcji notatek prezentacji przy użyciu Aspose.Slides for .NET.
 
@@ -122,11 +115,3 @@ Oczywiście! Aspose.Slides dla .NET udostępnia opcje dostosowywania wyglądu mi
 
 ### Gdzie mogę uzyskać pomoc lub dalsze wsparcie dotyczące Aspose.Slides dla .NET?
 Pomoc i zaangażowanie społeczności Aspose można znaleźć na stronie [Forum wsparcia Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

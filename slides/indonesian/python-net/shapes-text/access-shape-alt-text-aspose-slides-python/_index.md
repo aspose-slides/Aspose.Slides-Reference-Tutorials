@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Teks Alternatif Bentuk di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Siap untuk menerapkan keterampilan baru Anda? Terapkan solusi ini pada proyek An
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk mengotomatiskan dan menyempurnakan presentasi Anda dengan Aspose.Slides, dan jangan ragu untuk menghubungi komunitas untuk mendapatkan dukungan atau berbagi kisah sukses Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

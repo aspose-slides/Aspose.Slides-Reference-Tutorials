@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo exportar texto de PowerPoint a HTML con Aspose.Slides y Python: guía paso a paso
 
 ## Introducción
@@ -180,11 +175,3 @@ Siguiendo esta guía, ha aprendido a exportar texto de diapositivas de PowerPoin
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía te proporciona los conocimientos necesarios para aprovechar Aspose.Slides para Python en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

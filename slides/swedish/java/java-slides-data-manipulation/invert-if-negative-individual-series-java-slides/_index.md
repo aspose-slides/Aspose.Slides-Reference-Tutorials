@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertera om negativt för enskilda serier i Java-bilder
-
 
 ## Introduktion till att invertera om negativt för individuella serier i Java-bilder
 
@@ -139,11 +132,3 @@ Ja, du kan anpassa utseendet på de inverterade datapunkterna. Aspose.Slides fö
 ### Var kan jag komma åt dokumentationen för Aspose.Slides för Java?
 
 Du kan komma åt dokumentationen för Aspose.Slides för Java på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

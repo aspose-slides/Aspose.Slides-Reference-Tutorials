@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přizpůsobit písmo legendy v grafech .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -177,11 +172,3 @@ Rozhodně! Knihovna se bez problémů integruje i do webových aplikací.
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě poutavějších prezentací přizpůsobením legend grafů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

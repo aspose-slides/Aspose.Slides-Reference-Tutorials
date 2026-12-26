@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng văn bản bên trong hàng bảng trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose bằn
 Có, bạn có thể mua giấy phép từ [trang mua hàng](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java hỗ trợ những định dạng tệp nào?
 Aspose.Slides for Java hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX, ODP, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

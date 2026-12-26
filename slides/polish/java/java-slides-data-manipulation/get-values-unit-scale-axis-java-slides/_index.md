@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wartości i skalę jednostek z osi w slajdach Java
-
 
 ## Wprowadzenie do pobierania wartości i skali jednostek z osi w slajdach Java
 
@@ -130,11 +123,3 @@ Tak, możesz używać Aspose.Slides for Java w projektach komercyjnych. Oferuje 
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację i dodatkowe zasoby można znaleźć na stronie [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) strona internetowa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

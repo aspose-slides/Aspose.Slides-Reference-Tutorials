@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में मौजूदा चार्ट
-
 
 ## Aspose.Slides for Java का उपयोग करके Java स्लाइड्स में मौजूदा चार्ट का परिचय
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### क्या चार्ट से किसी श्रृंखला को हटाने का कोई तरीका है?
 
 हां, आप इसका उपयोग करके चार्ट से किसी श्रृंखला को हटा सकते हैं `chart.getChartData().getSeries().removeAt(index)` विधि, जहां `index` वह श्रृंखला का सूचकांक है जिसे आप हटाना चाहते हैं.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

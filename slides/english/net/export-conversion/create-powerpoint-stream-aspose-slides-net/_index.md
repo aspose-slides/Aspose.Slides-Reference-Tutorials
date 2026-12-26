@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save a PowerPoint Presentation as a Stream Using Aspose.Slides for .NET
 
 ## Introduction
@@ -193,11 +188,3 @@ Explore these resources for more information and support:
 - **Free Trial**: [Get Started with Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

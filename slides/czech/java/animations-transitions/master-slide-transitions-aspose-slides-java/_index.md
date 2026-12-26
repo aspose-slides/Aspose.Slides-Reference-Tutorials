@@ -53,11 +53,6 @@ url: /cs/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrovské přechody snímků v Javě pomocí Aspose.Slides
 
 **Category**: Animace a přechody  
@@ -184,11 +179,3 @@ Nyní víte **jak nastavit přechody** v PowerPointu pomocí Aspose.Slides pro J
 - [Vytvořte dynamický PowerPoint v Javě – Průvodce typy animací Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven – Mistrovské pokročilé animace snímků v Javě](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Vytvořte prezentaci programově v Javě – Automatizujte přechody PowerPointu pomocí Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

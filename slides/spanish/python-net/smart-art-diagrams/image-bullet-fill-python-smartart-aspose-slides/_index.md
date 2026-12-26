@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación del relleno de viñetas de imagen en SmartArt de Python con Aspose.Slides
 
 ## Introducción
@@ -184,11 +179,3 @@ Para explorar más, considere experimentar con diferentes diseños e imágenes o
 - **Prueba gratuita**: [Pruébalo gratis](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

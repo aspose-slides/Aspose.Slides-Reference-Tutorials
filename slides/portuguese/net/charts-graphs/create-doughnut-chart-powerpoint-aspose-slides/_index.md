@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de rosca no PowerPoint usando Aspose.Slides para .NET
 Criar gráficos visualmente envolventes é essencial para uma apresentação de dados eficaz. Gráficos de rosca são perfeitos para ilustrar partes de um todo, tornando-os ideais para visualização de dados com base em porcentagens. Este tutorial guiará você na criação de um gráfico de rosca dinâmico no PowerPoint usando a poderosa biblioteca Aspose.Slides para .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Conclusão
 Seguindo este guia, você aprendeu a criar um gráfico de rosca dinâmico no PowerPoint usando o Aspose.Slides para .NET. Esta poderosa biblioteca permite ampla personalização, permitindo que você adapte seus gráficos precisamente às necessidades da sua apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

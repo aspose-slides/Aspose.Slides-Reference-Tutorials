@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memodifikasi Tabel PowerPoint Secara Efisien Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -180,11 +175,3 @@ A: Ya, Anda dapat menggunakan metode seperti `getRows().addClone()` untuk mendup
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis dengan mengunduh dari [Aspose merilis](https://releases.aspose.com/slides/java/).
 - **Lisensi Sementara:** Dapatkan lisensi sementara untuk akses penuh ke fitur melalui [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung:** Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

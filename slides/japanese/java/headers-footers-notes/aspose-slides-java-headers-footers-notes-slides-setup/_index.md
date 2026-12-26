@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java でノートスライドのヘッダーとフッターを設定する方法
 
 Aspose.Slides for Java を使用してノートスライドのヘッダーとフッターを設定するための包括的なガイドへようこそ。チームやクライアント向けのプレゼンテーションを作成する場合でも、すべてのスライドで一貫したヘッダーとフッターの情報を使用することで、ドキュメントのプロフェッショナル性が大幅に向上します。
@@ -177,11 +172,3 @@ A: 必要なスライドのみを読み込み、適切なメモリ管理プラ�
 - **ダウンロード**： [Aspose.Slides for Java リリース](https://releases.aspose.com/slides/java/)
 - **購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose.Slidesを無料でお試しください](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

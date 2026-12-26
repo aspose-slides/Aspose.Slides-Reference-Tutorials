@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ด้วย Python: วิธีการเพิ่มจุดภาพใน PowerPoint PPT
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยทรัพยากรเหล่านี้และคู่มือนี้ คุณจะสามารถสร้างสรรค์งานนำเสนอที่มีชีวิตชีวาและดึงดูดสายตาได้มากขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

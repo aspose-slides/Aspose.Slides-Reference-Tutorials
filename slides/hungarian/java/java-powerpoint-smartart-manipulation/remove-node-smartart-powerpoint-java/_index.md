@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópont eltávolítása a SmartArt-ból PowerPointban Java használatával
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Természetesen! Az Aspose.Slides Java-hoz vállalati szintű funkciókat és rob
 Természetesen! Letöltheted az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Bármilyen technikai segítségért vagy kérdésért látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

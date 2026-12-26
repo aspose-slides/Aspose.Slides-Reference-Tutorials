@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang định dạng Markdown
-
 
 Trong thời đại kỹ thuật số ngày nay, nhu cầu chuyển đổi các bài thuyết trình sang nhiều định dạng khác nhau ngày càng trở nên quan trọng. Cho dù bạn là sinh viên, chuyên gia kinh doanh hay người sáng tạo nội dung, khả năng chuyển đổi các bài thuyết trình PowerPoint của bạn sang định dạng Markdown có thể là một kỹ năng có giá trị. Markdown là một ngôn ngữ đánh dấu nhẹ được sử dụng rộng rãi để định dạng tài liệu văn bản và nội dung web. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi các bài thuyết trình sang định dạng Markdown bằng Aspose.Slides cho .NET.
 
@@ -106,12 +99,3 @@ Có, Aspose.Slides for .NET hỗ trợ chuyển đổi sang nhiều định dạ
 ### Câu hỏi 5: Tôi có thể truy cập giấy phép tạm thời cho Aspose.Slides cho .NET ở đâu?
 
 Bạn có thể lấy giấy phép tạm thời cho Aspose.Slides cho .NET tại [https://purchase.aspose.com/giấy-phép-tạm-thời/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

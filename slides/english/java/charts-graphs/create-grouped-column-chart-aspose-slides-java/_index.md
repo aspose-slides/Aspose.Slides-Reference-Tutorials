@@ -52,10 +52,6 @@ url: /java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to add clustered column chart in PowerPoint using Aspose.Slides for Java
 
 ## Introduction
@@ -252,11 +248,3 @@ A5: The library supports over **50 chart types** and continuously adds new ones;
 - [Create Chart Creation Guide in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [How to Add Chart to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

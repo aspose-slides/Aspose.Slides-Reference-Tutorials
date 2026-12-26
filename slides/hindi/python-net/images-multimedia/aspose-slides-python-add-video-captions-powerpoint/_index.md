@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में वीडियो कैप्शन कैसे जोड़ें और हटाएं
 
 ## परिचय
@@ -169,11 +164,3 @@ Aspose.Slides को अन्य प्रणालियों के सा�
 - **मुफ्त परीक्षण**: [Aspose स्लाइड्स को निःशुल्क आज़माएँ](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

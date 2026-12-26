@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Data Bagan dari Buku Kerja di Slide Java
-
 
 ## Pengenalan Set Chart Data Dari Workbook di Java Slides
 
@@ -150,11 +143,3 @@ Ya, Anda dapat memperbarui data bagan secara dinamis dalam presentasi dengan mem
 ### Di mana saya dapat menemukan lebih banyak contoh dan sumber daya untuk bekerja dengan Aspose.Slides untuk Java?
 
 Anda dapat menjelajahi contoh dan sumber daya tambahan di [Situs web Aspose](https://www.aspose.com/)Selain itu, dokumentasi Aspose.Slides untuk Java menyediakan panduan lengkap tentang cara bekerja dengan pustaka tersebut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

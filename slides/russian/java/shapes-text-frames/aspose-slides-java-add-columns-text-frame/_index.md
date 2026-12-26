@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять столбцы в текстовые фреймы с помощью Aspose.Slides для Java: пошаговое руководство
 
 В динамичном мире презентаций повышение эффективности и настройки имеет решающее значение. Настройка макетов текста в PowerPoint может значительно повысить эффективность вашей презентации. Это руководство проведет вас через использование **Aspose.Slides для Java** для добавления столбцов в текстовый фрейм внутри слайда презентации, обеспечивая при этом надлежащее управление ресурсами путем удаления объекта презентации.
@@ -176,11 +171,3 @@ finally {
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 С помощью этого руководства вы сможете улучшить свои презентации PowerPoint с помощью Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

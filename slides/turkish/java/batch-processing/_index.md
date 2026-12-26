@@ -78,10 +78,6 @@ url: /tr/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java toplu işleme ile PPTX'i PDF'ye dönüştürme
 
 Eğer **convert PPTX to PDF** ve ölçekli olarak PowerPoint Java sunumlarını toplu işleme yapmak istiyorsanız, doğru yerdesiniz. Bu merkez, toplu dönüşümleri otomatikleştirmenizi, slaytları programlı olarak manipüle etmenizi ve tekrarlayan görevleri zamanlamanızı gösteren uygulamalı eğitimleri bir araya getirir—hepsi Aspose.Slides for Java kullanılarak. Sunucu tarafı bir hizmet, masaüstü bir yardımcı program ya da kurumsal bir iş akışı oluşturuyor olun, bu kılavuzlar hızlı ve güvenilir bir şekilde başlamanız için gereken kodu sağlar.
@@ -205,12 +201,3 @@ C: Evet. API üzerinden slayt notlarına ve gizli şekillere erişebilir, bunlar
 - [Convert PPTX to PDF Using Aspose.Slides Java: A Comprehensive Guide](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [How to Convert Specific PowerPoint Slides to PDF Using Aspose.Slides for Java | Export & Conversion Guide](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Convert PPT to PDF with Handout Layout using Aspose.Slides Java | Export & Conversion Guide](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

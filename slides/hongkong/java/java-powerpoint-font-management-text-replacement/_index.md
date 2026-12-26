@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 字型管理與文字替換
 
 ## 介紹
@@ -43,11 +37,3 @@
 使用 Java 和 Aspose.Slides 輕鬆取代 PowerPoint 簡報中的字型。按照我們的詳細指南，實現無縫的字體轉換流程。
 ### [使用 Java 在 PowerPoint 中取代文本](./replace-text-powerpoint-java/)
 了解如何使用 Aspose.Slides for Java 取代 PowerPoint 簡報中的文字。請按照本逐步指南自動更新您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

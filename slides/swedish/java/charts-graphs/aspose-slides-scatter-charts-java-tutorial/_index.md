@@ -45,11 +45,6 @@ url: /sv/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassa Scatter Chart Aspose i Java
 
 I den här handledningen kommer du att upptäcka **hur man anpassar diagram** — specifikt ett spridningsdiagram — med det kraftfulla Aspose.Slides för Java‑biblioteket. Vi går igenom projektinställning, skapar ett spridningsdiagram, justerar serietyper och markörer, och sparar slutligen presentationen. I slutet kommer du att kunna generera professionellt utseende spridningsdiagram programmässigt och skräddarsy varje visuellt detalj för att matcha ditt varumärke eller rapporteringsbehov.
@@ -229,17 +224,8 @@ A: Aspose.Slides stödjer animationseffekter. Använd `chart.getTimeline().getMa
 **Testad med:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa och anpassa PowerPoint-diagram i Java med Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Hur man skapar bubbeldiagram i PowerPoint med Aspose.Slides för Java (Handledning)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Skapa och anpassa diagram med trendlinjer i Aspose.Slides för Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

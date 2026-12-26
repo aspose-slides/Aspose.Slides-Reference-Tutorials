@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -192,11 +187,3 @@ Anda kini telah menguasai dasar-dasar pembuatan dan konfigurasi diagram pai di P
    - Menggunakan `IsColorVaried` pada `ParentSeriesGroup` untuk mengaktifkan warna irisan yang bervariasi.
 3. **Bagaimana jika presentasi saya lambat saat menangani banyak bagan?**
    - Optimalkan dengan mengurangi kompleksitas data dan gunakan kembali objek bagan jika memungkinkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

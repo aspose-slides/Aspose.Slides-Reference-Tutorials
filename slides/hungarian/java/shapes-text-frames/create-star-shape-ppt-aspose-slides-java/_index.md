@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hozzon létre egyéni csillag alakzatokat PowerPointban az Aspose.Slides for Java használatával
 ## Bevezetés
 A vizuálisan vonzó PowerPoint-bemutatók létrehozása gyakran egyéni alakzatokat igényel, amelyek megragadják a figyelmet és hatékonyan közvetítik az üzenetet. Ha egyedi, csillag alakú görbéket szeretnél beépíteni a diáidba Java használatával, ez az oktatóanyag végigvezet a folyamaton a hatékony Aspose.Slides könyvtár segítségével.
@@ -164,11 +159,3 @@ A3: Ismételje át a diákat a következővel: `pres.getSlides()` és alkalmazd 
 
 **4. kérdés: Hogyan tudom megváltoztatni a csillag alakjának színét?**
 A4: Az alakzat létrehozása után az Aspose.Slides kitöltési formátumbeállításaival szabd testre a színeket és stílusokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

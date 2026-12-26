@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تحديثات الرأس والتذييل في العروض التقديمية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [احصل على النسخة التجريبية المجانية أو الترخيص المؤقت](https://releases.aspose.com/slides/python-net/)
 
 استكشف هذه الموارد لتعميق فهمك وتطبيقك لـ Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

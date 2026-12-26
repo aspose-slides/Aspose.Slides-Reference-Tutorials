@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro PowerPoint SmartArt a diagramy pro Aspose.Slides v Javě
 
 Zvládněte tvorbu SmartArt a diagramů s našimi komplexními tutoriály Aspose.Slides pro vývojáře v Javě. Tyto podrobné návody ukazují, jak vytvářet různé typy SmartArt, upravovat uzly a propojení, implementovat organizační diagramy a programovat složité vizuální hierarchie. Každý tutoriál poskytuje praktické příklady kódu v Javě pro práci s různými rozvrženími diagramů a pomáhá vám vytvářet prezentace s jasnými a profesionálními vizuálními vztahy a procesy, které zvyšují srozumitelnost informací.
@@ -83,11 +78,3 @@ Naučte se, jak vylepšit své prezentace pomocí grafiky SmartArt v Aspose.Slid
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

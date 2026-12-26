@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ प्रस्तुति स्लाइड में आकृतियों की क्लोनिंग
-
 
 ## परिचय
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## निष्कर्ष
 
 Aspose.Slides के साथ प्रेजेंटेशन स्लाइड में आकृतियों को क्लोन करने की शक्ति को अनलॉक करना कंटेंट क्रिएटर और डेवलपर्स दोनों के लिए रचनात्मक संभावनाओं की दुनिया खोलता है। इस गाइड ने आपको इंस्टॉलेशन से लेकर एडवांस्ड कस्टमाइज़ेशन तक की प्रक्रिया से गुज़ारा है, जो आपको अपने प्रेजेंटेशन को अलग दिखाने के लिए ज़रूरी टूल प्रदान करता है। Aspose.Slides के साथ, आप अपने वर्कफ़्लो को सुव्यवस्थित कर सकते हैं और अपने प्रेजेंटेशन विज़न को आसानी से जीवंत कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

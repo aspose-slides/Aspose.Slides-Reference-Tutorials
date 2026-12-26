@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e manipolazione di serie di grafici master con Aspose.Slides .NET per una visualizzazione efficace dei dati
 
 ## Introduzione
@@ -152,11 +147,3 @@ Pronti a portare le vostre presentazioni a un livello superiore? Provate a imple
 - **Prova gratuita**: Inizia con una prova [Qui](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: Ottienine uno da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: Partecipa alle discussioni su [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

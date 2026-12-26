@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine las viñetas numeradas personalizadas en PowerPoint con Aspose.Slides para Java
 
 Crear presentaciones de PowerPoint atractivas y bien organizadas es esencial, especialmente al trabajar con datos complejos o instrucciones detalladas. Una función potente que puede mejorar la claridad y el profesionalismo de sus diapositivas son las viñetas numeradas personalizadas. Este tutorial le guiará en la implementación de esta funcionalidad con Aspose.Slides para Java.
@@ -199,11 +194,3 @@ R: Algunos problemas comunes incluyen el formato incorrecto de párrafos o error
 - **Prueba gratuita**: [Prueba gratuita de Aspose](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

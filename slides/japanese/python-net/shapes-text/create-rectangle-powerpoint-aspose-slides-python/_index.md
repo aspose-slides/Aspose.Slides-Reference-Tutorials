@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用して PowerPoint でシンプルな四角形を作成し保存する方法
 ## 導入
 PowerPointプレゼンテーションで図形の作成を自動化したいと思ったことはありませんか？ビジネス会議用や教育目的のスライドショーを作成する場合でも、長方形などの一貫したデザイン要素を追加することで、プレゼンテーションの視覚的な魅力を大幅に高めることができます。このチュートリアルでは、Aspose.Slides for Pythonを使用して、新しいPowerPointプレゼンテーションの最初のスライドにシンプルな長方形を作成し、保存する方法を説明します。
@@ -117,11 +112,3 @@ Aspose.Slides ドキュメントをさらに詳しく参照することを検討
 - [無料トライアルダウンロード](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose コミュニティ サポート フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

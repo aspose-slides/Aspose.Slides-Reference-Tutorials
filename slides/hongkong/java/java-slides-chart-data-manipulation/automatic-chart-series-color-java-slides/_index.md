@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的自動圖表系列顏色
-
 
 ## Aspose.Slides for Java 中圖表系列自動顏色設定簡介
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### 在哪裡可以找到有關使用 Aspose.Slides for Java 的更多資訊？
 
 有關 Aspose.Slides for Java 的更多資訊和詳細文檔，您可以存取參考文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

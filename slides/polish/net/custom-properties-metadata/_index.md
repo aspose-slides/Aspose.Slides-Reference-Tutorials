@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące niestandardowych właściwości i metadanych programu PowerPoint dla Aspose.Slides .NET
 
 Nasze samouczki dotyczące niestandardowych właściwości pokazują, jak zarządzać metadanymi dokumentu za pomocą Aspose.Slides w .NET. Te praktyczne przewodniki pokazują, jak czytać i zapisywać wbudowane właściwości dokumentu, tworzyć niestandardowe pola metadanych, implementować systemy kategoryzacji i wykorzystywać metadane do zarządzania dokumentami. Każdy samouczek zawiera działające przykłady kodu C# dla typowych scenariuszy metadanych, pomagając w tworzeniu aplikacji, które utrzymują kompleksowe informacje prezentacyjne w celu lepszej organizacji i możliwości wyszukiwania.
@@ -59,11 +54,3 @@ Dowiedz się, jak programowo aktualizować właściwości prezentacji PowerPoint
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

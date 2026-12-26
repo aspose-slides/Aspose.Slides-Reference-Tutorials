@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在同一演示文稿中克隆幻灯片
 
 克隆同一演示文稿中的幻灯片可以节省您的时间和精力，尤其是在处理大型或复杂的演示文稿时。在本教程中，我们将指导您使用 Aspose.Slides for Java 克隆幻灯片，这是一种以编程方式管理 PowerPoint 文件的有效方法。
@@ -182,11 +177,3 @@ A：采用内存管理技术，批量处理，尽量减少冗余操作。
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

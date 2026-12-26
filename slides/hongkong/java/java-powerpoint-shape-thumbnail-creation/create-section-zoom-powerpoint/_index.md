@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立部分放大
-
 
 ## 介紹
 在本教程中，我們將深入研究如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立部分縮放。部分縮放是一項強大的功能，可讓您無縫瀏覽簡報的不同部分，從而增強組織能力和整體使用者體驗。透過將複雜的簡報分解為易於理解的部分，您可以有效地傳達您的訊息並吸引您的觀眾。
@@ -80,11 +73,3 @@ Aspose.Slides for Java 支援各種 PowerPoint 格式的部分縮放，包括 PP
 是的，您可以按照本教學中概述的類似步驟，使用 Aspose.Slides for Java 將部分縮放新增至現有簡報中。
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多支援或協助？
 如需更多支援或協助，您可以造訪 Aspose.Slides for Java 論壇 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновите свойства презентации с помощью нового шаблона
 
 ## Введение
@@ -83,11 +77,3 @@ updateByTemplate(dataDir + "doc3.ppt", template);
 Безусловно, Aspose.Slides предлагает обширные возможности настройки свойств презентации, позволяя вам адаптировать их к вашим конкретным требованиям.
 ### Где я могу найти дополнительную поддержку и ресурсы для Aspose.Slides?
 Вы можете изучить документацию Aspose.Slides, присоединиться к форумам сообщества или обратиться в службу поддержки Aspose за помощью или по любым вопросам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,11 +46,6 @@ url: /pl/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj wykres rozrzutu Aspose w Javie
 
 W tym samouczku odkryjesz **jak dostosować wykres** — konkretnie wykres rozrzutu — używając potężnej biblioteki Aspose.Slides for Java. Przejdziemy przez konfigurację projektu, tworzenie wykresu rozrzutu, dostosowywanie typów serii i znaczników oraz ostateczne zapisywanie prezentacji. Po zakończeniu będziesz w stanie generować profesjonalnie wyglądające wykresy rozrzutu programowo i dopasować każdy szczegół wizualny do swojej marki lub potrzeb raportowych.
@@ -230,17 +225,8 @@ A: Aspose.Slides obsługuje efekty animacji. Użyj `chart.getTimeline().getMainS
 **Testowano z:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Tworzenie i dostosowywanie wykresów PowerPoint w Javie przy użyciu Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Jak stworzyć wykres bąbelkowy w PowerPoint przy użyciu Aspose.Slides for Java (samouczek)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Tworzenie i dostosowywanie wykresów z liniami trendu w Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

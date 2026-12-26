@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat objekty OLE z PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -185,11 +180,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Slides pro vyle
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k efektivní správě a extrakci objektů OLE z prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji tabelami w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -249,11 +244,3 @@ Opanowanie umiejętności manipulowania tabelami w programie PowerPoint może ok
 - **Prezentacje analizy danych**:Efektywne wyświetlanie złożonych zestawów danych.
 
 Automatyzując te zadania, oszczędzasz czas i zapewniasz spójność swoich prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

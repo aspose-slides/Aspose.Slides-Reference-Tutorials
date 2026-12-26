@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inbäddad teckensnittskomprimering i Java PowerPoint
 
 ## Introduktion
@@ -72,11 +66,3 @@ Ja, du kan få tillgång till en gratis provperiod av Aspose.Slides från den me
 Absolut! Du kan söka support från Aspose.Slides-communityn via den dedikerade [forum](https://forum.aspose.com/c/slides/11) eller överväga att skaffa ett tillfälligt tillstånd för prioriterad assistans.
 ### Hur kan jag köpa en licensierad version av Aspose.Slides för Java?
 Du kan köpa en licensierad version av Aspose.Slides för Java från webbplatsen med hjälp av den medföljande [köplänk](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

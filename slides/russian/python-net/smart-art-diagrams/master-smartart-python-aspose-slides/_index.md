@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение SmartArt на Python с помощью Aspose.Slides: создание динамических презентаций
 
 ## Введение
@@ -158,11 +153,3 @@ A: Убедитесь, что вы используете обработку и�
 - **Временная лицензия**: Получите временную лицензию, чтобы полностью оценить продукт.
 
 **Форум поддержки**: Если у вас возникли проблемы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

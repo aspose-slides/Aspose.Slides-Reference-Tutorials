@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PowerPoint の表操作をマスターする
 
 ## 導入
@@ -249,11 +244,3 @@ PowerPoint での表の操作をマスターすると、次のようなメリッ
 - **データ分析プレゼンテーション**複雑なデータセットを効率的に表示します。
 
 これらのタスクを自動化することで、時間を節約し、プレゼンテーション全体の一貫性を確保できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

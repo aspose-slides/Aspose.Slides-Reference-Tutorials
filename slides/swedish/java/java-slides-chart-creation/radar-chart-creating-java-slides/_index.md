@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa radardiagram i Java-presentationer
-
 
 ## Introduktion till att skapa ett radardiagram i Java-presentationer
 
@@ -276,11 +269,3 @@ Se "Steg 5" för att anpassa axeletiketter och formatering, inklusive teckenstor
 ### Hur sparar jag diagrammet i ett annat filformat?
 
 Du kan ändra utdataformatet genom att ändra filändelsen i `outPath` variabel och med hjälp av lämplig `SaveFormat`Om du till exempel vill spara som en PDF-fil använder du `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

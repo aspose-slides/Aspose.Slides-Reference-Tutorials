@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραφημάτων σε διαφάνειες Java
-
 
 Είστε έτοιμοι να ξεκλειδώσετε τη δύναμη των δυναμικών γραφημάτων στις διαφάνειες Java σας; Με το Aspose.Slides για Java, μπορείτε να δημιουργήσετε συναρπαστικά γραφήματα χωρίς κόπο. Αυτός ο περιεκτικός οδηγός θα σας καθοδηγήσει στα βασικά βήματα, από την εγκατάσταση έως την τελειότητα των γραφημάτων.
 
@@ -43,11 +36,3 @@
 Μάθετε πώς να προσαρμόζετε γραφήματα σε Java Slides χρησιμοποιώντας το Aspose.Slides για Java. Εξερευνήστε τις επιλογές δεύτερου γραφήματος και βελτιώστε τις παρουσιάσεις σας.
 ### [Γράφημα χάρτη δέντρων σε διαφάνειες Java](./tree-map-chart-java-slides/)
 Δημιουργήστε γραφήματα δενδροειδούς χάρτη σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides για Java. Οδηγός βήμα προς βήμα με πηγαίο κώδικα για την οπτικοποίηση ιεραρχικών δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

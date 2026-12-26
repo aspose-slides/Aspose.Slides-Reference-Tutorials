@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में ज़ूम फ़्रेम बनाएँ
 
 ## परिचय
@@ -121,11 +115,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 बिल्कुल! आप इमेज फ़ाइलों को पढ़कर और उन्हें प्रेजेंटेशन में जोड़कर ज़ूम फ़्रेम में कस्टम इमेज जोड़ सकते हैं।
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose.Slides for Java दस्तावेज़न पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

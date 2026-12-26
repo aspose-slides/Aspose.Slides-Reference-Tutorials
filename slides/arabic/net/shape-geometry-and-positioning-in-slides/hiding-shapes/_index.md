@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء الأشكال في PowerPoint باستخدام برنامج Aspose.Slides .NET التعليمي
 
 ## مقدمة
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 نعم يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/) لأغراض الاختبار.
 ### كيف يمكنني الحصول على دعم المجتمع لـ Aspose.Slides؟
 انضم إلى مجتمع Aspose.Slides على [المنتدى](https://forum.aspose.com/c/slides/11) للمناقشة والمساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

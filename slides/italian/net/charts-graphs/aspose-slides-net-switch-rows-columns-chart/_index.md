@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Scambia righe e colonne nei grafici utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -183,11 +178,3 @@ A5: Puoi cercare aiuto tramite il [Forum di supporto Aspose](https://forum.aspos
 - **Licenze di acquisto e di prova:** Informazioni disponibili su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Prove gratuite](https://releases.aspose.com/slides/net/).
 
 Questa guida completa ti aiuterà a cambiare in modo efficace righe e colonne nei grafici utilizzando Aspose.Slides per .NET, migliorando le tue capacità di presentazione dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

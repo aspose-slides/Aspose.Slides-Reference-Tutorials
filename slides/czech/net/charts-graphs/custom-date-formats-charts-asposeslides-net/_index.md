@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přizpůsobit formáty data na osách kategorií v grafech pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -254,11 +249,3 @@ A3: Ano, můžete jej integrovat se systémy, jako jsou databáze Excel nebo SQL
 - "Přizpůsobení formátů data v grafech"
 - „Aspose.Slides pro .NET“
 - "Výukový program pro přizpůsobení grafů"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

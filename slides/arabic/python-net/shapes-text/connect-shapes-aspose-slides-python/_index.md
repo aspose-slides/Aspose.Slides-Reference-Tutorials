@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ربط الأشكال بالموصلات في بايثون باستخدام Aspose.Slides
 
 ## مقدمة
@@ -161,11 +156,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_connect_shapes_using_connectors_out.pptx
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه المعرفة، أنت جاهز تمامًا لبدء إنشاء عروض تقديمية متطورة باستخدام Aspose.Slides للغة بايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

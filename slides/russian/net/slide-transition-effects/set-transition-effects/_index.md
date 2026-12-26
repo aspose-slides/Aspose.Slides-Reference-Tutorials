@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить эффекты перехода на слайде в Aspose.Slides для .NET
-
 
 В мире динамичных и увлекательных презентаций визуальные переходы играют ключевую роль. Aspose.Slides for .NET предоставляет мощную и универсальную платформу для создания презентаций с потрясающими эффектами перехода. В этом пошаговом руководстве мы рассмотрим, как устанавливать эффекты перехода на слайдах с помощью Aspose.Slides for .NET, превращая ваши презентации в захватывающие шедевры.
 
@@ -124,11 +117,3 @@ Aspose.Slides для .NET обеспечивает совместимость с
 ### 5. Существует ли бесплатная пробная версия Aspose.Slides для .NET?
 
 Да, вы можете изучить Aspose.Slides для .NET, загрузив бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

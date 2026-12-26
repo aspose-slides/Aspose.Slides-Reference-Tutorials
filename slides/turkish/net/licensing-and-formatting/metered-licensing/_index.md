@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ölçülü Lisanslama Kullanımı
-
 
 ## giriiş
 
@@ -122,11 +115,3 @@ Lisans satın almak için Aspose mağazasını ziyaret edin [bu bağlantı](http
 
 ### Aspose.Slides desteği ve tartışmaları için bir forum var mı?
 Evet, Aspose.Slides forumunda destek bulabilir ve tartışmalara katılabilirsiniz. [bu bağlantı](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

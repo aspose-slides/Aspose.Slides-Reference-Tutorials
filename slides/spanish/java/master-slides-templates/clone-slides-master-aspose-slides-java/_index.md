@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clonar diapositivas y diseños de PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -32,7 +27,6 @@ Antes de comenzar, asegúrese de que su entorno de desarrollo esté configurado 
 ### Bibliotecas y versiones requeridas
 - **Aspose.Slides para Java** versión 25.4 o posterior.
   
-
 ### Requisitos de configuración del entorno
 - Asegúrese de tener Maven o Gradle configurado, o prepárese para descargar el JAR directamente.
 
@@ -180,12 +174,3 @@ Siguiendo esta guía, podrá clonar diapositivas y sus diseños maestros de form
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión y ampliar las capacidades de tus aplicaciones Java con Aspose.Slides. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

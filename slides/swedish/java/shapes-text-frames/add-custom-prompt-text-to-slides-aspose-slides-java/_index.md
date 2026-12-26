@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till anpassad prompttext till PowerPoint-bilder med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -155,11 +150,3 @@ Redo att effektivisera ditt PowerPoint-arbetsflöde? Testa att implementera den 
 - [Gratis provversion](https://releases.aspose.com/slides/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

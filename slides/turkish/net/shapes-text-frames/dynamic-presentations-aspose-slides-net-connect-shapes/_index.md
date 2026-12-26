@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Şekilleri Bağlama: Dinamik Sunum Teknikleri
 
 ## giriiş
@@ -208,11 +203,3 @@ A5: Danışın [Aspose'un destek forumu](https://forum.aspose.com/c/slides/11) S
 - **Satın almak**: [Lisans satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Hemen Başla](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

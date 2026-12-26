@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo personalizar la fuente de la leyenda en gráficos .NET con Aspose.Slides
 
 ## Introducción
@@ -177,11 +172,3 @@ Aspose.Slides admite diversos gráficos, como gráficos de barras, de líneas, c
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese en su viaje para crear presentaciones más atractivas personalizando las leyendas de los gráficos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man markerar former som dekorativa i Aspose.Slides för Python: En omfattande guide
 
 presentationernas snabba värld är det avgörande att ha kontroll över varje detalj. Oavsett om du förbereder bilder för en konferens eller ett teammöte kan visuellt tilltalande innehåll göra hela skillnaden. En ofta förbisedd men kraftfull funktion i presentationsdesign är att markera vissa former som dekorativa. Den här handledningen guidar dig genom att använda Aspose.Slides för Python för att sömlöst skapa och markera former som dekorativa, vilket förbättrar dina bilders estetik utan att ändra deras kärnfunktionalitet.
@@ -138,11 +133,3 @@ Du har lärt dig hur du använder Aspose.Slides för Python för att lägga till
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen syftade till att ge en omfattande förståelse för hur man markerar former som dekorativa med hjälp av Aspose.Slides för Python. Testa det och se hur det kan förbättra dina presentationsdesigner!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

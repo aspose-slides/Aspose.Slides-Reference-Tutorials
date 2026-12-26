@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Outer Shadow trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -129,11 +123,3 @@ Có, bạn có thể áp dụng hiệu ứng không chỉ cho hình dạng mà c
 
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/slides/java/) để biết thông tin tham khảo API chi tiết và khám phá [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

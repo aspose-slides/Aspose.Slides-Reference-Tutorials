@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explorando las propiedades de una presentación con Aspose.Slides
-
 
 En el cambiante mundo de la comunicación digital, las presentaciones atractivas son imprescindibles. Tanto si eres un profesional experimentado como si te estás iniciando en el mundo de las presentaciones con Java, dominar las propiedades de las presentaciones es crucial. Afortunadamente, Aspose.Slides para Java ofrece un potente conjunto de herramientas y funciones para que tus presentaciones destaquen.
 
@@ -65,11 +58,3 @@ Aprenda a comprobar la protección de presentaciones en diapositivas de Java con
 Optimiza tu presentación en Java con Aspose.Slides. Crea presentaciones atractivas con configuraciones personalizadas. Explora las guías paso a paso y las preguntas frecuentes.
 ### [Propiedades recomendadas de solo lectura en diapositivas de Java](./read-only-recommended-properties-in-java-slides/)
 Aprenda a habilitar las propiedades recomendadas de solo lectura en presentaciones de PowerPoint de Java con Aspose.Slides para Java. Siga nuestra guía paso a paso con ejemplos de código fuente para mejorar la seguridad de sus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

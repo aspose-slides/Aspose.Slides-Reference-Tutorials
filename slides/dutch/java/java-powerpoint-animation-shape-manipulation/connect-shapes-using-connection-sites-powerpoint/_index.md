@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen verbinden met behulp van verbindingspunten in PowerPoint
 
 ## Invoering
@@ -78,11 +72,3 @@ Ja, u kunt ondersteuning krijgen van de Aspose-communityforums [hier](https://fo
 Ja, tijdelijke licenties zijn beschikbaar voor test- en evaluatiedoeleinden. U kunt er een verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik een licentie voor Aspose.Slides voor Java kopen?
 U kunt een licentie aanschaffen via de Aspose-website [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Secure Aspose.Slides Presentations with Write Protection Using Java
 
 Welcome to this comprehensive guide on securing your presentations using the powerful Aspose.Slides library in Java! Today, we'll delve into setting up directories, instantiating presentation objects, applying write protection passwords, and saving your presentations securely. Whether you're a seasoned developer or just getting started, this tutorial will equip you with essential skills to protect sensitive information in your presentations.
@@ -175,11 +170,3 @@ A5: Ensure the directory exists and that you have write permissions. Also, check
 - **Purchase License**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)
 - **Free Trial**: [Aspose.Slides Free Trials](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

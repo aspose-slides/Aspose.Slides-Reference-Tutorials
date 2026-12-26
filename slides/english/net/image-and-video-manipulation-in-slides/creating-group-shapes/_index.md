@@ -7,12 +7,6 @@ weight: 11
 url: /net/image-and-video-manipulation-in-slides/creating-group-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Creating Group Shapes in .NET
 
 ## Introduction
@@ -106,12 +100,3 @@ Visit the Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) for commun
 You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I purchase a full license for Aspose.Slides?
 You can buy a license from the [purchase page](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

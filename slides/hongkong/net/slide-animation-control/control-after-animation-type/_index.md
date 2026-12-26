@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 掌握 PowerPoint 中的動畫後效果
 
 ## 介紹
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Aspose.Slides 支援各種格式，包括 PPTX、PPT、PDF 等。查看文件以取得完整清單。
 ### 我可以在哪裡獲得支援或詢問與 Aspose.Slides 相關的問題？
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 以獲得支持和社區互動。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

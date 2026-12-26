@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Java PowerPoint: Aplicación de sombras internas al texto con Aspose.Slides
 
 ## Introducción
@@ -192,11 +187,3 @@ A: Visita el [Documentación de Aspose.Slides](https://reference.aspose.com/slid
 - **Documentación**:Explora la guía detallada en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos](https://releases.aspose.com/slides/java/).
 - **Compra**:Adquiera una licencia directamente a través de [Página de compra de Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

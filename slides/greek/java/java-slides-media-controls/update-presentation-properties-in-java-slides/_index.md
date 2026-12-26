@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση ιδιοτήτων παρουσίασης σε διαφάνειες Java
-
 
 ## Εισαγωγή στην ενημέρωση ιδιοτήτων παρουσίασης σε διαφάνειες Java
 
@@ -120,11 +113,3 @@ info.writeBindedPresentation(dataDir + "ModifyBuiltinProperties1.pptx");
 ### Πώς μπορώ να έχω πρόσβαση στην τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση στην τεκμηρίωση για το Aspose.Slides για Java μέσω του ακόλουθου συνδέσμου: [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

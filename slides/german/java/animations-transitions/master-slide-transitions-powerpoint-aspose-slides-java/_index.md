@@ -76,10 +76,6 @@ url: /de/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint mit Übergängen speichern mit Aspose.Slides für Java
 ## Schritt‑für‑Schritt‑Anleitung
 
@@ -261,11 +257,3 @@ A: Stellen Sie sicher, dass der Folienindex existiert (z. B. vermeiden Sie den
 - [Wie man Übergänge in PowerPoint‑Folien mit Aspose.Slides für Java festlegt](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven – Erweiterte Folienanimationen in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint library: Folienübergänge mit Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में स्लाइड पर ट्रांजिशन प्रभाव कैसे सेट करें
-
 
 गतिशील और आकर्षक प्रस्तुतियों की दुनिया में, दृश्य संक्रमण एक महत्वपूर्ण भूमिका निभाते हैं। Aspose.Slides for .NET शानदार संक्रमण प्रभावों के साथ प्रस्तुतियाँ बनाने के लिए एक शक्तिशाली और बहुमुखी मंच प्रदान करता है। इस चरण-दर-चरण मार्गदर्शिका में, हम Aspose.Slides for .NET का उपयोग करके स्लाइड पर संक्रमण प्रभाव सेट करने का तरीका जानेंगे, जिससे आपकी प्रस्तुतियाँ आकर्षक कृतियों में बदल जाएँगी।
 
@@ -124,11 +117,3 @@ Aspose.Slides for .NET, PowerPoint के विभिन्न संस्क�
 ### 5. क्या Aspose.Slides for .NET के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 
 हां, आप यहां से निःशुल्क परीक्षण डाउनलोड करके .NET के लिए Aspose.Slides का पता लगा सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

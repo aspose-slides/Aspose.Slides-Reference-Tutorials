@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie właściwościami czcionki akapitu w programie Java PowerPoint
 
 ## Wstęp
@@ -121,11 +115,3 @@ Tak, każda część akapitu może mieć własne właściwości czcionki.
 Tak, Aspose.Slides for Java obsługuje wypełnienie gradientowe tekstu.
 ### Co zrobić, jeśli chcę cofnąć zmiany?
 Przed wprowadzeniem zmian ponownie załaduj oryginalną prezentację lub wykonaj kopię zapasową.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

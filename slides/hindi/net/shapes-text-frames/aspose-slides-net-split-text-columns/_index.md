@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ कॉलम में पाठ विभाजित करें
 
 ## परिचय
@@ -138,11 +133,3 @@ string[] columnsText = textFrame.SplitTextByColumns();
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET की अपनी समझ और महारत को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

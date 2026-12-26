@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके PowerPoint टेबल्स को कैसे लोड और अपडेट करें
 
 ## परिचय
@@ -181,11 +176,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - **Aspose.Slides डाउनलोड करें**: नवीनतम संस्करण प्राप्त करें [यहाँ](https://releases.aspose.com/slides/java/).
 - **खरीद और लाइसेंसिंग**: खरीद विकल्पों के लिए, पर जाएँ [Aspose खरीद](https://purchase.aspose.com/buy)आरंभ करने के लिए निःशुल्क परीक्षण या अस्थायी लाइसेंस प्राप्त करें।
 - **सहायता**: मदद चाहिए? चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

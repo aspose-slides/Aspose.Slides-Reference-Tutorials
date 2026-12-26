@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET のチャートトレンドラインの探索
-
 
 データの視覚化とプレゼンテーションの世界では、チャートを組み込むことは情報を効果的に伝える強力な手段となり得ます。Aspose.Slides for .NET は、チャートにトレンドラインを追加する機能など、チャートを操作するための豊富な機能を備えたツールセットを提供します。このチュートリアルでは、Aspose.Slides for .NET を使用してチャートにトレンドラインを追加するプロセスを段階的に解説します。 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NETを購入するには、購入ページにアクセスし�
 
 ### Aspose.Slides for .NET には一時ライセンスが必要ですか?
 Aspose.Slides for .NETの一時ライセンスは以下から取得できます。 [このリンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

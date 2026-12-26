@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: creazione di presentazioni PowerPoint dinamiche
 
 ## Introduzione
@@ -217,11 +212,3 @@ R: Sì, Aspose.Slides è una libreria autonoma che non richiede l'installazione 
 
 **D: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
 A: Utilizzare tecniche di gestione della memoria e ottimizzare il contenuto delle diapositive per migliorare le prestazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

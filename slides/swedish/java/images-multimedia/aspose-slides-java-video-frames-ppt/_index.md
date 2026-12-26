@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till videorutor till PowerPoint-bilder med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -194,11 +189,3 @@ Du har nu bemästrat grunderna i att lägga till videobildrutor i PowerPoint-pre
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

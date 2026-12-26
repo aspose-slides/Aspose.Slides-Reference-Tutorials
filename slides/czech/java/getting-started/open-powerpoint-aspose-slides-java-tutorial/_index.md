@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otevření PowerPointu v Javě pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -164,11 +159,3 @@ U velkých souborů zvažte zpracování snímků jednotlivě a rychlé uvolněn
 - **Podpora:** [Fórum Aspose - Kategorie snímků](https://forum.aspose.com/c/slides/11)
 
 Tato příručka poskytuje komplexní návod, jak používat Aspose.Slides v Javě k otevírání a práci s prezentacemi v PowerPointu. S těmito znalostmi jste dobře vybaveni k efektivní integraci správy prezentací do vašich aplikací v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

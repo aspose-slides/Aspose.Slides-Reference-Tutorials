@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen klonen in presentatieslides met Aspose.Slides
-
 
 ## Invoering
 
@@ -105,11 +98,3 @@ Gekloonde vormen behouden hun interacties en hyperlinks van de bronvorm. U hoeft
 ## Conclusie
 
 De kracht van het klonen van vormen in presentatieslides met Aspose.Slides opent een wereld aan creatieve mogelijkheden voor zowel contentmakers als ontwikkelaars. Deze gids heeft je door het hele proces geleid, van installatie tot geavanceerde aanpassing, en biedt je de tools die je nodig hebt om je presentaties te laten opvallen. Met Aspose.Slides kun je je workflow stroomlijnen en je presentatievisies moeiteloos tot leven brengen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

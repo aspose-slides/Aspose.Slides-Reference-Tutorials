@@ -49,10 +49,6 @@ url: /id/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram kolom berkelompok dalam Java dengan Aspose.Slides
 
 ## Pendahuluan
@@ -247,11 +243,3 @@ Jelajahi kustomisasi lanjutan seperti label data, pemformatan sumbu, dan binding
 - [Buat Diagram PowerPoint Java – Simpan Presentasi dengan Diagram Menggunakan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [dependensi maven aspose slides: Tambah dan Konfigurasikan Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Tambahkan animasi ke diagram PowerPoint menggunakan Aspose.Slides untuk Java – Panduan Langkah‑per‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

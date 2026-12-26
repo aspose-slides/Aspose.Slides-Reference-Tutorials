@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Aspose.Slides Java 自定义属性和元数据教程
 
 我们的自定义属性教程演示了如何使用 Java 中的 Aspose.Slides 管理文档元数据。这些实用指南将向您展示如何读写内置文档属性、创建自定义元数据字段、实现分类系统以及利用元数据进行文档管理。每个教程都包含针对常见元数据场景的 Java 代码示例，帮助您构建能够维护全面演示文稿信息的应用程序，从而实现更佳的组织和搜索能力。
@@ -53,11 +48,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

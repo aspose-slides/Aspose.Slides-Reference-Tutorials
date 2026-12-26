@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniaturansichten in Folien mit benutzerdefinierten Abmessungen generieren
-
 
 Das Erstellen benutzerdefinierter Miniaturbilder Ihrer PowerPoint-Präsentationen kann von großem Nutzen sein, egal ob Sie eine interaktive Anwendung erstellen, die Benutzerfreundlichkeit verbessern oder Inhalte für verschiedene Plattformen optimieren. In diesem Tutorial führen wir Sie durch die Erstellung benutzerdefinierter Miniaturbilder aus PowerPoint-Präsentationen mithilfe der Bibliothek Aspose.Slides für .NET. Mit dieser leistungsstarken Bibliothek können Sie PowerPoint-Dateien programmgesteuert in .NET-Anwendungen bearbeiten, konvertieren und optimieren.
 
@@ -123,11 +116,3 @@ Während einige Kenntnisse der .NET-Programmierung von Vorteil sind, bietet Aspo
 
 ### Ist technischer Support für Aspose.Slides für .NET verfügbar?
 Ja, Sie können auf technischen Support und Community-Foren zugreifen [Hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

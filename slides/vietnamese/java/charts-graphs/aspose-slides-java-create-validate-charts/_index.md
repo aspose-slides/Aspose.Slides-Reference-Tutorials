@@ -62,11 +62,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm biểu đồ cột nhóm trong Java với Aspose.Slides
 
 Trong thế giới hiện nay dựa trên dữ liệu, việc trực quan hóa thông tin qua biểu đồ là cần thiết để biến các con số thô thành những hiểu biết rõ ràng. Nếu bạn cần **thêm biểu đồ cột nhóm** vào một bộ PowerPoint một cách lập trình, Aspose.Slides for Java cung cấp một API sạch sẽ, được quản lý hoàn toàn cho phép bạn tạo, cấu hình và xác thực biểu đồ mà không cần mở PowerPoint. Dù bạn đang xây dựng một công cụ báo cáo, một ứng dụng giáo dục, hay một bảng điều khiển thời gian thực, hướng dẫn này sẽ dẫn bạn qua từng bước — từ cài đặt thư viện đến lưu bản trình bày cuối cùng.
@@ -251,17 +246,8 @@ A: Phiên bản Java là đa nền tảng và chạy trên Windows, Linux và ma
 **Được kiểm tra với:** Aspose.Slides for Java 25.4  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách tạo biểu đồ trong Java với Aspose.Slides: Hướng dẫn toàn diện](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Tạo và Xác thực Bố cục Biểu đồ trong PowerPoint bằng Aspose.Slides cho Java | Hướng dẫn Tối ưu SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Cách Thêm và Cấu hình Biểu đồ trong Bản trình bày bằng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

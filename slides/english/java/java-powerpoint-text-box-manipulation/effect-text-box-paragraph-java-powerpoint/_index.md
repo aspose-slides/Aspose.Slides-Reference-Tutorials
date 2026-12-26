@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-text-box-manipulation/effect-text-box-paragraph-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effect Text Box Paragraph in Java PowerPoint
 
 ## Introduction
@@ -68,11 +62,3 @@ Detailed documentation is available [here](https://reference.aspose.com/slides/j
 You can get a temporary license from [here](https://purchase.aspose.com/temporary-license/).
 ### Does Aspose.Slides for Java support PowerPoint file formats other than .pptx?
 Yes, it supports various PowerPoint formats including .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

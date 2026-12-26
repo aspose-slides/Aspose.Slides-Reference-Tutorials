@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzorce pro buňky s daty v grafu v Javě - Slides
-
 
 ## Úvod do vzorců pro datové buňky grafů v Aspose.Slides pro Javu
 
@@ -130,11 +123,3 @@ Ano, ve vzorcích datových buněk můžete použít různé typy vzorců, včet
 ### Jak změním typ grafu?
 
 Typ grafu můžete změnit pomocí `setChartType` metoda na `IChart` objektu a specifikací požadovaného `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie mit Aspose.Slides .NET ein Video in eine PowerPoint-Folie ein
 
 ## Einführung
@@ -183,11 +178,3 @@ Weitere Informationen und Ressourcen:
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie diese Schritte beherrschen, sind Sie bestens gerüstet, um mit Aspose.Slides für .NET dynamische und multimediale Präsentationen zu erstellen. Experimentieren Sie noch heute und überzeugen Sie sich selbst, wie sich Ihre Präsentationen verbessern lassen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

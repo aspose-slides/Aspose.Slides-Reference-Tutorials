@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında PDF'ye Dönüştür
-
 
 ## Java'da Aspose.Slides for Java Kullanarak PowerPoint Sunumunu PDF'ye Dönüştürmeye Giriş
 
@@ -121,11 +114,3 @@ catch (Exception ex)
     ex.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Bentuk dan Gambar Mini PowerPoint Java
 
 ## Perkenalan
@@ -60,11 +54,3 @@ Pelajari cara membuat gambar mini catatan anak SmartArt di Java dengan Aspose.Sl
  Pelajari cara membuat Zoom Ringkasan di PowerPoint menggunakan Aspose.Slides untuk Java dengan tutorial langkah demi langkah yang komprehensif ini.
 ### [Membuat Bingkai Zoom di PowerPoint](./create-zoom-frame-powerpoint/)
 Pelajari cara membuat Zoom Frames yang menarik di PowerPoint menggunakan Aspose.Slides untuk Java. Ikuti panduan kami untuk menambahkan elemen interaktif ke presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

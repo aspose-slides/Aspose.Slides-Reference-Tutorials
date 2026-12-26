@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập Macro Hyperlink Click trong Aspose.Slides cho .NET
-
 
 Trong thế giới phát triển phần mềm hiện đại, việc tạo ra các bài thuyết trình động và tương tác là một khía cạnh quan trọng. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn làm việc với các bài thuyết trình một cách liền mạch. Cho dù bạn đang xây dựng một bài thuyết trình kinh doanh hay một trình chiếu giáo dục, khả năng thiết lập các cú nhấp chuột siêu liên kết macro có thể cải thiện đáng kể trải nghiệm của người dùng. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình thiết lập cú nhấp chuột siêu liên kết macro bằng Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Có, bạn có thể tùy chỉnh giao diện của AutoShape bằng cách đi�
 
 ### Tôi có thể nhận trợ giúp hoặc hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 Nếu bạn gặp sự cố hoặc có thắc mắc, bạn có thể tìm kiếm sự trợ giúp trên diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

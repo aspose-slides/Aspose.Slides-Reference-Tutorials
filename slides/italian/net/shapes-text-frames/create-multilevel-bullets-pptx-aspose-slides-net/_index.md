@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare elenchi puntati multilivello in PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -197,11 +192,3 @@ Hai imparato con successo a creare una presentazione PowerPoint con elenchi punt
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronti a portare le vostre presentazioni a un livello superiore? Scoprite Aspose.Slides per .NET e iniziate a creare oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

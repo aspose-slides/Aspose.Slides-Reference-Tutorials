@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymaż slajd według indeksu sekwencyjnego
-
 
 ## Wprowadzenie do usuwania slajdów według indeksu sekwencyjnego
 
@@ -94,11 +87,3 @@ Oczywiście, możesz wymazywać slajdy na podstawie warunków, takich jak zawart
 ### Jak mogę dowiedzieć się więcej o Aspose.Slides dla platformy .NET?
 
 Szczegółową dokumentację i referencje API dla Aspose.Slides dla .NET można znaleźć na stronie [strona dokumentacji](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

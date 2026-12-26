@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie miniatury ze współczynnikiem skalowania dla kształtu w Aspose.Slides
 
 ## Wstęp
@@ -63,11 +57,3 @@ Możesz uzyskać tymczasową licencję na Aspose.Slides, odwiedzając stronę [t
 W razie pytań lub potrzeby pomocy zapraszamy na forum pomocy technicznej Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
 ### P5: Czy mogę kupić Aspose.Slides dla platformy .NET?
 Oczywiście! Aby kupić Aspose.Slides dla .NET, odwiedź stronę zakupu [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

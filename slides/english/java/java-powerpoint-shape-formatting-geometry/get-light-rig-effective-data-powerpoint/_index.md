@@ -7,12 +7,6 @@ weight: 25
 url: /java/java-powerpoint-shape-formatting-geometry/get-light-rig-effective-data-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Light Rig Effective Data in PowerPoint
 
 ## Introduction
@@ -74,11 +68,3 @@ You can obtain a temporary license from [here](https://purchase.aspose.com/tempo
 The documentation is available at [this link](https://reference.aspose.com/slides/java/).
 ### How do I get support for Aspose.Slides?
 You can get support from the Aspose.Slides support forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

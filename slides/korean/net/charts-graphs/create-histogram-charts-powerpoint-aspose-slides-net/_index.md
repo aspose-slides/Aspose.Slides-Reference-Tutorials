@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 히스토그램 차트 만들기
 ## 소개
 프레젠테이션에서 데이터를 시각적으로 표현하는 것은 필수적이며, 히스토그램은 빈도 분포를 표시하는 데 매우 유용한 도구입니다. PowerPoint에서 이러한 차트를 직접 만드는 것은 시간이 많이 걸릴 수 있습니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides**는 PowerPoint 프레젠테이션에서 히스토그램 차트를 자동으로 생성하는 강력한 라이브러리입니다. Aspose.Slides를 워크플로에 통합하면 시간을 절약하고 프레젠테이션 품질을 향상시킬 수 있습니다.
@@ -129,11 +124,3 @@ Aspose는 무료 체험판, 평가용 임시 라이선스, 그리고 상업적 �
 - **무료 체험**무료 체험판을 통해 시작하세요 [릴리스 페이지](https://releases.aspose.com/slides/net/)
 - **임시 면허**: 이를 통해 확장 평가를 위한 임시 라이센스를 얻으십시오. [링크](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: 다른 개발자들과 교류하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

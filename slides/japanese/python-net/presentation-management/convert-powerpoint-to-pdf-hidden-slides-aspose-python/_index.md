@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して、非表示のスライドを含む PowerPoint プレゼンテーションを PDF に変換する
 
 ## 導入
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python を活用することで、複雑なプレゼンテーション処理タスクを簡単に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

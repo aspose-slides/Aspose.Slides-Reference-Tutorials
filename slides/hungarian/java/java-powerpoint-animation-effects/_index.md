@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint animáció és effektek
 
 ## Bevezetés
@@ -43,11 +37,3 @@ Tanuld meg, hogyan alkalmazhatsz egyszerűen külső árnyék effekteket Java Po
 Tanuld meg, hogyan alkalmazhatsz belső árnyék effekteket alakzatokra Java PowerPoint prezentációkban az Aspose.Slides segítségével. Tedd teljessé a diáidat ezzel a lépésről lépésre szóló útmutatóval.
 ### [Külső árnyék alkalmazása PowerPointban Java-val](./apply-outer-shadow-powerpoint-java/)
 Tanuld meg, hogyan alkalmazhatsz külső árnyék effektust PowerPointban Java használatával az Aspose.Slides segítségével. Tegyél mélységet és vizuális vonzerőt a prezentációidhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

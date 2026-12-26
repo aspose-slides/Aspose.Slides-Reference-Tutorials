@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar hipervínculos a diapositivas en .NET mediante Aspose.Slides
-
 
 En el mundo de las presentaciones digitales, la interactividad es clave. Añadir hipervínculos a las diapositivas puede hacer que la presentación sea más atractiva e informativa. Aspose.Slides para .NET es una potente biblioteca que permite crear, modificar y manipular presentaciones de PowerPoint mediante programación. En este tutorial, le mostraremos cómo añadir hipervínculos a sus diapositivas con Aspose.Slides para .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides ofrece una amplia gama de funciones interactivas, incluidos botone
 ### 5. ¿Aspose.Slides está disponible para otros lenguajes de programación?
 
 Sí, Aspose.Slides está disponible para varios lenguajes de programación, incluidos Java y Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

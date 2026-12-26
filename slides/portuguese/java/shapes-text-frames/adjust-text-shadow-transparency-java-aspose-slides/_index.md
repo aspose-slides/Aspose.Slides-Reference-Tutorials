@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ajustar a transparência da sombra do texto no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -156,11 +151,3 @@ R5: Com certeza, desde que você tenha acesso à biblioteca do Aspose.Slides no 
 - **Teste grátis**: [Aspose.Slides Download grátis](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Adquira uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

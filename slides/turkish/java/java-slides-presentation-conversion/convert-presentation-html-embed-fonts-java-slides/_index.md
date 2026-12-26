@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Tüm Yazı Tiplerini Yerleştirerek Sunumu HTML'ye Dönüştürme
-
 
 ## Java Slaytlarında Tüm Yazı Tiplerini Yerleştirerek Sunumu HTML'ye Dönüştürmeye Giriş
 
@@ -116,11 +109,3 @@ Evet, bu yöntem, resimler, animasyonlar ve multimedya öğeleri de dahil olmak 
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgelere ve kaynaklara şu adresten erişebilirsiniz: [Java API Referansları için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

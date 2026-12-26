@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 PowerPoint 幻灯片中删除形状
 
 ## 介绍
@@ -190,11 +185,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/RemoveShape_out.pptx", SaveFormat.Pptx);
 - **免费试用**：从免费试用开始 [Aspose 下载](https://releases.aspose.com/slides/net/)
 - **临时执照**：通过以下方式获得临时许可证 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入讨论 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得更多帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

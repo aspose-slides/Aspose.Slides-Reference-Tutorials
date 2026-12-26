@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके 3D आकृतियों के कैमरा गुणों तक कैसे पहुँचें और उन्हें कैसे प्रदर्शित करें
 
 ## परिचय
@@ -143,11 +138,3 @@ print("Zoom: " + str(three_d_effective_data.camera.zoom))
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप Python में Aspose.Slides का उपयोग करके उन्नत सुविधाओं का पता लगाने और उन्हें लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

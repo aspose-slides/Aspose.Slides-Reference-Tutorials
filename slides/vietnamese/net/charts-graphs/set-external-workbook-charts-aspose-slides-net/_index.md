@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sử dụng Aspose.Slides .NET để thiết lập một sổ làm việc bên ngoài làm nguồn dữ liệu biểu đồ
 ## Giới thiệu
 Tạo biểu đồ hấp dẫn trực quan trong các bài thuyết trình là rất quan trọng để truyền đạt hiệu quả các thông tin chi tiết dựa trên dữ liệu. Quản lý dữ liệu biểu đồ riêng biệt với các tệp thuyết trình có thể rất phức tạp. Với Aspose.Slides for .NET, bạn có thể liên kết một sổ làm việc bên ngoài làm nguồn dữ liệu cho biểu đồ của mình, hợp lý hóa quy trình làm việc và giữ cho dữ liệu của bạn được sắp xếp. Hướng dẫn này sẽ hướng dẫn bạn triển khai tính năng "Đặt dữ liệu biểu đồ từ sổ làm việc bên ngoài" bằng Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Chúng tôi khuyến khích bạn thử áp dụng các kỹ thuật này vào c
 - [Dùng thử miễn phí để đánh giá](https://releases.aspose.com/slides/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

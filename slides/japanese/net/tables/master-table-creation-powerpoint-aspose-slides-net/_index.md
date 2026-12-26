@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint での表作成とカスタマイズの習得
 
 ## 導入
@@ -204,11 +199,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 ## リソース
 - [Aspose.Slides 公式ドキュメント](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 製品ページ](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

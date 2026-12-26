@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja zamiany tekstu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -188,11 +183,3 @@ Gotowy do wdrożenia? Wypróbuj w swoim następnym projekcie!
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/slides/net/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

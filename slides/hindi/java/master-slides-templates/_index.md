@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के लिए PowerPoint मास्टर स्लाइड और टेम्पलेट ट्यूटोरियल
 
 हमारे मास्टर स्लाइड और टेम्पलेट ट्यूटोरियल जावा में Aspose.Slides का उपयोग करके सुसंगत प्रस्तुति डिज़ाइन बनाने के लिए गहन मार्गदर्शन प्रदान करते हैं। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि स्लाइड मास्टर्स कैसे बनाएँ और संशोधित करें, कस्टम लेआउट लागू करें, पुन: प्रयोज्य टेम्पलेट डिज़ाइन करें और प्रस्तुतियों में स्वरूपण स्थिरता बनाए रखें। प्रत्येक ट्यूटोरियल में टेम्पलेट-आधारित प्रस्तुति निर्माण के लिए विस्तृत जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो सुसंगत ब्रांडिंग और लेआउट के साथ पेशेवर रूप से डिज़ाइन की गई स्लाइड बनाते हैं।
@@ -44,11 +39,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

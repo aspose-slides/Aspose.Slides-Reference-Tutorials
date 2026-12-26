@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des en-têtes et des pieds de page dans les diapositives de notes avec Aspose.Slides pour .NET
 ## Introduction
 Besoin de définir des en-têtes, des pieds de page, des numéros de diapositives ou la date et l'heure de manière cohérente sur toutes les diapositives d'une présentation ? Avec Aspose.Slides pour .NET, cette tâche devient un jeu d'enfant. Ce tutoriel vous guide dans la configuration de l'en-tête et du pied de page de vos diapositives de notes principales en C#. Que ce soit pour la préparation de rapports commerciaux ou de supports pédagogiques, maîtriser ces fonctionnalités vous fera gagner un temps précieux.
@@ -140,11 +135,3 @@ Pour plus de lectures et d’outils :
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Grâce à ces ressources, vous êtes parfaitement équipé pour approfondir vos connaissances d'Aspose.Slides pour .NET et exploiter tout son potentiel dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

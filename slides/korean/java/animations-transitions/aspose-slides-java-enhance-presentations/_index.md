@@ -66,10 +66,6 @@ url: /ko/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 텍스트 주위에 프레임을 그리고 테이블을 만들기 (Aspose.Slides for Java)
 
 ## 소개
@@ -314,10 +310,3 @@ A: API는 데이터를 스트리밍하고 `pres.dispose()` 호출 시 리소스�
 - [Aspose.Slides for Java: PowerPoint 프레젠테이션에서 PPTX 테이블 및 텍스트 조작 마스터](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에서 동적 텍스트 프레임 만들기](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용한 텍스트 프레임에 열 추가](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for .NET 中為幾何形狀新增線段：逐步指南
 
 ## 介紹
@@ -153,11 +148,3 @@ A5：參觀 [Aspose 的發佈頁面](https://releases.aspose.com/slides/net/) �
 - **免費試用**：開始免費試用 [Aspose 的發佈頁面](https://releases。aspose.com/slides/net/).
 - **臨時執照**請求它 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

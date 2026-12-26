@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć niestandardowe miniatury współczynnika skalowania w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -128,11 +123,3 @@ Następne kroki obejmują eksperymentowanie z różnymi kształtami i współczy
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Slides za darmo](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

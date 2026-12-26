@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ήχου από υπερσυνδέσμους PowerPoint με το Aspose.Slides
-
 
 Στον κόσμο των παρουσιάσεων πολυμέσων, ο ήχος παίζει ζωτικό ρόλο στην ενίσχυση της συνολικής απήχησης των διαφανειών σας. Έχετε συναντήσει ποτέ μια παρουσίαση PowerPoint με υπερσυνδέσμους ήχου και αναρωτηθήκατε πώς να εξαγάγετε τον ήχο για άλλες χρήσεις; Με το Aspose.Slides για .NET, μπορείτε να ολοκληρώσετε εύκολα αυτήν την εργασία. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία εξαγωγής ήχου από έναν υπερσύνδεσμο σε μια παρουσίαση PowerPoint.
 
@@ -113,12 +106,3 @@ File.WriteAllBytes(outMediaPath, audioData);
 
 ### Υποστηρίζονται άλλες μορφές ήχου για εξαγωγή, εκτός από το MPG;
 Το Aspose.Slides για .NET σάς επιτρέπει να εξάγετε ήχο σε διάφορες μορφές, χωρίς να περιορίζεστε σε MPG. Μπορείτε να τον μετατρέψετε στην προτιμώμενη μορφή μετά την εξαγωγή.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

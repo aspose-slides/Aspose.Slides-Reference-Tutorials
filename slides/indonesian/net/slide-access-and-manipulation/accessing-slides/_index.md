@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Slide di Aspose.Slides
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -142,11 +135,3 @@ Anda dapat mengakses catatan pembicara menggunakan `NotesSlideManager` Kelas yan
 ### Apakah Aspose.Slides cocok untuk membuat presentasi dari awal?
 
 Tentu saja! Aspose.Slides memungkinkan Anda membuat presentasi baru dari awal, menambahkan slide, mengatur tata letak, dan mengisinya dengan konten, sehingga Anda memiliki kendali penuh atas proses pembuatan presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sectiezoom maken in PowerPoint
-
 
 ## Invoering
 In deze tutorial verdiepen we ons in het maken van sectie-zooms in PowerPoint-presentaties met Aspose.Slides voor Java. Sectie-zooms zijn een krachtige functie waarmee je naadloos door verschillende secties van je presentatie kunt navigeren, wat zowel de organisatie als de algehele gebruikerservaring verbetert. Door complexe presentaties op te delen in gemakkelijk te begrijpen secties, kun je je boodschap effectief overbrengen en je publiek boeien.
@@ -80,11 +73,3 @@ Aspose.Slides voor Java ondersteunt sectie-zooms in verschillende PowerPoint-ind
 Ja, u kunt sectiezooms toevoegen aan bestaande presentaties met Aspose.Slides voor Java door de vergelijkbare stappen te volgen die in deze tutorial worden beschreven.
 ### Waar kan ik aanvullende ondersteuning of hulp vinden voor Aspose.Slides voor Java?
 Voor aanvullende ondersteuning of hulp kunt u het Aspose.Slides voor Java-forum bezoeken [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

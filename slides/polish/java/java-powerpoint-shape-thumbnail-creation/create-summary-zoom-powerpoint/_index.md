@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz podsumowanie Powiększ w programie PowerPoint
 
 ## Wstęp
@@ -115,11 +109,3 @@ Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla Java ze stro
 Możesz uzyskać tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć więcej przykładów i pomoc dotyczącą Aspose.Slides dla Java?
 Więcej przykładów i pomoc można znaleźć na stronie [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

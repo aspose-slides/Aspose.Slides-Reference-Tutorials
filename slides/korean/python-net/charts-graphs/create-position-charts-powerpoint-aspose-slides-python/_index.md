@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 만들기 및 위치 지정
 
 ## 소개
@@ -163,11 +158,3 @@ Python용 Aspose.Slides를 사용하여 클러스터형 세로 막대형 차트�
 - **무료 체험판 및 임시 라이센스**: 무료 체험판이나 임시 라이선스를 받아 제한 없이 기능을 테스트해 보세요. [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/) 또는 [임시 면허](https://purchase.aspose.com/temporary-license/).
 
 즐거운 차트 작업 되세요! 질문이 있으시면 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

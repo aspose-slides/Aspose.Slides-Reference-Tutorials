@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบบันทึกจากสไลด์ทั้งหมดโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **ซื้อ**:สำหรับใบอนุญาตเชิงพาณิชย์ โปรดไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้เพื่อประเมินคุณสมบัติที่ [การเปิดตัวสไลด์ Aspose](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวฟรีจาก [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie akapitów w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -80,11 +74,3 @@ Zapoznaj się z kompleksową dokumentacją i przykładami kodu na stronie [Aspos
 Aspose.Slides obsługuje szeroką gamę formatów programu PowerPoint, co gwarantuje kompatybilność między różnymi wersjami.
 ### Czy mogę wypróbować Aspose.Slides przed zakupem?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren met XPS-opties in Java-dia's
-
 
 ## Inleiding tot converteren met XPS-opties in Java-dia's
 
@@ -122,12 +115,3 @@ Absoluut! Aspose.Slides voor Java ondersteunt een breed scala aan exportformaten
 ### Hoe ga ik om met uitzonderingen bij het gebruik van Aspose.Slides voor Java?
 
 Om uitzonderingen af te handelen, kunt u try-catch-blokken rondom uw code gebruiken wanneer u met Aspose.Slides werkt. Raadpleeg de documentatie voor specifieke richtlijnen voor uitzonderingsafhandeling.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

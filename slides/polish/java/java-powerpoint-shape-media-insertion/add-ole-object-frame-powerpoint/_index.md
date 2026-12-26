@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj ramkę obiektu OLE w programie PowerPoint
 
 ## Wstęp
@@ -88,11 +82,3 @@ Oczywiście! Aspose.Slides oferuje rozbudowane opcje dostosowywania wyglądu i z
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Możesz szukać wsparcia i pomocy na forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

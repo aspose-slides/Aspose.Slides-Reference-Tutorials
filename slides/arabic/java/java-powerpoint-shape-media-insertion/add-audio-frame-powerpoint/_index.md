@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطار صوتي في PowerPoint
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 يوفر Aspose.Slides for Java خيارات تخصيص واسعة النطاق، مما يسمح لك بتخصيص مظهر مشغل الصوت ليناسب تفضيلاتك.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك الوصول إلى نسخة تجريبية مجانية من Aspose.Slides for Java من خلال [موقع إلكتروني](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

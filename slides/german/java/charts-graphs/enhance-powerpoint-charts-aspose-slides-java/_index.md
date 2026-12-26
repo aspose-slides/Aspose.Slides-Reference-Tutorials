@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Diagramme verbessern: Schriftart- und Achsenanpassung mit Aspose.Slides für Java
 
 Die Erstellung optisch ansprechender Diagramme ist bei der Präsentation von Daten entscheidend. Genauso wichtig ist jedoch, dass sie lesbar sind und die beabsichtigte Botschaft präzise vermitteln. Mit **Aspose.Slides für Java**Mit können Sie Diagramme in PowerPoint-Präsentationen ganz einfach anpassen, indem Sie die Schriftgröße der Legenden anpassen und Achsenwerte konfigurieren. Dieses Tutorial zeigt Ihnen, wie Sie die Diagrammästhetik mithilfe dieser Funktionen verbessern.
@@ -184,11 +179,3 @@ Durch die Anpassung von Diagrammlegenden und Achsenwerten können Sie die Effekt
 - Support-Forum: [Aspose.Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wir empfehlen Ihnen, mit diesen Funktionen zu experimentieren und weitere Verbesserungen von Aspose.Slides für Java zu entdecken. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

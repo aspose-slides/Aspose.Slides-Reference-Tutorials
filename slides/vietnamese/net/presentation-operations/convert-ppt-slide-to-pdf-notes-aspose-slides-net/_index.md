@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi Slide PPT sang PDF có Ghi chú bằng Aspose.Slides cho .NET
 
 ## Thao tác trình bày chính: Chuyển đổi slide liền mạch với Aspose.Slides
@@ -175,11 +170,3 @@ Sẵn sàng thực hiện bước tiếp theo? Khám phá thêm nhiều chức n
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình khả năng xử lý các bài thuyết trình dễ dàng bằng Aspose.Slides for .NET. Khám phá sâu hơn các khả năng của thư viện và thay đổi cách bạn quản lý và chia sẻ nội dung bài thuyết trình của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

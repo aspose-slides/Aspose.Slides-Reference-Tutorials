@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste PDF-conversieopties voor presentaties
-
 
 In de wereld van documentbeheer en -manipulatie onderscheidt Aspose.Slides voor .NET zich als een krachtige tool voor het werken met presentaties. Hiermee kunt u presentaties converteren naar verschillende formaten, waaronder PDF, met een hoge mate van personalisatie. In deze stapsgewijze tutorial laten we zien hoe u Aspose.Slides voor .NET kunt gebruiken om aangepaste PDF-conversies uit te voeren. Dus pak je programmeerspullen en laten we beginnen!
 
@@ -102,11 +95,3 @@ Ja, tijdelijke licenties zijn beschikbaar voor uw gemak. Meer informatie vindt u
 Voor technische of gebruiksgerelateerde vragen kunt u terecht op het Aspose communityforum voor ondersteuning [hier](https://forum.aspose.com/).
 
 Nu u over de kennis beschikt om aangepaste PDF-conversies uit te voeren, kunt u aan de slag gaan en de nieuwe mogelijkheden op het gebied van documentbeheer met Aspose.Slides voor .NET ontdekken! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

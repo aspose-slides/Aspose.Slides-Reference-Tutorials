@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแอนิเมชั่นสไลด์หลักด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ pres.Save(dataDir + "SampleTransition_out.pptx", SaveFormat.Pptx);
 คุณสามารถรับใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 ซื้อห้องสมุด [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

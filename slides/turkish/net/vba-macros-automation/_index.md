@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint VBA Makroları ve Otomasyon Eğitimleri
 
 .NET'te VBA ve makro işleme için Aspose.Slides eğitimlerimizle sunum otomasyonunda ustalaşın. Bu kapsamlı kılavuzlar, mevcut makrolarla nasıl çalışılacağını, sunum otomasyonunun nasıl uygulanacağını, betikli dizilerin nasıl oluşturulacağını ve PowerPoint davranışının programatik olarak nasıl kontrol edileceğini gösterir. Her eğitim, mevcut PowerPoint otomasyonundan yararlanırken yerel PowerPoint sınırlamalarının ötesine geçebilen uygulamalar oluşturmanıza yardımcı olan yaygın otomasyon senaryoları için ayrıntılı C# kod örnekleri içerir.
@@ -50,11 +45,3 @@ Aspose.Slides for .NET kullanarak PowerPoint'teki şekillere makro köprülerini
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

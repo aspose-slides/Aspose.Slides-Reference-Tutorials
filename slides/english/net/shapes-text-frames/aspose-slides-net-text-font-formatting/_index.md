@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Text and Font Formatting in Presentations Using Aspose.Slides for .NET
 
 In today's digital age, creating visually appealing presentations is crucial—whether for business meetings, educational lectures, or personal projects. Effective presentation design often hinges on the ability to format text within shapes like rectangles or circles. This tutorial will guide you through using **Aspose.Slides for .NET** to elevate your slides with custom text and font styles.
@@ -209,11 +204,3 @@ Explore further by experimenting with additional features like animations or int
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Version](https://releases.aspose.com/slides/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

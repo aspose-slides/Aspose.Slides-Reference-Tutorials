@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Garis Panah di PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Aspose.Slides Java menawarkan banyak kemungkinan untuk mengintegrasikan fitur pr
 1. **Manajemen Proyek:** Secara otomatis menghasilkan garis waktu dan ketergantungan tugas dengan panah arah untuk memvisualisasikan kemajuan.
 2. **Alat Pendidikan:** Buat diagram interaktif yang membantu menjelaskan konsep rumit dengan jalur yang jelas dan ditunjukkan panah.
 3. **Laporan Bisnis:** Tingkatkan diagram alur dan peta proses dalam laporan menggunakan garis panah yang dapat disesuaikan untuk kejelasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

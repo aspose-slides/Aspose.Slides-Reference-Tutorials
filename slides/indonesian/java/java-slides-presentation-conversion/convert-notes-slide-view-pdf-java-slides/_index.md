@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Tampilan Slide Catatan ke PDF di Java Slides
-
 
 ## Pengantar untuk Mengonversi Tampilan Slide Catatan ke PDF di Java Slides
 
@@ -114,11 +107,3 @@ Ya, Aspose.Slides memerlukan lisensi yang valid untuk penggunaan komersial. Anda
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh?
 
 Anda dapat menemukan dokumentasi dan contoh lengkap untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

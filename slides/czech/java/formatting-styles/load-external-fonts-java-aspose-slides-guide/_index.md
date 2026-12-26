@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst externí písma v Javě pomocí Aspose.Slides: Podrobný návod
 
 ## Zavedení
@@ -177,11 +172,3 @@ Při práci s externími zdroji, jako jsou fonty, zvažte:
 
 ## Závěr
 Nyní jste se naučili, jak načíst externí písma do Aspose.Slides pro Javu a vylepšit tak vizuální atraktivitu vašich prezentací. Dodržováním těchto kroků můžete bezproblémově integrovat vlastní písma a dodat tak svým dokumentům profesionální nádech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

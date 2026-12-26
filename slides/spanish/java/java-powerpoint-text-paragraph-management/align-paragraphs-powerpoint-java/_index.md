@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinear párrafos en PowerPoint usando Java
 
 ## Introducción
@@ -80,11 +74,3 @@ Explore la documentación completa y los ejemplos de código en [Documentación 
 Aspose.Slides admite una amplia gama de formatos de PowerPoint, lo que garantiza la compatibilidad entre diferentes versiones.
 ### ¿Puedo probar Aspose.Slides antes de comprarlo?
 Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

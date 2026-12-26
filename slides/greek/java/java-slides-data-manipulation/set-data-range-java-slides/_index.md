@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εύρους δεδομένων σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Set Data Range σε Java Slides
 
@@ -105,11 +98,3 @@ presentation.save(dataDir + "SetDataRange_out.pptx", SaveFormat.Pptx);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και παραδείγματα για το Aspose.Slides για Java στον ιστότοπο τεκμηρίωσης του Aspose: [Aspose.Slides για αναφορές API Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

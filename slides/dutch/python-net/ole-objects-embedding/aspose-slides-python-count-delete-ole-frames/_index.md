@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE-objectframes tellen en verwijderen met Aspose.Slides voor Python
 
 In het moderne digitale landschap is effectief presentatiebeheer cruciaal. Deze tutorial leert je hoe je **Aspose.Slides voor Python** om OLE-frames (Object Linking and Embedding) in PowerPoint-presentaties te tellen en te verwijderen, waardoor zowel de kwaliteit van de inhoud als de bestandsprestaties worden geoptimaliseerd.
@@ -149,11 +144,3 @@ Volgende stappen? Probeer deze functies te integreren in een grotere geautomatis
 - [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)
 - [Aankooplicentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

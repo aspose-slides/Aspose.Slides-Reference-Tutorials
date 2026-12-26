@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusos jegyzetformázás hozzáadása az Aspose.Slides for .NET segítségével
-
 
 A prezentációk világában nem csak a tartalom számít, amit átadsz, hanem az is, hogyan mutatod be. A stílusos jegyzetformázás jelentős különbséget jelenthet a prezentációd hatásában. Az Aspose.Slides for .NET segítségével könnyedén gazdagíthatod PowerPoint prezentációidat stílusos jegyzetek hozzáadásával felsorolásjelekkel és szimbólumokkal. Ebben a lépésről lépésre szóló útmutatóban végigvezetünk a stílusos jegyzetformázás PowerPoint diáidhoz való hozzáadásának folyamatán.
 
@@ -117,11 +110,3 @@ Igen, beszerezhet ideiglenes engedélyt tesztelési és értékelési célokra a
 
 ### Van közösségi fórum vagy támogatás az Aspose.Slides for .NET-hez?
 Igen, kérhet segítséget és részt vehet az Aspose.Slides for .NET közösségi fórumon folytatott beszélgetésekben. [itt](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

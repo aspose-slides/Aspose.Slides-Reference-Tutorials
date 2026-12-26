@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghentikan Suara Sebelumnya dalam Animasi PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -146,11 +141,3 @@ Kini Anda dapat menyempurnakan pengalaman audio dalam presentasi PowerPoint. Jel
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Terapkan solusi ini hari ini untuk mengendalikan transisi audio PowerPoint Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

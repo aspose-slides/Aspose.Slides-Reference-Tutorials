@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 PowerPoint 형식 감지: 개발자 가이드
 
 ## 소개
@@ -176,11 +171,3 @@ Java 메모리 관리에 대한 모범 사례를 준수하면 대규모 프레�
 - [무료 체험판](https://releases.aspose.com/slides/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

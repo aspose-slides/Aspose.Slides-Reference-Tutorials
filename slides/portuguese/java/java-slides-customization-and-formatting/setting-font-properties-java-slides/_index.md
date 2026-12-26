@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo propriedades de fonte em slides Java
-
 
 ## Introdução à configuração de propriedades de fonte em slides Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Acesse e personalize as propriedades da fonte dos elementos de texto aqui
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

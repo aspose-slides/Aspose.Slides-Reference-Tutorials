@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uzyskać dostęp i wyświetlić właściwości kamery kształtów 3D za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -143,11 +138,3 @@ Gotowy, aby spróbować? Zanurz się w poniższych zasobach lub poeksperymentuj 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom jesteś dobrze wyposażony do eksploracji i implementacji zaawansowanych funkcji przy użyciu Aspose.Slides w Pythonie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

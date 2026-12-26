@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Hyperlink ke Kotak Teks di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -84,11 +78,3 @@ Anda bisa mendapatkan dukungan dari komunitas Aspose [Di Sini](https://forum.asp
 Ya, lisensi sementara tersedia untuk pembelian [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Apakah Aspose.Slides kompatibel dengan pustaka Java lainnya?
 Aspose.Slides terintegrasi dengan baik dengan berbagai pustaka Java untuk manipulasi PowerPoint yang komprehensif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

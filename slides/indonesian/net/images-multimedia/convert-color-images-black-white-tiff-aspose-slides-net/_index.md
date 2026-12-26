@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Gambar Berwarna ke TIFF Hitam & Putih Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Mulailah bereksperimen de
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET, dan buka kemampuan pemrosesan gambar yang hebat untuk aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

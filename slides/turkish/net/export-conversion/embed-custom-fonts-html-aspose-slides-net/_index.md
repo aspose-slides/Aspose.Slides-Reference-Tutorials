@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak HTML'ye Özel Yazı Tipleri Nasıl Gömülür
 
 ## giriiş
@@ -119,11 +114,3 @@ A5: Aspose.Slides şu anda tüm sunum için yazı tiplerini gömüyor. Slayt ba�
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle başlayın [Aspose Sürüm Sayfası](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**Genişletilmiş değerlendirme için geçici bir lisans edinin [Aspose Lisanslama](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

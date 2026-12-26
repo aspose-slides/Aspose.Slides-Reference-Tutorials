@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 停止 PowerPoint 动画中的上一个声音
 
 ## 介绍
@@ -146,11 +141,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationStopSound-out.pptx", s
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 立即实施此解决方案来控制您的 PowerPoint 音频转换！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

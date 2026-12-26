@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό σχημάτων στο Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ for (int i = 0; i < sld.getShapes().size(); i++) {
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με μια δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

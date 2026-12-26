@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ملء الأشكال بالأنماط في Aspose.Slides لـ Python
 
 مرحبًا بكم في دليلنا الكامل حول تحسين العروض التقديمية عن طريق ملء الأشكال بالأنماط باستخدام **Aspose.Slides لـ Python**سواءً كنتَ مطورًا محترفًا أو جديدًا في مجال أتمتة العروض التقديمية، سيرشدك هذا البرنامج التعليمي خلال كل خطوة من خطوات العملية. اكتشف كيفية إنشاء شرائح جذابة بصريًا بسهولة.
@@ -151,11 +146,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_filltype_pattern_out.pptx", slides.expor
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Slides لبايثون، ولا تتردد في الانضمام إلى منتديات المجتمع إذا كنت بحاجة إلى مزيد من المساعدة. استمتع بإنشاء عروض تقديمية رائعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj osadzoną klatkę wideo w programie PowerPoint
 
 ## Wstęp
@@ -101,11 +95,3 @@ Aspose.Slides obsługuje różne formaty wideo, w tym MP4, AVI i WMV.
 Tak, potrzebujesz ważnej licencji, aby używać Aspose.Slides. Możesz uzyskać tymczasową licencję do oceny.
 ### Czy mogę dostosować rozmiar i położenie klatki wideo?
 Tak, możesz dostosować rozmiar i położenie, ustawiając odpowiednie parametry podczas dodawania klatki wideo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć ochronę przed zapisem z prezentacji PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -191,11 +186,3 @@ Poznaj więcej funkcji Aspose.Slides, aby udoskonalić swoje umiejętności zarz
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Slides](https://downloads.aspose.com/slides/java)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

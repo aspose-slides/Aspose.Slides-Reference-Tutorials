@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides .NET: Configurando marcadores numerados personalizados no PowerPoint
 
 ## Introdução
@@ -146,11 +141,3 @@ Você domina a configuração de marcadores numerados personalizados no PowerPoi
 - [Download de teste gratuito](https://releases.aspose.com/slides/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

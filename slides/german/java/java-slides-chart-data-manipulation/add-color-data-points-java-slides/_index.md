@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie Datenpunkten in Java-Folien Farbe hinzu
-
 
 ## Einführung in das Hinzufügen von Farbe zu Datenpunkten in Java-Folien
 
@@ -125,11 +118,3 @@ Ja, Sie können verschiedene Aspekte des Diagramms anpassen, einschließlich Sch
 ### Wo finde ich weitere Beispiele und Dokumentation?
 
 Weitere Beispiele und eine ausführliche Dokumentation zur Verwendung von Aspose.Slides für Java finden Sie auf der [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) Webseite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

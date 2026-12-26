@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder au texte alternatif dans les formes de groupe avec Aspose.Slides .NET : guide étape par étape
 
 ## Introduction
@@ -157,11 +152,3 @@ Ensuite, essayez de mettre en œuvre ces techniques dans un projet réel ou expl
 - **Essai gratuit**: [Essayez Aspose.Slides gratuitement](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

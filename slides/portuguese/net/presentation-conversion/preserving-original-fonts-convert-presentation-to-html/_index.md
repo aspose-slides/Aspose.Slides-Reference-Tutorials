@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservando fontes originais - Converta apresentação para HTML
-
 
 Neste guia completo, mostraremos o processo de preservação das fontes originais ao converter uma apresentação para HTML usando o Aspose.Slides para .NET. Forneceremos o código-fonte C# necessário e explicaremos cada etapa em detalhes. Ao final deste tutorial, você garantirá que as fontes do seu documento HTML convertido permaneçam fiéis à apresentação original.
 
@@ -106,12 +99,3 @@ Aspose.Slides para .NET foca principalmente em apresentações do PowerPoint. Pa
 ### P5: Onde posso acessar recursos e suporte adicionais?
 
 Você pode encontrar mais documentação, tutoriais e suporte no site da Aspose. Visite [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/) para obter informações detalhadas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz program PowerPoint do pliku
 
 ## Wstęp
@@ -72,11 +66,3 @@ Oczywiście! Aspose.Slides for Java oferuje rozbudowane wsparcie dla eksportowan
 Tak, możesz dynamicznie dodawać animacje, przejścia i inne efekty wizualne do slajdów, korzystając z bogatych funkcji udostępnianych przez Aspose.Slides dla Java.
 ### Gdzie mogę uzyskać pomoc lub wsparcie, jeśli napotkam jakiekolwiek problemy z Aspose.Slides dla Java?
 Jeśli masz jakiekolwiek pytania lub napotkasz problemy podczas korzystania z Aspose.Slides dla Java, możesz zwrócić się o pomoc na forach społeczności [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

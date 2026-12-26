@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد لغة النص الافتراضية في Java PowerPoint
 
 ## مقدمة
@@ -74,11 +68,3 @@ finally {
 نعم، يوفر Aspose.Slides for Java واجهات برمجة التطبيقات التي تدعم التكامل مع منصات السحابة الشائعة.
 ### هل يمكنني تقييم Aspose.Slides لـJava قبل الشراء؟
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Slides لـ Java من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

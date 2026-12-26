@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegoszlopok konfigurálása az Aspose.Slides-ban Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -217,11 +212,3 @@ Most, hogy megtanultad, hogyan konfigurálhatsz szövegoszlopokat az Aspose.Slid
 - **Ingyenes próbaverzió:** Kezdés ezzel [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/) funkciók teszteléséhez.
 - **Ideiglenes engedély:** Kibővített tesztelési lehetőségek a következőn keresztül: [ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Lépjen kapcsolatba a közösséggel vagy az Aspose ügyfélszolgálatával a következő címen: [Aspose fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ภายในงานนำเสนอเดียวกัน
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Aspose.Slides สำหรับ Java เป็น API ที่มีประ�
 เอกสารประกอบสำหรับ Aspose.Slides สำหรับ Java สามารถดูได้ที่ [เว็บไซต์อาโพส](https://reference-aspose.com/slides/java/).
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ Java ได้อย่างไร?
 คุณสามารถซื้อ Aspose.Slides สำหรับ Java ได้โดยไปที่ [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

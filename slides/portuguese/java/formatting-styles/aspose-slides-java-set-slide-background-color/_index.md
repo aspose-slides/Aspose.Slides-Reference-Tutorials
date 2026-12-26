@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir a cor de fundo do slide usando Aspose.Slides Java: um guia completo
 
 ## Introdução
@@ -156,11 +151,3 @@ A5: Sim, itere sobre os slides usando `pres.getSlides().get_Item(index)` e apliq
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Ao dominar essas técnicas, você estará no caminho certo para aproveitar o Aspose.Slides Java para automatizar e personalizar apresentações de forma eficiente. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

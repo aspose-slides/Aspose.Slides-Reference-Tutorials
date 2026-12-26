@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Animasi dan Transisi PowerPoint untuk Aspose.Slides Python
 
 Pelajari cara membuat presentasi dinamis dengan tutorial animasi Aspose.Slides kami untuk pengembang Python. Panduan terperinci ini memandu Anda menambahkan transisi slide, menerapkan animasi elemen, mengonfigurasi pengaturan waktu dan efek, serta membuat rangkaian interaktif secara terprogram. Setiap tutorial menyertakan contoh kode Python praktis yang menunjukkan cara membuat presentasi menarik dengan efek animasi profesional yang meningkatkan penyampaian konten dan keterlibatan audiens.
@@ -92,11 +87,3 @@ Pelajari cara menyesuaikan efek after-animasi secara mudah di PowerPoint dengan 
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

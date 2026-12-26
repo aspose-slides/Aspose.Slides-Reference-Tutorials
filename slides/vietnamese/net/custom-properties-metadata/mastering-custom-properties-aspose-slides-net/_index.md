@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các thuộc tính tài liệu tùy chỉnh trong Aspose.Slides cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Slides
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để làm chủ các thuộc tính tài liệu tùy chỉnh trong Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

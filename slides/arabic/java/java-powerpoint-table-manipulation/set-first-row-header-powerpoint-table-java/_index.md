@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الصف الأول كرأس في جدول PowerPoint باستخدام Java
 
 ## مقدمة
@@ -84,11 +78,3 @@ Aspose.Slides for Java عبارة عن مكتبة قوية للعمل مع مل�
 الوثائق التفصيلية متاحة [هنا](https://reference.aspose.com/slides/java/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على دعم المجتمع [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

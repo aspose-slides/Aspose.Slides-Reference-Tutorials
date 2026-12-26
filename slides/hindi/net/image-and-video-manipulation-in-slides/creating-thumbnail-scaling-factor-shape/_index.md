@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में आकृति के लिए स्केलिंग फैक्टर के साथ थंबनेल बनाना
 
 ## परिचय
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 किसी भी प्रश्न या सहायता के लिए, कृपया Aspose.Slides सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/slides/11).
 ### प्रश्न 5: क्या मैं .NET के लिए Aspose.Slides खरीद सकता हूँ?
 ज़रूर! .NET के लिए Aspose.Slides खरीदने के लिए, कृपया खरीद पृष्ठ पर जाएँ [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

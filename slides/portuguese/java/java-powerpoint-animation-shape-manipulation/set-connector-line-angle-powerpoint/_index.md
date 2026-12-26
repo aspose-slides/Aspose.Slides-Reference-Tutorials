@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir ângulo da linha do conector no PowerPoint
 
 ## Introdução
@@ -88,11 +82,3 @@ O Aspose.Slides se esforça para oferecer suporte à maioria dos recursos do Pow
 Com certeza! O Aspose.Slides oferece diversas opções para personalizar linhas de conexão, incluindo estilos, espessuras e pontos finais, permitindo que você crie apresentações visualmente atraentes.
 ### Onde posso encontrar suporte para dúvidas relacionadas ao Aspose.Slides?
 Você pode visitar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para obter assistência com quaisquer dúvidas ou problemas que você encontrar durante seu processo de desenvolvimento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

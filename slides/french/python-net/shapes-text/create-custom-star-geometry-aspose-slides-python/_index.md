@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer une géométrie d'étoile personnalisée en Python avec Aspose.Slides pour les présentations
 
 ## Introduction
@@ -203,11 +198,3 @@ Pour explorer davantage les possibilités d'Aspose.Slides, explorez des fonction
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Prêt à créer des géométries personnalisées dans vos présentations ? Commencez dès aujourd'hui avec Aspose.Slides pour Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

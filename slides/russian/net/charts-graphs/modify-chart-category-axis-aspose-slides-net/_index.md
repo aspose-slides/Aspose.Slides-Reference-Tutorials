@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить ось категорий диаграммы в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -111,11 +106,3 @@ using (Presentation presentation = new Presentation(dataDir + "/ExistingChart.pp
     // Сохраните обновленную презентацию
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

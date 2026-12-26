@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε PDF, συμπεριλαμβανομένων κρυφών διαφανειών, χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας το Aspose.Slides για Python, είστε εξοπλισμένοι για να χειρίζεστε πολύπλοκες εργασίες επεξεργασίας παρουσιάσεων με ευκολία. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

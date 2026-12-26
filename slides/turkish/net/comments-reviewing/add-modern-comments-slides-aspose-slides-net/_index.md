@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Slaytlara Modern Yorumlar Nasıl Eklenir
 
 ## giriiş
@@ -164,11 +159,3 @@ Bu çözümü projelerinize uygulamayı denemenizi öneririz!
 - [Destek ve Forumlar](https://forum.aspose.com/c/slides/11)
 
 Bu tekniklere hakim olarak, Aspose.Slides for .NET ile PowerPoint sunumlarınızı önemli ölçüde geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

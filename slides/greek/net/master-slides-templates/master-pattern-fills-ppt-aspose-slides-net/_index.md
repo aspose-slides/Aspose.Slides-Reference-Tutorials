@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τα Συμπληρώματα Μοτίβων στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose - Διαφάνειες](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να δημιουργήσετε εκπληκτικές παρουσιάσεις με το Aspose.Slides για .NET και αφήστε τη δημιουργικότητά σας να ρέει με τρόπους που δεν φανταζόσασταν ποτέ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

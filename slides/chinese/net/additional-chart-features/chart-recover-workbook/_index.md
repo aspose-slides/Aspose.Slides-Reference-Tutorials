@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides .NET 从图表中恢复工作簿
-
 
 如果您想在 .NET 中处理 PowerPoint 演示文稿，Aspose.Slides for .NET 是一个功能强大的库，可以帮助您实现目标。在本教程中，我们将指导您使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中的图表恢复工作簿。当您需要从演示文稿中的图表中提取数据时，这项强大的功能非常有用。我们将该过程分解为易于遵循的步骤，确保您清楚地了解如何完成此任务。
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET 是一个功能强大的 .NET 库，用于处理 Microsof
 ### 5.SEO优化的标题长度最大是多少？
 
 为了 SEO 优化，建议将标题保持在 60 个字符以内，以确保其在搜索引擎结果中正确显示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź przykład hasła w slajdach Java
-
 
 ## Wprowadzenie do przykładu sprawdzania hasła w slajdach Java
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację Aspose.Slides dla języka Java można znaleźć na stronie internetowej Aspose [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

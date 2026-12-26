@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Дублировать слайд в конец существующей презентации
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### Могу ли я изменять содержимое слайдов с помощью Aspose.Slides?
 
 Конечно! Aspose.Slides позволяет не только дублировать слайды, но и программно управлять их содержимым, таким как текст, изображения, фигуры и анимация.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

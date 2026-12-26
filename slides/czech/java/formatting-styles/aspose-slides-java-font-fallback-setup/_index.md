@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí záložních fontů v Aspose.Slides v Javě: Podrobný průvodce
 
 Máte potíže se zajištěním zobrazení správných fontů ve vašich prezentacích, zejména při práci s různými znakovými sadami? S Aspose.Slides pro Javu můžete implementovat vlastní pravidla pro záložní fonty přizpůsobená specifickým rozsahům Unicode, což zajistí bezproblémové vykreslování textu. V této komplexní příručce prozkoumáme, jak tyto výkonné funkce v Aspose.Slides pro Javu nastavit a používat.
@@ -170,11 +165,3 @@ A: Ano, můžete skriptovat nebo programově aplikovat pravidla pomocí API Aspo
 - **Stáhnout**Získejte nejnovější verzi z [Aspose.Slides pro verze Java](https://releases.aspose.com/slides/java/).
 - **Nákup a zkušební verze**Zjistěte, jak získat licenci nebo zkušební verzi na [purchase.aspose.com/buy](https://purchase.aspose.com/buy) a [odkaz na dočasnou licenci](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí komunity na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

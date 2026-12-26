@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất Macro VBA từ PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Bây giờ bạn đã biết cách trích xuất macro VBA từ bản trình bà
 - **Mua giấy phép**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Tải xuống phiên bản dùng thử](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

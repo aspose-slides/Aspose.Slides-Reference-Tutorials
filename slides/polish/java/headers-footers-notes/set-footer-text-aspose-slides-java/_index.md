@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaimplementować tekst stopki w prezentacjach za pomocą Aspose.Slides dla Java
 
 dzisiejszym konkurencyjnym środowisku biznesowym tworzenie profesjonalnych prezentacji jest kluczowe. Markowa stopka może ulepszyć prezentację, podając informacje kontaktowe lub notatki z sesji. Jeśli używasz Javy do automatyzacji tego procesu za pomocą Aspose.Slides, konfiguracja stopek nigdy nie była łatwiejsza. Ten samouczek przeprowadzi Cię przez implementację funkcjonalności „Ustaw tekst stopki” w Aspose.Slides dla Javy.
@@ -184,11 +179,3 @@ A5: Poznaj kompleksowe [Dokumentacja Aspose.Slides](https://reference.aspose.com
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy jesteś wyposażony w tę wiedzę, dlaczego nie zacząć konfigurować stopek prezentacji już dziś? Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní import tabulek PDF do PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -159,11 +154,3 @@ Nyní jste zvládli import PDF s tabulkami do PowerPointu pomocí Aspose.Slides 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte automatizovat převody PDF do PowerPointu ještě dnes a zažijte zvýšení produktivity na vlastní kůži!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

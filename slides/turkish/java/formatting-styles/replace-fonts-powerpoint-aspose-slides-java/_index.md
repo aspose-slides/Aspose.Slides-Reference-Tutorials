@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Sunumlarındaki Yazı Tipleri Nasıl Değiştirilir
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu çözümü projelerinize uygulamaya çalışmanızı öneririz!
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
 
 Herhangi bir soru veya yardım için Aspose forumuna ulaşmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-presentaties met niet-ondersteunde lettertypen converteren naar PDF met Aspose.Slides
 
 ## Invoering
@@ -165,11 +160,3 @@ Klaar om het uit te proberen? Bekijk de onderstaande bronnen en begin vandaag no
 - **Gratis proefperiode:** [Aan de slag met een gratis proefperiode](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

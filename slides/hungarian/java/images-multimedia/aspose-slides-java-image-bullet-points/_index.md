@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képpontok hozzáadása az Aspose.Slides-ben Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -221,11 +216,3 @@ Rendszeres használat `System.gc()` nagyméretű prezentációk feldolgozása ut
 - **Dokumentáció:** [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás:** Teljes licenc vásárlása [itt](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

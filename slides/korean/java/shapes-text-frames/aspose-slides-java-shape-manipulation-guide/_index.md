@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides에서 모양 조작 마스터하기: 종합 가이드
 
 ## 소개
@@ -168,11 +163,3 @@ for (int i = 0; i < sld.getShapes().size(); i++) {
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

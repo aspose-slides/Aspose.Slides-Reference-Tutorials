@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentaties optimaliseren: ingesloten lettertypen comprimeren met Aspose.Slides voor .NET
 ## Handleiding voor prestatie-optimalisatie
 **URL**:optimize-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Klaar om verder te optimaliseren? Experimenteer met verschillende presentaties e
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Probeer Aspose.Slides voor .NET om je presentatieworkflows te stroomlijnen. Deel je succesverhalen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มส่วนลงในรูปทรงเรขาคณิตใน PowerPoint
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 คุณสามารถเพิ่มรูปทรงต่าง ๆ ได้ เช่น รูปสี่เหลี่ยมผืนผ้า วงรี เส้น และรูปทรงเรขาคณิตแบบกำหนดเอง
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) ซึ่งคุณสามารถถามคำถามและรับความช่วยเหลือจากชุมชนและนักพัฒนาได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

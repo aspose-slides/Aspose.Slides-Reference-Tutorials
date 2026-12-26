@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buka Presentasi di Slide Java
-
 
 ## Pengantar untuk Membuka Presentasi di Aspose.Slides untuk Java
 
@@ -120,11 +113,3 @@ Untuk dukungan teknis, laporan bug, dan bantuan dalam menggunakan Aspose.Slides 
 ### Bisakah saya mengonversi presentasi PowerPoint ke format lain menggunakan Aspose.Slides untuk Java?
 
 Ya, Aspose.Slides untuk Java memungkinkan Anda mengonversi presentasi PowerPoint ke berbagai format, seperti PDF, gambar, HTML, dan lainnya. Anda dapat menjelajahi dokumentasi dan contoh pustaka untuk mempelajari cara melakukan konversi ini secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

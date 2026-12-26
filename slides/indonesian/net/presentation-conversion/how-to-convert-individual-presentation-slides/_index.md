@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi Slide Presentasi Individual
-
 
 ## Pengenalan Aspose.Slides untuk .NET
 
@@ -149,11 +142,3 @@ Ya, Anda dapat menemukan dokumentasi terperinci dan contoh kode di halaman dokum
 ### Bisakah saya menyesuaikan tata letak slide menggunakan Aspose.Slides?
 
 Ya, Anda dapat menyesuaikan tata letak slide, menambahkan bentuk, gambar, dan menerapkan animasi menggunakan Aspose.Slides untuk .NET, memberi Anda kontrol penuh atas presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

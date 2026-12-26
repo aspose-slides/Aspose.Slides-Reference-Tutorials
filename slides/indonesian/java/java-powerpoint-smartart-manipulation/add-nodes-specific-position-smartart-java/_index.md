@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Node pada Posisi Tertentu di SmartArt menggunakan Java
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Ya, Anda dapat menyesuaikan tampilan node, termasuk ukuran, warna, dan gayanya.
 Ya, Aspose.Slides menyediakan pustaka untuk berbagai bahasa pemrograman, termasuk .NET dan Python.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

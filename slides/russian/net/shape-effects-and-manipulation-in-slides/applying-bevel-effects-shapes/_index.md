@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение эффектов скоса в Aspose.Slides — пошаговое руководство
 
 ## Введение
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 Хоть это и нечасто встречается, вы можете поэкспериментировать с наложением нескольких фигур или манипулировать свойствами скоса, чтобы добиться похожего эффекта.
 ### 5. Доступны ли в Aspose.Slides другие 3D-эффекты?
 Конечно! Aspose.Slides предлагает множество 3D-эффектов, которые добавят глубины и реализма элементам вашей презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

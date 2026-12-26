@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatcímke kiemelésének beállítása Java diákban
-
 
 ## Bevezetés az adatcímke kiemelésének beállításába az Aspose.Slides for Java programban
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Íme néhány gyakori testreszabási lehetőség az adatcímkékhez és a feliratokhoz az Aspose.Slides for Java programban. A megjelenést tovább szabhatja az igényeinek megfelelően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

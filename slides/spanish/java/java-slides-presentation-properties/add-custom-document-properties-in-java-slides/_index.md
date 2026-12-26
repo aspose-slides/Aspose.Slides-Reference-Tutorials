@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar propiedades de documento personalizadas en Java Slides
-
 
 ## Introducción a la adición de propiedades de documentos personalizadas en diapositivas de Java
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 Este código mostrará los nombres y valores de todas las propiedades personalizadas en la presentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

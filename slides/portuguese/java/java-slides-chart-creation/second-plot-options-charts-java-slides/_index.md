@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opções de segundo gráfico para gráficos em slides Java
-
 
 ## Introdução às opções de segundo gráfico para gráficos em slides Java
 
@@ -101,11 +94,3 @@ O `PieSplitBy` propriedade controla como o gráfico de pizza é dividido. Você 
 ### Como defino a posição da divisão em um gráfico de pizza?
 
 Você pode definir a posição da divisão em um gráfico de pizza usando o `setPieSplitPosition` método. Ajuste o valor para especificar a posição desejada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

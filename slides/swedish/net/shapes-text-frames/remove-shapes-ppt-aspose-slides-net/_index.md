@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort former från PowerPoint-bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -190,11 +185,3 @@ Experimentera gärna med den medföljande koden och se hur du kan anpassa den f�
 - **Gratis provperiod**Börja med en gratis provperiod från [Aspose-nedladdningar](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**Erhåll en tillfällig licens genom [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussionen om [Aspose-forum](https://forum.aspose.com/c/slides/11) för ytterligare hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

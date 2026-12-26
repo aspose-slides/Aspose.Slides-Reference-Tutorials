@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立和自訂圓餅圖
 
 ## 介紹
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - 使用 `IsColorVaried` 在 `ParentSeriesGroup` 以實現不同的切片顏色。
 3. **如果處理許多圖表時我的演示很慢怎麼辦？**
    - 透過降低資料複雜性和盡可能重複使用圖表物件來進行最佳化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

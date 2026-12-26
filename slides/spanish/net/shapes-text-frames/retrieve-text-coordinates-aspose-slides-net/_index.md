@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar las coordenadas de un texto con Aspose.Slides .NET: una guía completa
 
 ## Introducción
@@ -170,11 +165,3 @@ A5: Si bien Aspose.Slides es sólido, los archivos muy grandes pueden requerir t
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Comienza a implementar estas soluciones en tus proyectos y explora todo el potencial de Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

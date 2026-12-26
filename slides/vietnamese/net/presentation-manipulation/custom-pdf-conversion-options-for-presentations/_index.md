@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn chuyển đổi PDF tùy chỉnh cho bài thuyết trình
-
 
 Trong thế giới quản lý và thao tác tài liệu, Aspose.Slides for .NET nổi bật như một công cụ mạnh mẽ để làm việc với các bài thuyết trình. Nó cho phép bạn chuyển đổi các bài thuyết trình thành nhiều định dạng khác nhau, bao gồm PDF, với mức độ tùy chỉnh cao. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng Aspose.Slides for .NET để thực hiện các chuyển đổi PDF tùy chỉnh. Vì vậy, hãy lấy thiết bị mã hóa của bạn và bắt đầu thôi!
 
@@ -102,11 +95,3 @@ Có, giấy phép tạm thời có sẵn để thuận tiện cho bạn. Tìm th
 Đối với bất kỳ thắc mắc nào về kỹ thuật hoặc liên quan đến cách sử dụng, bạn có thể truy cập diễn đàn cộng đồng Aspose để được hỗ trợ [đây](https://forum.aspose.com/).
 
 Bây giờ bạn đã có kiến thức để thực hiện chuyển đổi PDF tùy chỉnh, hãy tiếp tục và mở khóa những khả năng mới trong quản lý tài liệu với Aspose.Slides cho .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

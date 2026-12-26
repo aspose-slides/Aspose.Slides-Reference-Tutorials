@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh từ đối tượng SVG từ tài nguyên bên ngoài trong Java Slides
-
 
 ## Giới thiệu về Thêm hình ảnh từ đối tượng SVG từ tài nguyên bên ngoài trong Java Slides
 
@@ -126,11 +119,3 @@ Có, Aspose.Slides for Java tương thích với các phiên bản Java mới nh
 ### Tôi có thể áp dụng hoạt ảnh cho hình ảnh SVG được thêm vào slide không?
 
 Có, bạn có thể áp dụng hoạt ảnh cho hình ảnh SVG trong slide của mình bằng Aspose.Slides để tạo bài thuyết trình động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

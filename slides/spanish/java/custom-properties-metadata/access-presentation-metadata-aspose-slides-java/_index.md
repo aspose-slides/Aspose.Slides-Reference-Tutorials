@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceda a los metadatos de una presentación sin contraseña mediante Aspose.Slides para Java
 
 ## Introducción
@@ -104,11 +99,3 @@ Esta función permite recuperar metadatos de presentaciones sin necesidad de con
    // Abrir el archivo de presentación con las opciones de carga especificadas
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

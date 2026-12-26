@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับระดับการซูมได้อย่างง่ายดายด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ presentation.Save(dataDir + "Zoom_out.pptx", SaveFormat.Pptx);
 หากมีคำถามหรือปัญหาใดๆ โปรดไปที่ฟอรัม Aspose.Slides [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อแสวงหาชุมชนและการสนับสนุน
 ### 5. ฉันจะซื้อ Aspose.Slides สำหรับ .NET ได้อย่างไร
 หากต้องการซื้อ Aspose.Slides สำหรับ .NET ให้คลิก [ที่นี่](https://purchase.aspose.com/buy) เพื่อสำรวจตัวเลือกการออกใบอนุญาต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

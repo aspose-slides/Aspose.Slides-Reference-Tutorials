@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de texte et de paragraphes dans Java PowerPoint
 
 ## Introduction
@@ -63,11 +57,3 @@ Apprenez à ajouter des puces de paragraphe dans vos diapositives PowerPoint ave
 Apprenez à définir des retraits de paragraphe dans vos diapositives PowerPoint par programmation avec Aspose.Slides pour Java. Améliorez la mise en forme de vos présentations sans effort.
 ### [Aligner des paragraphes dans PowerPoint à l'aide de Java](./align-paragraphs-powerpoint-java/)
 Apprenez à aligner les paragraphes de vos présentations PowerPoint avec Aspose.Slides pour Java. Suivez notre guide étape par étape pour une mise en forme précise.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

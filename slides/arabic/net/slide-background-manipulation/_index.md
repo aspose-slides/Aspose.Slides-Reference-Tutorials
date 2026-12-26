@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة خلفية الشريحة باستخدام Aspose.Slides
-
 
 ## مقدمة
 
@@ -45,11 +38,3 @@
 تعلّم كيفية إتقان إعداد خلفيات الشرائح باستخدام Aspose.Slides في هذا الدليل المفصّل. ارتقِ بعروضك التقديمية إلى مستوى جديد من خلال عناصر مرئية جذابة.
 ### [تغيير خلفية الشريحة العادية](./change-slide-background-normal/)
 تعلّم كيفية تغيير خلفية الشريحة العادية لجذب انتباه جمهورك. اتبع هذا الدليل الشامل باستخدام Aspose.Slides لـ .NET، مع تعليمات خطوة بخطوة وأمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 幻灯片中嵌入 Excel 文件
 
 在当今以数据为中心的世界中，有效地将电子表格集成到演示文稿中至关重要。本指南将向您展示如何使用强大的 Aspose.Slides for Java 库将 Microsoft Excel 文件嵌入为对象链接与嵌入 (OLE) 对象。
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **免费试用**：从免费试用开始测试 Aspose.Slides
 - **临时执照**：在此获取临时许可证： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入社区寻求帮助 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

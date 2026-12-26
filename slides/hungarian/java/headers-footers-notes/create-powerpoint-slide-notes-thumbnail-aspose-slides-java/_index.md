@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diajegyzetek bélyegképeinek létrehozása az Aspose.Slides for Java használatával
 
 A mai gyorsan változó digitális világban kulcsfontosságú a vizuálisan vonzó és informatív prezentációk készítése. A prezentációs diák fejlesztésének egyik gyakran figyelmen kívül hagyott, mégis létfontosságú aspektusa a diajegyzetek hatékony használata bélyegképként. Ez az oktatóanyag azt vizsgálja, hogyan használhatod az Aspose.Slides Java-ban bélyegkép létrehozásához egy PowerPoint diához társított jegyzetekből.
@@ -158,11 +153,3 @@ A: A kompatibilitást az Aspose.Slides dokumentációjában ellenőrizheted a ko
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve jó úton haladsz a prezentációid fejlesztése felé az Aspose.Slides for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

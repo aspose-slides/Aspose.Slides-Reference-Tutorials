@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Dominando o Zoom de Resumo em .NET
 
 ## Introdução
@@ -87,11 +81,3 @@ Com certeza! Você pode incluir hiperlinks nos seus slides, e eles funcionarão 
 Na versão mais recente, não há limitações rígidas quanto ao número de seções que você pode adicionar a uma apresentação.
 ### Existe uma versão de teste disponível para o Aspose.Slides?
 Sim, você pode explorar os recursos do Aspose.Slides baixando o [versão de teste gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

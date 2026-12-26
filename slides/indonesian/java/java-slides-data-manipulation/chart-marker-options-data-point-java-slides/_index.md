@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Penanda Bagan pada Titik Data di Java Slides
-
 
 ## Pengenalan Opsi Penanda Bagan pada Titik Data di Slide Java
 
@@ -162,11 +155,3 @@ Ya, Anda dapat menyesuaikan berbagai aspek bagan, termasuk judul, sumbu, label d
 ### Di mana saya dapat mengakses dokumentasi dan unduhan Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasinya di [Di Sini](https://reference.aspose.com/slides/java/) dan unduh perpustakaan di [Di Sini](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

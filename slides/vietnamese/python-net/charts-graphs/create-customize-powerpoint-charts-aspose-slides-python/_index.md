@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh biểu đồ trong PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -207,11 +202,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền t�
 - "Tùy chỉnh biểu đồ PowerPoint"
 - "tạo biểu đồ trong PowerPoint bằng Python"
 - "Cải tiến trình bày Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

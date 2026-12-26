@@ -94,10 +94,6 @@ url: /cs/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit seskupený sloupcový graf a přidat trendové čáry pomocí Aspose.Slides pro Java
 
 Vytváření poutavých prezentací často začíná jasnou vizualizací vašich dat. V tomto průvodci **create clustered column chart** objekty, poté je obohatíte o různé typy trendových čar – exponenciální, lineární, logaritmické, klouzavý průměr, polynomické a mocninné – pomocí výkonného API Aspose.Slides pro Java.
@@ -276,11 +272,3 @@ A: Ano, zakoupená licence Aspose.Slides odstraňuje omezení hodnocení a odemy
 - [aspose slides maven dependency: Přidat a konfigurovat grafy v prezentacích pomocí Aspose.Slides pro Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 附加圖表功能
-
 
 ## 介紹
 
@@ -40,11 +33,3 @@ Aspose.Slides for .NET 提供了豐富的附加圖表功能，使您能夠創建
 了解如何使用 Aspose.Slides for .NET 從圖表中復原工作簿。提取圖表資料並以程式設計方式建立 Excel 工作簿。
 ### [清除特定圖表系列資料點](./clear-specific-chart-series-data-points-data/)
 了解如何在 Aspose.Slides for .NET 中清除特定圖表資料點。包含原始碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

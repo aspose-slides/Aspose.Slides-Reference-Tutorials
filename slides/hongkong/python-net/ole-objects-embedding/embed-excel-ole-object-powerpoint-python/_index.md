@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 將 Excel 作為 OLE 物件嵌入到 PowerPoint 中
 
 ## 介紹
@@ -162,11 +157,3 @@ A5：更新來源 Excel 檔案並重新執行嵌入腳本以刷新 PowerPoint �
 - **下載**： [Aspose.Slides下載](https://releases.aspose.com/slides/python-net/)
 - **購買許可證**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用**： [取得免費試用](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

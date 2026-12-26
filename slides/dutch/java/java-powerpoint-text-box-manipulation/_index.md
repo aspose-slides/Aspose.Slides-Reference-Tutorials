@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tekstvakmanipulatie
 
 ## Invoering
@@ -60,11 +54,3 @@ Leer hoe u rotatiehoeken voor tekstkaders in Java PowerPoint kunt aanpassen met 
 Leer hoe je opsommingstekens toepast in Java PowerPoint met Aspose.Slides voor Java. Beheers de opsommingstekenstijlen en verbeter je presentaties.
 ### [Effect Tekstvak Alinea in Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Ontdek hoe u PowerPoint-presentaties in Java kunt verbeteren met dynamische teksteffecten met Aspose.Slides voor naadloze integratie en aanpassing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

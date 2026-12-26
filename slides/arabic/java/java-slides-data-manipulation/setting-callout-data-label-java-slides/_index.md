@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد استدعاء تسمية البيانات في شرائح Java
-
 
 ## مقدمة لتعيين تسمية البيانات في Aspose.Slides لـ Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 هذه بعض خيارات التخصيص الشائعة لعلامات البيانات وعلامات الاستدعاء في Aspose.Slides لـ Java. يمكنك تخصيص المظهر بشكل أكبر ليناسب احتياجاتك الخاصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

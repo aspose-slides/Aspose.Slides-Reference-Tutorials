@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: पावरपॉइंट प्रबंधन को स्वचालित करना
 
 ## परिचय
@@ -97,11 +92,3 @@ ISlide slide = pres.getSlides().get_Item(1);
 // प्रस्तुति को डिस्क पर सहेजें
 pres.save(outputDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

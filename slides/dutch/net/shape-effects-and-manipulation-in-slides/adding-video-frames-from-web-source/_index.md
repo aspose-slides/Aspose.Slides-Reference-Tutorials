@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial voor het insluiten van videoframes met Aspose.Slides voor .NET
 
 ## Invoering
@@ -83,11 +77,3 @@ Aspose.Slides wordt regelmatig bijgewerkt om compatibiliteit met de nieuwste .NE
 Ja, u kunt meerdere video's insluiten door extra videoframes aan een dia toe te voegen.
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides-gerelateerde vragen?
 Bezoek de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

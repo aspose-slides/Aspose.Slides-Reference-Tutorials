@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Tersebar di Slide Java
-
 
 ## Pengenalan Bagan Tersebar di Aspose.Slides untuk Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Jangan ragu untuk menjelajahi lebih banyak opsi penyesuaian dalam dokumentasi Aspose.Slides untuk Java.
 
 Ingat untuk mengganti `"Your Document Directory"` dengan jalur sebenarnya tempat Anda ingin menyimpan presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

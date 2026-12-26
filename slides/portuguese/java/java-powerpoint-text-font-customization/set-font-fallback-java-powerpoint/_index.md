@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fallback de fonte no PowerPoint Java
 
 ## Introdução
@@ -61,11 +55,3 @@ Sim, o Aspose.Slides para Java é compatível com IDEs Java populares, como Inte
 Sim, licenças temporárias para produtos Aspose podem ser obtidas em [aqui](https://purchase.aspose.com/temporary-license/).
 ### Onde posso encontrar suporte para o Aspose.Slides para Java?
 Para obter suporte relacionado ao Aspose.Slides para Java, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 擷取文字部分座標：綜合指南
 
 ## 介紹
@@ -170,11 +165,3 @@ A5：雖然 Aspose.Slides 非常強大，但非常大的檔案可能需要額外
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 開始在您的專案中實施這些解決方案並探索 Aspose.Slides for .NET 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

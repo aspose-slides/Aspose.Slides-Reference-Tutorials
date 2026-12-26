@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでチャートの範囲を取得する
-
 
 ## Javaスライドでのチャート範囲の取得の紹介
 
@@ -106,12 +99,3 @@ Aspose.Slides for Javaは商用ライブラリですが、無料トライアル�
 ### Aspose.Slides for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.Slides for Java に関する包括的なドキュメントとリソースは次のサイトにあります。 [Aspose.Slides for Java ドキュメント](https://reference。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

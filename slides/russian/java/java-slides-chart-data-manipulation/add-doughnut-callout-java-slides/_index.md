@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить выноску в виде пончика в слайды Java
-
 
 ## Введение в добавление выноски кольцевой формы в слайды Java с использованием Aspose.Slides для Java
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### Как настроить положение и размер кольцевой диаграммы на слайде?
 
 Вы можете изменить положение и размер кольцевой диаграммы, изменив параметры в `addChart` метод. Четыре числа в этом методе соответствуют координатам X и Y верхнего левого угла диаграммы и ее ширине и высоте соответственно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

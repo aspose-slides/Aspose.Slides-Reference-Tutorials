@@ -67,11 +67,6 @@ url: /vi/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bố cục biểu đồ PowerPoint với Aspose.Slides cho Java
 
 Creating a **tạo biểu đồ PowerPoint** that looks professional and matches your data story can be time‑consuming when done manually. With **Aspose.Slides for Java**, you can programmatically generate and validate chart layouts, guaranteeing consistency across large slide decks. This tutorial walks you through the entire process—from setting up the library to adding a clustered column chart, validating its layout, and extracting plot‑area dimensions for fine‑tuned positioning.
@@ -253,12 +248,3 @@ A: Tài liệu chính thức của Aspose.Slides cung cấp nhiều mẫu và th
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to add clustered column chart in PowerPoint using Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

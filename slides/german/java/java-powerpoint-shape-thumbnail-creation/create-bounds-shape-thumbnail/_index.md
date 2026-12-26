@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniaturbild der Begrenzungsform erstellen
 
 ## Einführung
@@ -65,11 +59,3 @@ Ja, Sie können die Eigenschaften der Miniaturbilder, wie Größe und Qualität,
 Ja, Aspose.Slides für Java bietet umfangreiche Funktionen für die Arbeit mit PowerPoint-Präsentationen, einschließlich Folienbearbeitung, Textextraktion und Diagrammerstellung.
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ của Slide PowerPoint Shapes với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Khám phá thêm các tính năng của Aspose.Slides và cân nhắc tích hợ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Việc triển khai Aspose.Slides for .NET vào dự án của bạn mở ra nhiều khả năng. Hãy thử và bắt đầu cải thiện ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

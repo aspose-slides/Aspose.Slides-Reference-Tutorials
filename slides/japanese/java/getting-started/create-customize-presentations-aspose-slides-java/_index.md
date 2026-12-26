@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーションを作成およびカスタマイズする: 初心者向けガイド
 
 ## 導入
@@ -207,12 +202,3 @@ A5: `setTransitionType` スライド上でさまざまなトランジション�
 - **ドキュメント**： [Aspose.Slides for Java リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [最新バージョン](https://releases.aspose.com/slides/java/)
 - **ライセンス情報**： [ライセンスを取得する](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides 및 ActiveX 컨트롤을 사용하여 PowerPoint에 비디오 삽입: 단계별 가이드
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하세요.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 Aspose.Slides for .NET을 사용하여 역동적인 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Digitális aláírás hozzáadása PowerPoint prezentációkhoz Java és Aspose.Slides használatával
 
 A mai digitális korban kulcsfontosságú a dokumentumok hitelességének és integritásának biztosítása. Akár bizalmas információkat mutat be, akár csapatok között működik együtt, a digitális aláírás hozzáadása a PowerPoint-bemutatókhoz extra biztonsági réteget biztosíthat. Ez az oktatóanyag végigvezeti Önt az Aspose.Slides for Java használatán, hogy digitális aláírásokat valósítson meg PowerPoint-fájljaiban.
@@ -169,11 +164,3 @@ Most már megtanultad, hogyan adhatsz digitális aláírást PowerPoint prezent�
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
 
 Biztonságos dokumentumkezelés az Aspose.Slides segítségével, és emelje prezentációi színvonalát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

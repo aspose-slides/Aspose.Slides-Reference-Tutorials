@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的地图图表
-
 
 ## 使用 Aspose.Slides for Java 在 Java Slides 中制作地图图表的简介
 
@@ -139,11 +132,3 @@ try {
 ### 如何将 Aspose.Slides for Java 集成到我的项目中？
 
 下载库 [这里](https://releases.aspose.com/slides/java/) 并将其添加到项目的类路径中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

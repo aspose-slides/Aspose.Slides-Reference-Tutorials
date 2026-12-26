@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Διαχείριση και βελτιστοποίηση παρουσιάσεων PowerPoint
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ try {
 
 1. **Ε: Πώς μπορώ να χειριστώ εξαιρέσεις όταν εργάζομαι με το Aspose.Slides;**
    - Α: Χρησιμοποιήστε τα μπλοκ try-catch-finally για να διαχειριστείτε τις εξαιρέσεις και να διασφαλίσετε ότι οι πόροι διατίθενται σωστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

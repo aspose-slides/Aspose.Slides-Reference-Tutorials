@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de categorie-as van een grafiek in PowerPoint kunt wijzigen met Aspose.Slides .NET
 
 ## Invoering
@@ -111,11 +106,3 @@ Sla ten slotte uw presentatie met de gewijzigde grafiek op in een nieuw bestand.
     // Sla de bijgewerkte presentatie op
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

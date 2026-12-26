@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Slides에서 사용자 지정 문서 속성 마스터하기: 종합 가이드
 
 ## 소개
@@ -175,11 +170,3 @@ presentation.Dispose();
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 통해 Aspose.Slides for .NET에서 사용자 지정 문서 속성을 완벽하게 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

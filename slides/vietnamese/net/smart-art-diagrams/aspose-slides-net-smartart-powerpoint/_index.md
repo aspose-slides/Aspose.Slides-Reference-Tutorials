@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Thêm và tùy chỉnh SmartArt trong PowerPoint một cách dễ dàng
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Bạn đã sẵn sàng đưa trò chơi thuyết trình của mình lên một t
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

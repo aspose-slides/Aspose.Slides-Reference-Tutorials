@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla języka Python: Modyfikowanie kontrolek ActiveX programu PowerPoint
 
 W dzisiejszym dynamicznym cyfrowym krajobrazie dostosowywanie prezentacji Microsoft PowerPoint jest niezbędne do tworzenia angażujących treści. Niezależnie od tego, czy opracowujesz interaktywne moduły szkoleniowe, czy ulepszasz prezentacje biznesowe o możliwości wprowadzania danych przez użytkownika, modyfikacja kontrolek ActiveX programu PowerPoint może znacznie zwiększyć funkcjonalność prezentacji. Ten samouczek bada użycie Aspose.Slides for Python do zmiany tekstu TextBox i podpisów przycisków, zastępowania obrazów, zmiany położenia lub usuwania kontrolek ActiveX ze slajdów.
@@ -191,11 +186,3 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie modyfikować kontro
 - „Aspose.Slides dla Pythona”
 - „Zmień tekst pola tekstowego w programie PowerPoint”
 - „Podmiana obrazów w kontrolkach ActiveX”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

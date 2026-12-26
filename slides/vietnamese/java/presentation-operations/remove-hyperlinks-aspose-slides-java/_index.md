@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa siêu liên kết khỏi bản trình bày PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ A5: Có, bạn có thể lặp qua các thư mục và áp dụng cùng một lo
 - **Diễn đàn hỗ trợ:** Tham gia thảo luận và nhận trợ giúp tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Việc triển khai Aspose.Slides để quản lý các tệp PowerPoint có thể cải thiện đáng kể khả năng xử lý tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى HTML مع تضمين جميع الخطوط في شرائح Java
-
 
 ## مقدمة لتحويل العرض التقديمي إلى HTML مع تضمين جميع الخطوط في شرائح Java
 
@@ -116,11 +109,3 @@ finally
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك الوصول إلى الوثائق والموارد الشاملة لـ Aspose.Slides for Java على [مراجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

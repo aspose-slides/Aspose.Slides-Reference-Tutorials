@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать стили маркеров символов в слайдах .NET Notes с помощью Aspose.Slides для Java
 
 ### Введение
@@ -164,11 +159,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Взаимодействуйте с сообществом [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

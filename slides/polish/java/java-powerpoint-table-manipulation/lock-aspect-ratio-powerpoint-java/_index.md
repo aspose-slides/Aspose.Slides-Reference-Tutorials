@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zablokuj proporcje obrazu w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -69,11 +63,3 @@ Tak, Aspose.Slides for Java jest przeznaczony do efektywnego radzenia sobie ze z
 Możesz szukać wsparcia w społeczności Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
 ### Jak mogę wypróbować Aspose.Slides for Java przed zakupem?
 Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

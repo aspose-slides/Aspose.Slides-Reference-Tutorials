@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать диаграммы в слайдах PowerPoint с помощью Aspose.Slides для Python
 ## Введение
 Создание визуально привлекательных презентаций имеет решающее значение для эффективной коммуникации, независимо от того, представляете ли вы идею инвесторам или делитесь идеями на конференции. Часто визуализация данных с помощью диаграмм может значительно усилить воздействие вашей презентации. Однако ручное добавление и управление этими элементами может занять много времени. С Aspose.Slides для Python вы можете эффективно автоматизировать этот процесс.
@@ -120,11 +115,3 @@ for worksheet in workbook.worksheets:
 - **Бесплатная пробная версия**: [Начните бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Получить временный доступ](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Присоединяйтесь к сообществу Поддержка](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение режимов просмотра слайдов и заметок: установка и настройка уровней масштабирования в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -178,11 +173,3 @@ presentation.Save(outputDir + "/Zoom_out.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия**: Тестовые функции с [бесплатная пробная версия](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Получите временную лицензию для оценки от [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

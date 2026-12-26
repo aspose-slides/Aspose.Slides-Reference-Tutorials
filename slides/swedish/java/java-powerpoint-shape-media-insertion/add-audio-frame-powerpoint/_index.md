@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ljudram i PowerPoint
 
 ## Introduktion
@@ -83,11 +77,3 @@ Ja, du kan skapa PowerPoint-presentationer med inbäddade ljudramar som är komp
 Aspose.Slides för Java erbjuder omfattande anpassningsalternativ, så att du kan skräddarsy ljudspelarens utseende efter dina önskemål.
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan få tillgång till en gratis provversion av Aspose.Slides för Java från deras [webbplats](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

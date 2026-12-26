@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony Light Rig adatok beszerzése PowerPointban
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/tempor
 A dokumentáció elérhető a következő címen: [ez a link](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides-hoz?
 Támogatást az Aspose.Slides támogatási fórumán kaphatsz. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

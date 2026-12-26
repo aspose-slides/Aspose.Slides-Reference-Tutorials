@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ النقر فوق ارتباط تشعبي محدد في Aspose.Slides باستخدام Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -162,11 +157,3 @@ A5: يدعم Aspose.Slides مجموعة واسعة من تنسيقات PowerPoin
 - **يدعم:** للاستفسارات، انضم إلى منتدى المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
 
 نأمل أن يُمكّنك هذا الدليل من جعل عروضك التقديمية أكثر تفاعلية وفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

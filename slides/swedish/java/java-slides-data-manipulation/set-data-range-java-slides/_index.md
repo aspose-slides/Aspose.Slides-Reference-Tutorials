@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange dataintervall i Java-presentationer
-
 
 ## Introduktion till att sätta dataintervall i Java-presentationer
 
@@ -105,11 +98,3 @@ Du kan komma åt specifika bilder och former i en presentation med hjälp av Asp
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och exempel för Aspose.Slides för Java på Asposes dokumentationswebbplats: [Aspose.Slides för Java API-referenser](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

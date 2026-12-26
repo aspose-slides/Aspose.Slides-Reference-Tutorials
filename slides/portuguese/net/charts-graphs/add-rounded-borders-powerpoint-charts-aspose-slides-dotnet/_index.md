@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar bordas arredondadas a gráficos do PowerPoint usando Aspose.Slides .NET: um guia passo a passo
 
 ## Introdução
@@ -174,11 +169,3 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto e v
 - **Teste grátis**: [Começar](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

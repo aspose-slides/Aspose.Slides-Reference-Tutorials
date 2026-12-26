@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les ligatures dans les présentations Java avec Aspose.Slides
 
 Bienvenue dans notre guide complet sur la gestion des ligatures dans les présentations Java à l'aide de **Aspose.Slides**Que vous soyez un développeur expérimenté ou débutant, ce tutoriel vous guidera dans l'initialisation et la personnalisation de vos présentations avec les paramètres de ligature. Découvrez comment exploiter ces fonctionnalités pour des présentations optimisées.
@@ -178,12 +173,3 @@ En suivant ce guide, vous avez appris à gérer les ligatures dans les présenta
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous maîtrisez la gestion des ligatures dans vos présentations, pourquoi ne pas mettre ces compétences à l'épreuve ? Explorez les fonctionnalités d'Aspose.Slides et améliorez vos présentations !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

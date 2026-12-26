@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment exporter une présentation au format PDF avec la mise en page Document à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -166,12 +161,3 @@ A5 : Oui, vous pouvez personnaliser votre sortie PDF avec des filigranes en uti
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce guide complet devrait vous aider à mettre en œuvre efficacement Aspose.Slides : Exporter un PPT au format PDF en C#. Essayez-le et constatez la différence !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에 도넛 콜아웃 추가
-
 
 ## Aspose.Slides for Java를 사용하여 Java Slides에 도넛 콜아웃을 추가하는 방법 소개
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### 슬라이드에서 도넛형 차트의 위치와 크기를 어떻게 조정할 수 있나요?
 
 도넛 차트의 위치와 크기는 매개변수를 수정하여 변경할 수 있습니다. `addChart` 이 방법의 네 숫자는 각각 차트의 왼쪽 상단 모서리의 X 및 Y 좌표와 너비, 높이에 해당합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

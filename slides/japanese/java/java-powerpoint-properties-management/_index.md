@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint プロパティ管理
-
 
 ## 導入
 
@@ -46,11 +39,3 @@ Aspose.Slides for Javaのパワーを解き放ちましょう。このチュー�
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションの組み込みプロパティを変更する方法を学びます。プログラムでプレゼンテーションを強化します。
 ### [新しいテンプレートでプレゼンテーションのプロパティを更新する](./update-presentation-properties-new-template/)
 Aspose.Slides for Java を使用してプレゼンテーションのプロパティを更新する方法を学びます。シームレスなメタデータ変更により、Java プロジェクトを強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

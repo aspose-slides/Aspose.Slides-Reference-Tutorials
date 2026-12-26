@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してフルサイズのスライドのサムネイルを作成する: 完全ガイド
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Slides for Java を使用して、スライドの図形のフルサイズ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Java の全機能を試して、プレゼンテーション処理を次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

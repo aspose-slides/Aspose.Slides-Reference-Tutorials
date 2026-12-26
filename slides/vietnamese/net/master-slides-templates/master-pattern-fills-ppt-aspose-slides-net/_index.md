@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tô mẫu trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bây giờ, bạn đã có thể thoải mái triển khai các mẫu tô trên 
 - **Diễn đàn hỗ trợ**: [Diễn đàn Aspose - Slides](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình ấn tượng với Aspose.Slides cho .NET ngay hôm nay và thỏa sức sáng tạo theo cách mà bạn chưa từng nghĩ tới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

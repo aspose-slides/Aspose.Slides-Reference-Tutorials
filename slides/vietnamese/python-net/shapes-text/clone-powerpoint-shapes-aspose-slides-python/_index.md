@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sao chép hình dạng PowerPoint bằng Aspose.Slides trong Python: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Hãy khám phá các tính năng khác của Aspose.Slides như chuyển tiếp 
 - **Mua**: [Mua giấy phép ngay hôm nay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Có sẵn tại trang web chính thức của Aspose
 - **Diễn đàn hỗ trợ**Thăm nom [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

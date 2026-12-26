@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 将 PDF 转换为 PowerPoint
 
 ## 介绍
@@ -157,11 +152,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 - **免费试用：** 从下载试用版 [Aspose 免费试用](https://releases。aspose.com/slides/java/).
 - **临时执照：** 通过以下方式获取临时许可证 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持：** 如有疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте миниатюры слайдов PowerPoint легко с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -173,11 +168,3 @@ A5: Да, для доступа ко всем функциям после око
 - **Покупка**: Для получения информации о лицензировании посетите [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Изучите варианты пробной версии на [Релизы Aspose](https://releases.aspose.com/slides/net/) и получить временную лицензию через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: По вопросам обращайтесь на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

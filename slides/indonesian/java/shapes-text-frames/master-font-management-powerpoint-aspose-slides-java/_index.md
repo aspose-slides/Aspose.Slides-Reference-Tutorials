@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Font di PowerPoint Menggunakan Aspose.Slides Java
 
 Mengelola font secara efektif sangat penting saat membuat presentasi yang konsisten dan tampak profesional, terutama jika Anda ingin dokumen Anda terlihat seragam di berbagai platform dan perangkat. Tutorial ini menyediakan panduan lengkap tentang cara memuat, menampilkan, dan menyematkan font dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java.
@@ -180,11 +175,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memanfaatkan Java Aspo
    - Ukuran file mungkin bertambah, jadi masukkan hanya karakter dan font yang diperlukan.
 5. **Apakah mungkin untuk mengotomatisasi manajemen font di beberapa presentasi?**
    - Ya, dengan mengintegrasikan kode ini ke dalam skrip pemrosesan batch atau aplikasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

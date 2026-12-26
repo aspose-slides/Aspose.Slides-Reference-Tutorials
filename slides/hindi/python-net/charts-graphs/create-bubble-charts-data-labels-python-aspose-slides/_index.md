@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में डेटा लेबल के साथ बबल चार्ट कैसे बनाएं
 ## परिचय
 अंतर्दृष्टि और रुझानों को प्रभावी ढंग से व्यक्त करने के लिए डेटा विज़ुअलाइज़ेशन आवश्यक है। मैन्युअल रूप से डेटा लेबल जोड़ना बोझिल और त्रुटि-प्रवण हो सकता है। यह ट्यूटोरियल प्रदर्शित करता है कि पायथन के लिए Aspose.Slides का उपयोग करके इस प्रक्रिया को कैसे स्वचालित किया जाए, जिससे आप अपनी प्रस्तुतियों में सेल मानों से स्वचालित डेटा लेबलिंग के साथ बबल चार्ट बना सकें।
@@ -133,11 +128,3 @@ create_bubble_chart_with_labels()
 उत्तर: यह बबल, बार, लाइन आदि सहित विभिन्न चार्टों का समर्थन करता है।
 **प्रश्न 5: मैं चार्ट में मौजूदा डेटा लेबल कैसे अपडेट करूं?**
 उत्तर: संशोधित करें `value_from_cell` जैसा कि ऊपर दर्शाया गया है, नए सेल मानों को इंगित करने के लिए संपत्ति का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

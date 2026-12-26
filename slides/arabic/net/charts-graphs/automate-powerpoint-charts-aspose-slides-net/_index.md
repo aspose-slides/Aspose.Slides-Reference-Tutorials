@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة مخططات PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/presentation_out.pptx", SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع نطاق استخدامك لـ Aspose.Slides .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

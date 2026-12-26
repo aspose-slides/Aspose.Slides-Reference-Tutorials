@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des espaces réservés aux diapositives Java avec Aspose.Slides : un guide complet pour les développeurs
 
 ## Introduction
@@ -187,11 +182,3 @@ A5 : Optimisez en supprimant les objets inutilisés et en gérant efficacement 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Télécharger**: [Obtenez Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

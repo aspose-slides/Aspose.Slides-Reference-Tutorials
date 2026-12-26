@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में OLE ऑब्जेक्ट डेटा बदलें
 
 ## परिचय
@@ -108,11 +102,3 @@ OLE (ऑब्जेक्ट लिंकिंग और एम्बेडि
 हाँ, आप प्राप्त कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) Aspose.Slides की सुविधाओं का परीक्षण करने के लिए.
 ### मैं Aspose.Slides के लिए दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज यहाँ पा सकते हैं [Aspose.Slides दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Eğitimleri için Aspose.Slides ile Yeni Olanakların Kilidini Açma
 
 Java Slaytları sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Aspose.Slides for Java, slaytlarınızı büyüleyici şaheserlere dönüştürebilecek bir dizi ek yardımcı program ve özellik sunar. Bu makalede, Aspose.Slides for Java tarafından sağlanan çeşitli araç ve teknikleri inceleyerek kalıcı bir izlenim bırakan sunumlar oluşturmanıza olanak tanıyacağız.
@@ -56,11 +50,3 @@ Aspose.Slides for Java kullanarak Java'da PowerPoint sunumlarını nasıl açaca
 Aspose.Slides kullanarak Java Slides'da erişim izinleriyle PDF belgelerinizi nasıl güvence altına alacağınızı öğrenin. Bu adım adım kılavuz parola korumasını ve daha fazlasını kapsar.
 ### [Java Slaytlarında Yüklemeden Sunumu Doğrula](./verify-presentation-without-loading-in-java-slides/)
 Java Slaytları'na yüklemeden sunumları nasıl doğrulayacağınızı Aspose.Slides for Java kullanarak öğrenin. Bu adım adım kılavuzla dosya bütünlüğünü etkili bir şekilde sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

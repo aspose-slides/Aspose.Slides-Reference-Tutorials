@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar fontes externas em apresentações usando Aspose.Slides para .NET: um guia passo a passo
 
 ## Introdução
@@ -125,12 +120,3 @@ Explore mais recursos do Aspose.Slides ou integre outros elementos personalizado
 - **Teste gratuito:** [Testes gratuitos do Aspose](https://releases.aspose.com/slides/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

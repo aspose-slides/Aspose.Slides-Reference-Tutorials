@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro šablony a hlavní snímky PowerPointu pro Aspose.Slides v Javě
 
 Naše tutoriály o předlohách a šablonách snímků poskytují podrobný návod pro vytváření konzistentních návrhů prezentací pomocí Aspose.Slides v Javě. Tyto podrobné návody ukazují, jak vytvářet a upravovat předlohy snímků, implementovat vlastní rozvržení, navrhovat opakovaně použitelné šablony a zachovat konzistenci formátování napříč prezentacemi. Každý tutoriál obsahuje podrobné příklady kódu Java pro generování prezentací na základě šablon, které vám pomohou vytvářet aplikace, které produkují profesionálně navržené snímky s konzistentním brandingem a rozvržením.
@@ -44,11 +39,3 @@ Naučte se, jak nastavit barvu pozadí hlavního snímku v prezentacích PowerPo
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstposities uit PowerPoint extraheren met Aspose.Slides in Python
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om er dieper op in te gaan? Probeer deze oplossing eens uit met een PowerP
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze tutorial bent u klaar om tekstposities in PowerPoint-dia's efficiënt te verwerken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

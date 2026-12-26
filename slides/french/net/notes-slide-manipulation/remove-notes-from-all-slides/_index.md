@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les notes de toutes les diapositives
-
 
 Si vous êtes développeur .NET et travaillez avec des présentations PowerPoint, vous pourriez avoir besoin de supprimer les notes de toutes vos diapositives. Cela peut être utile pour nettoyer vos diapositives et éliminer toute information supplémentaire non destinée à votre public. Dans ce guide étape par étape, nous vous expliquerons comment utiliser Aspose.Slides pour .NET pour réaliser cette tâche efficacement.
 
@@ -105,11 +98,3 @@ Vous pouvez demander une licence temporaire à des fins de test et de développe
 ### 5. Aspose.Slides pour .NET prend-il en charge les derniers formats PowerPoint ?
 
 Oui, Aspose.Slides pour .NET prend en charge un large éventail de formats PowerPoint, y compris les versions les plus récentes. Consultez la documentation pour plus de détails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 .NET 中的 Aspose.Slides 列印簡報投影片
 
 ## 介紹
@@ -67,11 +61,3 @@ presentation.Print(printerSettings, "Please set your printer name here");
 答：當然！您可以下載免費試用版 [這裡](https://releases。aspose.com/).
 ### Q：如何購買 Aspose.Slides for .NET？
 答：你可以購買圖書館 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قص الصوت في PowerPoint باستخدام Aspose.Slides لـ Java
 
 حسّن عروض PowerPoint التقديمية بقص مقاطع الصوت بكفاءة باستخدام Aspose.Slides لجافا. سواء كنت تُعدّ عروضًا تقديمية للشركات أو مواد تعليمية، فإن إدارة الصوت بسلاسة أمرٌ أساسي للحفاظ على تفاعل الجمهور.
@@ -163,11 +158,3 @@ pres.save("output_path/AudioFrameTrim_out.pptx", SaveFormat.Pptx);
 - **يدعم:** قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11) للحصول على الدعم المجتمعي والرسمي.
 
 الآن وقد أصبحتَ مُجهّزًا، يمكنكَ قصّ مقاطع الصوت في عروض PowerPoint التقديمية بثقة باستخدام Aspose.Slides لـ Java. عرضٌ تقديميٌّ سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

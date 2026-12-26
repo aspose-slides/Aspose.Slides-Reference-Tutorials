@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التحقق من حماية PPT باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 عند تأمين العروض التقديمية، يُعدّ التحقق من حمايتها أمرًا بالغ الأهمية. سواءً كنت تتعامل مع بيانات عمل حساسة أو مشاريع شخصية، فإن معرفة كيفية التحقق من حماية ملفات PowerPoint أمرٌ بالغ الأهمية. يستكشف هذا الدليل استخدام مكتبة Aspose.Slides لـ .NET للتحقق من حماية العروض التقديمية باستخدام `IPresentationInfo` و أكثر.
@@ -160,11 +155,3 @@ if (presentationInfo.IsPasswordProtected)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يؤدي تنفيذ هذه الميزات إلى تعزيز أمان تطبيقك وتوفير راحة البال عند إدارة ملفات PowerPoint الحساسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,11 +44,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides를 사용한 클러스터형 열 차트 만들기
 
 ## Java에서 차트 만들기: 소개
@@ -257,12 +252,3 @@ A: `new Presentation("file.pptx")`로 프레젠테이션을 다시 로드하고 
 - [Java와 Aspose.Slides를 사용한 누적 열 차트 만들기 – 종합 가이드](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Java와 Aspose.Slides를 사용한 차트 만들기 – 차트 생성 및 검증 마스터](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides를 사용한 Java 차트 만들기 및 서식 지정: 종합 가이드](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แบ่งข้อความเป็นคอลัมน์ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -138,11 +133,3 @@ string[] columnsText = textFrame.SplitTextByColumns();
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความเชี่ยวชาญของคุณเกี่ยวกับ Aspose.Slides สำหรับ .NET เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

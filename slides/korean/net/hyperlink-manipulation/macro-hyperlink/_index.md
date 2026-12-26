@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET에서 매크로 하이퍼링크 클릭을 설정하는 방법
-
 
 현대 소프트웨어 개발 분야에서는 역동적이고 인터랙티브한 프레젠테이션을 만드는 것이 핵심입니다. Aspose.Slides for .NET은 프레젠테이션 작업을 원활하게 수행할 수 있도록 지원하는 강력한 라이브러리입니다. 비즈니스 프레젠테이션이든 교육용 슬라이드쇼든, 매크로 하이퍼링크 클릭 설정 기능은 사용자 경험을 크게 향상시킬 수 있습니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 매크로 하이퍼링크 클릭을 설정하는 과정을 안내합니다. 
 
@@ -114,11 +107,3 @@ Aspose.Slides for .NET은 무료 평가판이 제공되는 상용 라이브러�
 
 ### Aspose.Slides for .NET에 대한 도움이나 지원은 어디에서 받을 수 있나요?
 문제가 발생하거나 질문이 있는 경우 Aspose 지원 포럼에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

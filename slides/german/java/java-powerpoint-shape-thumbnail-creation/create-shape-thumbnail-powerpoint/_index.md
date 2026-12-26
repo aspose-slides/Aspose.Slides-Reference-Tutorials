@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine Form-Miniaturansicht in PowerPoint
 
 ## Einführung
@@ -68,11 +62,3 @@ Ja, Aspose.Slides bietet kommerzielle Lizenzen für Unternehmen und Organisation
 Absolut! Sie können eine kostenlose Testversion von Aspose.Slides herunterladen von [Hier](https://releases.aspose.com/) um seine Funktionen und Fähigkeiten zu bewerten.
 ### Wo finde ich Support für Aspose.Slides?
 Wenn Sie Fragen haben oder Hilfe zu Aspose.Slides benötigen, können Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

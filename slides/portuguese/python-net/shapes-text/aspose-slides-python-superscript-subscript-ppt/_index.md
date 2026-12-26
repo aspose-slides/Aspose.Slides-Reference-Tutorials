@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar sobrescrito e subscrito no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -189,11 +184,3 @@ Como próximos passos, considere explorar outros recursos do Aspose.Slides ou in
 - **Apoiar**: Participe do fórum da comunidade para obter suporte e discussões adicionais em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Com este guia, você agora está preparado para criar apresentações dinâmicas que aproveitam com eficácia a formatação de texto sobrescrito e subscrito. Boas apresentações!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatfejlécek automatizálása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Fedezd fel az Aspose.Slides további funkcióit, hogy fejleszd prezentációauto
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose-t ingyen](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

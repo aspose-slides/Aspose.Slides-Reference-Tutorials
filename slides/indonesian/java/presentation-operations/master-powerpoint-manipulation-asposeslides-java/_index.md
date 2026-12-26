@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Transparansi Tabel PowerPoint dengan Aspose.Slides di Java
 
 ## Perkenalan
@@ -210,11 +205,3 @@ A5: Selalu gunakan versi JDK yang kompatibel untuk versi pustaka Aspose.Slides A
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Pelajari sumber daya ini untuk meningkatkan pemahaman dan kemampuan Anda dengan Aspose.Slides Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

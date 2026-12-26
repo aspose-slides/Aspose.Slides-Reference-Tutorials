@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera teckensnitt från PowerPoint med hjälp av Aspose.Slides för Java: En steg-för-steg-guide
 
 I dagens digitala tidsålder är det avgörande för professionell framgång att effektivt hantera presentationsstilar. Oavsett om du automatiserar rapportgenerering eller säkerställer designkonsekvens är det viktigt att extrahera teckensnitt från PowerPoint-filer. Den här omfattande guiden guidar dig genom användningen av Aspose.Slides för Java – ett robust bibliotek utformat för att hantera PowerPoint-presentationer.
@@ -184,11 +179,3 @@ A: Kassera `Presentation` objekt omedelbart efter användning och överväg bear
 - **Supportforum:** Få hjälp från samhället på [Aspose-forum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kommer du att förbättra dina färdigheter i att hantera PowerPoint-filer programmatiskt med Java och Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

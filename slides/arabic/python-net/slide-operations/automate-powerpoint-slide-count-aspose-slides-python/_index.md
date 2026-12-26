@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة عد شرائح PowerPoint في Python باستخدام Aspose.Slides
 
 ## كيفية فتح الشرائح وحسابها في عرض تقديمي على PowerPoint باستخدام Aspose.Slides لـ Python
@@ -146,11 +141,3 @@ print("Count of slides in presentation:", slide_count)
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

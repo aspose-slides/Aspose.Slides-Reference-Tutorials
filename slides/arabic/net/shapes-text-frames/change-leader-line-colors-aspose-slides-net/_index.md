@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير ألوان الخطوط الرئيسية في مخططات PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

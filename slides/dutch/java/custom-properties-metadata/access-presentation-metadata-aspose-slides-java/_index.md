@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot presentatiemetagegevens zonder wachtwoord met Aspose.Slides voor Java
 
 ## Invoering
@@ -104,11 +99,3 @@ Met deze functie kunt u metadata uit presentaties ophalen zonder dat u een wacht
    // Het presentatiebestand openen met de opgegeven laadopties
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

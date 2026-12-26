@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt gyermekjegyzet-bélyegkép létrehozása
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Igen, az Aspose.Slides úgy lett kialakítva, hogy hatékonyan és megbízhatóa
 Természetesen! Az Aspose.Slides átfogó támogatást nyújt a különböző bonyolultságú SmartArt-diagramok létrehozásához és kezeléséhez.
 ### Az Aspose.Slides technikai támogatást nyújt a fejlesztőknek?
 Igen, az Aspose.Slides dedikált technikai támogatást nyújt a fejlesztőknek a következőn keresztül: [fórum](https://forum.aspose.com/c/slides/11) és más csatornák.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

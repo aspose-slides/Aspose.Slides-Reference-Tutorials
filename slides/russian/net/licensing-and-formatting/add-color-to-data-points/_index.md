@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Раскрашивание диаграмм с помощью Aspose.Slides для .NET
-
 
 В этом пошаговом руководстве мы проведем вас через процесс добавления цвета к точкам данных на диаграмме с помощью Aspose.Slides для .NET. Aspose.Slides — это мощная библиотека для работы с презентациями PowerPoint в приложениях .NET. Добавление цвета к точкам данных на диаграмме может сделать ваши презентации более визуально привлекательными и простыми для понимания.
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 В этом примере мы добавим цвет к точкам данных на диаграмме, используя тип диаграммы «Солнечные лучи».
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### Как получить поддержку по Aspose.Slides для .NET?
    Для поддержки и обсуждений посетите [Форум Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

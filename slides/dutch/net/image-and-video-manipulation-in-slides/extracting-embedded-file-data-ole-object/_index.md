@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides voor .NET - Zelfstudie OLE-objectgegevens extraheren
 
 ## Invoering
@@ -89,11 +83,3 @@ Verken de Aspose.Slides-documentatie [hier](https://reference.aspose.com/slides/
 Ja, u kunt een gratis proefversie krijgen [hier](https://releases.aspose.com/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides-gerelateerde vragen?
 Bezoek het Aspose.Slides-ondersteuningsforum [hier](https://forum.aspose.com/c/slides/11) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

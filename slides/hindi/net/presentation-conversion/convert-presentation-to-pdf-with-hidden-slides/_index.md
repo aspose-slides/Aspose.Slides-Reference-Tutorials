@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छिपी हुई स्लाइड्स के साथ प्रेजेंटेशन को पीडीएफ में बदलें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -103,11 +96,3 @@ class Program
 ### क्या .NET के लिए Aspose.Slides हेतु कोई दस्तावेज उपलब्ध है?
 
 हां, आप .NET के लिए Aspose.Slides के लिए दस्तावेज़ीकरण और उपयोग उदाहरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatické vytvoření adresáře a přidání elipsy v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tyto funkce implementovat ve své
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

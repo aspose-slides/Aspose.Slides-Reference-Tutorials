@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके कुशल पावरपॉइंट अनुभाग प्रबंधन
 
 जानें कि Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में अनुभागों को आसानी से कैसे प्रबंधित किया जाए। यह विस्तृत मार्गदर्शिका लोड करना, पुनर्व्यवस्थित करना, हटाना, जोड़ना, अनुभागों का नाम बदलना और आपकी प्रस्तुति को प्रभावी ढंग से सहेजना शामिल करती है।
@@ -156,11 +151,3 @@ A5: सुनिश्चित करें कि अनुभाग सूच
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप पायथन में Aspose.Slides का उपयोग करके PowerPoint अनुभागों को संभालने के लिए अच्छी तरह से सुसज्जित हैं। आज ही अपने प्रोजेक्ट में इन समाधानों को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

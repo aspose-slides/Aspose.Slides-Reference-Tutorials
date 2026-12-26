@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint PPT'yi Notlarla TIFF'e Dönüştürme
 
 ## giriiş
@@ -141,11 +136,3 @@ A: Evet, not konumlandırmasını ve diğer düzen seçeneklerini kullanarak aya
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET ile sunumlarınızı verimli bir şekilde yönetme ve dağıtma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

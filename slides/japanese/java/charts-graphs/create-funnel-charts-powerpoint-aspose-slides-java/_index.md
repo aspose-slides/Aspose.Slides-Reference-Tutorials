@@ -58,10 +58,6 @@ url: /ja/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでのファンネルチャート作成をマスターする（Aspose.Slides for Java）
 
 ## はじめに
@@ -366,11 +362,3 @@ A: 評価には一時ライセンスで十分です。本番環境へのデプ�
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint のチャートデータを編集する方法：包括的ガイド](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Java を使用して PowerPoint チャートにアニメーションを追加する方法 – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

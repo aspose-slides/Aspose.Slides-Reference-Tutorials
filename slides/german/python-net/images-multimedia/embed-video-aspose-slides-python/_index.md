@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Videoframes in PowerPoint-Folien mit Aspose.Slides für Python ein
 
 ## Einführung
@@ -188,11 +183,3 @@ Bereit zum Ausprobieren? Probieren Sie das Einbetten von Videos in PowerPoint au
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

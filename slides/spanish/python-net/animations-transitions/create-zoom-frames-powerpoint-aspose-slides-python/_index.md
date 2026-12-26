@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree marcos de zoom interactivos en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -191,11 +186,3 @@ estas alturas, ya deberías tener una sólida comprensión de cómo crear marcos
 - **Prueba gratuita**: [Obtenga una prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides) - Obtén ayuda y comparte tus experiencias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

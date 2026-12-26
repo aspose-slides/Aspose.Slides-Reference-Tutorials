@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Diagrammanpassung
-
 
 ## Einführung
 
@@ -41,11 +34,3 @@ Erfahren Sie, wie Sie Ihre Datenvisualisierungen mit Aspose.Slides für .NET ver
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Diagramm-Trendlinien erstellen. Optimieren Sie Datenvisualisierungen mit Schritt-für-Schritt-Anleitungen und Codebeispielen.
 ### [Diagrammelemente und Formatierung](./chart-entities/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET dynamische Diagramme in PowerPoint erstellen und formatieren. Schritt-für-Schritt-Anleitung mit Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

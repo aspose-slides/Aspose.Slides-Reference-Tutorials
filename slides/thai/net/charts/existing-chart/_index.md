@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับเปลี่ยนแผนภูมิใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบ API ที่มีประสิทธิภาพในการสร้างและปรับเปลี่ยนการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการทำงานกับแผนภูมิในการนำเสนอที่มีอยู่โดยการอัปเดตข้อมูลแผนภูมิ เพิ่มชุดข้อมูลใหม่ และเปลี่ยนประเภทแผนภูมิ ทั้งหมดนี้ไม่จำเป็นต้องติดตั้ง Microsoft PowerPoint
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง
 
@@ -45,11 +33,3 @@ Aspose.Slides สำหรับ .NET มอบ API ที่มีประส�
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

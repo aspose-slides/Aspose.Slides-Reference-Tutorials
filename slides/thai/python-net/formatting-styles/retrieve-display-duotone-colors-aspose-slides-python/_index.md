@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อมูลและแสดงสีแบบดูโอโทนด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ print("Duotone effective color2: " + str(duotone_effective.color2))
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์! ลองนำโซลูชันไปใช้เพื่อดูว่าจะเปลี่ยนแปลงการนำเสนอของคุณได้อย่างไร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

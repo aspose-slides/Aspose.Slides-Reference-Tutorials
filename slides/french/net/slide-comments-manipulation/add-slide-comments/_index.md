@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des commentaires à la diapositive
-
 
 Dans le monde de la gestion des présentations, la possibilité d'ajouter des commentaires aux diapositives peut changer la donne. Les commentaires améliorent non seulement la collaboration, mais facilitent également la compréhension et la révision du contenu des diapositives. Avec Aspose.Slides pour .NET, une bibliothèque puissante et polyvalente, vous pouvez facilement intégrer des commentaires à vos diapositives de présentation. Dans ce guide étape par étape, nous vous expliquerons comment ajouter des commentaires à une diapositive avec Aspose.Slides pour .NET. Que vous soyez un développeur expérimenté ou un novice en développement .NET, ce tutoriel vous fournira toutes les informations nécessaires.
 
@@ -112,11 +105,3 @@ Pour intégrer Aspose.Slides pour .NET dans votre application .NET, vous pouvez 
 ### 5. Puis-je essayer Aspose.Slides pour .NET avant de l'acheter ?
 
 Oui, vous pouvez découvrir Aspose.Slides pour .NET grâce à un essai gratuit. Visitez le [Page d'essai gratuite d'Aspose.Slides](https://releases.aspose.com/) pour commencer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

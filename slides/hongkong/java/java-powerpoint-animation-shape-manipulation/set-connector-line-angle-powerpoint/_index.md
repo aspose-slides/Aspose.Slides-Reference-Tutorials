@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中設定連接線角度
 
 ## 介紹
@@ -88,11 +82,3 @@ Aspose.Slides 致力於支援大多數 PowerPoint 功能。但是，對於特定
 當然！ Aspose.Slides 提供了用於自訂連接線的廣泛選項，包括樣式、粗細和端點，讓您可以建立具有視覺吸引力的簡報。
 ### 在哪裡可以找到與 Aspose.Slides 相關的查詢支援？
 您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 為您在開發過程中遇到的任何疑問或問題提供協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

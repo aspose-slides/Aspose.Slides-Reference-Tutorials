@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo PowerPoint với Aspose.Slides cho Java: Hướng dẫn từng bước
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách tạo các bài thuyết trình PowerPoint mạnh mẽ bằng Aspose.Slides for Java. Cho dù bạn mới bắt đầu hay muốn nâng cao kỹ năng của mình, hãy làm theo các bước sau để tạo các slide hấp dẫn.
@@ -189,11 +184,3 @@ Bây giờ bạn đã biết cách tạo, tùy chỉnh và lưu bản trình bà
 - **Ủng hộ**: Tham gia thảo luận cộng đồng và nhận hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Bây giờ, hãy tiếp tục và tự tin tạo các bài thuyết trình PowerPoint động của bạn bằng Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

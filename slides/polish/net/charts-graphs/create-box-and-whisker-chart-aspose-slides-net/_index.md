@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres pudełkowo-wąsowy w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ Upewnij się, że `dataDir` ścieżka jest dokładna i dostępna w kontekście w
 - **Zakup:** [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Uzyskaj bezpłatną licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische bellendiagrammen in .NET met Aspose.Slides: een complete gids
 
 ## Invoering
@@ -150,11 +145,3 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Implementee
 - **Ondersteuningsforum**: [Word lid van de community](https://forum.aspose.com/c/slides/11)
 
 Duik vandaag nog in de dynamische diagramcreatie met Aspose.Slides en ontdek nieuwe mogelijkheden voor datavisualisatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

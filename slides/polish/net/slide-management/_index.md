@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące zarządzania slajdami programu PowerPoint dla Aspose.Slides .NET
 
 Opanuj manipulację slajdami dzięki naszym szczegółowym samouczkom Aspose.Slides .NET. Te przewodniki krok po kroku pokazują, jak tworzyć nowe slajdy, kopiować slajdy między prezentacjami, zarządzać układem slajdów i slajdami wzorcowymi oraz programowo organizować prezentacje PowerPoint. Każdy samouczek zawiera działające przykłady kodu C#, uwagi dotyczące implementacji i najlepsze praktyki, które pomogą Ci tworzyć aplikacje, które skutecznie zarządzają prezentacjami wieloslajdowymi za pomocą czystego, łatwego w utrzymaniu kodu.
@@ -74,11 +69,3 @@ Dowiedz się, jak programowo usuwać slajdy z prezentacji PowerPoint za pomocą 
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

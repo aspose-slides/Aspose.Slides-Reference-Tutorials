@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установите презентацию в режим «Только для чтения» с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Понимая эти шаги и ресурсы, вы будете хорошо подготовлены к эффективному управлению безопасностью презентаций с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

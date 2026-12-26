@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides의 라이선싱
-
 
 .NET 개발 분야에서 Aspose.Slides는 Microsoft PowerPoint 파일을 프로그래밍 방식으로 작업할 수 있도록 지원하는 강력하고 다재다능한 라이브러리입니다. PowerPoint 프레젠테이션을 제작, 조작 또는 변환해야 하는 경우 Aspose.Slides가 해결해 드립니다. Aspose.Slides의 기능을 최대한 활용하려면 라이선스의 중요성을 이해해야 합니다. 이 단계별 가이드에서는 .NET용 Aspose.Slides 라이선스를 취득하고 애플리케이션이 원활하게 작동할 수 있도록 하는 방법을 살펴보겠습니다.
 
@@ -100,11 +93,3 @@ Aspose 웹사이트를 방문하여 Aspose.Slides for .NET에 대한 라이선�
 
 ### Aspose.Slides for .NET 사용자에게는 어떤 종류의 지원이 제공됩니까?
 Aspose는 다른 Aspose 사용자들과 소통하고 지원을 받을 수 있는 커뮤니티 포럼을 제공합니다. 포럼은 다음에서 접속할 수 있습니다. [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung und -anpassung in PowerPoint mit Aspose.Slides Java meistern
 ## Einführung
 Die Erstellung optisch ansprechender Diagramme ist für wirkungsvolle Datenpräsentationen unerlässlich. Die manuelle Erstellung kann jedoch zeitaufwändig und fehleranfällig sein. Mit Aspose.Slides für Java automatisieren Sie die Diagrammanpassung effizient in Ihren PowerPoint-Folien. Diese Anleitung führt Sie durch die Erstellung, Anpassung und Optimierung gruppierter Säulendiagramme mit Aspose.Slides.
@@ -175,11 +170,3 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Implementierung dieser 
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

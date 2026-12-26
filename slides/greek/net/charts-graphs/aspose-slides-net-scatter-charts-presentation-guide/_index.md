@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη γραφημάτων διασποράς σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## Σύναψη
 Έχετε πλέον προσθέσει με επιτυχία γραφήματα διασποράς στις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides για .NET. Συνεχίστε να εξερευνάτε πρόσθετες λειτουργίες και προσαρμογές που είναι διαθέσιμες στη βιβλιοθήκη για να βελτιώσετε τις δεξιότητές σας στην οπτικοποίηση δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

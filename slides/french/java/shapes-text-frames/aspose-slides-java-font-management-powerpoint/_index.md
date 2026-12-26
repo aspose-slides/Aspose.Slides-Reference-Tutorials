@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des polices dans PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -181,11 +176,3 @@ A5 : Oui, demandez de l'aide au [Forums Aspose](https://forum.aspose.com/c/slide
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre aventure pour créer des présentations PowerPoint dynamiques et visuellement attrayantes à l'aide d'Aspose.Slides Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

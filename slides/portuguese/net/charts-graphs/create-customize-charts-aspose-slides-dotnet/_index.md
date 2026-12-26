@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e personalizar gráficos com Aspose.Slides .NET: Exibir porcentagens como rótulos
 
 ## Introdução
@@ -191,11 +186,3 @@ R2: Sim, pode ser integrado a aplicações ASP.NET. Garanta a alocação adequad
 
 **P3: É possível exportar gráficos criados com o Aspose.Slides para outros formatos?**
 R3: Com certeza! Você pode exportar apresentações contendo seus gráficos personalizados para vários formatos, como PDF e arquivos de imagem, usando os recursos da biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

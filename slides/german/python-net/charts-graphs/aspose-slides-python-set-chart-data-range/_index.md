@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie den Diagrammdatenbereich in PowerPoint mit Aspose.Slides für Python fest
 
 ## Einführung
@@ -192,11 +187,3 @@ Bereit zur Umsetzung? Tauchen Sie ein und beginnen Sie noch heute mit der Transf
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.Slides und werten Sie Ihre PowerPoint-Präsentationen mit dynamischer Datenintegration auf!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

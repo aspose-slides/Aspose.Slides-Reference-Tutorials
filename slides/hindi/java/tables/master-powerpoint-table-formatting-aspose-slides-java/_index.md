@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint टेबल फ़ॉर्मेटिंग में महारत हासिल करें: एक व्यापक गाइड
 
 Aspose.Slides for Java की शक्ति का लाभ उठाएँ और अपने PowerPoint प्रस्तुतियों में आसानी से प्रभावी तालिका प्रारूपों को निकालें और लागू करें। यह मार्गदर्शिका फ़ॉर्मेटिंग गुणों को पुनः प्राप्त करने के बारे में व्यापक निर्देश प्रदान करती है, जैसे कि भरण प्रारूप, जिससे आपकी प्रस्तुतियाँ दिखने में शानदार और पेशेवर रूप से पॉलिश हो जाएँ।
@@ -174,11 +169,3 @@ Aspose.Slides पदानुक्रमित तालिका संरच�
 - **डाउनलोड करना**: [जावा रिलीज़ के लिए Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **खरीदना**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

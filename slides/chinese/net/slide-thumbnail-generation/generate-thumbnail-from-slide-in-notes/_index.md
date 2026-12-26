@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从笔记中的幻灯片生成缩略图
-
 
 在现代演示领域，视觉内容为王。创建引人入胜的幻灯片对于有效沟通至关重要。增强演示文稿效果的一种方法是从幻灯片生成缩略图，尤其是在您想要强调特定细节或分享概述时。Aspose.Slides for .NET 是一款功能强大的工具，可以帮助您无缝实现这一目标。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 从演示文稿备注部分的幻灯片生成缩略图的过程。
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### 我可以在哪里获得有关 Aspose.Slides for .NET 的支持或进一步帮助？
 您可以在以下位置寻求帮助并参与 Aspose 社区 [Aspose 支持论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

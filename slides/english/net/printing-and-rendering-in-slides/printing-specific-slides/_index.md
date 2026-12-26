@@ -7,12 +7,6 @@ weight: 18
 url: /net/printing-and-rendering-in-slides/printing-specific-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Print Presentation Slides with Aspose.Slides in .NET
 
 ## Introduction
@@ -67,11 +61,3 @@ A: Visit the Aspose.Slides [support forum](https://forum.aspose.com/c/slides/11)
 A: Absolutely! You can download a free trial version [here](https://releases.aspose.com/).
 ### Q: How do I purchase Aspose.Slides for .NET?
 A: You can buy the library [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

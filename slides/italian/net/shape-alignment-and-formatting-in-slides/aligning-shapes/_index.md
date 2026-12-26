@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare l'allineamento delle forme con Aspose.Slides per .NET
 
 ## Introduzione
@@ -90,11 +84,3 @@ Assolutamente! Aspose.Slides fornisce metodi per distribuire le forme in modo un
 Aspose.Slides per .NET è progettato principalmente per le applicazioni Windows, ma Aspose fornisce librerie anche per Java e altre piattaforme.
 ### Come posso ottenere ulteriore assistenza o supporto?
 Visita il [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto e le discussioni della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

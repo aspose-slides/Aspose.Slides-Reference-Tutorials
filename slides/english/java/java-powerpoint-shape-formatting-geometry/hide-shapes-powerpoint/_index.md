@@ -7,12 +7,6 @@ weight: 27
 url: /java/java-powerpoint-shape-formatting-geometry/hide-shapes-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Shapes in PowerPoint
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Slides is available for various programming languages including .NET, Pyt
 Yes, you can download a free trial from [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides?
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar efectos de sombra exterior en PowerPoint con Java
 
 ## Introducción
@@ -122,11 +116,3 @@ Sí, puedes usar Aspose.Slides para Java con cualquier IDE de Java como IntelliJ
 Puede obtener una licencia temporal de la [Sitio web de Aspose](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo encontrar más ejemplos y documentación para Aspose.Slides?
 Puede encontrar más ejemplos y documentación detallada en [Página de documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

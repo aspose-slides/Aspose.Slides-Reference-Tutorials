@@ -69,10 +69,6 @@ url: /hi/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java के साथ चार्ट में ग्रिड लाइन्स कैसे जोड़ें
 
 ## परिचय
@@ -308,11 +304,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven निर्भरता: Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint में चार्ट जोड़ने के लिए Aspose.Slides for Java का उपयोग: स्टेप‑बाय‑स्टेप गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose Slides Java में कस्टमाइज़्ड चार्ट ट्रेंड लाइन्स बनाएं](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

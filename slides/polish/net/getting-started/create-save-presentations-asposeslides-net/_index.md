@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać prezentację za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -148,11 +143,3 @@ A: Sprawdź dokumentację i fora społeczności w celu znalezienia rozwiązań l
 - **Kup licencję:** Kup licencję do użytku produkcyjnego za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Wypróbuj bezpłatną wersję próbną:** Zacznij od bezpłatnego okresu próbnego, aby ocenić funkcje na [Próby Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa:** Poproś o tymczasową licencję od [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

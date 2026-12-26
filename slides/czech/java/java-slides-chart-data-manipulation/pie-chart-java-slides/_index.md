@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koláčový graf v Javě Slides
-
 
 ## Úvod do vytváření koláčového grafu v Javě Slides pomocí Aspose.Slides
 
@@ -291,11 +284,3 @@ Ano, Aspose.Slides pro Javu podporuje různé typy grafů, včetně sloupcových
 ### Jak mohu najít více informací a příkladů pro práci s Aspose.Slides pro Javu?
 
 Pro více informací, podrobnou dokumentaci a další příklady můžete navštívit [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)Poskytuje komplexní zdroje, které vám pomohou efektivně využívat knihovnu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

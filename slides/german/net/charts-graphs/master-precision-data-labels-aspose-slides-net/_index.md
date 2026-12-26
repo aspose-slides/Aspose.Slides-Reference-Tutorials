@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Datenbeschriftungspräzision in PowerPoint-Diagrammen mit Aspose.Slides .NET
 
 ## Einführung
@@ -162,11 +157,3 @@ Aspose bietet Integrationen für Cloud-Speicherlösungen, die Sie in der Dokumen
 - **Kostenlose Testversion:** [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Bewerben Sie sich für One](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python'da Ustalaşma: PowerPoint PPT'lerine Resim Madde İşaretleri Nasıl Eklenir
 
 ## giriiş
@@ -184,11 +179,3 @@ Denemeye hazır mısınız? Bu teknikleri bir sonraki sunum projenizde uygulayı
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu kaynaklar ve rehberle, daha dinamik ve görsel olarak çekici sunumlar yaratma yolunda hızla ilerliyorsunuz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

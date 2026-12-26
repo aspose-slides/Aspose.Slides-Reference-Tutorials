@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Picture Frames with Relative Scaling in Aspose.Slides .NET: A Step-by-Step Guide
 
 ## Introduction

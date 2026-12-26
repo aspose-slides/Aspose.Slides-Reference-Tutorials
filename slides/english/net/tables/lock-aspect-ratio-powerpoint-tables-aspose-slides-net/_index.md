@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lock Aspect Ratio in PowerPoint Tables Using Aspose.Slides for .NET: A Comprehensive Guide
 ## Introduction
 In today's dynamic world of presentations, maintaining a consistent design is crucial for delivering professional-looking slides. One common challenge developers face when working with PowerPoint using C# is adjusting table shapes while preserving their aspect ratio. This guide demonstrates how to lock or unlock the aspect ratio of a table shape in a PowerPoint presentation using Aspose.Slides .NET, ensuring your tables look perfect every time.
@@ -113,11 +108,3 @@ A5: Optimize by processing only necessary elements and ensure efficient memory m
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/slides/11)
 Embark on your journey to creating professional presentations with Aspose.Slides and explore all its powerful features!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

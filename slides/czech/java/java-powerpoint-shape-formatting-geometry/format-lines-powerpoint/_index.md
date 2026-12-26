@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování řádků v PowerPointu
 
 ## Zavedení
@@ -95,11 +89,3 @@ Ano, Aspose.Slides pro Javu podporuje širokou škálu tvarů a čáry můžete 
 Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspose.com/).
 ### Kde najdu podrobnější dokumentaci?
 Podrobná dokumentace je k dispozici na [stránka s dokumentací](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

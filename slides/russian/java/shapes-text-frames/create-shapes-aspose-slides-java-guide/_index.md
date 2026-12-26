@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание фигур с помощью Aspose.Slides для Java: полное руководство по разработке пользовательских презентаций
 
 ## Введение
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **Образовательный контент**: Улучшите учебные материалы с помощью диаграмм и блок-схем.
 2. **Бизнес-отчеты**: Создавайте увлекательные слайды с уникальными графиками и визуализацией данных.
 3. **Творческое повествование**: Используйте нестандартные формы для динамической иллюстрации историй или концепций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

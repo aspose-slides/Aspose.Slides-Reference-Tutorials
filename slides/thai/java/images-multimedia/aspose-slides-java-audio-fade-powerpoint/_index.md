@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ระยะเวลาการเฟดเสียงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A: Aspose.Slides ช่วยให้คุณสามารถตั้งค
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ Aspose.Slides สำหรับ Java ช่วยให้คุณสร้างงานนำเสนอที่มีชีวิตชีวาและน่าสนใจด้วยการเปลี่ยนผ่านเสียงระดับมืออาชีพ เจาะลึกความสามารถของไลบรารีเพื่อปลดล็อกศักยภาพทั้งหมดของมัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

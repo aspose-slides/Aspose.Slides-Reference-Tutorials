@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट प्रेजेंटेशन के लिए Aspose.Slides का उपयोग करके जावा में इंक आकार अनुकूलन को स्वचालित कैसे करें
 
 ## परिचय
@@ -191,11 +186,3 @@ Java के लिए Aspose.Slides के साथ काम करते स�
 - **खरीद लाइसेंस**: [अभी खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [अपना नि: शुल्क परीक्षण शुरू करो](https://startasposetrial.com/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

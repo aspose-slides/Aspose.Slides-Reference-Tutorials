@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定旋轉角度
-
 
 ## Java Slides 中設定旋轉角度的介紹
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java 為圖表標題提供了各種格式選項，包括字體
 ### 是否可以為圖表軸標題中的文字旋轉製作動畫？
 
 是的，您可以使用 Aspose.Slides for Java 為文字元素（包括圖表軸標題）新增動畫效果。有關向簡報新增動畫的信息，請參閱文件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

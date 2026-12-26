@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása PPTX-be az Aspose.Slides for Java használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Kezdje a fejlesztői környezet beállításával az útmutatóban leírtak szer
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval, hogy kiértékelje a könyvtár funkcióit a következő címen: [Aspose Slides ingyenes próbaverzió](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozz a közösséghez, és tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

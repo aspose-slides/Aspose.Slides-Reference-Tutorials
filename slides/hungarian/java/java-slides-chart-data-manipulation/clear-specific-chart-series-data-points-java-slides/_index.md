@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Törölje a megadott diagramsorozat-adatpontokat Java diákban
-
 
 ## Bevezetés a Java diákban található specifikus diagramsorozat-adatpontok törléséhez
 
@@ -129,11 +122,3 @@ Igen, törölhet adatpontokat egy feltétel alapján úgy, hogy feltételes logi
 ### Hol találok további információt az Aspose.Slides for Java-ról?
 
 Átfogó dokumentációt és példákat talál a következő helyen: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

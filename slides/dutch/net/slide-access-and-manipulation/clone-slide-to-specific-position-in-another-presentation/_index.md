@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer dia naar precieze locatie in verschillende presentaties
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -102,11 +95,3 @@ Ja, met Aspose.Slides kunt u de inhoud van dia's programmatisch bewerken, inclus
 ### Waar kan ik meer documentatie en voorbeelden voor Aspose.Slides vinden?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.Slides voor .NET vindt u in de documentatie: [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

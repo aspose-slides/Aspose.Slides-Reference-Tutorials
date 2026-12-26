@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinks toevoegen aan dia's in .NET met behulp van Aspose.Slides
-
 
 In de wereld van digitale presentaties is interactiviteit essentieel. Het toevoegen van hyperlinks aan je dia's kan je presentatie aantrekkelijker en informatiever maken. Aspose.Slides voor .NET is een krachtige bibliotheek waarmee je PowerPoint-presentaties programmatisch kunt maken, aanpassen en bewerken. In deze tutorial laten we je zien hoe je hyperlinks aan je dia's toevoegt met Aspose.Slides voor .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides biedt een breed scala aan interactieve functies, waaronder actiekn
 ### 5. Is Aspose.Slides beschikbaar voor andere programmeertalen?
 
 Ja, Aspose.Slides is beschikbaar voor verschillende programmeertalen, waaronder Java en Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

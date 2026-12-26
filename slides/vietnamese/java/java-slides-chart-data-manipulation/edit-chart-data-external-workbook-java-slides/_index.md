@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa dữ liệu biểu đồ trong sổ làm việc bên ngoài trong Java Slides
-
 
 ## Giới thiệu về Chỉnh sửa dữ liệu biểu đồ trong sổ làm việc bên ngoài trong Java Slides
 
@@ -111,11 +104,3 @@ Bạn có thể điều chỉnh mã để xử lý các định dạng sổ làm
 ### Làm thế nào tôi có thể tự động hóa quy trình này cho nhiều bài thuyết trình?
 
 Bạn có thể tạo vòng lặp để xử lý nhiều bản trình bày, tải từng bản trình bày, thực hiện các thay đổi mong muốn và lưu từng bản trình bày đã sửa đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

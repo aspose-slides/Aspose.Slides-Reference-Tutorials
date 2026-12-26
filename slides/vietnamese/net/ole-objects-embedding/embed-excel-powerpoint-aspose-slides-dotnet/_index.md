@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn đầy đủ về Khung đối tượng OLE
 
 ## Giới thiệu
@@ -22,7 +17,6 @@ Nhúng các tài liệu phức tạp như bảng tính Excel vào bản trình b
 - Kỹ thuật thay thế hình ảnh biểu tượng mặc định bằng hình ảnh tùy chỉnh.
 - Phương pháp đặt chú thích trên biểu tượng đối tượng OLE để cải thiện độ rõ nét và chất lượng trình bày.
   
-
 Trước khi tìm hiểu sâu hơn về mã, chúng ta hãy cùng phác thảo những gì bạn cần để bắt đầu.
 
 ## Điều kiện tiên quyết
@@ -211,11 +205,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thêm và tù
    - Mặc dù bạn có thể tương tác với tài liệu nhúng, nhưng việc chỉnh sửa yêu cầu phải mở định dạng tệp gốc.
 5. **Tôi có thể sử dụng Aspose.Slides cho .NET mà không cần giấy phép không?**
    - Bạn có thể dùng thử với một số hạn chế; việc mua bản quyền sẽ xóa hình mờ và mở khóa đầy đủ chức năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

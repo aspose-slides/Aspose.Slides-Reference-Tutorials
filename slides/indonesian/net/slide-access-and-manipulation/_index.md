@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Slide dan Manipulasi
 
 ## Perkenalan:
@@ -52,11 +46,3 @@ Pelajari cara menyesuaikan posisi slide dalam presentasi menggunakan Aspose.Slid
 Pelajari cara menghapus slide PowerPoint langkah demi langkah menggunakan Aspose.Slides for .NET. Panduan kami menyediakan petunjuk yang jelas dan kode sumber lengkap untuk membantu Anda menghapus slide secara terprogram berdasarkan indeks berurutannya.
 ### [Hapus Slide melalui Referensi](./remove-slide-using-reference/)
 Pelajari cara menghapus slide secara terprogram dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Sederhanakan manipulasi presentasi dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

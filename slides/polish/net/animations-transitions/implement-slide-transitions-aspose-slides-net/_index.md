@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć przejścia slajdów w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -146,11 +141,3 @@ Posiadasz teraz umiejętności implementacji przejść slajdów za pomocą Aspos
 - **Dokumentacja:** Dostęp do przewodników i referencji API jest możliwy pod adresem [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 - **Pobieranie:** Znajdź najnowsze wydania za pośrednictwem [Pobieranie Aspose](https://releases.aspose.com/slides/net/).
 - **Zakup i wersja próbna:** Poznaj opcje licencjonowania na stronie [Zakup Aspose](https://purchase.aspose.com/buy) lub rozpocznij bezpłatny okres próbny na [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

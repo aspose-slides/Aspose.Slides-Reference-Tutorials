@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter les textes des graphiques en Java avec Aspose.Slides : un guide complet
 
 ## Introduction
@@ -172,11 +167,3 @@ A5 : Éliminer `Presentation` les objets correctement et traitent les données e
 - **Soutien**: [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
 
 Prêt à transformer vos présentations ? Découvrez Aspose.Slides et découvrez de nouvelles possibilités de visualisation de données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

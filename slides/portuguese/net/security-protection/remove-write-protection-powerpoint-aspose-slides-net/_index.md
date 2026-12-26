@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desbloquear e editar apresentações do PowerPoint removendo a proteção contra gravação usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -117,11 +112,3 @@ Por fim, salve suas modificações em um novo arquivo:
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 presentation.Save(outputDir + "File_Without_WriteProtection_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

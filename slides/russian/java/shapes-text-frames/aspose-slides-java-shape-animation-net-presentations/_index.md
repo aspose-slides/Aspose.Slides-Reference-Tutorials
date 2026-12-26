@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: создание и анимация фигур в презентациях .NET
 
 Добро пожаловать в это всеобъемлющее руководство, в котором мы углубимся в мощные функции Aspose.Slides для Java, уделяя особое внимание созданию и анимации фигур в ваших презентациях. Независимо от того, готовите ли вы бизнес-презентацию или разрабатываете образовательное слайд-шоу, освоение этих функций может значительно улучшить ваш результат.
@@ -188,11 +183,3 @@ A5: Присоединяйтесь [Форум Aspose](https://forum.aspose.com/
 - **Бесплатная пробная версия:** [Начать сейчас](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Подать заявку здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

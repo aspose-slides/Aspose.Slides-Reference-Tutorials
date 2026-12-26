@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट शैली कैसे बदलें
 
 ## परिचय
@@ -123,11 +118,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

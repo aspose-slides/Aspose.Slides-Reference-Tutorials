@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objectgegevens wijzigen in PowerPoint
 
 ## Invoering
@@ -108,11 +102,3 @@ Ja, als het OLE-object een Excel-spreadsheet is, hebt u Aspose.Cells nodig om he
 Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) om de functies van Aspose.Slides te testen.
 ### Waar kan ik de documentatie voor Aspose.Slides vinden?
 Gedetailleerde documentatie vindt u op de [Aspose.Slides documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中設定圖表系列重疊
-
 
 ## Java 投影片中集合圖表系列重疊的介紹
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java 為圖表提供了廣泛的自訂選項。您可以調整
 ### 在哪裡可以找到更多有關 Aspose.Slides for Java 的資源和範例？
 
 如需全面的文件和範例，請造訪 Aspose.Slides for Java 參考頁面： [Aspose.Slides for Java API參考](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

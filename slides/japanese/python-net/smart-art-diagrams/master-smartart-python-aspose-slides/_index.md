@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Python で SmartArt をマスターする: ダイナミックなプレゼンテーションを作成する
 
 ## 導入
@@ -158,11 +153,3 @@ A: 実行時エラーを効果的にキャッチして管理するには、Pytho
 - **一時ライセンス**製品を完全に評価するには、一時ライセンスを取得します。
 
 **サポートフォーラム**問題が発生した場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

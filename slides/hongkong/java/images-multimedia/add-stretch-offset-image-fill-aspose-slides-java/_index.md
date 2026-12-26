@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中新增拉伸偏移影像填充
 
 ## 介紹
@@ -173,11 +168,3 @@ try {
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以使用 Aspose.Slides for Java 建立具有動態影像填充的強大簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

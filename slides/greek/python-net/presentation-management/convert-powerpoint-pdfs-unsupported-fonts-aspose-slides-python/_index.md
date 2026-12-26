@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε παρουσιάσεις PowerPoint σε PDF με μη υποστηριζόμενες γραμματοσειρές χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - Ναι, το Aspose.Slides υποστηρίζει διάφορες μορφές εξαγωγής όπως PPTX, XLSX και άλλες.
 4. **Τι γίνεται αν η παρουσίασή μου περιέχει εικόνες ή αρχεία πολυμέσων;**
    - Το Aspose.Slides χειρίζεται αποτελεσματικά τα ενσωματωμένα μέσα στις παρουσιάσεις κατά τη μετατροπή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

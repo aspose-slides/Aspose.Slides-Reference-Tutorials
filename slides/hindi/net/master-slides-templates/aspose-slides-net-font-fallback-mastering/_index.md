@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में फ़ॉन्ट फ़ॉलबैक में महारत हासिल करना
 
 ## परिचय
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation(dataDir + "input.pptx"))
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही इन तकनीकों को लागू करना शुरू करें और .NET के लिए Aspose.Slides के साथ अपने प्रेजेंटेशन गेम को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

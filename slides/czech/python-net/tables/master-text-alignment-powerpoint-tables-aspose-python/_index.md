@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vertikálního zarovnání textu v tabulkách PowerPointu s Aspose.Slides pro Python
 
 ## Zavedení
@@ -162,11 +157,3 @@ Pro další zkoumání se podívejte na tyto odkazy:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě poutavých prezentací s Aspose.Slides pro Python ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

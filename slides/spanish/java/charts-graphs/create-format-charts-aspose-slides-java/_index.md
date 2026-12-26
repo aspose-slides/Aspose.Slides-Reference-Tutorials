@@ -69,10 +69,6 @@ url: /es/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar líneas de cuadrícula a un gráfico con Aspose.Slides para Java
 
 ## Introducción
@@ -308,11 +304,3 @@ Presentation pres = new Presentation();
 - [dependencia maven de aspose slides: agregar y configurar gráficos en presentaciones usando Aspose.Slides para Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Cómo agregar un gráfico a PowerPoint usando Aspose.Slides para Java: una guía paso a paso](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Crear y personalizar líneas de tendencia en gráficos Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

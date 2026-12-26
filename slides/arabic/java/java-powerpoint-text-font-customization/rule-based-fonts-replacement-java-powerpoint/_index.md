@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخطوط القائمة على القواعد في Java PowerPoint
 
 ## مقدمة
@@ -85,11 +79,3 @@ try {
 نعم، يوفر Aspose.Slides دعمًا قويًا لتطبيقات Java، مما يتيح التكامل السلس والتلاعب بملفات PowerPoint.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides؟
 للحصول على موارد إضافية ووثائق ودعم، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

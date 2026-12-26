@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-diagram med Aspose.Slides .NET
 
 ## Introduktion
@@ -276,11 +271,3 @@ class Program
 ## Slutsats
 
 Genom att följa den här omfattande guiden kan du bemästra att skapa och anpassa PowerPoint-diagram med hjälp av **Aspose.Slides för .NET**Den här handledningen har täckt allt från att konfigurera din miljö till att förbättra diagramvisualitet och spara din presentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra 3D-effekter - Aspose.Slides handledning
 
 ## Introduktion
@@ -85,11 +79,3 @@ Utforska Aspose.Slides-dokumentationen [här](https://reference.aspose.com/slide
 Ja, du kan ladda ner en gratis testversion av Aspose.Slides [här](https://releases.aspose.com/).
 ### Hur kan jag få support om jag stöter på problem?
 Besök Aspose.Slides-forumet [här](https://forum.aspose.com/c/slides/11) för stöd och hjälp från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

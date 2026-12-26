@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sobre cómo añadir fotogramas de vídeo con Aspose.Slides para .NET
 
 ## Introducción
@@ -75,11 +69,3 @@ Aspose.Slides para .NET admite varios formatos de vídeo, incluidos AVI, WMV y M
 Sí, puede explorar las capacidades de Aspose.Slides para .NET descargando la versión de prueba [aquí](https://releases.aspose.com/).
 ### P5: ¿Dónde puedo encontrar soporte para Aspose.Slides para .NET?
 Para cualquier consulta o asistencia, visite el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Grafik Efsaneleri ve Eksen Değerleri Nasıl Ayarlanır
 
 Grafik açıklamalarını ve eksen değerlerini ayarlayarak PowerPoint sunumlarınızın görsel çekiciliğini artırmayı mı düşünüyorsunuz? Dinamik raporlar oluşturmayı hedefleyen bir geliştirici veya sunum estetiğini iyileştirmekle görevli biri olun, Aspose.Slides for .NET'te bu özelliklerde ustalaşmak dönüştürücü olabilir. Bu eğitim, Aspose.Slides .NET'i kullanarak açıklama yazı tipi boyutunu ayarlamanıza ve grafiklerinizdeki dikey eksen min ve maks değerlerini yapılandırmanıza yardımcı olacaktır.
@@ -173,11 +168,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il clic sul collegamento ipertestuale della macro Set in Aspose.Slides utilizzando Python: una guida passo passo
 
 ## Introduzione
@@ -162,11 +157,3 @@ R5: Aspose.Slides supporta un'ampia gamma di formati di PowerPoint, ma verifica 
 - **Supporto:** Per domande, unisciti al forum della comunità su [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Speriamo che questa guida ti aiuti a rendere le tue presentazioni più interattive ed efficaci. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

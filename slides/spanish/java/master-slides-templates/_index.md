@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de plantillas y diapositivas maestras de PowerPoint para Aspose.Slides Java
 
 Nuestros tutoriales de diapositivas maestras y plantillas ofrecen una guía detallada para crear diseños de presentaciones consistentes con Aspose.Slides en Java. Estas guías paso a paso muestran cómo crear y modificar diapositivas maestras, implementar diseños personalizados, diseñar plantillas reutilizables y mantener la consistencia del formato en todas las presentaciones. Cada tutorial incluye ejemplos detallados de código Java para la generación de presentaciones basadas en plantillas, lo que le ayudará a crear aplicaciones que produzcan diapositivas con un diseño profesional y una imagen de marca y diseños consistentes.
@@ -44,11 +39,3 @@ Aprenda a configurar el color de fondo de la diapositiva maestra en presentacion
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

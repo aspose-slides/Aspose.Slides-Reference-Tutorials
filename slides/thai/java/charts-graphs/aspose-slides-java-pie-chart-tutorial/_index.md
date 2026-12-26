@@ -70,11 +70,6 @@ url: /th/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่ม Excel ไปยัง PowerPoint: การนำเสนอแบบไดนามิกด้วยแผนภูมิวงกลมโดยใช้ Aspose.Slides for Java
 
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน, **add Excel to PowerPoint** อย่างรวดเร็วและเชื่อถือได้เพื่อให้ผู้ชมของคุณเห็นตัวเลขในรูปแบบภาพ. บทแนะนำนี้จะพาคุณผ่านการสร้าง PowerPoint จาก Excel, การสร้างแผนภูมิวงกลมด้วย Java, และการกำหนดช่วงข้อมูลของแผนภูมิ—ทั้งหมดด้วย Aspose.Slides for Java. เมื่อเสร็จสิ้นคุณจะมีงานนำเสนอที่พร้อมใช้งานซึ่งดึงข้อมูลสดจากเวิร์กบุ๊ก Excel โดยตรง.
@@ -302,17 +297,8 @@ pres.save(outPath, SaveFormat.Pptx);
 **ทดสอบกับ:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [How to Update PowerPoint Chart Data Range Using Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

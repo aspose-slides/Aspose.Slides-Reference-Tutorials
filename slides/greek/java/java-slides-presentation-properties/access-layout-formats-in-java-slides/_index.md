@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφές διάταξης πρόσβασης σε διαφάνειες Java
-
 
 ## Εισαγωγή στις μορφές διάταξης της Access σε διαφάνειες Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Πρόσβαση στο �
 ```
 
 Στη συνέχεια, μπορείτε να χρησιμοποιήσετε το `IFillFormat` και `ILineFormat` μεθόδους όπως φαίνεται στις προηγούμενες απαντήσεις για να τροποποιήσετε τις μορφές γεμίσματος και γραμμής του σχήματος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

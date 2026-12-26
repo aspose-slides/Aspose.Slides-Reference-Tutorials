@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Şekilleri ve Metin İşleme Eğitimleri
 
 Şekiller ve metin düzenleme eğitimlerimiz, .NET ile sunum öğeleri oluşturma ve değiştirme konusunda ayrıntılı rehberlik sağlar. Çeşitli şekiller eklemeyi, metin çerçeveleri oluşturmayı ve biçimlendirmeyi, metin efektleri uygulamayı ve dinamik metin içeriği uygulamayı öğrenmek için bu pratik kılavuzları izleyin. Bu eğitimler, yaygın şekil ve metin işlemleri için eksiksiz C# kod örnekleri içerir ve profesyonel tipografi ve tasarım öğeleriyle PowerPoint içeriğini hassas bir şekilde kontrol edebilen uygulamalar oluşturmanıza yardımcı olur.
@@ -290,11 +285,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki metni sütunlara na
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

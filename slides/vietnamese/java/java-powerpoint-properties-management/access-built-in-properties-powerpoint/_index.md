@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập các thuộc tính tích hợp trong PowerPoint
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Có, bên cạnh các thuộc tính tích hợp, bạn cũng có thể truy xu�
 Có, bạn có thể tìm thấy tài liệu toàn diện và truy cập diễn đàn hỗ trợ trên [Trang web Aspose](https://reference.aspose.com/slides/java/).
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

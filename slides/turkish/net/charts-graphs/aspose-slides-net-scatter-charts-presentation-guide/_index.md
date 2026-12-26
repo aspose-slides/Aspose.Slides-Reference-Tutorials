@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Sunulara Dağılım Grafikleri Ekleme: Adım Adım Kılavuz
 
 ## giriiş
@@ -190,11 +185,3 @@ Bu kod sunum dosyanızı belirtilen bir konuma kaydeder.
 
 ## Çözüm
 Artık Aspose.Slides for .NET kullanarak sunumlarınıza dağılım grafiklerini başarıyla eklediniz. Veri görselleştirme becerilerinizi geliştirmek için kitaplıkta bulunan ek özellikleri ve özelleştirmeleri keşfetmeye devam edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

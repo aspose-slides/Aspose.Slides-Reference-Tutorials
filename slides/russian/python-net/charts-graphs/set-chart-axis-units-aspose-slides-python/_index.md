@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить единицы измерения осей диаграммы в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для Python, вы можете улучшить свои презентации PowerPoint с помощью пользовательских единиц измерения осей диаграммы, гарантируя, что ваши данные будут и доступными, и профессиональными. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

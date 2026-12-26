@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 마스터 슬라이드 배경 설정
 
 ## 소개
@@ -170,11 +165,3 @@ Aspose.Slides Java를 사용하여 마스터 슬라이드 배경을 설정하는
 - **무료 체험:** Aspose.Slides를 테스트하려면 무료 체험판을 시작하세요. [여기](https://releases.aspose.com/slides/java/).
 - **임시 면허:** 임시 면허를 요청하세요 [Aspose 라이센싱](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼:** 지원을 위해 커뮤니티에 가입하세요 [Aspose 지원](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

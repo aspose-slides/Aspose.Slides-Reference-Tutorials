@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memperbarui Properti Presentasi Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan tips berikut untuk memastikan k
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda dapat memperbarui properti presentasi secara efisien menggunakan Aspose.Slides Java. Baik Anda mengelola beberapa presentasi atau menangani banyak presentasi, alat ini menyederhanakan proses, menghemat waktu, dan memastikan konsistensi di seluruh dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat chybové úsečky do grafů .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -155,11 +150,3 @@ V tomto tutoriálu jsme prozkoumali, jak přidat chybové úsečky do grafů v a
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/net/)
 - **Nákup nebo bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Podpora:** Potřebujete pomoc? Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

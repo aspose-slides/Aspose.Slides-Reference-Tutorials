@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van kop- en voetteksten in PowerPoint-presentaties met Aspose.Slides voor Java
 
 ## Invoering
@@ -192,11 +187,3 @@ Experimenteer met verschillende tijdelijke tekstvormen en ontdek de extra functi
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

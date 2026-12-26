@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة أعمدة في إطارات النص باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 في عالم العروض التقديمية المتغير، يُعدّ تحسين الكفاءة والتخصيص أمرًا بالغ الأهمية. يُمكن لتعديل تخطيطات النصوص في PowerPoint أن يُحسّن فعالية عرضك التقديمي بشكل ملحوظ. سيُرشدك هذا الدليل إلى كيفية استخدام **Aspose.Slides لـ Java** إضافة أعمدة إلى إطار نص داخل شريحة العرض التقديمي مع ضمان إدارة الموارد بشكل صحيح من خلال التخلص من كائن العرض التقديمي.
@@ -176,11 +171,3 @@ finally {
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باستخدام هذا الدليل، ستكون جاهزًا تمامًا لتحسين عروض PowerPoint الخاصة بك باستخدام Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

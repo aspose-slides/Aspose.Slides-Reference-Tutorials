@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como converter slides de apresentação individuais
-
 
 ## Introdução ao Aspose.Slides para .NET
 
@@ -149,11 +142,3 @@ Sim, você pode encontrar documentação detalhada e exemplos de código na pág
 ### Posso personalizar layouts de slides usando o Aspose.Slides?
 
 Sim, você pode personalizar layouts de slides, adicionar formas, imagens e aplicar animações usando o Aspose.Slides para .NET, dando a você controle total sobre suas apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

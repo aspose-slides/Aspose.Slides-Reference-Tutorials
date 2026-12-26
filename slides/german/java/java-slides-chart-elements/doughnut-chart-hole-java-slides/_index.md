@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Donut-Diagrammloch in Java-Folien
-
 
 ## Einführung in das Donut-Diagramm mit einem Loch in Java-Folien
 
@@ -102,11 +95,3 @@ Ja, Sie können den Ringdiagrammsegmenten Beschriftungen hinzufügen, indem Sie 
 ### Ist es möglich, dem Diagramm einen Titel hinzuzufügen?
 
 Natürlich! Sie können dem Diagramm einen Titel hinzufügen, indem Sie `setTitle` Methode auf der `IChart` Objekt und Angabe des gewünschten Titeltextes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

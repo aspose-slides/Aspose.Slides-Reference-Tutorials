@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aligner des paragraphes dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -80,11 +74,3 @@ Explorez la documentation complète et les exemples de code sur [Documentation A
 Aspose.Slides prend en charge une large gamme de formats PowerPoint, garantissant la compatibilité entre différentes versions.
 ### Puis-je essayer Aspose.Slides avant d'acheter ?
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

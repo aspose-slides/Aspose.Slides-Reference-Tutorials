@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى ملف PDF محمي بكلمة مرور في Java Slides
-
 
 ## مقدمة لتحويل العرض التقديمي إلى ملف PDF محمي بكلمة مرور في Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 تهانينا! لقد نجحت في تحويل عرض تقديمي إلى ملف PDF محمي بكلمة مرور باستخدام Aspose.Slides لـ Java.
-
 
 ## كود المصدر الكامل لتحويل العرض التقديمي إلى ملف PDF محمي بكلمة مرور في شرائح Java
 
@@ -154,11 +146,3 @@ presentation.save("NewPasswordProtectedPDF.pdf", SaveFormat.Pdf, newPdfOptions);
 ### هل Aspose.Slides for Java مناسب للاستخدام التجاري؟
 
 نعم، يُعد Aspose.Slides for Java مناسبًا للاستخدام التجاري. فهو يوفر مجموعة واسعة من الميزات للعمل مع عروض PowerPoint التقديمية في تطبيقات Java، ويُستخدم على نطاق واسع في هذا المجال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

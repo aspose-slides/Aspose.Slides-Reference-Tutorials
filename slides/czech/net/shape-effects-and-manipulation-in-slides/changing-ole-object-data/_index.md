@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna dat OLE objektu v prezentaci pomocí Aspose.Slides
 
 ## Zavedení
@@ -96,11 +90,3 @@ Knihovnu si můžete stáhnout ze stránky s vydáním [zde](https://releases.as
 Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides pro .NET?
 Pro podporu a diskuzi navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

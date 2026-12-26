@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 存取和操作 PowerPoint 中的 SmartArt
 
 ## 介紹
@@ -180,11 +175,3 @@ try (com.aspose.slides.Presentation pres = new com.aspose.slides.Presentation(da
 - 文件: [Aspose.Slides Java API參考](https://reference.aspose.com/slides/java/)
 - 下載： [最新版本下載](https://releases.aspose.com/slides/java/)
 - 購買： [取得許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kéttónusú színek lekérése és megjelenítése az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Megtanultad, hogyan kérhetsz le és jeleníthetsz meg hatékony kéttónusú sz
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt! Próbáld ki a megoldás megvalósítását, hogy lásd, hogyan alakíthatja át a prezentációidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

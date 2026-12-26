@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中创建带形状边界的缩略图
 
 ## 介绍
@@ -68,11 +62,3 @@ Aspose.Slides for .NET 简化了 PowerPoint 演示文稿的处理流程，为开
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 与社区联系并寻求经验丰富的开发人员的帮助。
 ### 我可以获得 Aspose.Slides 的临时许可证吗？
 是的，您可以获得临时驾照 [这里](https://purchase.aspose.com/temporary-license/) 满足短期项目需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

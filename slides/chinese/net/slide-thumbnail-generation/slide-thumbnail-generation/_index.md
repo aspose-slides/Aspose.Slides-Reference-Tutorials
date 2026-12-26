@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中生成幻灯片缩略图
-
 
 如果您想使用 Aspose.Slides 在 .NET 应用程序中生成幻灯片缩略图，那么您来对地方了。创建幻灯片缩略图在各种场景中都非常有用，例如构建自定义 PowerPoint 查看器或生成演示文稿的图像预览。在本指南中，我们将逐步指导您完成整个过程。我们将介绍先决条件、导入命名空间，并将每个示例分解为多个步骤，让您轻松无缝地实现幻灯片缩略图生成。
 
@@ -119,11 +112,3 @@ bitmap.Save(dataDir + "Shape_thumbnail_Bound_Shape_out.png", ImageFormat.Png);
 答：是的，Aspose.Slides 是一款功能强大的解决方案，适用于个人和商业应用。您可以在 Aspose 网站上找到许可详细信息。
 
 如需进一步帮助或有任何疑问，欢迎访问 [Aspose.Slides 支持论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

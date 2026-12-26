@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du PowerPoint Light Rig-egenskaper med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -136,11 +131,3 @@ Redo att förbättra dina presentationer? Testa att implementera dessa funktione
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Dyk djupare in i Aspose.Slides och lås upp den fulla potentialen i dina PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

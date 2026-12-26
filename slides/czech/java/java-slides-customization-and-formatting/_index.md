@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení a formátování snímků v Javě
-
 
 V tomto článku se ponoříme do světa úprav a formátování slidů v Javě pomocí Aspose.Slides pro Javu. Ať už jste zkušený vývojář, nebo s prezentacemi v Javě teprve začínáte, náš seznam tutoriálů vám pomůže využít plný potenciál Aspose.Slides. |
 
@@ -57,11 +50,3 @@ Naučte se, jak nastavit vlastnosti písma v Javě pomocí Aspose.Slides pro Jav
 Vylepšete své grafy s Aspose.Slides pro Javu. Naučte se, jak nastavit osu pozice v slidech v Javě, vytvářet úžasné prezentace a snadno přizpůsobovat rozvržení grafů.
 ### [Nastavení úhlu natočení v Java Slides](./setting-rotation-angle-java-slides/)
 Optimalizujte své slidy v Javě pomocí Aspose.Slides pro Javu. Naučte se nastavovat úhly natočení textových prvků. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in en presentation i skrivskyddat läge med Aspose.Slides för .NET
 
 ## Introduktion
@@ -142,11 +137,3 @@ Redo för mer? Försök att implementera andra skyddsinställningar med Aspose.S
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Genom att förstå dessa steg och resurser är du väl rustad för att hantera presentationssäkerhet effektivt med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

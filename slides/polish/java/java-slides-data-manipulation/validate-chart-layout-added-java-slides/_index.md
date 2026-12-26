@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź układ wykresu dodany w slajdach Java
-
 
 ## Wprowadzenie do walidacji układu wykresu w Aspose.Slides dla Java
 
@@ -105,12 +98,3 @@ Tak, możesz dostosować dane wykresu, dodając i modyfikując serie danych, kat
 ### Co zrobić, jeśli chcę zmodyfikować inne właściwości wykresu?
 
 Możesz uzyskać dostęp do różnych właściwości wykresu i dostosować je do swoich wymagań. Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać kompleksowe informacje na temat manipulacji wykresem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

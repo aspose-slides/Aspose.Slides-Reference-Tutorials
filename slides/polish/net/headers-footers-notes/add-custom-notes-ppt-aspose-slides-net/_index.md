@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie niestandardowych notatek do slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: kompleksowy przewodnik
 ## Wstęp
 Ulepsz swoje prezentacje PowerPoint, bezproblemowo dodając niestandardowe notatki. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, ten przewodnik pomoże Ci osadzać spersonalizowane notatki za pomocą Aspose.Slides dla .NET.
@@ -124,11 +119,3 @@ Nauczyłeś się, jak dodawać niestandardowe notatki do slajdów programu Power
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

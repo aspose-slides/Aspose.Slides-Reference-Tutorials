@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Menguasai Pemformatan Sel Tabel di PowerPoint
 
 ## Cara Mengatur Tinggi Font, Perataan Teks, dan Jenis Vertikal Sel Tabel Menggunakan Aspose.Slides untuk Java
@@ -213,11 +208,3 @@ Siap untuk menerapkan teknik-teknik ini? Mulailah dengan menerapkannya pada proy
 
 1. **Bagaimana cara mengubah ukuran font untuk semua teks dalam sel tabel?**
    - Menggunakan `PortionFormat.setFontHeight()` untuk mengatur tinggi font yang diinginkan di semua sel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Přidávání a manipulace se SmartArt v prezentacích
 
 ## Zavedení
@@ -205,11 +200,3 @@ V tomto tutoriálu jste se naučili, jak využít Aspose.Slides pro Javu k přid
 - [Informace o bezplatné zkušební verzi](https://releases.aspose.com/slides/java/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

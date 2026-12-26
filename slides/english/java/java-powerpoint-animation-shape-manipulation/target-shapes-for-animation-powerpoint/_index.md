@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-animation-shape-manipulation/target-shapes-for-animation-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Target Shapes for Animation in PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ You can seek support and assistance from the Aspose.Slides community forum [here
 You can acquire a temporary license from [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I purchase Aspose.Slides for Java?
 You can purchase Aspose.Slides for Java from the website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

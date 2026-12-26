@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でグラデーション背景を作成する方法
 
 ## 導入
@@ -145,11 +140,3 @@ Aspose.Slides をワークフローに統合すると、さまざまなシナリ
 - **購入と無料トライアル:** [Aspose.Slides を購入または無料でお試しください](https://purchase.aspose.com/buy)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [スライド用 Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

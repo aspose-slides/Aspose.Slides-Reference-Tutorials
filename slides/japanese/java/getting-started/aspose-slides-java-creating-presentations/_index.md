@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java でプログラム的に PowerPoint プレゼンテーションを作成する
 
 ## 導入
@@ -182,11 +177,3 @@ Aspose.Slides for Javaを使ったPowerPointプレゼンテーションの作成
 - **無料トライアル:** 機能を使って実験する [無料トライアル](https://releases。aspose.com/slides/java/).
 - **一時ライセンス:** 臨時免許を申請する [Aspose 一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ディスカッションに参加したり、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

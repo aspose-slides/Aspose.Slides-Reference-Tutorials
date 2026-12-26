@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-shape-formatting-geometry/fill-shapes-gradient-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill Shapes with Gradient in PowerPoint
 
 ## Introduction
@@ -114,11 +108,3 @@ Gradient stops are specific points within a gradient that define the color and i
 For support, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Where can I download the latest version of Aspose.Slides for Java?
 You can download the latest version from the [Aspose.Slides download page](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 特定のスライドをPDF形式に変換する
-
-
 
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションの特定のスライドを PDF 形式に変換したいとお考えなら、まさにうってつけのチュートリアルです。この包括的なチュートリアルでは、プロセスをステップごとに解説し、簡単に目的を達成できるようお手伝いします。
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 追加のリソースとドキュメントについては[Aspose.Slides API リファレンス](https://reference。aspose.com/slides/net/).
 
 Aspose.Slides for .NET を使って特定のスライドを PDF に変換する方法を習得したら、PowerPoint の自動化タスクを効率化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻燈片中轉換單一幻燈片
-
 
 ## Java Slides 中單一幻燈片轉換簡介
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### 如何處理投影片中形狀和文字的附加格式？
 
 您可以擴展 `CustomFormattingController` 透過實現來處理形狀特定的格式 `writeShapeStart` 和 `writeShapeEnd` 方法並在其中應用自訂格式邏輯。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

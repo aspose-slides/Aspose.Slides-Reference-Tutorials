@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégration d'en-têtes et de polices HTML personnalisés dans Aspose.Slides pour .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ Prêt à l'essayer ? Implémentez la solution dans votre prochain projet !
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage pour améliorer les présentations de documents avec Aspose.Slides et prenez le contrôle total de la façon dont votre contenu est affiché en ligne !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

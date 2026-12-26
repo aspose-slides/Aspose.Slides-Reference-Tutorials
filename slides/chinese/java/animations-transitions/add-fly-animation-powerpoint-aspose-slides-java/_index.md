@@ -74,10 +74,6 @@ url: /zh/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 添加飞入动画 PowerPoint
 
 ## 简介
@@ -258,10 +254,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveF
 - [创建动态 Powerpoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [如何创建动画分析工具 - 使用 Aspose.Slides for Java 检索 PowerPoint 动画效果](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 设置 PowerPoint 幻灯片的切换效果](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

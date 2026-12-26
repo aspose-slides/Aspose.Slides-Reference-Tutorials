@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni informazioni sul formato del file in Java Slides
-
 
 ## Introduzione a come ottenere informazioni sul formato dei file in Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides per Java è una libreria commerciale, ma offre una versione di pro
 ### Come posso contattare l'assistenza Aspose per ricevere assistenza?
 
 Puoi contattare l'assistenza Aspose tramite il loro sito web. Offrono canali di supporto dedicati per aiutarti con qualsiasi domanda o problema che potresti incontrare durante l'utilizzo dei loro prodotti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

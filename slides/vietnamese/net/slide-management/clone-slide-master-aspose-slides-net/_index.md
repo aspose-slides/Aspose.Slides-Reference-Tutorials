@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sao chép một Slide và bản gốc của nó trong một bài thuyết trình khác bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Hãy thoải mái áp dụng giải pháp này vào các dự án của bạn v�
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

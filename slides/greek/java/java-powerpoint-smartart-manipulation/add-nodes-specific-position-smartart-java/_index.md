@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κόμβων σε συγκεκριμένη θέση στο SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ pres.save(dataDir + "AddSmartArtNodeByPosition_out.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides παρέχει βιβλιοθήκες για πολλές γλώσσες προγραμματισμού, συμπεριλαμβανομένων των .NET και Python.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

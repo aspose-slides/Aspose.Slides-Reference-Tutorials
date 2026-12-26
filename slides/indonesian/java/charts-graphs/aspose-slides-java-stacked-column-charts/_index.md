@@ -50,11 +50,6 @@ url: /id/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dependensi Maven Aspose Slides: Diagram Kolom Bertumpuk di Java
 
 ## Pendahuluan
@@ -353,17 +348,8 @@ Dengan mengikuti panduan ini, Anda telah belajar cara **membuat diagram kolom be
 **Diuji Dengan:** Aspose.Slides 25.4 (classifier jdk16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara membuat diagram kolom berkelompok di Java dengan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Cara Mengatur Format Angka pada Titik Data Diagram Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Cara Menambahkan dan Mengonfigurasi Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

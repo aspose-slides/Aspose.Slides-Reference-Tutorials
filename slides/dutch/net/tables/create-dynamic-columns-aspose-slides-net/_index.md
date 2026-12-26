@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische kolommen maken in PowerPoint-tekst met Aspose.Slides voor .NET
 
 **Invoering**
@@ -165,11 +160,3 @@ Je hebt geleerd hoe je dynamisch kolommen kunt toevoegen en configureren in Powe
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

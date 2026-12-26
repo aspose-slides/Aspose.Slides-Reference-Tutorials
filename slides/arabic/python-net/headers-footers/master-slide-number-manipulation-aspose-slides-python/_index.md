@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ترقيم الشرائح بكفاءة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 في بيئة العمل المتسارعة اليوم، تُعدّ العروض التقديمية أدوات تواصل أساسية. الإدارة الفعّالة لأرقام الشرائح تُحسّن بشكل ملحوظ من وضوح العرض التقديمي وترتيبه. سيُعلّمك هذا البرنامج التعليمي كيفية تعيين أرقام الشرائح وعرضها باستخدام Aspose.Slides لـ Python، مما يضمن الحفاظ على تسلسل عروض PowerPoint التقديمية.
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides لـ Python وقم بتغيير طريقة تعاملك مع العروض التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

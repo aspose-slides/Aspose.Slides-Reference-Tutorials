@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのヒストグラムチャート
-
 
 ## Aspose.Slides を使用した Java スライドでのヒストグラム チャートの紹介
 
@@ -120,11 +113,3 @@ Aspose.Slides for Javaライブラリは以下からダウンロードできま�
 ### ヒストグラム チャートの外観をカスタマイズできますか?
 
 はい、Aspose.Slides API を使用して、色、ラベル、軸などのグラフの外観をカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

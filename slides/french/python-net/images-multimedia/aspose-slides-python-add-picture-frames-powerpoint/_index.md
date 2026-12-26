@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter et formater des cadres photo dans PowerPoint à l'aide de la bibliothèque Python Aspose.Slides
 
 ## Introduction
@@ -196,11 +191,3 @@ Félicitations, vous maîtrisez l'ajout et la mise en forme de cadres photo dans
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Achat**:Envisagez d'acheter une licence pour une utilisation prolongée à [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Testez Aspose.Slides avec leur essai gratuit ou leur licence temporaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

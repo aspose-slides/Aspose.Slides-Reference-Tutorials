@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: соединение фигур в PowerPoint
 
 **Введение**
@@ -156,11 +151,3 @@ A5: Убедитесь, что путь к файлу указан правил�
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Загрузки Aspose](https://releases.aspose.com/slides/java/).
 - **Временная лицензия**: Подайте заявку через [эта ссылка](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите помощь от сообщества [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

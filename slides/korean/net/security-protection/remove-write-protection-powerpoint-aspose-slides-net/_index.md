@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 쓰기 보호를 제거하여 PowerPoint 프레젠테이션 잠금 해제 및 편집하는 방법
 
 ## 소개
@@ -117,11 +112,3 @@ if (presentation.ProtectionManager.IsWriteProtected)
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 presentation.Save(outputDir + "File_Without_WriteProtection_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

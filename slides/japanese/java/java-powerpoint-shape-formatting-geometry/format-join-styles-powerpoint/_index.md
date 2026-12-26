@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint で結合スタイルを書式設定する
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログ�
 線の接合スタイルは、2本の線が交わる角の形状を指します。一般的なスタイルには、マイター、ベベル、ラウンドなどがあります。
 ### Aspose.Slides for Java に関する詳細なドキュメントはどこで入手できますか?
 詳細なドキュメントは以下をご覧ください [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác minh bài thuyết trình mà không cần tải trong Java Slides
-
 
 ## Giới thiệu về Xác minh Bài thuyết trình mà không cần Tải trong Java Slides
 
@@ -88,11 +81,3 @@ Chắc chắn rồi! Aspose.Slides for Java cung cấp nhiều tính năng để
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể truy cập tài liệu và tài nguyên toàn diện cho Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/). Tài liệu này sẽ hỗ trợ bạn nắm vững API và các chức năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

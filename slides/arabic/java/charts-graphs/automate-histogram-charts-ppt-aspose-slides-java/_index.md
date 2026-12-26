@@ -61,11 +61,6 @@ url: /ar/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مخطط هيستوجرام في PowerPoint باستخدام Aspose.Slides
 
 ## مقدمة
@@ -295,17 +290,8 @@ public class FinalizeAndSave {
 **تم الاختبار مع:** Aspose.Slides for Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إضافة مخططات إلى PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [كيفية إضافة مخطط دائري إلى PowerPoint باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [تحريك مخططات PowerPoint باستخدام Aspose.Slides for Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

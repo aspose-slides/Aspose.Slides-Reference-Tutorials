@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเติมสีแบบอัตโนมัติในแผนภูมิ .NET ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -108,11 +103,3 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 ```csharp
 // บันทึกในรูปแบบ PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

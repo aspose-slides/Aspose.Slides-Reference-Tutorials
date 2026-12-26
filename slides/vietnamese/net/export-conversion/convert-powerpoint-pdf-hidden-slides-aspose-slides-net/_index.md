@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PowerPoint sang PDF bao gồm các slide ẩn với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Khám phá thêm bằng cách tùy chỉnh PdfOptions và thử nghiệm các t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thử triển khai giải pháp này ngay hôm nay và hợp lý hóa quy trình quản lý bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

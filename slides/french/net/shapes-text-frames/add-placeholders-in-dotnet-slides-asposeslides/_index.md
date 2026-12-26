@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des espaces réservés dans les diapositives .NET avec Aspose.Slides
 
 ## Introduction
@@ -240,11 +235,3 @@ Enregistrez votre présentation :
 // Enregistrement de la présentation avec un espace réservé au tableau ajouté.
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

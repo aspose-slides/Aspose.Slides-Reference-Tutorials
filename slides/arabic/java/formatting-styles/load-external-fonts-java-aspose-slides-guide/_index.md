@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الخطوط الخارجية في جافا باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 ## مقدمة
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## خاتمة
 لقد تعلمتَ الآن كيفية تحميل الخطوط الخارجية إلى Aspose.Slides لجافا، مما يُحسّن المظهر المرئي لعروضك التقديمية. باتباع هذه الخطوات، يمكنك دمج الخطوط المخصصة بسلاسة، مما يُضفي لمسة احترافية على مستنداتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

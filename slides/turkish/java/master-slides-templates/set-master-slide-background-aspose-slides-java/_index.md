@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile Ana Slayt Arka Planını Ayarlayın
 
 ## giriiş
@@ -170,11 +165,3 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bu adımları bu
 - **Ücretsiz Deneme:** Aspose.Slides'ı test etmek için ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Geçici bir lisans talep edin [Aspose Lisanslama](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Destek için topluluğa katılın [Aspose Desteği](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

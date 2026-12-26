@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการนำเสนอ PowerPoint: บีบอัดแบบอักษรที่ฝังไว้โดยใช้ Aspose.Slides สำหรับ .NET
 ## คู่มือการเพิ่มประสิทธิภาพการทำงาน
 **ที่อยู่**: เพิ่มประสิทธิภาพ-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Console.WriteLine("Result file size = {0:N0} bytes", fi.Length);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ทดลองใช้ Aspose.Slides สำหรับ .NET เพื่อปรับปรุงเวิร์กโฟลว์การนำเสนอของคุณ แบ่งปันเรื่องราวความสำเร็จของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

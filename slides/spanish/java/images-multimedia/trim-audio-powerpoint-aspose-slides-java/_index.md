@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recortar audio en PowerPoint con Aspose.Slides para Java
 
 Mejore sus presentaciones de PowerPoint recortando eficientemente los clips de audio con Aspose.Slides para Java. Ya sea que esté creando presentaciones corporativas o materiales educativos, gestionar el audio de forma fluida es clave para mantener la participación de la audiencia.
@@ -163,11 +158,3 @@ A: Visita [El sitio web de Aspose](https://purchase.aspose.com/temporary-license
 - **Apoyo:** Visita el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para apoyo comunitario y oficial.
 
 Ahora que ya tienes todo listo, recorta clips de audio en presentaciones de PowerPoint con confianza usando Aspose.Slides para Java. ¡Que disfrutes de tu presentación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domínio da conexão de formas com Aspose.Slides para .NET
 
 ## Introdução
@@ -86,11 +80,3 @@ Você pode usar blocos try-catch para lidar com exceções. Consulte o [document
 Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
 ### Onde posso obter suporte para o Aspose.Slides?
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio e discussões da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera enskilda bilder i Java-bilder
-
 
 ## Introduktion till att konvertera enskilda bilder i Java-bilder
 
@@ -178,11 +171,3 @@ Ja, du kan modifiera koden för att loopa igenom flera presentationsfiler och ko
 ### Hur hanterar jag ytterligare formatering för former och text i bilder?
 
 Du kan förlänga `CustomFormattingController` klass för att hantera formspecifik formatering genom att implementera `writeShapeStart` och `writeShapeEnd` metoder och tillämpa anpassad formateringslogik i dem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

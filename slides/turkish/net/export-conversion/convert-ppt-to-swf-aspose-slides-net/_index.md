@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Sunumları (PPT) SWF Formatına Nasıl Dönüştürülür
 
 ## giriiş
@@ -188,11 +183,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Daha fazla özelliğ
 - **Ücretsiz Deneme:** Aspose.Slides'ı ücretsiz denemeyle deneyin [Burada](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans:** Başvuruda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Sorularınız için şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

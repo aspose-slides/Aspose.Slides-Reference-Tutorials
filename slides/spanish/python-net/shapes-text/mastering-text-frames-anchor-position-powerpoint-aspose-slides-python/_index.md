@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo establecer la posición de anclaje de marcos de texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -148,11 +143,3 @@ Por último, guarde su presentación en la ubicación deseada:
 ```python
 # Defina el directorio de salida y guarde la presentación\presentation.save("SU_DIRECTORIO_DE_SALIDA/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

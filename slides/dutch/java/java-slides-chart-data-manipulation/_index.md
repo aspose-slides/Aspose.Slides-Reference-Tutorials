@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides Grafiek Gegevensmanipulatie
 
 Ben je klaar om je Java-gebaseerde diapresentaties naar een hoger niveau te tillen? Met Aspose.Slides voor Java kun je moeiteloos diagramgegevens bewerken en visueel verbluffende en inzichtelijke presentaties maken die je publiek boeien. In dit artikel onderzoeken we hoe Aspose.Slides Java-ontwikkelaars in staat stelt om datagestuurde diagrammen tot leven te brengen.
@@ -62,11 +56,3 @@ Maak normale grafieken in Java Slides met Aspose.Slides voor Java. Stapsgewijze 
 Leer hoe u verbluffende organigrammen maakt in Java Slides met de stapsgewijze Aspose.Slides-tutorials. Pas uw organisatiestructuur moeiteloos aan en visualiseer deze.
 ### [Cirkeldiagram in Java-dia's](./pie-chart-java-slides/)
 Leer hoe je verbluffende cirkeldiagrammen maakt in PowerPoint-presentaties met Aspose.Slides voor Java. Stapsgewijze handleiding met broncode voor Java-ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

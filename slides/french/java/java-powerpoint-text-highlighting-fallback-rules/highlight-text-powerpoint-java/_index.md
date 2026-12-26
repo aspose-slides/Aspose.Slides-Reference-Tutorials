@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Surligner du texte dans PowerPoint avec Java
 
 ## Introduction
@@ -70,11 +64,3 @@ Vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/tempo
 Aspose.Slides pour Java prend en charge l'enregistrement de présentations dans divers formats, notamment PPTX, PPT, PDF, etc.
 ### Aspose.Slides pour Java est-il compatible avec Java SE Development Kit ?
 Oui, Aspose.Slides pour Java est compatible avec le kit de développement Java SE.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

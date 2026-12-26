@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Video's bijsnijden en toevoegen in PowerPoint met Aspose.Slides voor Java
 
 In het digitale tijdperk van vandaag is het maken van boeiende presentaties cruciaal om de aandacht van je publiek te trekken. Een effectieve manier om dit te doen, is door multimedia-elementen zoals video's toe te voegen. Het integreren van videocontent in een presentatie kan echter een uitdaging zijn, vooral wanneer er specifieke vereisten zijn, zoals het inkorten van begin- en eindtijden. Deze tutorial begeleidt je door het gebruik van Aspose.Slides voor Java om naadloos video's toe te voegen en in te korten in je PowerPoint-presentaties.
@@ -191,11 +186,3 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Probeer dez
 - [Gratis proeftoegang](https://releases.aspose.com/slides/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

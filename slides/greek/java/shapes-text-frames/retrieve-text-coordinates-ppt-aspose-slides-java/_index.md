@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάκτηση συντεταγμένων τμήματος κειμένου σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ if (presentation != null) presentation.dispose();
 - **Λήψη:** Αποκτήστε τη βιβλιοθήκη από [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Αγορά και Άδεια Χρήσης:** Μάθετε περισσότερα σχετικά με την αγορά και την αδειοδότηση στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** Ξεκινήστε μια δωρεάν δοκιμή με [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแผนภูมิสวยงามด้วย Aspose.Slides สำหรับ .NET
-
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การแสดงข้อมูลอย่างมีประสิทธิภาพถือเป็นปัจจัยสำคัญในการถ่ายทอดข้อมูลไปยังผู้ชมของคุณ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสร้างงานนำเสนอและสไลด์ที่สวยงาม รวมถึงแผนภูมิที่สะดุดตา ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างแผนภูมิที่สวยงามโดยใช้ Aspose.Slides สำหรับ .NET เราจะแบ่งตัวอย่างแต่ละตัวอย่างออกเป็นหลายขั้นตอนเพื่อช่วยให้คุณเข้าใจและนำเอนทิตีและการจัดรูปแบบของแผนภูมิไปใช้งาน ดังนั้น มาเริ่มกันเลย!
 
@@ -269,12 +262,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 ### 5. มีชุมชนหรือฟอรัมสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 
 ใช่ คุณสามารถค้นหาชุมชนและฟอรัมสนับสนุน Aspose.Slides ได้ [ที่นี่](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

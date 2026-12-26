@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جداول PPTX في Python باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -198,11 +193,3 @@ def save_presentation(presentation):
 ## خاتمة
 
 لقد تعلمت الآن كيفية إنشاء جداول PPTX وتخصيصها باستخدام Aspose.Slides لـ Python. توفر هذه المكتبة القوية تحكمًا شاملاً في تصميمات عروضك التقديمية، مما يتيح لك أتمتة المهام المعقدة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

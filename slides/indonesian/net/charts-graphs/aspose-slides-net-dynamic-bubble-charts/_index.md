@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bagan Gelembung Dinamis di .NET dengan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Tera
 - **Forum Dukungan**: [Bergabunglah dengan Komunitas](https://forum.aspose.com/c/slides/11)
 
 Terjunlah dalam pembuatan bagan dinamis dengan Aspose.Slides dan buka kemungkinan baru dalam visualisasi data hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

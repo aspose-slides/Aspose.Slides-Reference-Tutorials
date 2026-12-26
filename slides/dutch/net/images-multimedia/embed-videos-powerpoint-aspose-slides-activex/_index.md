@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Video's in PowerPoint insluiten met Aspose.Slides en ActiveX-besturingselementen: een stapsgewijze handleiding
 
 ## Invoering
@@ -175,11 +170,3 @@ Deze tutorial behandelde het opzetten van een PowerPoint-sjabloon, het klonen va
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van dynamische presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

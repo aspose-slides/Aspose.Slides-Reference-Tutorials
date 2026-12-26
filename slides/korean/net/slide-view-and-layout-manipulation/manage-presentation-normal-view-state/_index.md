@@ -7,18 +7,10 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 일반 보기 상태에서 프레젠테이션 관리
-
 
 역동적인 영업 프레젠테이션, 교육용 강의, 매력적인 웨비나 등 어떤 콘텐츠를 제작하든 프레젠테이션은 효과적인 소통의 초석입니다. Microsoft PowerPoint는 오랫동안 멋진 슬라이드쇼 제작에 필수적인 소프트웨어였습니다. 하지만 프로그래밍 방식으로 프레젠테이션을 관리할 때 Aspose.Slides for .NET 라이브러리는 매우 유용한 도구입니다. 이 가이드에서는 Aspose.Slides for .NET을 사용하여 일반 뷰 상태에서 프레젠테이션을 관리하고, 프레젠테이션을 원활하게 제작, 수정 및 개선하는 방법을 살펴보겠습니다.
 
-   
 ## 개발 환경 설정
 
 Aspose.Slides for .NET을 사용하여 프레젠테이션을 관리하는 복잡한 과정을 살펴보기 전에 개발 환경을 설정해야 합니다. 다음 단계를 따르세요.
@@ -129,11 +121,3 @@ Aspose.Slides는 C#, VB.NET 등 다양한 프로그래밍 언어를 지원합니
 
 ## 결론
 이 가이드에서는 Aspose.Slides for .NET을 사용하여 일반 뷰 상태에서 프레젠테이션을 관리하는 방법을 살펴보았습니다. 강력한 기능을 통해 프로그래밍 방식으로 프레젠테이션을 만들고, 수정하고, 개선하여 청중을 효과적으로 사로잡는 콘텐츠를 만들 수 있습니다. 전문 발표자든 프레젠테이션 관련 애플리케이션을 개발하는 개발자든 Aspose.Slides for .NET은 원활한 프레젠테이션 관리를 위한 관문입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

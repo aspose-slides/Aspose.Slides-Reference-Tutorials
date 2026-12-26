@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 實現 PDF/A 和 PDF/UA 一致性
-
 
 ## 介紹
 
@@ -135,11 +128,3 @@ Install-Package Aspose.Slides
 ### 所有文件都必須符合 PDF/UA 要求嗎？
 
 PDF/UA 合規性對於旨在方便殘障使用者存取的文件尤其重要。但是，PDF/UA 合規性的必要性取決於目標受眾的特定要求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

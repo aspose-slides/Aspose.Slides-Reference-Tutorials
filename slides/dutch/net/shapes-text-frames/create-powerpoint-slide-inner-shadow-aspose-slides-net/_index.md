@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meester in het maken van PowerPoint-dia's met innerlijke schaduwtekst met Aspose.Slides .NET
 ## Invoering
 Het creëren van visueel aantrekkelijke presentaties is essentieel, vooral als u wilt dat uw dia's opvallen. Het toevoegen van geavanceerde teksteffecten zoals binnenschaduw kan de visuele aantrekkingskracht van uw dia's aanzienlijk vergroten. Deze tutorial begeleidt u bij het maken van een PowerPoint-dia met Aspose.Slides voor .NET en het toepassen van een indrukwekkend binnenschaduweffect op uw tekst.
@@ -152,11 +147,3 @@ A4: Absoluut. Je kunt het maken van dia's scripten en effecten dynamisch toepass
 
 **V5: Hoe kan ik een licentie voor uitgebreide functies aanschaffen?**
 A5: Bezoek de [aankooppagina](https://purchase.aspose.com/buy) om licentieopties te verkennen die aansluiten bij uw behoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

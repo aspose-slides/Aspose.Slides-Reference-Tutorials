@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana danych obiektu OLE w programie PowerPoint
 
 ## Wstęp
@@ -108,11 +102,3 @@ Tak, jeśli obiekt OLE jest arkuszem kalkulacyjnym programu Excel, do jego modyf
 Tak, możesz dostać [bezpłatny okres próbny](https://releases.aspose.com/) aby przetestować funkcje Aspose.Slides.
 ### Gdzie mogę znaleźć dokumentację Aspose.Slides?
 Szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

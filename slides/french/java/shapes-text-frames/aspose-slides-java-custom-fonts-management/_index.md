@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des polices personnalisées avec Aspose.Slides Java
 
 ## Introduction
@@ -157,11 +152,3 @@ Dans ce tutoriel, vous avez appris à charger, afficher et gérer des polices pe
 - [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 En maîtrisant ces techniques, vous serez parfaitement équipé pour créer de superbes présentations avec des polices personnalisées grâce à Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Panggilan Donat di Java Slides
-
 
 ## Pengantar untuk Menambahkan Callout Donat di Java Slides menggunakan Aspose.Slides untuk Java
 
@@ -188,11 +181,3 @@ Ya, Anda dapat menambahkan titik data sebanyak yang diperlukan ke diagram Donat.
 ### Bagaimana cara menyesuaikan posisi dan ukuran diagram Donat pada slide?
 
 Anda dapat mengubah posisi dan ukuran grafik Donat dengan memodifikasi parameter di `addChart` metode. Keempat angka dalam metode tersebut masing-masing sesuai dengan koordinat X dan Y dari sudut kiri atas grafik serta lebar dan tingginya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

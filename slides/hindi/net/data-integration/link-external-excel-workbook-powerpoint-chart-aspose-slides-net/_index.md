@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके किसी बाहरी Excel कार्यपुस्तिका को PowerPoint चार्ट से कैसे लिंक करें
 
 ## परिचय
@@ -173,11 +168,3 @@ A4: आम समस्याओं में फ़ाइल पथ त्र�
 
 **प्रश्न 5: मैं एक प्रस्तुति से जुड़े कई डेटासेट वाली बड़ी एक्सेल फ़ाइलों को कैसे संभालूँ?**
 A5: प्रदर्शन अनुकूलन के लिए, विस्तृत डेटासेट को कई कार्यपुस्तिकाओं में विभाजित करने पर विचार करें और प्रत्येक चार्ट में केवल आवश्यक शीट्स को लिंक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

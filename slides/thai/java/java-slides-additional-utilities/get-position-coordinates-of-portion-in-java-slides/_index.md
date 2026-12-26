@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับพิกัดตำแหน่งของส่วนใน Java Slides
-
 
 ## การแนะนำการรับพิกัดตำแหน่งของส่วนต่างๆ ในสไลด์ Java
 
@@ -128,11 +121,3 @@ finally
 ### ฉันจะได้รับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 คุณสามารถเข้าถึงการสนับสนุนและทรัพยากรเพิ่มเติมได้บนเว็บไซต์ Aspose ซึ่งมีฟอรัม เอกสารประกอบ และตัวเลือกการสนับสนุนระดับพรีเมียมสำหรับผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

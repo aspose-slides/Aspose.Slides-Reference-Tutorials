@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中新增視訊幀
 
 ## 介紹
@@ -68,11 +62,3 @@ Aspose.Slides 支援各種視訊格式，如 AVI、WMV、MP4 等。確保格式�
 是的，您可以根據自己的喜好設定視訊幀的播放模式和音量。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多支援和資源？
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求協助、文件和社群支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

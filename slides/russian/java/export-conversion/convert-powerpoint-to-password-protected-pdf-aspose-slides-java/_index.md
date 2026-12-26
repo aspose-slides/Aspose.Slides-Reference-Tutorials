@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование PowerPoint в защищенный паролем PDF с помощью Aspose.Slides Java: подробное руководство
 
 ## Введение
@@ -123,11 +118,3 @@ presentation.save(outputDir + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pd
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clonar slides em apresentações usando Aspose.Slides .NET: um guia completo
 
 ## Introdução
@@ -164,11 +159,3 @@ R: Otimize o uso de memória gerenciando recursos e usando estruturas de dados e
 - **Fórum de Suporte**:Envolva-se com a comunidade ou busque apoio em [Fórum do Aspose](https://forum.aspose.com/c/slides/11).
 
 Esperamos que este tutorial tenha sido útil. Boa programação e aproveite o Aspose.Slides para suas apresentações!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الرسوم البيانية والرسوم المتحركة
-
 
 ## مقدمة
 
@@ -43,11 +36,3 @@
 تعلّم كيفية تحريك سلسلة من الرسوم البيانية باستخدام Aspose.Slides لـ .NET. أنشئ عروضًا تقديمية ديناميكية مع تصورات بيانات جذابة.
 ### [تحريك عناصر السلسلة في المخطط](./animating-series-elements/)
 تعلم كيفية تحريك سلسلة من المخططات باستخدام Aspose.Slides لـ .NET. أنشئ عروضًا تقديمية جذابة بمؤثرات بصرية ديناميكية. دليل خبير مع أمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

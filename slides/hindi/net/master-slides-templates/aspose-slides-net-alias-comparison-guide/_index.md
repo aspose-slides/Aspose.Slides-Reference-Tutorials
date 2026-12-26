@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में उपनाम तुलना में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // अपेक्षित: �
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 आज ही .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें, और अपने एनीमेशन कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

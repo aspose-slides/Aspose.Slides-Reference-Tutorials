@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint のハイパーリンクからオーディオを抽出する
-
 
 マルチメディアプレゼンテーションの世界では、オーディオはスライド全体のインパクトを高める上で重要な役割を果たします。PowerPointプレゼンテーションにオーディオハイパーリンクが含まれていて、そのオーディオを他の用途に活用するためにどのように抽出すればよいか疑問に思ったことはありませんか？Aspose.Slides for .NETを使えば、この作業を簡単に実現できます。このステップバイステップガイドでは、PowerPointプレゼンテーションのハイパーリンクからオーディオを抽出する手順を詳しく説明します。
 
@@ -113,12 +106,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションのハイパ�
 
 ### MPG 以外に、抽出にサポートされている他のオーディオ形式はありますか?
 Aspose.Slides for .NET では、MPG に限らず、様々な形式でオーディオを抽出できます。抽出後、お好みの形式に変換することも可能です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

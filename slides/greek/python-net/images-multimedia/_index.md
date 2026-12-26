@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εικόνες PowerPoint και εκπαιδευτικά βίντεο πολυμέσων για το Aspose.Slides Python
 
 Τα σεμινάριά μας για εικόνες και πολυμέσα δείχνουν πώς να βελτιώσετε τις παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python. Αυτοί οι αναλυτικοί οδηγοί καλύπτουν την εισαγωγή και τη μορφοποίηση εικόνων, την προσθήκη περιεχομένου ήχου και βίντεο, τη διαχείριση της συμπίεσης πολυμέσων και τον προγραμματιστικό έλεγχο των ρυθμίσεων αναπαραγωγής. Κάθε σεμινάριο περιλαμβάνει πλήρη παραδείγματα κώδικα Python για συνηθισμένα σενάρια ενσωμάτωσης πολυμέσων, βοηθώντας σας να δημιουργήσετε ελκυστικές παρουσιάσεις που συνδυάζουν αποτελεσματικά οπτικά στοιχεία με πλούσιο περιεχόμενο πολυμέσων.
@@ -122,11 +117,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

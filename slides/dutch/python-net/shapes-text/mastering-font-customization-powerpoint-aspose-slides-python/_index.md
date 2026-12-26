@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers het aanpassen van lettertypen in PowerPoint-dia's met Aspose.Slides voor Python
 Ontdek de kracht van het moeiteloos verbeteren van de tekststijlen van uw presentatie met de Aspose.Slides-bibliotheek voor Python. Deze uitgebreide handleiding begeleidt u bij het instellen van lettertype-eigenschappen in vormen om uw dia's visueel aantrekkelijk te maken.
 
@@ -171,11 +166,3 @@ Probeer wat je hebt geleerd in de praktijk te brengen door een presentatie aan t
 ## Bronnen
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides voor Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

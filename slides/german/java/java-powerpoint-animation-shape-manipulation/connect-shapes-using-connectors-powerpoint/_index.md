@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbinden Sie Formen mithilfe von Konnektoren in PowerPoint
 
 ## Einführung
@@ -90,11 +84,3 @@ Ja, Sie können mehrere Formen mithilfe komplexer Konnektoren verbinden, die von
 Auf jeden Fall. Mit Aspose.Slides für Java können Sie Formen und Konnektoren ganz einfach programmgesteuert Text hinzufügen.
 ### Gibt es ein Community-Forum oder einen Support-Kanal für Aspose.Slides für Java-Benutzer?
 Ja, Sie können im Aspose.Slides-Forum hilfreiche Ressourcen finden, Fragen stellen und sich mit anderen Benutzern austauschen. [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

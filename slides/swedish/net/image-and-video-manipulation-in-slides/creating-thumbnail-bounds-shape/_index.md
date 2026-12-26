@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild med gränser för form i Aspose.Slides
 
 ## Introduktion
@@ -68,11 +62,3 @@ Ja, du kan få tillgång till en gratis provperiod [här](https://releases.aspos
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att få kontakt med communityn och söka hjälp från erfarna utvecklare.
 ### Kan jag få en tillfällig licens för Aspose.Slides?
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/) för kortsiktiga projektbehov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

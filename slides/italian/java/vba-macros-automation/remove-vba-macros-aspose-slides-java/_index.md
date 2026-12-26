@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere le macro VBA dalle presentazioni di PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -157,11 +152,3 @@ A5: Sì, ma è necessaria una licenza appropriata. Dai un'occhiata al loro [opzi
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/slides/java/).
 - **Acquisto e licenza**: Scopri di più sulle opzioni di acquisto e sull'ottenimento di una licenza su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto alla comunità**: Partecipa alla discussione su [Forum di Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

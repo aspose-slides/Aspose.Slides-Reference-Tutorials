@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormminiaturen maken in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -147,11 +142,3 @@ A: Optimaliseer de afbeeldingsgroottes en geef bronnen snel vrij om de prestatie
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Slides te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

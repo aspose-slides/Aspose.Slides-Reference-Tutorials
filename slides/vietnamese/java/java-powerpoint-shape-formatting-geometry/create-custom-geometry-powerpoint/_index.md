@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình học tùy chỉnh trong PowerPoint
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose.Slides for Java cung cấp bản dùng thử miễn phí. Để sử dụ
 Không cần thiết lập đặc biệt nào ngoài việc cài đặt JDK và đưa thư viện Aspose.Slides vào dự án của bạn.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

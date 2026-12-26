@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EMF-afbeeldingen toevoegen aan PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -144,11 +139,3 @@ Klaar om verder te gaan? Ontdek de geavanceerdere functies van Aspose.Slides en 
 - **Tijdelijke licentie:** [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het maken van verbluffende presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

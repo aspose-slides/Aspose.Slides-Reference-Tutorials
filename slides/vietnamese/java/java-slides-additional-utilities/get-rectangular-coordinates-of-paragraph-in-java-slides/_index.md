@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy tọa độ hình chữ nhật của đoạn văn trong Java Slides
-
 
 ## Giới thiệu về cách lấy tọa độ hình chữ nhật của một đoạn văn trong Aspose.Slides cho Java
 
@@ -120,11 +113,3 @@ Bạn có thể tìm thêm các ví dụ về mã và tài liệu chi tiết v�
 ### Tôi có cần giấy phép để sử dụng Aspose.Slides cho Java không?
 
 Có, bạn thường cần giấy phép hợp lệ để sử dụng Aspose.Slides for Java trong môi trường sản xuất. Bạn có thể lấy giấy phép từ trang web Aspose. Tuy nhiên, họ có thể cung cấp phiên bản dùng thử cho mục đích thử nghiệm và đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

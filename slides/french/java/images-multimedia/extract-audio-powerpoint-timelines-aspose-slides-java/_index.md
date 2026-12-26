@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire l'audio des chronologies PowerPoint avec Aspose.Slides Java : guide étape par étape
 
 ## Introduction
@@ -167,11 +162,3 @@ A5 : Pensez à décomposer vos tâches et à traiter les diapositives par lots 
 - **Achat**: Obtenez votre permis directement sur [Magasin Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Commencez à expérimenter avec une licence temporaire disponible sur leur site Web.
 - **Forum d'assistance**:Rejoignez la communauté et obtenez de l'aide sur [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

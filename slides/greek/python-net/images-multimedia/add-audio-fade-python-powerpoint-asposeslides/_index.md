@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιώστε τις παρουσιάσεις PowerPoint: Προσθέστε ήχο με fade in/out χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ A5: Χρησιμοποιήστε το Aspose.Slides μαζί με βιβλιοθ
 - **Λήψη:** [Λήψη Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Αγορά:** [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Ξεκινήστε εδώ](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

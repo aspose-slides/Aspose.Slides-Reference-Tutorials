@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการบันทึก Java Slides
-
-
 
 ในโลกของการนำเสนอแบบไดนามิก Java ได้กลายมาเป็นภาษาที่มีความยืดหยุ่นสูง โดยมีเครื่องมือและไลบรารีมากมายที่จะช่วยเพิ่มประสิทธิภาพให้กับสไลด์โชว์ของคุณ เมื่อต้องจัดการและปรับแต่งสไลด์ Aspose.Slides สำหรับ Java ถือเป็นโซลูชันอันทรงพลัง ในบทความนี้ เราจะเจาะลึกถึงตัวเลือกการบันทึก Java Slides ที่น่าสนใจโดยใช้ Aspose.Slides สำหรับ Java
 
@@ -54,11 +46,3 @@ Aspose.Slides สำหรับ Java รองรับรูปแบบอื
 เรียนรู้วิธีบันทึกการนำเสนอ PowerPoint เป็นแบบอ่านอย่างเดียวใน Java โดยใช้ Aspose.Slides ปกป้องเนื้อหาของคุณด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
 ### [บันทึกคุณสมบัติใน Java Slides](./save-properties-in-java-slides/)
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วย Aspose.Slides สำหรับ Java เรียนรู้วิธีตั้งค่าคุณสมบัติ ปิดการใช้งานการเข้ารหัส เพิ่มการป้องกันด้วยรหัสผ่าน และบันทึกข้อมูลได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

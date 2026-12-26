@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumání trendových linií grafu v Aspose.Slides pro .NET
-
 
 Ve světě vizualizace a prezentace dat může být začlenění grafů účinným způsobem, jak efektivně sdělovat informace. Aspose.Slides pro .NET poskytuje bohatou sadu nástrojů pro práci s grafy, včetně možnosti přidávat do grafů trendové čáry. V tomto tutoriálu se krok za krokem ponoříme do procesu přidávání trendových čar do grafu pomocí Aspose.Slides pro .NET. 
 
@@ -153,11 +146,3 @@ Chcete-li zakoupit Aspose.Slides pro .NET, navštivte stránku nákupu [zde](htt
 
 ### Potřebuji dočasnou licenci pro Aspose.Slides pro .NET?
 Dočasnou licenci pro Aspose.Slides pro .NET můžete získat od [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

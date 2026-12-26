@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea grafici a torta di PowerPoint con Aspose.Slides per Python
 
 **Categoria:** Grafici e diagrammi
@@ -211,11 +206,3 @@ Seguendo questa guida, hai imparato a creare un grafico a torta in PowerPoint ut
 - "Aspose.Slides per Python"
 - "Grafico a torta di PowerPoint"
 - "Grafici Python di PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

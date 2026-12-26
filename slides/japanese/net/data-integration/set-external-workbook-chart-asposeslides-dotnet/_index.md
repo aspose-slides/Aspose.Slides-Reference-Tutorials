@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でグラフ用の外部ブックを設定する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.Slides for .NET は、開発者がプログラムによって PowerPoint 
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、.NET プロジェクトで Aspose.Slides のポテンシャルを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

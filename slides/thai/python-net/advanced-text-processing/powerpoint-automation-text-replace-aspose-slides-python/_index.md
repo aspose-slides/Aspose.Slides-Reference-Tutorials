@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การทำให้ข้อความใน PowerPoint เป็นแบบอัตโนมัติ: ค้นหาและแทนที่ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ import aspose.pydrawing as drawing
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

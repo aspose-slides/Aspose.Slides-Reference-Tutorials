@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak modyfikować wykresy programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -169,11 +164,3 @@ O: Limit ten zależy od zasobów systemu. W przypadku dłuższych prezentacji mo
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Slides za darmo](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Fora społeczności Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

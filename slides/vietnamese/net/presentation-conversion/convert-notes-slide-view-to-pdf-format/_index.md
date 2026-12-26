@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi dạng xem Slide Notes sang định dạng PDF
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi Notes Slide View sang Định dạng PDF bằng Aspose.Slides cho .NET. Bạn sẽ tìm thấy hướng dẫn chi tiết và đoạn mã để thực hiện nhiệm vụ này một cách dễ dàng.
 
@@ -86,11 +79,3 @@ Chắc chắn rồi! Aspose.Slides cho .NET cung cấp nhiều tùy chọn để
 Bạn có thể khám phá thêm các hướng dẫn và ví dụ trên [Aspose.Slides cho tài liệu API .NET](https://reference.aspose.com/slides/net/).
 
 Bây giờ bạn đã chuyển đổi thành công chế độ xem Slide Notes sang định dạng PDF, bạn có thể khám phá thêm nhiều tính năng và khả năng của Aspose.Slides cho .NET để nâng cao các tác vụ tự động hóa PowerPoint của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

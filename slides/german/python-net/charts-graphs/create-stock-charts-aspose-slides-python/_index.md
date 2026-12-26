@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Aktiencharts mit Aspose.Slides in Python
 
 In der heutigen datengetriebenen Welt ist die Visualisierung von Finanzinformationen entscheidend für fundierte Entscheidungen. Ob Sie Investitionsmöglichkeiten präsentieren oder Markttrends analysieren – Aktiencharts bieten eine klare und prägnante Möglichkeit, komplexe Datensätze darzustellen. Diese Schritt-für-Schritt-Anleitung hilft Ihnen, ein Aktienchart mit der leistungsstarken Aspose.Slides-Bibliothek in Python zu erstellen.
@@ -162,11 +157,3 @@ Das Erstellen von Aktiendiagrammen mit Aspose.Slides für Python ist eine einfac
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

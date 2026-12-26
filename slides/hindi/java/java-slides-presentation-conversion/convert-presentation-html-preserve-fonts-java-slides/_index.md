@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में मूल फ़ॉन्ट को संरक्षित रखते हुए प्रेजेंटेशन को HTML में परिवर्तित करना
-
 
 ## जावा स्लाइड्स में मूल फ़ॉन्ट को संरक्षित रखते हुए प्रेजेंटेशन को HTML में परिवर्तित करने का परिचय
 
@@ -119,11 +112,3 @@ finally
 ### मैं HTML आउटपुट को और अधिक अनुकूलित कैसे कर सकता हूं?
 
 आप अन्वेषण कर सकते हैं `HtmlOptions` HTML आउटपुट के विभिन्न पहलुओं को अनुकूलित करने के लिए क्लास का उपयोग करें, जैसे स्लाइड का आकार, छवि गुणवत्ता, आदि।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

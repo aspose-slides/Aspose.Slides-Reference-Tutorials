@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować punkty SmartArt do obrazów za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -125,11 +120,3 @@ if (node.getBulletFillFormat() != null) {
 ```java
 presentation.save("YOUR_OUTPUT_DIRECTORY/out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

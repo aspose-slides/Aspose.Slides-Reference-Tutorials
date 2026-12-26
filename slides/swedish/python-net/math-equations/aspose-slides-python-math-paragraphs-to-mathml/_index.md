@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera matematiska stycken till MathML med hjälp av Aspose.Slides i Python: En omfattande guide
 
 ## Introduktion
@@ -40,7 +35,6 @@ Se till att ha följande:
 - En kompatibel IDE eller textredigerare (t.ex. VSCode, PyCharm).
 - Grundläggande kunskaper i Python-programmering.
   
-
 ## Konfigurera Aspose.Slides för Python
 
 För att komma igång med Aspose.Slides för Python, följ dessa enkla steg.
@@ -138,11 +132,3 @@ Slutligen, skriv det matematiska stycket till en MathML-fil:
 # Skriv utdata till en MathML-fil
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

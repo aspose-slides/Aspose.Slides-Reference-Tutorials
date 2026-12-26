@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบันทึกงานนำเสนอ PowerPoint โดยไม่ใช้ไฮเปอร์ลิงก์ JavaScript โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 การนำโซลูชันนี้ไปใช้จะช่วยเพิ่มความปลอดภัยให้กับงานนำเสนอ PowerPoint ของคุณ พร้อมทั้งยังใช้ประโยชน์จากฟีเจอร์อันทรงพลังของ Aspose.Slides สำหรับ .NET ได้อีกด้วย ลองใช้เลยวันนี้ แล้วสำรวจว่า Aspose.Slides สามารถนำเสนออะไรได้บ้าง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

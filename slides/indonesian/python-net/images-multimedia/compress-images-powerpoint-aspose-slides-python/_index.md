@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengompres Gambar di PowerPoint dengan Aspose.Slides Python
 ## Optimalkan Presentasi PowerPoint dengan Mengompresi Gambar Secara Efisien
 ### Perkenalan
@@ -123,11 +118,3 @@ Jelajahi lebih banyak fitur Aspose.Slides untuk lebih menyempurnakan file presen
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat memperdalam pemahaman dan menggunakan Aspose.Slides for Python secara efektif untuk mengelola presentasi PowerPoint. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

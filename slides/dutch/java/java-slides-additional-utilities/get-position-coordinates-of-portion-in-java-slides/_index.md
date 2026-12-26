@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Positiecoördinaten van een gedeelte ophalen in Java-dia's
-
 
 ## Inleiding tot het verkrijgen van positiecoördinaten van gedeelten in Java-dia's
 
@@ -128,11 +121,3 @@ Ja, Aspose.Slides voor Java ondersteunt verschillende PowerPoint-bestandsindelin
 ### Hoe kan ik verdere ondersteuning of hulp krijgen met Aspose.Slides voor Java?
 
 U kunt aanvullende ondersteuning en bronnen raadplegen op de Aspose-website. Deze website biedt forums, documentatie en premium ondersteuningsopties voor gebruikers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

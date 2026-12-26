@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Otomatik Şekiller Oluşturma ve Biçimlendirme: Adım Adım Kılavuz
 
 ## giriiş
@@ -186,11 +181,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarında AutoSha
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunumlarında Otomatik Şekiller oluşturmak ve özelleştirmek için iyi bir donanıma sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

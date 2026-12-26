@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 将 PowerPoint 演示文稿转换为响应式 HTML
 
 ## 介绍
@@ -162,11 +157,3 @@ presentation.save(title, SaveFormat.Html, htmlOptions);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for Java 开始创建动态、响应式 Web 演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

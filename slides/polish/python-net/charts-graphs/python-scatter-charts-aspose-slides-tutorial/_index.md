@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i dostosowywać wykresy punktowe w programie PowerPoint za pomocą języka Python i Aspose.Slides
 
 Tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe dla skutecznego przekazywania spostrzeżeń opartych na danych. Dzięki rozwojowi wizualizacji danych integrowanie dynamicznych wykresów, takich jak wykresy punktowe, z prezentacjami nigdy nie było łatwiejsze dzięki narzędziom takim jak Aspose.Slides dla Pythona. Ten samouczek przeprowadzi Cię przez proces tworzenia i dostosowywania wykresów punktowych w prezentacjach PowerPoint za pomocą Pythona.
@@ -203,11 +198,3 @@ W tym samouczku nauczyłeś się, jak tworzyć i dostosowywać wykresy punktowe 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym samouczkiem, jesteś na dobrej drodze do tworzenia dynamicznych i wizualnie atrakcyjnych prezentacji z Pythonem przy użyciu Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Şekil Hizalama ve Biçimlendirme
-
 
 ## giriiş
 
@@ -52,11 +45,3 @@ Aspose.Slides for .NET kullanarak çizilmiş şekillerle ilgi çekici sunum slay
 Aspose.Slides for .NET kullanarak PowerPoint'te bir resim çerçevesi için sola doğru esneme ofseti eklemeyi öğrenin. Tam kaynak kod örneğiyle adım adım kılavuz.
 ### [Sunum Slaytlarında OLE Nesne Çerçevesinin Resim Başlığını Değiştirme](./substituting-picture-title-ole-object-frame/)
 Aspose.Slides for .NET kullanarak sunum slaytlarındaki OLE nesne çerçevelerinin resim başlıklarının nasıl değiştirileceğini öğrenin. Tam kaynak koduyla adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

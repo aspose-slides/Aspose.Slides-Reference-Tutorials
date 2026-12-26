@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中嵌入自定义 HTML 标题和字体
 
 ## 介绍
@@ -184,11 +179,3 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
    - 是的，Aspose 为 .NET、C++、PHP、Python、Android、Node.js 等提供库。
 4. **如果转换后我的字体无法正确显示怎么办？**
    - 确保字体文件可访问且正确引用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

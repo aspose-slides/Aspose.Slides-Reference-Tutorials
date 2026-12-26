@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين Excel ككائن OLE في PowerPoint باستخدام Python
 
 ## مقدمة
@@ -162,11 +157,3 @@ A5: قم بتحديث ملف Excel المصدر لديك وأعد تشغيل ا�
 - **تحميل**: [تنزيلات Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **شراء الترخيص**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fontes usadas na apresentação com Java
 
 ## Introdução
@@ -79,11 +73,3 @@ Sim, você pode especificar fontes em vários níveis, incluindo slide, forma ou
 O Aspose.Slides não impõe limitações rígidas quanto ao número de fontes personalizadas; no entanto, considere as implicações de desempenho.
 ### Posso carregar fontes dinamicamente em tempo de execução sem incorporá-las ao meu aplicativo?
 Sim, você pode carregar fontes de fontes externas ou da memória, conforme demonstrado neste tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استبدال الخطوط في عروض PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -169,11 +164,3 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 - **يدعم**: https://forum.aspose.com/c/slides/11
 
 لا تتردد في التواصل معنا عبر منتدى Aspose لأي أسئلة أو مساعدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

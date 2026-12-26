@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan ellenőrizhetjük a PowerPoint jelszavakat az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -202,11 +197,3 @@ A következő lépések közé tartozik az Aspose.Slides fejlettebb funkcióinak
 - [Ingyenes próbaverzió információi](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

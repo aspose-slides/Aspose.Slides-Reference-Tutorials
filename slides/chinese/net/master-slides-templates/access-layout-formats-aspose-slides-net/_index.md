@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 访问 .NET 中的布局格式
 
 ## 介绍
@@ -168,11 +163,3 @@ A5：考虑根据需要加载幻灯片，使用流，并确保高效的内存管
 - **免费试用**： [开始](https://releases.aspose.com/slides/net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fazettaeffektusok elsajátítása az Aspose.Slides-ben - Lépésről lépésre bemutató
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Igen, az Aspose.Slides rendszeresen frissül, hogy biztosítsa a kompatibilitás
 Bár nem gyakori, kísérletezhet több alakzat egymásra halmozásával vagy a fazetta tulajdonságainak módosításával hasonló hatást érhet el.
 ### 5. Vannak más 3D effektek is elérhetők az Aspose.Slides-ban?
 Abszolút! Az Aspose.Slides számos 3D effektust kínál, hogy mélységet és realizmust adjon a prezentációs elemeidnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

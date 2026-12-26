@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie kontroli odświeżania miniatur za pomocą Aspose.Slides Python
 
 ## Wstęp
@@ -156,11 +151,3 @@ A: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) celu u
 - **Wsparcie**: Jeśli potrzebujesz dalszej pomocy, skontaktuj się z zespołem wsparcia na forum.
 
 Wypróbuj Aspose.Slides i odkryj jego potężne możliwości, które usprawnią Twój proces zarządzania prezentacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके पासवर्ड के बिना प्रस्तुति मेटाडेटा तक पहुँचें
 
 ## परिचय
@@ -158,11 +153,3 @@ if (pres != null) pres.Dispose();
 - **मुफ्त परीक्षण**: [अपना निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

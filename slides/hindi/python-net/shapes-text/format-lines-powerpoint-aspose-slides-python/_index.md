@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में लाइन फ़ॉर्मेटिंग में महारत हासिल करना: एक संपूर्ण गाइड
 
 ## परिचय
@@ -209,11 +204,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 - **लाइसेंस खरीदें**: पूर्ण सुविधाओं के लिए, लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: यहां उपलब्ध अस्थायी लाइसेंस के साथ मूल्यांकन करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: के माध्यम से सामुदायिक सहायता और समर्थन तक पहुँचें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

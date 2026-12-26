@@ -77,10 +77,6 @@ url: /ja/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Slides でトランジション効果を設定する方法
 
 ## はじめに
@@ -301,11 +297,3 @@ A: 公式の [Aspose.Slides for Java documentation](https://docs.aspose.com/slid
 - [java PowerPoint ライブラリ: Aspose.Slides を使用したスライドトランジション](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [高度なスライドアニメーション Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Aspose.Slides for Java を使用した PowerPoint スライドのトランジション設定方法](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

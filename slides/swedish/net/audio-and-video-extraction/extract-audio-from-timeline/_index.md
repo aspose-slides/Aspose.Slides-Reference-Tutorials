@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera ljud från PowerPoint-tidslinjen
-
 
 multimediapresentationers värld kan ljud vara ett kraftfullt verktyg för att förmedla ditt budskap effektivt. Aspose.Slides för .NET erbjuder en sömlös lösning för att extrahera ljud från PowerPoint-presentationer. I den här steg-för-steg-guiden visar vi dig hur du extraherar ljud från en PowerPoint-presentation med Aspose.Slides för .NET.
 
@@ -118,11 +111,3 @@ Ja, Aspose.Slides erbjuder omfattande funktioner för ljudmanipulation och redig
 ### 5. Var kan jag hitta omfattande dokumentation för Aspose.Slides för .NET?
 
 Du hittar detaljerad dokumentation och exempel för Aspose.Slides för .NET [här](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

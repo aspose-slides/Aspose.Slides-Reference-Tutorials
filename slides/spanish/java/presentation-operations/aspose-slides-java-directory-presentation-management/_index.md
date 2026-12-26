@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de directorios y presentaciones con Aspose.Slides Java
 
 Bienvenido a una guía completa sobre cómo aprovechar el potencial de Aspose.Slides para Java para gestionar directorios de forma eficiente y crear presentaciones dinámicas. Este tutorial es ideal si busca integrar funciones avanzadas de presentación en sus aplicaciones Java.
@@ -175,11 +170,3 @@ Ya aprendiste a administrar directorios eficientemente y a crear presentaciones 
 - **Descargar Aspose.Slides:** [Últimos lanzamientos](https://releases.aspose.com/slides/java/)
 - **Licencia de compra:** [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Comience una prueba gratuita](https://releases.aspose.com/slides/java/) | [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

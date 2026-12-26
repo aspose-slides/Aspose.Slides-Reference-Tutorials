@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة SmartArt في PowerPoint بجافا
-
 
 ## مقدمة
 
@@ -79,11 +72,3 @@
 تعرف على كيفية إزالة العقد من SmartArt في عروض PowerPoint باستخدام Aspose.Slides for Java بكفاءة وبرمجيًا.
 ### [إزالة العقدة في موضع محدد في SmartArt](./remove-node-specific-position-smartart-java/)
 تعرّف على كيفية إزالة عقدة من موضع محدد في SmartArt باستخدام Aspose.Slides لـ Java. حسّن تخصيص العرض التقديمي بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

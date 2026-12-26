@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint-egenskaper med Aspose.Slides i Python: En guide till anpassad egenskapshantering
 
 ## Introduktion
@@ -139,11 +134,3 @@ Redo att ta kontroll över din presentationsredigering? Kasta dig in i det här 
 - **Dokumentation**Utforska omfattande guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
 - **Ladda ner**Hämta den senaste versionen av Aspose.Slides från deras [nedladdningssida](https://releases.aspose.com/slides/python-net/).
 - **Köpa**Överväg att köpa en licens för alla funktioner på [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la manipulación de tablas en presentaciones Java con Aspose.Slides para Java
 ## Cómo crear y manipular tablas en presentaciones con Aspose.Slides para Java
 En el acelerado mundo digital actual, crear presentaciones dinámicas es más crucial que nunca. Con Aspose.Slides para Java, puedes crear y manipular tablas fácilmente en tus diapositivas de PowerPoint con solo unas pocas líneas de código. Este tutorial te guiará en el proceso de configuración de Aspose.Slides para Java y la implementación de diversas funciones para mejorar tus presentaciones.
@@ -214,11 +209,3 @@ try {
 
 ### Conclusión
 Ya aprendiste a configurar Aspose.Slides para Java, crear y manipular tablas en una diapositiva de PowerPoint, personalizar el texto de las celdas, alinear el texto verticalmente y guardar tu presentación. Al dominar estas habilidades, podrás mejorar tus presentaciones con tablas dinámicas y ricas en datos sin esfuerzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

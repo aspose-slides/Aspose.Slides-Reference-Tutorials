@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε TIFF με προσαρμοσμένο μέγεθος σε Java χρησιμοποιώντας το Aspose.Slides
 ## Λειτουργίες Παρουσίασης
 ### Εισαγωγή
@@ -136,11 +131,3 @@ try {
 ## Πόροι
 - [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

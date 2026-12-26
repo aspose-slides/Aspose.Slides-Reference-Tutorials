@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren des Schreibschutzes für PowerPoint-Präsentationen mit Aspose.Slides .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ Bereit, Ihre PowerPoint-Dateien zu sichern? Implementieren Sie die Lösung noch 
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

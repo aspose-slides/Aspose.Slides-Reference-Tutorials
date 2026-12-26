@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren Sie die Präsentationseigenschaften mithilfe einer anderen Präsentation als Vorlage in Java Slides
-
 
 ## Einführung in das Aktualisieren von Präsentationseigenschaften mithilfe einer anderen Präsentation als Vorlage in Java Slides
 
@@ -130,11 +123,3 @@ Ja, Sie können den Code anpassen, um bestimmte Eigenschaften entsprechend Ihren
 ### Gibt es eine Einschränkung hinsichtlich der Art der Präsentationen, die aktualisiert werden können?
 
 Nein, Sie können Eigenschaften für Präsentationen in verschiedenen Formaten aktualisieren, einschließlich PPTX, ODP und PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

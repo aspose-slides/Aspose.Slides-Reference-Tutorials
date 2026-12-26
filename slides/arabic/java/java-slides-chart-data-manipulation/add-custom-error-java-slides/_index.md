@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خطأ مخصص في شرائح Java
-
 
 ## مقدمة حول إضافة أشرطة أخطاء مخصصة في شرائح Java باستخدام Aspose.Slides
 
@@ -158,11 +151,3 @@ finally
 ### هل من الممكن إخفاء أشرطة الخطأ لنقاط بيانات محددة؟
 
 نعم، يمكنك التحكم في رؤية أشرطة الخطأ لنقاط البيانات الفردية عن طريق ضبط `setVisible` ممتلكات `IErrorBarsFormat` هدف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

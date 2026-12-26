@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment contrôler les ligatures de police lors de l'exportation de présentations au format HTML avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -177,11 +172,3 @@ R : Vous pouvez utiliser Aspose.Slides dans votre code backend pour traiter et 
 - **Forum d'assistance**: [Communauté de soutien Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez parfaitement équipé pour gérer les ligatures de polices dans vos exportations de présentations avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

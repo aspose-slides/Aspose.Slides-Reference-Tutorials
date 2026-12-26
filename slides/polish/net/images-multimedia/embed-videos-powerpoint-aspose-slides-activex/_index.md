@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie filmów w programie PowerPoint za pomocą Aspose.Slides i kontrolek ActiveX: przewodnik krok po kroku
 
 ## Wstęp
@@ -175,11 +170,3 @@ Ten samouczek obejmował konfigurowanie szablonu programu PowerPoint, klonowanie
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij już dziś przygodę z tworzeniem dynamicznych prezentacji z Aspose.Slides dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

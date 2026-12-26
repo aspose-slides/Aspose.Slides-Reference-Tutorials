@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड में तीर के आकार की रेखा जोड़ें
 
 ## परिचय
@@ -82,11 +76,3 @@ Aspose.Slides विभिन्न PowerPoint प्रारूपों क�
 हां, आप टेक्स्टफ्रेम बनाकर और उसके गुणों को तदनुसार सेट करके लाइन में टेक्स्ट जोड़ सकते हैं।
 ### मैं Aspose.Slides के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन के लिए और अन्वेषण के लिए [प्रलेखन](https://reference.aspose.com/slides/java/) विस्तृत जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

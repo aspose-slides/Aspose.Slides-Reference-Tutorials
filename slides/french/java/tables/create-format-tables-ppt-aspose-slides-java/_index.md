@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et formater un tableau dans PowerPoint avec Aspose.Slides pour Java
 Créer des tableaux dans des présentations PowerPoint est essentiel pour organiser les données de manière claire et efficace. Grâce à la puissance d'Aspose.Slides pour Java, vous pouvez automatiser ce processus par programmation, gagner du temps et garantir la cohérence de vos présentations. Ce guide étape par étape vous guidera dans la création d'un tableau, la personnalisation de ses bordures et son enregistrement au format PPTX avec Aspose.Slides.
 
@@ -167,11 +162,3 @@ Pour plus d'informations, reportez-vous à ces ressources :
 - **Essai gratuit :** [Téléchargement gratuit d'Aspose](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

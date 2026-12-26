@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Bir PowerPoint Slaydına Video Nasıl Yerleştirilir
 
 ## giriiş
@@ -183,11 +178,3 @@ Daha fazla okuma ve kaynak için:
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 Bu adımları ustalıkla uygulayarak, Aspose.Slides for .NET kullanarak dinamik ve multimedya açısından zengin sunumlar oluşturmak için iyi bir donanıma sahip olursunuz. Bugün denemeye başlayın ve sunumunuzda yaratabileceği farkı görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

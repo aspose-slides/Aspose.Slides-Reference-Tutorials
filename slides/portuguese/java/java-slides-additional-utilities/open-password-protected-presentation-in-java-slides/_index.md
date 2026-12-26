@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir apresentação protegida por senha em slides Java
-
 
 ## Introdução à apresentação protegida por senha aberta em slides Java
 
@@ -121,11 +114,3 @@ O Aspose.Slides oferece a possibilidade de definir e alterar a senha de uma apre
 ### Onde posso encontrar mais exemplos e documentação do Aspose.Slides para Java?
 
 Você pode encontrar documentação abrangente e exemplos adicionais em [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) e no [Fórum Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

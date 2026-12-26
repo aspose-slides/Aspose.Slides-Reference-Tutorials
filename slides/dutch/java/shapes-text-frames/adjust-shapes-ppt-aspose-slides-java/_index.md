@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen aanpassen in PowerPoint met Aspose.Slides voor Java
 ## Verbeter uw PowerPoint-aanpassingsvaardigheden!
 In het huidige digitale landschap is het maken van impactvolle PowerPoint-presentaties cruciaal voor zowel professionals als academici. Het aanpassen van vormen zoals rechthoeken en pijlen kan de visuele aantrekkingskracht van uw dia's aanzienlijk verbeteren. Het handmatig aanpassen van deze elementen kan echter lastig zijn. Deze handleiding leert u hoe u moeiteloos rechthoek- en pijlvormen in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Java, waardoor het aanpassingsproces wordt gestroomlijnd en u een professioneel ogend resultaat krijgt.
@@ -160,11 +155,3 @@ In deze tutorial heb je geleerd hoe je rechthoek- en pijlvormen in PowerPoint ku
 ### Volgende stappen
 - Experimenteer met andere vormen en aanpassingen.
 - Integreer Aspose.Slides-functies in grotere projecten of systemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

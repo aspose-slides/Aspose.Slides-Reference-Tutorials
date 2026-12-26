@@ -37,11 +37,6 @@ url: /pl/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie dźwięku PowerPoint z przejść przy użyciu Aspose Slides
 
 Jeśli potrzebujesz **wyodrębnić dźwięk PowerPoint** z przejść slajdów, jesteś we właściwym miejscu. W tym samouczku przeprowadzimy Cię krok po kroku przez dokładne czynności, aby pobrać dźwięk dołączony do przejścia przy użyciu Aspose Slides dla Javy. Po zakończeniu będziesz mógł programowo pobrać te bajty audio i ponownie użyć ich w dowolnej aplikacji Java.
@@ -208,12 +203,3 @@ Masz teraz kompletną, gotową do produkcji metodę **wyodrębniania audio Power
 - [Wyodrębnianie audio z hiperłączy PowerPoint przy użyciu Aspose.Slides dla Java&#58; kompletny przewodnik](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Jak wyodrębnić audio z osi czasu PowerPoint przy użyciu Aspose.Slides Java&#58; przewodnik krok po kroku](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [Dodawanie przejść slajdów – samouczki Aspose.Slides dla Java](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

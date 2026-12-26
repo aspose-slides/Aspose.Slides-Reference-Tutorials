@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Slides .NET เพื่อตั้งค่าเวิร์กบุ๊กภายนอกเป็นแหล่งข้อมูลแผนภูมิ
 ## การแนะนำ
 การสร้างแผนภูมิที่ดึงดูดสายตาในงานนำเสนอถือเป็นสิ่งสำคัญสำหรับการสื่อสารข้อมูลเชิงลึกที่ขับเคลื่อนด้วยข้อมูลอย่างมีประสิทธิภาพ การจัดการข้อมูลแผนภูมิแยกจากไฟล์งานนำเสนออาจเป็นเรื่องยุ่งยาก ด้วย Aspose.Slides สำหรับ .NET คุณสามารถเชื่อมโยงเวิร์กบุ๊กภายนอกเป็นแหล่งข้อมูลสำหรับแผนภูมิของคุณ ทำให้เวิร์กโฟลว์ของคุณราบรื่นและจัดระเบียบข้อมูลของคุณ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งานคุณลักษณะ "ตั้งค่าข้อมูลแผนภูมิจากเวิร์กบุ๊กภายนอก" โดยใช้ Aspose.Slides .NET
@@ -143,11 +138,3 @@ public class Feature_SetExternalWorkbook {
 - [ทดลองใช้งานฟรีเพื่อประเมินผล](https://releases.aspose.com/slides/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

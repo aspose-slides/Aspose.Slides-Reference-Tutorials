@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przycinanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 Ulepsz swoje prezentacje PowerPoint, sprawnie przycinając klipy audio za pomocą Aspose.Slides dla Java. Niezależnie od tego, czy tworzysz prezentacje korporacyjne, czy materiały edukacyjne, płynne zarządzanie dźwiękiem jest kluczem do utrzymania zaangażowania odbiorców.
@@ -163,11 +158,3 @@ A: Odwiedź [Strona internetowa Aspose](https://purchase.aspose.com/temporary-li
 - **Wsparcie:** Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie społeczności i oficjalne.
 
 Teraz, gdy jesteś wyposażony, śmiało przycinaj klipy audio w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Miłej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

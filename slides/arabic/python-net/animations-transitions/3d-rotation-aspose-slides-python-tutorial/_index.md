@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ الدوران ثلاثي الأبعاد في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -191,11 +186,3 @@ pres.save("shapes_apply_3d_rotation_to_line_out.pptx", slides.export.SaveFormat.
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية مذهلة بصريًا باستخدام Aspose.Slides Python اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

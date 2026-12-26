@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 动画和过渡教程（适用于 Aspose.Slides .NET）
 
 我们的动画教程演示了如何使用 Aspose.Slides for .NET 创建动态演示文稿。这些详细的指南涵盖了幻灯片切换的实现、进入和退出效果的应用、自定义动画序列的创建以及以编程方式控制时间和触发器。每个教程都包含常见动画场景的 C# 代码示例，帮助您构建应用程序，制作出具有专业动效的引人入胜的交互式 PowerPoint 演示文稿。
@@ -71,11 +66,3 @@
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

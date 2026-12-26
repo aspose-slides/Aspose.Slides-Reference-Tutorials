@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить столбцы в текстовые поля в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -166,11 +161,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Попробуйте реализовать это решение и посмотрите, как оно может преобразить ваши презентации PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

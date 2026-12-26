@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So aktivieren Sie das Zurückspulen von Animationen in PowerPoint mit Aspose.Slides für Python
 
 ## Aspose.Slides für Python meistern: Animationsrücklauf auf PowerPoint-Folien aktivieren
@@ -112,11 +107,3 @@ Speichern Sie Ihre Änderungen in einer neuen Datei.
 ```python
 # Speichern Sie die geänderte Präsentation\presentation.save(IHR_AUSGABEVERZEICHNIS + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

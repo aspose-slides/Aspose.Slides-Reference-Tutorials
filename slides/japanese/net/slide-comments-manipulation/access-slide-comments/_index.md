@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してスライドのコメントにアクセスする
-
 
 ダイナミックでインタラクティブなプレゼンテーションの世界では、スライド内のコメント管理はコラボレーションプロセスの重要な部分となり得ます。Aspose.Slides for .NETは、スライドのコメントにアクセスし操作するための堅牢で多用途なソリューションを提供し、プレゼンテーションのワークフローを強化します。このステップバイステップガイドでは、Aspose.Slides for .NETを使用してスライドのコメントにアクセスするプロセスを詳しく説明します。
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET は、開発者がプログラムから PowerPoint プレ
 
 ### Aspose.Slides for .NET のライセンスを購入できますか?
 はい、Aspose.Slides for .NETのライセンスは以下からご購入いただけます。 [このリンク](https://purchase.aspose.com/buy) プロジェクトでライブラリの潜在能力を最大限に引き出します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

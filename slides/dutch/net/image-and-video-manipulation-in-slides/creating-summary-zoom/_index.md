@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Samenvattingen inzoomen in .NET
 
 ## Invoering
@@ -87,11 +81,3 @@ Absoluut! Je kunt hyperlinks in je dia's opnemen en ze werken naadloos binnen he
 Vanaf de nieuwste versie zijn er geen strikte beperkingen op het aantal secties dat u aan een presentatie kunt toevoegen.
 ### Is er een proefversie beschikbaar voor Aspose.Slides?
 Ja, u kunt de functies van Aspose.Slides verkennen door de [gratis proefversie](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

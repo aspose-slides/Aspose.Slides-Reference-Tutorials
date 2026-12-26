@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Twórz dynamiczne prezentacje za pomocą ramek powiększania Aspose.Slides
 
 ## Wstęp
@@ -97,11 +91,3 @@ Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzys
 Możesz nabyć tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### P: Gdzie mogę nabyć pełną wersję Aspose.Slides dla platformy .NET?
 Możesz kupić pełną wersję [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिका कक्षों में छवियाँ कैसे एम्बेड करें
 
 ## परिचय
@@ -192,11 +187,3 @@ tbl[0, 0].CellFormat.FillFormat.PictureFillFormat.Picture.Image = imgx1;
 - **मुफ्त परीक्षण**: [एस्पोज स्लाइड्स का निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**किसी भी प्रश्न या समस्या के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

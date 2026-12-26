@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение эффективного извлечения данных с камеры с помощью Aspose.Slides
 
 ## Введение
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 Временную лицензию можно получить [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где можно приобрести Aspose.Slides для .NET?
 Чтобы купить Aspose.Slides, посетите [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

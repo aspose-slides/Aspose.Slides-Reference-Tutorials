@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание захватывающих презентаций с помощью Aspose.Slides для Java
 
 В современном цифровом мире создание визуально привлекательных и интерактивных презентаций имеет решающее значение для эффективного вовлечения аудитории. Это всеобъемлющее руководство проведет вас через использование **Aspose.Slides для Java** добавлять анимацию и формы в ваши презентационные проекты, делая их более динамичными и захватывающими.
@@ -229,11 +224,3 @@ try {
 - «Aspose.Slides для Java»
 - "Java-презентации"
 - "динамические слайды"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

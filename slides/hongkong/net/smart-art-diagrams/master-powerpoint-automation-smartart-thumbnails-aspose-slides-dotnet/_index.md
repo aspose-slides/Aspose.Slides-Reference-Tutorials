@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自動建立 PowerPoint SmartArt 縮圖
 
 ## 介紹
@@ -162,11 +157,3 @@ Aspose.Slides for .NET 提供了多種可能性：
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始自動化您的 PowerPoint 簡報並釋放 Aspose.Slides for .NET 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

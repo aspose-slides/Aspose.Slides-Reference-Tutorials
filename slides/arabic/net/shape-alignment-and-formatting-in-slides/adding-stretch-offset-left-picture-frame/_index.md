@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إزاحة التمدد إلى اليسار في PowerPoint باستخدام Aspose.Slide
 
 ## مقدمة
@@ -93,11 +87,3 @@ pres.Save(dataDir + "StretchOffsetLeftForPictureFrame_out.pptx", SaveFormat.Pptx
 أ: استكشف [توثيق Aspose.Slides](https://reference.aspose.com/slides/net/) للحصول على أمثلة وإرشادات شاملة.
 ### س: هل يمكنني تطبيق إزاحات تمدد متعددة على شكل واحد؟
 ج: نعم، يمكنك الجمع بين إزاحات التمدد المتعددة لتحقيق تأثيرات بصرية معقدة ومخصصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

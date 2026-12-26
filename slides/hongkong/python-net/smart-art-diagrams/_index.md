@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt 和圖表教學（適用於 Aspose.Slides Python）
 
 透過我們詳細的 Python Aspose.Slides SmartArt 教學掌握視覺化圖表的創建。這些逐步指南示範如何產生各種 SmartArt 類型、自訂圖表元素、實作組織結構圖以及以程式設計方式建立流程視覺化。每個教學課程都包含使用這些強大的 PowerPoint 功能的完整 Python 程式碼範例，可協助您建立透過視覺化圖表有效傳達複雜關係和層次資訊的簡報。
@@ -86,11 +81,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /zh-hant/java/charts-graphs/create-customize-charts-trend-lines-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for Java 建立叢集柱狀圖並加入趨勢線
 
 建立引人入勝的簡報往往從清晰的資料視覺化開始。在本指南中，您將 **建立叢集柱狀圖** 物件，然後使用功能強大的 Aspose.Slides for Java API 為其加入各種趨勢線——指數、線性、對數、移動平均、多項式與冪次。
@@ -279,11 +275,3 @@ A: 需要，購買的 Aspose.Slides 授權會移除評估限制，並解鎖完�
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

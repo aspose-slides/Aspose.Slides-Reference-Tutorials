@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट को स्ट्रीम में सहेजें
 
 ## परिचय
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं। [वेबसाइट](https://releases.aspose.com/).
 ### मैं Java के लिए Aspose.Slides का समर्थन कहां पा सकता हूं?
 तकनीकी सहायता और सामुदायिक समर्थन के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

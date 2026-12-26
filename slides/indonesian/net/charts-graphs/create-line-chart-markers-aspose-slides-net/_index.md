@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Grafik Garis dengan Penanda di C# Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat diagram garis dengan pen
 - Bereksperimenlah dengan berbagai jenis bagan yang tersedia di Aspose.Slides.
 - Sesuaikan tampilan grafik untuk dampak visual yang lebih baik.
 - Jelajahi dokumentasi tambahan pada Aspose.Slides untuk fungsionalitas yang lebih canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperación de gráficos de libros de trabajo en diapositivas de Java
-
 
 ## Diapositivas de introducción a la recuperación de gráficos en Java
 
@@ -117,11 +110,3 @@ Sí, Aspose.Slides para Java ofrece una amplia gama de opciones para trabajar co
 ### ¿Cómo puedo acceder a más documentación de Aspose.Slides para Java?
 
 Para obtener documentación detallada y referencias sobre Aspose.Slides para Java, visite la página de documentación en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Kümelenmiş Sütun Grafikleri Oluşturma
 
 Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmak ve düzenlemek için güçlü yetenekler sunar. Bu örnek, özel kategoriler ve veri serileriyle kümelenmiş bir sütun grafiğinin nasıl oluşturulacağını gösterir.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/multi-category-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum
 
@@ -40,11 +28,3 @@ Veya proje dosyanıza aşağıdaki referansı ekleyin:
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

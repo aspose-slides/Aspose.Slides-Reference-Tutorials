@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 创建带有图像标记的折线图：分步指南
 
 ## 介绍
@@ -218,11 +213,3 @@ def initialize_presentation():
 - **免费试用**： [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

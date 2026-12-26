@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 檔案管理：偵測格式並輕鬆新增投影片
 
 ## 介紹
@@ -198,11 +193,3 @@ Aspose.Slides for .NET 提供多種應用程式：
 - **支持：** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 透過這份全面的指南，您可以在專案中充分利用 Aspose.Slides for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

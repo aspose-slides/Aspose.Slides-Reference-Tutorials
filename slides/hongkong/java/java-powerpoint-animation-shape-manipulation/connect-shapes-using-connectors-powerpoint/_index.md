@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PowerPoint 中的連接器連接形狀
 
 ## 介紹
@@ -90,11 +84,3 @@ Aspose.Slides for Java 支援各種 PowerPoint 格式，包括 PPTX、PPT 和 OD
 當然，您可以使用 Aspose.Slides for Java 以程式設計方式輕鬆地將文字新增至形狀和連接器。
 ### 是否有可供 Aspose.Slides for Java 使用者的社群論壇或支援管道？
 是的，您可以在 Aspose.Slides 論壇上找到有用的資源、提出問題並與其他使用者交流 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir a escala do eixo do gráfico como NENHUM usando Aspose.Slides Python
 ## Introdução
 A criação de gráficos visualmente atraentes geralmente requer o ajuste fino das escalas dos eixos. Este tutorial demonstra como definir a escala da unidade principal do eixo horizontal para `NONE` para um gráfico usando Aspose.Slides em Python, perfeito para personalizar a visualização de dados em suas apresentações.
@@ -117,11 +112,3 @@ Implemente esta solução em um projeto para melhorar a apresentação de dados!
 - [Teste grátis](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

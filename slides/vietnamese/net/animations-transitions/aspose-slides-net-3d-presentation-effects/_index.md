@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng trình bày 3D với Aspose.Slides .NET
 ## Giới thiệu
 Bạn có muốn nâng cao bài thuyết trình của mình bằng các hiệu ứng ba chiều hấp dẫn không? Với Aspose.Slides for .NET, các nhà phát triển có thể dễ dàng áp dụng các phép xoay 3D phức tạp vào các hình dạng trong tệp PowerPoint. Hướng dẫn toàn diện này sẽ giúp bạn tạo các bài thuyết trình năng động và hấp dẫn về mặt hình ảnh bằng cách sử dụng các khả năng 3D của Aspose.Slides.
@@ -153,11 +148,3 @@ Bây giờ bạn đã được trang bị để áp dụng hiệu ứng xoay 3D 
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [Trang web phát hành của Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license).
 - **Diễn đàn hỗ trợ**:Tham gia thảo luận hoặc đặt câu hỏi trên Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

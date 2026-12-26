@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # स्लाइड निर्माण में निपुणता: Aspose.Slides के साथ .NET स्लाइड में टेक्स्ट जोड़ें और कस्टमाइज़ करें
 
 ## परिचय
@@ -159,11 +154,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\pres.pptx", SaveFormat.Pptx);
 - **दस्तावेज़ीकरण:** विस्तृत मार्गदर्शिका यहां देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/).
 - **डाउनलोड करना:** नवीनतम संस्करण तक पहुंचें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/slides/net/).
 - **खरीद और परीक्षण:** लाइसेंसिंग विकल्पों और निःशुल्क परीक्षणों के बारे में अधिक जानें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

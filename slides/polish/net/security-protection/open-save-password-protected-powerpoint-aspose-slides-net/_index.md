@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otwierać i zapisywać chronione hasłem prezentacje PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -167,11 +162,3 @@ Kolejne kroki obejmują eksplorację dodatkowych funkcji Aspose.Slides, takich j
 - **Pobierać**:Dostęp do wydań poprzez [Wydania Aspose](https://releases.aspose.com/slides/net/).
 - **Zakup**:Jeśli potrzebujesz rozszerzonych funkcji i wsparcia, rozważ zakup pełnej licencji.
 - **Bezpłatna wersja próbna**: Rozpocznij od bezpłatnego okresu próbnego, aby poznać możliwości Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

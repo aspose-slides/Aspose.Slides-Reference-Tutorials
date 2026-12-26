@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 시리즈 애니메이션 만들기
-
 
 ## Java용 Aspose.Slides에서 시리즈 애니메이션 소개
 
@@ -133,11 +126,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 차트에 시리즈 애니메�
 ### 애니메이션 지속 시간과 지연 시간을 어떻게 사용자 지정할 수 있나요?
 
 애니메이션 효과의 속성을 설정하여 애니메이션 지속 시간과 지연 시간을 사용자 지정할 수 있습니다. 사용 가능한 사용자 지정 옵션에 대한 자세한 내용은 Aspose.Slides for Java 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man identifierar sammanslagna celler i PowerPoint-tabeller med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -168,11 +163,3 @@ Redo att testa det? Implementera den här lösningen i ditt nästa projekt och s
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du nu rustad att hantera sammanfogade celler i PowerPoint-tabeller med självförtroende. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

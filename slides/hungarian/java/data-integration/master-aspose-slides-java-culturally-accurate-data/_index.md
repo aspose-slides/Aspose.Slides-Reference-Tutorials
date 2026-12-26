@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Előnyben részesített kultúrák beállítása és táblázatkezelő képletek kiszámítása a kulturális pontosság érdekében
 
 ## Bevezetés
@@ -184,11 +179,3 @@ V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás**: Vásároljon licencet itt: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Próbáld ki az Aspose-t.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

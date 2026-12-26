@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان محاذاة الأشكال باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -90,11 +84,3 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 تم تصميم Aspose.Slides for .NET في المقام الأول لتطبيقات Windows، ولكن Aspose يوفر مكتبات لـ Java ومنصات أخرى أيضًا.
 ### كيف يمكنني الحصول على مزيد من المساعدة أو الدعم؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لدعم المجتمع والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

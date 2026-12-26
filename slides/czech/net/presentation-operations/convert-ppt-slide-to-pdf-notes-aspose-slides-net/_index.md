@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod snímků PPT do PDF s poznámkami pomocí Aspose.Slides pro .NET
 
 ## Hlavní operace s prezentacemi: Bezproblémová konverze snímků pomocí Aspose.Slides
@@ -175,11 +170,3 @@ Jste připraveni udělat další krok? Prozkoumejte další funkce Aspose.Slides
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto průvodce jste se vybavili pro snadnou práci s prezentacemi pomocí Aspose.Slides pro .NET. Ponořte se hlouběji do možností knihovny a transformujte způsob, jakým spravujete a sdílíte obsah svých prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

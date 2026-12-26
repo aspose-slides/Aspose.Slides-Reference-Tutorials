@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงและการจัดการสไลด์
 
 ## การแนะนำ:
@@ -52,11 +46,3 @@
 เรียนรู้วิธีลบสไลด์ PowerPoint ทีละขั้นตอนโดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำของเรามีคำแนะนำที่ชัดเจนและโค้ดต้นฉบับที่สมบูรณ์เพื่อช่วยให้คุณลบสไลด์ตามดัชนีตามลำดับโดยใช้โปรแกรม
 ### [ลบสไลด์ผ่านการอ้างอิง](./remove-slide-using-reference/)
 เรียนรู้วิธีการลบสไลด์ในโปรแกรมการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ทำให้การจัดการการนำเสนอเป็นเรื่องง่ายด้วยคู่มือทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

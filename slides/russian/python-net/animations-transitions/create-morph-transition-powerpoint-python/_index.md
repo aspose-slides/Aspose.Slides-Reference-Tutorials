@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать переход «Морфинг» в PowerPoint с помощью Aspose.Slides для Python
 ## Введение
 Хотите добавить динамические переходы в презентации PowerPoint? Переход «Morph», представленный Microsoft, плавно анимирует изменения между слайдами — идеально подходит для создания увлекательных и профессиональных презентаций. Это руководство проведет вас через реализацию этой функции с помощью мощной библиотеки Aspose.Slides с Python.
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # Сохраните презентацию в указанном выходном каталоге.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

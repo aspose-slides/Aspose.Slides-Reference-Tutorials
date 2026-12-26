@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentation till PDF med dolda bilder
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -103,11 +96,3 @@ Du kan ladda ner Aspose.Slides för .NET-biblioteket från [här](https://releas
 ### Finns det någon dokumentation för Aspose.Slides för .NET?
 
 Ja, du kan hitta dokumentationen och användningsexemplen för Aspose.Slides för .NET på [här](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

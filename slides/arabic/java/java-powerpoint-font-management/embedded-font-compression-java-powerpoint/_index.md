@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط الخطوط المضمنة في Java PowerPoint
 
 ## مقدمة
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 بالتأكيد! يمكنك طلب الدعم من مجتمع Aspose.Slides من خلال القسم المخصص [المنتدى](https://forum.aspose.com/c/slides/11) أو فكر في الحصول على ترخيص مؤقت للمساعدة ذات الأولوية.
 ### كيف يمكنني شراء نسخة مرخصة من Aspose.Slides لـ Java؟
 يمكنك شراء نسخة مرخصة من Aspose.Slides لـ Java من موقع الويب باستخدام الرابط المقدم [رابط الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

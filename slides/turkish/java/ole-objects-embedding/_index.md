@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint OLE Nesneleri ve Gömme Eğitimleri
 
 OLE nesneleri ve Java'da yerleştirme için Aspose.Slides eğitimlerimizle karmaşık sunum bileşenlerinde ustalaşın. Bu ayrıntılı kılavuzlar, gömülü nesnelerin nasıl ekleneceğini, çıkarılacağını ve işleneceğini, bağlantılı dosyaların nasıl yönetileceğini ve bileşik sunumlarla programatik olarak nasıl çalışılacağını gösterir. Her eğitim, çeşitli kaynaklardan gömülü içerik içeren zengin PowerPoint belgelerinin nasıl uygulanacağını, slaytlarınızın etkileşimli öğeler ve harici uygulama işlevselliğiyle nasıl geliştirileceğini gösteren çalışan Java kod örnekleri içerir.
@@ -44,11 +39,3 @@ Aspose.Slides for Java ile özel bir CLSID ayarlayarak PowerPoint sunumlarını 
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

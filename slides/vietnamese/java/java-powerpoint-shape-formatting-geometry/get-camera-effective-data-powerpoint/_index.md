@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dữ liệu hiệu quả của Camera trong PowerPoint
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose.Slides
 Có, có thể mua giấy phép thương mại [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm tài liệu về Aspose.Slides cho Java ở đâu?
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

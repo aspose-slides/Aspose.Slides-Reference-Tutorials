@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất đoạn văn toán học sang MathML bằng Aspose.Slides trong Python: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -40,7 +35,6 @@ Hãy đảm bảo có những điều sau:
 - Một IDE hoặc trình soạn thảo văn bản tương thích (ví dụ: VSCode, PyCharm).
 - Kiến thức cơ bản về lập trình Python.
   
-
 ## Thiết lập Aspose.Slides cho Python
 
 Để bắt đầu sử dụng Aspose.Slides cho Python, hãy làm theo các bước đơn giản sau.
@@ -138,11 +132,3 @@ Cuối cùng, viết đoạn văn toán học vào tệp MathML:
 # Ghi đầu ra vào tệp MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Slaytlarına Özel Notlar Ekleyin: Kapsamlı Bir Kılavuz
 ## giriiş
 Özel notları sorunsuz bir şekilde ekleyerek PowerPoint sunumlarınızı geliştirin. İster deneyimli bir geliştirici olun ister yeni başlıyor olun, bu kılavuz Aspose.Slides for .NET kullanarak kişiselleştirilmiş notları yerleştirmenize yardımcı olacaktır.
@@ -124,11 +119,3 @@ Aspose.Slides for .NET kullanarak PowerPoint slaytlarına özel notlar eklemeyi 
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

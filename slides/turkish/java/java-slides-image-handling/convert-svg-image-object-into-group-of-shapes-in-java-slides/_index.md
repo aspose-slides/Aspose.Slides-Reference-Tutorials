@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında SVG Görüntü Nesnesini Şekil Grubuna Dönüştürme
-
 
 ## Java Slaytlarında SVG Görüntü Nesnesini Şekil Grubuna Dönüştürmeye Giriş
 
@@ -137,11 +130,3 @@ Evet, Aspose.Slides ticari kullanım için geçerli bir lisans gerektirir. Lisan
 ### Dönüştürülen şekillerin görünümünü özelleştirebilir miyim?
 
 Elbette! Dönüştürülen şekillerin görünümünü, boyutunu ve konumunu gereksinimlerinize göre özelleştirebilirsiniz. Aspose.Slides, şekil düzenleme için kapsamlı API'ler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

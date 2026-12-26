@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 프레젠테이션 제작 및 사용자 정의 마스터하기
 
 ## 소개
@@ -203,11 +198,3 @@ Aspose.Slides for Java를 사용하면 무궁무진한 가능성을 경험할 �
 - 프레젠테이션 조작 중에 메모리 사용량을 모니터링합니다.
 
 이러한 최적화를 적용하면 Java 기반 프레젠테이션 애플리케이션의 속도와 효율성을 모두 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

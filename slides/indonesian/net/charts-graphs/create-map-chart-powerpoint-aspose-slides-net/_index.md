@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Peta Interaktif di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Mulailah menerapkan diagram 
 - **Mendukung**: https://forum.aspose.com/c/slides/11
 
 Mulailah perjalanan Anda dalam membuat bagan peta yang dinamis dan informatif dengan Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

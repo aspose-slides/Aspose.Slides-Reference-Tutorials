@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير PowerPoint PPTX إلى SVG مخصص باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 في عالمنا الرقمي اليوم، غالبًا ما تتطلب العروض التقديمية تنسيقات تتجاوز التنسيقات التقليدية. سواءً كان ذلك لتطوير الويب أو لتصور البيانات، يُمكن لتصدير ملفات SVG المخصصة أن يُحسّن بشكل كبير من المظهر والوظائف. سيوضح لك هذا الدليل كيفية تصدير شرائح PowerPoint كملفات SVG مع تحكم دقيق في التنسيق باستخدام Aspose.Slides لـ Java.
@@ -173,11 +168,3 @@ public class SvgExporter {
 عند العمل مع عروض PowerPoint المعقدة:
 - **تحسين الموارد**:إدارة الموارد بشكل فعال لضمان الأداء السلس وتجنب مشاكل الذاكرة.
 - **ممارسات الترميز الفعالة**:اكتب كودًا فعالًا لتقليل وقت المعالجة واستخدام الموارد أثناء تصدير SVG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

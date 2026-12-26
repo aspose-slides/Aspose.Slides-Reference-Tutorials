@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโคลนรูปร่างในสไลด์การนำเสนอด้วย Aspose.Slides
-
 
 ## การแนะนำ
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## บทสรุป
 
 การปลดล็อกพลังของการโคลนนิ่งรูปร่างในสไลด์การนำเสนอด้วย Aspose.Slides จะเปิดโลกแห่งความเป็นไปได้ทางความคิดสร้างสรรค์ให้กับผู้สร้างเนื้อหาและนักพัฒนา คู่มือนี้จะแนะนำคุณตลอดขั้นตอนตั้งแต่การติดตั้งไปจนถึงการปรับแต่งขั้นสูง โดยมอบเครื่องมือที่คุณต้องการเพื่อให้การนำเสนอของคุณโดดเด่น ด้วย Aspose.Slides คุณสามารถปรับกระบวนการทำงานของคุณให้คล่องตัวและทำให้วิสัยทัศน์ในการนำเสนอของคุณมีชีวิตขึ้นมาได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

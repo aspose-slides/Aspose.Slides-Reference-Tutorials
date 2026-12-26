@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Maîtriser Aspose.Slides .NET : récupérer et gérer des données de format de cadre de texte efficaces dans PowerPoint\n\n## Introduction\nVous cherchez à automatiser l'extraction et la gestion des propriétés du cadre de texte dans vos diapositives PowerPoint ? **Aspose.Slides pour .NET** simplifie cette tâche. Dans ce tutoriel,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

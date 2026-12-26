@@ -66,11 +66,6 @@ url: /vi/java/charts-graphs/add-charts-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # aspose slides maven dependency: Thêm và Cấu hình Biểu đồ trong Bài thuyết trình bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -276,11 +271,3 @@ pres.save(outputDir + "/resultchart.pptx", SaveFormat.Pptx);
 - [Cách tạo và cấu hình bài thuyết trình với Aspose.Slides Java: Hướng dẫn từng bước](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [Tạo PPTX Java với Aspose.Slides Maven – Hướng dẫn tự động hoá](/slides/java/batch-processing/aspose-slides-java-automate-presentation-management/)
 - [Cách tạo biểu đồ trong Java với Aspose.Slides: Hướng dẫn toàn diện](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

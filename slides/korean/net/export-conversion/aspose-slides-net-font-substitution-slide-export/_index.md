@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: 글꼴 대체 및 슬라이드 이미지 내보내기 기술
 
 ## 소개
@@ -184,11 +179,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음 팁을 �
 - **무료 체험**: [Aspose Slides를 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

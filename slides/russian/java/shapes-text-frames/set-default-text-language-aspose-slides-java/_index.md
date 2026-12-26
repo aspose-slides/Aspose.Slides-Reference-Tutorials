@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать текстовый язык по умолчанию в презентациях Java с помощью Aspose.Slides
 
 ## Введение
@@ -186,12 +181,3 @@ public class Main {
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь обращаться с любыми вопросами или делиться своим опытом использования Aspose.Slides в комментариях ниже. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

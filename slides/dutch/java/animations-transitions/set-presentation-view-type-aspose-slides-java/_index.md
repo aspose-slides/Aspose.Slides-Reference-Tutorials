@@ -15,11 +15,6 @@ url: /nl/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe de Slide Master‑weergave in PowerPoint programmatically wijzigen met Aspose.Slides voor Java
 
 ## Introductie
@@ -203,11 +198,3 @@ A: Controleer of de constante voor het weergavetype overeenkomt met de gewenste 
 **Laatst bijgewerkt:** 2026-04-12  
 **Getest met:** Aspose.Slides 25.4 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

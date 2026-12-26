@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indeks Titik Data Grafik di Slide Java
-
 
 ## Pengenalan Indeks Titik Data Grafik di Slide Java
 
@@ -106,11 +99,3 @@ Anda dapat mengekspor presentasi PowerPoint dengan diagram ke berbagai format, s
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan contoh dan dokumentasi lengkap untuk Aspose.Slides untuk Java di situs web dokumentasi Aspose [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

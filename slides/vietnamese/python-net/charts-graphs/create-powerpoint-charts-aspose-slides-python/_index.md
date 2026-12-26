@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và thao tác biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 Việc tạo biểu đồ hấp dẫn trực quan trong bản trình bày PowerPoint có thể cải thiện đáng kể khả năng trình bày dữ liệu, giúp truyền tải thông tin phức tạp một cách hiệu quả hơn. Với thư viện mạnh mẽ **Aspose.Slides cho Python**, bạn có thể tự động tạo biểu đồ và thao tác trực tiếp trong các tập lệnh Python của mình. Hướng dẫn này hướng dẫn bạn cách tạo biểu đồ cột cụm, thêm các điểm dữ liệu chuỗi và tùy chỉnh các thuộc tính như `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với các tài nguyên này và kiến thức thu được từ hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tạo các bài thuyết trình động bằng Aspose.Slides for Python. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

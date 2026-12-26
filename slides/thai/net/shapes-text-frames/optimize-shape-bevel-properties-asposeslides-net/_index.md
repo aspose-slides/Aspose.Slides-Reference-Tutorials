@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงข้อมูลและเพิ่มประสิทธิภาพคุณสมบัติการเอียงของรูปร่างโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ double height = threeDEffectiveData.BevelTop.Height;
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณใช้ Aspose.Slides สำหรับ .NET ในโปรเจ็กต์ของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

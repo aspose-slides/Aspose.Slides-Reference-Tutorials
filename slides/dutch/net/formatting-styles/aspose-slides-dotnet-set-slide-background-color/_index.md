@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De achtergrondkleur van dia's in PowerPoint instellen met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -155,11 +150,3 @@ Ontdek meer functies van Aspose.Slides, zoals het toevoegen van animaties of het
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

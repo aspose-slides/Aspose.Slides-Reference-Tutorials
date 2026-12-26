@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по форматированию и стилю PowerPoint для Aspose.Slides Python
 
 Узнайте, как создавать профессионально оформленные презентации PowerPoint с помощью наших учебных пособий по форматированию Python от Aspose.Slides. Эти подробные руководства показывают, как применять и управлять темами презентаций, работать с мастерами слайдов, внедрять согласованное форматирование, настраивать цветовые схемы и управлять стилями текста и объектов. Каждое учебное пособие включает рабочие примеры кода Python, которые показывают, как создавать визуально привлекательные презентации с согласованным стилем, который улучшает читаемость контента и визуальное воздействие.
@@ -107,11 +102,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

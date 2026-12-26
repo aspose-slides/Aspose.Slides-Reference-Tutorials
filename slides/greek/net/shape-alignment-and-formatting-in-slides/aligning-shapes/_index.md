@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξοικείωση με την ευθυγράμμιση σχημάτων με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 Το Aspose.Slides για .NET έχει σχεδιαστεί κυρίως για εφαρμογές Windows, αλλά το Aspose παρέχει βιβλιοθήκες και για Java και άλλες πλατφόρμες.
 ### Πώς μπορώ να λάβω περαιτέρω βοήθεια ή υποστήριξη;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και συζήτηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

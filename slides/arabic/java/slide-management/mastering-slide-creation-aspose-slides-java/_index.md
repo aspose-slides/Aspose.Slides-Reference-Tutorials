@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء الشرائح باستخدام Aspose.Slides لـ Java
 
 **أتمتة إنشاء العروض التقديمية باستخدام Aspose.Slides لـ Java**
@@ -231,11 +226,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - "Aspose.Slides لـ Java"
 - "أتمتة إنشاء الشرائح"
 - "إدارة العروض التقديمية في جافا"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

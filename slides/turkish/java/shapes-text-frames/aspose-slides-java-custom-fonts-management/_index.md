@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile Özel Yazı Tipi Yönetiminde Ustalaşma
 
 ## giriiş
@@ -157,11 +152,3 @@ Bu eğitimde, Aspose.Slides for Java kullanarak sunumlarda özel yazı tiplerini
 - [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu tekniklere hakim olarak, Aspose.Slides for Java kullanarak özel yazı tipleriyle çarpıcı sunumlar oluşturmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico ad area in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -153,11 +148,3 @@ A5: La versione di prova consente di testare tutte le funzionalità, ma potrebbe
 - **Prova gratuita:** [Inizia con la versione gratuita](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto della community Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

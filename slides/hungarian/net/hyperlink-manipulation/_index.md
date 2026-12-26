@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás-manipuláció
-
 
 ## Bevezetés:
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan adhatsz hozzá hiperhivatkozásokat a PowerPoint diákhoz az 
 Tanulja meg, hogyan kezelheti hatékonyan a hiperhivatkozásokat a prezentációkban az Aspose.Slides for .NET használatával. Automatizálja a feladatokat, hozzon létre interaktív menüket és fokozza a felhasználói elköteleződést.
 ### [Módosítható hiperhivatkozás létrehozása](./mutable-hyperlink/)
 Tanuld meg, hogyan hozhatsz létre módosítható hiperhivatkozásokat az Aspose.Slides for .NET segítségével. Lépésről lépésre útmutató forráskóddal dinamikus prezentációkhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

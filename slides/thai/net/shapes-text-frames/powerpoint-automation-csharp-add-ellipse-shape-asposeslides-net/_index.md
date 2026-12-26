@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานอัตโนมัติของ PowerPoint ใน C#: การเพิ่มรูปร่างวงรีด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ using (Presentation pres = new Presentation())
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Slides สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

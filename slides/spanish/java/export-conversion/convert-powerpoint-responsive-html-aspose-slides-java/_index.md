@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convierta presentaciones de PowerPoint a HTML adaptable con Aspose.Slides para Java
 
 ## Introducción
@@ -162,11 +157,3 @@ R: ¡Por supuesto! Puedes usar CSS para personalizar tu contenido HTML adaptable
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje de creación de presentaciones web dinámicas y responsivas con Aspose.Slides para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

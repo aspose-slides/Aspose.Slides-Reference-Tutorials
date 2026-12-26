@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Java: Menerapkan Manipulasi Slide
 
 ## Perkenalan
@@ -33,7 +28,6 @@ Sebelum menyelami kode, mari kita bahas apa yang Anda perlukan untuk menyiapkan 
 ### Pustaka dan Versi yang Diperlukan
 - **Aspose.Slides untuk Java**Pastikan Anda memiliki versi 25.4 atau yang lebih baru, yang kompatibel dengan JDK16.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Anda harus menginstal Java Development Kit (JDK) di komputer Anda (sebaiknya JDK16 agar sesuai dengan persyaratan pustaka).
 - Lingkungan Pengembangan Terpadu (IDE) seperti IntelliJ IDEA atau Eclipse dapat bermanfaat.
@@ -193,12 +187,3 @@ Sepanjang tutorial ini, kami telah menjelajahi hal-hal penting dalam menyiapkan 
 - [Unduh](https://releases.aspose.com/slides/java/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

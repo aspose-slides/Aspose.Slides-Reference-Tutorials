@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Grafiklerden Çalışma Kitabı Verilerini Kurtarma
 
 ## giriiş
@@ -133,11 +128,3 @@ Artık Python'da Aspose.Slides kullanarak bir grafik önbelleğinden çalışma 
 - **Ücretsiz Deneme:** [Deneme İndirmeleri](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

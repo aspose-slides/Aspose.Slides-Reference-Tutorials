@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten des Font-Fallbacks in Java mit Aspose.Slides: Eine vollständige Anleitung
 
 ## Einführung
@@ -186,11 +181,3 @@ A: Konzentrieren Sie sich auf die effiziente Verwaltung des Speichers, indem Sie
 
 **F: Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides?**
 A: Erkunden Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen, Codebeispiele und Tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

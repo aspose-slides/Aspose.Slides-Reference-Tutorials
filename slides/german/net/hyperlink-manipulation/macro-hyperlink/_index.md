@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So legen Sie den Makro-Hyperlink-Klick in Aspose.Slides für .NET fest
-
 
 In der modernen Softwareentwicklung ist die Erstellung dynamischer und interaktiver Präsentationen ein zentraler Aspekt. Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, die Ihnen die nahtlose Arbeit mit Präsentationen ermöglicht. Ob Sie eine Geschäftspräsentation oder eine Bildungspräsentation erstellen – die Möglichkeit, Makro-Hyperlink-Klicks zu setzen, kann das Benutzererlebnis erheblich verbessern. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch den Prozess des Setzens eines Makro-Hyperlink-Klicks mit Aspose.Slides für .NET. 
 
@@ -114,11 +107,3 @@ Ja, Sie können das Erscheinungsbild der AutoForm anpassen, indem Sie ihre Eigen
 
 ### Wo erhalte ich Hilfe oder Support für Aspose.Slides für .NET?
 Wenn Sie auf Probleme stoßen oder Fragen haben, können Sie im Aspose-Supportforum Hilfe suchen. [Hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

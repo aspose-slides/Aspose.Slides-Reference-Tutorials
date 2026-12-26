@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertieren, wenn negativ für einzelne Serien in Java-Folien
-
 
 ## Einführung in „Invert If Negative“ für einzelne Reihen in Java-Folien
 
@@ -139,11 +132,3 @@ Ja, Sie können das Erscheinungsbild der invertierten Datenpunkte anpassen. Aspo
 ### Wo kann ich auf die Dokumentation zu Aspose.Slides für Java zugreifen?
 
 Sie können auf die Dokumentation für Aspose.Slides für Java zugreifen unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าพื้นหลังสไลด์หลักใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -136,11 +131,3 @@ pres.Save(outputDir + "SetSlideBackgroundMaster_out.pptx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้ที่คุณมีความรู้ดังกล่าวแล้ว จงนำเทคนิคเหล่านี้ไปใช้กับโครงการนำเสนอครั้งต่อไปของคุณเลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

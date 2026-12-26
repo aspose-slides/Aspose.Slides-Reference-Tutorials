@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать замену шрифтов на основе правил в презентациях с помощью Aspose.Slides для Python
 
 ## Введение
@@ -171,11 +166,3 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Готовы применить свои новые навыки на практике? Начните изучать весь потенциал Aspose.Slides для Python уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

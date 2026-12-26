@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guía de incrustación de objetos OLE con Aspose.Slides para .NET
 
 ## Introducción
@@ -91,11 +85,3 @@ partir de la última versión, Aspose.Slides se centra en la incrustación y vis
 Por supuesto. Tiene control programático total sobre los objetos OLE, lo que le permite modificar sus propiedades y apariencia según sea necesario.
 ### ¿Existe alguna limitación en el tamaño de los objetos OLE incrustados?
 Si bien existen limitaciones de tamaño, generalmente son generosas. Se recomienda realizar pruebas con su caso de uso específico para garantizar un rendimiento óptimo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

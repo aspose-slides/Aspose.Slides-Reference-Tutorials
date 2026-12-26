@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 콘텐츠를 프레젠테이션으로 가져오기
-
 
 ## 소개
 다양한 소스의 콘텐츠를 프레젠테이션에 통합하면 슬라이드의 시각적 및 정보적 측면을 강화할 수 있습니다. Aspose.Slides for .NET은 PDF 콘텐츠를 프레젠테이션으로 가져오는 강력한 솔루션을 제공하여 외부 정보를 활용하여 슬라이드를 더욱 풍부하게 만들 수 있습니다. 이 포괄적인 가이드에서는 Aspose.Slides for .NET을 사용하여 PDF 콘텐츠를 가져오는 과정을 안내합니다. 자세한 단계별 지침과 소스 코드 예제를 통해 PDF 콘텐츠를 프레젠테이션에 원활하게 통합할 수 있습니다.
@@ -75,11 +68,3 @@ Aspose.Slides는 주로 프레젠테이션 관련 기능에 중점을 둡니다.
 
 ## 결론
 Aspose.Slides for .NET을 사용하여 PDF 콘텐츠를 프레젠테이션에 통합하면 외부 정보로 슬라이드를 더욱 풍부하게 만들 수 있습니다. 단계별 가이드를 따르고 제공된 소스 코드 예제를 활용하면 PDF 콘텐츠를 원활하게 가져와 다양한 정보 소스를 결합한 프레젠테이션을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

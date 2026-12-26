@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的字体管理
 
 ## 介绍
@@ -183,11 +178,3 @@ A5：它不管理字体的许可协议；根据您的使用情况和字体的许
 ## 资源
 - **文档**： [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)
 - **下载**： [最新发布](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

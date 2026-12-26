@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuste os ângulos das linhas de conexão no PowerPoint com o Aspose.Slides
 
 ## Introdução
@@ -95,11 +89,3 @@ A documentação está disponível [aqui](https://reference.aspose.com/slides/ne
 Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 ### Existe um fórum de suporte para o Aspose.Slides?
 Sim, você pode visitar o fórum de suporte [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

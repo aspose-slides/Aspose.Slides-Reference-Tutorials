@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java 中的版面投影片格式
 
 ## 介紹
@@ -144,11 +139,3 @@ A5：參觀 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).
 - **支援**： [社群論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以進一步增強您的 Aspose.Slides 技能並充分利用其強大的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

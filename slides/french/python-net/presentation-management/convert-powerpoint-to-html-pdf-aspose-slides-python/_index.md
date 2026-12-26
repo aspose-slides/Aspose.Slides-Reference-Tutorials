@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint en HTML et PDF avec Python avec Aspose.Slides : Guide complet
 
 ## Introduction
@@ -184,11 +179,3 @@ Les prochaines étapes incluent l’exploration d’autres fonctionnalités four
 - **Soutien**:Rejoignez la communauté et posez des questions sur le [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous avez terminé ce tutoriel, vous êtes prêt à appliquer ces techniques de conversion à vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

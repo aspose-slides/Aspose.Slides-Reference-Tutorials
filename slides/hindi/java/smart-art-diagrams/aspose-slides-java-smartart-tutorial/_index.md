@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: स्मार्टआर्ट बनाना और अनुकूलित करना
 
 स्मार्टआर्ट ग्राफ़िक्स को सहजता से एकीकृत करके सम्मोहक प्रस्तुतियाँ बनाने के लिए Aspose.Slides Java की शक्ति का लाभ उठाएँ। Java के लिए Aspose.Slides का उपयोग करके स्मार्टआर्ट के साथ प्रस्तुति को लोड करने, तैयार करने, जोड़ने, अनुकूलित करने और सहेजने के लिए इस व्यापक ट्यूटोरियल का पालन करें।
@@ -219,11 +214,3 @@ pres.save(outputDir + "SmartArt.pptx", SaveFormat.Pptx);
 
 **प्रश्न: क्या मैं इस गाइड का उपयोग व्यावसायिक परियोजनाओं के लिए कर सकता हूँ?**
 उत्तर: हां, लेकिन यदि आप उनकी लाइब्रेरी का उपयोग करके एप्लिकेशन वितरित या बेचने की योजना बनाते हैं तो Aspose की लाइसेंसिंग शर्तों का अनुपालन सुनिश्चित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

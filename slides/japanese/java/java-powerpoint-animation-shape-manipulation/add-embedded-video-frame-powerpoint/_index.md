@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointに埋め込みビデオフレームを追加する
 
 ## 導入
@@ -101,11 +95,3 @@ Aspose.Slides は、MP4、AVI、WMV などさまざまなビデオ形式をサ�
 はい、Aspose.Slides を使用するには有効なライセンスが必要です。評価用に一時ライセンスを取得できます。
 ### ビデオフレームのサイズと位置をカスタマイズできますか?
 はい、ビデオ フレームを追加するときに適切なパラメータを設定することで、サイズと位置をカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

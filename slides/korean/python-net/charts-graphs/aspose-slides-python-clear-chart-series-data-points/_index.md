@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 차트 시리즈 데이터 포인트 지우기
 
 ## 소개
@@ -170,11 +165,3 @@ Excel이나 데이터베이스와 같은 시스템과 통합하여 보고서를 
 - [무료 체험판 액세스](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

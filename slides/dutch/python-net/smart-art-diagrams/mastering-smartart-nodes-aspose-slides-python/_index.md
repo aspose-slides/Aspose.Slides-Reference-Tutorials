@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-knooppunten in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 ## Invoering
@@ -151,11 +146,3 @@ Je beschikt nu over de vaardigheden om SmartArt in PowerPoint te bewerken met As
 - **Aankooplicentie**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: [Aan de slag](https://releases.aspose.com/slides/python-net/)
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

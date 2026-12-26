@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิที่มีอยู่แล้วใน Java Slides
-
 
 ## การแนะนำแผนภูมิที่มีอยู่ใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### มีวิธีลบซีรีส์ออกจากแผนภูมิหรือไม่
 
 ใช่ คุณสามารถลบซีรีส์ออกจากแผนภูมิได้โดยใช้ `chart.getChartData().getSeries().removeAt(index)` วิธีการที่ `index` เป็นดัชนีของซีรี่ส์ที่คุณต้องการลบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

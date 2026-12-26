@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์ที่ฝังไว้จากวัตถุ PowerPoint OLE โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ A: แม้ว่าจะมีรุ่นทดลองใช้งาน�
 - **การสนับสนุนและชุมชน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11). 
 
 เริ่มต้นการเดินทางของคุณวันนี้เพื่อปลดล็อคศักยภาพของการนำเสนอด้วย Aspose.Slides สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

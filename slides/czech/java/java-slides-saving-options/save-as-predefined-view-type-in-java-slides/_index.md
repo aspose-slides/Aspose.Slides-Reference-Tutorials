@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit jako předdefinovaný typ zobrazení v Java Slides
-
 
 ## Úvod do předdefinovaného typu zobrazení Uložit jako v Java Slides
 
@@ -117,11 +110,3 @@ Ano, Aspose.Slides pro Javu je vhodný pro dávkové zpracování. Můžete auto
 ### Kde najdu více informací a dokumentaci k Aspose.Slides pro Javu?
 
 Úplnou dokumentaci a reference týkající se Aspose.Slides pro Javu naleznete na webových stránkách s dokumentací: [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

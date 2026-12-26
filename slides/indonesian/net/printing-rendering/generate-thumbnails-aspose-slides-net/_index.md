@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hasilkan Thumbnail Bentuk Slide PowerPoint dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Jelajahi lebih jauh fitur-fitur Aspose.Slides dan pertimbangkan untuk mengintegr
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Menerapkan Aspose.Slides for .NET ke dalam proyek Anda akan membuka banyak kemungkinan. Cobalah dan mulailah menyempurnakan aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

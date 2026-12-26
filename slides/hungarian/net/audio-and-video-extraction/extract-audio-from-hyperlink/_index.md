@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hang kinyerése PowerPoint hiperhivatkozásokból az Aspose.Slides segítségével
-
 
 multimédiás prezentációk világában a hang létfontosságú szerepet játszik a diák összhatásának fokozásában. Találkozott már olyan PowerPoint prezentációval, amely hanghivatkozásokat tartalmazott, és elgondolkodott azon, hogyan kinyerheti a hangot más felhasználásra? Az Aspose.Slides for .NET segítségével könnyedén elvégezheti ezt a feladatot. Ebben a lépésről lépésre szóló útmutatóban végigvezetjük Önt a hang kinyerésének folyamatán egy PowerPoint prezentáció hiperhivatkozásából.
 
@@ -113,12 +106,3 @@ Igen, beszerezhet ideiglenes licencet az Aspose.Slides for .NET-hez rövid táv�
 
 ### Vannak más támogatott hangformátumok is a kinyeréshez az MPG-n kívül?
 Az Aspose.Slides for .NET lehetővé teszi a hanganyagok kinyerését különféle formátumokban, nem csak MPG formátumban. A kinyerés után konvertálhatja azokat a kívánt formátumba.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đếm và xóa khung đối tượng OLE bằng Aspose.Slides cho Python
 
 Trong bối cảnh kỹ thuật số hiện đại, quản lý trình bày hiệu quả là rất quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho Python** để đếm và xóa các khung OLE (Liên kết và Nhúng đối tượng) trong bản trình bày PowerPoint, tối ưu hóa cả chất lượng nội dung và hiệu suất tệp.
@@ -149,11 +144,3 @@ Bước tiếp theo? Hãy thử tích hợp các tính năng này vào một quy
 - [Tải xuống Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

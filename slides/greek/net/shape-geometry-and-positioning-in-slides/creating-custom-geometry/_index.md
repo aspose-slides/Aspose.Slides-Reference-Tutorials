@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία προσαρμοσμένης γεωμετρίας σε C# με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ private static GeometryPath CreateStarGeometry(float outerRadius, float innerRad
 Ζητήστε βοήθεια και επικοινωνήστε με την κοινότητα στο [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Πού μπορώ να αγοράσω το Aspose.Slides για .NET;
 Μπορείτε να αγοράσετε το Aspose.Slides για .NET [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

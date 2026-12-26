@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET による PowerPoint SmartArt の自動修正: 包括的なチュートリアル
 
 ## 導入
@@ -194,11 +189,3 @@ PowerPoint の自動化スキルを次のレベルに引き上げる準備はで
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、Aspose.Slides .NET を使ったプレゼンテーション管理機能を強化する準備が整います。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

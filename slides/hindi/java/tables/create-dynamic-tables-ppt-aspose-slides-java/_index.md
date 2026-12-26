@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में डायनामिक टेबल्स में महारत हासिल करें: चरण-दर-चरण मार्गदर्शिका
 
 आज की डेटा-संचालित दुनिया में, विज़ुअली आकर्षक प्रस्तुतियाँ बनाने की क्षमता आपके संदेश वितरण को महत्वपूर्ण रूप से बढ़ा सकती है। चाहे आप बिक्री रिपोर्ट प्रस्तुत कर रहे हों या प्रोजेक्ट अपडेट, गतिशील तालिकाओं में जानकारी को व्यवस्थित करना स्पष्टता और प्रभावी संचार सुनिश्चित करता है। यह चरण-दर-चरण मार्गदर्शिका आपको PowerPoint स्लाइड के भीतर तालिकाएँ बनाने और उन्हें आसानी से प्रारूपित करने के लिए Aspose.Slides for Java का उपयोग करने के बारे में बताएगी।
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## संसाधन
 - [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - [जावा रिलीज़ के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

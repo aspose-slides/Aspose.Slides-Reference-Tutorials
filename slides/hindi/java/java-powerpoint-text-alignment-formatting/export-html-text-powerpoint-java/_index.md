@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में HTML टेक्स्ट निर्यात करें
 
 ## परिचय
@@ -86,11 +80,3 @@ Aspose.Slides Office 97 से Office 365 तक PowerPoint प्रस्त�
 हां, व्यावसायिक अनुप्रयोगों में Aspose.Slides का उपयोग करने के लिए आपको वैध लाइसेंस की आवश्यकता है।
 ### मैं Aspose.Slides के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 दौरा करना [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

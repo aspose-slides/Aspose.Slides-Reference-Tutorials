@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握目錄和簡報管理
 
 歡迎閱讀有關如何利用 Aspose.Slides for Java 的強大功能來有效管理目錄和建立動態簡報的綜合指南。如果您希望將高級演示功能整合到 Java 應用程式中，那麼本教學是理想的選擇。
@@ -175,11 +170,3 @@ Aspose.Slides for Java 可用於各種實際場景：
 - **下載 Aspose.Slides：** [最新發布](https://releases.aspose.com/slides/java/)
 - **購買許可證：** [立即購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** [開始免費試用](https://releases.aspose.com/slides/java/) | [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

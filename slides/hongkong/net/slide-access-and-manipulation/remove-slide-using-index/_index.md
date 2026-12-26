@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 依序索引擦除投影片
-
 
 ## 順序索引擦除投影片簡介
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### 如何了解更多關於 Aspose.Slides for .NET 的資訊？
 
 您可以在以下位置探索 Aspose.Slides for .NET 的詳細文件和 API 參考 [文件頁面](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

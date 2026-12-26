@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع الخطوط والصور في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية للتواصل الفعال. ومن التحديات الشائعة التعامل مع الخطوط غير المتوفرة أو استخراج الصور من الشرائح بكفاءة. يرشدك هذا البرنامج التعليمي خلال استبدال الخطوط واستخراج الصور باستخدام **Aspose.Slides لـ Java**، لضمان أن تكون عروضك التقديمية احترافية ومصقولة.
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [تحميل](https://releases.aspose.com/slides/java/)
 - [شراء](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,11 +73,6 @@ url: /ko/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint에서 Aspose (Java)로 Sunburst 차트 추가 방법
 
 ## 소개
@@ -284,17 +279,8 @@ A: [Aspose 포럼](https://forum.aspose.com/c/slides/11)이나 공식 [Aspose.Sl
 **테스트 환경:** Aspose.Slides for Java 24.12  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java로 PowerPoint 차트 애니메이션 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Java에서 Aspose.Slides로 차트 만들기 – 차트 추가 및 검증](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

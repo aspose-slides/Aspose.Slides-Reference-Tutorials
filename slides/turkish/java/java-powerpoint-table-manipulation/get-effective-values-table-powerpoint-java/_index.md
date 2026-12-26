@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint'te Tablonun Etkili Değerlerini Alın
 
 ## giriiş
@@ -69,11 +63,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](http
 Topluluk destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11) yardım için.
 ### Aspose.Slides for Java için geçici bir lisans satın alabilir miyim?
 Evet, geçici bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

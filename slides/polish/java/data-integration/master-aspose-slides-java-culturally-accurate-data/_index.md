@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Ustawianie preferowanych kultur i obliczanie formuł arkusza kalkulacyjnego w celu zapewnienia dokładności kulturowej
 
 ## Wstęp
@@ -184,11 +179,3 @@ A: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Zakup**:Kup licencję przez [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

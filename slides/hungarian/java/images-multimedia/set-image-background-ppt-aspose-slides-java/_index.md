@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be képet háttérképként PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ V: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/t
 - **Támogatás:** [Csatlakozz a közösségi fórumhoz segítségért](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval most már felkészülhetsz arra, hogy az Aspose.Slides for Java segítségével javítsd PowerPoint prezentációidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

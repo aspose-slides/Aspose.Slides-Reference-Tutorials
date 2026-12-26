@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyśrodkowanie tekstu w slajdach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 Ten samouczek pokazuje, jak programowo wyśrodkować tekst w slajdach prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET. Przykład pokazuje, jak załadować istniejącą prezentację, uzyskać dostęp do ramek tekstowych w kształtach, zmodyfikować zawartość tekstową i zastosować wyrównanie do środka akapitów. Jest to przydatne do tworzenia prezentacji o spójnym formacie lub do automatyzacji procesu wyrównywania tekstu na wielu slajdach.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -48,11 +37,3 @@ Ten samouczek pokazuje, jak programowo wyśrodkować tekst w slajdach prezentacj
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

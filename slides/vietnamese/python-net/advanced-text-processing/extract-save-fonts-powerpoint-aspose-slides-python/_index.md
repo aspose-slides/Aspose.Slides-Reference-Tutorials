@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất và lưu phông chữ từ bản trình bày PowerPoint bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn chưa? Hãy thử và x
 - [Nhận hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để đi sâu hơn vào thế giới thao tác PowerPoint bằng Aspose.Slides cho Python. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

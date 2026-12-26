@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 转换您的演示文稿：使用 Aspose.Slides .NET 将 SVG 图像转换为形状组
 
 ## 介绍
@@ -30,7 +25,6 @@
 ### 所需的库和依赖项
 - **Aspose.Slides for .NET**：此库对于以编程方式操作 PowerPoint 文件至关重要。请确保您使用的是 21.7 或更高版本。
   
-
 ### 环境设置要求
 - 支持 C# 的开发环境（例如 Visual Studio）。
 - .NET 编程的基本知识。
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **下载**：从获取最新版本 [Aspose 版本](https://releases。aspose.com/slides/net/).
 - **购买和免费试用**： 访问 [Aspose 购买页面](https://purchase.aspose.com/buy) 有关获取许可证的更多信息。
 - **支持**：加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة صورة كإطار صورة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -197,12 +192,3 @@ total_presentation.save('YOUR_OUTPUT_DIRECTORY/shapes_add_stretch_offset_out.ppt
 - **شراء**: [شراء ترخيص](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,11 +64,6 @@ url: /zh-hant/java/animations-transitions/master-aspose-slides-java-powerpoint-a
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中為 PowerPoint 添加動畫 – 輕鬆載入與動畫簡報
 
 ## 介紹
@@ -323,17 +318,8 @@ A: 取得目標 `IEffect` 後呼叫 `effect.setDuration(2.5);`，其中數值以
 **測試環境：** Aspose.Slides for Java 25.4 (jdk16)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [aspose slides maven - 在 Java 中掌握進階投影片動畫](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [精通 Aspose.Slides Java 以製作動態 PowerPoint 簡報：完整指南](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

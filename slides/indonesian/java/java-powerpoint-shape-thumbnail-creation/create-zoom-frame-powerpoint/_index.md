@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bingkai Zoom di PowerPoint
 
 ## Perkenalan
@@ -121,11 +115,3 @@ Ya, Aspose.Slides memungkinkan Anda menyesuaikan berbagai properti Zoom Frames, 
 Tentu saja! Anda dapat menambahkan gambar khusus ke Zoom Frames dengan membaca berkas gambar dan menambahkannya ke presentasi.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Halaman dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

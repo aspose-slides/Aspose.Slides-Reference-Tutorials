@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációs diák nyomtatása Aspose.Slides segítségével .NET-ben
 
 ## Bevezetés
@@ -67,11 +61,3 @@ A: Látogassa meg az Aspose.Slides oldalt [támogató fórum](https://forum.aspo
 V: Természetesen! Letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### K: Hogyan vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 A: Megveheted a könyvtárat [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

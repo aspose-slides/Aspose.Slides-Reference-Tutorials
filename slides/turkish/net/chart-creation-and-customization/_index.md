@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Oluşturma ve Özelleştirme
-
 
 ## Giriiş:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET kullanarak sunumlardaki slaytları nasıl karşılaştır
 Temel yer tutucularla dinamik PowerPoint sunumları oluşturmak için Aspose.Slides for .NET'i nasıl kullanacağınızı öğrenin.
 ### [Slaytlarda Üst Bilgi ve Alt Bilgiyi Yönetin](./header-footer-manager/)
 Aspose.Slides for .NET kullanarak slaytlardaki başlıkları ve alt bilgileri nasıl yöneteceğinizi öğrenin. Sunumlarınızı kolaylıkla ve hassasiyetle özelleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ko/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java를 사용하여 차트에 격자선 추가하는 방법
 
 ## 소개
@@ -308,11 +304,3 @@ Presentation pres = new Presentation();
 - [Aspose Slides Maven 의존성: Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가 및 구성](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가 방법: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose Slides Java로 차트 추세선 만들기 및 사용자 정의](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

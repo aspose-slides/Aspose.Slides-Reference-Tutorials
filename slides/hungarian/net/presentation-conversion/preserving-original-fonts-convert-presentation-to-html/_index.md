@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eredeti betűtípusok megőrzése - Prezentáció konvertálása HTML-be
-
 
 Ebben az átfogó útmutatóban végigvezetünk az eredeti betűtípusok megőrzésének folyamatán, amikor egy prezentációt HTML-be konvertálsz az Aspose.Slides for .NET segítségével. Biztosítjuk a szükséges C# forráskódot, és részletesen elmagyarázzuk az egyes lépéseket. A bemutató végére biztosítani fogod, hogy a konvertált HTML dokumentumban lévő betűtípusok hűek maradjanak az eredeti prezentációhoz.
 
@@ -106,12 +99,3 @@ Az Aspose.Slides for .NET elsősorban PowerPoint prezentációkra összpontosít
 ### 5. kérdés: Hol férhetek hozzá további forrásokhoz és támogatáshoz?
 
 További dokumentációt, oktatóanyagokat és támogatást az Aspose weboldalán talál. Látogasson el ide: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/) részletes információkért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

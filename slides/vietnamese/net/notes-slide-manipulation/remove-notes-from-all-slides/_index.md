@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Ghi chú khỏi Tất cả các Trang chiếu
-
 
 Nếu bạn là nhà phát triển .NET làm việc với các bài thuyết trình PowerPoint, bạn có thể gặp phải nhu cầu xóa ghi chú khỏi tất cả các slide trong bài thuyết trình của mình. Điều này có thể hữu ích khi bạn muốn dọn dẹp các slide của mình và loại bỏ bất kỳ thông tin bổ sung nào không dành cho khán giả của bạn. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình sử dụng Aspose.Slides cho .NET để thực hiện nhiệm vụ này một cách hiệu quả.
 
@@ -105,11 +98,3 @@ Bạn có thể yêu cầu cấp giấy phép tạm thời cho mục đích th�
 ### 5. Aspose.Slides for .NET có hỗ trợ các định dạng PowerPoint mới nhất không?
 
 Có, Aspose.Slides for .NET hỗ trợ nhiều định dạng PowerPoint, bao gồm cả các phiên bản mới nhất. Bạn có thể tham khảo tài liệu để biết chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

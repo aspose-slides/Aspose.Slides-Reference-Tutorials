@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico ad albero in Java Slides
-
 
 ## Introduzione al grafico ad albero in Java Slides
 
@@ -160,11 +153,3 @@ Sì, è possibile creare più grafici ad albero in un'unica presentazione seguen
 ### Come posso salvare la presentazione con il grafico Tree Map?
 
 Utilizzare il `pres.save()` Metodo per salvare la presentazione con il grafico Tree Map nel formato desiderato (ad esempio, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

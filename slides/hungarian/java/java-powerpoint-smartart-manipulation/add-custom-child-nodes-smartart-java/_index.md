@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni gyermekcsomópontok hozzáadása SmartArt-ban Java használatával
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Abszolút! Az Aspose.Slides Java verziójával programozottan testreszabhatod a 
 Igen, átfogó dokumentációt találsz, és hozzáférhetsz a közösségi támogató fórumokhoz az Aspose weboldalán.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letöltheti az Aspose.Slides Java-hoz készült ingyenes próbaverzióját a weboldalról, hogy felfedezhesse a funkcióit és képességeit a vásárlás előtt. [itt](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

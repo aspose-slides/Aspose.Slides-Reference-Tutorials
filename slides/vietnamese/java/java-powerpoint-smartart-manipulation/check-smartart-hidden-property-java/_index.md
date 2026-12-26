@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra Thuộc tính ẩn của SmartArt bằng Java
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Chắc chắn rồi! Aspose.Slides for Java cung cấp nhiều khả năng để
 Có, Aspose.Slides for Java hỗ trợ nhiều định dạng tệp PowerPoint, bao gồm PPT, PPTX, POT, POTX, PPS, v.v.
 ### Có cộng đồng hoặc diễn đàn nào mà tôi có thể nhận được trợ giúp về Aspose.Slides cho Java không?
 Có, bạn có thể truy cập diễn đàn Aspose.Slides (https://forum.aspose.com/c/slides/11) để đặt câu hỏi, chia sẻ ý tưởng và nhận sự hỗ trợ từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

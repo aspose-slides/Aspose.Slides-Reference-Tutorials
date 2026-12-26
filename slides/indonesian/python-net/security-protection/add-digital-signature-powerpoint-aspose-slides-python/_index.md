@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Tanda Tangan Digital ke Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Siap untuk mencobanya? Terjunlah dan mulailah mengamankan presentasi Anda hari i
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Menerapkan tanda tangan digital dengan Aspose.Slides untuk Python adalah cara mudah untuk meningkatkan keamanan dan integritas presentasi PowerPoint Anda. Jelajahi, integrasikan, dan amankan dokumen Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

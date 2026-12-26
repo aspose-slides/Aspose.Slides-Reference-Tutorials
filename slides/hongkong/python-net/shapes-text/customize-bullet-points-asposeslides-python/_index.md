@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 自訂簡報中的項目符號
 
 ## 介紹
@@ -208,11 +203,3 @@ A4：驗證您的 Python 環境設置，確保所有依賴項都已安裝，並�
 
 **問題5：免費試用 Aspose.Slides 有什麼限制嗎？**
 A5：免費試用可能會限制某些功能；考慮取得臨時許可證以實現全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a duração do fade de áudio no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -178,11 +173,3 @@ A: Aspose.Slides permite que você defina propriedades de volume em `IAudioFrame
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Utilizando o Aspose.Slides para Java, você pode criar apresentações dinâmicas e envolventes com transições de áudio de nível profissional. Explore os recursos da biblioteca para liberar todo o seu potencial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

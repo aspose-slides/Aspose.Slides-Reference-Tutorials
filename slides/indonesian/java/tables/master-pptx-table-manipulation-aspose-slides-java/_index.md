@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulasi Tabel Master dalam File PowerPoint PPTX Menggunakan Aspose.Slides untuk Java
 Manfaatkan potensi presentasi Anda dengan menguasai manipulasi tabel dalam file PowerPoint (PPTX) menggunakan Aspose.Slides untuk Java. Panduan terperinci ini akan memandu Anda membuat, mengakses, dan memodifikasi tabel dalam dokumen PPTX.
 
@@ -175,11 +170,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Slides untuk Java guna meng
 - **Mendukung:** https://forum.aspose.com/c/slides/11
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Java hari ini dan ubah cara Anda menangani berkas presentasi dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

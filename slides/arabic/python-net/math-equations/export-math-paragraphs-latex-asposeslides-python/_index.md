@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير التعبيرات الرياضية إلى LaTeX باستخدام Aspose.Slides لـ Python: دليل شامل
 
 في مجال التوثيق الأكاديمي والتقني، يُعدّ عرض التعبيرات الرياضية بوضوح أمرًا بالغ الأهمية. قد يكون تحويل المعادلات المعقدة من العروض التقديمية إلى صيغة شائعة الاستخدام مثل LaTeX أمرًا صعبًا. **Aspose.Slides لـ Python** يُبسّط هذه العملية، مما يُتيح تحويلًا سلسًا. سيُرشدك هذا البرنامج التعليمي خلال تصدير فقرات الرياضيات إلى LaTeX باستخدام Aspose.Slides في Python.
@@ -156,11 +151,3 @@ with open(output_path, 'w') as file:
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

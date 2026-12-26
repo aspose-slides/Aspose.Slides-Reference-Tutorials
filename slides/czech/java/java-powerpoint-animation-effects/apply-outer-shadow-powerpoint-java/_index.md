@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vnějšího stínu v PowerPointu s Javou
 
 ## Zavedení
@@ -129,11 +123,3 @@ Ano, efekty můžete aplikovat nejen na tvary, ale i na jednotlivé části text
 
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Můžete se odvolat na [dokumentace](https://reference.aspose.com/slides/java/) pro podrobné reference API a prozkoumejte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

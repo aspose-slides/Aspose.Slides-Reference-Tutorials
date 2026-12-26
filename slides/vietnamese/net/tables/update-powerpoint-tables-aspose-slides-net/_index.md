@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cập nhật hiệu quả các bảng PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Trong hướng dẫn này, bạn đã học cách cập nhật hiệu quả các
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách cập nhật bảng PowerPoint bằng Aspose.Slides trong .NET, đảm bảo bạn có thể quản lý nội dung bài thuyết trình của mình một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

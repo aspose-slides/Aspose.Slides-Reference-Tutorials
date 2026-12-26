@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบการป้องกันการนำเสนอใน Java Slides
-
 
 ## การแนะนำการตรวจสอบการป้องกันการนำเสนอใน Java Slides
 
@@ -121,11 +114,3 @@ if (presentationInfo.isPasswordProtected())
 ### Aspose.Slides สำหรับ Java เข้ากันได้กับรูปแบบไฟล์ PowerPoint ล่าสุดหรือไม่
 
 ใช่ Aspose.Slides สำหรับ Java รองรับรูปแบบไฟล์ PowerPoint ล่าสุด รวมถึงไฟล์ .pptx
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Visual - Menambahkan Segmen dengan Aspose.Slides di .NET
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Jelajahi [dokumentasi](https://reference.aspose.com/slides/net/) untuk panduan dan contoh yang lengkap.
 ### Dapatkah saya mencoba Aspose.Slides secara gratis sebelum membeli?
 Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

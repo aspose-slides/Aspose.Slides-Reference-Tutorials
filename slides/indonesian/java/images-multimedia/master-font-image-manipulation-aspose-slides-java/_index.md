@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Font dan Gambar di PowerPoint dengan Aspose.Slides untuk Java
 
 Di era digital saat ini, membuat presentasi yang menarik secara visual sangat penting untuk komunikasi yang efektif. Salah satu tantangan umum adalah menangani font yang tidak tersedia atau mengekstrak gambar dari slide secara efisien. Tutorial ini memandu Anda melalui penggantian font dan ekstraksi gambar menggunakan **Aspose.Slides untuk Java**, memastikan presentasi Anda profesional dan matang.
@@ -185,11 +180,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengganti font dan men
 - [Unduh](https://releases.aspose.com/slides/java/)
 - [Pembelian](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

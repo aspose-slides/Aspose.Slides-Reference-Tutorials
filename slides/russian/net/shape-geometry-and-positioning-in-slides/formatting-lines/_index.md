@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование строк презентации с помощью Aspose.Slides .NET Tutorial
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Slides для .NET упрощает процесс программной
 Вы можете получить временную лицензию [Временная лицензия Aspose.Slides](https://purchase.aspose.com/temporary-license/).
 ### В5: Где я могу приобрести Aspose.Slides для .NET?
 Вы можете купить продукт у [Покупка Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

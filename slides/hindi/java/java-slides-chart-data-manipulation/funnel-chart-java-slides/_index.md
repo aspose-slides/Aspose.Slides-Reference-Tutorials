@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में फ़नल चार्ट
-
 
 ## Aspose.Slides for Java में फ़नल चार्ट बनाने का परिचय
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### क्या मैं चार्ट को विभिन्न प्रारूपों में निर्यात कर सकता हूँ, जैसे कि PDF या छवि?
 
 हां, Aspose.Slides for Java आपको फ़नल चार्ट के साथ प्रेजेंटेशन को PDF, इमेज फॉर्मेट और अन्य सहित विभिन्न फॉर्मेट में एक्सपोर्ट करने की अनुमति देता है। आप इसका उपयोग कर सकते हैं `SaveFormat` प्रस्तुति को सहेजते समय वांछित आउटपुट प्रारूप निर्दिष्ट करने के लिए विकल्प।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

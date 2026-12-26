@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt ảnh và bố cục của Java Slides
-
 
 Bạn có muốn thổi hồn vào bài thuyết trình của mình và tạo các slide hấp dẫn bằng Java không? Aspose.Slides for Java chính là giải pháp dành cho bạn. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách làm chủ hoạt ảnh và bố cục slide Java, đảm bảo bài thuyết trình của bạn nổi bật hơn so với phần còn lại.
 
@@ -50,11 +43,3 @@ Tối ưu hóa bài thuyết trình Java của bạn với Aspose.Slides for Jav
 Tối ưu hóa bài thuyết trình của bạn với chuỗi hoạt ảnh trong Aspose.Slides for Java. Làm theo hướng dẫn từng bước của chúng tôi với các ví dụ về mã nguồn để tạo hoạt ảnh PowerPoint hấp dẫn.
 ### [Hoạt hình các phần tử chuỗi trong Java Slides](./animating-series-elements-java-slides/)
 Tìm hiểu cách tạo hiệu ứng hoạt hình cho các thành phần chuỗi trong slide PowerPoint bằng Aspose.Slides for Java. Thực hiện theo hướng dẫn từng bước toàn diện này với mã nguồn để nâng cao bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια διαχείρισης μακροεντολών VBA του PowerPoint για το Aspose.Slides Python
 
 Εξασκηθείτε στον χειρισμό μακροεντολών VBA με τα λεπτομερή εκπαιδευτικά μας σεμινάρια Aspose.Slides για προγραμματιστές Python. Αυτοί οι ολοκληρωμένοι οδηγοί δείχνουν πώς να εξάγετε, να διατηρείτε, να τροποποιείτε και να διαχειρίζεστε έργα VBA και μακροεντολές σε παρουσιάσεις PowerPoint μέσω προγραμματισμού. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Python για συνηθισμένα σενάρια διαχείρισης μακροεντολών, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να χειρίζονται αποτελεσματικά παρουσιάσεις που περιέχουν κώδικα αυτοματισμού, διατηρώντας παράλληλα τα κατάλληλα στοιχεία ελέγχου ασφαλείας.
@@ -35,11 +30,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

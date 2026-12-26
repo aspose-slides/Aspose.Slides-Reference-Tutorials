@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 跳過 PowerPoint 匯出中的 JavaScript 鏈接
 
 ## 介紹
@@ -140,11 +135,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/JavaScriptLink-out.pptx", slides.export.儲存�
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides 之旅，釋放 PowerPoint 簡報的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

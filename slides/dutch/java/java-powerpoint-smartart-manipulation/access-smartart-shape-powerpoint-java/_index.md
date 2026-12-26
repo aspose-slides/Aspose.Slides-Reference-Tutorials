@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot SmartArt-vormen in PowerPoint met behulp van Java
 
 ## Invoering
@@ -92,11 +86,3 @@ Ja, u kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
 Ja, u kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspose.com/c/slides/11).
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Slides voor Java?  
 U kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

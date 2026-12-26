@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول عمليات ملفات PowerPoint باستخدام Aspose.Slides لـ Java
 
 توفر دروسنا التعليمية حول عمليات العروض التقديمية إرشادات شاملة للتعامل مع ملفات PowerPoint برمجيًا باستخدام Java. اتبع هذه الإرشادات خطوة بخطوة لتتعلم كيفية إنشاء عروض تقديمية جديدة، وفتح ملفات موجودة من مصادر مختلفة، وحفظها بتنسيقات مختلفة، والتحويل بين أنواع العروض التقديمية الشائعة. تتضمن هذه الدروس العملية أمثلة برمجية شاملة لتحويل الملفات، وإدارة خصائص العروض التقديمية، وتقنيات التحسين لبناء تطبيقات معالجة PowerPoint فعّالة باستخدام Java.
@@ -137,11 +132,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

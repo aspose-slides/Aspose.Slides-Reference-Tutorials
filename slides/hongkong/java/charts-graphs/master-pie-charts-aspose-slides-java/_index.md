@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的圓餅圖
 
 ## 介紹
@@ -181,11 +176,3 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 - **購買**：透過以下方式取得許可證 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：從免費試用開始或申請臨時許可證以延長使用期限。
 - **支援**：在 Aspose 論壇上尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

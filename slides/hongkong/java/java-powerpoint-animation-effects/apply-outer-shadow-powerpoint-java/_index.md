@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中套用外陰影
 
 ## 介紹
@@ -129,11 +123,3 @@ presentation.save("output.pptx", SaveFormat.Pptx);
 
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 您可以參考 [文件](https://reference.aspose.com/slides/java/) 了解詳細的 API 參考並探索 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 以獲得社區支持和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

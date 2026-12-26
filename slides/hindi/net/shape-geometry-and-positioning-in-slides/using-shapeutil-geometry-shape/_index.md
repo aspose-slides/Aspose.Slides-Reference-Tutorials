@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ShapeUtil के साथ ज्यामिति आकृतियों में महारत हासिल करें - Aspose.Slides .NET
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Slides मुख्य रूप से .NET भाषाओं का �
 समुदाय सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/slides/11).
 ### क्या मैं Aspose.Slides for .NET के लिए अस्थायी लाइसेंस खरीद सकता हूँ?
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

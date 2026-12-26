@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj tworzenie tabel w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 W dzisiejszym dynamicznym środowisku zawodowym tworzenie atrakcyjnych wizualnie i dobrze zorganizowanych slajdów jest niezbędne. **Aspose.Slides dla Java**możesz zautomatyzować tworzenie i formatowanie tabel w prezentacjach PowerPoint, oszczędzając czas i poprawiając jakość prezentacji.
@@ -176,11 +171,3 @@ A4: Duże prezentacje mogą zużywać znaczną ilość pamięci. Optymalizuj, od
 
 **P5: Jak zastosować formatowanie warunkowe do komórek tabeli w programie PowerPoint za pomocą Aspose.Slides?**
 A5: Mimo że bezpośrednie wsparcie formatowania warunkowego, takie jak w programie Excel, nie jest dostępne, można wykorzystać logikę w kodzie, aby sformatować komórki na podstawie warunków, zmieniając programowo style lub kolory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

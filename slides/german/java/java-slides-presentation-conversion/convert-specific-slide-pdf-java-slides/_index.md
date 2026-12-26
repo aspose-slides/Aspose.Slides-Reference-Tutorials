@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie eine bestimmte Folie in Java Slides in PDF
-
 
 ## Einführung zum Konvertieren bestimmter Folien in PDF in Java Slides
 
@@ -115,11 +108,3 @@ Sie können das Erscheinungsbild der konvertierten PDF-Datei anpassen, indem Sie
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Slides für Java?
 
 Ausführliche Dokumentation und Codebeispiele finden Sie auf der Dokumentationsseite von Aspose.Slides für Java [Hier](https://reference.aspose.com/slides/java/). Erkunden Sie die Dokumentation, um weitere Funktionen und Anwendungsfälle zu entdecken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

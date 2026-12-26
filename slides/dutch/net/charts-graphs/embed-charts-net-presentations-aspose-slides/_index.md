@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken in .NET-presentaties insluiten met Aspose.Slides voor effectieve datavisualisatie
 
 ## Invoering
@@ -99,11 +94,3 @@ Laten we de stappen doornemen om een grafiek te maken en toe te voegen aan uw pr
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

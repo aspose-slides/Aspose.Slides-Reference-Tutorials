@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie eine PowerPoint-Präsentation mit benutzerdefinierten Schriftarteinstellungen mithilfe von Aspose.Slides für .NET
 
 ## Einführung
@@ -172,11 +167,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PowerPoint-Präsentationen mit be
 - **Kostenlose Testversion**: [30 Tage kostenlos testen](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

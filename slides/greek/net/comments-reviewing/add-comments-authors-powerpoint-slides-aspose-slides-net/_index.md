@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σχόλια και συγγραφείς σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -87,11 +82,3 @@ using (Presentation pres = new Presentation())
 // Προσθήκη συγγραφέα για τα σχόλια
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

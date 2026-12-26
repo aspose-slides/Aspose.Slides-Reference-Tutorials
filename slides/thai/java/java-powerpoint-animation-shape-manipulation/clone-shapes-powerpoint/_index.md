@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนรูปร่างใน PowerPoint
 
 ## การแนะนำ
@@ -65,11 +59,3 @@ srcPres.save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถโคลนสไลด์ ข้อความ รูปภาพ และองค์ประกอบอื่นๆ ภายในงานนำเสนอ PowerPoint ได้โดยใช้ Aspose.Slides สำหรับ Java
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลด Aspose.Slides สำหรับ Java เวอร์ชันทดลองใช้งานฟรีได้จาก [เว็บไซต์](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

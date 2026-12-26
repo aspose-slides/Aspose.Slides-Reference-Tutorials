@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esempio di verifica della password in Java Slides
-
 
 ## Introduzione all'esempio di controllo della password in Java Slides
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Dove posso trovare ulteriore documentazione su Aspose.Slides per Java?
 
 È possibile trovare la documentazione completa per Aspose.Slides per Java sul sito Web di Aspose [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

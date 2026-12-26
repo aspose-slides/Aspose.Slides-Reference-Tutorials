@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di grafici master in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -219,11 +214,3 @@ R: Sì, i grafici creati utilizzando Aspose.Slides sono compatibili con diverse 
 
 **D: Come posso personalizzare ulteriormente l'aspetto del mio grafico?**
 A: Esplora la documentazione di Aspose.Slides per opzioni di personalizzazione avanzate, come schemi di colori e formattazione delle etichette dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

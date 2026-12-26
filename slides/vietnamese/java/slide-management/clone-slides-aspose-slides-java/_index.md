@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sao chép các slide trong bài thuyết trình Java bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A: Có, hãy lặp lại bộ sưu tập slide nguồn và thêm bản sao vào 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình với Aspose.Slides for Java và nâng cao khả năng quản lý bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

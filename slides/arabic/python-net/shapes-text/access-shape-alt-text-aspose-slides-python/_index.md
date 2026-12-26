@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى نص بديل للشكل في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك نحو أتمتة عروضك التقديمية وتحسينها باستخدام Aspose.Slides، ولا تتردد في التواصل مع المجتمع للحصول على الدعم أو مشاركة قصص نجاحك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

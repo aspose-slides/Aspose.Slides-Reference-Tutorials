@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generatie van diaminiaturen
-
 
 ## Invoering:
 
@@ -45,11 +38,3 @@ Leer hoe u miniatuurafbeeldingen van PowerPoint-dia's genereert met Aspose.Slide
 Genereer miniaturen van dia's met notities met Aspose.Slides voor .NET. Leer stap voor stap hoe u notities extraheert, miniaturen maakt en uw PowerPoint-bewerking verbetert. 
 ### [Genereer een miniatuur met aangepaste afmetingen](./generate-thumbnail-with-custom-dimensions/)
 Leer hoe je miniaturen op maat in dia's kunt genereren met Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode. Verrijk je presentaties met boeiende beelden. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

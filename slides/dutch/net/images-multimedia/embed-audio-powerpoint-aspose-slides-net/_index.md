@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio in PowerPoint-dia's insluiten met Aspose.Slides .NET: een complete handleiding
 
 ## Invoering
@@ -176,11 +171,3 @@ Om je vaardigheden verder te ontwikkelen, kun je experimenteren met andere multi
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om Aspose.Slides voor .NET in uw projecten te gebruiken en meeslepende PowerPoint-presentaties te maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่ารูปภาพเป็นพื้นหลังใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A: แน่นอน คุณสามารถปรับแต่งสไ�
 - **สนับสนุน:** [เข้าร่วมฟอรัมชุมชนเพื่อขอความช่วยเหลือ](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมเพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วย Aspose.Slides สำหรับ Java แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

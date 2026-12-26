@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação do PowerPoint com Aspose.Slides .NET: criando e salvando apresentações
 
 ## Introdução
@@ -156,11 +151,3 @@ R5: Sim, você pode acessar fóruns da comunidade e canais de suporte oficiais p
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada para dominar a automação do PowerPoint com o Aspose.Slides para .NET e eleve seus recursos de apresentação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

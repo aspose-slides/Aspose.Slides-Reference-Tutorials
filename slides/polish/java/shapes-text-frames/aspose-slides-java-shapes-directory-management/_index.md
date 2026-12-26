@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia prezentacji za pomocą Aspose.Slides Java: dodawanie kształtów i zarządzanie katalogami
 
 Witamy w kompleksowym przewodniku po korzystaniu z Aspose.Slides for Java! Jeśli masz problemy z programowym tworzeniem prezentacji lub efektywnym zarządzaniem katalogami, ten samouczek pokaże Ci, jak dodawać kształty, takie jak elipsy, do slajdów, zapewniając jednocześnie bezproblemową obsługę katalogów. Do końca tego przewodnika opanujesz korzystanie z Aspose.Slides Java, aby ulepszyć swój przepływ pracy tworzenia prezentacji.
@@ -214,11 +209,3 @@ Optymalizacja wykorzystania Aspose.Slides Java jest kluczowa:
 W tym samouczku opanowałeś sposób tworzenia katalogów, jeśli nie istnieją, i dodawania kształtów elipsy do slajdów prezentacji za pomocą Aspose.Slides dla Java. Te umiejętności mogą znacznie usprawnić sposób automatyzacji i zarządzania prezentacjami. 
 
 Następne kroki? Spróbuj zintegrować te funkcje w większym projekcie lub zbadaj bardziej zaawansowane możliwości Aspose.Slides dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

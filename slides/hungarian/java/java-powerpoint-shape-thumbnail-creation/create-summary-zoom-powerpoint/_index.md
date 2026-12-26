@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összefoglaló zoom létrehozása PowerPointban
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [w
 Ideiglenes jogosítványt igényelhet a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 ### Hol találok további példákat és támogatást az Aspose.Slides for Java-hoz?
 További példákat találhat és segítséget kérhet a következő címen: [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

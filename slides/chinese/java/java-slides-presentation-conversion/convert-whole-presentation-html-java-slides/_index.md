@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中将整个演示文稿转换为 HTML
-
 
 ## Java 幻灯片中将整个演示文稿转换为 HTML 的简介
 
@@ -125,11 +118,3 @@ finally
 ### 我可以转换特定的幻灯片而不是整个演示文稿吗？
 
 是的，您可以在保存演示文稿之前，通过在代码中选择特定的幻灯片来转换它们。这样您就可以控制哪些幻灯片要转换为 HTML。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

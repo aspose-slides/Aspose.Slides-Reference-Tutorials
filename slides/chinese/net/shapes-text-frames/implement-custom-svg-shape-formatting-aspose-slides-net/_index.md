@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for .NET 中实现自定义 SVG 形状格式
 
 ## 介绍
@@ -96,11 +91,3 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
     // 根据索引分配唯一 ID
     svgShape.Id = string.Format("shape-{0}\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il clic sul collegamento ipertestuale della macro in Aspose.Slides per .NET
-
 
 Nel mondo dello sviluppo software moderno, la creazione di presentazioni dinamiche e interattive è un aspetto fondamentale. Aspose.Slides per .NET è una potente libreria che consente di lavorare con le presentazioni in modo fluido. Che si tratti di una presentazione aziendale o di una presentazione didattica, la possibilità di impostare clic sui collegamenti ipertestuali macro può migliorare notevolmente l'esperienza utente. In questa guida dettagliata, vi guideremo attraverso il processo di impostazione di un clic sui collegamenti ipertestuali macro utilizzando Aspose.Slides per .NET. 
 
@@ -114,11 +107,3 @@ Sì, puoi personalizzare l'aspetto di AutoShape modificandone le proprietà, com
 
 ### Dove posso trovare assistenza o supporto per Aspose.Slides per .NET?
 Se riscontri problemi o hai domande, puoi cercare aiuto sul forum di supporto di Aspose [Qui](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des polices intégrées dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -77,11 +71,3 @@ Oui, l’intégration de polices peut légèrement augmenter la taille du fichie
 Aspose.Slides pour Java prend en charge l'intégration de polices TrueType, qui couvrent une large gamme de polices couramment utilisées dans les présentations.
 ### Puis-je intégrer des polices par programmation à l'aide d'Aspose.Slides pour Java ?
 Oui, comme démontré dans ce didacticiel, vous pouvez intégrer des polices par programmation à l’aide de l’API Aspose.Slides pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

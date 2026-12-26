@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 幻灯片中的字体自定义
 探索使用 Aspose.Slides Python 库轻松增强演示文稿文本样式的强大功能。本指南将指导您如何在形状内设置字体属性，让您的幻灯片更具视觉吸引力。
 
@@ -171,11 +166,3 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/python-net/)
 - [下载 Aspose.Slides for Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

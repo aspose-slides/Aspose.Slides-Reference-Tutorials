@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint-automatisering onder de knie krijgen: laden en animeren met Aspose.Slides
 
 ## Invoering
@@ -161,11 +156,3 @@ A5: Ontdek de officiële [Aspose.Slides-documentatie](https://reference.aspose.c
 - **Steun**: [Aspose Forum voor Dia's](https://forum.aspose.com/c/slides/11)
 
 Veel plezier met automatiseren! Ontdek de mogelijkheden van Aspose.Slides en breng je presentaties programmatisch tot leven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

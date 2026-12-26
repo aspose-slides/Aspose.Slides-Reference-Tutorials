@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Standaardlettertypen instellen in HTML- en PDF-exporten met Aspose.Slides Python
 
 ## Invoering
@@ -175,11 +170,3 @@ A: Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPS en ODP, 
 - **Gratis proefperiode**: [Aan de slag met een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan File Excel dalam Slide PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Dalam dunia yang berpusat pada data saat ini, mengintegrasikan spreadsheet ke dalam presentasi secara efektif sangatlah penting. Panduan ini akan menunjukkan kepada Anda cara menyematkan file Microsoft Excel sebagai objek Object Linking and Embedding (OLE) menggunakan pustaka Aspose.Slides for Java yang canggih.
@@ -191,11 +186,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menanamkan file Excel 
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menguji Aspose.Slides
 - **Lisensi Sementara**: Dapatkan lisensi sementara di sini: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dengan komunitas untuk mendapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्केलिंग फैक्टर थंबनेल बनाएं
 
 ## परिचय
@@ -74,11 +68,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Scaling Factor Thumbnail_out.p
 आप Java के लिए Aspose.Slides यहाँ से खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### क्या मुझे Java के लिए Aspose.Slides का उपयोग करने के लिए अस्थायी लाइसेंस की आवश्यकता है?
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

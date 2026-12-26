@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és formázhat téglalapot PowerPointban az Aspose.Slides for Python használatával
 ## Bevezetés
 Előfordult már, hogy gyorsan kellett egyéni alakzatokat hozzáadnod a PowerPoint-bemutatóidhoz, de az automatizálás hiányával küzdesz? Ha eleged van a téglalapok diánkénti manuális formázásából, akkor ez az oktatóanyag megmenti a helyzetet. Az "Aspose.Slides for Python" segítségével automatizáljuk a téglalap alakzatok hozzáadását és formázását mindössze néhány sornyi kóddal. Az útmutató végére elsajátítod a következőket:
@@ -90,11 +85,3 @@ Ezután formázást alkalmazunk a téglalap alakra, beleértve a kitöltőszínt
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

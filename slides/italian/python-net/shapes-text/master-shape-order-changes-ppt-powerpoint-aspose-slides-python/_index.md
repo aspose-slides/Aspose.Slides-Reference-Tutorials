@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le modifiche dell'ordine delle forme in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -175,11 +170,3 @@ A5: Utilizza le API per connettere le funzionalità di Aspose.Slides alla tua in
 - [Prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

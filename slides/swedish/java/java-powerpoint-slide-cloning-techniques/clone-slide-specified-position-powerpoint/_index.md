@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild på angiven position i PowerPoint
 
 ## Introduktion
@@ -88,11 +82,3 @@ Du kan få en tillfällig licens från [Asposes webbplats](https://purchase.aspo
 Aspose.Slides erbjuder robusta funktioner, omfattande dokumentation och utmärkt support, vilket gör det till ett föredraget val för PowerPoint-manipulationer.
 ### Var kan jag hitta fler handledningar om Aspose.Slides?
 Kolla in [dokumentation](https://reference.aspose.com/slides/java/) för omfattande handledningar och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ नोट्स में हेडर और फ़ुटर का प्रबंधन करना
-
 
 आज के डिजिटल युग में, आकर्षक और जानकारीपूर्ण प्रस्तुतियाँ बनाना एक महत्वपूर्ण कौशल है। इस प्रक्रिया के भाग के रूप में, आपको अक्सर अतिरिक्त संदर्भ और जानकारी प्रदान करने के लिए अपने नोट्स स्लाइड में हेडर और फ़ुटर शामिल करने की आवश्यकता हो सकती है। Aspose.Slides for .NET एक शक्तिशाली उपकरण है जो आपको आसानी से नोट्स स्लाइड में हेडर और फ़ुटर सेटिंग प्रबंधित करने में सक्षम बनाता है। इस चरण-दर-चरण मार्गदर्शिका में, हम यह पता लगाएंगे कि Aspose.Slides for .NET का उपयोग करके इसे कैसे प्राप्त किया जाए।
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### क्या .NET उपयोगकर्ताओं के लिए Aspose.Slides हेतु तकनीकी सहायता उपलब्ध है?
 हां, आप Aspose समुदाय और विशेषज्ञों से समर्थन और सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

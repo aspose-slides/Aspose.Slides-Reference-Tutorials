@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken en aanpassen van tabellen in PowerPoint onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -204,11 +199,3 @@ Klaar om verder te gaan? Probeer deze functies uit in je volgende project of ont
 ## Bronnen
 - [Officiële Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides productpagina](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

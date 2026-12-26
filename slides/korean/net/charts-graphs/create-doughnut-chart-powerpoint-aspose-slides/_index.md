@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 도넛형 차트를 만드는 방법
 효과적인 데이터 표현을 위해서는 시각적으로 매력적인 차트를 만드는 것이 필수적입니다. 도넛 차트는 전체의 일부를 보여주는 데 적합하여 백분율 기반 데이터 시각화에 이상적입니다. 이 튜토리얼에서는 강력한 Aspose.Slides for .NET 라이브러리를 사용하여 PowerPoint에서 동적 도넛 차트를 만드는 방법을 안내합니다.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## 결론
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 PowerPoint에서 동적 도넛형 차트를 만드는 방법을 배우게 됩니다. 이 강력한 라이브러리는 광범위한 사용자 지정을 지원하여 프레젠테이션 요구 사항에 맞게 차트를 정확하게 맞춤 설정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

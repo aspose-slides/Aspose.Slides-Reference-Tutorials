@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera presentationsegenskaper i Java Slides
-
 
 ## Introduktion till att uppdatera presentationsegenskaper i Java Slides
 
@@ -120,11 +113,3 @@ Ja, Aspose.Slides för Java kan användas för både personliga och kommersiella
 ### Hur kan jag komma åt dokumentationen för Aspose.Slides för Java?
 
 Du kan komma åt dokumentationen för Aspose.Slides för Java genom att besöka följande länk: [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

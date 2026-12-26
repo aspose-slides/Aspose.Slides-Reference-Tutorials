@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터링: 프레젠테이션에서 OLE 개체 데이터 추출
 
 오늘날의 디지털 환경에서는 프레젠테이션을 효율적으로 관리하는 것이 매우 중요합니다. 특히 스프레드시트나 PowerPoint 슬라이드 내의 문서와 같은 내장 객체를 다룰 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 프레젠테이션 파일을 로드하고, 콘텐츠에 접근하고, 내장된 OLE(Object Linking and Embedding) 객체에서 데이터를 원활하게 추출하는 방법을 안내합니다.
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/java/)
 
 이 튜토리얼에서는 Java용 Aspose.Slides를 사용하여 프레젠테이션 내의 OLE 개체를 관리하는 방법을 알려주고, 복잡한 파일 유형을 처리하는 작업 흐름을 간소화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

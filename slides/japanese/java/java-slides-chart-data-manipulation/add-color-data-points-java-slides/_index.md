@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのデータポイントに色を追加する
-
 
 ## Javaスライドでデータポイントに色を追加する方法の紹介
 
@@ -125,11 +118,3 @@ finally
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 
 Aspose.Slides for Javaの使用に関する詳細な例とドキュメントは、 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) Webサイト。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

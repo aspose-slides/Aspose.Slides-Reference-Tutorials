@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: установка и получение номеров слайдов
 
 ## Введение
@@ -163,11 +158,3 @@ presentation.save(dataDir + "Set_Slide_Number_out.pptx", com.aspose.slides.SaveF
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете хорошо подготовлены к работе с нумерацией слайдов в ваших приложениях Java с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

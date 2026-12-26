@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie dynamische Präsentationen mit Aspose.Slides Zoom Frames
 
 ## Einführung
@@ -97,11 +91,3 @@ Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) fü
 Sie können eine temporäre Lizenz erwerben [Hier](https://purchase.aspose.com/temporary-license/).
 ### F: Wo kann ich die Vollversion von Aspose.Slides für .NET kaufen?
 Sie können die Vollversion erwerben [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Légende de la taille de police dans les diapositives Java
-
 
 ## Introduction à la légende de taille de police dans les diapositives Java
 
@@ -143,11 +136,3 @@ Ici, nous désactivons la mise à l'échelle automatique des axes et spécifions
 ### Où puis-je trouver plus d'informations et de documentation sur Aspose.Slides ?
 
 Vous trouverez une documentation complète et des références API pour Aspose.Slides pour Java sur le site web de documentation d'Aspose. Visitez [ici](https://reference.aspose.com/slides/java/) pour des informations détaillées sur l'utilisation de la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

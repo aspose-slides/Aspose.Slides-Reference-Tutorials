@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Teks dengan Efek Bayangan di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat kotak teks dengan efek bayangan luar yang disesuaikan, yang memberikan elemen presentasi Anda kedalaman visual dan gaya yang lebih profesional. Dengan menyesuaikan parameter seperti radius buram, arah, jarak, dan warna, Anda dapat memperoleh efek bayangan canggih yang meningkatkan daya tarik visual slide Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/shadow-effects" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET menggunakan salah satu metode berikut:
@@ -46,11 +35,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memanip
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

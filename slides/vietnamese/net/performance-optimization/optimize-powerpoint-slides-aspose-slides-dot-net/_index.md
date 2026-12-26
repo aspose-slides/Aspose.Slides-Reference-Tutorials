@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa Slide PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã được trang bị kiến thức để tối ưu hóa kích thước slide bằng Aspose.Slides .NET, hãy tiếp tục và tạo các bài thuyết trình nổi bật!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

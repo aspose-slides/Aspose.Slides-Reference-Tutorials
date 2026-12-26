@@ -66,11 +66,6 @@ url: /cs/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak animovat PowerPoint pomocí Aspose.Slides v Javě – Načtěte a animujte prezentace bez námahy
 
 ## Úvod
@@ -326,17 +321,8 @@ S Aspose.Slides pro Javu můžete:
 **Testováno s:** Aspose.Slides for Java 25.4 (jdk16)  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [aspose slides maven - Ovládání pokročilých animací snímků v Javě](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Vytvořit dynamický PowerPoint v Javě – Průvodce typy animací Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Ovládněte Aspose.Slides Java pro dynamické PowerPoint prezentace: Kompletní průvodce](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

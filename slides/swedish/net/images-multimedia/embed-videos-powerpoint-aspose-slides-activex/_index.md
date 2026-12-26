@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in videor i PowerPoint med hjälp av Aspose.Slides och ActiveX-kontroller: En steg-för-steg-guide
 
 ## Introduktion
@@ -175,11 +170,3 @@ Den här handledningen behandlade hur man skapar en PowerPoint-mall, klonar bild
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att skapa dynamiska presentationer idag med Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

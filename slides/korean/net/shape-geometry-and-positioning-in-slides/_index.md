@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용한 슬라이드의 모양 기하학 및 위치 지정
-
 
 ## 소개
 
@@ -59,11 +52,3 @@ Aspose.Slides를 사용하여 조명 리그 데이터를 프레젠테이션 슬�
 Aspose.Slides를 사용하여 효과적인 베벨 데이터로 프레젠테이션 슬라이드를 개선하는 방법을 알아보세요. 단계별 지침과 샘플 코드가 포함된 종합 가이드입니다.
 ### [Aspose.Slides를 사용하여 프레젠테이션 슬라이드에서 모양 숨기기](./hiding-shapes/)
 Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드에서 도형을 숨기는 방법을 알아보세요. 소스 코드, FAQ, 동적 프레젠테이션을 위한 모범 사례가 담긴 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operasi Penyimpanan PowerPoint Java
-
 
 ## Perkenalan
 
@@ -40,11 +33,3 @@ Pelajari cara menyimpan presentasi PowerPoint ke dalam file secara terprogram me
 Pelajari cara menyimpan presentasi PowerPoint ke aliran menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah kami untuk integrasi yang lancar.
 ### [Simpan PowerPoint dengan Kata Sandi](./save-powerpoint-with-password/)
 Pelajari cara menambahkan proteksi kata sandi ke presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Amankan slide Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

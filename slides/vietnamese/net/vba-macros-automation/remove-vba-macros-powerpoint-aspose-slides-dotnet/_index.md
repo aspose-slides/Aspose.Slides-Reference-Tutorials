@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa Macro VBA khỏi PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu Aspose](https://reference.
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

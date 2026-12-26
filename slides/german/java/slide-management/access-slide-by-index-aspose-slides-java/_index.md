@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf Folien nach Index mit Aspose.Slides für Java
 
 ## Einführung
@@ -188,11 +183,3 @@ Bereit, tiefer einzutauchen? Experimentieren Sie noch heute mit Aspose.Slides in
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

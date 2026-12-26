@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar los nodos secundarios personalizados de SmartArt en PowerPoint con Aspose.Slides para Python
 
 En los dinámicos entornos empresariales y educativos actuales, crear gráficos visualmente atractivos y bien estructurados es esencial para una comunicación eficaz. Tanto si eres un profesional corporativo como un educador, dominar herramientas como PowerPoint puede mejorar significativamente tus habilidades de presentación. Manipular nodos secundarios dentro de gráficos SmartArt puede ser un desafío y requerir mucho tiempo. Este tutorial te guiará en el uso de Aspose.Slides para Python para simplificar este proceso y permitir una personalización fluida de SmartArt.
@@ -173,11 +168,3 @@ Has aprendido a manipular eficazmente los nodos secundarios de SmartArt con Aspo
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con esta guía, dominarás la manipulación de SmartArt en PowerPoint con Aspose.Slides para Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

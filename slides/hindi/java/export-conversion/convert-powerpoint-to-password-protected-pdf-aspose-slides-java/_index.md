@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint को पासवर्ड-संरक्षित PDF में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -123,11 +118,3 @@ Aspose.Slides for Java की अन्य कार्यक्षमताओ�
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

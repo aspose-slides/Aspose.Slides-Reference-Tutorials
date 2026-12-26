@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ล็อคอัตราส่วนภาพในตาราง PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 ในโลกของงานนำเสนอที่เปลี่ยนแปลงตลอดเวลาในปัจจุบัน การรักษาการออกแบบที่สม่ำเสมอถือเป็นสิ่งสำคัญสำหรับการนำเสนอสไลด์ที่ดูเป็นมืออาชีพ ความท้าทายทั่วไปอย่างหนึ่งที่นักพัฒนามักเผชิญเมื่อทำงานกับ PowerPoint โดยใช้ C# คือการปรับรูปร่างของตารางในขณะที่รักษาอัตราส่วนภาพไว้ คู่มือนี้จะแสดงวิธีการล็อกหรือปลดล็อกอัตราส่วนภาพของรูปร่างตารางในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides .NET เพื่อให้แน่ใจว่าตารางของคุณจะดูสมบูรณ์แบบทุกครั้ง
@@ -108,11 +103,3 @@ A5: เพิ่มประสิทธิภาพโดยประมวล�
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 เริ่มต้นการเดินทางสู่การสร้างงานนำเสนอระดับมืออาชีพด้วย Aspose.Slides และสำรวจคุณสมบัติอันทรงพลังทั้งหมดของมัน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

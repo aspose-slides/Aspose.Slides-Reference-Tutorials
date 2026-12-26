@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Seluruh Presentasi ke HTML di Slide Java
-
 
 ## Pengantar Konversi Seluruh Presentasi ke HTML di Slide Java
 
@@ -125,11 +118,3 @@ Ya, Aspose.Slides untuk Java mendukung berbagai format output, termasuk PDF, PPT
 ### Bisakah saya mengonversi slide tertentu dan bukan keseluruhan presentasi?
 
 Ya, Anda dapat mengonversi slide tertentu dengan memilihnya dalam kode sebelum menyimpan presentasi. Ini memberi Anda kendali atas slide mana yang akan dikonversi ke HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

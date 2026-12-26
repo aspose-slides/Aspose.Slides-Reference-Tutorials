@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeld- en videomanipulatie in dia's
-
 
 ## Inleiding tot beeld- en videomanipulatie in Aspose.Slides
 
@@ -34,7 +27,6 @@ In deze tutorial verdiepen we ons in de complexiteit van beeld- en videomanipula
 - Animatie en overgangen: duik in de wereld van animaties en overgangen en ontdek hoe u afbeeldingen en video's kunt gebruiken om boeiende visuele sequenties te maken.
 
 Aan het einde van deze tutorial heb je een solide basis in het gebruik van Aspose.Slides om afbeeldingen en video's in je presentaties te bewerken en zo de visuele aantrekkingskracht en betrokkenheid van je content te vergroten. Of je nu een ontwikkelaar bent die zakelijke presentaties wil verbeteren of een docent die op zoek is naar innovatieve manieren om concepten over te brengen, deze tutorial is jouw toegangspoort tot het benutten van de mogelijkheden van multimedia in slides.
-
 
 ## Tutorials over beeld- en videomanipulatie in dia's
 ### [Miniatuur maken met grenzen voor vorm in Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Leer hoe u uw presentatieslides kunt verbeteren door ingesloten videoframes toe 
 Leer hoe u ingesloten bestandsgegevens uit OLE-objecten in PowerPoint-presentaties kunt extraheren met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding met broncode om ingesloten gegevens naadloos op te halen en te verwerken.
 ### [Vormen vullen met een verloop in presentatieslides met Aspose.Slides](./filling-shapes-gradient/)
 Leer hoe u uw presentatieslides kunt verbeteren met boeiende verlopen met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding met volledige broncode om vormen te vullen met verlopen, van lineair tot radiaal, en zo diepte en dimensie toe te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

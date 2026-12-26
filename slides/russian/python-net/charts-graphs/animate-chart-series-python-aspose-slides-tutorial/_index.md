@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Анимация серии диаграмм PowerPoint с использованием Python
 
 ## Введение
@@ -158,11 +153,3 @@ A5: Проверьте индексы элементов и типы эффек�
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии на [Загрузки Aspose](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия:** Подайте заявку на временную лицензию на их [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Получите помощь от сообщества на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir con tamaño personalizado en diapositivas de Java
-
 
 ## Introducción a la conversión con tamaño personalizado en diapositivas de Java
 
@@ -145,11 +138,3 @@ La posición de las notas en la imagen TIFF se puede configurar mediante el `set
 ### ¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?
 
 Para obtener documentación detallada e información adicional sobre Aspose.Slides para Java, visita la documentación: [Referencia de la API de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

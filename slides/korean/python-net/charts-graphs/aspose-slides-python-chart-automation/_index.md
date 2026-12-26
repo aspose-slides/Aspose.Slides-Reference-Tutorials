@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 차트 생성 자동화: 완벽한 가이드
 
 ## Python용 Aspose.Slides를 사용하여 차트 레이아웃을 만들고 검증하는 방법
@@ -157,11 +152,3 @@ Python용 Aspose.Slides를 시작하려면:
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Python용 Aspose.Slides를 탐색하고 프레젠테이션 기술을 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

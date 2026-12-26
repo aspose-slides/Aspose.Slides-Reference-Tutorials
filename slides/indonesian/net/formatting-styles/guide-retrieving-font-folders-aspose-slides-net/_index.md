@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Folder Font di Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Mengapa tidak mencoba menerapkan solusi ini dalam proyek presentasi Anda berikut
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda kini siap mengelola direktori font dengan Aspose.Slides for .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

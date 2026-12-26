@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งฟอนต์ในสไลด์ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Python
 ค้นพบพลังแห่งการปรับปรุงรูปแบบข้อความในงานนำเสนอของคุณได้อย่างง่ายดายด้วยไลบรารี Aspose.Slides สำหรับ Python คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าคุณสมบัติแบบอักษรภายในรูปร่างเพื่อทำให้สไลด์ของคุณดูน่าสนใจ
 
@@ -171,11 +166,3 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

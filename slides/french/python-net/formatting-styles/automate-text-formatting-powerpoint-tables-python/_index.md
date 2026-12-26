@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la mise en forme du texte des tableaux PowerPoint avec Python et Aspose.Slides
 ## Introduction
 Vous en avez assez d'ajuster manuellement la mise en forme du texte dans les tableaux de vos présentations PowerPoint ? Qu'il s'agisse de modifier la taille des polices, d'aligner le texte ou de définir l'alignement vertical, ces tâches manuelles peuvent être chronophages et sujettes aux erreurs. Dans ce tutoriel, nous allons découvrir comment automatiser la mise en forme du texte dans des colonnes spécifiques d'un tableau grâce à Aspose.Slides pour Python, une bibliothèque puissante qui simplifie ces tâches avec précision.
@@ -133,11 +128,3 @@ Prêt à appliquer ces techniques ? Essayez d'intégrer la solution dans votre 
    - Aspose.Slides est conçu pour les présentations PowerPoint ; pensez à utiliser Aspose.Cells pour les tâches liées à Excel.
 4. **Comment gérer efficacement les grands tableaux avec Aspose.Slides ?**
    - Traitez les données par blocs et optimisez l'utilisation des ressources en fermant rapidement les objets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

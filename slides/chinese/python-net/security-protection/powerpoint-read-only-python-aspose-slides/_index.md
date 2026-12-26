@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 将 PowerPoint 设置为只读并计算幻灯片数量
 
 ## 介绍
@@ -81,11 +76,3 @@ class ReadWriteProtection:
             presentation.protection_manager.set_write_protection(self.password)
             presentation.save(f"{output_directory}/save_as_read_only_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

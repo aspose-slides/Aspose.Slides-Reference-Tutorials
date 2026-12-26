@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ouvrir une présentation protégée par mot de passe dans Java Slides
-
 
 ## Introduction à l'ouverture d'une présentation protégée par mot de passe dans les diapositives Java
 
@@ -121,11 +114,3 @@ Aspose.Slides permet de définir et de modifier le mot de passe d'une présentat
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.Slides pour Java ?
 
 Vous trouverez une documentation complète et des exemples supplémentaires dans le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) et sur le [Forum Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

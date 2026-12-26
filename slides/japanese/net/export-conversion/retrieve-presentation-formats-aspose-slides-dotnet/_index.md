@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してプレゼンテーション ファイル形式を取得する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.Slides for .NET を使用してプレゼンテーションドキュメン
 - **サポート**： [Aspose フォーラム - スライド](https://forum.aspose.com/c/slides/11) 
 
 Aspose.Slides を使いこなして、.NET での自動プレゼンテーション管理の可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

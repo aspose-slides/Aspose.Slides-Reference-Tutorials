@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET - OLE オブジェクト データの抽出チュートリアル
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slidesのドキュメントをご覧ください [ここ](https://referen
 はい、無料試用版を入手できます [ここ](https://releases。aspose.com/).
 ### Aspose.Slides 関連のクエリのサポートを受けるにはどうすればよいですか?
 Aspose.Slides サポートフォーラムをご覧ください [ここ](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

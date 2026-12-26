@@ -57,11 +57,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 建立圖表
 
 建立專業的簡報並加入動態圖表對於需要快速、有效資料視覺化的任何人都至關重要——無論您是自動化報告產生的開發者，或是呈現複雜資料集的分析師。在本教學中，您將學習 **如何建立圖表** 物件、在 PowerPoint 投影片中加入群組柱狀圖，並使用 Aspose.Slides for Java 驗證版面配置。
@@ -275,12 +270,3 @@ A: 確保投影片索引存在（`pres.getSlides().get_Item(0)`），且圖表�
 - [如何使用 Aspose.Slides for Java 為 PowerPoint 新增圖表：一步步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [在 Java 中建立動畫 PowerPoint – 使用 Aspose.Slides 動畫化 PowerPoint 圖表](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [如何在 Java 中使用 Aspose.Slides 建立群組柱狀圖](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

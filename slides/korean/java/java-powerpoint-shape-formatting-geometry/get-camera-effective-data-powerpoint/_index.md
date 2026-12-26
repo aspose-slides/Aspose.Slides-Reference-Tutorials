@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 카메라 유효 데이터 가져오기
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Slides는 .NET을 포함한 여러 프로그래밍 언어로 제공되지
 네, 상업용 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
 ### Java용 Aspose.Slides에 대한 문서는 어디에서 찾을 수 있나요?
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

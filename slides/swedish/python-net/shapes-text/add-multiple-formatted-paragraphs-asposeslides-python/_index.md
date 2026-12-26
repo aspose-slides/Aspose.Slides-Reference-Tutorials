@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till och formaterar flera stycken i PowerPoint med hjälp av Aspose.Slides för Python
 
 Att skapa dynamiska och visuellt tilltalande PowerPoint-presentationer kan förbättras avsevärt genom att programmatiskt lägga till och formatera text. Den här handledningen guidar dig genom att använda Aspose.Slides för Python för att lägga till flera stycken med anpassad formatering till dina bilder, vilket effektiviserar skapandet av presentationer eller applikationsintegrationen.
@@ -177,11 +172,3 @@ A5: Använd resurshanteringstekniker, som att kassera objekt när de inte längr
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://docs.aspose.com/slides/python/)
 - **GitHub-exempel**Utforska kodexempel på Asposes GitHub-arkiv.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

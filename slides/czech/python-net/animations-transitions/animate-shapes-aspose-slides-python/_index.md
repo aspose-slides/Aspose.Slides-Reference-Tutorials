@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animace tvarů v prezentacích pomocí Aspose.Slides a Pythonu: Podrobný návod
 
 ## Zavedení
@@ -184,11 +179,3 @@ Chcete-li dále prozkoumat možnosti knihovny Aspose.Slides pro Python, zvažte 
    Nabízí rozsáhlé funkce pro programovou tvorbu a animaci slajdů.
 5. **Kde najdu další zdroje o Aspose.Slides pro Python?**  
    Navštivte [Dokumentace Aspose](https://reference.aspose.com/slides/python-net/) pro komplexní návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

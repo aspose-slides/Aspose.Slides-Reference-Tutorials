@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kustomisasi Grafik Garis di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -291,11 +286,3 @@ Kode ini menyimpan presentasi Anda yang disesuaikan sebagai berkas PPTX.
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Slides for Java secara efektif untuk membuat dan menyesuaikan diagram garis dalam presentasi Anda. Bereksperimenlah dengan berbagai elemen dan gaya diagram untuk meningkatkan daya tarik visual data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

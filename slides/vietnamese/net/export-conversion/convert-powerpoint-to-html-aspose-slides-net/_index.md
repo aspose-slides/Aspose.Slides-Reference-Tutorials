@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển đổi PowerPoint sang HTML với phông chữ nhúng bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Biến đổi trải nghiệm chia sẻ bài thuyết trình của bạn với Aspose.Slides .NET và cung cấp nội dung nhất quán, chất lượng cao trên mọi nền tảng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

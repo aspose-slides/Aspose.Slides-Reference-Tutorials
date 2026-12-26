@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il testo in apice e pedice in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -219,12 +214,3 @@ Pronti a portare le vostre presentazioni a un livello superiore? Iniziate a impl
 ## Risorse aggiuntive
 - [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Guida all'installazione dell'ambiente di sviluppo Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

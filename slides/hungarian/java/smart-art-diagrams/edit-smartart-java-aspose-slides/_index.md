@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt szerkesztése Java-ban az Aspose.Slides használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -215,11 +210,3 @@ Most már elsajátítottad, hogyan tölthetsz be, haladhatsz be, módosíthatsz 
 - **Letöltés:** [Szerezd meg az Aspose.Slides-t Java-hoz](https://releases.aspose.com/slides/java/)
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Licenc beszerzése:** [Aspose licencbeállítások](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

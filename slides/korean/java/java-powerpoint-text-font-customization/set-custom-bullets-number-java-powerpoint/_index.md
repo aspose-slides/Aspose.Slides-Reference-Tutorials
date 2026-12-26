@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 사용자 정의 글머리 기호 번호 설정
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Slides는 97-2003부터 최신 버전까지의 PowerPoint 형식을 지�
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides는 어디에서 구매할 수 있나요?
 Aspose.Slides를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

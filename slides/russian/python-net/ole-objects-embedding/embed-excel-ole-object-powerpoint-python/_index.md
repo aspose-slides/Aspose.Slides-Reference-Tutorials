@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Внедрение Excel как объекта OLE в PowerPoint с помощью Python
 
 ## Введение
@@ -162,11 +157,3 @@ A5: Обновите исходный файл Excel и повторно зап�
 - **Скачать**: [Загрузки Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Лицензия на покупку**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Получить бесплатную пробную версию](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

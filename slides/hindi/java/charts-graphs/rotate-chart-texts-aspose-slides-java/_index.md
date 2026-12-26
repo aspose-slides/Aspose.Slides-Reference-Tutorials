@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में चार्ट टेक्स्ट घुमाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -172,11 +167,3 @@ A5: निपटान करें `Presentation` मेमोरी उपय�
 - **सहायता**: [स्लाइड्स के लिए एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुतियों को बदलने के लिए तैयार हैं? Aspose.Slides में गोता लगाएँ और डेटा विज़ुअलाइज़ेशन में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

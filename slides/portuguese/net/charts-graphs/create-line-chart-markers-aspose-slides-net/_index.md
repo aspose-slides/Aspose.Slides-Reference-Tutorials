@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de linhas com marcadores em C# usando Aspose.Slides para .NET
 
 ## Introdução
@@ -165,11 +160,3 @@ Neste tutorial, você aprendeu a criar um gráfico de linhas com marcadores usan
 - Experimente diferentes tipos de gráficos disponíveis no Aspose.Slides.
 - Personalize a aparência dos gráficos para melhor impacto visual.
 - Explore documentação adicional no Aspose.Slides para funcionalidades mais avançadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

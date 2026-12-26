@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在另一个演示文稿的末尾克隆幻灯片
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides for Java 是一款商业产品，但您可以从 [这里](https://
 不，一旦您下载了该库，您就不需要互联网连接来使用它。
 ### 如果遇到问题，我可以在哪里获得支持？
 您可以从 Aspose 社区论坛获得支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

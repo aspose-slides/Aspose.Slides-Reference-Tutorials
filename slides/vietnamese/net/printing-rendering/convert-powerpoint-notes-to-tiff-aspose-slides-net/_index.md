@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi ghi chú PowerPoint sang TIFF bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Bạn đã học cách chuyển đổi ghi chú PowerPoint sang TIFF bằng Aspo
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để bắt đầu chuyển đổi ghi chú PowerPoint thành hình ảnh TIFF bằng Aspose.Slides cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

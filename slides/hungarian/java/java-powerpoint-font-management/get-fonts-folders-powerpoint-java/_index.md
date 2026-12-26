@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok mappáinak beszerzése PowerPointban Java használatával
 
 ## Bevezetés
@@ -54,11 +48,3 @@ Igen, ideiglenes engedélyeket szerezhet be értékelési célokra a következő
 Látogass el az Aspose.Slides fórumra [itt](https://forum.aspose.com/c/slides/11) hogy támogatást kérjen a közösségtől vagy az Aspose támogató csapatától.
 ### Hol tudom megvásárolni az Aspose.Slides-t Java-hoz?
 Az Aspose.Slides for Java programot a weboldalról vásárolhatja meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自訂尺寸在投影片中產生縮圖
-
 
 無論您是建立互動式應用程式、增強使用者體驗或優化各種平台的內容，建立 PowerPoint 簡報的自訂縮圖都是一項寶貴的資產。在本教學中，我們將指導您使用 Aspose.Slides for .NET 函式庫從 PowerPoint 簡報產生自訂縮圖的過程。這個強大的程式庫可讓您在 .NET 應用程式中以程式設計方式操作、轉換和增強 PowerPoint 檔案。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET 是一個商業函式庫。您可以找到定價和許可
 
 ### Aspose.Slides for .NET 是否提供技術支援？
 是的，您可以訪問技術支援和社區論壇 [這裡](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

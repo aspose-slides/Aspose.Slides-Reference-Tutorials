@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドにモダンなコメントを追加する方法
 
 ## 導入
@@ -172,11 +167,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/comments_add_modern_comment_out.pptx", slides.e
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 さあ、これらのテクニックを適用して、最新のコメント機能でプレゼンテーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

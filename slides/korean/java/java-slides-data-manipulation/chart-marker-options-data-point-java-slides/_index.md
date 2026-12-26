@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 데이터 포인트에 대한 차트 마커 옵션
-
 
 ## Java 슬라이드의 데이터 포인트에 대한 차트 마커 옵션 소개
 
@@ -162,11 +155,3 @@ Aspose.Slides for Java를 사용하면 데이터 포인트에 차트 마커를 �
 ### Java용 Aspose.Slides 문서와 다운로드는 어디에서 볼 수 있나요?
 
 설명서는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/) 그리고 라이브러리를 다운로드하세요 [여기](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

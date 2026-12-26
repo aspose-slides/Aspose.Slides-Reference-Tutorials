@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ PPTX كعرض تقديمي رئيسي باستخدام Aspose.Slides لـ Python
 
 في عالم العروض التقديمية، تُعدّ الكفاءة والتحكم أمرًا بالغ الأهمية. سواء كنت تُعدّ عرضًا تجاريًا أو محاضرة تعليمية، فإنّ القدرة على التعامل مع الشرائح برمجيًا تُوفّر الوقت وتضمن الاتساق. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides for Python لحفظ عرض تقديمي من PowerPoint في عرض Slide Master. مثالي للمطورين الذين يتطلعون إلى أتمتة عمليات إدارة الشرائح.
@@ -130,11 +125,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/save_as_predefined_view_type_out.pptx',
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 انغمس في عالم إدارة العروض التقديمية الآلية مع Aspose.Slides للغة بايثون، وغيّر طريقة تعاملك مع شرائحك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

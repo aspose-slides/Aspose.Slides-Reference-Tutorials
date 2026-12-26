@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint カスタム プロパティ チュートリアル
 
 カスタムプロパティチュートリアルは、PythonでAspose.Slidesを使用してプレゼンテーションのメタデータを管理するための包括的なガイダンスを提供します。これらの実践的なガイドでは、標準およびカスタムドキュメントプロパティの追加、編集、取得方法、ドキュメント追跡システムの実装方法、メタデータを外部システムと統合する方法を解説します。各チュートリアルには、一般的なメタデータ管理シナリオに対応した完全なPythonコードサンプルが含まれており、PowerPointファイルのライフサイクル全体にわたって重要な情報を維持する堅牢なアプリケーションの構築に役立ちます。
@@ -50,11 +45,3 @@ Aspose.Slides for Python を使用して、PowerPoint ドキュメントのプ�
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

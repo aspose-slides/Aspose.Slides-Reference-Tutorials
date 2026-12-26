@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in tabelltransparens i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET låter utvecklare manipulera PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man justerar transparensnivån för en tabell i en presentation, vilket kan vara användbart för att skapa visuellt tilltalande bilder där text eller andra element behöver synas genom tabellen.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET:
@@ -47,11 +36,3 @@ Aspose.Slides för .NET låter utvecklare manipulera PowerPoint-presentationer p
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides för .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

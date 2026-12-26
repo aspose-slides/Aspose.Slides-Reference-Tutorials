@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet hangot kinyerni PowerPoint diaátmenetekből Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Látogassa meg a hivatalos [dokumentáció](https://reference.aspose.com/slides/
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11) 
 
 Indulj el az Aspose.Slides utadra még ma, és tárd fel a PowerPoint prezentációk teljes potenciálját Pythonban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

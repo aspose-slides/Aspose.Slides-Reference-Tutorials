@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man justerar textskuggtransparens i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -36,7 +31,6 @@ Innan du börjar koda, se till följande:
 - En utvecklingsmiljö som stöder C#, till exempel Visual Studio.
 - .NET Core eller .NET Framework, beroende på dina projektbehov.
   
-
 ### Kunskapsförkunskaper
 - Grundläggande förståelse för C#-programmering och objektorienterade principer.
 - Erfarenhet av att arbeta med PowerPoint-filer programmatiskt är meriterande men inte ett krav.
@@ -83,11 +77,3 @@ Ladda din PowerPoint-fil med Aspose.Slides för .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

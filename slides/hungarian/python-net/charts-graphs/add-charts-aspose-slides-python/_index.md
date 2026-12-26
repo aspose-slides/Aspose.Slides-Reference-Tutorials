@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok hozzáadása diákhoz az Aspose.Slides for Python használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -214,11 +209,3 @@ További információkért és támogatásért:
 - **Dokumentáció**: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose kiadások](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás**: [Aspose vásárlás](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

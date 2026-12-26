@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Baris dan Kolom dari Tabel PowerPoint menggunakan Aspose.Slides di Python
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Anda kini telah mempelajari cara menghapus baris dan kolom tertentu dari tabel d
 - **Forum Dukungan**:Untuk pertanyaan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 Mulailah perjalanan Anda untuk mengotomatiskan pengeditan presentasi PowerPoint hari ini dengan memanfaatkan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

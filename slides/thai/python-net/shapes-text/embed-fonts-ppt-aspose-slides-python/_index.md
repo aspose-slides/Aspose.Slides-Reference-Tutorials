@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังแบบอักษรในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ A5: คุณลักษณะการฝังฟอนต์นั้นเ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณพัฒนาทักษะและใช้ Aspose.Slides สำหรับ Python ได้อย่างเต็มศักยภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير الأشكال بتنسيق SVG باستخدام Aspose.Slides Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -215,11 +210,3 @@ class Main {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من إمكانات Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

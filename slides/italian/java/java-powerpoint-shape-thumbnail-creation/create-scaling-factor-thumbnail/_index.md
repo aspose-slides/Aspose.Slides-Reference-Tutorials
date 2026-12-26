@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea miniatura del fattore di scala
 
 ## Introduzione
@@ -74,11 +68,3 @@ Puoi trovare supporto per Aspose.Slides per Java su [Forum di Aspose.Slides](htt
 Puoi acquistare Aspose.Slides per Java da [pagina di acquisto](https://purchase.aspose.com/buy).
 ### Ho bisogno di una licenza temporanea per utilizzare Aspose.Slides per Java?
 Sì, puoi ottenere una licenza temporanea dall' [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

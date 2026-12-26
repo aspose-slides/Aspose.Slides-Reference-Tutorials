@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มไฮเปอร์ลิงก์ไปยังกล่องข้อความใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 ใช่ ใบอนุญาตชั่วคราวมีจำหน่ายสำหรับการซื้อ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### Aspose.Slides เข้ากันได้กับไลบรารี Java อื่น ๆ หรือไม่
 Aspose.Slides สามารถรวมเข้ากับไลบรารี Java ต่างๆ ได้ดีเพื่อการจัดการ PowerPoint อย่างครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

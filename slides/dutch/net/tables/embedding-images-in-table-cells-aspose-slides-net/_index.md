@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen insluiten in PowerPoint-tabelcellen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -192,11 +187,3 @@ A: Hoewel Aspose.Slides krachtig is, moet u bij het werken met afbeeldingen met 
 - **Gratis proefperiode**: [Ontvang een gratis proefversie van Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Voor vragen of problemen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leyenda del tamaño de fuente en diapositivas de Java
-
 
 ## Introducción a la leyenda del tamaño de fuente en diapositivas de Java
 
@@ -143,11 +136,3 @@ Aquí desactivamos el escalado automático de ejes y especificamos los valores m
 ### ¿Dónde puedo encontrar más información y documentación sobre Aspose.Slides?
 
 Puede encontrar documentación completa y referencias de API para Aspose.Slides para Java en el sitio web de documentación de Aspose. Visite [aquí](https://reference.aspose.com/slides/java/) para obtener información detallada sobre el uso de la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhatunk PowerPoint prezentációkat GIF-ekké az Aspose.Slides for Java használatával?
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Fedezze fel az Aspose.Slides könyvtár további funkcióit, hogy még több leh
 - **Ingyenes próbaverzió:** [Értékelési verzió](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में टेबल निर्माण को स्वचालित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -150,11 +145,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table_border_no_fill_out.pptx", slides.export.S
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप पाइथन का उपयोग करके पावरपॉइंट में टेबल मैनिपुलेशन में महारत हासिल करने की दिशा में आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

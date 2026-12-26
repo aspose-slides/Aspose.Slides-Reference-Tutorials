@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εμφανίσετε ετικέτες γραφημάτων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -142,11 +137,3 @@ def display_chart_labels():
 - Δωρεάν δοκιμή: [Λήψη δοκιμαστικής έκδοσης](https://releases.aspose.com/slides/python-net/)
 - Προσωρινή Άδεια: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

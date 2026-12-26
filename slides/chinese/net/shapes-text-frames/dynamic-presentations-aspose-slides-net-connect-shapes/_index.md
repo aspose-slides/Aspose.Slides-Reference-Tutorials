@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides .NET 中连接形状：动态演示技术
 
 ## 介绍
@@ -208,11 +203,3 @@ A5：咨询 [Aspose 的支持论坛](https://forum.aspose.com/c/slides/11) 寻�
 - **购买**： [购买许可证](https://purchase.aspose.com/buy)
 - **免费试用**： [立即开始](https://releases.aspose.com/slides/net/)
 - **临时执照**： [在此申请](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

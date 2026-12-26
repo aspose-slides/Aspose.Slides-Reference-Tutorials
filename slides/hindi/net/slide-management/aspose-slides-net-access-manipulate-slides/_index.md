@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर Aspose.Slides .NET: प्रस्तुति स्लाइडों तक कुशलतापूर्वक पहुंचें और उनमें बदलाव करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides for .NET को विभिन्न वास्तविक-व
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.Slides की क्षमताओं का लाभ उठाने और अपने अनुप्रयोगों में प्रस्तुति फ़ाइलों के साथ काम करने के तरीके को बदलने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

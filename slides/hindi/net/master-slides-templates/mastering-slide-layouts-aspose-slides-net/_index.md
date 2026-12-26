@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ स्लाइड लेआउट में महारत हासिल करना: डेवलपर्स के लिए एक संपूर्ण गाइड
 
 ## परिचय
@@ -232,11 +227,3 @@ A2: आम समस्याओं में आपकी मास्टर �
 
 **प्रश्न 3: मैं किसी प्रस्तुति के विभिन्न अनुभागों के लिए अलग-अलग स्लाइड लेआउट कैसे प्रबंधित करूँ?**
 A3: अनुभाग आवश्यकताओं के आधार पर उपयुक्त लेआउट प्रकारों को प्रोग्रामेटिक रूप से चुनने और लागू करने के लिए Aspose.Slides का उपयोग करें, जिससे आपकी प्रस्तुति में एकरूप स्वरूपण सुनिश्चित हो सके।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

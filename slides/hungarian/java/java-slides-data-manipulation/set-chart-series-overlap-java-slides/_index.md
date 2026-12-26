@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramsorozat-átfedés beállítása Java diákban
-
 
 ## Bevezetés a Java diákban használt diagramsorozat-átfedések halmazába
 
@@ -118,11 +111,3 @@ Abszolút! Az Aspose.Slides Java-ban API-kat biztosít prezentációk létrehoz�
 ### Hol találok további forrásokat és példákat az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációért és példákért látogassa meg az Aspose.Slides for Java referenciaoldalát: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

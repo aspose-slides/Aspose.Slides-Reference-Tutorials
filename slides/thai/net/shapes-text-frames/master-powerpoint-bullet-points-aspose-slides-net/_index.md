@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้จุดสำคัญของ PowerPoint: การใช้ Aspose.Slides .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการสร้างและปรับแต่งจุดหัวข้อย่อยใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ไม่ว่าคุณจะเป็นนักพัฒนาที่กำลังสร้างงานนำเสนอโดยอัตโนมัติหรือกำลังเชี่ยวชาญคุณสมบัติขั้นสูงของ PowerPoint บทช่วยสอนนี้ได้รับการปรับแต่งมาสำหรับคุณ ค้นพบว่า Aspose.Slides สามารถเปลี่ยนวิธีการจัดการจุดหัวข้อย่อยในสไลด์ของคุณได้อย่างไร
@@ -193,12 +188,3 @@ if (!isExists)
    - ใช้ `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` ที่ไหน `yourCharacterCode` คือรหัส Unicode ของสัญลักษณ์ที่คุณต้องการ
 3. **จะเกิดอะไรขึ้นถ้าเส้นทางไดเร็กทอรีของฉันมีช่องว่างหรืออักขระพิเศษ?**
    - ใส่เส้นทางของคุณในเครื่องหมายคำพูด เช่น `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-advanced-paragraph-font-properties/get-portion-rectangle-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Portion Rectangle in PowerPoint with Java
 
 ## Introduction
@@ -146,11 +140,3 @@ Yes, you can download a free trial from [here](https://releases.aspose.com/).
 The documentation is available [here](https://reference.aspose.com/slides/java/).
 ### How can I get support for Aspose.Slides for Java?
 You can get support from the Aspose forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

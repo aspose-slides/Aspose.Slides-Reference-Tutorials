@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Şekilleri ve Metin İşleme Eğitimleri
 
 Şekiller ve metin düzenleme eğitimlerimiz, Java ile sunum öğeleri oluşturma ve değiştirme konusunda ayrıntılı rehberlik sağlar. Çeşitli şekiller eklemeyi, metin çerçeveleri oluşturmayı ve biçimlendirmeyi, metin efektleri uygulamayı ve dinamik metin içeriği uygulamayı öğrenmek için bu pratik kılavuzları izleyin. Bu eğitimler, yaygın şekil ve metin işlemleri için eksiksiz Java kod örnekleri içerir ve profesyonel tipografi ve tasarım öğeleriyle PowerPoint içeriğini hassas bir şekilde kontrol edebilen uygulamalar oluşturmanıza yardımcı olur.
@@ -269,11 +264,3 @@ PowerPoint slaytlarındaki metni Aspose.Slides for Java ile nasıl döndüreceğ
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

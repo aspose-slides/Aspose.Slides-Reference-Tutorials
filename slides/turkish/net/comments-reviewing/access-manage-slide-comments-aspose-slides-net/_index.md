@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Slayt Yorumlarına Nasıl Erişilir ve Yönetilir
 
 ## giriiş
@@ -161,11 +156,3 @@ Keşfetmeye devam etmek için bu işlevselliği daha büyük sistemlere entegre 
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Bültenler Sayfası](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: Geçici bir lisans talep edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

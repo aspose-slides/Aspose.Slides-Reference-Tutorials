@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zweryfikować format programu PowerPoint bez ładowania za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -167,11 +162,3 @@ Rozważ zapoznanie się z innymi funkcjami Aspose.Slides, takimi jak edycja i ko
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego dostępnego na [Pobieranie Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań lub problemów odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

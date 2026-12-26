@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides For Java を使用した Java スライド画像の処理
-
 
 Javaスライドに魅力的な画像を加えて、さらに魅力的に仕上げる準備はできていますか？この記事では、Aspose.Slides for Javaチュートリアルを使った画像処理の世界を深く掘り下げていきます。経験豊富な開発者の方にも、開発を始めたばかりの方にも、この包括的なガイドがプロセスをステップバイステップで丁寧に解説します。
 
@@ -50,11 +43,3 @@ Aspose.Slides for Javaを使って、JavaスライドにSVG画像を追加する
 Aspose.Slides を使用して、外部リソースからベクターベースの SVG 画像を Java スライドに追加する方法を学びます。高品質なビジュアルで魅力的なプレゼンテーションを作成します。
 ### [JavaスライドでSVG画像オブジェクトを図形のグループに変換する](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Aspose.Slides for Java を使用して、SVG 画像を Java スライド内の図形のグループに変換する方法を学びます。コード例付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

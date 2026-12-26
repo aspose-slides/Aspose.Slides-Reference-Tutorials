@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Элементы диаграмм Java Slides
-
 
 Вы готовы поднять свои навыки презентации на новый уровень? Погрузитесь в мир динамических диаграмм в слайдах Java с помощью Aspose.Slides для Java. В этом подробном руководстве мы расскажем вам обо всем, что вам нужно знать, чтобы освоить элементы диаграмм и сделать ваши презентации по-настоящему выдающимися.
 
@@ -66,11 +59,3 @@ Aspose.Slides для Java — это мощный API, который позво
 Создавайте потрясающие диаграммы-карты в презентациях PowerPoint с помощью Aspose.Slides для Java. Пошаговое руководство и исходный код для разработчиков Java.
 ### [Диаграмма солнечных лучей в слайдах Java](./sunburst-chart-java-slides/)
 Создавайте потрясающие диаграммы Sunburst в Java Slides с помощью Aspose.Slides. Изучите пошаговое создание диаграмм и обработку данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

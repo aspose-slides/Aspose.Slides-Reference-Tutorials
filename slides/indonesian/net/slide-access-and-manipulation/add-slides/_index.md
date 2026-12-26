@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masukkan Slide Tambahan ke dalam Presentasi
-
 
 ## Pendahuluan untuk Menyisipkan Slide Tambahan ke dalam Presentasi
 
@@ -115,11 +108,3 @@ Tentu saja. Anda dapat mengubah tata letak, desain, dan format slide yang disisi
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Untuk dokumentasi dan contoh terperinci, lihat [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

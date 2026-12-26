@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: تنفيذ معالجة الشرائح
 
 ## مقدمة
@@ -33,7 +28,6 @@
 ### المكتبات والإصدارات المطلوبة
 - **Aspose.Slides لـ Java**:تأكد من أن لديك الإصدار 25.4 أو إصدار أحدث، متوافق مع JDK16.
   
-
 ### متطلبات إعداد البيئة
 - يجب أن يكون لديك Java Development Kit (JDK) مثبتًا على جهازك (يفضل JDK16 لتتوافق مع متطلبات المكتبة).
 - يمكن أن تكون بيئة التطوير المتكاملة (IDE) مثل IntelliJ IDEA أو Eclipse مفيدة.
@@ -193,12 +187,3 @@ System.out.println("Text Added!");
 - [تحميل](https://releases.aspose.com/slides/java/)
 - [شراء الترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

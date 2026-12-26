@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generering av miniatyrbilder i Aspose.Slides
-
 
 Om du vill generera bildminiatyrer i dina .NET-applikationer med Aspose.Slides har du kommit rätt. Att skapa bildminiatyrer kan vara en värdefull funktion i olika scenarier, till exempel för att bygga anpassade PowerPoint-visare eller generera förhandsgranskningar av presentationer. I den här omfattande guiden guidar vi dig genom processen steg för steg. Vi går igenom förutsättningar, importerar namnrymder och delar upp varje exempel i flera steg, vilket gör det enkelt för dig att implementera generering av bildminiatyrer sömlöst.
 
@@ -119,11 +112,3 @@ A: Ja, du kan justera måtten genom att ändra parametrarna i `GetThumbnail` met
 A: Ja, Aspose.Slides är en robust lösning för både personliga och kommersiella tillämpningar. Du hittar licensinformation på Asposes webbplats.
 
 För ytterligare hjälp eller frågor, besök gärna [Aspose.Slides supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

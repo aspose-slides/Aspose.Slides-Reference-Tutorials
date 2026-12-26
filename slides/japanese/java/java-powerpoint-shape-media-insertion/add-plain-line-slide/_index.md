@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドにプレーンラインを追加する
 
 ## 導入
@@ -70,11 +64,3 @@ pres.save("Your Document Directory/LineShape1_out.pptx", SaveFormat.Pptx);
 はい、Aspose.Slides API を使用して、スライドにテキスト、画像、その他のコンテンツを追加できます。
 ### Aspose.Slides の無料トライアルはありますか?
 はい、Aspose.Slidesの無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

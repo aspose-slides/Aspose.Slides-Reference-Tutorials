@@ -64,10 +64,6 @@ url: /ko/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 슬라이드 줌 설정 – Aspose.Slides for Java 가이드
 
 ## 소개
@@ -253,11 +249,3 @@ A: 예, 각 프레젠테이션을 로드하고 스케일을 설정한 뒤 저장
 - [Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드 마스터 보기 변경 방법](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드 노트 썸네일 만들기](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드를 노트와 함께 PDF로 변환하는 방법](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

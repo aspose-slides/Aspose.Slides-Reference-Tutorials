@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit spojnicový graf se značkami v C# pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -165,11 +160,3 @@ V tomto tutoriálu jste se naučili, jak vytvořit spojnicový graf se značkami
 - Experimentujte s různými typy grafů dostupnými v Aspose.Slides.
 - Přizpůsobte si vzhled grafů pro lepší vizuální efekt.
 - Pro pokročilejší funkce si prohlédněte další dokumentaci k Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

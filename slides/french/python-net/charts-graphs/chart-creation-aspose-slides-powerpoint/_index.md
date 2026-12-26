@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des graphiques à colonnes groupées dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -159,11 +154,3 @@ Prêt à aller plus loin ? Mettez en pratique ces techniques lors de votre proc
 - **Essai gratuit**: [Commencez avec un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng văn bản bảng PowerPoint với Aspose.Slides cho Java
 ## Giới thiệu
 Bạn đã bao giờ gặp khó khăn khi định dạng văn bản trong bảng PowerPoint theo chương trình chưa? Cho dù đó là căn chỉnh văn bản, điều chỉnh kích thước phông chữ hay đặt lề, việc thực hiện thủ công có thể rất tẻ nhạt và dễ xảy ra lỗi. Với sức mạnh của Aspose.Slides for Java, bạn có thể tự động hóa các tác vụ này một cách chính xác và dễ dàng.
@@ -155,11 +150,3 @@ A3: Sử dụng các khối try-catch để quản lý IOException hoặc các n
 A4: Mặc dù không bị giới hạn rõ ràng, hiệu suất có thể giảm khi trình bày rất lớn. Tối ưu hóa bằng cách xử lý các phân đoạn nhỏ hơn nếu cần.
 **Câu hỏi 5: Làm thế nào tôi có thể góp phần cải thiện Aspose.Slides?**
 A5: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để thảo luận về các tính năng hoặc báo cáo lỗi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

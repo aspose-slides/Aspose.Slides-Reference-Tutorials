@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 상자 차트
-
 
 ## Java용 Aspose.Slides의 박스 차트 소개
 
@@ -156,11 +149,3 @@ finally
 ### QuartileMethodType.Exclusive는 무엇을 의미하나요?
 
 그만큼 `QuartileMethodType.Exclusive` 이 설정은 사분위수 계산이 배타적 방법을 사용하여 수행되어야 함을 지정합니다. 데이터와 요구 사항에 따라 다양한 사분위수 계산 방법을 선택할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

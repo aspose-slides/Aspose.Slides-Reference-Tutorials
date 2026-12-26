@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D vykreslování v PowerPointu
 
 ## Zavedení
@@ -80,11 +74,3 @@ Rozhodně! Aspose.Slides poskytuje rozsáhlou podporu pro přidávání animací
 Přestože Aspose.Slides nabízí pokročilé funkce pro 3D vykreslování, je nezbytné zvážit dopady na výkon, zejména při práci se složitými scénami nebo rozsáhlými prezentacemi.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za pomoc, dokumentaci a podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 텍스트 상자 조작
 
 ## 소개
@@ -60,11 +54,3 @@ Aspose.Slides를 사용하여 Java PowerPoint에서 텍스트 프레임의 회�
 Aspose.Slides for Java를 사용하여 Java PowerPoint에서 글머리 기호 채우기 서식을 적용하는 방법을 알아보세요. 글머리 기호 스타일을 마스터하고 프레젠테이션을 더욱 풍성하게 만들어 보세요.
 ### [Java PowerPoint에서 텍스트 상자 단락 효과](./effect-text-box-paragraph-java-powerpoint/)
 Aspose.Slides를 사용하여 원활한 통합 및 사용자 정의를 통해 동적 텍스트 효과로 Java에서 PowerPoint 프레젠테이션을 향상시키는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

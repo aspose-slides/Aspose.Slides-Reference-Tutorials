@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してSmartArtにカスタム子ノードを追加する
 
 ## 導入
@@ -87,11 +81,3 @@ Aspose.Slides for Java は、さまざまなバージョンの PowerPoint とシ
 はい、Aspose Web サイトに包括的なドキュメントがあり、コミュニティ サポート フォーラムにアクセスできます。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、購入前に Aspose.Slides for Java の無料試用版を Web サイトからダウンロードして、その機能や性能を試すことができます。 [ここ](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

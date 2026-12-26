@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder au nœud enfant à une position spécifique dans SmartArt
 
 ## Introduction
@@ -106,11 +100,3 @@ Aspose.Slides prend en charge différentes mises en page SmartArt, telles que Li
 Vous pouvez obtenir du soutien auprès du [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) ou se référer au vaste [documentation](https://reference.aspose.com/slides/java/).
 ### Puis-je acheter une licence complète pour Aspose.Slides pour Java ?
 Oui, vous pouvez acheter une licence complète auprès du [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

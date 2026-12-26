@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Folienanimation und -layout
-
 
 Möchten Sie Ihren Präsentationen Leben einhauchen und fesselnde Folien mit Java erstellen? Aspose.Slides für Java ist die perfekte Lösung. In diesem umfassenden Leitfaden erfahren Sie, wie Sie Java-Folienanimation und -layout meistern und so dafür sorgen, dass Ihre Präsentationen aus der Masse hervorstechen.
 
@@ -50,11 +43,3 @@ Optimieren Sie Ihre Java-Präsentationen mit Aspose.Slides für Java. Erfahren S
 Optimieren Sie Ihre Präsentationen mit Serienanimationen in Aspose.Slides für Java. Folgen Sie unserer Schritt-für-Schritt-Anleitung mit Quellcodebeispielen, um ansprechende PowerPoint-Animationen zu erstellen.
 ### [Animieren von Serienelementen in Java-Folien](./animating-series-elements-java-slides/)
 Erfahren Sie, wie Sie Serienelemente in PowerPoint-Folien mit Aspose.Slides für Java animieren. Folgen Sie dieser umfassenden Schritt-für-Schritt-Anleitung mit Quellcode, um Ihre Präsentationen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

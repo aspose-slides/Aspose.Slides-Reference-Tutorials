@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη δημιουργία μικρογραφιών PowerPoint SmartArt με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ img.Save(dataDir + "/SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε την αυτοματοποίηση των παρουσιάσεων PowerPoint σας σήμερα και απελευθερώστε όλες τις δυνατότητες του Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des paragraphes mathématiques vers MathML dans les présentations
-
 
 Dans le monde des présentations modernes, le contenu mathématique joue souvent un rôle crucial dans la transmission d'idées et de données complexes. Si vous utilisez Aspose.Slides pour .NET, vous avez de la chance ! Ce tutoriel vous guidera dans l'exportation de paragraphes mathématiques vers MathML, vous permettant ainsi d'intégrer facilement du contenu mathématique à vos présentations. Plongeons donc dans l'univers de MathML et d'Aspose.Slides.
 
@@ -81,12 +74,3 @@ Non, vous n'avez pas besoin d'être un expert. Aspose.Slides pour .NET simplifie
 Oui, vous pouvez facilement intégrer du contenu MathML dans vos présentations existantes à l’aide d’Aspose.Slides pour .NET.
 
 Maintenant que vous savez exporter des paragraphes mathématiques vers MathML avec Aspose.Slides pour .NET, vous êtes prêt à créer des présentations dynamiques et attrayantes avec du contenu mathématique. Bonne présentation !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации PowerPoint с помощью Aspose.Slides для .NET: текст и фигуры
 
 ## Введение
@@ -168,11 +163,3 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 - **Форум поддержки**: [Поддержка Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои приложения с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

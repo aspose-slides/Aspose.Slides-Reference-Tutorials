@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer des formules dans les diapositives Java
-
 
 ## Introduction au calcul de formules en Java (diapositives) avec Aspose.Slides
 
@@ -122,12 +115,3 @@ Vous pouvez définir des valeurs pour les cellules de données du graphique à l
 ### Comment calculer des formules dans un classeur ?
 
 Vous pouvez calculer des formules dans un classeur à l'aide de la `calculateFormulas` méthode de `IChartDataWorkbook` dans Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में फ्लाई एनिमेशन कैसे जोड़ें
 
 ## परिचय
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - छोटे-छोटे अनुभागों को अलग-अलग संसाधित करके अनुकूलन करें या आवश्यकतानुसार स्लाइड सामग्री को समायोजित करें।
 5. **मैं Aspose.Slides के साथ दोहराए जाने वाले कार्यों को स्वचालित कैसे कर सकता हूं?**
    - सामान्य कार्यों को स्वचालित करने और अपने वर्कफ़्लो को सुव्यवस्थित करने के लिए पायथन स्क्रिप्ट का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

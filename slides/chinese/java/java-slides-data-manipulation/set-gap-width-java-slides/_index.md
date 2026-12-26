@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中设置间隙宽度
-
 
 ## Aspose.Slides for Java 中间隙宽度设置简介
 
@@ -166,11 +159,3 @@ presentation.save(dataDir + "GapWidth_out.pptx", SaveFormat.Pptx);
 ### 在哪里可以找到更多资源和文档？
 
 您可以在 Aspose.Slides for Java 上找到全面的文档和其他资源 [Aspose 网站](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

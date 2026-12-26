@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κινούμενη εικόνα και χειρισμός σχημάτων σε PowerPoint της Java
-
 
 ## Εισαγωγή
 
@@ -98,11 +91,3 @@
 Μάθετε πώς να ενσωματώνετε καρέ βίντεο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java με αυτό το βήμα προς βήμα σεμινάριο. Βελτιώστε εύκολα τις παρουσιάσεις σας.
 ### [Εξαγωγή δεδομένων ενσωματωμένου αρχείου από αντικείμενο OLE στο PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Μάθετε πώς να εξάγετε ενσωματωμένα δεδομένα αρχείων από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java, βελτιώνοντας τις δυνατότητες διαχείρισης εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

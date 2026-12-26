@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přistupovat k tvarům SmartArt a manipulovat s nimi v prezentaci pomocí Aspose.Slides pro Javu
 ## Zavedení
 Hledáte způsoby, jak programově manipulovat s tvary SmartArt ve svých prezentacích v PowerPointu a jak s nimi přistupovat pomocí Javy? Se správnými nástroji můžete tyto grafické prvky snadno identifikovat a interagovat s nimi, čímž vylepšíte funkčnost i estetickou přitažlivost vašich snímků. Tato příručka vám ukáže, jak k efektivnímu splnění tohoto úkolu využít Aspose.Slides pro Javu.
@@ -140,11 +135,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí nabízených Aspos
 - **Bezplatná zkušební verze:** https://releases.aspose.com/slides/java/
 - **Dočasná licence:** https://purchase.aspose.com/temporary-license/
 - **Podpora:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

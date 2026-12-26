@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint szöveg- és betűtípus-testreszabás
 
 ## Bevezetés
@@ -110,11 +104,3 @@ Tanuld meg, hogyan adhatsz hozzá programozottan szövegdobozt PowerPoint diákh
 Tanuld meg, hogyan integrálhatsz egyéni betűtípusokat PowerPoint prezentációkba az Aspose.Slides for Java segítségével. Növeld a vizuális megjelenést könnyedén.
 ### [WordArt létrehozása PowerPointban Java használatával](./create-wordart-powerpoint-java/)
 Tanuld meg, hogyan hozhatsz létre lebilincselő WordArt elemeket PowerPoint-bemutatókban Java használatával az Aspose.Slides segítségével. Lépésről lépésre útmutató fejlesztőknek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

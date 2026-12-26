@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Slaytı Belirtilen Bölüme Klonla
 
 ## giriiş
@@ -84,11 +78,3 @@ Kesinlikle! Bir slayt koleksiyonunda yineleme yapabilir ve her birini gerektiği
 Deneme sürümünün bazı sınırlamaları vardır. Tam özellikler için bir tane edinmeyi düşünün [geçici lisans](https://purchase.aspose.com/temporary-license/).
 ### Daha detaylı dokümanları nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

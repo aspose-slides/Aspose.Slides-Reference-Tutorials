@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření miniatury s ohraničením pro tvar v Aspose.Slides
 
 ## Zavedení
@@ -68,11 +62,3 @@ Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.aspose
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) spojit se s komunitou a vyhledat pomoc od zkušených vývojářů.
 ### Mohu získat dočasnou licenci pro Aspose.Slides?
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/) pro potřeby krátkodobých projektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

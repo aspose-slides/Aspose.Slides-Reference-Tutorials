@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Slides'ı Kullanarak PPTX'te Metni Ortaya Hizalama: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -186,11 +181,3 @@ Sunum oyununuzu geliştirmeye hazır mısınız? Bu teknikleri bir sonraki proje
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile slayt sunumlarında ustalaşma yolculuğunuza başlayın ve üretkenliğinizin nasıl arttığını görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

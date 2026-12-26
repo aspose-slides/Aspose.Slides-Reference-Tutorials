@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'e VBA Makrolarını Gömün
 
 Günümüzün hızlı tempolu iş ortamında, tekrarlayan görevleri otomatikleştirmek üretkenliği önemli ölçüde artırabilir ve zamandan tasarruf sağlayabilir. Bunu başarmanın etkili bir yolu, Aspose.Slides for Java kullanarak PowerPoint slaytlarınıza Visual Basic for Applications (VBA) makrolarını yerleştirmektir. Bu eğitim, bir sunum nesnesi oluşturma, VBA projeleri ekleme, bunları gerekli referanslarla yapılandırma ve son makro etkinleştirilmiş sunumunuzu PPTM formatında kaydetme sürecinde size rehberlik edecektir.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

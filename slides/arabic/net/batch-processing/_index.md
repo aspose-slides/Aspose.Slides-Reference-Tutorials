@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس معالجة الدفعات في PowerPoint لـ Aspose.Slides .NET
 
 توضح لك دروسنا التعليمية حول معالجة الدفعات كيفية العمل بكفاءة مع ملفات PowerPoint متعددة باستخدام Aspose.Slides في .NET. توضح هذه الأدلة العملية تقنيات تحويل الملفات بكميات كبيرة، وتنفيذ سير عمل الأتمتة، وإنشاء عمليات مجدولة لمعالجة العروض التقديمية. يتضمن كل درس أمثلة عملية على أكواد C# لسيناريوهات معالجة الدفعات الشائعة، مما يساعدك على بناء أنظمة قوية قادرة على معالجة العروض التقديمية بكميات كبيرة بأقل تدخل يدوي.
@@ -29,11 +24,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

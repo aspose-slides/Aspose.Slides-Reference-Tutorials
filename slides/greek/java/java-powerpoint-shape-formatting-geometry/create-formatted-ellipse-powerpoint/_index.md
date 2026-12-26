@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μορφοποιημένης έλλειψης στο PowerPoint
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ finally {
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο Aspose.Slides για Java [σελίδα τεκμηρίωσης](https://reference.aspose.com/slides/java/).
 ### Υπάρχει διαθέσιμη υποστήριξη για το Aspose.Slides;
 Ναι, η Aspose προσφέρει υποστήριξη μέσω των [δικαστήριο](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τα εφέ τρισδιάστατης παρουσίασης με το Aspose.Slides .NET
 ## Εισαγωγή
 Θέλετε να αναβαθμίσετε τις παρουσιάσεις σας με συναρπαστικά τρισδιάστατα εφέ; Με το Aspose.Slides για .NET, οι προγραμματιστές μπορούν εύκολα να εφαρμόσουν περίπλοκες τρισδιάστατες περιστροφές σε σχήματα μέσα σε αρχεία PowerPoint. Αυτός ο ολοκληρωμένος οδηγός θα σας βοηθήσει να δημιουργήσετε δυναμικές και οπτικά ελκυστικές παρουσιάσεις χρησιμοποιώντας τις δυνατότητες τρισδιάστατου εφέ του Aspose.Slides.
@@ -153,11 +148,3 @@ pres.Save(outputDir + "/Rotation_out.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμή στο [Ιστότοπος κυκλοφορίας του Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license).
 - **Φόρουμ Υποστήριξης**Συμμετέχετε στη συζήτηση ή κάντε ερωτήσεις στο Aspose's [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

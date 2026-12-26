@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir slides adicionais na apresentação
-
 
 ## Introdução à inserção de slides adicionais na apresentação
 
@@ -115,11 +108,3 @@ Com certeza. Você pode alterar o layout, o design e a formatação dos slides i
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para .NET?
 
 Para documentação detalhada e exemplos, consulte o [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

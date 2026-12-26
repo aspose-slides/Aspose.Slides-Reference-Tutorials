@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить аудиокадр в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -144,11 +139,3 @@ A5: Да, после добавления фигуры откройте ее с�
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose для слайдов](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

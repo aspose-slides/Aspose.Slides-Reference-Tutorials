@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Elips Şekillerini Biçimlendirme Eğitimi
 
 ## giriiş
@@ -89,11 +83,3 @@ Ziyaret etmek [bu bağlantı](https://purchase.aspose.com/temporary-license/) ge
 Topluluktan yardım isteyin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for .NET için doğrudan satın alma seçeneği var mı?
 Evet, kütüphaneyi doğrudan satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

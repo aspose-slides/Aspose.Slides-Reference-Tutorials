@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaminta-összehasonlítás az Aspose.Slides .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Kísérletezz az Aspose.Slides által kínált további funkciókkal, mint péld
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

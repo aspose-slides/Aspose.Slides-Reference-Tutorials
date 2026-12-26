@@ -65,11 +65,6 @@ url: /th/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการปรับแต่งแผนภูมิในงานนำเสนอ .NET ด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -243,17 +238,8 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Set_GapWidth.pptx", SaveFormat.Pptx);
 **ทดสอบด้วย:** Aspose.Slides for Java 25.4 (JDK 16)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างแผนภูมิคอลัมน์แบบซ้อนกันตามเปอร์เซ็นต์ใน .NET ด้วย Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [การสร้างและจัดการ Series ของแผนภูมิขั้นสูงด้วย Aspose.Slides .NET เพื่อการแสดงผลข้อมูลที่มีประสิทธิภาพ](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [ลบจุดข้อมูล Series ของแผนภูมิที่ระบุด้วย Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

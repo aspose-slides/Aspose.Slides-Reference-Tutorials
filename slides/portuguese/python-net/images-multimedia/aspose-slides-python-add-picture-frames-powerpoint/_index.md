@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar e formatar molduras de imagem no PowerPoint usando a biblioteca Python Aspose.Slides
 
 ## Introdução
@@ -196,11 +191,3 @@ Parabéns por dominar a arte de adicionar e formatar molduras de imagem no Power
 - **Download**: Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/slides/python-net/).
 - **Comprar**: Considere comprar uma licença para uso prolongado em [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Teste o Aspose.Slides com sua avaliação gratuita ou licença temporária.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

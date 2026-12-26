@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustawianie domyślnych czcionek w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -154,11 +149,3 @@ A: Odwiedź [strona dokumentacji](https://reference.aspose.com/slides/python-net
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Slides za darmo](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

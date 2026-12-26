@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления обновлением миниатюр с помощью Aspose.Slides Python
 
 ## Введение
@@ -156,11 +151,3 @@ A: Распространенные проблемы включают непра
 - **Поддерживать**: Для получения дополнительной помощи обратитесь в службу поддержки на их форуме.
 
 Погрузитесь в Aspose.Slides и откройте для себя его мощные возможности, которые помогут улучшить ваш рабочий процесс управления презентациями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

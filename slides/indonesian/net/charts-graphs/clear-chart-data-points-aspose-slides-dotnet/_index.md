@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hapus Titik Data Seri Bagan di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -153,11 +148,3 @@ Siap menerapkan pengetahuan ini? Cobalah terapkan solusinya di proyek Anda berik
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menjelajahi fitur-fitur dasar.
 - **Lisensi Sementara**: Buka kemampuan penuh untuk sementara melalui ini [link](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dengan komunitas dan dapatkan bantuan untuk mereka [forum dukungan](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

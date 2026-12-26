@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la spaziatura delle linee nelle diapositive di PowerPoint con Aspose.Slides per .NET
 ## Introduzione
 Migliora la leggibilità delle tue presentazioni PowerPoint padroneggiando la regolazione dell'interlinea. Che tu stia creando una presentazione professionale o una presentazione didattica, una corretta formattazione del testo è fondamentale per migliorare la chiarezza e il coinvolgimento del pubblico. Questo tutorial ti guiderà nell'utilizzo di Aspose.Slides per .NET per regolare l'interlinea in modo impeccabile.
@@ -137,11 +132,3 @@ Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.com
 ## Risorse
 - **Documentazione**: Esplora la documentazione API dettagliata su [Riferimento Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Scaricamento**: Accedi all'ultima versione di Aspose.Slides per .NET da NuGet o [Rilasci di Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

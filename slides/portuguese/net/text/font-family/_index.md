@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando caixas de texto formatadas no PowerPoint com Aspose.Slides
 
 Aspose.Slides para .NET é uma API poderosa que permite aos desenvolvedores criar, modificar e converter apresentações do Microsoft PowerPoint sem a necessidade de instalar o Microsoft Office. Este exemplo demonstra como criar uma apresentação com uma caixa de texto formatada, aplicando estilos, tamanhos e cores de fonte personalizados para aprimorar o apelo visual.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 
 1. Instalar via Gerenciador de Pacotes NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides para .NET é uma API poderosa que permite aos desenvolvedores cria
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
 - [Fórum de Suporte Gratuito Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

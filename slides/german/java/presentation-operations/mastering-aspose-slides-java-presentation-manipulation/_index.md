@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides Java für die Bearbeitung von PowerPoint-Präsentationen
 
 Entdecken Sie die Leistungsfähigkeit von Aspose.Slides für Java bei der Automatisierung und Bearbeitung von PowerPoint-Präsentationen. Dieses umfassende Tutorial führt Sie durch grundlegende Vorgänge wie das Laden von Präsentationen, den Zugriff auf Folienformen und die Berechnung von Formrichtungen.
@@ -199,11 +194,3 @@ A5: Verarbeiten Sie jeweils eine Folie und stellen Sie sicher, dass Ressourcen w
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/)
 
 Begeben Sie sich auf die Reise zur Beherrschung von Aspose.Slides Java für eine effiziente PowerPoint-Bearbeitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

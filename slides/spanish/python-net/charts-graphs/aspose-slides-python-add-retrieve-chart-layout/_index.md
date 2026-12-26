@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Python: Agregar y recuperar diseños de gráficos
 
 Los elementos visuales son cruciales para captar la atención y transmitir información eficazmente en las presentaciones. Con Aspose.Slides para Python, puedes agregar gráficos sofisticados a tus diapositivas mediante programación y recuperar sus dimensiones de diseño sin problemas. Este tutorial te guía para agregar y administrar diseños de gráficos con Aspose.Slides, lo que te permite crear presentaciones atractivas sin esfuerzo.
@@ -156,11 +151,3 @@ Explore otros tipos de gráficos y profundice en la biblioteca Aspose.Slides par
 - [Prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất dữ liệu tệp nhúng từ đối tượng OLE trong PowerPoint
-
 
 ## Giới thiệu
 Trong lĩnh vực lập trình Java, trích xuất dữ liệu tệp nhúng từ các đối tượng OLE (Liên kết và Nhúng đối tượng) trong các bài thuyết trình PowerPoint là một nhiệm vụ thường phát sinh, đặc biệt là trong các ứng dụng quản lý tài liệu hoặc trích xuất dữ liệu. Aspose.Slides for Java cung cấp một giải pháp mạnh mẽ để xử lý các bài thuyết trình PowerPoint theo chương trình. Trong hướng dẫn này, chúng ta sẽ khám phá cách trích xuất dữ liệu tệp nhúng từ các đối tượng OLE bằng Aspose.Slides for Java.
@@ -95,11 +88,3 @@ Có, cần có giấy phép hợp lệ để sử dụng Aspose.Slides cho mục
 Hoàn toàn đúng, Aspose.Slides cung cấp các API toàn diện để tự động hóa các tác vụ như trích xuất dữ liệu tệp nhúng, cho phép xử lý tài liệu hiệu quả và hợp lý.
 ### Tôi có thể tìm thêm sự hỗ trợ hoặc trợ giúp cho Aspose.Slides ở đâu?
 Đối với bất kỳ thắc mắc, hỗ trợ kỹ thuật hoặc hỗ trợ cộng đồng nào, bạn có thể truy cập diễn đàn Aspose.Slides hoặc tham khảo tài liệu [Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

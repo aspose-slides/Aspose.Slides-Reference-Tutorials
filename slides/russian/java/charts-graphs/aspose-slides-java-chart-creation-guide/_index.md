@@ -45,11 +45,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создать сгруппированную столбчатую диаграмму в Java с Aspose.Slides
 
 ## Как создать диаграмму в Java: Введение
@@ -258,12 +253,3 @@ A: Загрузите презентацию снова с помощью `new P
 - [Как создать сложенную столбчатую диаграмму в Java с Aspose.Slides – Полное руководство](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Как создать диаграмму в Java с Aspose.Slides – Мастерство создания и валидации диаграмм](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Создание и форматирование диаграмм в Java с помощью Aspose.Slides: Полное руководство](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

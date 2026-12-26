@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh bài thuyết trình bằng Aspose.Slides cho Java: Hướng dẫn cho người mới bắt đầu
 
 ## Giới thiệu
@@ -207,12 +202,3 @@ A5: Sử dụng `setTransitionType` phương pháp áp dụng các hiệu ứng 
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Phiên bản mới nhất](https://releases.aspose.com/slides/java/)
 - **Thông tin giấy phép**: [Có được giấy phép](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

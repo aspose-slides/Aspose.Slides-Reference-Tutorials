@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الشريحة والتلاعب بها
 
 ## مقدمة:
@@ -52,11 +46,3 @@
 تعلّم كيفية حذف شرائح PowerPoint خطوة بخطوة باستخدام Aspose.Slides لـ .NET. يوفر دليلنا تعليمات واضحة وشيفرة مصدرية كاملة لمساعدتك على حذف الشرائح برمجيًا حسب فهرسها التسلسلي.
 ### [حذف الشريحة عبر المرجع](./remove-slide-using-reference/)
 تعلّم كيفية حذف الشرائح برمجيًا في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. بسّط عملية معالجة العرض التقديمي مع هذا الدليل المفصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でインタラクティブなズーム フレームを作成する
 
 ## 導入
@@ -191,11 +186,3 @@ def create_zoom_frames():
 - **無料トライアル**： [無料トライアルを受ける](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides) サポートを受けて、経験を共有しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

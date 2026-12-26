@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中編輯 SmartArt：綜合指南
 
 ## 介紹
@@ -215,11 +210,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **下載：** [取得 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - **購買：** [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **許可證取得：** [Aspose 許可證選項](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporteer wiskundige uitdrukkingen naar LaTeX met Aspose.Slides voor .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ Je hebt geleerd hoe je wiskundige alinea's naar LaTeX kunt converteren met Aspos
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het beheersen van wiskundige presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

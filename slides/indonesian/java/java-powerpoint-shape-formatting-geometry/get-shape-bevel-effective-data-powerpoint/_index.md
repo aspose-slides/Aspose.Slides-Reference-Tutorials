@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Data Efektif Bentuk Bevel di PowerPoint
 
 ## Perkenalan
@@ -66,11 +60,3 @@ Aspose.Slides memastikan kompatibilitas dengan berbagai versi PowerPoint, memung
 Tentu saja, Anda memiliki kontrol penuh atas properti efek bevel dan dapat menyesuaikannya menurut kebutuhan Anda.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk pertanyaan, dukungan, atau sumber daya tambahan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

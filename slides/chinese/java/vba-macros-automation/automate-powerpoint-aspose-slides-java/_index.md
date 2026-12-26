@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 自动化 PowerPoint 演示文稿：综合指南
 
 在当今快节奏的数字世界中，创建引人入胜且充满活力的演示文稿对于各行各业的专业人士至关重要。自动化自定义 PowerPoint 文件的过程可以节省时间并确保幻灯片设计和内容的一致性。本教程将指导您利用 Aspose.Slides for Java 轻松实现 PowerPoint 演示文稿的自动加载、修改和保存。
@@ -193,11 +188,3 @@ if (pres != null) pres.dispose();
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源以加深您的理解并立即开始自动化 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή φυλλαδίων PowerPoint σε PDF χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ def convert_to_handout():
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για να κάνετε την κοινή χρήση των παρουσιάσεών σας απρόσκοπτη και επαγγελματική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

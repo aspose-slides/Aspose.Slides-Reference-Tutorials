@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: पसंदीदा संस्कृतियों को सेट करना और सांस्कृतिक सटीकता के लिए स्प्रेडशीट फ़ार्मुलों की गणना करना
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Slides का उपयोग करते समय सुचारू �
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/).
 - **खरीदना**: के माध्यम से लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: Aspose का प्रयास करें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

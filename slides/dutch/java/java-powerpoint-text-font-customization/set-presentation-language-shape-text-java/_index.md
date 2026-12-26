@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatietaal en tekstvorm instellen in Java
 
 ## Invoering
@@ -77,11 +71,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
 ### Welke ondersteuningsopties zijn beschikbaar voor Aspose.Slides voor Java?
 U kunt het Aspose.Slides forum bezoeken [hier](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

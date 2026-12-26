@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Genereer miniatuurafbeeldingen van dia-notities met Aspose.Slides voor .NET
 ## Invoering
 Het creëren van visuele content uit presentaties is essentieel wanneer u gedetailleerde informatie nodig hebt, zoals dia-notities in miniatuurvorm. Deze uitgebreide handleiding laat zien hoe u miniatuurafbeeldingen van dia-notities kunt genereren met Aspose.Slides voor .NET, een krachtige bibliotheek die presentatiebeheer vereenvoudigt.
@@ -118,11 +113,3 @@ Om uw vaardigheden te blijven verbeteren, verdiept u zich in de [Aspose-document
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

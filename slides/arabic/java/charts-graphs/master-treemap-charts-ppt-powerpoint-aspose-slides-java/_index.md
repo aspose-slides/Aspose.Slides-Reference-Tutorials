@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مخططات TreeMap في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -194,11 +189,3 @@ public class AsposeSlidesDemo {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون مجهزًا بشكل جيد لمواصلة استكشاف إمكانيات Aspose.Slides لتحسين عروض PowerPoint الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

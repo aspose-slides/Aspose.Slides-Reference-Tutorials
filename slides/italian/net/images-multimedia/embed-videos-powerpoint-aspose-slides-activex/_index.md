@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorporare video in PowerPoint utilizzando Aspose.Slides e controlli ActiveX: una guida passo passo
 
 ## Introduzione
@@ -175,11 +170,3 @@ Questo tutorial ha trattato la configurazione di un modello di PowerPoint, la cl
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio verso la creazione di presentazioni dinamiche con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

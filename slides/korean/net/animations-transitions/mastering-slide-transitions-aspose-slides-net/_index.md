@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 슬라이드 전환 마스터하기
 
 ## 소개
@@ -158,11 +153,3 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - **무료 체험**: Aspose.Slides 기능을 테스트하세요 [무료 체험](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 장기 테스트를 위한 임시 라이센스를 얻으세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에서 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nén Phông chữ PowerPoint Sử dụng Aspose.Slides Java cho Kích thước Tệp Nhỏ hơn
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nén phông c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bạn đã sẵn sàng triển khai giải pháp này trong bài thuyết trình của mình chưa? Hãy khám phá Aspose.Slides for Java và khám phá toàn bộ tiềm năng của tính năng nén phông chữ tự động!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

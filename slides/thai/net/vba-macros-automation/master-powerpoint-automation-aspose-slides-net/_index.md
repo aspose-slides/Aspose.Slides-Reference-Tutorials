@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานอัตโนมัติของ PowerPoint ด้วย Aspose.Slides สำหรับ .NET: ข้อความและรูปร่าง
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงแอปพลิเคชันของคุณโดยใช้ Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

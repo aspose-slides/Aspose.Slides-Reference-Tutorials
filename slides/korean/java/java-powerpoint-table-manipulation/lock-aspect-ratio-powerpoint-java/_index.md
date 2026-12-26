@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 종횡비 잠금
 
 ## 소개
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 Aspose.Slides 커뮤니티에서 지원을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
 ### 구매하기 전에 Aspose.Slides for Java를 어떻게 체험할 수 있나요?
 무료 체험판을 받으실 수 있습니다 [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

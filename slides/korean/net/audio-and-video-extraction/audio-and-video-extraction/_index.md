@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 활용한 오디오 및 비디오 추출 마스터링
-
 
 ## 소개
 
@@ -143,12 +136,3 @@ Aspose는 무료 체험판 및 임시 라이선스를 포함한 다양한 라이
 
 ### Aspose.Slides for .NET을 사용하여 어떤 다른 작업을 수행할 수 있나요?
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션 제작, 수정 및 변환을 포함한 다양한 기능을 제공합니다. 자세한 내용은 다음 설명서를 참조하세요. [.NET용 Aspose.Slides 문서](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

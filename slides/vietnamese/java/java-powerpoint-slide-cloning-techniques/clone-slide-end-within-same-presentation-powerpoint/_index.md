@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide để kết thúc trong cùng một bài thuyết trình
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Aspose.Slides for Java là một thư viện trả phí, nhưng bạn có thể 
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể sử dụng Aspose.Slides for Java để chuyển đổi bài thuyết trình sang PDF không?
 Có, Aspose.Slides for Java hỗ trợ chuyển đổi bài thuyết trình sang nhiều định dạng khác nhau, bao gồm cả PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

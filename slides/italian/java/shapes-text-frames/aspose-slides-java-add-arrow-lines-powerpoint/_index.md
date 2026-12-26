@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: aggiungere linee a forma di freccia alle diapositive di PowerPoint
 
 ## Introduzione
@@ -175,12 +170,3 @@ A5: Scarica l'ultima versione da [Aspose.Slides per le versioni Java](https://re
 - **Scaricamento:** [Ultime uscite](https://releases.aspose.com/slides/java/)
 - **Acquistare:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prova gratuita di Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

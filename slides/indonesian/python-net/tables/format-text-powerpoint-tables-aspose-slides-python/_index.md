@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pemformatan Teks di Dalam Baris Tabel PowerPoint Menggunakan Aspose.Slides Python
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Tutorial ini menyediakan panduan langkah demi langkah tentang pemformatan teks d
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tingkatkan sumber daya ini ke tingkat berikutnya dan mulailah membuat presentasi menakjubkan dengan mudah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-opmerkingen weergeven in Aspose.Slides
 
 ## Invoering
@@ -94,11 +88,3 @@ A: Bekijk de documentatie [hier](https://reference.aspose.com/slides/net/).
 A: U kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/temporary-license/).
 ### V: Waar kan ik hulp en ondersteuning vinden voor Aspose.Slides?
 A: Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

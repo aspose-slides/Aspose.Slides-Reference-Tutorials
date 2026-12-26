@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint Çizgi Grafiklerinde Özel Görüntü İşaretleyicileri
 
 Aspose.Slides for .NET, özellik açısından zengin PowerPoint sunumlarını programatik olarak oluşturmak için kapsamlı yetenekler sunar. Bu örnek, standart işaretçiler yerine markalı veya anlamlı görüntülerle veri görselleştirmesini geliştirmenize olanak tanıyan özel resim işaretçileriyle bir çizgi grafiğinin nasıl oluşturulacağını gösterir. Kitaplık, grafik öğeleri üzerinde tam kontrol sunarak geliştiricilerin minimum çabayla profesyonel sunumlar oluşturmasını sağlar.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Ek Kaynaklar
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

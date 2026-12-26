@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE objektumok szerkesztése PowerPointban az Aspose.Slides .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -200,11 +195,3 @@ A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkc
 - [Aspose dokumentáció](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides .NET letöltése](https://downloads.aspose.com/slides/net)
 - [Közösségi fórum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

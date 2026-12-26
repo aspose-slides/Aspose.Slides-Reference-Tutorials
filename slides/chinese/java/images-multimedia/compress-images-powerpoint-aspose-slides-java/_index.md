@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中压缩图像：分步指南
 
 ## 介绍
@@ -197,11 +192,3 @@ Aspose.Slides 提供多种功能，非常适合：
 - “在 PowerPoint 中压缩图像”
 - “Aspose.Slides for Java”
 - “PowerPoint优化工具”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как остановить предыдущий звук в анимациях PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -146,11 +141,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationStopSound-out.pptx", s
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Внедрите это решение сегодня, чтобы взять под контроль аудиопереходы в PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

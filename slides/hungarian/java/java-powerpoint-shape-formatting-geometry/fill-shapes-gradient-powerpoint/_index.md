@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok kitöltése színátmenettel a PowerPointban
 
 ## Bevezetés
@@ -114,11 +108,3 @@ A színátmenetes megállók a színátmeneten belüli meghatározott pontok, am
 Támogatásért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### Hol tudom letölteni az Aspose.Slides legújabb verzióját Java-hoz?
 A legújabb verziót letöltheted innen: [Aspose.Slides letöltési oldal](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में नियम आधारित फ़ॉन्ट प्रतिस्थापन
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Slides, PowerPoint प्रस्तुतियों में फ़�
 हां, Aspose.Slides जावा अनुप्रयोगों के लिए मजबूत समर्थन प्रदान करता है, जिससे पावरपॉइंट फाइलों का सहज एकीकरण और हेरफेर संभव हो जाता है।
 ### मैं Aspose.Slides के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 अतिरिक्त संसाधनों, दस्तावेज़ीकरण और सहायता के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

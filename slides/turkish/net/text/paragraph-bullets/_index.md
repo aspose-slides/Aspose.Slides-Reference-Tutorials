@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint Sunumlarında Özel Madde İşaretleri Oluşturma
 
 .NET için Aspose.Slides, PowerPoint sunumlarını programatik olarak oluşturmak ve düzenlemek için sağlam yetenekler sunar. Bu örnek özellikle metin çerçevelerinde özel madde işaretlerinin uygulanmasına odaklanarak madde işareti türü, rengi, girintisi ve boyutunun nasıl kontrol edileceğini gösterir. Kod, iki paragraf içeren dikdörtgen şekilli bir sunum oluşturur - biri sembol madde işareti ve diğeri numaralandırılmış madde işareti stiline sahiptir.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi'ni kullanarak .NET için Aspose.Slides'ı yükleyin:
@@ -44,11 +33,3 @@
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

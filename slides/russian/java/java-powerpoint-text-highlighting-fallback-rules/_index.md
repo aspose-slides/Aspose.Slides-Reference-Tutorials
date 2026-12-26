@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выделение текста в Java PowerPoint и правила отката
-
 
 ## Введение
 
@@ -34,11 +27,3 @@
 Узнайте, как выделить текст в PowerPoint с помощью Aspose.Slides для Java. Автоматизируйте и улучшайте презентации без усилий с помощью нашего подробного руководства.
 ### [Коллекция правил отката в Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Узнайте, как управлять правилами резервного копирования шрифтов в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшайте совместимость между устройствами без усилий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 切换图表中的行和列
 
 ## 介绍
@@ -183,11 +178,3 @@ A5：您可以通过 [Aspose 支持论坛](https://forum。aspose.com/c/slides/1
 - **购买和试用许可证：** 信息可查阅 [Aspose 购买](https://purchase.aspose.com/buy) 和 [免费试用](https://releases。aspose.com/slides/net/).
 
 本综合指南可以帮助您使用 Aspose.Slides for .NET 有效地切换图表中的行和列，从而增强您的数据呈现能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

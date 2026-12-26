@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie ein benutzerdefiniertes Datumsformat auf der Kategorieachse in Aspose.Slides Java fest | Leitfaden zur Datenvisualisierung
 
 In der heutigen datengetriebenen Welt ist die klare Darstellung von Informationen entscheidend für wirkungsvolle Entscheidungen. Beim Erstellen von Diagrammen mit Aspose.Slides für Java kann die Anpassung des Datumsformats auf der Kategorieachse sowohl die Verständlichkeit als auch die Präsentationsqualität erheblich verbessern. Diese Anleitung führt Sie durch die Einrichtung eines benutzerdefinierten Datumsformats in Aspose.Slides, um die visuelle Attraktivität und Datenübersicht Ihrer Folien zu verbessern.
@@ -187,11 +182,3 @@ Das Anpassen von Datumsformaten kann insbesondere in folgenden Szenarien nützli
 - **Projektzeitpläne:** Hervorheben bestimmter Zeitrahmen oder Meilensteine.
 
 Wenn Sie dieser Anleitung folgen, können Sie Ihre Präsentationen mit Aspose.Slides für Java mit präzisen und optisch ansprechenden Datumsformaten verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

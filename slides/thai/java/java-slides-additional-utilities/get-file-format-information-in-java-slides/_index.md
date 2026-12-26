@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลรูปแบบไฟล์ใน Java Slides
-
 
 ## บทนำเกี่ยวกับการรับข้อมูลรูปแบบไฟล์ใน Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีเชิ
 ### ฉันสามารถติดต่อฝ่ายสนับสนุน Aspose เพื่อขอความช่วยเหลือได้อย่างไร
 
 คุณสามารถติดต่อฝ่ายสนับสนุนของ Aspose ได้ทางเว็บไซต์ของพวกเขา พวกเขามีช่องทางการสนับสนุนเฉพาะเพื่อช่วยเหลือคุณในกรณีที่มีคำถามหรือปัญหาใดๆ ที่คุณอาจพบขณะใช้ผลิตภัณฑ์ของพวกเขา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

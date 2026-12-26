@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에 사용자 정의 오류 추가
-
 
 ## Aspose.Slides를 사용하여 Java 슬라이드에 사용자 정의 오차 막대 추가 소개
 
@@ -158,11 +151,3 @@ finally
 ### 특정 데이터 포인트에 대한 오차 막대를 숨길 수 있나요?
 
 예, 개별 데이터 포인트에 대한 오차 막대의 가시성을 설정하여 제어할 수 있습니다. `setVisible` 의 재산 `IErrorBarsFormat` 물체.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hangkeret hozzáadása a PowerPointban
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Igen, létrehozhat PowerPoint-bemutatókat beágyazott hangkeretekkel, amelyek k
 Az Aspose.Slides Java-hoz széleskörű testreszabási lehetőségeket kínál, lehetővé téve az audiolejátszó megjelenésének testreszabását az igényeidnek megfelelően.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, hozzáférhetsz az Aspose.Slides ingyenes próbaverziójához Java-hoz innen: [weboldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

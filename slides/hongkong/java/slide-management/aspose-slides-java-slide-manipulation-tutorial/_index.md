@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：實作投影片操作
 
 ## 介紹
@@ -33,7 +28,6 @@
 ### 所需的庫和版本
 - **Aspose.Slides for Java**：確保您擁有 25.4 或更高版本，與 JDK16 相容。
   
-
 ### 環境設定要求
 - 您的機器上應該安裝 Java 開發工具包 (JDK)（最好是 JDK16 以滿足庫的要求）。
 - IntelliJ IDEA 或 Eclipse 等整合開發環境 (IDE) 可能會有所幫助。
@@ -193,12 +187,3 @@ Aspose.Slides 可用於多種實際場景：
 - [下載](https://releases.aspose.com/slides/java/)
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

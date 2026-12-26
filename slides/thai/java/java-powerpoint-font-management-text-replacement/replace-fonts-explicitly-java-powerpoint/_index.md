@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนแบบอักษรอย่างชัดเจนใน Java PowerPoint
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีเชิ
 ไม่ เมื่อคุณดาวน์โหลดและรวมไลบรารี Aspose.Slides ไว้ในโปรเจ็กต์ของคุณแล้ว คุณสามารถใช้งานแบบออฟไลน์ได้
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากพบปัญหาเกี่ยวกับ Aspose.Slides?
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

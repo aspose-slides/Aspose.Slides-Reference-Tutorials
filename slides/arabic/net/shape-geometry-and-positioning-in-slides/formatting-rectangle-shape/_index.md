@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين العروض التقديمية - تنسيق الأشكال المستطيلة باستخدام Aspose.Slides
 
 ## مقدمة
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك الوصول إلى النسخة التجريبية المجانية [هنا](https://releases.aspose.com/).
 ### س5: أين يمكنني شراء Aspose.Slides لـ .NET؟
 يمكنك شراء Aspose.Slides لـ .NET [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

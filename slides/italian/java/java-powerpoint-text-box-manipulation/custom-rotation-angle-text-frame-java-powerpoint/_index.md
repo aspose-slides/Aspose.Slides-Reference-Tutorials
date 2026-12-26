@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Angolo di rotazione personalizzato per la cornice di testo in Java PowerPoint
 
 ## Introduzione
@@ -72,11 +66,3 @@ Puoi scaricare una versione di prova gratuita di Aspose.Slides per Java da [Qui]
 Sì, Aspose.Slides è progettato per gestire i requisiti aziendali per la creazione e la gestione di presentazioni PowerPoint.
 ### Come posso ottenere supporto per Aspose.Slides per Java?
 Per supporto tecnico e interazione con la comunità, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

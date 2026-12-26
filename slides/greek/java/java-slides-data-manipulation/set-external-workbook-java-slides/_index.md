@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εξωτερικού βιβλίου εργασίας σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Ορισμός Εξωτερικού Βιβλίου Εργασίας σε Διαφάνειες Java
 
@@ -127,11 +120,3 @@ finally
 ### Μπορώ να προσθέσω πολλά γραφήματα που αναφέρονται στο ίδιο εξωτερικό βιβλίο εργασίας;
 
 Ναι, μπορείτε να προσθέσετε πολλά γραφήματα στην παρουσίασή σας, όλα με αναφορά στο ίδιο εξωτερικό βιβλίο εργασίας. Απλώς επαναλάβετε τα βήματα που περιγράφονται σε αυτό το σεμινάριο για κάθε γράφημα που θέλετε να δημιουργήσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

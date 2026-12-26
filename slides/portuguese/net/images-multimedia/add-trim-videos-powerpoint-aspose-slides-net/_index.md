@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e cortar vídeos em slides do PowerPoint usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -189,11 +184,3 @@ Próximos passos: Explore mais recursos do Aspose.Slides, como transições de s
 - **Teste grátis**: [Comece seu teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fóruns de suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

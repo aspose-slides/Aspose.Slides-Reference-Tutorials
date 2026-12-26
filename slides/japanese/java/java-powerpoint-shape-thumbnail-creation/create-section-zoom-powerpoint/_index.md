@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでセクションズームを作成する
-
 
 ## 導入
 このチュートリアルでは、Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションでセクションズームを作成する方法を詳しく説明します。セクションズームは、プレゼンテーションのさまざまなセクション間をシームレスに移動できる強力な機能であり、構成と全体的なユーザーエクスペリエンスの両方を向上させます。複雑なプレゼンテーションをわかりやすいセクションに分割することで、メッセージを効果的に伝え、聴衆を惹きつけることができます。
@@ -80,11 +73,3 @@ Aspose.Slides for Java は、PPTX、PPT など、さまざまな PowerPoint 形�
 はい、このチュートリアルで説明されている同様の手順に従って、Aspose.Slides for Java を使用して既存のプレゼンテーションにセクション ズームを追加できます。
 ### Aspose.Slides for Java に関する追加のサポートや支援はどこで受けられますか?
 追加のサポートや支援が必要な場合は、Aspose.Slides for Java フォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

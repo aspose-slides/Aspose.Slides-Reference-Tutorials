@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir fontes explicitamente no PowerPoint Java
 
 ## Introdução
@@ -94,11 +88,3 @@ Aspose.Slides para Java é uma biblioteca comercial, mas você pode baixar uma v
 Não, depois de baixar e incluir a biblioteca Aspose.Slides no seu projeto, você poderá usá-la offline.
 ### Onde posso obter suporte se tiver problemas com o Aspose.Slides?
 Você pode obter suporte do [Fórum de Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

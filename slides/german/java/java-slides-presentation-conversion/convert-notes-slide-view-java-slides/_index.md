@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die Notizen-Folienansicht in Java-Folien
-
 
 ## Einführung in die Konvertierung der Notizen-Folienansicht in Java-Folien mit Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides ist für die Verwendung mit verschiedenen PowerPoint-Formaten, ein
 ### Wo finde ich weitere Codebeispiele und Tutorials für Aspose.Slides für Java?
 
 Eine Fülle von Codebeispielen und Tutorials finden Sie im [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/). Sehen Sie sich die Dokumentation an, um mehr über die Funktionen dieser leistungsstarken Bibliothek zu erfahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

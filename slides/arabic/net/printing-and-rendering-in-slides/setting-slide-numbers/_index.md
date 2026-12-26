@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أرقام الشرائح للعروض التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -71,11 +65,3 @@ presentation.Save(dataDir + "Set_Slide_Number_out.pptx", SaveFormat.Pptx);
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم المجتمعي أو استكشاف خيارات الدعم المتميزة.
 ### هل يمكنني تجربة Aspose.Slides قبل الشراء؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Alakzatok összekapcsolása PowerPointban
 
 **Bevezetés**
@@ -156,11 +151,3 @@ V5: Győződjön meg arról, hogy a fájl elérési útja helyes, és a mentési
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose letöltések](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély**Jelentkezzen rá ezen a címen keresztül: [ez a link](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérjen segítséget a közösségtől a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,11 +55,6 @@ url: /ru/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сохранить PowerPoint с переходами, используя Aspose.Slides для Java
 
 Создание отшлифованной презентации часто требует не только отличного контента – вам также нужны плавные переходы между слайдами, которые удерживают внимание аудитории. **Используя зависимость Aspose Slides Maven**, вы можете программно сохранять PowerPoint с переходами, автоматизировать смену слайдов и генерировать динамические презентации PowerPoint в масштабе. В этом руководстве вы узнаете, как настроить библиотеку, применить различные эффекты переходов и, наконец, сохранить презентацию.
@@ -232,12 +227,3 @@ if (pres != null) pres.dispose();
 - [Создание презентации программно в Java — автоматизация переходов PowerPoint с Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Мастерство работы с фигурами PowerPoint в Java с Aspose.Slides: создание и соединение фигур для динамических презентаций](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven — продвинутые анимации слайдов в Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

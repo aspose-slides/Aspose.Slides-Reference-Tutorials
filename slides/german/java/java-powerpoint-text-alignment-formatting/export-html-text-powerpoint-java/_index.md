@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von HTML-Text in PowerPoint mit Java
 
 ## Einführung
@@ -86,11 +80,3 @@ Ja, Sie können Folien für Exportvorgänge nach Index oder Bereich angeben.
 Ja, Sie benötigen eine gültige Lizenz, um Aspose.Slides in kommerziellen Anwendungen zu verwenden.
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

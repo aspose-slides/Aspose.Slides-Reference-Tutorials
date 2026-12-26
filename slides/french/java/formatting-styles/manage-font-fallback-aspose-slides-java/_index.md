@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les polices de secours en Java avec Aspose.Slides : guide complet
 
 ## Introduction
@@ -186,11 +181,3 @@ A : Concentrez-vous sur la gestion efficace de la mémoire en éliminant les res
 
 **Q : Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides ?**
 A : Explorez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des guides complets, des exemples de code et des tutoriels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

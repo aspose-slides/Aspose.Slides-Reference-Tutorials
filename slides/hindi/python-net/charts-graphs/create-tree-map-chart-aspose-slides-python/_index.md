@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ ट्रीमैप चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -179,11 +174,3 @@ A5: बिल्कुल! गतिशील डेटासेट के आ�
 ## संसाधन
 - **दस्तावेज़ीकरण:** दौरा करना [Aspose.Slides दस्तावेज़ीकरण](https://docs.aspose.com/slides/python/) सभी सुविधाओं की विस्तृत जानकारी के लिए.
 - **सामुदायिक मंच:** चर्चा में शामिल हों या प्रश्न पूछें [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

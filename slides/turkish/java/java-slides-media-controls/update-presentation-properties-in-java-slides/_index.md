@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunum Özelliklerini Güncelle
-
 
 ## Java Slaytlarında Sunum Özelliklerini Güncellemeye Giriş
 
@@ -120,11 +113,3 @@ Evet, Aspose.Slides for Java hem kişisel hem de ticari projeler için kullanıl
 ### Aspose.Slides for Java'nın belgelerine nasıl erişebilirim?
 
 Aspose.Slides for Java'nın belgelerine aşağıdaki bağlantıyı ziyaret ederek ulaşabilirsiniz: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกไฟล์สื่อไปยัง HTML จากการนำเสนอ
-
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการส่งออกไฟล์สื่อไปยัง HTML จากงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET Aspose.Slides เป็น API ที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับงานนำเสนอ PowerPoint ได้ด้วยโปรแกรม เมื่ออ่านคู่มือนี้จบ คุณจะสามารถแปลงงานนำเสนอของคุณเป็นรูปแบบ HTML ได้อย่างง่ายดาย มาเริ่มกันเลย!
 
@@ -92,11 +85,3 @@ A4: คุณสามารถค้นหาการสนับสนุน�
 A5: คุณสามารถซื้อใบอนุญาตได้จาก [ลิงค์นี้](https://purchase-aspose.com/buy).
 
 ตอนนี้คุณได้ทำบทช่วยสอนนี้เสร็จเรียบร้อยแล้ว คุณก็มีทักษะในการส่งออกไฟล์สื่อไปยัง HTML จากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET แล้ว เพลิดเพลินไปกับการแบ่งปันงานนำเสนอที่มีมัลติมีเดียมากมายของคุณทางออนไลน์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

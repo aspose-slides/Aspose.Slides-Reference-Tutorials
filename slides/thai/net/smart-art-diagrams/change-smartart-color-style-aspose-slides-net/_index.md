@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปลี่ยนสไตล์สีรูปทรง SmartArt โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ A3: ใช้ `SmartArtColorType` การแจงนับธีมที่�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มปรับปรุงการนำเสนอ PowerPoint ของคุณด้วย Aspose.Slides วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

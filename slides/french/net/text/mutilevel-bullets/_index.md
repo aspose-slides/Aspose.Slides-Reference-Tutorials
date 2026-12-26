@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des puces à plusieurs niveaux dans PowerPoint avec Aspose.Slides
 
 Aspose.Slides pour .NET fournit une API puissante pour créer et manipuler des présentations PowerPoint par programmation. Cet exemple montre comment créer une présentation avec des puces à plusieurs niveaux, ajouter une forme automatique avec un cadre de texte et formater des paragraphes avec différents styles de puces et niveaux de retrait. Vous pouvez facilement créer du contenu hiérarchique avec des symboles de puces personnalisés pour chaque niveau de retrait, idéal pour créer des présentations structurées et professionnelles sans avoir besoin d'installer Microsoft PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -47,11 +36,3 @@ Aspose.Slides pour .NET fournit une API puissante pour créer et manipuler des p
 
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

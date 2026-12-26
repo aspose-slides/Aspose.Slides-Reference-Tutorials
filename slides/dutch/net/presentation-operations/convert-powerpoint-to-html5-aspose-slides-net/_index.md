@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint converteren naar HTML5 met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -113,11 +108,3 @@ Sla ten slotte uw presentatie op als een HTML5-bestand:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/Demo.html\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

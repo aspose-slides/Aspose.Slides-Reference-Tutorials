@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de PowerPoint SmartArt e Diagramas para Aspose.Slides .NET
 
 Domine a criação de SmartArt e diagramas com nossos tutoriais abrangentes do Aspose.Slides para desenvolvedores .NET. Estes guias passo a passo demonstram como criar vários tipos de SmartArt, personalizar nós e conexões, implementar organogramas e programar hierarquias visuais complexas. Cada tutorial fornece exemplos práticos de código C# para trabalhar com diferentes layouts de diagrama, ajudando você a criar apresentações com relações e processos visuais claros e profissionais que aprimoram a clareza das informações.
@@ -86,11 +81,3 @@ Aprenda a aprimorar suas apresentações .NET manipulando SmartArt com Aspose.Sl
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

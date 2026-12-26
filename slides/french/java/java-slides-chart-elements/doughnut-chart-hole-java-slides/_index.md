@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trou du graphique en anneau dans les diapositives Java
-
 
 ## Introduction au graphique en anneau avec un trou en Java (diapositives)
 
@@ -102,11 +95,3 @@ Oui, vous pouvez ajouter des étiquettes aux segments du graphique en anneau à 
 ### Est-il possible d'ajouter un titre au graphique ?
 
 Bien sûr ! Vous pouvez ajouter un titre au graphique en utilisant le `setTitle` méthode sur le `IChart` objet et en fournissant le texte du titre souhaité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

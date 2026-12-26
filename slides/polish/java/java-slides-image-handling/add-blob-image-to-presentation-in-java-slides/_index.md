@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz Blob do prezentacji w slajdach Java
-
 
 ## Wprowadzenie do dodawania obrazu Blob do prezentacji w slajdach Java
 
@@ -141,11 +134,3 @@ Możesz dostosować położenie i rozmiar dodanego obrazu Blob, modyfikując par
 ### Czy Aspose.Slides nadaje się do zaawansowanych zadań automatyzacji programu PowerPoint?
 
 Oczywiście! Aspose.Slides oferuje zaawansowane możliwości automatyzacji programu PowerPoint, w tym tworzenie slajdów, ich modyfikację i ekstrakcję danych. To potężne narzędzie do usprawniania zadań związanych z programem PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

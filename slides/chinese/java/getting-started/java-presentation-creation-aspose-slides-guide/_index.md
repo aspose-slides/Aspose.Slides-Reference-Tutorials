@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 演示文稿创建
 ## Aspose.Slides for Java 入门
 
@@ -197,11 +192,3 @@ A5：是的，优化图像尺寸并有效管理资源。
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

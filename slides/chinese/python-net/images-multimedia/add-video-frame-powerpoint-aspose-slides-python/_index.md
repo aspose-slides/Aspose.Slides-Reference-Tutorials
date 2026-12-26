@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中添加视频帧
 
 ## 介绍
@@ -192,11 +187,3 @@ class PresentationManager:
 - [免费试用版](https://releases.aspose.com/slides/python-net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

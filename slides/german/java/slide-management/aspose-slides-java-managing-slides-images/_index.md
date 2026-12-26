@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: Ein umfassender Leitfaden zur effektiven Verwaltung von Folien und Bildern
 
 ## Einführung
@@ -187,11 +182,3 @@ Sie verfügen nun über eine solide Grundlage für die Verwaltung von Folien und
    - Ja, Sie können vorhandene PPTX-Dateien mit Aspose.Slides öffnen, bearbeiten und speichern.
 3. **Wie gehe ich mit großen Bilddateien um?**
    - Optimieren Sie Ihre Bilder, indem Sie ihre Größe ändern, um die Leistung zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

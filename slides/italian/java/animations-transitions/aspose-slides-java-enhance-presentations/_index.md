@@ -70,10 +70,6 @@ url: /it/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come disegnare un contorno intorno al testo e creare tabelle in PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -316,10 +312,3 @@ A: L'API trasmette i dati in streaming e rilascia le risorse quando viene chiama
 - [Aspose.Slides per Java: Master PPTX Table & Text Manipulation in PowerPoint Presentations](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Come creare frame di testo dinamici in PowerPoint usando Aspose.Slides per Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Aggiungere colonne in Text Frame usando Aspose.Slides per Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

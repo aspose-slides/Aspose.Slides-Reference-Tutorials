@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でマーカー付きの折れ線グラフを作成する方法
 
 ## 導入
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python を活用すれば、魅力的で情報豊富なプレゼンテーションを簡単に作成できます。チャート作成を楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

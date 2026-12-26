@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gyökérkönyvtár ClsId Java diákban
-
 
 ## Bevezetés a gyökérkönyvtár ClsId beállításába az Aspose.Slides Java-ban
 
@@ -115,11 +108,3 @@ Nem, a gyökérkönyvtár ClsId azonosítóját általában a prezentáció szin
 ### Vannak-e korlátozások a használható CLSID-kkel kapcsolatban?
 
 használható CLSID-ket általában a rendszerre telepített alkalmazások határozzák meg. Olyan CLSID-ket használjon, amelyek érvényes, hiperhivatkozásokat kezelni képes alkalmazásoknak felelnek meg. Vegye figyelembe, hogy az érvénytelen CLSID használata váratlan viselkedést eredményezhet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص النصوص والخطوط في Java PowerPoint
 
 ## مقدمة
@@ -110,11 +104,3 @@
 تعرّف على كيفية دمج الخطوط المخصصة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. حسّن مظهرك بسهولة.
 ### [إنشاء WordArt في PowerPoint باستخدام Java](./create-wordart-powerpoint-java/)
 تعلّم كيفية إنشاء رسومات WordArt جذابة في عروض PowerPoint التقديمية باستخدام Java مع Aspose.Slides. دليل تعليمي خطوة بخطوة للمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

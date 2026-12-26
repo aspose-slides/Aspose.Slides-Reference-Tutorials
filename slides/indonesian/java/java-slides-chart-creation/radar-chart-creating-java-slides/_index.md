@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Grafik Radar di Java Slides
-
 
 ## Pengantar Pembuatan Grafik Radar di Java Slides
 
@@ -276,11 +269,3 @@ Lihat "Langkah 5" untuk menyesuaikan label dan pemformatan sumbu, termasuk ukura
 ### Bagaimana cara menyimpan grafik ke format file yang berbeda?
 
 Anda dapat mengubah format output dengan memodifikasi ekstensi file di `outPath` variabel dan menggunakan yang sesuai `SaveFormat`Misalnya, untuk menyimpan sebagai PDF, gunakan `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

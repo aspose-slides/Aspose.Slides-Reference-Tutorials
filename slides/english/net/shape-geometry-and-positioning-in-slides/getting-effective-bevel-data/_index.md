@@ -7,12 +7,6 @@ weight: 20
 url: /net/shape-geometry-and-positioning-in-slides/getting-effective-bevel-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unveiling the Magic of Effective Bevel Data Retrieval in Slides
 
 ## Introduction
@@ -77,11 +71,3 @@ Acquire a temporary license from [here](https://purchase.aspose.com/temporary-li
 Yes, you can purchase Aspose.Slides for .NET [here](https://purchase.aspose.com/buy) to unlock its premium features for commercial projects.
 ### What if I encounter issues during the implementation?
 Seek assistance from the Aspose.Slides for .NET community on the [support forum](https://forum.aspose.com/c/slides/11) for prompt and helpful solutions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

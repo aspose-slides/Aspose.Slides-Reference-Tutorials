@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 정규식을 사용하여 PowerPoint에서 텍스트 강조 표시
 
 Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션을 조작하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 정규 표현식(regex)을 사용하여 텍스트를 강조 표시하는 방법이 포함되어 있습니다. 이 튜토리얼에서는 프레젠테이션을 로드하고, 정규 표현식 패턴을 컴파일하고, 슬라이드 내 텍스트를 강조 표시하는 데 적용하고, 업데이트된 파일을 저장하는 방법을 안내합니다. 이 단계별 가이드를 따라 하면 프레젠테이션 수정을 자동화하는 데 유용한 정보를 얻을 수 있습니다.
@@ -182,11 +177,3 @@ Aspose.Slides Java를 텍스트 강조 표시에 사용하면 여러 가지 실�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. Aspose.Slides Java를 직접 사용해 보고 워크플로우를 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

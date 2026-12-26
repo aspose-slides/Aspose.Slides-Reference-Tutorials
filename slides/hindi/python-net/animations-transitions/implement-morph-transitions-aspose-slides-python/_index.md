@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रस्तुतियों में मॉर्फ ट्रांजिशन को लागू करना
 
 ## परिचय
@@ -166,11 +161,3 @@ A5: प्रस्तुतियों को नियमित रूप स
 - **सहयता मंच**: [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप Python के लिए Aspose.Slides की पूरी क्षमताओं का पता लगाने और अपने PowerPoint प्रस्तुतियों को अगले स्तर तक ले जाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

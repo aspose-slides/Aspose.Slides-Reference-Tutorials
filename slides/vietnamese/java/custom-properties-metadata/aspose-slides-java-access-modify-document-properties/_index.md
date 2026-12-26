@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và sửa đổi thuộc tính tài liệu trình bày với Aspose.Slides cho Java
 
 Chào mừng bạn đến với hướng dẫn chi tiết này về cách sử dụng Aspose.Slides for Java để quản lý các thuộc tính tài liệu trong bài thuyết trình một cách hiệu quả. Hướng dẫn này được thiết kế cho cả nhà phát triển có kinh nghiệm và người mới bắt đầu, cung cấp các kỹ năng cần thiết để tận dụng Aspose.Slides trong các dự án của bạn.
@@ -179,11 +174,3 @@ Hãy cân nhắc khám phá thêm các tính năng nâng cao của Aspose.Slides
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để xử lý các thuộc tính tài liệu trong bài thuyết trình bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

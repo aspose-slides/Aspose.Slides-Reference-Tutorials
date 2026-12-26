@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment identifier et accéder aux mises en page SmartArt dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -176,11 +171,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plo
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer l'implémentation d'Aspose.Slides pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

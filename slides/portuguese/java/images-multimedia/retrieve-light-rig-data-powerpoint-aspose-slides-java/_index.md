@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar dados do Light Rig de um slide do PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -154,11 +149,3 @@ Você aprendeu como recuperar dados efetivos de iluminação de slides do PowerP
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Explore estes recursos para aprofundar seu conhecimento sobre o Aspose.Slides para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

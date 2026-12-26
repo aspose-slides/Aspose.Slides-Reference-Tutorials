@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni valori di font efficaci in Java PowerPoint
 
 ## Introduzione
@@ -70,11 +64,3 @@ Aspose.Slides fornisce un supporto completo per vari formati di PowerPoint, gara
 Sì, Aspose.Slides consente di accedere ai valori dei font da presentazioni protette da password, a condizione che vengano fornite le credenziali corrette.
 ### Ci sono delle limitazioni alle proprietà dei font che possono essere recuperate?
 Aspose.Slides offre ampie funzionalità per il recupero delle proprietà dei font, coprendo gli aspetti di formattazione più comuni. Tuttavia, alcune funzionalità avanzate o specializzate dei font potrebbero non essere accessibili tramite questo metodo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

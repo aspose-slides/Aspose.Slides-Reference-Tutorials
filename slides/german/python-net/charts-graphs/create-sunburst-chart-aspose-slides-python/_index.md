@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Sunburst-Diagramme in Python mit Aspose.Slides
 
 ## Einführung
@@ -169,11 +164,3 @@ A5: Optimieren Sie, indem Sie die Daten in überschaubare Blöcke aufteilen und 
 - **Kostenlose Testversion:** [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

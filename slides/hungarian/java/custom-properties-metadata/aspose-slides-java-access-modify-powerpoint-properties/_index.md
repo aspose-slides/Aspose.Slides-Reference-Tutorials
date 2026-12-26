@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint egyéni tulajdonságainak elérése és módosítása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -175,11 +170,3 @@ További információkért és támogatásért:
 - **Dokumentáció**: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás**: Vásároljon licencet itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

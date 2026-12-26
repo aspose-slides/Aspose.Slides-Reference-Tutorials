@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將簡報匯出為 HTML 時如何控製字體連字
 
 ## 介紹
@@ -177,11 +172,3 @@ pres.Save(outPathDisabled, SaveFormat.Html, options);
 - **支援論壇**： [Aspose.Slides 支持社區](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您將能夠使用 Aspose.Slides for .NET 管理簡報匯出中的字體連字。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une ligne simple à la diapositive
 
 ## Introduction
@@ -70,11 +64,3 @@ Absolument ! Aspose.Slides propose une large gamme de formes, notamment des rec
 Oui, vous pouvez ajouter du texte, des images et d’autres contenus à la diapositive à l’aide de l’API Aspose.Slides.
 ### Existe-t-il un essai gratuit disponible pour Aspose.Slides ?
 Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides à partir de [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

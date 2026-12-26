@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по анимации и переходам PowerPoint для Aspose.Slides .NET
 
 Наши руководства по анимации показывают, как создавать динамические презентации с помощью Aspose.Slides для .NET. Эти подробные руководства охватывают реализацию переходов между слайдами, применение эффектов входа и выхода, создание пользовательских последовательностей анимации и управление временем и триггерами программным способом. Каждое руководство включает рабочие примеры кода C# для распространенных сценариев анимации, помогая вам создавать приложения, которые создают увлекательные интерактивные презентации PowerPoint с профессиональными эффектами движения.
@@ -71,11 +66,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

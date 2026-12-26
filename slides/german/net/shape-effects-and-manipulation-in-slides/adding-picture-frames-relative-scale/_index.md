@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial zum Hinzufügen von Bilderrahmen mit Aspose.Slides .NET
 
 ## Einführung
@@ -72,11 +66,3 @@ Ja, Sie können eine [kostenlose Testversion](https://releases.aspose.com/) um d
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) um Hilfe von der Community und Aspose-Experten zu suchen.
 ### Wo kann ich Aspose.Slides für .NET kaufen?
 Sie können Aspose.Slides für .NET kaufen von der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

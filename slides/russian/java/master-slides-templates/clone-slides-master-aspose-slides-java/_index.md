@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Клонируйте слайды PowerPoint и мастер-макеты с помощью Aspose.Slides для Java
 
 ## Введение
@@ -32,7 +27,6 @@
 ### Требуемые библиотеки и версии
 - **Aspose.Slides для Java** версия 25.4 или более поздняя.
   
-
 ### Требования к настройке среды
 - Убедитесь, что у вас настроен Maven или Gradle, или будьте готовы загрузить JAR-файл напрямую.
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить возможности ваших приложений Java с помощью Aspose.Slides. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengambil Sumber Data Bagan di PowerPoint Menggunakan Python dan Aspose.Slides
 
 ## Perkenalan

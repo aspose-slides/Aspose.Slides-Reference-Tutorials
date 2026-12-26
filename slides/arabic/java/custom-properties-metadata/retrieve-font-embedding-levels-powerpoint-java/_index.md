@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مستويات تضمين الخطوط في PowerPoint باستخدام Java
 ## مقدمة
 قد يكون من الصعب ضمان عرض خطوطك بشكل صحيح على مختلف الأجهزة والمنصات عند مشاركة عروض PowerPoint التقديمية. يوضح هذا الدليل كيفية استرداد مستويات تضمين الخطوط في ملف PowerPoint باستخدام Aspose.Slides for Java، وهي مكتبة فعّالة مصممة لمعالجة المستندات.
@@ -133,11 +128,3 @@ if (fontDatas.length > 0) {
 ## خاتمة
 في هذا البرنامج التعليمي، تعلمت كيفية استرجاع مستوى تضمين الخط في PowerPoint باستخدام Aspose.Slides لجافا، بالإضافة إلى ميزات أخرى لإدارة الخطوط. بفهم هذه التقنيات، يمكنك ضمان تناسق عروضك التقديمية على مختلف المنصات وامتثالها لمتطلبات الترخيص.
 لمزيد من الاستكشاف، فكر في الغوص في ميزات أكثر تقدمًا في Aspose.Slides أو تجربة دمج هذه الوظيفة في سير عمل معالجة المستندات الأكبر حجمًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

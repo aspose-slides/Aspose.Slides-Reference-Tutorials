@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint에서 버블 차트 만들기 및 사용자 지정
 
 ## 소개

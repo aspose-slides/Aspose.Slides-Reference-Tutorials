@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt ảnh hình dạng được thực hiện dễ dàng với Aspose.Slides
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Khám phá [tài liệu](https://reference.aspose.com/slides/net/) và tìm ki�
 Có, bạn có thể có được giấy phép [đây](https://purchase.aspose.com/buy) để khai thác toàn bộ tiềm năng của Aspose.Slides.
 ### Tôi có thể dùng thử Aspose.Slides trước khi mua không?
 Chắc chắn rồi! Sử dụng [dùng thử miễn phí](https://releases.aspose.com/) để trải nghiệm khả năng của Aspose.Slides trước khi quyết định.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

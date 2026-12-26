@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-diagramok elérése és bejárása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit az át
 - **Támogatási fórum**: [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató segít abban, hogy teljes mértékben kihasználd az Aspose.Slides lehetőségeit Python projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

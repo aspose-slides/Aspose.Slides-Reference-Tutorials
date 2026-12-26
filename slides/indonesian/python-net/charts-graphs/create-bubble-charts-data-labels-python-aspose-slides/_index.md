@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Gelembung dengan Label Data di Python Menggunakan Aspose.Slides
 ## Perkenalan
 Visualisasi data sangat penting untuk menyampaikan wawasan dan tren secara efektif. Menambahkan label data secara manual bisa merepotkan dan rawan kesalahan. Tutorial ini menunjukkan cara mengotomatiskan proses ini menggunakan Aspose.Slides untuk Python, yang memungkinkan Anda membuat bagan gelembung dengan pelabelan data otomatis dari nilai sel dalam presentasi Anda.
@@ -133,11 +128,3 @@ A: Daftar melalui [halaman pembelian](https://purchase.aspose.com/temporary-lice
 A: Mendukung berbagai grafik, termasuk gelembung, batang, garis, dan banyak lagi.
 **Q5: Bagaimana cara memperbarui label data yang ada pada bagan?**
 A: Ubahlah `value_from_cell` properti untuk menunjuk ke nilai sel baru seperti yang ditunjukkan di atas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

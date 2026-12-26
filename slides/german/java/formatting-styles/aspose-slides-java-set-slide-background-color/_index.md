@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Festlegen der Folienhintergrundfarbe mit Aspose.Slides Java: Eine umfassende Anleitung
 
 ## Einführung
@@ -156,11 +151,3 @@ A5: Ja, iterieren Sie über Folien mit `pres.getSlides().get_Item(index)` und we
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie diese Techniken beherrschen, sind Sie auf dem besten Weg, Aspose.Slides Java für die leistungsstarke Automatisierung und Anpassung von Präsentationen zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

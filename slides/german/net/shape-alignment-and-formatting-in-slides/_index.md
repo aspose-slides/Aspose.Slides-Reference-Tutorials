@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formausrichtung und Formatierung in Folien
-
 
 ## Einführung
 
@@ -52,11 +45,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET fesselnde Präsentationsfolien
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET einen Streckungsversatz nach links für einen Bilderrahmen in PowerPoint hinzufügen. Schritt-für-Schritt-Anleitung mit vollständigem Quellcodebeispiel.
 ### [Ersetzen des Bildtitels durch einen OLE-Objektrahmen in Präsentationsfolien](./substituting-picture-title-ole-object-frame/)
 Erfahren Sie, wie Sie Bildtitel von OLE-Objektrahmen in Präsentationsfolien mit Aspose.Slides für .NET ersetzen. Schritt-für-Schritt-Anleitung mit vollständigem Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

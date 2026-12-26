@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia másolása pontos helyre egy másik prezentációban
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -102,11 +95,3 @@ Igen, az Aspose.Slides lehetővé teszi a diák tartalmának programozott kezel�
 ### Hol találok további dokumentációt és példákat az Aspose.Slides-hez?
 
 Az Aspose.Slides for .NET átfogó dokumentációját és példáit a következő dokumentációban találja: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

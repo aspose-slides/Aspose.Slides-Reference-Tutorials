@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าหมายเลขหัวข้อย่อยแบบกำหนดเองใน Java PowerPoint
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ตั้งแต
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถซื้อ Aspose.Slides ได้จากที่ไหน
 คุณสามารถซื้อ Aspose.Slides ได้จาก [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

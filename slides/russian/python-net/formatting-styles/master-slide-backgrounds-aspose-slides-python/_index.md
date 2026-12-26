@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение фонов слайдов с помощью Aspose.Slides для Python
 Раскройте потенциал презентаций PowerPoint, научившись получать доступ к значениям фона слайдов и управлять ими с помощью Aspose.Slides для Python. Это всеобъемлющее руководство проведет вас через каждый шаг, необходимый для эффективной реализации этой функции, гарантируя, что ваша презентация будет выделяться.
 
@@ -150,11 +145,3 @@ get_background_effective_values()
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować notatki programu PowerPoint do formatu TIFF za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ Nauczyłeś się, jak konwertować notatki PowerPoint do formatu TIFF za pomocą
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć konwertować notatki PowerPoint na obrazy TIFF przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

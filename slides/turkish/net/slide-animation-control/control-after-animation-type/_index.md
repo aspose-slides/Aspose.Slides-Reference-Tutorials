@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint'te Animasyon Sonrası Efektlerde Ustalaşma
 
 ## giriiş
@@ -95,11 +89,3 @@ Belgelere bakın [Burada](https://reference.aspose.com/slides/net/) Özel animas
 Aspose.Slides, PPTX, PPT, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler. Tam liste için belgelere bakın.
 ### Aspose.Slides ile ilgili desteği nereden alabilirim veya sorularımı nereden sorabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) destek ve toplum etkileşimi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

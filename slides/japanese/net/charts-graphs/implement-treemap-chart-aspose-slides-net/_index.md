@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してプレゼンテーションにツリーマップ チャートを実装する方法
 ## 導入
 視覚的に魅力的なプレゼンテーションを作成することは、聴衆の注目を集め、複雑なデータを効果的に伝える上で不可欠です。そのための強力なツールの一つがツリーマップチャートです。ツリーマップチャートは、階層構造のデータを分かりやすい形式で提示するのに役立ちます。このチュートリアルでは、プレゼンテーションをプログラムで操作しやすくするために設計された多機能ライブラリであるAspose.Slides .NETを使用して、PowerPointプレゼンテーションにツリーマップチャートを追加する方法を説明します。
@@ -166,11 +161,3 @@ Aspose.Slides .NET を使用して、プレゼンテーションにツリーマ�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従えば、Aspose.Slides .NET を使ったプレゼンテーションでツリーマップチャートを活用できるようになるはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

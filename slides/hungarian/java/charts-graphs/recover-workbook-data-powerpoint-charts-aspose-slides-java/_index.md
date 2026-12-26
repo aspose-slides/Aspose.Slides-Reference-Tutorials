@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Munkafüzet-adatok helyreállítása PowerPoint-diagramokból az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz vissza munkafüzetadat
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 내장 글꼴이 있는 PPT를 HTML로 변환하는 방법
 
 ## 소개
@@ -182,11 +177,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 원본 �
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/java/).
 - **구매 및 체험**: 구매 옵션에 액세스하고 무료 체험판을 시작하세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험](https://releases.aspose.com/slides/java/).
 - **지원 포럼**: 질문과 지원을 받으려면 Aspose 커뮤니티에 가입하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

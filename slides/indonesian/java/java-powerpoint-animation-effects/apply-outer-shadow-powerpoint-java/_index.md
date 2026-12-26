@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Bayangan Luar di PowerPoint dengan Java
 
 ## Perkenalan
@@ -129,11 +123,3 @@ Ya, Anda dapat menerapkan efek tidak hanya pada bentuk tetapi juga pada bagian t
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides?
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/slides/java/) untuk referensi API terperinci dan jelajahi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So animieren Sie eine Diagrammreihe in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -187,11 +182,3 @@ F5: Überprüfen Sie Ihre Diagrammobjektreferenzen und stellen Sie sicher, dass 
 - **Kostenlose Testversion**: [Probieren Sie Aspose Slides aus](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum - Folien](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

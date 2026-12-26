@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Periksa Proteksi PPT dengan Aspose.Slides untuk .NET: Panduan Lengkap
 
 Saat mengamankan presentasi, verifikasi perlindungannya sangat penting. Baik saat menangani data bisnis sensitif atau proyek pribadi, mengetahui cara memeriksa perlindungan file PowerPoint bisa sangat penting. Panduan ini membahas penggunaan pustaka Aspose.Slides for .NET untuk memverifikasi perlindungan presentasi dengan `IPresentationInfo` dan banyak lagi.
@@ -160,11 +155,3 @@ A: Enkapsulasi potongan kode yang disediakan dalam panduan ini dalam alur kerja 
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Menerapkan fitur-fitur ini meningkatkan keamanan aplikasi Anda dan memberikan ketenangan pikiran saat mengelola file PowerPoint yang sensitif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

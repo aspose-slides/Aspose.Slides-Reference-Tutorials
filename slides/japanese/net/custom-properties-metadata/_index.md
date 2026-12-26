@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint カスタム プロパティとメタデータのチュートリアル
 
 カスタムプロパティチュートリアルでは、.NETでAspose.Slidesを使用してドキュメントのメタデータを管理する方法をご紹介します。これらの実践的なガイドでは、組み込みのドキュメントプロパティの読み書き、カスタムメタデータフィールドの作成、分類システムの実装、そしてメタデータをドキュメント管理に活用する方法を解説します。各チュートリアルには、一般的なメタデータシナリオに対応したC#のコード例が含まれており、包括的なプレゼンテーション情報を維持し、整理と検索性を向上させるアプリケーションの構築に役立ちます。
@@ -59,11 +54,3 @@ Aspose.Slides for .NET を使用して、作成者やタイトルなどの Power
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

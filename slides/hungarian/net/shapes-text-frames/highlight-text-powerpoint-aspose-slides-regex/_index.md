@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegkiemelés automatizálása PowerPointban az Aspose.Slides és a Regex segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Készen állsz a mélyebb elmélyülésre? Fedezd fel az Aspose.Slides további 
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

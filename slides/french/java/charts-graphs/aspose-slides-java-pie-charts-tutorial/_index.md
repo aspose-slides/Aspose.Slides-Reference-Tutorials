@@ -51,11 +51,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des graphiques circulaires avec Aspose.Slides pour Java : un tutoriel complet
 
 ## Introduction
@@ -284,17 +279,8 @@ R : Absolument — Aspose.Slides pour Java est indépendant de la plateforme e
 **Testé avec :** Aspose.Slides for Java 25.4 (JDK 16)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer des graphiques circulaires dans des présentations Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Maîtriser les graphiques circulaires en Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Faire pivoter les textes de graphique en Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

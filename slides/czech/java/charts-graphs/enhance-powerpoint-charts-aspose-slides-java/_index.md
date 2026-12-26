@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vylepšení grafů v PowerPointu: Přizpůsobení písma a os pomocí Aspose.Slides pro Javu
 
 Vytváření vizuálně poutavých grafů je při prezentaci dat klíčové, ale stejně důležité je, aby byly čitelné a přesně sdělovaly zamýšlené sdělení. **Aspose.Slides pro Javu**, můžete si snadno přizpůsobit grafy v prezentacích PowerPointu úpravou velikosti písma legend a konfigurací hodnot os. Tento tutoriál vás provede vylepšením estetiky grafů pomocí těchto funkcí.
@@ -184,11 +179,3 @@ Vylepšení grafů pomocí vlastních velikostí písma a hodnot os může být 
 - Fórum podpory: [Podpora Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Doporučujeme vám experimentovat s těmito funkcemi a prozkoumat další vylepšení, která Aspose.Slides pro Javu nabízí. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

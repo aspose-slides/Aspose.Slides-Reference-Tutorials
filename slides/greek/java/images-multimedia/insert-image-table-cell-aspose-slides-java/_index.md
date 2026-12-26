@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εισαγάγετε μια εικόνα μέσα σε ένα κελί πίνακα χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ A4: Δεν υπάρχει συγκεκριμένο όριο, αλλά λάβετ
 
 **Ε5: Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;**
 A5: Επίσκεψη [Φόρουμ Υποστήριξης του Aspose](https://forum.aspose.com/) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

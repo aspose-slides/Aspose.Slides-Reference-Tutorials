@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العروض التقديمية إلى ملف PDF محمي بكلمة مرور
-
 
 في عصرنا الرقمي، يُعدّ تأمين عروضك التقديمية الحساسة أمرًا بالغ الأهمية. ومن الطرق الفعّالة لضمان سرية عروض PowerPoint التقديمية تحويلها إلى ملفات PDF محمية بكلمة مرور. مع Aspose.Slides for .NET، يمكنك تحقيق ذلك بسلاسة. في هذا الدليل الشامل، سنشرح لك عملية تحويل العروض التقديمية إلى ملفات PDF محمية بكلمة مرور باستخدام واجهة برمجة تطبيقات Aspose.Slides for .NET. بنهاية هذا البرنامج التعليمي، ستكون لديك المعرفة والأدوات اللازمة لحماية عروضك التقديمية بسهولة.
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### أين يمكنني الوصول إلى وثائق واجهة برمجة التطبيقات Aspose.Slides لـ .NET؟
 
 يمكنك الوصول إلى وثائق Aspose.Slides لـ .NET على [هنا](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

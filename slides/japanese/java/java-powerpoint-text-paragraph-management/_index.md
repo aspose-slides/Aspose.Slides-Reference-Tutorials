@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint のテキストと段落の管理
 
 ## 導入
@@ -63,11 +57,3 @@ Aspose.Slides for Java を使用して、PowerPoint スライドに段落の箇�
 Aspose.Slides for Java を使用して、PowerPoint スライドの段落インデントをプログラムで設定する方法を学びましょう。プレゼンテーションの書式設定を簡単に強化できます。
 ### [Javaを使用してPowerPointの段落を揃える](./align-paragraphs-powerpoint-java/)
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションの段落を揃える方法を学びましょう。正確な書式設定を行うには、ステップバイステップのガイドに従ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して段落に「飛ぶ」アニメーション効果を追加する方法
 ## 導入
 アイデアのプレゼンテーションでも基調講演でも、魅力的なプレゼンテーションを作成することは非常に重要です。聴衆を魅了する方法の一つとして、PowerPointの「Fly」効果のようなダイナミックなアニメーションを活用することが挙げられます。このチュートリアルでは、Aspose.Slides for .NETを使用して、スライド内の特定の段落にこのアニメーションを追加する方法を説明します。
@@ -126,11 +121,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、次のリソース
 - **サポートフォーラム**： [質問する](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して理解を深め、Aspose.Slides の可能性をプロジェクトで最大限に活用しましょう。アニメーション制作を楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire le diapositive in PDF con le note in Java Slides
-
 
 ## Introduzione alla conversione di diapositive in PDF con note in Java
 
@@ -132,11 +125,3 @@ Certamente! Puoi scorrere le diapositive della tua presentazione e clonarle nell
 ### Dove posso trovare ulteriore documentazione su Aspose.Slides per Java?
 
 Puoi trovare la documentazione dettagliata per Aspose.Slides per Java sul sito: [Riferimento API Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,11 +69,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel を PowerPoint に追加: Aspose.Slides for Java を使用したパイチャートによる動的プレゼンテーション
 
 データ主導の現代環境において、**Excel を PowerPoint に追加** を迅速かつ確実に行い、視聴者が数値を視覚的に確認できるようにします。このチュートリアルでは、Excel から PowerPoint を生成し、Java でパイチャートを作成し、チャートのデータ範囲を設定する手順を Aspose.Slides for Java を使用して解説します。最後まで実行すれば、Excel ワークブックからライブデータを直接取得するプレゼンテーションが完成します。
@@ -301,17 +296,8 @@ A: Yes – after retrieving the series, you can set `series.getDataPoints().get_
 **Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Update PowerPoint Chart Data Range Using Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Trình bày trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Bằng cách làm chủ các tính năng này, bạn có thể nâng cao các �
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải xuống:** [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

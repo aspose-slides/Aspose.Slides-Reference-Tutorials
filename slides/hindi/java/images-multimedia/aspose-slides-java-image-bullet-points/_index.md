@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java में इमेज बुलेट पॉइंट जोड़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -221,11 +216,3 @@ Aspose.Slides PPTX, PPT, PDF, आदि सहित विभिन्न प�
 - **दस्तावेज़ीकरण:** [Aspose.Slides for Java संदर्भ](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना:** पूर्ण लाइसेंस खरीदें [यहाँ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

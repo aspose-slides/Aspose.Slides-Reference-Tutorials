@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizovat vlastnosti prezentace s novou šablonou
 
 ## Zavedení
@@ -83,11 +77,3 @@ Aspose.Slides skutečně nabízí funkce a spolehlivost podnikové úrovně, co�
 Aspose.Slides jistě nabízí rozsáhlé možnosti přizpůsobení vlastností prezentace, což vám umožňuje přizpůsobit je vašim specifickým požadavkům.
 ### Kde najdu další podporu a zdroje pro Aspose.Slides?
 Můžete si prohlédnout dokumentaci k Aspose.Slides, připojit se k komunitním fórům nebo se s jakoukoli pomocí či dotazy obrátit na podporu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

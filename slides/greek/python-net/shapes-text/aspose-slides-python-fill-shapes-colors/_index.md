@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να γεμίσετε σχήματα με συμπαγή χρώματα χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ presentation.save(f"{directory}/shapes_filltype_solid_out.pptx", slides.export.S
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

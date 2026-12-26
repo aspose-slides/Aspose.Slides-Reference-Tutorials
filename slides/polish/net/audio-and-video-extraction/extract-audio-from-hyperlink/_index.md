@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij dźwięk z hiperłączy programu PowerPoint za pomocą Aspose.Slides
-
 
 świecie prezentacji multimedialnych dźwięk odgrywa kluczową rolę w zwiększaniu ogólnego wpływu slajdów. Czy kiedykolwiek natknąłeś się na prezentację PowerPoint z hiperłączami audio i zastanawiałeś się, jak wyodrębnić dźwięk do innych zastosowań? Dzięki Aspose.Slides dla .NET możesz bez wysiłku wykonać to zadanie. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces wyodrębniania dźwięku z hiperłącza w prezentacji PowerPoint.
 
@@ -113,12 +106,3 @@ Tak, możesz uzyskać tymczasową licencję Aspose.Slides dla .NET, aby sprosta�
 
 ### Czy oprócz MPG istnieją inne formaty audio obsługiwane przy ekstrakcji?
 Aspose.Slides dla .NET umożliwia wyodrębnianie dźwięku w różnych formatach, nie tylko MPG. Po wyodrębnieniu możesz przekonwertować go na preferowany format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

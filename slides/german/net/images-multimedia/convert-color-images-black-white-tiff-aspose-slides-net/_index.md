@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie Farbbilder mit Aspose.Slides für .NET in Schwarzweiß-TIFF: Ein umfassender Leitfaden
 
 ## Einführung
@@ -148,11 +143,3 @@ Sind Sie bereit, das Gelernte in die Praxis umzusetzen? Experimentieren Sie mit 
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für .NET und schalten Sie leistungsstarke Bildverarbeitungsfunktionen für Ihre Anwendungen frei!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

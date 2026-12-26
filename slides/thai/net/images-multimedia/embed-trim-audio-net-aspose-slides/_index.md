@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการฝังและตัดแต่งเสียงในงานนำเสนอ .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ Aspose.Slides ไม่มีข้อจำกัดเฉพาะเจาะ
 - **ทดลองใช้งานฟรี**- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณผสานเสียงเข้ากับแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Slides ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

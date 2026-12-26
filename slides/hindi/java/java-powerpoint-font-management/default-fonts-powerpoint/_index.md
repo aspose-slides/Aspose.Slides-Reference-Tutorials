@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Slides के साथ PowerPoint में डिफ़ॉल्ट फ़ॉन्ट्स
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Slides for Java, PowerPoint के विभिन्न संस्क�
 हां, आप यहां उपलब्ध निःशुल्क परीक्षण के माध्यम से Aspose.Slides for Java का पता लगा सकते हैं [रिलीज़.aspose.com](https://releases.aspose.com/).
 ### मैं Aspose.Slides for Java के लिए अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?
 आप Aspose.Slides for Java के लिए अस्थायी लाइसेंस यहाँ से प्राप्त कर सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de l'arrière-plan des diapositives avec Aspose.Slides
-
 
 ## Introduction
 
@@ -45,11 +38,3 @@ Apprenez à définir une image comme arrière-plan de diapositive avec Aspose.Sl
 Apprenez à maîtriser la création d'arrière-plans de diapositives avec Aspose.Slides grâce à ce guide étape par étape. Optimisez vos présentations grâce à des visuels attrayants.
 ### [Modifier l'arrière-plan normal des diapositives](./change-slide-background-normal/)
 Apprenez à modifier l'arrière-plan normal de vos diapositives pour captiver votre public. Suivez ce guide complet avec Aspose.Slides pour .NET, accompagné d'instructions étape par étape et d'exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

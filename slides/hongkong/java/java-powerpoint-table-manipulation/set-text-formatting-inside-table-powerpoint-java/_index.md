@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中設定表格內的文字格式
 
 ## 介紹
@@ -88,11 +82,3 @@ presentation.save(dataDir + "result.pptx", SaveFormat.Pptx);
 實作錯誤處理技術（例如 try-catch 區塊）以便在演示作業期間有效地管理異常。
 ### 在哪裡可以找到更多有關 Aspose.Slides for Java 的資源和支援？
 訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 和 [支援論壇](https://forum.aspose.com/c/slides/11) 提供全面的指南、範例和社區協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

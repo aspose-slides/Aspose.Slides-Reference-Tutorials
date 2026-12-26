@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में निर्दिष्ट स्थान पर स्लाइड क्लोन करें
 
 ## परिचय
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides मजबूत सुविधाएँ, व्यापक दस्तावेज़ीकरण और उत्कृष्ट समर्थन प्रदान करता है, जो इसे पावरपॉइंट हेरफेर के लिए एक पसंदीदा विकल्प बनाता है।
 ### मैं Aspose.Slides पर अधिक ट्यूटोरियल कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/slides/java/) व्यापक ट्यूटोरियल और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

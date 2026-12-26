@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中將 Notes 幻燈片視圖轉換為 PDF
-
 
 ## Java Slides 中將筆記投影片檢視轉換為 PDF 的簡介
 
@@ -114,11 +107,3 @@ options.setNotesPosition(NotesPositions.RightFull);
 ### 在哪裡可以找到更多文件和範例？
 
 您可以在以下位置找到 Aspose.Slides for Java 的全面文件和範例 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

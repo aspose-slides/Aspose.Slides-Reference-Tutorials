@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Многокатегорийная диаграмма в Java Slides
-
 
 ## Введение в многокатегорийные диаграммы в Java Slides с Aspose.Slides
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### Как добавить заголовок к диаграмме?
 
 Вы можете добавить заголовок к диаграмме, используя `ch.getChartTitle().getTextFrame().setText("Chart Title");` метод.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

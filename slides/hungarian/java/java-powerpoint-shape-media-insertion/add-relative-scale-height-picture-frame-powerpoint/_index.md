@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Relatív méretarányú magasságú képkeret hozzáadása a PowerPointban
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Természetesen beállíthatod a pozíció és méret paramétereket a `addPictur
 Igen, az Aspose.Slides Java-hoz készült változata különféle képformátumokat támogat, beleértve a PNG-t, GIF-et, BMP-t és egyebeket.
 ### Van közösségi fórum vagy támogatási csatorna az Aspose.Slides felhasználók számára?
 Igen, felkeresheted az Aspose.Slides fórumot, ha kérdésed van, beszélgetsz vagy segítséget kérsz a könyvtárral kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

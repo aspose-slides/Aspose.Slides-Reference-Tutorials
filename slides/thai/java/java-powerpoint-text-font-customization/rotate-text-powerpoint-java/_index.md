@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หมุนข้อความใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ presentation.save(dataDir + "RotateText_out.pptx", SaveFormat.Pptx);
 สำหรับเอกสารรายละเอียด กรุณาเยี่ยมชม [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/). คุณยังสามารถรับการสนับสนุนจากชุมชนได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Slides ได้อย่างไร
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อประเมิน Aspose.Slides โดยไม่มีข้อจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

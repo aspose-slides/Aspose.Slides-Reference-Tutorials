@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Matematikai bekezdések exportálása MathML-be prezentációkban
-
 
 modern prezentációk világában a matematikai tartalom gyakran kulcsfontosságú szerepet játszik az összetett ötletek és adatok közvetítésében. Ha az Aspose.Slides for .NET programmal dolgozol, szerencséd van! Ez az oktatóanyag végigvezet a matematikai bekezdések MathML-be exportálásának folyamatán, lehetővé téve a matematikai tartalom zökkenőmentes integrálását a prezentációidba. Tehát, merüljünk el a MathML és az Aspose.Slides világában.
 
@@ -81,12 +74,3 @@ Nem, nem kell szakértőnek lenned. Az Aspose.Slides for .NET leegyszerűsíti a
 Igen, az Aspose.Slides for .NET segítségével könnyedén integrálhatsz MathML tartalmat a meglévő prezentációidba.
 
 Most, hogy megtanultad, hogyan exportálhatsz matematikai bekezdéseket MathML-be az Aspose.Slides for .NET segítségével, készen állsz dinamikus és lebilincselő prezentációk készítésére matematikai tartalommal. Jó prezentálást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

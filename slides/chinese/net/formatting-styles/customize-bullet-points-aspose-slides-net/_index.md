@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自定义幻灯片中的项目符号
 
 ## 介绍
@@ -208,11 +203,3 @@ if (bulletFormatEffective.Type != BulletType.None)
 - **文档：** [Aspose.Slides .NET 参考](https://reference.aspose.com/slides/net/)
 - **下载：** [Aspose.Slides 发布](https://releases.aspose.com/slides/net/)
 - **购买：** [Aspose 购买页面](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

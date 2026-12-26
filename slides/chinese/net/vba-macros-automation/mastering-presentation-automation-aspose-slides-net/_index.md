@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握演示自动化：综合指南
 
 ## 介绍
@@ -189,11 +184,3 @@ A3：当然！您可以通过库的 API 在幻灯片中创建和设置形状的�
 
 **问题4：我可以将 Aspose.Slides 集成到 Web 应用程序中吗？**
 A4：是的，Aspose.Slides 与 ASP.NET 应用程序兼容，可实现强大的集成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

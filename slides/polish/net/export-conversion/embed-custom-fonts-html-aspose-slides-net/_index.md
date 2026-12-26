@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać niestandardowe czcionki w kodzie HTML za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -119,11 +114,3 @@ A5: Aspose.Slides obecnie osadza czcionki dla całej prezentacji. Niestandardowa
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego dostępnego na [Strona wydań Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzoną ocenę w [Licencjonowanie Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

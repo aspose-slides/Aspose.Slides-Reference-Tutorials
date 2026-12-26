@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie kształtów za pomocą Aspose.Slides dla Java: Kompletny przewodnik po projektowaniu niestandardowych prezentacji
 
 ## Wstęp
@@ -194,11 +189,3 @@ Niestandardowe kształty w prezentacjach mogą służyć różnym celom:
 1. **Treści edukacyjne**:Uzupełnij materiały edukacyjne diagramami i schematami blokowymi.
 2. **Raporty biznesowe**:Twórz angażujące slajdy z wyjątkowymi wykresami i wizualizacjami danych.
 3. **Kreatywne opowiadanie historii**:Używaj niestandardowych kształtów, aby dynamicznie ilustrować historie lub koncepcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

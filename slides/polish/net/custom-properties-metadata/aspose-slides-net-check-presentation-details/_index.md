@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak używać Aspose.Slides .NET do sprawdzania szczegółów utworzenia lub modyfikacji prezentacji
 
 ## Wstęp
@@ -182,11 +177,3 @@ Eksperymentuj swobodnie z tym rozwiązaniem w swoich projektach i odkrywaj dalsz
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

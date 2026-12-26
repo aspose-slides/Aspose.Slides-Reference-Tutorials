@@ -77,10 +77,6 @@ url: /ru/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PowerPoint с переходами с помощью Aspose.Slides for Java
 ## Пошаговое руководство
 
@@ -261,11 +257,3 @@ A: Убедитесь, что индекс слайда существует (н
 - [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint library: slide transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

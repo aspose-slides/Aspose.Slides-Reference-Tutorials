@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti in PDF con diapositive nascoste in Java Slides
-
 
 ## Introduzione alla conversione di presentazioni PowerPoint in PDF con diapositive nascoste utilizzando Aspose.Slides per Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Come posso scaricare Aspose.Slides per Java?
 
 Puoi scaricare Aspose.Slides per Java dal sito web di Aspose. Visita [Pagina di download di Aspose.Slides per Java](https://releases.aspose.com/slides/java/) per ottenere la versione più recente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

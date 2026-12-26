@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور مصغرة لشرائح PowerPoint بسهولة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -173,11 +168,3 @@ A4: يمكن حفظ الصور المصغرة بتنسيقات صور مختلف
 - **شراء**:للحصول على احتياجات الترخيص، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:استكشف خيارات التجربة في [إصدارات Aspose](https://releases.aspose.com/slides/net/) والحصول على ترخيص مؤقت عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للاستفسارات، توجه إلى [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

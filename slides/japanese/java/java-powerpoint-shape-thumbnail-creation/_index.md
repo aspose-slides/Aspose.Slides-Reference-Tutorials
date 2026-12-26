@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint の図形とサムネイルの作成
 
 ## 導入
@@ -60,11 +54,3 @@ Aspose.Slides を使用して Java で SmartArt の子ノートのサムネイ�
  この包括的なステップバイステップのチュートリアルで、Aspose.Slides for Java を使用して PowerPoint でサマリー ズームを作成する方法を学習します。
 ### [PowerPointでズームフレームを作成する](./create-zoom-frame-powerpoint/)
 Aspose.Slides for Javaを使って、PowerPointで魅力的なズームフレームを作成する方法を学びましょう。ガイドに従って、プレゼンテーションにインタラクティブな要素を追加しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

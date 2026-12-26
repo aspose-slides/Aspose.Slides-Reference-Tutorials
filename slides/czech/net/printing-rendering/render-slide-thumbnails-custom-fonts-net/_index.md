@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vykreslit miniatury snímků s vlastními fonty v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -153,11 +148,3 @@ A: Ano, Aspose.Slides podporuje více obrazových formátů. Seznam podporovaný
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Podpora](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

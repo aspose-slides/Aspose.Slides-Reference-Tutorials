@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में एक छवि को पृष्ठभूमि के रूप में कैसे सेट करें
 
 ## परिचय
@@ -161,11 +156,3 @@ pres.save(outputDir + "/ContentBG_Img_out.pptx", SaveFormat.Pptx);
 - **सहायता:** [सहायता के लिए सामुदायिक मंच से जुड़ें](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, अब आप Aspose.Slides for Java का उपयोग करके अपने PowerPoint प्रेजेंटेशन को बेहतर बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

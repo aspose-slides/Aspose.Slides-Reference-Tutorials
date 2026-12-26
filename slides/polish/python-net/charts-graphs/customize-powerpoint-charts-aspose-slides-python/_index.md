@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj wykresy programu PowerPoint za pomocą Aspose.Slides dla języka Python: dostosuj legendy i osie
 
 ## Wstęp
@@ -212,11 +207,3 @@ Jeśli chcesz dowiedzieć się więcej, zapoznaj się z bardziej zaawansowanymi 
 - **Bezpłatna wersja próbna**: [Rozpocznij korzystanie z bezpłatnej wersji próbnej Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

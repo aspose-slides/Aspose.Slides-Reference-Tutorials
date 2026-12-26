@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo biểu đồ và tính toán công thức trong PowerPoint với Aspose.Slides cho Python
 
 Việc tạo biểu đồ động và thực hiện các phép tính công thức trong bản trình bày PowerPoint có thể cải thiện đáng kể sức hấp dẫn trực quan và thông tin chi tiết dựa trên dữ liệu của các trang chiếu của bạn. Với **Aspose.Slides cho Python**, bạn có thể tự động hóa các tác vụ này một cách hiệu quả, biến nó thành một công cụ vô giá cho các nhà phát triển muốn tạo các bài thuyết trình chuyên nghiệp theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn cách tạo biểu đồ cột nhóm và tính toán công thức trong sổ làm việc dữ liệu biểu đồ bằng Aspose.Slides for Python.
@@ -209,11 +204,3 @@ Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.S
 - **Từ khóa chính**: Aspose.Slides cho Python
 - **Từ khóa phụ 1**: Tạo biểu đồ PowerPoint
 - **Từ khóa phụ 2**: Công thức tính toán trong PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

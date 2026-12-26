@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai văn bản chân trang trong bài thuyết trình bằng Aspose.Slides cho Java
 
 Trong môi trường kinh doanh cạnh tranh ngày nay, việc tạo ra các bài thuyết trình chuyên nghiệp là rất quan trọng. Một chân trang có thương hiệu có thể nâng cao bài thuyết trình của bạn bằng cách cung cấp thông tin liên hệ hoặc ghi chú phiên. Nếu bạn đang sử dụng Java để tự động hóa quy trình này với Aspose.Slides, việc thiết lập chân trang chưa bao giờ dễ dàng đến thế. Hướng dẫn này sẽ hướng dẫn bạn cách triển khai chức năng "Đặt văn bản chân trang" trong Aspose.Slides cho Java.
@@ -184,11 +179,3 @@ A5: Khám phá toàn diện [Tài liệu Aspose.Slides](https://reference.aspose
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã có kiến thức này, tại sao không bắt đầu thiết lập chân trang bài thuyết trình của mình ngay hôm nay? Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 애니메이션 컨트롤
-
 
 ## 소개:
 
@@ -44,11 +37,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 애니메�
 Aspose.Slides for .NET을 사용하여 슬라이드에서 애니메이션을 반복하는 방법을 알아보세요. 이 단계별 가이드는 PowerPoint 프레젠테이션에 매력적인 애니메이션을 프로그래밍 방식으로 추가하는 방법에 대한 소스 코드와 명확한 지침을 제공합니다.
 ### [슬라이드에서 애니메이션 되감기](./rewind-animation-on-slide/)
 Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드의 애니메이션을 되감는 방법을 알아보세요. 완전한 소스 코드 예제와 함께 제공되는 단계별 가이드를 따라 프레젠테이션을 더욱 역동적으로 개선해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์รูปร่างและการจัดการในสไลด์
-
 
 ## การแนะนำ
 
@@ -71,11 +64,3 @@ Aspose.Slides นำเสนอเครื่องมือจัดการ
 ปรับปรุงทักษะการนำเสนอของคุณโดยเรียนรู้วิธีเชื่อมต่อรูปทรงต่างๆ โดยใช้ตัวเชื่อมต่อในสไลด์การนำเสนอด้วย Aspose.Slides ยกระดับการเล่าเรื่องด้วยภาพของคุณวันนี้!
 ### [การเชื่อมต่อรูปร่างโดยใช้ไซต์การเชื่อมต่อในสไลด์การนำเสนอด้วย Aspose.Slides](./connecting-shape-using-connection-site/)
 พัฒนาทักษะการนำเสนอของคุณโดยเรียนรู้วิธีเชื่อมต่อรูปทรงโดยใช้ไซต์การเชื่อมต่อในสไลด์การนำเสนอด้วย Aspose.Slides ทำตามคำแนะนำโดยละเอียดและตัวอย่างโค้ดของเรา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

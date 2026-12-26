@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi PPT sang HTML có nhúng phông chữ bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án của bạ
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
 - **Mua và dùng thử**: Truy cập các tùy chọn mua hàng và bắt đầu dùng thử miễn phí tại [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/slides/java/).
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng Aspose để được giải đáp thắc mắc và hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

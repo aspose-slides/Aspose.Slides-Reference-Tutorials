@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effiziente Foliennummerierung in PowerPoint mit Aspose.Slides für Python
 
 Im heutigen schnelllebigen Berufsumfeld sind Präsentationen unverzichtbare Kommunikationsmittel. Eine effektive Verwaltung der Foliennummern kann die Übersichtlichkeit und Ordnung der Präsentation deutlich verbessern. Dieses Tutorial zeigt Ihnen, wie Sie Foliennummern mit Aspose.Slides für Python festlegen und rendern, um sicherzustellen, dass Ihre PowerPoint-Präsentationen die gewünschte Reihenfolge einhalten.
@@ -160,11 +155,3 @@ Bereit zum Ausprobieren? Tauchen Sie ein in den Code, optimieren Sie ihn nach Ih
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich mit Aspose.Slides für Python auf Ihre Reise und verändern Sie die Art und Weise, wie Sie Präsentationen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

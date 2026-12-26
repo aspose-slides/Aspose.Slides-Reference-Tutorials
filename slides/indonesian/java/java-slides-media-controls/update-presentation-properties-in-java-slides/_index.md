@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Properti Presentasi di Java Slides
-
 
 ## Pengantar untuk Memperbarui Properti Presentasi di Java Slides
 
@@ -120,11 +113,3 @@ Ya, Aspose.Slides untuk Java dapat digunakan untuk proyek pribadi dan komersial.
 ### Bagaimana cara mengakses dokumentasi Aspose.Slides untuk Java?
 
 Anda dapat mengakses dokumentasi Aspose.Slides untuk Java dengan mengunjungi tautan berikut: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opmerkingen en beoordelingsfuncties Tutorials voor Aspose.Slides .NET
 
 Onze tutorials over opmerkingen en beoordeling laten zien hoe u samenwerkingsfuncties in PowerPoint-documenten implementeert met Aspose.Slides voor .NET. Deze stapsgewijze handleidingen behandelen het maken en beheren van opmerkingen, het implementeren van beoordelingsworkflows, het beheren van de zichtbaarheid van opmerkingen en het programmatisch werken met markupfuncties. Elke tutorial bevat praktische C#-codevoorbeelden die laten zien hoe u uw presentaties kunt verbeteren met mogelijkheden voor samenwerking bij het maken van aantekeningen ter ondersteuning van teambeoordelingsprocessen.
@@ -41,11 +36,3 @@ Leer hoe je presentatiecommentaren naadloos als afbeeldingen kunt weergeven met 
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

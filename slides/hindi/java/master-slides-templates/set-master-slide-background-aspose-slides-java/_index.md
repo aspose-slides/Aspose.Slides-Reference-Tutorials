@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides के साथ मास्टर स्लाइड पृष्ठभूमि सेट करें
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.Slides Java का उपयोग करके मास्टर स्
 - **मुफ्त परीक्षण:** Aspose.Slides का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें [यहाँ](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस का अनुरोध करें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच:** समर्थन के लिए समुदाय से जुड़ें [Aspose समर्थन](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

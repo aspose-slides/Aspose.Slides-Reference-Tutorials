@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके हैंडआउट लेआउट के साथ PowerPoint को PDF में बदलें
 
 ## परिचय
@@ -163,11 +158,3 @@ A: Aspose.Slides विभिन्न लेआउट का समर्थन
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल आपको Aspose.Slides for Java का उपयोग करके परिष्कृत प्रस्तुति रूपांतरण सुविधाओं को लागू करने के ज्ञान से लैस करता है। आज ही इन क्षमताओं का प्रयोग करना और उन्हें अपने प्रोजेक्ट में एकीकृत करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

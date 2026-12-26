@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 SVG 이미지 객체를 모양 그룹으로 변환
-
 
 ## Java Slides에서 SVG 이미지 객체를 도형 그룹으로 변환하는 방법 소개
 
@@ -137,11 +130,3 @@ finally
 ### 변환된 모양의 모양을 사용자 정의할 수 있나요?
 
 물론입니다! 변환된 도형의 모양, 크기, 위치를 필요에 따라 사용자 지정할 수 있습니다. Aspose.Slides는 도형 조작을 위한 광범위한 API를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

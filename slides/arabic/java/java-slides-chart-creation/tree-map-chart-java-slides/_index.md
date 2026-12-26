@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط خريطة الشجرة في شرائح Java
-
 
 ## مقدمة إلى مخطط خريطة الشجرة في شرائح Java
 
@@ -160,11 +153,3 @@ finally
 ### كيف يمكنني حفظ العرض التقديمي باستخدام مخطط خريطة الشجرة؟
 
 استخدم `pres.save()` طريقة لحفظ العرض التقديمي باستخدام مخطط خريطة الشجرة بالتنسيق المطلوب (على سبيل المثال، PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

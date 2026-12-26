@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a upravovat grafy pomocí Aspose.Slides .NET: Zobrazení procent jako popisků
 
 ## Zavedení
@@ -191,11 +186,3 @@ A2: Ano, lze jej integrovat do aplikací ASP.NET. Pro optimální výkon zajist�
 
 **Q3: Je možné exportovat grafy vytvořené pomocí Aspose.Slides do jiných formátů?**
 A3: Rozhodně! Prezentace obsahující vaše vlastní grafy můžete exportovat do různých formátů, jako je PDF a obrazové soubory, pomocí funkcí knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D प्रभावों में महारत हासिल करना: Java के लिए Aspose.Slides का उपयोग करके आकृतियों पर 3D रोटेशन लागू करें
 
 आज की गतिशील प्रस्तुति दुनिया में, गहराई और आयाम जोड़ने से आपकी स्लाइड्स अलग दिखाई दे सकती हैं। चाहे आप एक अनुभवी डेवलपर हों या प्रोग्रामिंग में नए हों, Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में आकृतियों पर 3D रोटेशन प्रभाव लागू करने से दृश्य अपील में उल्लेखनीय वृद्धि हो सकती है। यह ट्यूटोरियल आपको आयताकार आकृतियों पर आकर्षक 3D प्रभाव बनाने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

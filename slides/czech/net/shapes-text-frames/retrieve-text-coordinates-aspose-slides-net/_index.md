@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst souřadnice části textu pomocí Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -170,11 +165,3 @@ A5: Ačkoli je Aspose.Slides robustní, velmi velké soubory mohou vyžadovat da
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte implementovat tato řešení ve svých projektech a prozkoumejte plný potenciál Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

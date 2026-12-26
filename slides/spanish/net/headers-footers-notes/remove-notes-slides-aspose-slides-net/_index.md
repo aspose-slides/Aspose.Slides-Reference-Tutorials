@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar notas de todas las diapositivas con Aspose.Slides .NET
 
 ## Introducción
@@ -173,11 +168,3 @@ Este tutorial abordó la eliminación de notas de todas las diapositivas con Asp
 - **Compra**:Para obtener una licencia comercial, visite [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**:Comience con una prueba para evaluar las funciones en [Lanzamientos de diapositivas de Aspose](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**: Obtenga una licencia temporal gratuita de [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

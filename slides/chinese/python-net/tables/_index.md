@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 的 PowerPoint 表格管理教程
 
 通过我们全面的 Aspose.Slides Python 教程，了解如何在 PowerPoint 中高效地操作表格。这些分步指南将指导您如何创建表格、添加和格式化行和列、自定义单元格外观、合并单元格以及向表格中填充数据。每个教程都提供了常见表格操作任务的实用 Python 代码示例，帮助您构建更高效的应用程序，以便在 PowerPoint 演示文稿中有效地处理和呈现表格数据。
@@ -80,11 +75,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

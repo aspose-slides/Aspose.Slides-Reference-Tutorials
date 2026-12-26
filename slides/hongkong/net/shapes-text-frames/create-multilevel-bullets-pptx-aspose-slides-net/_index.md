@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立多層項目符號
 
 ## 介紹
@@ -197,11 +192,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/MultilevelBullet.pptx", SaveFormat.Pptx); // �
 - **支援論壇：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 準備好將您的簡報提升到一個新的水平嗎？深入了解 Aspose.Slides for .NET 並立即開始創作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

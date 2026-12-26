@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare l'ombra interna nelle presentazioni Java PowerPoint
 
 ## Introduzione
@@ -102,11 +96,3 @@ Puoi aggiungere varie forme utilizzando il `addAutoShape` metodo e specificando 
 Sì, puoi personalizzare vari parametri dell'effetto ombra, come raggio di sfocatura, direzione, distanza e colore, in base alle tue esigenze.
 ### Dove posso trovare una documentazione più dettagliata?
 Puoi fare riferimento al [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per informazioni dettagliate ed esempi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

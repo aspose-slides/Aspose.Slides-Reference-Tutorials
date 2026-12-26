@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένου σφάλματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στην προσθήκη προσαρμοσμένων γραμμών σφάλματος σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -158,11 +151,3 @@ finally
 ### Είναι δυνατή η απόκρυψη γραμμών σφάλματος για συγκεκριμένα σημεία δεδομένων;
 
 Ναι, μπορείτε να ελέγξετε την ορατότητα των γραμμών σφάλματος για μεμονωμένα σημεία δεδομένων ορίζοντας το `setVisible` ιδιοκτησία του `IErrorBarsFormat` αντικείμενο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten binaire gegevens uit PPTX-bestanden verwijderen met Aspose.Slides .NET | Stapsgewijze handleiding
 ## Invoering
 Wilt u een PowerPoint-presentatie opschonen door onnodige ingesloten binaire gegevens te verwijderen? Of u nu bestandsgroottes wilt optimaliseren of presentaties wilt voorbereiden voor distributie, deze taak kan worden gestroomlijnd met de juiste tools. In deze handleiding laten we zien hoe u uw workflow kunt verbeteren met Aspose.Slides .NET, een krachtige bibliotheek die is ontworpen voor het bewerken van PowerPoint-bestanden in .NET-omgevingen.
@@ -167,11 +162,3 @@ A: De gratis proefversie biedt beperkte functionaliteit en kan watermerken in de
 
 **V: Hoe kan ik Aspose.Slides integreren met andere systemen of platforms?**
 A: Gebruik de API's om verbinding te maken met webservices, databases of cloudopslagoplossingen voor geautomatiseerde documentverwerkingsworkflows.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

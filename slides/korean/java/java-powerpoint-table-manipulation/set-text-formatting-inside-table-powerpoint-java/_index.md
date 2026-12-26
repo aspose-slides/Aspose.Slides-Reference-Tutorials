@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 표 내부 텍스트 서식 설정
 
 ## 소개
@@ -88,11 +82,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 표 안 
 프레젠테이션 조작 중에 예외를 효과적으로 관리하기 위해 try-catch 블록과 같은 오류 처리 기술을 구현합니다.
 ### Java용 Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문하세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 포괄적인 가이드, 사례 및 커뮤니티 지원을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีจัดการแบบอักษรใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## คำแนะนำการจัดรูปแบบและสไตล์
 
@@ -157,11 +152,3 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณมีเครื่องมือและความรู้ทั้งหมดแล้ว เริ่มนำ Aspose.Slides ไปใช้ในแอปพลิเคชัน .NET เพื่อปรับปรุงการจัดการฟอนต์ในงานนำเสนอ PowerPoint ได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

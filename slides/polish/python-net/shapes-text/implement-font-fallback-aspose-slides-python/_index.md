@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć funkcję zapasowej czcionki w prezentacjach przy użyciu Aspose.Slides dla języka Python
 ## Wstęp
 Podczas tworzenia prezentacji kluczowe jest zapewnienie, że tekst jest wyświetlany poprawnie w różnych językach i zestawach znaków. Może to być trudne, gdy niektóre czcionki nie obsługują określonych zakresów Unicode. **Aspose.Slides dla Pythona**możesz skutecznie zarządzać regułami zapasowymi czcionek, aby zachować integralność wizualną slajdów bez względu na użyte znaki.
@@ -106,11 +101,3 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoim następnym projekcie i zob
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

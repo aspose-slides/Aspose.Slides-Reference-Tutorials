@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพเคลื่อนไหวในงานนำเสนอโดยใช้ Aspose.Slides และ Python: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ def save_presentation():
    มีคุณสมบัติมากมายสำหรับการสร้างและแอนิเมชั่นสไลด์โดยโปรแกรม
 5. **ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Python ได้ที่ไหน**  
    เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/python-net/) สำหรับคำแนะนำและตัวอย่างที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

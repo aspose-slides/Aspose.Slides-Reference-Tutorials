@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή κειμένου σε κόμβο SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 Ναι, το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα διατάξεων SmartArt, επιτρέποντάς σας να επιλέξετε αυτήν που ταιριάζει καλύτερα στις ανάγκες της παρουσίασής σας.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides;
 Μπορείτε να επισκεφθείτε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) για λεπτομερείς αναφορές API και εκπαιδευτικά βίντεο. Επιπλέον, μπορείτε να ζητήσετε βοήθεια από το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) ή σκεφτείτε να αγοράσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για επαγγελματική υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

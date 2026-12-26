@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimore diagramas SmartArt do PowerPoint usando Aspose.Slides para Java: um guia completo
 
 ## Introdução
@@ -172,11 +167,3 @@ Seguindo este guia, você aprendeu a criar e personalizar SmartArt no PowerPoint
 - [Teste grátis](https://releases.aspose.com/slides/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

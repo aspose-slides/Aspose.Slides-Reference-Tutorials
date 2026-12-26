@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿转换为带有隐藏幻灯片的 PDF
-
 
 ## Aspose.Slides for .NET简介
 
@@ -103,11 +96,3 @@ class Program
 ### 有没有关于 Aspose.Slides for .NET 的文档？
 
 是的，您可以在以下位置找到 Aspose.Slides for .NET 的文档和使用示例 [这里](https://reference。aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

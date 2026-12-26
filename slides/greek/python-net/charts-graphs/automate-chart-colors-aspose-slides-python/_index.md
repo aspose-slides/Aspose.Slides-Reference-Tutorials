@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τα χρώματα σειρών γραφημάτων PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ A4: Χρησιμοποιήστε έναν βρόχο για να προσθέσ�
 
 **Ε5: Τι γίνεται αν τα δεδομένα του γραφήματός μου προέρχονται από εξωτερική πηγή, όπως μια βάση δεδομένων;**
 A5: Ενσωμάτωση του Aspose.Slides με τους συνδέσμους βάσεων δεδομένων της Python (π.χ., SQLAlchemy, PyODBC) για την απευθείας ανάκτηση και εισαγωγή δεδομένων σε γραφήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

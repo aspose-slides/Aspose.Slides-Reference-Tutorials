@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác bảng trong PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -249,11 +244,3 @@ Việc thành thạo thao tác bảng trong PowerPoint có thể mang lại lợ
 - **Bài thuyết trình phân tích dữ liệu**: Hiển thị các tập dữ liệu phức tạp một cách hiệu quả.
 
 Bằng cách tự động hóa các tác vụ này, bạn tiết kiệm được thời gian và đảm bảo tính nhất quán trong các bài thuyết trình của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

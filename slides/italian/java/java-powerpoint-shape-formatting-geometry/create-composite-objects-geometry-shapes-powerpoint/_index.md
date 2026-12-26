@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea oggetti compositi in forme geometriche
 
 ## Introduzione
@@ -103,11 +97,3 @@ Sì, ma dovrai acquistare una licenza. Puoi trovare maggiori dettagli su [pagina
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
 ### Dove posso trovare ulteriore documentazione e supporto?
 Dai un'occhiata al [documentazione](https://reference.aspose.com/slides/java/) E [forum di supporto](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的几何形状
 ## 介绍
 以编程方式创建和操作 PowerPoint 演示文稿是一项强大的技能，尤其是在自动生成演示文稿或自定义幻灯片时。使用 Aspose.Slides for Java，添加复杂形状变得无缝且高效。本教程将指导您在 Java 应用程序中添加和修改几何形状的过程。
@@ -130,11 +125,3 @@ core pres.save("YOUR_OUTPUT_DIRECTORY/GeometryShapeAddSegment.pptx", SaveFormat.
 **5. 在哪里可以找到更多使用 Aspose.Slides for Java 的示例？**
 访问 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和示例代码。
 希望本教程对您有所帮助。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointの図形をSVGにエクスポートする方法
 
 ## 導入
@@ -164,11 +159,3 @@ PythonでAspose.Slidesを使ってPowerPointの図形をSVGにエクスポート
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
 
 さらに詳しいサポートについては、 [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) 他の開発者とつながりましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

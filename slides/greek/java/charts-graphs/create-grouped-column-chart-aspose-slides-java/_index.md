@@ -52,10 +52,6 @@ url: /el/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε συγκεντρωτικό γράφημα στηλών σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -252,11 +248,3 @@ A5: Η βιβλιοθήκη υποστηρίζει πάνω από **50 τύπο
 - [Δημιουργία οδηγού δημιουργίας γραφημάτων σε Java με Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Πώς να προσθέσετε γράφημα σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Οδηγός βήμα‑βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Προσθήκη animation σε γράφημα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

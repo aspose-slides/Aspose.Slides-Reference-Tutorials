@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw język w kształtach programu PowerPoint za pomocą Aspose.Slides Python
 ## Wstęp
 Czy jesteś zmęczony ręcznym dostosowywaniem ustawień języka dla tekstu w kształtach programu PowerPoint? Niezależnie od tego, czy pracujesz nad prezentacjami międzynarodowymi, czy potrzebujesz spójnego sprawdzania pisowni w różnych językach, zautomatyzowanie tego procesu może zaoszczędzić czas i zwiększyć dokładność. Ten kompleksowy przewodnik pokaże Ci, jak ustawić język prezentacji i tekst kształtu za pomocą Aspose.Slides Python, potężnej biblioteki, która upraszcza programowe zarządzanie plikami programu PowerPoint.
@@ -137,11 +132,3 @@ A5: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-ne
 - **Zakup i bezpłatna wersja próbna:** Rozważ subskrypcję, aby uzyskać pełny dostęp lub zacznij od bezpłatnego okresu próbnego [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

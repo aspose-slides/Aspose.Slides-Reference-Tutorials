@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wygenerować miniaturę z notatek slajdów za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -148,11 +143,3 @@ Kolejne kroki mogą obejmować eksplorację większej liczby funkcji Aspose.Slid
 - [Bezpłatna wersja próbna Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Tymczasowa licencja dla Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات مخصصة في .NET باستخدام Aspose.Slides
 ## كيفية إنشاء المخططات وتخصيصها في .NET باستخدام Aspose.Slides
 ### مقدمة
@@ -160,11 +155,3 @@ pres.Dispose();
 ### موارد
 - [توثيق شرائح Aspose](https://reference.aspose.com/slides/net/)
 - [تنزيل Aspose.Slides](https://releases.aspose.com/slides/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

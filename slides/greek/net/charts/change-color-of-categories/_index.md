@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε τα χρώματα σημείων δεδομένων γραφήματος στο PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για τη δημιουργία και τον χειρισμό παρουσιάσεων PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μια παρουσίαση με ένα γράφημα, να τροποποιήσετε το χρώμα ενός σημείου δεδομένων και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PowerPoint. Προσαρμόζοντας μεμονωμένα σημεία δεδομένων, μπορείτε να επισημάνετε συγκεκριμένες πληροφορίες μέσα στα γραφήματά σας για να δημιουργήσετε πιο εντυπωσιακές παρουσιάσεις.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκαταστήστε το Aspose.Slides για .NET χρησιμοποιώντας μία από τις ακόλουθες μεθόδους:
@@ -54,11 +43,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

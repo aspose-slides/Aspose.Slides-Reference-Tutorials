@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση ως Μόνο για Ανάγνωση σε Διαφάνειες Java
-
 
 ## Εισαγωγή στην Αποθήκευση ως Μόνο για Ανάγνωση σε Διαφάνειες Java Χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### Μπορώ να αλλάξω τον κωδικό πρόσβασης μόνο για ανάγνωση αφού τον ορίσω;
 
 Ναι, μπορείτε να αλλάξετε τον κωδικό πρόσβασης μόνο για ανάγνωση αφού τον ορίσετε. Χρησιμοποιήστε το `setReadProtection(String newPassword)` μέθοδο με τον νέο κωδικό πρόσβασης για να ενημερώσετε τον κωδικό πρόσβασης προστασίας μόνο για ανάγνωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

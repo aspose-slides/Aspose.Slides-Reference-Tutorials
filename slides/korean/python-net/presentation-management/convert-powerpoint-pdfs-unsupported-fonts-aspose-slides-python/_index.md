@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 지원되지 않는 글꼴이 있는 PowerPoint 프레젠테이션을 PDF로 변환하는 방법
 
 ## 소개
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - 네, Aspose.Slides는 PPTX, XLSX 등 다양한 내보내기 형식을 지원합니다.
 4. **프레젠테이션에 이미지나 멀티미디어 파일이 포함되어 있는 경우는 어떻게 되나요?**
    - Aspose.Slides는 변환 중에 프레젠테이션 내에 내장된 미디어를 효율적으로 처리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

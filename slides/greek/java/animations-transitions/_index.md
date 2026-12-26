@@ -67,10 +67,6 @@ url: /el/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία κειμενικής ανίχνευσης τύπου γραφομηχανής και ορισμός επιπέδου ζουμ σε Java
 
 Αν χρειάζεται να προσθέσετε προγραμματιστικά εντυπωσιακά εφέ κειμένου τύπου γραφομηχανής **και** να ελέγξετε το ζουμ προβολής ενός αρχείου PowerPoint, βρίσκεστε στο σωστό tutorial. Σε αυτόν τον οδηγό θα δούμε πώς το Aspose.Slides for Java σας επιτρέπει να ανιματίσετε κείμενο γράμμα‑με‑γράμμα, να προσαρμόσετε το ζουμ σε επίπεδο διαφάνειας και να συνδέσετε αυτές τις ενέργειες με ομαλές μεταβάσεις διαφάνειας — όλα χωρίς να ανοίξετε το PowerPoint χειροκίνητα.
@@ -255,11 +251,3 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 - [Πώς να ανιματίσετε κείμενο ανά γράμμα σε Java χρησιμοποιώντας Aspose.Slides – Πλήρης Οδηγός](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Ορισμός επιπέδων ζουμ Powerpoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Προχωρημένες κινήσεις διαφάνειας Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

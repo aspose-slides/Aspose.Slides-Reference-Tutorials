@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте форматирование текста в таблицах PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -156,11 +151,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\result.pptx", SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете хорошо подготовлены к форматированию текста в столбцах таблиц с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng After-Animation trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ A1: Cài đặt thông qua pip bằng cách sử dụng `pip install aspose.slid
 
 **Câu hỏi 2: Tôi có thể thay đổi hiệu ứng hoạt hình trên tất cả các slide cùng một lúc không?**
 A2: Có, bạn có thể áp dụng các thay đổi trên nhiều trang chiếu bằng cách lặp lại từng trang chiếu trong bản trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

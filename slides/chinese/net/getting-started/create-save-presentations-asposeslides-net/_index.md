@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 创建和保存演示文稿
 
 ## 介绍
@@ -148,11 +143,3 @@ A：使用不同的值 `SmartArtLayoutType`， 例如 `BasicBlockList` 或者 `C
 - **购买许可证：** 通过以下方式购买生产使用许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用：** 开始免费试用，评估功能 [Aspose 试验](https://releases。aspose.com/slides/net/).
 - **临时执照：** 申请临时许可证 [Aspose 临时许可证](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

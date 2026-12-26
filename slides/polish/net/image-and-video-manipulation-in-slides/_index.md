@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja obrazami i wideo w slajdach
-
 
 ## Wprowadzenie do manipulacji obrazami i wideo w Aspose.Slides
 
@@ -34,7 +27,6 @@ W tym samouczku zagłębimy się w zawiłości manipulacji obrazami i wideo przy
 - Animacja i przejścia: Zanurz się w świecie animacji i przejść i zobacz, jak obrazy i filmy mogą posłużyć do tworzenia urzekających sekwencji wizualnych.
 
 Pod koniec tego samouczka będziesz mieć solidne podstawy w korzystaniu z Aspose.Slides do manipulowania obrazami i filmami w prezentacjach, podnosząc atrakcyjność wizualną i współczynnik zaangażowania treści. Niezależnie od tego, czy jesteś programistą, który chce ulepszyć prezentacje biznesowe, czy nauczycielem poszukującym innowacyjnych sposobów przekazywania koncepcji, ten samouczek jest Twoją bramą do odblokowania potencjału multimediów w slajdach.
-
 
 ## Manipulacja obrazami i wideo w samouczkach slajdów
 ### [Tworzenie miniatury z granicami kształtu w Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Dowiedz się, jak ulepszyć slajdy prezentacji, dodając osadzone klatki wideo z
 Dowiedz się, jak wyodrębnić osadzone dane plików z obiektów OLE w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku z kodem źródłowym, aby bezproblemowo pobierać i przetwarzać osadzone dane.
 ### [Wypełnianie kształtów gradientem w slajdach prezentacji przy użyciu Aspose.Slides](./filling-shapes-gradient/)
 Dowiedz się, jak ulepszyć slajdy prezentacji za pomocą przyciągających wzrok gradientów, korzystając z Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku z kompletnym kodem źródłowym, aby wypełnić kształty gradientami, od liniowych do promieniowych, dodając głębi i wymiaru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

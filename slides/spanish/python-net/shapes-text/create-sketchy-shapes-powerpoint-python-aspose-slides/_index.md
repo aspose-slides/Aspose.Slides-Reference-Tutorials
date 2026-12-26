@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear formas esquemáticas en PowerPoint con Python y Aspose.Slides
 
 ## Introducción
@@ -156,11 +151,3 @@ A continuación, considere explorar otras funcionalidades como animaciones o ele
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Explore estos recursos para profundizar su comprensión y capacidades con Aspose.Slides para Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

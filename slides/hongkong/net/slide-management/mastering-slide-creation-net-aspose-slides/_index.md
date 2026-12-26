@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 .NET 中的幻燈片創建
 
 ## 介紹
@@ -250,11 +245,3 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 
 3. **除了 C# 之外，還支援其他程式語言嗎？**  
    雖然 Aspose.Slides 主要設計用於 C#，但它也可以整合到使用其他受支援語言（如 VB.NET）的專案中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

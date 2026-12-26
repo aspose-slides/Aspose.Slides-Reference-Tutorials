@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Custom SVG Shape Formatting in Java Using Aspose.Slides
 
 ## Introduction
@@ -165,11 +160,3 @@ Next steps include experimenting with different SVG formats or integrating these
 - **Free Trial:** [Try Aspose.Slides for Free](https://releases.aspose.com/slides/java/)
 - **Temporary License:** [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

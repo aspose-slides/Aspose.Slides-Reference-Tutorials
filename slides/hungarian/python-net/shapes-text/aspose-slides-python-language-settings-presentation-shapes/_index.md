@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nyelv beállítása PowerPoint alakzatokban az Aspose.Slides Python használatával
 ## Bevezetés
 Elege van abból, hogy manuálisan kell módosítania a PowerPoint-alakzatokon belüli szöveg nyelvi beállításait? Akár nemzetközi prezentációkon dolgozik, akár különböző nyelveken egységes helyesírás-ellenőrzésre van szüksége, a folyamat automatizálása időt takaríthat meg és növelheti a pontosságot. Ez az átfogó útmutató bemutatja, hogyan állíthatja be a prezentáció nyelvét és az alakzat szövegét az Aspose.Slides Python segítségével, amely egy hatékony könyvtár, amely leegyszerűsíti a PowerPoint-fájlok programozott kezelését.
@@ -137,11 +132,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides
 - **Vásárlás és ingyenes próbaverzió:** Fontolja meg az előfizetést a teljes hozzáférés érdekében, vagy kezdje el egy ingyenes próbaverzióval a következőtől: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ideiglenes engedély:** Ideiglenes jogosítvány beszerzése a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozzon a beszélgetésekhez és kérjen segítséget a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides para Python: Adicionar e recuperar layout de gráfico
 
 Os recursos visuais desempenham um papel crucial para capturar a atenção e transmitir informações de forma eficaz em apresentações. Com o Aspose.Slides para Python, você pode adicionar gráficos sofisticados aos seus slides programaticamente e recuperar as dimensões do layout de forma integrada. Este tutorial orienta você na adição e no gerenciamento de layouts de gráficos usando o Aspose.Slides, permitindo que você crie apresentações envolventes sem esforço.
@@ -156,11 +151,3 @@ Pronto para implementar esta solução em seus projetos? Explore os recursos aba
 - [Teste grátis](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar la configuración del espaciado de la cuadrícula de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -166,11 +161,3 @@ Para más información y herramientas:
 - **Foro de soporte:** Acceda a la ayuda y soluciones de la comunidad.
 
 Este tutorial te ayudará a configurar presentaciones de PowerPoint de la forma más fluida posible. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo ajustar la superposición de series de gráficos en Aspose.Slides para .NET
 
 ## Introducción
@@ -175,11 +170,3 @@ Ahora ha aprendido a ajustar la superposición de series de gráficos con **Aspo
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía completa te ayudará a gestionar eficazmente la superposición de series de gráficos en tus presentaciones con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

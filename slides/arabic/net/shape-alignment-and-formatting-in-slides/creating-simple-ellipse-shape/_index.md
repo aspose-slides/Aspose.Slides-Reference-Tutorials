@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل القطع الناقص بسهولة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 اتبع [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/) لطلب ترخيص مؤقت لأغراض الاختبار.
 ### هل تحتاج إلى مساعدة أو لديك أسئلة محددة؟
 قم بزيارة [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على المساعدة من المجتمع والخبراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides باستخدام لغة جافا: دليل شامل لإدارة الشرائح والصور بفعالية
 
 ## مقدمة
@@ -187,11 +182,3 @@ try {
    - نعم، يمكنك فتح ملفات PPTX الموجودة وتحريرها وحفظها باستخدام Aspose.Slides.
 3. **كيف أتعامل مع ملفات الصور الكبيرة؟**
    - قم بتحسين صورك عن طريق تغيير حجمها لتحسين الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

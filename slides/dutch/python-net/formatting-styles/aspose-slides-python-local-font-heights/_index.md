@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lokale letterhoogtes instellen in presentaties met Aspose.Slides voor Python
 
 In de huidige presentatiegedreven wereld is het aanpassen van slides essentieel. Of je nu een pitch houdt voor investeerders of een presentatie geeft op conferenties, hoe je presenteert kan net zo cruciaal zijn als wat je presenteert. Dat is waar **Aspose.Slides voor Python** komt op de markt en biedt tools om eenvoudig visueel verbluffende presentaties te maken. Deze tutorial begeleidt je bij het instellen van lokale letterhoogtes binnen tekstkaders met Aspose.Slides, een functie die ervoor zorgt dat je belangrijkste boodschappen opvallen.
@@ -139,11 +134,3 @@ A5: Gebruik lussen om over diaverzamelingen te itereren en pas de code voor het 
 - **Aankoop**: Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/slides/python-net/).
 - **Steun**: Voor vragen of ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

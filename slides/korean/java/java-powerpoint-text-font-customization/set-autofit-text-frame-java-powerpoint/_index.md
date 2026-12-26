@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 텍스트 프레임 자동 맞춤 설정
 
 ## 소개
@@ -94,11 +88,3 @@ Java용 Aspose.Slides를 다운로드할 수 있습니다. [여기](https://rele
 Java용 Aspose.Slides에 대한 자세한 설명서를 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
 ### Java용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 Aspose.Slides for Java에 대한 커뮤니티 및 전문가 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

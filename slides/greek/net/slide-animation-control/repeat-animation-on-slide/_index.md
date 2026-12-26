@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε τις κινούμενες εικόνες PowerPoint με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@ pres.Save(RunExamples.OutPath + "AnimationOnSlide-out.pptx", Aspose.Slides.Expor
 Επίσκεψη [εδώ](https://purchase.aspose.com/temporary-license/) για πληροφορίες σχετικά με την απόκτηση προσωρινής άδειας.
 ### Χρειάζεστε βοήθεια ή έχετε περισσότερες ερωτήσεις;
 Αλληλεπιδράστε με την κοινότητα Aspose.Slides στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

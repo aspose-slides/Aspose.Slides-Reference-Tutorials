@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Charts in PowerPoint Slides Using Aspose.Slides for Python
 ## Introduction
 Creating visually appealing presentations is crucial for effective communication, whether you're pitching an idea to investors or sharing insights at a conference. Often, data visualization through charts can significantly enhance the impact of your presentation. However, manually adding and managing these elements can be time-consuming. With Aspose.Slides for Python, you can automate this process efficiently.
@@ -125,11 +120,3 @@ To further explore what Aspose.Slides can do for you, consider diving into its c
 - **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Get Temporary Access](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Join the Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /el/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία δυναμικού PowerPoint Java – Οδηγός τύπων κινούμενων γραφικών Aspose.Slides
 
 ## Εισαγωγή
@@ -281,11 +277,3 @@ boolean isEqualToFloatUp2 = (type == EffectType.FloatUp);
 - [Προσθήκη κίνησης Fly PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Κατάρτιση Κινήσεων PowerPoint Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [Ανάκτηση Κινήσεων PowerPoint Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

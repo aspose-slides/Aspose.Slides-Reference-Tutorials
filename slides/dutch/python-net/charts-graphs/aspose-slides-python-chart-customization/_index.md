@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het aanpassen van grafieken onder de knie krijgen met Aspose.Slides voor Python: informatie verbergen en stijlen
 
 ## Invoering
@@ -207,11 +202,3 @@ Selecteer de eerste serie om de markeringstijl en lijneigenschappen te wijzigen.
 - **Optimaliseer middelen**:Zorg dat uw code efficiënt grote datasets kan verwerken zonder prestatieproblemen.
 - **Foutafhandeling**: Implementeer foutverwerking om potentiële problemen met bestandstoegang of gegevensmanipulatie te beheren.
 - **Schaalbaarheid**: Ontwerp uw scripts zodanig dat ze schaalbaar zijn voor toekomstige behoeften, zoals extra aanpassingen aan grafieken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

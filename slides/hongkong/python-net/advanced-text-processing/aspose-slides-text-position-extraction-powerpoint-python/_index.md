@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 從 PowerPoint 中提取文字位置
 
 ## 介紹
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過本教學課程，您可以有效地處理 PowerPoint 投影片中的文字位置。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

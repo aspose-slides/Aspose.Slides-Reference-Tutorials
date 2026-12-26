@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python kullanarak PowerPoint'e Video Blob Nasıl Eklenir: Kapsamlı Bir Kılavuz
 
 Aspose.Slides for Python kullanarak PowerPoint sunumlarınıza video dosyalarını sorunsuz bir şekilde entegre etmeye yönelik bu ayrıntılı kılavuza hoş geldiniz. İster deneyimli bir geliştirici olun ister yeni başlıyor olun, bu eğitim size multimedya öğelerini etkili bir şekilde eklemek için gereken becerileri kazandıracaktır.
@@ -164,11 +159,3 @@ Daha fazla araştırma ve destek için:
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Daha dinamik ve ilgi çekici sunumlar oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

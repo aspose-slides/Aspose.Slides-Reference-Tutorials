@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování vložených videí z prezentací v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -173,11 +168,3 @@ Prozkoumejte další funkce Aspose.Slides pro další automatizaci prezentační
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka vám poskytne znalosti pro efektivní správu vloženého video obsahu v prezentacích PowerPoint pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

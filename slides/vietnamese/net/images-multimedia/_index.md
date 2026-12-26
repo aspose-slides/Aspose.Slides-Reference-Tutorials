@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về hình ảnh và đa phương tiện PowerPoint cho Aspose.Slides .NET
 
 Hướng dẫn về hình ảnh và đa phương tiện của chúng tôi sẽ chỉ cho bạn cách nâng cao các bài thuyết trình PowerPoint với phương tiện phong phú bằng Aspose.Slides trong .NET. Những hướng dẫn thực tế này hướng dẫn cách chèn và định dạng hình ảnh, thêm clip âm thanh và video, tạo album hình ảnh và quản lý cài đặt phát lại phương tiện. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# chi tiết cho các tình huống đa phương tiện phổ biến, giúp bạn xây dựng các ứng dụng thuyết trình hấp dẫn hơn, kết hợp hiệu quả các slide với các thành phần hình ảnh và âm thanh.
@@ -131,11 +126,3 @@ Tìm hiểu cách chuyển đổi tệp SVG sang định dạng EMF hiệu quả
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

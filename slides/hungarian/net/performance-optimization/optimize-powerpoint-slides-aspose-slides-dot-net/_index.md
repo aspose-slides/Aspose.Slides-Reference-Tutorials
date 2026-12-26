@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák optimalizálása az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Próbáld ki ezeket a technikákat a következő projektedben, hogy lásd a kül
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Most, hogy felvértezve a tudással, hogyan optimalizálhatja a diák méretét az Aspose.Slides .NET segítségével, vágjon bele, és készítsen kiemelkedő prezentációkat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

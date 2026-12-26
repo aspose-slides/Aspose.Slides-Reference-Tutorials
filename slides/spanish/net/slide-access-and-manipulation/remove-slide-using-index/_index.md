@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Borrar diapositiva por índice secuencial
-
 
 ## Introducción a Borrar diapositivas mediante índice secuencial
 
@@ -94,11 +87,3 @@ Por supuesto, puedes borrar diapositivas según condiciones como el contenido, l
 ### ¿Cómo puedo obtener más información sobre Aspose.Slides para .NET?
 
 Puede explorar la documentación detallada y la referencia API de Aspose.Slides para .NET en [página de documentación](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

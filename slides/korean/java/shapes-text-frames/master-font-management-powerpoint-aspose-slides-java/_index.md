@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint에서 글꼴 관리 마스터하기
 
 일관되고 전문적인 프레젠테이션을 제작할 때 글꼴을 효과적으로 관리하는 것은 매우 중요합니다. 특히 다양한 플랫폼과 기기에서 문서가 일관되게 표시되도록 하려면 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 글꼴을 로드, 표시 및 포함하는 방법에 대한 포괄적인 가이드를 제공합니다.
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - 파일 크기가 커질 수 있으므로 필요한 문자와 글꼴만 포함하세요.
 5. **여러 프레젠테이션에서 글꼴 관리를 자동화하는 것이 가능합니까?**
    - 네, 이 코드를 일괄 처리 스크립트나 애플리케이션에 통합하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

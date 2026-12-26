@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides — bezproblemowe łączenie kształtów w .NET
 
 ## Wstęp
@@ -85,11 +79,3 @@ Aspose.Slides dla platformy .NET obsługuje łączenie różnych kształtów, w 
 Zapoznaj się z dokumentacją Aspose.Slides, aby poznać metody dostosowywania wyglądu łącznika, np. styl linii i kolor.
 ### Czy istnieje forum społecznościowe poświęcone pomocy technicznej Aspose.Slides?
 Tak, możesz znaleźć pomoc i podzielić się swoimi doświadczeniami w [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

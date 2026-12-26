@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к дочерним узлам SmartArt с помощью Aspose.Slides для Java: пошаговое руководство
 
 ## Введение
@@ -176,11 +171,3 @@ A5: Да, он поддерживает широкий спектр формат
 ## Ресурсы
 - **Документация**: [Справочник по Aspose.Slides для Java](https://reference.aspose.com/slides/java/)
 - **Скачать**: [Последние релизы](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Slides Kullanarak C#'ta İşaretleyicilerle Çizgi Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -165,11 +160,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak işaretçilerle bir çizgi grafi
 - Aspose.Slides'da bulunan farklı grafik türlerini deneyin.
 - Daha iyi görsel etki için grafiklerin görünümünü özelleştirin.
 - Daha gelişmiş işlevler için Aspose.Slides'daki ek belgeleri inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

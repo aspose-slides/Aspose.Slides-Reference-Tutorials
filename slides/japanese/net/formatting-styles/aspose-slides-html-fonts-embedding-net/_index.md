@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET にカスタム HTML ヘッダーとフォントを埋め込む
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides for .NET を使用して、HTML ヘッダーをカスタマイズ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides を使用してドキュメントのプレゼンテーションを強化し、オンラインでのコンテンツの表示方法を完全に制御する旅に乗り出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

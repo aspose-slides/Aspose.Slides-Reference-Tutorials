@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dar formato a líneas en PowerPoint
 
 ## Introducción
@@ -95,11 +89,3 @@ Sí, Aspose.Slides para Java admite una amplia gama de formas y puedes formatear
 Sí, puedes obtener una prueba gratuita desde [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar documentación más detallada?
 La documentación detallada está disponible en [página de documentación](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

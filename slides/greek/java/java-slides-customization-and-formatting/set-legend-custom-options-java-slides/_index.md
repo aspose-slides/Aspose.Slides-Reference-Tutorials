@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προσαρμοσμένων επιλογών υπομνήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στις προσαρμοσμένες επιλογές ορισμού υπομνήματος σε διαφάνειες Java
 
@@ -139,11 +132,3 @@ finally
 ## Μπορώ να προσαρμόσω άλλα χαρακτηριστικά υπομνήματος;
 
 Ναι, μπορείτε να προσαρμόσετε διάφορα χαρακτηριστικά του υπομνήματος, όπως το στυλ γραμματοσειράς, το περίγραμμα, το χρώμα φόντου και άλλα. Εξερευνήστε την τεκμηρίωση του Aspose.Slides για λεπτομερείς πληροφορίες σχετικά με την προσαρμογή των υπομνημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

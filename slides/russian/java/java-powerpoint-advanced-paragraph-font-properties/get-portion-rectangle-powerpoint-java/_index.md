@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить часть прямоугольника в PowerPoint с помощью Java
 
 ## Введение
@@ -146,11 +140,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Документация доступна. [здесь](https://reference.aspose.com/slides/java/).
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку на форуме Aspose. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

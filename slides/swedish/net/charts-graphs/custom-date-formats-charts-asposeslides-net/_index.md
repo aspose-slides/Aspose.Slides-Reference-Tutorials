@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man anpassar datumformat på kategoriaxlar i diagram med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -254,11 +249,3 @@ A3: Ja, du kan integrera det med system som Excel- eller SQL-databaser för att 
 - "Anpassa datumformat i diagram"
 - "Aspose.Slides för .NET"
 - "Handledning för anpassning av diagram"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

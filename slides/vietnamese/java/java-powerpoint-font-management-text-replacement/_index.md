@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý phông chữ Java PowerPoint và thay thế văn bản
 
 ## Giới thiệu
@@ -43,11 +37,3 @@ Quản lý phông chữ nhúng trong bản trình bày Java PowerPoint một cá
 Thay thế phông chữ trong bài thuyết trình PowerPoint dễ dàng bằng Java với Aspose.Slides. Làm theo hướng dẫn chi tiết của chúng tôi để có quy trình chuyển đổi phông chữ liền mạch.
 ### [Thay thế văn bản trong PowerPoint bằng Java](./replace-text-powerpoint-java/)
 Tìm hiểu cách thay thế văn bản trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước này để tự động cập nhật bản trình bày của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

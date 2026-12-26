@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití efektu 3D rotace na tvary v PowerPointu
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/
 Můžete navštívit [fórum podpory](https://forum.aspose.com/c/slides/11) o pomoc a projednání jakýchkoli problémů.
 ### Mohu použít Aspose.Slides pro Javu v komerčních projektech?
 Ano, ale musíte si zakoupit licenci. Můžete si ji koupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

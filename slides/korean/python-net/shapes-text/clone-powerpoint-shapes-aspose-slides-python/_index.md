@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 도형 복제: 개발자 가이드
 
 ## 소개
@@ -163,11 +158,3 @@ Python에서 Aspose.Slides를 사용하여 PowerPoint 도형을 복제하는 방
 - **구입**: [오늘 라이센스를 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: Aspose 공식 사이트에서 구매 가능
 - **지원 포럼**방문하다 [Aspose 지원](https://forum.aspose.com/c/slides/11) 도움을 위해
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

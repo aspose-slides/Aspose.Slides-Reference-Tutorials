@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekil Küçük Resmi Oluşturma
 
 ## giriiş
@@ -68,11 +62,3 @@ Evet, Aspose.Slides işletmeler ve kuruluşlar için ticari lisanslar sunar. Lis
 Kesinlikle! Aspose.Slides'ın ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Burada](https://releases.aspose.com/) özelliklerini ve kabiliyetlerini değerlendirmek.
 ### Aspose.Slides için desteği nereden bulabilirim?
 Aspose.Slides ile ilgili herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) destek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

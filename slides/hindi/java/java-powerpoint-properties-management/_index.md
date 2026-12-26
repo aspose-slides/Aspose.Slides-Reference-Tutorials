@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट गुण प्रबंधन
-
 
 ## परिचय
 
@@ -46,11 +39,3 @@ Aspose.Slides for Java की शक्ति अनलॉक करें। �
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में अंतर्निहित गुणों को संशोधित करना सीखें। अपने प्रस्तुतियों को प्रोग्रामेटिक रूप से बेहतर बनाएँ।
 ### [नए टेम्पलेट के साथ प्रस्तुति गुण अपडेट करें](./update-presentation-properties-new-template/)
 Aspose.Slides for Java का उपयोग करके प्रस्तुतिकरण गुणों को अपडेट करना सीखें। सहज मेटाडेटा संशोधन के साथ अपने Java प्रोजेक्ट को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

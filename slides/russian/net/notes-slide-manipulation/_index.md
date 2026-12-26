@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции со слайдами заметок
 
 ## Введение
@@ -47,11 +41,3 @@
 Узнайте, как удалить заметки с определенного слайда в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте нашему пошаговому руководству с полным исходным кодом, чтобы легко программно управлять слайдами.
 ### [Удалить заметки со всех слайдов](./remove-notes-from-all-slides/)
 Узнайте, как удалить заметки со всех слайдов в презентациях PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству с полными примерами исходного кода, чтобы легко достичь своей цели.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzaj wykresami właściwości w slajdach Java
-
 
 ## Wprowadzenie do zarządzania właściwościami i wykresami w slajdach Java przy użyciu Aspose.Slides
 
@@ -206,11 +199,3 @@ Aby ustawić inny kąt obrotu dla osi X i Y, użyj `chart.getRotation3D().setRot
 ### Jakie inne właściwości 3D mogę dostosować?
 
 Możesz zapoznać się z dokumentacją Aspose.Slides i poznać inne właściwości wykresu 3D, takie jak głębokość, perspektywa i oświetlenie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

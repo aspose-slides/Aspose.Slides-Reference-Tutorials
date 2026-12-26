@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So konvertieren Sie einzelne Präsentationsfolien
-
 
 ## Einführung von Aspose.Slides für .NET
 
@@ -149,11 +142,3 @@ Ja, Sie finden ausführliche Dokumentation und Codebeispiele auf der Dokumentati
 ### Kann ich Folienlayouts mit Aspose.Slides anpassen?
 
 Ja, Sie können Folienlayouts anpassen, Formen und Bilder hinzufügen und Animationen anwenden, indem Sie Aspose.Slides für .NET verwenden, wodurch Sie die volle Kontrolle über Ihre Präsentationen haben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

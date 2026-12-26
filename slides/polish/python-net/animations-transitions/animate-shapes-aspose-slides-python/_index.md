@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animuj kształty w prezentacjach za pomocą Aspose.Slides i Pythona: przewodnik krok po kroku
 
 ## Wstęp
@@ -184,11 +179,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Slides dla języka Python, warto 
    Oferuje rozbudowane funkcje umożliwiające programowe tworzenie i animowanie slajdów.
 5. **Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides dla języka Python?**  
    Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać kompleksowe przewodniki i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

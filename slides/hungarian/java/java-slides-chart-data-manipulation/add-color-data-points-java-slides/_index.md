@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szín hozzáadása adatpontokhoz Java diákban
-
 
 ## Bevezetés a Java diák adatpontjainak színezésébe
 
@@ -125,11 +118,3 @@ Igen, testreszabhatja a diagram különböző aspektusait, beleértve a betűtí
 ### Hol találok további példákat és dokumentációt?
 
 További példákat és részletes dokumentációt az Aspose.Slides Java-ban való használatáról a következő címen talál: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) weboldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

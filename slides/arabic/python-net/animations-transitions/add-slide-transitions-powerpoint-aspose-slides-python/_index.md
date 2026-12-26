@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ انتقالات شرائح بسيطة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -140,11 +135,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/transition_add_transition_out.pptx", sl
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 يوفر لك هذا الدليل الشامل كل ما تحتاجه لبدء استخدام Aspose.Slides لبايثون وإنشاء عروض تقديمية مميزة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

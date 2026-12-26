@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มออฟเซ็ตยืดไปทางซ้ายใน PowerPoint ด้วย Aspose.Slide
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ A: ทดลองใช้ค่าออฟเซ็ตที่แตกต�
 ก. สำรวจ [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/net/) สำหรับตัวอย่างและคำแนะนำที่ครอบคลุม
 ### ถาม: ฉันสามารถใช้การยืดแบบหลายค่ากับรูปร่างเดียวได้หรือไม่
 A: ใช่ คุณสามารถรวมการยืดออฟเซ็ตหลาย ๆ แบบเพื่อสร้างเอฟเฟกต์ภาพที่ซับซ้อนและกำหนดเองได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

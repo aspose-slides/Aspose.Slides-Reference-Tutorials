@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのスライド表示とレイアウト操作
 
-
 ソフトウェア開発の世界では、PowerPointプレゼンテーションをプログラムで作成・操作することが一般的に求められています。Aspose.Slides for .NETは、開発者がPowerPointファイルをシームレスに操作できる強力なツールキットを提供します。プレゼンテーション操作において重要な要素の一つは、スライドの表示とレイアウトの操作です。このガイドでは、Aspose.Slides for .NETを使用してスライドの表示とレイアウトを管理するプロセスを、ステップバイステップの手順とコード例を用いて詳しく説明します。
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -140,12 +132,3 @@ Aspose.Slides for .NETをインストールするには、次の場所からパ�
 ## 結論
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで操作するプロセスを簡素化します。このガイドでは、スライドの表示とレイアウト操作の基本的な手順を説明しました。プレゼンテーションの読み込みからスライドコンテンツのカスタマイズまで、Aspose.Slides は、開発者がダイナミックで魅力的なプレゼンテーションを簡単に作成するための強力なツールキットを提供します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

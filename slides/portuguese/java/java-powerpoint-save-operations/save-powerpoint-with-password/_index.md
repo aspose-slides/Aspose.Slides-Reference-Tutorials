@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PowerPoint com senha
 
 ## Introdução
@@ -75,11 +69,3 @@ Sim, o Aspose.Slides permite que você defina senhas separadas para permissões 
 Sim, você pode baixar uma versão de avaliação gratuita do Aspose [site](https://releases.aspose.com/).
 ### Como posso obter suporte técnico para o Aspose.Slides?
 Você pode visitar o fórum Aspose.Slides para obter assistência técnica da comunidade e da equipe de suporte do Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

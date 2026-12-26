@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्लाइड्स तक पहुँचना
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -142,11 +135,3 @@ Aspose.Slides for .NET इस गाइड में बताई गई सु�
 ### क्या Aspose.Slides स्क्रैच से प्रेजेंटेशन बनाने के लिए उपयुक्त है?
 
 बिल्कुल! Aspose.Slides आपको स्क्रैच से नई प्रस्तुतियाँ बनाने, स्लाइड जोड़ने, लेआउट सेट करने और उन्हें सामग्री से भरने में सक्षम बनाता है, जिससे प्रस्तुति निर्माण प्रक्रिया पर पूर्ण नियंत्रण मिलता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

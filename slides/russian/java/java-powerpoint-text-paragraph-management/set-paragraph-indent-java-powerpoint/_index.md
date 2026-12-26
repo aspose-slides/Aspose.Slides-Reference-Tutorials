@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить отступ абзаца в Java PowerPoint
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Slides для Java — мощная библиотека для прог�
 Да, вы можете получить бесплатную пробную версию от [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку на форуме сообщества [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

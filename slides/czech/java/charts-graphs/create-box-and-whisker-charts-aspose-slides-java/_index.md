@@ -68,10 +68,6 @@ url: /cs/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit krabicový diagram v Javě pomocí Aspose.Slides pro PowerPoint
 
 V tomto průvodci **vytvoříte krabicový diagram v Javě** pomocí Aspose.Slides a poté vložíte graf přímo do snímku PowerPointu. Programatické generování krabicových a vousatých grafů vám umožní převést surová statistická data na přehledné vizuální informace, aniž byste opustili svůj Java kód. Pokud potřebujete automatizovat reportování v PowerPointu, Aspose.Slides pro Java poskytuje spolehlivé a výkonné API.
@@ -307,11 +303,3 @@ Postupováním podle tohoto průvodce jste nyní připraveni programově generov
 - [Jak přidat graf do PowerPointu pomocí Aspose.Slides pro Java: krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java: vytvořit graf v PowerPointu pomocí Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Přidat animaci do grafu PowerPointu pomocí Aspose.Slides pro Java – krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

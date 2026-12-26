@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन का उपयोग करके पावरपॉइंट स्लाइड्स को SVG में कैसे निर्यात करें
 ## परिचय
 क्या आप PowerPoint स्लाइड्स को प्रोग्रामेटिक रूप से उच्च-गुणवत्ता वाली SVG फ़ाइलों में बदलना चाहते हैं? चाहे आप स्वचालित रिपोर्टिंग टूल बनाने वाले डेवलपर हों या प्रस्तुतियों के लिए स्केलेबल वेक्टर ग्राफ़िक्स की आवश्यकता हो, Python के लिए Aspose.Slides आपके लिए आदर्श समाधान है। यह व्यापक गाइड आपको दिखाएगी कि Aspose.Slides का उपयोग करके प्रेजेंटेशन स्लाइड्स को SVG में कैसे निर्यात किया जाए, जो Python में PowerPoint फ़ाइलों को संभालने के लिए एक शक्तिशाली लाइब्रेरी है।
@@ -130,11 +125,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

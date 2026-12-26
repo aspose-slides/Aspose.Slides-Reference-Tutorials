@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi tài liệu PowerPoint sang PDF bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Hãy cân nhắc khám phá thêm nhiều tính năng của Aspose.Slides hoặc
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides để chia sẻ bài thuyết trình của bạn liền mạch và chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

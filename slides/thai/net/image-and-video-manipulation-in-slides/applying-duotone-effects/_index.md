@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การใช้เอฟเฟกต์ดูโอโทนใน Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides มีเอฟเฟกต์การแปลงภาพมา
 แน่นอน สำรวจเอกสาร Aspose.Slides เพื่อดูตัวเลือกการปรับแต่งขั้นสูง
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides หรือไม่
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

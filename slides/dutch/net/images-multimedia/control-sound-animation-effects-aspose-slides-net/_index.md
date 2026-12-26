@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geluid regelen in PowerPoint-animaties met Aspose.Slides .NET
 
 Welkom bij deze uitgebreide handleiding over het regelen van geluid in animatie-effecten met Aspose.Slides .NET. Als je ooit hebt geworsteld met overlappende geluiden die je animaties minder effectief maken, dan is deze tutorial iets voor jou! We zullen onderzoeken hoe de `StopPreviousSound` eigenschap kan zorgen voor naadloze audio-overgangen tussen dia's.
@@ -158,11 +153,3 @@ mag deze oplossingen gerust in uw eigen projecten implementeren en eventuele fee
 - **Gratis proefperiode**: [Proefversie downloaden](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

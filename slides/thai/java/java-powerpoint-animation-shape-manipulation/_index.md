@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แอนิเมชั่น PowerPoint ของ Java และการจัดการรูปร่าง
-
 
 ## การแนะนำ
 
@@ -98,11 +91,3 @@
 เรียนรู้วิธีฝังเฟรมวิดีโอใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ด้วยบทช่วยสอนแบบทีละขั้นตอนนี้ ปรับปรุงการนำเสนอของคุณได้อย่างง่ายดาย
 ### [แยกข้อมูลไฟล์ที่ฝังไว้จากวัตถุ OLE ใน PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 เรียนรู้วิธีแยกข้อมูลไฟล์ที่ฝังไว้จากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ซึ่งจะช่วยเสริมความสามารถในการจัดการเอกสาร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

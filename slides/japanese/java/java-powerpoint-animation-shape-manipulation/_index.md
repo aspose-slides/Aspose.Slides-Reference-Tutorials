@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint アニメーションと図形操作
-
 
 ## 導入
 
@@ -98,11 +91,3 @@ Aspose.Slides for Java を使用して、PowerPoint の画像にデュオトー�
 このステップバイステップのチュートリアルでは、Aspose.Slides for Java を使用して PowerPoint にビデオフレームを埋め込む方法を学びます。プレゼンテーションを簡単に強化できます。
 ### [PowerPoint の OLE オブジェクトから埋め込まれたファイルデータを抽出する](./extract-embedded-file-data-ole-object-powerpoint/)
 Aspose.Slides for Java を使用して PowerPoint プレゼンテーションから埋め込みファイル データを抽出し、ドキュメント管理機能を強化する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

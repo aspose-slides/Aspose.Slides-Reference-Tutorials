@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中渲染幻燈片註釋
 
 ## 介紹
@@ -94,11 +88,3 @@ System.Diagnostics.Process.Start(resultPath);
 答：你可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### Q：我可以在哪裡尋求有關 Aspose.Slides 的幫助和支援？
 答：訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro záhlaví, zápatí a poznámky v PowerPointu pro Aspose.Slides .NET
 
 Zvládněte metadata prezentací s našimi podrobnými tutoriály Aspose.Slides pro záhlaví, zápatí a poznámky v .NET. Tyto praktické průvodce ukazují, jak vytvářet profesionální prezentace konfigurací záhlaví a zápatí, správou čísel snímků a programově implementací komplexních poznámek řečníka. Každý tutoriál obsahuje funkční příklady kódu C#, které ukazují, jak implementovat konzistentní doplňkový obsah napříč více snímky a zajistit tak, aby vaše prezentace obsahovaly všechny potřebné kontextové informace pro publikum i prezentující.
@@ -47,11 +42,3 @@ Naučte se, jak spravovat viditelnost zápatí na všech slidech v PowerPointu p
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

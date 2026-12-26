@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng văn bản và phông chữ trong bài thuyết trình bằng Aspose.Slides cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng—cho dù là các cuộc họp kinh doanh, bài giảng giáo dục hay các dự án cá nhân. Thiết kế bài thuyết trình hiệu quả thường phụ thuộc vào khả năng định dạng văn bản trong các hình dạng như hình chữ nhật hoặc hình tròn. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho .NET** để làm nổi bật slide của bạn với kiểu chữ và phông chữ tùy chỉnh.
@@ -204,11 +199,3 @@ Khám phá thêm bằng cách thử nghiệm các tính năng bổ sung như ho�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

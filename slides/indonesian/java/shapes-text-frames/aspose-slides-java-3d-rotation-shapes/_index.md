@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Efek 3D: Menerapkan Rotasi 3D ke Bentuk Menggunakan Aspose.Slides untuk Java
 
 Dalam dunia presentasi yang dinamis saat ini, menambahkan kedalaman dan dimensi dapat membuat slide Anda menonjol. Baik Anda seorang pengembang berpengalaman atau pemula dalam pemrograman, menerapkan efek rotasi 3D ke bentuk dalam presentasi PowerPoint menggunakan Aspose.Slides for Java dapat meningkatkan daya tarik visual secara signifikan. Tutorial ini akan memandu Anda melalui proses pembuatan efek 3D yang memikat pada bentuk persegi panjang.
@@ -159,11 +154,3 @@ Siap untuk meningkatkan kemampuan presentasi Anda? Cobalah terapkan apa yang tel
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

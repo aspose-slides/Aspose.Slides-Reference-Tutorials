@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Formen und Miniaturansichten in Java PowerPoint
 
 ## Einführung
@@ -60,11 +54,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides in Java SmartArt-Miniaturansichten für 
  Erfahren Sie in diesem umfassenden Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Slides für Java einen Zusammenfassungszoom in PowerPoint erstellen.
 ### [Zoomrahmen in PowerPoint erstellen](./create-zoom-frame-powerpoint/)
 Erfahren Sie, wie Sie mit Aspose.Slides für Java ansprechende Zoom-Frames in PowerPoint erstellen. Folgen Sie unserer Anleitung, um Ihren Präsentationen interaktive Elemente hinzuzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

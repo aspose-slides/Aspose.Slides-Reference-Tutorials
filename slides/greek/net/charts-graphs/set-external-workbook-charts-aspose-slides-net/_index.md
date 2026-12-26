@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε το Aspose.Slides .NET για να ορίσετε ένα εξωτερικό βιβλίο εργασίας ως προέλευση δεδομένων γραφήματος
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών γραφημάτων σε παρουσιάσεις είναι ζωτικής σημασίας για την αποτελεσματική επικοινωνία πληροφοριών που βασίζονται σε δεδομένα. Η διαχείριση δεδομένων γραφημάτων ξεχωριστά από αρχεία παρουσίασης μπορεί να είναι περίπλοκη. Με το Aspose.Slides για .NET, μπορείτε να συνδέσετε ένα εξωτερικό βιβλίο εργασίας ως πηγή δεδομένων για τα γραφήματά σας, βελτιστοποιώντας τη ροή εργασίας σας και διατηρώντας τα δεδομένα σας οργανωμένα. Αυτό το σεμινάριο θα σας καθοδηγήσει στην εφαρμογή της λειτουργίας "Ορισμός δεδομένων γραφήματος από εξωτερικό βιβλίο εργασίας" χρησιμοποιώντας το Aspose.Slides .NET.
@@ -143,11 +138,3 @@ public class Feature_SetExternalWorkbook {
 - [Δωρεάν δοκιμή για αξιολόγηση](https://releases.aspose.com/slides/net/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

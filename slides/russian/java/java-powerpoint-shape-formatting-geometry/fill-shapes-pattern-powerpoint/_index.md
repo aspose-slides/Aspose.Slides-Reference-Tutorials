@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполнение фигур узором в PowerPoint
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Slides для Java — это мощный API, который позво
 Да, Aspose.Slides для Java позволяет открывать, редактировать и сохранять существующие презентации PowerPoint.
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку от [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

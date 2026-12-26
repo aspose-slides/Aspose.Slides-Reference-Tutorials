@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ ऑडियो और वीडियो निष्कर्षण में महारत हासिल करें
-
 
 ## परिचय
 
@@ -143,12 +136,3 @@ Aspose कई तरह के लाइसेंसिंग विकल्प
 
 ### मैं Aspose.Slides for .NET के साथ अन्य कौन से कार्य कर सकता हूँ?
 Aspose.Slides for .NET कई तरह की सुविधाएँ प्रदान करता है, जिसमें PowerPoint प्रस्तुतियाँ बनाना, संशोधित करना और परिवर्तित करना शामिल है। आप अधिक जानकारी के लिए दस्तावेज़ देख सकते हैं: [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

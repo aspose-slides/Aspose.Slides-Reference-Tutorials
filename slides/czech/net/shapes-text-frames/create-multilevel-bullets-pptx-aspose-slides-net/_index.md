@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit víceúrovňové odrážky v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -197,11 +192,3 @@ Zde je několik reálných scénářů, kde můžete tuto funkci využít:
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni posunout své prezentace na další úroveň? Ponořte se do Aspose.Slides pro .NET a začněte tvořit ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

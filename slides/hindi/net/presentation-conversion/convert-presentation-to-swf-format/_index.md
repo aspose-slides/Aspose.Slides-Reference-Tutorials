@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति को SWF प्रारूप में बदलें
-
 
 आज के डिजिटल युग में, मल्टीमीडिया प्रस्तुतियाँ संचार का एक शक्तिशाली साधन हैं। कभी-कभी, आप अपनी प्रस्तुतियों को अधिक गतिशील तरीके से साझा करना चाह सकते हैं, जैसे कि उन्हें SWF (शॉकवेव फ़्लैश) प्रारूप में परिवर्तित करना। यह मार्गदर्शिका आपको .NET के लिए Aspose.Slides का उपयोग करके SWF प्रारूप में प्रस्तुति को परिवर्तित करने की प्रक्रिया से परिचित कराएगी।
 
@@ -119,12 +112,3 @@ Aspose.Slides for .NET निःशुल्क परीक्षण प्र�
 
 ### मुझे Aspose.Slides for .NET के लिए समर्थन कहां मिल सकता है?
 यदि आपके कोई प्रश्न हों या आपको सहायता की आवश्यकता हो, तो आप यहां जा सकते हैं [.NET फ़ोरम के लिए Aspose.Slides](https://forum.aspose.com/) समर्थन और सामुदायिक सहायता के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

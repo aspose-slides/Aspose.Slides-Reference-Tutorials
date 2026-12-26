@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ phông chữ PowerPoint: Hướng dẫn toàn diện về cách chỉnh sửa đoạn văn bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A: Đảm bảo rằng các phông chữ được chỉ định đã được c�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, hãy liên hệ qua diễn đàn hỗ trợ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize a remoção de slides do PowerPoint com Aspose.Slides em Python
 
 ## Introdução
@@ -136,11 +131,3 @@ Agora, você já deve ter uma sólida compreensão de como remover slides usando
 - Teste gratuito: [Comece aqui](https://releases.aspose.com/slides/python-net/)
 - Licença temporária: [Obtenha sua licença](https://purchase.aspose.com/temporary-license/)
 - Fórum de suporte: [Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

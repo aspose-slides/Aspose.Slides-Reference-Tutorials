@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός SmartArt σε Java PowerPoint
-
 
 ## Εισαγωγή
 
@@ -79,11 +72,3 @@
 Μάθετε πώς να αφαιρείτε κόμβους από το SmartArt σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java αποτελεσματικά και μέσω προγραμματισμού.
 ### [Αφαίρεση κόμβου σε συγκεκριμένη θέση στο SmartArt](./remove-node-specific-position-smartart-java/)
 Μάθετε πώς να καταργείτε έναν κόμβο σε μια συγκεκριμένη θέση μέσα στο SmartArt χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε την προσαρμογή της παρουσίασης χωρίς κόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

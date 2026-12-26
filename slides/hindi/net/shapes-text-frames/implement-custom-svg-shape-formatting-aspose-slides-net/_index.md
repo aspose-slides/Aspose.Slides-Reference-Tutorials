@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides में कस्टम SVG आकार स्वरूपण कैसे लागू करें
 
 ## परिचय
@@ -96,11 +91,3 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
     // इसके सूचकांक के आधार पर एक अद्वितीय आईडी निर्दिष्ट करें
     svgShape.Id = string.Format("shape-{0}\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

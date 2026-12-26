@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で SmartArt の子ノードにアクセスする: ステップバイステップ ガイド
 
 ## 導入
@@ -176,11 +171,3 @@ A5: はい、さまざまなバージョンの PowerPoint 形式を幅広くサ�
 ## リソース
 - **ドキュメント**： [Aspose.Slides for Java リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [最新リリース](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

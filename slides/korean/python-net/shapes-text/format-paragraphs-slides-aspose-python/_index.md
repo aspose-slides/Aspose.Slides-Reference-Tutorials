@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 슬라이드의 문단 서식 지정
 
 ## 소개
@@ -163,11 +158,3 @@ Aspose.Slides를 Microsoft PowerPoint와 같은 다른 시스템과 통합하면
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 활용하면 역동적이고 시각적으로 매력적인 텍스트 서식으로 프레젠테이션을 더욱 돋보이게 할 수 있습니다. 지금 바로 이 기능들을 적용하여 슬라이드 제작의 수준을 한 단계 높여 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

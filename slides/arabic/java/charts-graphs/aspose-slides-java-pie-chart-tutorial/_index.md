@@ -70,11 +70,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة Excel إلى PowerPoint: عرض تقديمي ديناميكي مع مخطط دائري باستخدام Aspose.Slides for Java
 
 في بيئة اليوم التي تُقَدَّم فيها البيانات، **أضف Excel إلى PowerPoint** بسرعة وموثوقية حتى يتمكن جمهورك من رؤية الأرقام بصيغة مرئية. يشرح هذا الدرس كيفية إنشاء PowerPoint من Excel، وإنشاء مخطط دائري باستخدام Java، وتكوين نطاق بيانات المخطط — كل ذلك باستخدام Aspose.Slides for Java. في النهاية ستحصل على عرض تقديمي جاهز للاستخدام يسحب البيانات الحية مباشرةً من مصنف Excel.
@@ -302,17 +297,8 @@ pres.save(outPath, SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Update PowerPoint Chart Data Range Using Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất bản trình bày PowerPoint sang HTML đáp ứng bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng để bắt đầu xuất bản trình bày của mình sang định dạng HTML đáp ứng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

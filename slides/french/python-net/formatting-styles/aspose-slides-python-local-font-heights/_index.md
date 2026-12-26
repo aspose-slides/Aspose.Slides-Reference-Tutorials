@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Définir les hauteurs de police locales dans les présentations avec Aspose.Slides pour Python
 
 Dans un monde où les présentations sont omniprésentes, la personnalisation des diapositives est essentielle. Que vous présentiez un pitch à des investisseurs ou une conférence, la manière de présenter peut être aussi cruciale que le contenu. C'est là que réside l'importance. **Aspose.Slides pour Python** propose des outils pour créer facilement des présentations visuellement percutantes. Ce tutoriel vous guide dans la définition des hauteurs de police locales dans les blocs de texte avec Aspose.Slides, une fonctionnalité qui met en valeur vos messages clés.
@@ -139,11 +134,3 @@ A5 : Utilisez des boucles pour parcourir les collections de diapositives et app
 - **Achat**: Pour acheter une licence, rendez-vous sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Soutien**: Pour toute question ou assistance, visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

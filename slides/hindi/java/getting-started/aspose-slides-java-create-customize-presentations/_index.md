@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ प्रस्तुति निर्माण और अनुकूलन में निपुणता प्राप्त करें
 
 ## परिचय
@@ -203,11 +198,3 @@ Aspose.Slides for Java के साथ, संभावनाएं बहु�
 - प्रस्तुतिकरण में परिवर्तन के दौरान मेमोरी उपयोग पर नजर रखें.
 
 इन अनुकूलनों को लागू करके, आप अपने जावा-आधारित प्रस्तुति अनुप्रयोगों में गति और दक्षता दोनों को बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

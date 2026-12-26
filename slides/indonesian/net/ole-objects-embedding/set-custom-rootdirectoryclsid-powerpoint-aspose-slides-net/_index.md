@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur RootDirectoryClsid Kustom di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Untuk referensi lebih lanjut, jelajahi sumber daya berikut:
 - **Uji Coba Gratis**: [Coba Aspose Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

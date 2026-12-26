@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides untuk Python: Ubah Properti Font PowerPoint Secara Terprogram
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Siap untuk menggunakan keterampilan ini? Bereksperimenlah dengan berbagai font d
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

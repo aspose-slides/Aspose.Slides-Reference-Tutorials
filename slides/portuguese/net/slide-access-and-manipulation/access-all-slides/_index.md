@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar todos os slides de uma apresentação
-
 
 ## Introdução ao Aspose.Slides para .NET
 
@@ -147,11 +140,3 @@ Com certeza. Você pode adicionar texto, imagens, formas, gráficos e muito mais
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para .NET?
 
 Para obter informações mais detalhadas, referências de API e exemplos de código, você pode visitar o [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

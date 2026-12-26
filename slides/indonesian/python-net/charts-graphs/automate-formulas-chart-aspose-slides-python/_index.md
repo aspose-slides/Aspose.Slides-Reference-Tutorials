@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Rumus Bagan dalam Python dengan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Untuk pembelajaran lebih lanjut dan pemecahan masalah:
 - **Beli Lisensi:** [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

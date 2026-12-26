@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'da Slayt Geçiş Efektleri
 
 # Aspose.Slides'da Slayt Geçiş Efektleri
@@ -126,11 +120,3 @@ Sorularınız mı var veya desteğe mi ihtiyacınız var? Aspose.Slides forumunu
 
 ### Aspose.Slides for .NET için ücretsiz deneme sürümü mevcut mu?
    Evet, Aspose.Slides for .NET'i bu bağlantıdan ücretsiz deneme sürümünü indirerek deneyebilirsiniz: [Ücretsiz Deneme](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

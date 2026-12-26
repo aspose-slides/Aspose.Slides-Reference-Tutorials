@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ PowerPoint bằng Java: Aspose.Slides để cải thiện bản trình bày động
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ A: Giảm thiểu việc sử dụng các hình ảnh động phức tạp và �
 - **Mua và cấp phép:** [Mua Aspose.Slides](https://purchase.aspose.com/buy) hoặc [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Dùng thử miễn phí:** [Hãy thử ngay bây giờ](https://releases.aspose.com/slides/java/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

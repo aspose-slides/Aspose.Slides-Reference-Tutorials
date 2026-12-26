@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 中的註解管理
 
 **使用 Aspose.Slides Java 在 PowerPoint 簡報中有效新增和刪除父註釋**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - 訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區支援或聯絡他們的客戶服務以獲取更多協助。
 
 ## 資源
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

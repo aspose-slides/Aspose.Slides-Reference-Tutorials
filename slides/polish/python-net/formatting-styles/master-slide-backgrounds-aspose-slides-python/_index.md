@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tła slajdów za pomocą Aspose.Slides dla języka Python
 Odkryj potencjał prezentacji PowerPoint, ucząc się, jak uzyskać dostęp i manipulować wartościami tła slajdów za pomocą Aspose.Slides dla Pythona. Ten kompleksowy samouczek przeprowadzi Cię przez każdy krok niezbędny do skutecznego wdrożenia tej funkcji, zapewniając, że Twoja prezentacja się wyróżni.
 
@@ -150,11 +145,3 @@ Teraz opanowałeś już, jak uzyskiwać dostęp i manipulować wartościami tła
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

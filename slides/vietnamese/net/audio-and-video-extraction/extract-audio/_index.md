@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất âm thanh từ Slide
-
 
 Trong thế giới thuyết trình, việc thêm âm thanh vào slide của bạn có thể tăng cường tác động và sự tương tác tổng thể. Aspose.Slides for .NET cung cấp một bộ công cụ mạnh mẽ để làm việc với các bài thuyết trình và trong hướng dẫn này, chúng ta sẽ khám phá cách trích xuất âm thanh từ slide theo hướng dẫn từng bước. Cho dù bạn là nhà phát triển đang tìm cách tự động hóa quy trình này hay chỉ đơn giản là muốn hiểu cách thực hiện, hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình.
 
@@ -95,11 +88,3 @@ Có, Aspose.Slides for .NET cung cấp nhiều tính năng để làm việc v�
 
 ### 5. Tôi có thể tìm thêm hỗ trợ hoặc đặt câu hỏi liên quan đến Aspose.Slides cho .NET ở đâu?
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose.Slides cho .NET](https://forum.aspose.com/) để tìm kiếm sự trợ giúp, đặt câu hỏi hoặc chia sẻ kinh nghiệm của bạn với cộng đồng Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

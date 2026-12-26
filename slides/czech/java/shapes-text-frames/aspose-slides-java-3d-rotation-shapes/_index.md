@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí 3D efektů: Použití 3D rotace na tvary pomocí Aspose.Slides pro Javu
 
 V dnešním dynamickém světě prezentací může přidání hloubky a rozměru nechat vaše snímky vyniknout. Ať už jste zkušený vývojář nebo nováček v programování, použití 3D efektů rotace na tvary v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu může výrazně zvýšit vizuální atraktivitu. Tento tutoriál vás provede procesem vytváření poutavých 3D efektů na obdélníkových tvarech.
@@ -159,11 +154,3 @@ Jste připraveni vylepšit své prezentační dovednosti? Zkuste implementovat t
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

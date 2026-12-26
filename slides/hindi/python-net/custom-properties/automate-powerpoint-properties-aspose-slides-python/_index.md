@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट प्रॉपर्टीज़ को स्वचालित करें: कस्टम प्रॉपर्टी प्रबंधन के लिए एक गाइड
 
 ## परिचय
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **प्रलेखन**: यहां पर व्यापक गाइड और एपीआई संदर्भ देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/).
 - **डाउनलोड करना**: Aspose.Slides का नवीनतम संस्करण प्राप्त करें [डाउनलोड पृष्ठ](https://releases.aspose.com/slides/python-net/).
 - **खरीदना**: पूर्ण सुविधाओं के लिए लाइसेंस खरीदने पर विचार करें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

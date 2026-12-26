@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь встроенные файлы из PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -187,11 +182,3 @@ using (FileStream fs = new FileStream(extractedPath, FileMode.Create))
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

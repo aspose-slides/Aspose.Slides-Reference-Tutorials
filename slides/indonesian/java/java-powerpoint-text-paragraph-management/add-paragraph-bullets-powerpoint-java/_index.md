@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Poin Paragraf di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -97,11 +91,3 @@ Ya, Anda dapat menerapkan gaya poin yang unik ke berbagai slide secara terprogra
 Ya, Aspose.Slides mendukung Java 11 dan versi yang lebih tinggi.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Mengunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk panduan dan contoh yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

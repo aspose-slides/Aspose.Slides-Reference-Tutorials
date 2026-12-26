@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara som skrivskyddad i Java-presentationer
-
 
 ## Introduktion till Spara som skrivskyddad i Java-presentationer med Aspose.Slides för Java
 
@@ -135,11 +128,3 @@ Om du glömmer lösenordet för skrivskyddet finns det inget inbyggt sätt att �
 ### Kan jag ändra det skrivskyddade lösenordet efter att jag har ställt in det?
 
 Ja, du kan ändra det skrivskyddade lösenordet efter att du har ställt in det. Använd `setReadProtection(String newPassword)` metod med det nya lösenordet för att uppdatera det skrivskyddade lösenordet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

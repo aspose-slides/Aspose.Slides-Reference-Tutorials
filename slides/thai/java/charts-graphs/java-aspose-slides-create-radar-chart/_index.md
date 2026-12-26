@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิเรดาร์ใน Java โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีสร้างและปรับแต่งแผนภูมิเรดาร์ใน Java โดยใช้ Aspose.Slides ไลบรารีอันทรงพลังนี้ช่วยให้ปรับแต่งและบูรณาการกับแอปพลิเคชันของคุณได้อย่างกว้างขวาง จึงเป็นตัวเลือกที่ยอดเยี่ยมสำหรับนักพัฒนาที่ต้องการปรับปรุงความสามารถในการนำเสนอของตน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

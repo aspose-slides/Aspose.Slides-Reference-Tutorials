@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में मीटर्ड लाइसेंसिंग
-
 
 ## Aspose.Slides for Java में मीटर्ड लाइसेंसिंग का परिचय
 
@@ -115,12 +108,3 @@ Aspose.Slides for Java में मीटर्ड लाइसेंसिं�
 ### क्या मुझे मीटर्ड लाइसेंसिंग के लिए इंटरनेट कनेक्शन की आवश्यकता है?
 
 हां, मीटर्ड लाइसेंसिंग को सेट और मान्य करने के लिए इंटरनेट कनेक्शन की आवश्यकता होती है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

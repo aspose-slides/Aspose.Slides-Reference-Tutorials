@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear miniaturas de formas en Java con Aspose.Slides: guía paso a paso
 
 Crear representaciones visuales de tus diapositivas de PowerPoint puede mejorar la accesibilidad y usabilidad de tu presentación, especialmente cuando necesitas miniaturas o vistas previas. Este tutorial explora cómo generar una miniatura de la apariencia de una forma dentro de una diapositiva de PowerPoint usando la potente biblioteca Aspose.Slides para Java.
@@ -164,11 +159,3 @@ Ya aprendió a crear miniaturas de formas a partir de presentaciones de PowerPoi
 - [Información de prueba gratuita](https://releases.aspose.com/slides/java/)
 - [Detalles de la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

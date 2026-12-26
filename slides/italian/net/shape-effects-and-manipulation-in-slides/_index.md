@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effetti e manipolazione delle forme nelle diapositive
-
 
 ## Introduzione
 
@@ -71,11 +64,3 @@ Scopri come migliorare le diapositive delle tue presentazioni regolando gli ango
 Migliora le tue capacità di presentazione imparando a collegare le forme usando i connettori nelle slide con Aspose.Slides. Migliora la tua narrazione visiva oggi stesso!
 ### [Collegamento di forme tramite il sito di connessione nelle diapositive della presentazione con Aspose.Slides](./connecting-shape-using-connection-site/)
 Migliora le tue capacità di presentazione imparando a collegare le forme utilizzando i punti di connessione nelle diapositive con Aspose.Slides. Segui la nostra guida dettagliata e gli esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

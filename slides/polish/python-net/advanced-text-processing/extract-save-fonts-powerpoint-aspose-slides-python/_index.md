@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić i zapisać czcionki z prezentacji PowerPoint za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -163,11 +158,3 @@ Aby uzyskać więcej informacji i pobrać najnowszą wersję Aspose.Slides dla j
 - [Uzyskaj wsparcie](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby zagłębić się w świat manipulacji PowerPoint przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

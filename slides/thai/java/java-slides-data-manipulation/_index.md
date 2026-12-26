@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อมูลสไลด์ Java
-
 
 คุณพร้อมที่จะเชี่ยวชาญศิลปะการจัดการข้อมูลใน Java Slides แล้วหรือยัง? ไม่ต้องมองหาที่อื่นอีกแล้ว ในคู่มือฉบับสมบูรณ์นี้ เราจะพาคุณไปรู้จักกับความซับซ้อนของการใช้ Aspose.Slides สำหรับ Java เพื่อสร้าง แก้ไข และปรับปรุงการนำเสนอสไลด์ของคุณ ไม่ว่าคุณจะเป็นนักพัฒนามากประสบการณ์หรือเพิ่งเริ่มต้นการเดินทางสู่โลกของ Java Slides บทช่วยสอนของเราจะช่วยให้คุณมีความรู้และทักษะที่จำเป็น
 
@@ -104,11 +97,3 @@ Aspose.Slides สำหรับ Java ถือเป็นตัวเลือ
 เรียนรู้วิธีตั้งค่าคำอธิบายภาพสำหรับป้ายข้อมูลใน Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
 ### [การตั้งค่ารูปแบบวันที่สำหรับแกนหมวดหมู่ใน Java Slides](./setting-date-format-category-axis-java-slides/)
 เรียนรู้วิธีการตั้งค่ารูปแบบวันที่สำหรับแกนหมวดหมู่ในแผนภูมิ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Külső betűtípusok betöltése prezentációkba az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -125,12 +120,3 @@ Fedezze fel az Aspose.Slides további funkcióit, vagy integráljon más egyéni
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

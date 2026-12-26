@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení rozvržení oblasti grafu v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -150,11 +145,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Slides, zvažte experimentování s 
 - **Fórum podpory**Zapojte se do komunity a získejte podporu na [Fóra Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto tutoriálem jste nyní vybaveni k vylepšení svých prezentací pomocí Aspose.Slides .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

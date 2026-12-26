@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление встроенных шрифтов в PowerPoint с помощью Java
 
 ## Введение
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 Aspose.Slides для Java поддерживает встраивание шрифтов TrueType, что охватывает широкий спектр шрифтов, обычно используемых в презентациях.
 ### Можно ли программно встраивать шрифты с помощью Aspose.Slides для Java?
 Да, как показано в этом уроке, вы можете встраивать шрифты программно с помощью API Aspose.Slides для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

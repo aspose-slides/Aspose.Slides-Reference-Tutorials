@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une colonne dans les zones de texte avec Aspose.Slides pour Java
 
 ## Introduction
@@ -90,11 +84,3 @@ Vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/tempo
 Non, Aspose.Slides ne nécessite pas l’installation de Microsoft Office sur la machine.
 ### Où puis-je trouver plus de documentation sur Aspose.Slides pour Java ?
 Une documentation détaillée est disponible [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

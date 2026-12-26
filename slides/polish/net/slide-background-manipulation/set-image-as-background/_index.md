@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie obrazu jako tła slajdu za pomocą Aspose.Slides
-
 
 W świecie projektowania i automatyzacji prezentacji Aspose.Slides for .NET to potężne i wszechstronne narzędzie, które pozwala deweloperom z łatwością manipulować prezentacjami PowerPoint. Niezależnie od tego, czy tworzysz niestandardowe raporty, tworzysz oszałamiające prezentacje, czy automatyzujesz generowanie slajdów, Aspose.Slides for .NET to cenny atut. W tym przewodniku krok po kroku pokażemy Ci, jak ustawić obraz jako tło slajdu, korzystając z tej niezwykłej biblioteki.
 
@@ -123,11 +116,3 @@ Aspose.Slides dla .NET jest przeznaczony głównie dla środowisk Windows. W prz
 ### 5. Czy Aspose.Slides dla .NET jest dostępny w wersji próbnej?
 
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla .NET ze strony internetowej pod adresem [ten link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

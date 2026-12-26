@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como modificar o texto do prompt personalizado em slides do PowerPoint usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -160,11 +155,3 @@ Incentivamos você a experimentar modificar seus próprios slides do PowerPoint 
 - **Teste grátis**: [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

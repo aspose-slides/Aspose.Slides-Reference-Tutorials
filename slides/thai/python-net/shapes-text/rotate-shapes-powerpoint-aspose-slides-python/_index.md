@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ A5: ตั้งค่า `shape.rotation` ตามค่าองศาที�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เจาะลึกทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายทักษะของคุณด้วย Aspose.Slides สำหรับ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

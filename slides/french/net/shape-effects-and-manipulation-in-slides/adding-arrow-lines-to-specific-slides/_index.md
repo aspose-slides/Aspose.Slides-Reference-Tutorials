@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de lignes en forme de flèche à des diapositives spécifiques avec Aspose.Slides
 
 ## Introduction
@@ -84,11 +78,3 @@ A : Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour 
 R : Vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 ### Q : Où puis-je acheter Aspose.Slides pour .NET ?
 R : Vous pouvez acheter Aspose.Slides [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

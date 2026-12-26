@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python'u Kullanarak PowerPoint'ten Slayt Notlarını Etkin Bir Şekilde Kaldırın
 
 ## giriiş
@@ -140,11 +135,3 @@ Sonraki adımlarda Aspose.Slides'ın diğer özelliklerini keşfedin veya toplu 
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimin, sunum ihtiyaçlarınız için Python ile Aspose.Slides'ı nasıl kullanacağınızı göstermede yardımcı olduğunu umuyoruz. Bugün uygulamaya başlayın ve bu güçlü kütüphanenin geniş yeteneklerini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření tabulek bez okrajů v prezentacích PowerPointu
 
 Aspose.Slides pro .NET je výkonná knihovna, která umožňuje vývojářům programově vytvářet, manipulovat a převádět prezentace v PowerPointu. Tento příklad ukazuje, jak vytvořit tabulku v prezentaci a přizpůsobit její vzhled odstraněním všech ohraničení z buněk.
@@ -19,11 +13,6 @@ Kód vytvoří novou prezentaci s tabulkou na prvním snímku a poté iteruje je
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -46,11 +35,3 @@ Kód vytvoří novou prezentaci s tabulkou na prvním snímku a poté iteruje je
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

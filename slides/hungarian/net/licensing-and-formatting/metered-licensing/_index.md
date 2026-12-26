@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mért licenchasználat
-
 
 ## Bevezetés
 
@@ -122,11 +115,3 @@ Licenc vásárlásához látogassa meg az Aspose áruházat a következő címen
 
 ### Van fórum az Aspose.Slides támogatásának és megbeszéléseinek?
 Igen, támogatást találhatsz és részt vehetsz beszélgetésekben az Aspose.Slides fórumon a következő címen: [ez a link](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้าง SmartArt และแยกภาพขนาดย่อโดยใช้ Aspose.Slides ใน Java
 
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังเตรียมรายงานทางธุรกิจหรือสไลด์โชว์ด้านการศึกษา วิธีหนึ่งในการปรับปรุงงานนำเสนอของคุณคือการใช้กราฟิก SmartArt เพื่อถ่ายทอดข้อมูลอย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างรูปทรง SmartArt ในงานนำเสนอและการแยกภาพขนาดย่อจากโน้ตย่อยโดยใช้ Aspose.Slides สำหรับ Java
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ทดลองใช้ Aspose.Slides สำหรับ Java และปลดล็อกศักยภาพทั้งหมดของการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

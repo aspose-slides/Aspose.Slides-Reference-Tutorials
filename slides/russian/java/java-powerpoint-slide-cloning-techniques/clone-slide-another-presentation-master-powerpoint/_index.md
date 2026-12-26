@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд в другую презентацию с помощью мастера
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Slides для Java предлагает бесплатную пробну
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти больше примеров и документации?  
 Посетите [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) для получения дополнительных примеров и подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,11 +66,6 @@ url: /fr/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment animer PowerPoint avec Aspose.Slides en Java – Charger et animer les présentations facilement
 
 ## Introduction
@@ -322,17 +317,8 @@ Appelez `setDuration(double seconds)` sur tout `IEffect` que vous récupérez ou
 **Testé avec :** Aspose.Slides for Java 25.4 (jdk16)  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [aspose slides maven - Maîtriser les animations avancées de diapositives en Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Créer des PowerPoint dynamiques Java – Guide des types d’animation Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Maîtriser Aspose.Slides Java pour des présentations PowerPoint dynamiques : Guide complet](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

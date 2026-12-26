@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les données du graphique à partir du classeur dans les diapositives Java
-
 
 ## Introduction à la définition des données d'un graphique à partir d'un classeur dans Java (diapositives)
 
@@ -150,11 +143,3 @@ Oui, vous pouvez mettre à jour les données du graphique de manière dynamique 
 ### Où puis-je trouver plus d’exemples et de ressources pour travailler avec Aspose.Slides pour Java ?
 
 Vous pouvez explorer des exemples et des ressources supplémentaires sur le [Site Web d'Aspose](https://www.aspose.com/)De plus, la documentation Aspose.Slides pour Java fournit des conseils complets sur l'utilisation de la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

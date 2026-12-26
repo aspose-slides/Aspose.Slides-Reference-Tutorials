@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flernivåpunkter i Java PowerPoint
 
 ## Introduktion
@@ -117,11 +111,3 @@ Aspose.Slides genererar presentationer som är kompatibla med Microsoft PowerPoi
 Ja, Aspose.Slides tillhandahåller API:er för att automatisera skapandet, modifieringen och manipulationen av PowerPoint-presentationer.
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan få stöd från Aspose.Slides-communityn och experter på [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

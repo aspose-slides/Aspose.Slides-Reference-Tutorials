@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड्स को कैसे हटाएं: एक व्यापक गाइड
 
 हमारे विस्तृत गाइड में आपका स्वागत है **पायथन के लिए Aspose.Slides का उपयोग करना** किसी प्रेजेंटेशन से स्लाइड्स को संदर्भ द्वारा प्रोग्रामेटिक रूप से हटाने के लिए। चाहे आप पावरपॉइंट स्लाइड प्रबंधन को स्वचालित कर रहे हों या अन्य सिस्टम के साथ एकीकृत कर रहे हों, यह सुविधा अपरिहार्य है।
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड Aspose.Slides for Python के साथ स्लाइड हटाने में महारत हासिल करने में मददगार साबित होगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

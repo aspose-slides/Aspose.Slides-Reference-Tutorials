@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar formatação SVG personalizada em Java usando Aspose.Slides
 
 ## Introdução
@@ -160,11 +155,3 @@ Os próximos passos incluem experimentar diferentes formatos SVG ou integrar ess
 - **Teste gratuito:** [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

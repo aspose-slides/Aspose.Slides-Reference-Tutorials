@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ShapeUtil을 활용한 기하학 도형 마스터하기 - Aspose.Slides .NET
 
 ## 소개
@@ -96,11 +90,3 @@ Aspose.Slides는 주로 .NET 언어를 지원하지만, 다른 플랫폼 및 언
 커뮤니티 지원 포럼을 방문하세요 [여기](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for .NET에 대한 임시 라이선스를 구매할 수 있나요?
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

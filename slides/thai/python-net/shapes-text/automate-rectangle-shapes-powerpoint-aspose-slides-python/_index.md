@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดรูปแบบรูปร่างสี่เหลี่ยมผืนผ้าใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 คุณเคยพบว่าคุณต้องเพิ่มรูปร่างที่กำหนดเองอย่างรวดเร็วในงานนำเสนอ PowerPoint ของคุณแต่ประสบปัญหากับการขาดการทำงานอัตโนมัติหรือไม่ หากคุณเบื่อกับการจัดรูปแบบสี่เหลี่ยมผืนผ้าทีละสไลด์ด้วยตนเอง บทช่วยสอนนี้จะช่วยคุณได้ โดยใช้ประโยชน์จาก "Aspose.Slides สำหรับ Python" เราจะเพิ่มและกำหนดรูปแบบรูปร่างสี่เหลี่ยมผืนผ้าโดยอัตโนมัติด้วยโค้ดเพียงไม่กี่บรรทัด เมื่ออ่านคู่มือนี้จบ คุณจะเชี่ยวชาญ:
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับความปลอดภัยและการป้องกัน PowerPoint สำหรับ Aspose.Slides Python
 
 เรียนรู้การรักษาความปลอดภัยเอกสาร PowerPoint ด้วยบทช่วยสอนด้านความปลอดภัย Aspose.Slides ที่ครอบคลุมสำหรับนักพัฒนา Python คำแนะนำโดยละเอียดเหล่านี้แสดงให้เห็นถึงวิธีการนำการป้องกันด้วยรหัสผ่านมาใช้ การใช้ลายเซ็นดิจิทัล การจัดการการเข้ารหัสเอกสาร และการควบคุมสิทธิ์การแก้ไขด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Python ที่ใช้งานได้จริงสำหรับสถานการณ์ความปลอดภัยทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของข้อมูลในขณะที่รองรับการทำงานร่วมกันอย่างเหมาะสมในเนื้อหาการนำเสนอ
@@ -53,11 +48,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

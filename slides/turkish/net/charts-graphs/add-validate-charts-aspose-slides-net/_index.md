@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Grafik Ekleme ve Doğrulama
 
 ## giriiş
@@ -197,11 +192,3 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? .NET için Aspos
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisansınızı Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose.Slides Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

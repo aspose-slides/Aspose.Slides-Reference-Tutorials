@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Direktori dan Presentasi dengan Aspose.Slides Java
 
 Selamat datang di panduan lengkap tentang cara memanfaatkan kekuatan Aspose.Slides untuk Java untuk mengelola direktori secara efisien dan membuat presentasi yang dinamis. Tutorial ini sangat ideal jika Anda ingin mengintegrasikan kemampuan presentasi tingkat lanjut ke dalam aplikasi Java Anda.
@@ -175,11 +170,3 @@ Anda kini telah mempelajari cara mengelola direktori secara efisien dan membuat 
 - **Unduh Aspose.Slides:** [Rilis Terbaru](https://releases.aspose.com/slides/java/)
 - **Beli Lisensi:** [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara:** [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/java/) Bahasa Indonesia: [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

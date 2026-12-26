@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar automáticamente los colores de relleno de series en gráficos con Aspose.Slides para Python
 
 ## Introducción
@@ -162,11 +157,3 @@ Ya aprendió a automatizar los colores de relleno de series en gráficos con Asp
 - **Prueba gratuita**: [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Solicitar acceso temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Visite el [Foro de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

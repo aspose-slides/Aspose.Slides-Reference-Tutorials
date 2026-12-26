@@ -78,10 +78,6 @@ url: /pt/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar animação fly ao PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -267,10 +263,3 @@ Start automating your slide decks today and enjoy the productivity boost that co
 - [Criar PowerPoint Dinâmico Java – Guia de Tipos de Animação Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Como Criar uma Ferramenta de Análise de Animação - Recuperar Efeitos de Animação PowerPoint Usando Aspose.Slides para Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Como Definir Transições em Slides PowerPoint Usando Aspose.Slides para Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

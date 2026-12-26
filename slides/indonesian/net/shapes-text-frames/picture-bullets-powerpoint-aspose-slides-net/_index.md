@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Poin-Poin Gambar di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Anda telah mempelajari cara menyempurnakan presentasi PowerPoint menggunakan Asp
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah menerapkan teknik ini dan tingkatkan keterampilan presentasi Anda ke tingkat berikutnya dengan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

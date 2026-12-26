@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление сегментов фигуры - Учебное пособие по Aspose.Slides .NET
 
 ## Введение
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 Нет, изменения необратимы после сохранения. Рассмотрите возможность сохранения резервных копий перед внесением изменений.
 ### Где я могу получить дополнительную поддержку или помощь?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

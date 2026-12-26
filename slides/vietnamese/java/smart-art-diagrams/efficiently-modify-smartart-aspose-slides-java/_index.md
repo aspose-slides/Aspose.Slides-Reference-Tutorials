@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Hiệu quả chỉnh sửa SmartArt trong bài thuyết trình PowerPoint
 
 Trong thế giới phát triển nhanh như hiện nay, các bài thuyết trình là công cụ thiết yếu để truyền đạt những ý tưởng phức tạp một cách hiệu quả và thu hút khán giả. Tuy nhiên, việc chỉnh sửa các bài thuyết trình này theo chương trình có thể là một thách thức. Với Aspose.Slides for Java, bạn có thể tải, thao tác và lưu các bài thuyết trình PowerPoint một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn cách chỉnh sửa đồ họa SmartArt trong các bài thuyết trình của mình một cách hiệu quả bằng Aspose.Slides.
@@ -201,11 +196,3 @@ Bạn đã sẵn sàng triển khai các giải pháp này vào dự án của m
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ko/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for PowerPoint를 사용하여 Java에서 박스 플롯 만들기
 
 이 가이드에서는 Aspose.Slides를 사용하여 **Java에서 박스 플롯 만들기**를 수행하고, 차트를 PowerPoint 슬라이드에 직접 삽입합니다. 박스‑앤‑위스커 차트를 프로그래밍 방식으로 생성하면 Java 코드를 떠나지 않고도 원시 통계 데이터를 명확한 시각적 인사이트로 변환할 수 있습니다. PowerPoint 보고서를 자동화해야 하는 경우, Aspose.Slides for Java는 신뢰할 수 있고 고성능 API를 제공합니다.
@@ -305,11 +301,3 @@ Aspose.Slides는 **500개 이상의 슬라이드**와 **100 000개 이상의 �
 - [Java용 Aspose.Slides로 PowerPoint에 차트 추가: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java로 PowerPoint 차트 만들기 (Aspose.Slides 사용)](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Java용 Aspose.Slides로 PowerPoint 차트에 애니메이션 추가 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

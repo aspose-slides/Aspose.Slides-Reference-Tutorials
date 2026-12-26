@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint स्लाइड में लाइन आकार कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -116,11 +111,3 @@ sld.Shapes.AddAutoShape(ShapeType.Line, 50, 150, 300, 0);
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

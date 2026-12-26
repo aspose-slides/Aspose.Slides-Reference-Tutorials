@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Belirtilen Konumda Slayt Klonla
 
 ## giriiş
@@ -88,11 +82,3 @@ Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchas
 Aspose.Slides, sağlam özellikleri, kapsamlı dokümantasyonu ve mükemmel desteğiyle PowerPoint düzenlemeleri için tercih edilen bir seçenektir.
 ### Aspose.Slides hakkında daha fazla öğreticiyi nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/slides/java/) Kapsamlı eğitimler ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

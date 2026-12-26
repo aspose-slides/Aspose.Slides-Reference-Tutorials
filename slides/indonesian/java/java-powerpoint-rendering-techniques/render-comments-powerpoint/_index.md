@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan Komentar di PowerPoint
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Ya, selain PNG, Anda dapat memberikan komentar ke format gambar lain yang diduku
 Ya, dengan menggunakan Aspose.Slides, Anda dapat memberikan komentar pada gambar tanpa membuka aplikasi PowerPoint.
 ### Apakah ada cara untuk memberikan komentar langsung pada dokumen PDF?
 Ya, Aspose.Slides menyediakan fungsionalitas untuk memberikan komentar langsung pada dokumen PDF, yang memungkinkan integrasi yang mulus ke dalam alur kerja dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

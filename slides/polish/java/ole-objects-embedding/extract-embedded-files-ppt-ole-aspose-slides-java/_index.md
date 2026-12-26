@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić osadzone pliki z obiektów OLE programu PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -177,11 +172,3 @@ A: Chociaż dostępna jest bezpłatna wersja próbna, długoterminowe użytkowan
 - **Wsparcie i społeczność**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11). 
 
 Rozpocznij już dziś przygodę z Aspose.Slides for Java i odkryj jego pełen potencjał.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

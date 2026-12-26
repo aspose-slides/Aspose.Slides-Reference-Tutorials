@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vloženého videorámečku v PowerPointu
 
 ## Zavedení
@@ -101,11 +95,3 @@ Aspose.Slides podporuje různé video formáty včetně MP4, AVI a WMV.
 Ano, k používání Aspose.Slides potřebujete platnou licenci. Pro účely vyhodnocení můžete získat dočasnou licenci.
 ### Mohu si přizpůsobit velikost a polohu videozáznamu?
 Ano, velikost a polohu můžete přizpůsobit nastavením příslušných parametrů při přidávání video snímku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

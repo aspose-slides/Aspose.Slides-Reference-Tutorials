@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κίνησης κειμένου ανά γράμμα στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ effect.DelayBetweenTextParts = -1.5f; // Άμεση μετάβαση
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**: Κάντε αίτηση εδώ: [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επικοινωνήστε στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

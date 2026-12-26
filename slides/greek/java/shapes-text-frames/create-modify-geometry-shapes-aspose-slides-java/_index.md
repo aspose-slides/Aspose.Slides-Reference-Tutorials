@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση γεωμετρικών σχημάτων σε Java με το Aspose.Slides
 ## Εισαγωγή
 Η δημιουργία και ο χειρισμός παρουσιάσεων PowerPoint μέσω προγραμματισμού μπορεί να αποτελέσει ένα ισχυρό πλεονέκτημα, ειδικά κατά την αυτοματοποίηση της δημιουργίας παρουσιάσεων ή την προσαρμογή διαφανειών. Με το Aspose.Slides για Java, η προσθήκη σύνθετων σχημάτων γίνεται απρόσκοπτη και αποτελεσματική. Αυτό το σεμινάριο σας καθοδηγεί στη διαδικασία προσθήκης και τροποποίησης γεωμετρικών σχημάτων στις εφαρμογές Java σας.
@@ -130,11 +125,3 @@ core pres.save("YOUR_OUTPUT_DIRECTORY/GeometryShapeAddSegment.pptx", SaveFormat.
 **5. Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Slides για Java;**
 Επίσκεψη [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/java/) για ολοκληρωμένους οδηγούς και δείγματα κώδικα.
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

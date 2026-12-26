@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhatunk SVG képeket alakzatokká PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -188,11 +183,3 @@ V5: A memóriahasználat korlátozása a diák szelektív feldolgozásával és 
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval a következőn keresztül: [Ingyenes próbaoldal](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**: Jelentkezzen további időre a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi Catatan Presentasi PowerPoint ke HTML dengan Aspose.Slides .NET
 ## Perkenalan
 Mengubah presentasi PowerPoint beserta catatan yang menyertainya menjadi format HTML yang mudah dibagikan menjadi mudah dengan Aspose.Slides .NET. Panduan lengkap ini akan memandu Anda dalam membuat slide dan catatan presentasi, serta mengubah file .pptx menjadi dokumen HTML dengan mudah.
@@ -117,11 +112,3 @@ Kunjungi mereka [dokumentasi](https://reference.aspose.com/slides/net/) untuk pa
 - **Uji Coba Gratis**: [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Bantuan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

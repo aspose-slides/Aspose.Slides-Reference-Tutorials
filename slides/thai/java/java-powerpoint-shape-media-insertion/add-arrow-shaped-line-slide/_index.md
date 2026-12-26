@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเส้นรูปลูกศรลงในสไลด์
 
 ## การแนะนำ
@@ -82,11 +76,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ต่างๆ �
 ใช่ คุณสามารถเพิ่มข้อความลงในบรรทัดได้โดยการสร้าง TextFrame และตั้งค่าคุณสมบัติให้เหมาะสม
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อรองรับและสำรวจ [เอกสารประกอบ](https://reference.aspose.com/slides/java/) เพื่อดูข้อมูลโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

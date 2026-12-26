@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar retângulo formatado no PowerPoint
 
 ## Introdução
@@ -99,11 +93,3 @@ Você pode baixar uma versão de avaliação gratuita do Aspose.Slides para Java
 Sim, descartando o `Presentation` objeto ajuda a liberar recursos e evitar vazamentos de memória.
 ### Onde posso encontrar a documentação do Aspose.Slides para Java?
 A documentação está disponível [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

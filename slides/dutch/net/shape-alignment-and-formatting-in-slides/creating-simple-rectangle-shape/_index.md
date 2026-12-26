@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekige vormen maken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -69,11 +63,3 @@ Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor steun
 Ja, u kunt een tijdelijke licentie aanschaffen [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik de documentatie voor Aspose.Slides voor .NET vinden?
 Raadpleeg de documentatie [hier](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

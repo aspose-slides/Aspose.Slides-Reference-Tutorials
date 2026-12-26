@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как разблокировать и редактировать презентации PowerPoint, сняв защиту от записи с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -117,11 +112,3 @@ The `IsWriteProtected` Свойство проверяет существующ�
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 presentation.Save(outputDir + "File_Without_WriteProtection_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

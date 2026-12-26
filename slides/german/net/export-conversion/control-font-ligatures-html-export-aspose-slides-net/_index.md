@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So steuern Sie Schriftligaturen beim Exportieren von Präsentationen nach HTML mit Aspose.Slides für .NET
 
 ## Einführung
@@ -177,11 +172,3 @@ A: Sie können Aspose.Slides in Ihrem Backend-Code verwenden, um Präsentationen
 - **Support-Forum**: [Aspose.Slides Support-Community](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Schriftligaturen in Ihren Präsentationsexporten mit Aspose.Slides für .NET zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's klonen in PowerPoint met Aspose.Slides .NET: een complete handleiding
 
 ## Invoering
@@ -164,11 +159,3 @@ Ontdek de extra functionaliteiten van Aspose.Slides om uw vaardigheden voor pres
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
 
 Met deze uitgebreide handleiding krijgt u de kennis en hulpmiddelen om effectief dia's in presentaties te klonen met Aspose.Slides voor .NET. Zo verbetert u uw productiviteit en de kwaliteit van uw presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

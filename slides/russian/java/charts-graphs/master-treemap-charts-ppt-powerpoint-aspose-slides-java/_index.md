@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение диаграмм TreeMap в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -194,11 +189,3 @@ public class AsposeSlidesDemo {
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Благодаря этим ресурсам вы будете полностью готовы продолжить изучение возможностей Aspose.Slides для улучшения своих презентаций PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

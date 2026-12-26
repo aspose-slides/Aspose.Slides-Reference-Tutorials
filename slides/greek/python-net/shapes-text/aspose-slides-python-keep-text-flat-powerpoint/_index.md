@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides σε Python: Πώς να τροποποιήσετε την ιδιότητα 'Διατήρηση επιπέδου κειμένου' για σχήματα και κείμενο του PowerPoint
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ pres.dispose()
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο παρείχε έναν ολοκληρωμένο οδηγό για την εφαρμογή του Aspose.Slides Python για τη διαχείριση ιδιοτήτων κειμένου στο PowerPoint. Καλή κωδικοποίηση και εύχομαι οι παρουσιάσεις σας να είναι ακόμα πιο αποτελεσματικές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

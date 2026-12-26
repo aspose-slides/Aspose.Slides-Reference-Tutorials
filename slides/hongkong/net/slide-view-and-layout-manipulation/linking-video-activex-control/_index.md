@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中透過 ActiveX 控制項連結視頻
 
 使用 Aspose.Slides for .NET 在簡報中透過 ActiveX 控制項連結視頻
@@ -88,11 +82,3 @@ presentation.Save(outputPresentationPath, SaveFormat.Pptx);
 透過遵循本指南中概述的步驟，您可以使用 Aspose.Slides for .NET 在簡報中輕鬆地透過 ActiveX 控制項連結影片。此功能使您能夠創建無縫融合多媒體內容的引人入勝且互動的簡報。
 
 有關更多詳細資訊和進階選項，您可以參考 [Aspose.Slides for .NET 文檔](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

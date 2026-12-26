@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอลัมน์ในกล่องข้อความด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ try {
 ไม่ Aspose.Slides ไม่จำเป็นต้องติดตั้ง Microsoft Office บนเครื่อง
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 เอกสารรายละเอียดมีให้ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ url: /zh/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides：使用 Java 在 PowerPoint 中创建动态图表
 
 ## 介绍

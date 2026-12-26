@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: PowerPoint 프레젠테이션에 차트 및 수식 추가
 
 ## 소개
@@ -194,11 +189,3 @@ Aspose.Slides for .NET을 활용하여 PowerPoint 프레젠테이션에 동적 �
   네, Aspose는 Java, C++, Python 등에 대한 유사한 라이브러리를 제공합니다.
 - **Aspose.Slides 사용에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
   방문하세요 [Aspose 문서](https://docs.aspose.com/slides/net/) 또는 지원을 받으려면 커뮤니티 포럼에 가입하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

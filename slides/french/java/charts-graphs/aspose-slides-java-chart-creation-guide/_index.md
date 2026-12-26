@@ -45,11 +45,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer un graphique à colonnes groupées en Java avec Aspose.Slides
 
 ## Comment créer un graphique en Java : Introduction
@@ -258,12 +253,3 @@ try {
 - [Comment créer un graphique à colonnes empilées en Java avec Aspose.Slides – Guide complet](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Comment créer un graphique en Java avec Aspose.Slides – Maîtriser la création et la validation de graphiques](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Créer et formater des graphiques en Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

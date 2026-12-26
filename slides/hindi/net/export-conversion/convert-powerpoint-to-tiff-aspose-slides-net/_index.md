@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को TIFF में कैसे परिवर्तित करें
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 
 ये संसाधन आपको आपकी परियोजना के लिए आवश्यक किसी भी अतिरिक्त सुविधा या समस्या निवारण चरणों के माध्यम से मार्गदर्शन करेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

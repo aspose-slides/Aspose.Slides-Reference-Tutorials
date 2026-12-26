@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sunumları Geliştirme: Aspose.Slides for Java ile Slaytlara Matematik Şekilleri Ekleme
 
 ## giriiş
@@ -199,11 +194,3 @@ Evet, Aspose.Slides PDF ve resim dosyaları da dahil olmak üzere çeşitli form
 - **Belgeler:** [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/slides/java/)
 - **Satın almak:** [Java için Aspose.Slides'ı satın alın](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

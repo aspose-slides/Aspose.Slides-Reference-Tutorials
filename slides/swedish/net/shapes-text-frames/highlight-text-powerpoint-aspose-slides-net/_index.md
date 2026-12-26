@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här markerar du text i PowerPoint med Aspose.Slides för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -139,11 +134,3 @@ A: Gå igenom varje bilds former och använd `HighlightText` metod efter behov.
 - **Gratis provperiod**Testa funktionerna genom att ladda ner från [webbplatsen för utgivningar](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Säkra en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner om [Aspose-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

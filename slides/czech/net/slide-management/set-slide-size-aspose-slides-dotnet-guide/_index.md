@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit velikost snímku pomocí Aspose.Slides pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -175,11 +170,3 @@ Prozkoumejte dále s těmito zdroji:
 - **Stáhnout**: [Nejnovější verze Aspose.Slides pro .NET](https://releases.aspose.com/slides/net/)
 - **Nákup a licencování**: [Koupit nebo získat dočasnou licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Začněte s bezplatným vyhodnocením](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

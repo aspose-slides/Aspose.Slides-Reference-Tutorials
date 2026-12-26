@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Biçimlendirme ve Animasyon
-
 
 ## giriiş
 
@@ -43,11 +36,3 @@ Aspose.Slides for .NET kullanarak grafik kategori öğelerine ilgi çekici anima
 Aspose.Slides for .NET kullanarak grafik serilerini nasıl canlandıracağınızı öğrenin. İlgi çekici veri görselleştirmeleriyle dinamik sunumlar oluşturun.
 ### [Grafikte Seri Öğelerini Canlandırma](./animating-series-elements/)
 Aspose.Slides for .NET kullanarak grafik serilerini canlandırmayı öğrenin. Dinamik görsellerle ilgi çekici sunumlar oluşturun. Kod örnekleriyle uzman kılavuzu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

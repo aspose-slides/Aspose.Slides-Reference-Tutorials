@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PPTX에서 텍스트 가운데 정렬: 개발자 가이드
 
 ## 소개
@@ -186,11 +181,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 단락 텍스트를 효�
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 슬라이드 프레젠테이션을 마스터하는 여정을 시작하고 생산성이 크게 향상되는 모습을 지켜보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

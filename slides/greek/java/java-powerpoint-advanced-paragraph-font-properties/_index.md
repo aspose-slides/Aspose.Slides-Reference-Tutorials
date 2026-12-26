@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες παραγράφων και γραμματοσειρών για προχωρημένους στο Java PowerPoint
 
 ## Εισαγωγή
@@ -43,11 +37,3 @@
 Μάθετε πώς να δημιουργήσετε το ορθογώνιο τμήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java με αυτό το λεπτομερές, βήμα προς βήμα σεμινάριο. Ιδανικό για προγραμματιστές Java.
 ### [Απόδοση με εφεδρική γραμματοσειρά σε Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Μάθετε πώς να αποδίδετε κείμενο με εφεδρικές γραμματοσειρές σε παρουσιάσεις Java PowerPoint χρησιμοποιώντας το Aspose.Slides. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για μια απρόσκοπτη εφαρμογή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

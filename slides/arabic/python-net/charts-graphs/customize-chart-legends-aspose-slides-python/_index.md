@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخصيص أساطير المخططات في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -140,11 +135,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية أكثر ديناميكية وجاذبية بصريًا باستخدام Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

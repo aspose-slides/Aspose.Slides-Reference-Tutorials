@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Data Bagan di Buku Kerja Eksternal di Java Slides
-
 
 ## Pengantar untuk Mengedit Data Bagan di Buku Kerja Eksternal di Java Slides
 
@@ -111,11 +104,3 @@ Anda dapat mengadaptasi kode untuk menangani berbagai format buku kerja eksterna
 ### Bagaimana saya dapat mengotomatiskan proses ini untuk beberapa presentasi?
 
 Anda dapat membuat loop untuk memproses beberapa presentasi, memuat masing-masing presentasi, membuat perubahan yang diinginkan, dan menyimpan presentasi yang dimodifikasi satu per satu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

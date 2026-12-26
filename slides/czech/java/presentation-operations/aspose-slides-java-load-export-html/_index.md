@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Načítání a export prezentací do HTML
 
 V dnešní digitální době je efektivní správa prezentačních souborů klíčová pro firmy i jednotlivce, kteří se spoléhají na dynamické sdílení obsahu. Ať už se jedná o aktualizaci školicí příručky nebo distribuci marketingové prezentace, možnost bezproblémového načítání a exportu prezentací může ušetřit čas a zvýšit produktivitu. V tomto tutoriálu se podíváme na to, jak můžete využít Aspose.Slides pro Javu k převodu stávajících prezentačních souborů do HTML – všestranného formátu, který otevírá nové možnosti pro distribuci obsahu.
@@ -206,11 +201,3 @@ Export obsahu prezentace, zejména textu, do formátu HTML může usnadnit publi
 ## Úvahy o výkonu
 
 - **Správa paměti:** Použití `dispose()` pečlivě uvolňovat zdroje a zabránit únikům paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τις διαφάνειες σημειώσεων του PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ create_directory_if_not_exists("YOUR_OUTPUT_DIRECTORY")
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε πιο επαγγελματικές και προσαρμοσμένες παρουσιάσεις με το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

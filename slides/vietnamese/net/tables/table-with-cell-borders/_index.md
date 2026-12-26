@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng không có đường viền trong bài thuyết trình PowerPoint
 
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các bài thuyết trình PowerPoint theo chương trình. Ví dụ này cho thấy cách tạo bảng trong bài thuyết trình và tùy chỉnh giao diện của bảng bằng cách xóa tất cả các đường viền khỏi các ô.
@@ -19,11 +13,6 @@ Mã này tạo một bản trình bày mới với một bảng trên trang chi�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -46,11 +35,3 @@ Mã này tạo một bản trình bày mới với một bảng trên trang chi�
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

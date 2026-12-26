@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 외부 통합 문서의 차트 데이터 편집
-
 
 ## Java Slides에서 외부 통합 문서의 차트 데이터 편집 소개
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### 여러 프레젠테이션에 대해 이 프로세스를 어떻게 자동화할 수 있나요?
 
 여러 프레젠테이션을 처리하는 루프를 만들어서 각각을 로드하고, 원하는 변경 사항을 적용하고, 수정된 프레젠테이션을 하나씩 저장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

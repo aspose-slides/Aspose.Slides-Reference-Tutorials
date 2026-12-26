@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trục vị trí trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Trục Vị trí trong Aspose.Slides cho Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Vậy là xong phần hướng dẫn này. Bạn đã học cách thiết lập trục vị trí trong biểu đồ bằng Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

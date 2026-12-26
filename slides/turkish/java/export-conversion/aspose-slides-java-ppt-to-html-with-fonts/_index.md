@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PPT'yi Gömülü Yazı Tipleriyle HTML'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -182,11 +177,3 @@ Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Deneme**: Satın alma seçeneklerine erişin ve ücretsiz denemeye başlayın [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Deneme](https://releases.aspose.com/slides/java/).
 - **Destek Forumu**: Sorularınız ve destek için Aspose topluluğuna katılın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

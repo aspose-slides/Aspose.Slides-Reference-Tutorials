@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปทรงและรูปขนาดย่อใน Java PowerPoint
 
 ## การแนะนำ
@@ -60,11 +54,3 @@
  เรียนรู้วิธีสร้างการซูมสรุปใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ด้วยบทช่วยสอนทีละขั้นตอนที่ครอบคลุมนี้
 ### [สร้างกรอบซูมใน PowerPoint](./create-zoom-frame-powerpoint/)
 เรียนรู้วิธีสร้าง Zoom Frame ที่น่าสนใจใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ทำตามคำแนะนำของเราเพื่อเพิ่มองค์ประกอบแบบโต้ตอบให้กับงานนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyłączyć ligatury czcionek w eksporcie PPTX przy użyciu Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -164,11 +159,3 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Wdróż to rozwiąz
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/slides/python-net/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Dostęp do forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

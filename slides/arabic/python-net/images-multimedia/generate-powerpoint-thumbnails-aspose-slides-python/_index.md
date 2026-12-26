@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور مصغرة لشرائح PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -145,11 +140,3 @@ img.save(output_directory + "thumbnail_from_slide_out.jpg", slides.ImageFormat.J
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ Python لفتح إمكانات جديدة في مشاريع العرض التقديمي الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

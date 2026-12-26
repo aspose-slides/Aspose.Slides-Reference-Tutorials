@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot dia via unieke identificatie
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -120,11 +113,3 @@ Absoluut. Of je nu werkt aan een eenvoudige presentatie met een paar dia's of ee
 ### Waar kan ik meer gedetailleerde documentatie en bronnen vinden?
 
 U kunt uitgebreide documentatie, codevoorbeelden, tutorials en meer vinden op Aspose.Slides voor .NET in de [documentatie](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

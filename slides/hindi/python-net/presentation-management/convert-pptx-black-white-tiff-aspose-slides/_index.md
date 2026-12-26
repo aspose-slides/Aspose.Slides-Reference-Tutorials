@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint को ब्लैक एंड व्हाइट TIFF में बदलें: एक संपूर्ण गाइड
 ## परिचय
 क्या आप रंगीन पावरपॉइंट प्रेजेंटेशन को ब्लैक एंड व्हाइट TIFF इमेज में बदलने में संघर्ष कर रहे हैं? यह ट्यूटोरियल आपको Python के लिए शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करने में मार्गदर्शन करेगा। चाहे आपका लक्ष्य स्टोरेज स्पेस बचाना हो या विशिष्ट प्रिंटिंग आवश्यकताओं को पूरा करना हो, यह सुविधा गेम-चेंजर हो सकती है।
@@ -104,11 +99,3 @@ presentation.save(output_directory + "BlackWhite_out.tiff", [2], slides.export.S
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 क्या आप अपनी रूपांतरण यात्रा शुरू करने के लिए तैयार हैं? आज ही इस समाधान को लागू करें और इसके लाभों को प्रत्यक्ष रूप से देखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

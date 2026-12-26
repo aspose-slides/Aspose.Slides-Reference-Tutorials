@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Options d'enregistrement des diapositives Java
-
-
 
 Dans le monde des présentations dynamiques, Java s'est imposé comme un langage polyvalent, offrant une multitude d'outils et de bibliothèques pour optimiser vos diaporamas. Pour la gestion et la personnalisation des diapositives, Aspose.Slides pour Java se distingue par sa puissance. Dans cet article, nous explorerons les options d'enregistrement de diapositives Java avec Aspose.Slides pour Java.
 
@@ -54,11 +46,3 @@ Apprenez à définir des types de vues prédéfinis dans Java Slides avec Aspose
 Apprenez à enregistrer des présentations PowerPoint en lecture seule en Java avec Aspose.Slides. Protégez votre contenu grâce à des instructions détaillées et des exemples de code.
 ### [Enregistrer les propriétés dans les diapositives Java](./save-properties-in-java-slides/)
 Optimisez vos présentations PowerPoint avec Aspose.Slides pour Java. Apprenez à définir les propriétés, désactiver le chiffrement, ajouter une protection par mot de passe et enregistrer facilement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

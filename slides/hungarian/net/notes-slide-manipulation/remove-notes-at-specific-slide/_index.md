@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolíthatunk el jegyzeteket egy adott diáról az Aspose.Slides .NET segítségével
-
 
 Ebben a lépésről lépésre haladó útmutatóban végigvezetünk azon, hogyan távolíthatsz el jegyzeteket egy adott diáról egy PowerPoint-bemutatóban az Aspose.Slides for .NET használatával. Az Aspose.Slides egy hatékony könyvtár, amely lehetővé teszi a PowerPoint-fájlokkal való programozott munkát. Akár fejlesztő vagy, akár olyan, aki automatizálni szeretné a feladatokat a PowerPoint-bemutatókban, ez az oktatóanyag segít ebben könnyedén.
 
@@ -90,11 +83,3 @@ Bár némi programozási ismeret hasznos, az Aspose.Slides dokumentációt és p
 
 ### Van elérhető próbaverzió az Aspose.Slides .NET-hez?
 Igen, az Aspose.Slides ingyenes próbaverziójának letöltésével megtekinthető a következő címen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

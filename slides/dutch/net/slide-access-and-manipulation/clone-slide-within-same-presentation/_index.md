@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen binnen dezelfde presentatie
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -113,11 +106,3 @@ Ja, je kunt dia's klonen tussen verschillende presentaties met vergelijkbare tec
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?
 
 Voor meer gedetailleerde documentatie en voorbeelden kunt u terecht op de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा और Aspose.Slides का उपयोग करके PowerPoint स्लाइड थंबनेल कैसे निकालें
 
 ## परिचय
@@ -168,11 +163,3 @@ A4: Aspose.Slides मुख्य रूप से PPTX जैसे स्ल�
 
 **प्रश्न 5: यदि मेरा सामना किसी समस्या से हो तो क्या होगा? `MemoryLeakException` बड़ी फ़ाइलों को संसाधित करते समय?**
 A5: सुनिश्चित करें कि आप सभी संसाधनों का उचित तरीके से निपटान कर रहे हैं और अपने JVM को आवंटित हीप आकार को बढ़ाने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

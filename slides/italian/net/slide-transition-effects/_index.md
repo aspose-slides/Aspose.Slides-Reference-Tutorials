@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effetti di transizione delle diapositive
-
 
 ## Introduzione:
 
@@ -45,11 +38,3 @@ Scopri come aggiungere effetti di transizione straordinari alle diapositive dell
 Scopri come impostare il tipo di transizione nelle diapositive usando Aspose.Slides per .NET. Guida passo passo con esempi di codice. Migliora subito le tue presentazioni! 
 ### [Transizioni di diapositiva semplici](./simple-slide-transitions/)
 Scopri come migliorare le tue presentazioni PowerPoint con semplici transizioni tra le diapositive utilizzando Aspose.Slides per .NET. Guida passo passo con codice sorgente. Coinvolgi il tuo pubblico con immagini accattivanti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

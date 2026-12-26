@@ -54,11 +54,6 @@ url: /tr/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides Kullanarak Ana Slayt Geçişleri
 
 **Kategori**: Animations & Transitions  
@@ -186,12 +181,3 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'te **how to set transitions*
 - [Dinamik Powerpoint Java Oluşturma – Aspose.Slides Animasyon Türleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - Java'da Gelişmiş Slayt Animasyonlarını Ustalaştırma](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Java'da Programatik Olarak Sunum Oluşturma - Aspose.Slides ile PowerPoint Geçişlerini Otomatikleştirme](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

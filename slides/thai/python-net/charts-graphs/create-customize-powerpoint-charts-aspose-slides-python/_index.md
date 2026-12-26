@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและปรับแต่งแผนภูมิใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - "การปรับแต่งแผนภูมิ PowerPoint"
 - "สร้างแผนภูมิใน PowerPoint โดยใช้ Python"
 - “การปรับปรุงการนำเสนอ Python”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

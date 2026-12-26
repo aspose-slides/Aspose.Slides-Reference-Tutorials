@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Kolom dalam Bingkai Teks Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menamb
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Selamat presentasi dan jangan ragu untuk bereksperimen dengan Aspose.Slides untuk meningkatkan presentasi PowerPoint Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

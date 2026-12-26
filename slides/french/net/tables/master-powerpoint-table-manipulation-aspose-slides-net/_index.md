@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez la manipulation des tableaux PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 La mise à jour des tableaux dans les présentations PowerPoint peut s’avérer difficile lorsqu’elle est effectuée manuellement, en particulier avec de grands ensembles de données. **Aspose.Slides pour .NET** offre une solution puissante pour automatiser ces tâches, permettant de gagner du temps et de réduire les erreurs.
@@ -139,11 +134,3 @@ Voici quelques questions courantes que vous pourriez vous poser :
 - [Version d'essai gratuite](https://releases.aspose.com/slides/net/)
 - [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

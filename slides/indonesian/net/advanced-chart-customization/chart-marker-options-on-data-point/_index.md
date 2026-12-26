@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Opsi Penanda Bagan pada Titik Data di Aspose.Slides .NET
-
 
 Saat bekerja dengan presentasi dan visualisasi data, Aspose.Slides for .NET menawarkan berbagai fitur canggih untuk membuat, menyesuaikan, dan memanipulasi bagan. Dalam tutorial ini, kita akan menjelajahi cara menggunakan opsi penanda bagan pada titik data untuk menyempurnakan presentasi bagan Anda. Panduan langkah demi langkah ini akan memandu Anda melalui prosesnya, mulai dari prasyarat dan mengimpor namespace, hingga memecah setiap contoh menjadi beberapa langkah.
 
@@ -156,11 +149,3 @@ Anda dapat menjelajahi tutorial dan sumber daya tambahan di [Dokumentasi Aspose.
 
 ### Apakah ada versi uji coba Aspose.Slides untuk .NET yang tersedia?
 Ya, Anda dapat mencoba Aspose.Slides untuk .NET dengan mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić dźwięk z osi czasu slajdów programu PowerPoint za pomocą Aspose.Slides Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -167,11 +162,3 @@ A5: Rozważ podzielenie zadań i przetwarzanie slajdów w partiach, aby lepiej z
 - **Zakup**:Uzyskaj licencję bezpośrednio na [Sklep Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Zacznij eksperymentować z tymczasową licencją dostępną na ich stronie internetowej.
 - **Forum wsparcia**:Dołącz do społeczności i uzyskaj wsparcie pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,11 +69,6 @@ url: /ja/java/charts-graphs/create-sunburst-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使用してサンバーストチャートを作成する方法
 
 ## はじめに
@@ -161,12 +156,3 @@ A: 1 つの商用ライセンスで開発、ステージング、本番すべて
 - [Java 用 Aspose.Slides で PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [動的プレゼンテーションのための Aspose.Slides Java を使用した PowerPoint チャートカスタマイズのマスター](/slides/java/charts-graphs/master-powerpoint-chart-customization-aspose-slides-java/)
 - [Aspose.Slides for Java で PowerPoint チャートカテゴリにアニメーションを付ける | ステップバイステップガイド](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

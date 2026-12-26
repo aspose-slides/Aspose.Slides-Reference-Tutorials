@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony hiperhivatkozás-kezelés Java prezentációkban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -130,11 +125,3 @@ A: Szükség szerint ismételje meg az összes alakzat és szövegrészlet kinye
 - **Ingyenes próbaverzió:** https://releases.aspose.com/slides/java/
 - **Ideiglenes engedély:** https://purchase.aspose.com/temporary-license/
 - **Támogatás:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

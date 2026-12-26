@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドチャート作成
-
 
 Javaスライドでダイナミックなチャートのパワーを解き放つ準備はできていますか？Aspose.Slides for Javaを使えば、魅力的なチャートを簡単に作成できます。この包括的なガイドでは、インストールから完璧なチャートの作成まで、必要な手順を詳しく説明します。
 
@@ -43,11 +36,3 @@ Aspose.Slidesを使ってJavaで散布図を作成する方法を学びましょ
 Aspose.Slides for Java を使用して、Java スライドのグラフをカスタマイズする方法を学びましょう。セカンドプロットオプションを活用して、プレゼンテーションの質を高めましょう。
 ### [Javaスライドのツリーマップチャート](./tree-map-chart-java-slides/)
 Aspose.Slides for Javaを使用して、Javaスライドでツリーマップチャートを作成します。階層データを視覚化するためのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

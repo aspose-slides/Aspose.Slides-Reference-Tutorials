@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So zählen Sie Zeilen in Absätzen mit Aspose.Slides für Python
 
 ## Einführung
@@ -167,11 +162,3 @@ Tauchen Sie ein in die umfangreiche Dokumentation von Aspose.Slides oder experim
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides जावा डेवलपर्स के लिए आरंभिक ट्यूटोरियल
 
 इन आवश्यक Aspose.Slides ट्यूटोरियल के साथ अपनी यात्रा शुरू करें जो आपको इंस्टॉलेशन, लाइसेंसिंग कॉन्फ़िगरेशन और Java में अपना पहला PowerPoint प्रेजेंटेशन बनाने के बारे में बताते हैं। हमारे शुरुआती-अनुकूल गाइड प्रदर्शित करते हैं कि अपने विकास वातावरण को कैसे सेट करें, Aspose.Slides लाइब्रेरी को आरंभ करें और मौलिक प्रेजेंटेशन ऑपरेशन करें। मूल बातों में जल्दी से महारत हासिल करने और अपने Java अनुप्रयोगों में अधिक उन्नत प्रेजेंटेशन ऑटोमेशन कार्यों के लिए तैयार होने के लिए इन ट्यूटोरियल का पालन करें।
@@ -71,11 +66,3 @@ Aspose.Slides का उपयोग करके जावा में PowerPo
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

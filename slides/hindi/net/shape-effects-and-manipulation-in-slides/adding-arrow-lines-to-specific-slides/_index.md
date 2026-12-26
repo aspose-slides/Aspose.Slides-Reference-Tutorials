@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ विशिष्ट स्लाइडों में तीर के आकार की रेखाएँ जोड़ना
 
 ## परिचय
@@ -84,11 +78,3 @@ using (Presentation pres = new Presentation())
 उत्तर: आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न: मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 उत्तर: आप Aspose.Slides खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

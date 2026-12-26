@@ -50,10 +50,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme à colonnes groupées en Java avec Aspose.Slides
 
 ## Introduction
@@ -248,11 +244,3 @@ R : Visitez la documentation officielle et le dépôt d’exemples : [Aspose
 - [Créer un diagramme PowerPoint Java – Enregistrer des présentations avec des diagrammes à l'aide d'Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Dépendance Maven Aspose Slides : ajouter et configurer des diagrammes dans les présentations avec Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Ajouter une animation à un diagramme PowerPoint avec Aspose.Slides for Java – Guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

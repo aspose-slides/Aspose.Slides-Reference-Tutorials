@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le cartelle dei font in Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -155,11 +150,3 @@ Perché non provi a implementare queste soluzioni nel tuo prossimo progetto di p
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, ora sarai in grado di gestire efficacemente le directory dei font con Aspose.Slides per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

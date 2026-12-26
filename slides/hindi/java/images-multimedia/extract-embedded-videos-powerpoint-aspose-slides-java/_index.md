@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से एम्बेडेड वीडियो निकालें
 
 ## परिचय
@@ -173,11 +168,3 @@ fop.close();
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक गाइड आपको Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में एम्बेडेड वीडियो सामग्री को कुशलतापूर्वक प्रबंधित करने के ज्ञान से लैस करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

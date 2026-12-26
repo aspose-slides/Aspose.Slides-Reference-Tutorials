@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中创建组形状
 
 ## 介绍
@@ -169,11 +164,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 本指南内容全面，助您高效利用 Aspose.Slides for Java 在 PowerPoint 演示文稿中创建和管理群组形状。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

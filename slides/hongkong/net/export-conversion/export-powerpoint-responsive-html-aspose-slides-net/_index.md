@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PowerPoint 匯出為響應式 HTML：綜合指南
 
 ## 介紹
@@ -141,11 +136,3 @@ presentation.Save(outputPath + "SomePresentation-out.html", SaveFormat.Html, sav
 - **購買**：許可選項位於 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**：從免費試用開始 [Aspose 下載](https://releases.aspose.com/slides/net/)
 - **臨時執照**：申請臨時許可證，以獲得完整功能存取權限 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

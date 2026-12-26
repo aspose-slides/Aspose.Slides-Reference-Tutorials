@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des formes animées dans les présentations avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -223,11 +218,3 @@ Vous devriez maintenant maîtriser les connaissances nécessaires pour créer de
 
 5. **Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Slides ?**
    - Visitez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour poser des questions et partager des expériences avec d'autres utilisateurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

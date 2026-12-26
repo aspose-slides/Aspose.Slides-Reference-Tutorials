@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια διαχείρισης διαφανειών PowerPoint για το Aspose.Slides Python
 
 Εξασκηθείτε στον χειρισμό διαφανειών με τα λεπτομερή εκπαιδευτικά μας σεμινάρια Python για το Aspose.Slides. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να δημιουργείτε νέες διαφάνειες, να αντιγράφετε υπάρχουσες, να αναδιατάσσετε διαφάνειες, να διαχειρίζεστε διατάξεις διαφανειών και να οργανώνετε τις παρουσιάσεις PowerPoint σας μέσω προγραμματισμού. Κάθε σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Python, σημειώσεις υλοποίησης και βέλτιστες πρακτικές που θα σας βοηθήσουν να δημιουργήσετε εφαρμογές που διαχειρίζονται αποτελεσματικά το περιεχόμενο των παρουσιάσεων με καθαρό, συντηρήσιμο κώδικα.
@@ -65,11 +60,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

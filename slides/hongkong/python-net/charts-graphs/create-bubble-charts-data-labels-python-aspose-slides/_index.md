@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中建立帶有資料標籤的氣泡圖
 ## 介紹
 數據視覺化對於有效傳達見解和趨勢至關重要。手動新增資料標籤可能很麻煩且容易出錯。本教學課程示範如何使用 Aspose.Slides for Python 自動執行此流程，讓您可以根據簡報中的儲存格值建立具有自動資料標籤的氣泡圖。
@@ -133,11 +128,3 @@ create_bubble_chart_with_labels()
 答：它支援各種圖表，包括氣泡圖、長條圖、折線圖等。
 **Q5：如何更新圖表中現有的資料標籤？**
 答：修改 `value_from_cell` 屬性指向新的單元格值，如上所示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

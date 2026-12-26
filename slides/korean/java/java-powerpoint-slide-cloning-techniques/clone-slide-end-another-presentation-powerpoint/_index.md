@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다른 프레젠테이션의 끝에 슬라이드 복제
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides for Java는 상용 제품이지만 무료 평가판을 다운로�
 아니요. 라이브러리를 다운로드한 후에는 인터넷에 연결하지 않고도 사용할 수 있습니다.
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 Aspose 커뮤니티 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

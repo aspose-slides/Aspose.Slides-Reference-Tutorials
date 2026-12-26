@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 특정 슬라이드를 PDF로 변환하기: 단계별 가이드
 
 ## 소개
@@ -149,11 +144,3 @@ A5: 예, 추가 매개변수를 통해 페이지 크기 및 여백과 같은 PDF
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET으로 여정을 시작하고 애플리케이션에서 프레젠테이션을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

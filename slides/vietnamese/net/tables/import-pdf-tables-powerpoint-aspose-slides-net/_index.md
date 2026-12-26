@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhập bảng PDF vào PowerPoint hiệu quả bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Bây giờ bạn đã thành thạo việc nhập PDF có bảng vào PowerPoint
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu tự động chuyển đổi PDF sang PowerPoint ngay hôm nay và trải nghiệm sự gia tăng năng suất trực tiếp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

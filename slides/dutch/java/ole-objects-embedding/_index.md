@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE-objecten en insluithandleidingen voor Aspose.Slides Java
 
 Beheers complexe presentatiecomponenten met onze Aspose.Slides-tutorials voor OLE-objecten en embedding in Java. Deze gedetailleerde handleidingen laten zien hoe u ingesloten objecten kunt invoegen, extraheren en bewerken, gekoppelde bestanden kunt beheren en programmatisch met samengestelde presentaties kunt werken. Elke tutorial bevat werkende Java-codevoorbeelden die laten zien hoe u uitgebreide PowerPoint-documenten met ingesloten content uit verschillende bronnen kunt implementeren, waardoor uw dia's worden uitgebreid met interactieve elementen en functionaliteit van externe applicaties.
@@ -44,11 +39,3 @@ Leer hoe u PowerPoint-presentaties kunt aanpassen door een aangepaste CLSID in t
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

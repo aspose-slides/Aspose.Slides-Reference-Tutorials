@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java-zelfstudie: installatie, dia-opmaak en documentbeheer
 ## Aan de slag met Aspose.Slides voor Java
 **Automatiseer het maken van PowerPoint-presentaties in Java met Aspose.Slides**
@@ -214,11 +209,3 @@ Door Aspose.Slides te integreren met andere systemen, zoals databases of cloudop
 ## Prestatieoverwegingen
 Bij het werken met grote presentaties:
 - **Geheugengebruik optimaliseren:** Gebruik geheugenefficiënte datastructuren en technieken om grote datasets te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

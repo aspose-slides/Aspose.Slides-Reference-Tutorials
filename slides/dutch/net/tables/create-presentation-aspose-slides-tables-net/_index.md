@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentaties met tabellen maken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ Voor verdere verkenning kunt u zich verdiepen in andere functies van Aspose.Slid
 - **Ondersteuning en forums**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het stroomlijnen van het maken van presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

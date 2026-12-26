@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 머리글과 바닥글 관리
 
 ## 소개
@@ -181,11 +176,3 @@ A5: Python 스크립트를 사용하여 프레젠테이션을 프로그래밍 �
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Python용 Aspose.Slides를 사용하여 프레젠테이션 요소를 효율적으로 관리하고 전문가 수준의 슬라이드를 손쉽게 제작할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

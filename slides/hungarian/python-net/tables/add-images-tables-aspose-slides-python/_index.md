@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek hozzáadása PowerPoint-táblázatokhoz az Aspose.Slides és a Python használatával
 ## Bevezetés
 Javítsd PowerPoint prezentációidat képek táblázatcellákba integrálásával az Aspose.Slides Pythonhoz segítségével. Ez az oktatóanyag végigvezet azon, hogyan illeszthetsz be képet egy PowerPoint dián lévő táblázatcellába, lehetővé téve dinamikus és vizuálisan vonzó diák létrehozását.
@@ -132,11 +127,3 @@ Elsajátítottad, hogyan illeszthetsz be képeket a PowerPoint táblázatcellái
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

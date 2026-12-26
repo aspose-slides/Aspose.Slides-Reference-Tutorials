@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션 내의 모든 슬라이드 검색
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -147,11 +140,3 @@ Install-Package Aspose.Slides
 ### Aspose.Slides for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 더 자세한 정보, API 참조 및 코드 예제를 보려면 다음을 방문하세요. [.NET용 Aspose.Slides 설명서](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

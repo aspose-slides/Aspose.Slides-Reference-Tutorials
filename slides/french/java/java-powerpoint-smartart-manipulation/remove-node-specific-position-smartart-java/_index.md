@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un nœud à une position spécifique dans SmartArt
 
 ## Introduction
@@ -70,11 +64,3 @@ Oui, vous pouvez obtenir un permis temporaire auprès de [ici](https://purchase.
 Pour acheter Aspose.Slides pour Java, visitez la page d'achat [ici](https://purchase.aspose.com/buy).
 ### Où puis-je trouver une documentation détaillée pour Aspose.Slides pour Java ?
 Vous pouvez accéder à la documentation complète [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

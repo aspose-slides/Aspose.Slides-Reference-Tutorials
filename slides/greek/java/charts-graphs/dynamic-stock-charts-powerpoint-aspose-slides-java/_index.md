@@ -49,10 +49,6 @@ url: /el/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: δημιουργία δυναμικών διαγραμμάτων μετοχών στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -408,11 +404,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [aspose slides maven dependency: Προσθήκη και Διαμόρφωση Διαγραμμάτων σε Παρουσιάσεις Χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Δημιουργία Διαγράμματος PowerPoint Java – Αποθήκευση Παρουσιάσεων με Διαγράμματα Χρησιμοποιώντας Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Δημιουργία και Μορφοποίηση Διαγραμμάτων Powerpoint Aspose Slides Java](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

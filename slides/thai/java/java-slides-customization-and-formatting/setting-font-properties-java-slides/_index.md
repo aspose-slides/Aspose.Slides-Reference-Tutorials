@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าคุณสมบัติฟอนต์ใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่าคุณสมบัติฟอนต์ใน Java Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // เข้าถึงและปรับแต่งคุณสมบัติแบบอักษรขององค์ประกอบข้อความได้ที่นี่
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

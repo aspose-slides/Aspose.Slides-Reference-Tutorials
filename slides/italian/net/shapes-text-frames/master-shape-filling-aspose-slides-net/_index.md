@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il riempimento delle forme con Aspose.Slides per .NET
 
 ## Introduzione
@@ -157,11 +152,3 @@ Ora hai imparato a riempire le forme con colori pieni utilizzando Aspose.Slides 
 - **Supporto**: [Forum di Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, sarai pronto a migliorare le tue presentazioni utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

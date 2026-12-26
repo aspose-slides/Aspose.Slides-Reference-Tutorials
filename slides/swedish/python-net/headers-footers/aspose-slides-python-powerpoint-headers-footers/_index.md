@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera PowerPoint-sidhuvuden och sidfot med Aspose.Slides i Python
 
 ## Introduktion
@@ -181,11 +176,3 @@ A5: Använd Python-skript för att modifiera presentationer programmatiskt och i
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kan du effektivt hantera presentationselement med Aspose.Slides för Python och enkelt skapa professionella bilder. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

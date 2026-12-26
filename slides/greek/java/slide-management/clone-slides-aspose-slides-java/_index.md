@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε διαφάνειες σε παρουσιάσεις Java χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ destPres.save(dataDir + "/CloneSlideToEnd_out.pptx", com.aspose.slides.SaveForma
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για Java και βελτιώστε τη διαχείριση των παρουσιάσεών σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

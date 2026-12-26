@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน PowerPoint VBA Macros และการทำงานอัตโนมัติสำหรับ Aspose.Slides .NET
 
 เรียนรู้การทำงานอัตโนมัติของงานนำเสนอด้วยบทช่วยสอน Aspose.Slides ของเราสำหรับการจัดการ VBA และแมโครใน .NET คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการทำงานกับแมโครที่มีอยู่ การนำการทำงานอัตโนมัติของงานนำเสนอไปใช้ การสร้างลำดับสคริปต์ และการควบคุมพฤติกรรมของ PowerPoint ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับสถานการณ์การทำงานอัตโนมัติทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถใช้ประโยชน์จากการทำงานอัตโนมัติของ PowerPoint ที่มีอยู่ได้ พร้อมทั้งขยายขีดความสามารถให้เกินขีดจำกัดของ PowerPoint ดั้งเดิม
@@ -50,11 +45,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

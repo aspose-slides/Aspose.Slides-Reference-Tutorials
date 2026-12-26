@@ -71,10 +71,6 @@ url: /fr/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dessiner un cadre autour du texte et créer des tableaux dans PowerPoint avec Aspose.Slides for Java
 
 ## Introduction
@@ -317,10 +313,3 @@ R : L’API diffuse les données et libère les ressources lorsque `pres.dispo
 - [Aspose.Slides for Java : Maîtriser la manipulation des tableaux PPTX et du texte dans les présentations PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Comment créer des cadres de texte dynamiques dans PowerPoint avec Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Ajouter des colonnes dans un cadre de texte avec Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Slide Transition Effects Using Aspose.Slides with Python
 
 ## Introduction
@@ -153,11 +148,3 @@ A: Ensure your environment is correctly set up and refer to the Aspose documenta
 - **Free Trial**: [Get a Free Trial](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

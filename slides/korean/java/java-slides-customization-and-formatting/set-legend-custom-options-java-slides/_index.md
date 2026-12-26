@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 범례 사용자 정의 옵션 설정
-
 
 ## Java Slides에서 범례 사용자 정의 옵션 설정 소개
 
@@ -139,11 +132,3 @@ finally
 ## 다른 범례 속성을 사용자 정의할 수 있나요?
 
 네, 글꼴 스타일, 테두리, 배경색 등 다양한 범례 속성을 사용자 지정할 수 있습니다. 범례 사용자 지정에 대한 자세한 내용은 Aspose.Slides 문서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

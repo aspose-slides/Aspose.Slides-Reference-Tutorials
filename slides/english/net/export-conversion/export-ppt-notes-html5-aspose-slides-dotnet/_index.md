@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export Presentations with Notes to HTML5 Using Aspose.Slides for .NET
 
 ## Introduction
@@ -179,11 +174,3 @@ Experiment with other configurations and explore more complex use cases to fully
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Happy coding and presenting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

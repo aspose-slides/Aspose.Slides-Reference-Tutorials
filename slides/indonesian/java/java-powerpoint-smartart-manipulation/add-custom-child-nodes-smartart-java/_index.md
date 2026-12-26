@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Node Anak Kustom di SmartArt menggunakan Java
 
 ## Perkenalan
@@ -87,11 +81,3 @@ Tentu saja! Dengan Aspose.Slides untuk Java, Anda dapat secara terprogram menyes
 Ya, Anda dapat menemukan dokumentasi lengkap dan akses ke forum dukungan komunitas di situs web Aspose.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides untuk Java dari situs web untuk menjelajahi fitur dan kemampuannya sebelum melakukan pembelian [Di Sini](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

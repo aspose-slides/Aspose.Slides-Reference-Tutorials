@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw lokalne wysokości czcionek w prezentacjach za pomocą Aspose.Slides dla Pythona
 
 W dzisiejszym świecie, w którym wszystko kręci się wokół prezentacji, dostosowywanie slajdów jest niezbędne. Niezależnie od tego, czy prezentujesz coś inwestorom, czy na konferencjach, sposób prezentacji może być równie istotny, jak to, co prezentujesz. To właśnie tutaj **Aspose.Slides dla Pythona** wchodzi, zapewniając narzędzia do łatwego tworzenia wizualnie oszałamiających prezentacji. Ten samouczek przeprowadzi Cię przez ustawianie lokalnych wysokości czcionek w ramkach tekstowych za pomocą Aspose.Slides — funkcji, która zapewnia, że Twoje kluczowe wiadomości się wyróżniają.
@@ -139,11 +134,3 @@ A5: Użyj pętli, aby przejść przez zbiory slajdów i zastosować kod dostosow
 - **Zakup**Aby kupić licencję, przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/slides/python-net/).
 - **Wsparcie**:W przypadku pytań lub chęci uzyskania pomocy odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

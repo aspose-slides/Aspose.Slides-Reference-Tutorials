@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Khung đối tượng OLE trong Slide trình bày bằng Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -107,11 +100,3 @@ Có, bạn có thể quản lý các tương tác và hành vi của các đối
 Trong thế giới thuyết trình, khả năng khai thác sức mạnh của khung đối tượng OLE có thể nâng nội dung của bạn lên tầm cao mới về tính tương tác và sự tham gia. Aspose.Slides for .NET đơn giản hóa quy trình truy cập và thao tác khung đối tượng OLE, cho phép bạn tích hợp liền mạch nội dung từ các ứng dụng khác và làm phong phú thêm bài thuyết trình của mình. Bằng cách làm theo hướng dẫn từng bước và sử dụng các ví dụ mã được cung cấp, bạn sẽ mở khóa một thế giới khả năng cho các slide năng động và hấp dẫn.
 
 Mở khóa tiềm năng của khung đối tượng OLE với Aspose.Slides và biến bài thuyết trình của bạn thành trải nghiệm tương tác thu hút sự chú ý của khán giả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

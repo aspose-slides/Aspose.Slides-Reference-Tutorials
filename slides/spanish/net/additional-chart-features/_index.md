@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Características adicionales del gráfico
-
 
 ## Introducción
 
@@ -40,11 +33,3 @@ Aprenda a extraer datos de gráficos eficientemente con Aspose.Slides para .NET.
 Aprenda a recuperar un libro de un gráfico con Aspose.Slides para .NET. Extraiga datos de gráficos y cree libros de Excel mediante programación.
 ### [Borrar puntos de datos de series de gráficos específicos](./clear-specific-chart-series-data-points-data/)
 Aprenda a borrar puntos de datos específicos de gráficos en Aspose.Slides para .NET. Guía paso a paso con código fuente incluido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

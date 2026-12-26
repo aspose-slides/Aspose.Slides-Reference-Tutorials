@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中通过索引访问幻灯片：使用 Aspose.Slides 的完整指南
 
 ## 如何使用 Aspose.Slides 在 Java 中通过索引访问幻灯片
@@ -153,11 +148,3 @@ try {
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for Java 之旅，体验程序化演示管理的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

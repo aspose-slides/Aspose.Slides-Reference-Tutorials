@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać pole tekstowe z cieniem wewnętrznym za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -174,11 +169,3 @@ Nauczyłeś się, jak dodać pole tekstowe z efektem cienia wewnętrznego za pom
 - **Forum wsparcia**: [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do tworzenia oszałamiających prezentacji z ulepszonymi efektami wizualnymi przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

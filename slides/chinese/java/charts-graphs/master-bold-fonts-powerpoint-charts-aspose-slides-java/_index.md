@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 图表中的粗体字体：综合指南
 
 ## 介绍
@@ -129,11 +124,3 @@ chart.getChartDataTable().getTextFormat().getPortionFormat().setFontHeight(20);
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET에서 데이터 포인트에 차트 마커 옵션 사용
-
 
 프레젠테이션 및 데이터 시각화 작업 시 Aspose.Slides for .NET은 차트를 만들고, 사용자 지정하고, 조작할 수 있는 다양하고 강력한 기능을 제공합니다. 이 튜토리얼에서는 데이터 포인트에 차트 마커 옵션을 사용하여 차트 프레젠테이션을 개선하는 방법을 살펴보겠습니다. 이 단계별 가이드는 필수 구성 요소 및 네임스페이스 가져오기부터 각 예제를 여러 단계로 나누어 진행 과정을 안내합니다.
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET은 다양한 PowerPoint 형식에서 작동하도록 설�
 
 ### .NET용 Aspose.Slides 평가판이 있나요?
 예, 무료 평가판 버전을 다운로드하여 Aspose.Slides for .NET을 사용해 볼 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

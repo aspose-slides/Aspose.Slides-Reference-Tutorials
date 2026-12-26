@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σχόλια και σημειώσεις PowerPoint Tutorials για το Aspose.Slides Python
 
 Τα εκπαιδευτικά μας βίντεο για σχόλια και σημειώσεις σάς δείχνουν πώς να εφαρμόσετε λειτουργίες συνεργασίας σε έγγραφα PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτοί οι αναλυτικοί οδηγοί καλύπτουν τη δημιουργία και τη μορφοποίηση σημειώσεων ομιλητή, τη διαχείριση σχολίων αξιολόγησης, τον έλεγχο της ορατότητας σημειώσεων και σχολίων και την εργασία με εργαλεία συνεργασίας μέσω προγραμματισμού. Κάθε εκπαιδευτικό βίντεο περιλαμβάνει πρακτικά παραδείγματα κώδικα Python που δείχνουν πώς να βελτιώσετε τις παρουσιάσεις σας με επεξηγηματικές σημειώσεις και μηχανισμούς ανατροφοδότησης για την υποστήριξη της ομαδικής συνεργασίας.
@@ -44,11 +39,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

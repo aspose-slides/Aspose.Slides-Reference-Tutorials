@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Trích xuất dữ liệu đối tượng OLE từ bài thuyết trình
 
 Trong bối cảnh kỹ thuật số ngày nay, việc quản lý bài thuyết trình hiệu quả là rất quan trọng, đặc biệt là khi xử lý các đối tượng nhúng như bảng tính hoặc tài liệu trong các slide PowerPoint. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Java để tải tệp trình bày, truy cập nội dung của tệp và trích xuất dữ liệu từ các đối tượng OLE (Liên kết và nhúng đối tượng) nhúng một cách liền mạch.
@@ -173,11 +168,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung củ
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/java/)
 
 Hướng dẫn này trang bị cho bạn kiến thức để quản lý các đối tượng OLE trong bản trình bày bằng Aspose.Slides for Java, hợp lý hóa quy trình làm việc của bạn khi xử lý các loại tệp phức tạp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

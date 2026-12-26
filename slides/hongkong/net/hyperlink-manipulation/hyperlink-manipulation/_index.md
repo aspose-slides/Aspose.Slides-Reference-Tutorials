@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 中的超連結操作
-
 
 超連結是簡報中必不可少的元素，因為它們提供了在幻燈片之間導航或存取外部資源的便捷方式。 Aspose.Slides for .NET 提供了強大的功能，可在簡報投影片中新增和刪除超連結。在本教程中，我們將指導您完成使用 Aspose.Slides for .NET 進行超連結操作的過程。我們將介紹如何向幻燈片添加超連結以及如何從幻燈片中刪除超連結。那麼，就讓我們開始吧！
 
@@ -129,11 +122,3 @@ Aspose.Slides for .NET 提供了用於建立、操作和轉換簡報的多種功
 
 ### 如何獲得 Aspose.Slides 的臨時許可證？
 如果您需要 Aspose.Slides 的臨時許可證，您可以取得一個 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

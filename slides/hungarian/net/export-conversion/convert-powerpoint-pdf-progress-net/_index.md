@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint konvertálása PDF-be .NET-ben, folyamatfrissítésekkel az Aspose.Slides használatával
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Fedezze fel az Aspose.Slides további funkcióit, vagy fontolja meg további kö
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el utadat a prezentációkonverziók mesteri elsajátítása felé az Aspose.Slides segítségével, és fejlessze alkalmazásait még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

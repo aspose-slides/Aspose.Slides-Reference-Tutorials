@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή εφέ διπλής γραφής σε εικόνες στο PowerPoint
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ try {
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή από το [Δωρεάν δοκιμαστική σελίδα Aspose.Slides](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides για Java;
 Μπορείτε να βρείτε αναλυτική τεκμηρίωση και παραδείγματα στο [Σελίδα τεκμηρίωσης Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

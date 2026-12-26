@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-animation-effects/apply-inner-shadow-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Inner Shadow in Java PowerPoint Presentations
 
 ## Introduction
@@ -102,11 +96,3 @@ You can add various shapes using the `addAutoShape` method and specifying the sh
 Yes, you can customize various parameters of the shadow effect, such as blur radius, direction, distance, and color, to suit your needs.
 ### Where can I find more detailed documentation?
 You can refer to the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed information and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

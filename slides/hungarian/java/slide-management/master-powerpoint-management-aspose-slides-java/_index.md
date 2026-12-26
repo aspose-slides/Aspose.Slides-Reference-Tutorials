@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejléc és lábléc kezelésének elsajátítása Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -212,11 +207,3 @@ V: Igen, használom `setFooterAndChildFootersVisibility(true)` az egységes lát
 - [Dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

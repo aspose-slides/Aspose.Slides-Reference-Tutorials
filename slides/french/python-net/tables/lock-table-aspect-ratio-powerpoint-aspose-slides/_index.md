@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment verrouiller le rapport hauteur/largeur d'un tableau dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -162,11 +157,3 @@ Dans ce tutoriel, vous avez appris à verrouiller les proportions des tableaux d
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Commencez à améliorer vos présentations avec Aspose.Slides pour Python dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

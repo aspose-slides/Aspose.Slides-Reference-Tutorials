@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น PDF รวมถึงสไลด์ที่ซ่อนอยู่ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ presentation.Save(outputDir + "PDFWithHiddenSlides_out.pdf", Aspose.Slides.Expor
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ลองใช้โซลูชั่นนี้วันนี้ และปรับปรุงกระบวนการจัดการการนำเสนอของคุณให้มีประสิทธิภาพยิ่งขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

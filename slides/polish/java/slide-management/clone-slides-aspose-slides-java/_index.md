@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonować slajdy w prezentacjach Java przy użyciu Aspose.Slides dla Java
 
 ## Wstęp
@@ -167,11 +162,3 @@ O: Tak, przejrzyj kolekcję slajdów źródłowych i w razie potrzeby dodaj klon
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Java i usprawnij zarządzanie prezentacjami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

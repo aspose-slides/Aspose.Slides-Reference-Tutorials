@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa việc sửa đổi PowerPoint SmartArt với Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng tự động hóa PowerPoint của m
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để nâng cao khả năng quản lý bài thuyết trình của mình với Aspose.Slides .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

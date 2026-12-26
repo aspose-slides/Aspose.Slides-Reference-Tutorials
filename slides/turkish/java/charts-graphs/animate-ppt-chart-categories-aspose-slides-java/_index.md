@@ -62,11 +62,6 @@ url: /tr/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'te Aspose.Slides for Java Kullanarak Grafik Nasıl Canlandırılır
 
 ## Giriş
@@ -252,12 +247,3 @@ Bu kılavuzu izleyerek artık Aspose.Slides for Java kullanarak **PowerPoint'te 
 - [PowerPoint'e Aspose.Slides for Java ile Grafik Ekleme: Adım‑Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java ile PowerPoint Grafiklerini Oluşturma ve Biçimlendirme: Kapsamlı Kılavuz](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [Dinamik PowerPoint Java Oluşturma – Aspose.Slides Animasyon Türleri Kılavuzu](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

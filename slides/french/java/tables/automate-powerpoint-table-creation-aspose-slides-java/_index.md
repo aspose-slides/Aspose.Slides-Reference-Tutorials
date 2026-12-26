@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la création de tableaux dans PowerPoint avec Aspose.Slides pour Java
 
 Dans l'environnement professionnel actuel, au rythme effréné, créer des diapositives visuellement attrayantes et bien organisées est essentiel. **Aspose.Slides pour Java**, vous pouvez automatiser la création et la mise en forme des tableaux dans vos présentations PowerPoint, ce qui vous permet de gagner du temps et d'améliorer la qualité de la présentation.
@@ -176,11 +171,3 @@ A4 : Les présentations volumineuses peuvent consommer une quantité importante
 
 **Q5 : Comment appliquer une mise en forme conditionnelle aux cellules d’un tableau dans PowerPoint à l’aide d’Aspose.Slides ?**
 A5 : Bien que la prise en charge directe de la mise en forme conditionnelle comme Excel ne soit pas disponible, vous pouvez utiliser la logique dans votre code pour formater les cellules en fonction de conditions en modifiant les styles ou les couleurs par programmation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

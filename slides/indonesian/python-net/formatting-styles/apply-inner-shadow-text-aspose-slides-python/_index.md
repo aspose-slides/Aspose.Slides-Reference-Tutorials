@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Efek Bayangan Dalam pada Teks di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -143,11 +138,3 @@ Untuk mengeksplorasi lebih lanjut apa yang ditawarkan Aspose.Slides, pertimbangk
 - **Uji Coba Gratis**:Coba uji coba gratis dengan mengunduh dari [Rilis Aspose](https://releases.aspose.com/slides/python-net/)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan ini, lanjutkan dan mulai bereksperimen dengan Aspose.Slides untuk Python untuk membuat presentasi PowerPoint yang menakjubkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

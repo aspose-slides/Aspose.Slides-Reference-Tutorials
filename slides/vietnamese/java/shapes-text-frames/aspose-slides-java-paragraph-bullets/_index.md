@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ dấu đầu dòng đoạn văn trong Java bằng Aspose.Slides: Hướng dẫn toàn diện để nâng cao bài thuyết trình
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm c
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie Aufzählungspunkte in Präsentationen mit Aspose.Slides für Python an
 
 ## Einführung
@@ -208,11 +203,3 @@ A4: Überprüfen Sie die Einrichtung Ihrer Python-Umgebung, stellen Sie sicher, 
 
 **F5: Gibt es Einschränkungen bei der Verwendung von Aspose.Slides in einer kostenlosen Testversion?**
 A5: Die kostenlose Testversion kann bestimmte Funktionen einschränken. Erwägen Sie den Erwerb einer temporären Lizenz für die volle Funktionalität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

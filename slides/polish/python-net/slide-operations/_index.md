@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące zarządzania slajdami programu PowerPoint dla Aspose.Slides Python
 
 Opanuj manipulację slajdami dzięki naszym szczegółowym samouczkom Aspose.Slides Python. Te przewodniki krok po kroku pokazują, jak tworzyć nowe slajdy, duplikować istniejące slajdy, zmieniać układ slajdów, zarządzać układami slajdów i programowo organizować prezentacje PowerPoint. Każdy samouczek zawiera działające przykłady kodu Python, uwagi dotyczące implementacji i najlepsze praktyki, które pomogą Ci tworzyć aplikacje, które skutecznie zarządzają treścią prezentacji za pomocą czystego, łatwego w utrzymaniu kodu.
@@ -65,11 +60,3 @@ Zautomatyzuj klonowanie slajdów w prezentacjach PowerPoint za pomocą Aspose.Sl
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

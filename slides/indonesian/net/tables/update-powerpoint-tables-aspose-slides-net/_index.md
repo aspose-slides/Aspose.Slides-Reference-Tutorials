@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memperbarui Tabel PowerPoint Secara Efisien Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memperbarui tabel PowerPoint sec
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini menyediakan panduan lengkap untuk memperbarui tabel PowerPoint menggunakan Aspose.Slides di .NET, memastikan Anda dapat mengelola konten presentasi Anda secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

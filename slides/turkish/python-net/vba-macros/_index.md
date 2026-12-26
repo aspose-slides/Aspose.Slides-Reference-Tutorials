@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint VBA Makro Yönetimi Eğitimleri
 
 Python geliştiricileri için detaylı Aspose.Slides eğitimlerimizle VBA makrosu işleme konusunda ustalaşın. Bu kapsamlı kılavuzlar, PowerPoint sunumlarındaki VBA projelerini ve makrolarını programatik olarak nasıl çıkaracağınızı, koruyacağınızı, değiştireceğinizi ve yöneteceğinizi gösterir. Her eğitim, otomasyon kodu içeren sunumları etkili bir şekilde işleyebilen ve uygun güvenlik kontrollerini sürdüren uygulamalar oluşturmanıza yardımcı olan yaygın makro yönetimi senaryoları için çalışan Python kod örnekleri içerir.
@@ -35,11 +30,3 @@ Aspose.Slides for Python kullanarak PowerPoint sunumlarından VBA makrolarını 
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

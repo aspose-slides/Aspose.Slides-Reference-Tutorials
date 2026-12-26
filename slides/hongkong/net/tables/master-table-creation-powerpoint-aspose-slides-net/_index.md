@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的表格建立和自訂
 
 ## 介紹
@@ -204,11 +199,3 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 ## 資源
 - [官方 Aspose.Slides 文檔](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides產品頁面](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

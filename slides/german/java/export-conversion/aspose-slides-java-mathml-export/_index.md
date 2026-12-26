@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und exportieren Sie mathematische Ausdrücke als MathML mit Aspose.Slides für Java
 
 ## Einführung
@@ -210,11 +205,3 @@ Stellen Sie sicher, dass alle Abhängigkeiten richtig eingerichtet sind, und üb
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

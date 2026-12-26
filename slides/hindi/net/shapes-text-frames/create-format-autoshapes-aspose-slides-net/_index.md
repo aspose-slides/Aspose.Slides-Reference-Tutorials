@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में ऑटोशेप्स बनाना और फ़ॉर्मेट करना: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -186,11 +181,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में ऑटोशेप्स बनाने और अनुकूलित करने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

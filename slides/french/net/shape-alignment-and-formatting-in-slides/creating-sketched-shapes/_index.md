@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créez de superbes formes esquissées avec Aspose.Slides
 
 ## Introduction
@@ -82,11 +76,3 @@ Pour toute assistance ou question, visitez le [Forum Aspose.Slides](https://foru
 Pour acheter Aspose.Slides pour .NET, visitez le [page d'achat](https://purchase.aspose.com/buy).
 ### 5. Proposez-vous des licences temporaires ?
 Oui, des licences temporaires sont disponibles [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

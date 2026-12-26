@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Vytváření dynamických prezentací
 
 ## Zavedení
@@ -175,11 +170,3 @@ A: Stáhněte si knihovnu přes Maven/Gradle nebo přímo a začněte vytvořen�
 - **Dokumentace**Ponořte se hlouběji do funkcí na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Stáhnout**Získejte nejnovější verzi z [Aspose.Slides pro verze Java](https://releases.aspose.com/slides/java/)
 - **Nákup**Prozkoumejte možnosti nákupu na [Nákup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเป็น GIF ใน Java Slides
-
 
 ## บทนำสู่การแปลงเป็น GIF ใน Java Slides
 
@@ -119,11 +112,3 @@ FPS (เฟรมต่อวินาที) ที่แนะนำนั้�
 ### ฉันสามารถเข้าถึงไลบรารี Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถดาวน์โหลด Aspose.Slides สำหรับ Java ได้จากเว็บไซต์ Aspose: [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

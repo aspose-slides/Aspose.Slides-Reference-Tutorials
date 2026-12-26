@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 設定圖表資料點中的數字格式
 
 您是否在使用 Java 格式化圖表中的資料點而苦苦掙扎？無論您正在準備簡報還是需要精確的數位格式，本教學都將指導您使用 Aspose.Slides 設定和自訂圖表資料點。 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南對您有所幫助。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

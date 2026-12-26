@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Sunumlarına Dijital İmza Nasıl Eklenir
 
 ## giriiş
@@ -175,11 +170,3 @@ Denemeye hazır mısınız? Hemen başlayın ve sunumlarınızı güvence altın
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides ile dijital imzaları uygulamak, PowerPoint sunumlarınızın güvenliğini ve bütünlüğünü artırmanın basit bir yoludur. Belgelerinizi bugün keşfedin, entegre edin ve güvence altına alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

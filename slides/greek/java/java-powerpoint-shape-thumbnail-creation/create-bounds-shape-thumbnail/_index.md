@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μικρογραφία σχήματος δημιουργίας ορίων
 
 ## Εισαγωγή
@@ -65,11 +59,3 @@ try {
 Ναι, το Aspose.Slides για Java παρέχει εκτεταμένες λειτουργίες για εργασία με παρουσιάσεις PowerPoint, συμπεριλαμβανομένου του χειρισμού διαφανειών, της εξαγωγής κειμένου και της δημιουργίας γραφημάτων.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides για Java;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 簡報中建立自訂項目符號
 
 Aspose.Slides for .NET 提供了以程式設計方式建立和操作 PowerPoint 簡報的強大功能。此範例特別著重於在文字方塊中實作自訂項目符號，展示如何控制項目符號的類型、顏色、縮排和大小。該程式碼會建立一個矩形形狀的演示文稿，其中包含兩個段落 - 一個帶有符號項目符號，另一個帶有編號項目符號樣式。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 使用 NuGet 套件管理器安裝 Aspose.Slides for .NET：
@@ -44,11 +33,3 @@ Aspose.Slides for .NET 提供了以程式設計方式建立和操作 PowerPoint 
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

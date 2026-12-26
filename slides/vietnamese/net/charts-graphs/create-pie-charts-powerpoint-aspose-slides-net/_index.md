@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bây giờ bạn đã biết cách thêm biểu đồ hình tròn vào slide Pow
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn cải thiện bài thuyết trình của mình bằng Aspose.Slides. Hãy thử triển khai các tính năng này và khám phá các khả năng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

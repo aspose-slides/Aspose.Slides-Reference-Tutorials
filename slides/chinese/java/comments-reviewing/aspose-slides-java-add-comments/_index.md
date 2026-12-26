@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 在演示文稿中添加注释
 
 ## 介绍
@@ -255,11 +250,3 @@ try {
 ## 结论
 
 使用 Aspose.Slides Java 为演示文稿添加评论是增强协作和反馈机制的有效方法。按照本指南操作，您将掌握高效管理演示文稿评论所需的工具。继续探索 Aspose.Slides 的功能，进一步改进您的演示文稿工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

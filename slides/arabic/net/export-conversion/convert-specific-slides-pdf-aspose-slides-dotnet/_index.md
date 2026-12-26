@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شرائح محددة إلى PDF باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -149,11 +144,3 @@ A5: نعم، يمكنك تخصيص إعدادات PDF مثل حجم الصفحة
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides .NET وقم بتغيير طريقة تعاملك مع العروض التقديمية في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

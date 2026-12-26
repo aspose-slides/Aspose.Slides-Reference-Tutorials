@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在幻燈片中加入箭頭形線條
 
 ## 介紹
@@ -82,11 +76,3 @@ Aspose.Slides 支援各種 PowerPoint 格式，確保跨不同版本的相容性
 是的，您可以透過建立 TextFrame 並相應地設定其屬性來向行中新增文字。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求支持並探索 [文件](https://reference.aspose.com/slides/java/) 了解詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

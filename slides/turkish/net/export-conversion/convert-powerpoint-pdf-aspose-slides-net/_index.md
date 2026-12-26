@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'i PDF'ye Nasıl Dönüştürebilirsiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -175,11 +170,3 @@ Belge dönüştürme sürecinizi geliştirmeye hazır mısınız? Bir sonraki pr
 - **Ücretsiz Deneme:** [Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek ve Forumlar:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

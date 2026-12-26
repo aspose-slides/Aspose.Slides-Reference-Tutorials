@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier la position des diapositives dans .NET avec Aspose.Slides pour PowerPoint
 
 ## Introduction
@@ -139,11 +134,3 @@ A5 : Au-delà de la manipulation des diapositives, vous pouvez ajouter des anim
 - **Essai gratuit :** [Commencez avec l'essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

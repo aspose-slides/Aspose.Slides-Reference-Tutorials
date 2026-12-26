@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET में डेटा पॉइंट पर चार्ट मार्कर विकल्पों का उपयोग करना
-
 
 प्रस्तुतियों और डेटा विज़ुअलाइज़ेशन के साथ काम करते समय, Aspose.Slides for .NET चार्ट बनाने, कस्टमाइज़ करने और हेरफेर करने के लिए कई शक्तिशाली सुविधाएँ प्रदान करता है। इस ट्यूटोरियल में, हम यह पता लगाएंगे कि अपने चार्ट प्रस्तुतियों को बेहतर बनाने के लिए डेटा पॉइंट्स पर चार्ट मार्कर विकल्पों का उपयोग कैसे करें। यह चरण-दर-चरण मार्गदर्शिका आपको प्रक्रिया के माध्यम से ले जाएगी, जो कि पूर्वापेक्षाओं से शुरू होकर नामस्थानों को आयात करने से लेकर प्रत्येक उदाहरण को कई चरणों में विभाजित करने तक है।
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET को विभिन्न PowerPoint प्रार�
 
 ### क्या .NET के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड करके .NET के लिए Aspose.Slides आज़मा सकते हैं। [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

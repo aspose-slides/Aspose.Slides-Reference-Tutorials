@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 SmartArt의 노드 제거
 
 ## 소개
@@ -72,11 +66,3 @@ Aspose.Slides for Java는 PowerPoint 프레젠테이션을 프로그래밍 방�
 물론입니다! Aspose.Slides for Java의 무료 체험판을 다음에서 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 기술 지원이나 문의 사항이 있으시면 다음 사이트를 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

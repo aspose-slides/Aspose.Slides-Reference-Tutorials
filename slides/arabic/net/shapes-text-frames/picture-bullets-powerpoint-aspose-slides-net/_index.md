@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام النقاط النقطية للصور في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -176,11 +171,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ في تنفيذ هذه التقنيات وخذ مهارات العرض التقديمي الخاصة بك إلى المستوى التالي مع Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

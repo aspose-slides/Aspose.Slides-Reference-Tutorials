@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PowerPoint PPT ke TIFF dengan Catatan Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -141,11 +136,3 @@ A: Ya, Anda dapat menyesuaikan posisi catatan dan opsi tata letak lainnya menggu
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk mengelola dan mendistribusikan presentasi secara efisien dengan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

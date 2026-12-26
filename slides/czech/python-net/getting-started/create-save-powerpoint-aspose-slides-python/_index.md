@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte a uložte PowerPoint s Aspose.Slides v Pythonu
 
 ## Zvládnutí Aspose.Slides pro Python: Vytváření a ukládání prezentací v PowerPointu přímo do streamu
@@ -162,11 +157,3 @@ Doporučujeme vám vyzkoušet implementaci popsanou v této příručce a zjisti
 - **Stáhnout**: [Získejte Aspose.Slides pro Python](https://releases.aspose.com/slides/python-net/)
 - **Nákup a bezplatná zkušební verze**: [Získejte licenci](https://purchase.aspose.com/buy) a začněte s [bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/).
 - **Podpora**Pro další pomoc se připojte k [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

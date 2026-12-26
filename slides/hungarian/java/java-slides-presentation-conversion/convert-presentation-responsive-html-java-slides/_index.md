@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása reszponzív HTML-lé Java Slides-ben
-
 
 ## Bevezetés a prezentációk reszponzív HTML-lé konvertálásához Java Slides-ben
 
@@ -116,11 +109,3 @@ Abszolút! Az Aspose.Slides hatékony funkciókat kínál a kötegelt feldolgoz�
 ### Átalakíthatom a prezentációkat más formátumokba is?
 
 Igen, az Aspose.Slides számos kimeneti formátumot támogat, beleértve a PDF-et, képeket és egyebeket. További konvertálási lehetőségekért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

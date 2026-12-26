@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupérer et afficher des couleurs bicolores avec Aspose.Slides pour Python
 
 ## Introduction
@@ -150,11 +145,3 @@ Vous avez appris à récupérer et afficher des couleurs bichromes efficaces ave
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous a été utile ! Essayez la solution pour voir comment elle peut transformer vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /ru/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер автоматизации слайдов PowerPoint с Aspose.Slides Java
 
 ## Введение
@@ -310,11 +305,3 @@ A: Да, используйте метод `Slide.getThumbnail()` для рен�
 - [Пакетная обработка PowerPoint Java — Руководства по Aspose.Slides](/slides/java/batch-processing/)
 - [Создание презентации программно на Java — Автоматизация переходов PowerPoint с Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Как добавить диаграммы в PowerPoint с помощью Aspose.Slides for Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

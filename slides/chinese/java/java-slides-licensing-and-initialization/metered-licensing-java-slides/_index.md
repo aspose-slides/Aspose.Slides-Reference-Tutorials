@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的计量许可幻灯片
-
 
 ## Aspose.Slides for Java 中的计量许可简介
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### 我需要互联网连接才能进行计量许可吗？
 
 是的，需要互联网连接来设置和验证计量许可。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

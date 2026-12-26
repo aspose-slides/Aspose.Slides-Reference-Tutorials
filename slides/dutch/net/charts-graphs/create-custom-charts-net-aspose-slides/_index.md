@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak aangepaste grafieken in .NET met Aspose.Slides
 ## Grafieken maken en aanpassen in .NET met Aspose.Slides
 ### Invoering
@@ -160,11 +155,3 @@ Klaar om het uit te proberen? Begin vandaag nog met het maken van impactvolle gr
 ### Bronnen
 - [Aspose Slides-documentatie](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

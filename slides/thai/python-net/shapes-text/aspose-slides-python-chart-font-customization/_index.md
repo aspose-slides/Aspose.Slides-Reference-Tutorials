@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับแต่งแบบอักษรในตารางข้อมูลแผนภูมิโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ with slides.Presentation() as pres:
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

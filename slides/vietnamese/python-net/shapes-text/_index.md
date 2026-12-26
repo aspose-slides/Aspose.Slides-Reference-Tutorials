@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng PowerPoint Shapes và Text Manipulation cho Aspose.Slides Python
 
 Hướng dẫn về hình dạng và văn bản của chúng tôi cung cấp hướng dẫn chi tiết về cách thao tác các thành phần trực quan trong bản trình bày PowerPoint bằng Python. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách tạo, định dạng và định vị nhiều hình dạng khác nhau, thêm và định dạng văn bản trong hình dạng, làm việc với hộp văn bản và triển khai định dạng văn bản nâng cao. Các hướng dẫn này bao gồm các ví dụ mã Python hoàn chỉnh cho các thao tác hình dạng và văn bản phổ biến, giúp bạn xây dựng các ứng dụng có thể kiểm soát chính xác nội dung bản trình bày xuống từng thành phần trực quan.
@@ -257,11 +252,3 @@ Tìm hiểu cách tự động hóa cài đặt ngôn ngữ cho văn bản trong
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε αποτελεσματικά στυλ κειμένου στο PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ for (int i = 0; i <= 8; i++)
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 XPS 옵션으로 변환
-
 
 ## Java Slides에서 XPS 옵션으로 변환 소개
 
@@ -122,12 +115,3 @@ Aspose.Slides for Java는 Aspose 웹사이트에서 다운로드할 수 있습�
 ### Java에서 Aspose.Slides를 사용하는 동안 예외를 어떻게 처리합니까?
 
 Aspose.Slides를 사용할 때 예외를 처리하려면 코드 주변에 try-catch 블록을 사용할 수 있습니다. 구체적인 예외 처리 지침은 해당 설명서를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

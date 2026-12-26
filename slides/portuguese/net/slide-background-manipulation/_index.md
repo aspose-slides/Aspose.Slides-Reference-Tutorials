@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de fundo de slides usando Aspose.Slides
-
 
 ## Introdução
 
@@ -45,11 +38,3 @@ Aprenda a definir uma imagem como plano de fundo de slide usando o Aspose.Slides
 Aprenda a dominar a configuração de fundos de slides usando o Aspose.Slides neste guia passo a passo. Eleve suas apresentações a um novo patamar com recursos visuais envolventes.
 ### [Alterar plano de fundo normal do slide](./change-slide-background-normal/)
 Aprenda a alterar o plano de fundo normal dos slides para cativar seu público. Siga este guia completo usando o Aspose.Slides para .NET, completo com instruções passo a passo e exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

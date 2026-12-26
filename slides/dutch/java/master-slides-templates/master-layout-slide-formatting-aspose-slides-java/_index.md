@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van de opmaak van dia's in Aspose.Slides Java
 
 ## Invoering
@@ -144,11 +139,3 @@ A5: Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om uw Aspose.Slides-vaardigheden verder te verbeteren en de krachtige functies optimaal te benutten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

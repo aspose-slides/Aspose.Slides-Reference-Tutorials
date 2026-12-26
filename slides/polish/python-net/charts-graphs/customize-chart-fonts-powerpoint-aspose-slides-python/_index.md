@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować czcionki wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -90,11 +85,3 @@ Na koniec zapisz prezentację w wybranej lokalizacji:
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

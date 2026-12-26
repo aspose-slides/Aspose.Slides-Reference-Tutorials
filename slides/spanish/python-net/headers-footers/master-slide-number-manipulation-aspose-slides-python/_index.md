@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Numeración eficiente de diapositivas en PowerPoint con Aspose.Slides para Python
 
 En el dinámico entorno profesional actual, las presentaciones son herramientas de comunicación esenciales. Una gestión eficaz de la numeración de diapositivas puede mejorar significativamente la claridad y el orden de las presentaciones. Este tutorial le enseñará a configurar y renderizar la numeración de diapositivas con Aspose.Slides para Python, garantizando que sus presentaciones de PowerPoint mantengan la secuencia prevista.
@@ -160,11 +155,3 @@ Ya dominas la manipulación de números de diapositivas en presentaciones de Pow
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje con Aspose.Slides para Python y transforma tu forma de manejar presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

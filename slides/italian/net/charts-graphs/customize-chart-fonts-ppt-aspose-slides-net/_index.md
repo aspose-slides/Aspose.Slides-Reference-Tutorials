@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizza i caratteri dei grafici in PowerPoint con Aspose.Slides per .NET
 ## Progettazione di presentazioni master
 
@@ -140,11 +135,3 @@ La personalizzazione dei font dei grafici nelle presentazioni PowerPoint utilizz
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai acquisito le conoscenze necessarie per personalizzare i caratteri dei grafici in PowerPoint utilizzando Aspose.Slides per .NET, è il momento di mettere in pratica queste competenze e creare presentazioni accattivanti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tekstmarkering en terugvalregels
-
 
 ## Invoering
 
@@ -34,11 +27,3 @@ Door deze tutorials te volgen, bent u goed toegerust om uw Java PowerPoint-prese
 Leer hoe je tekst in PowerPoint markeert met Aspose.Slides voor Java. Automatiseer en verbeter presentaties moeiteloos met onze gedetailleerde handleiding.
 ### [Fallback-regelsverzameling in Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Leer hoe u regels voor lettertype-fallback in PowerPoint-presentaties beheert met Aspose.Slides voor Java. Verbeter moeiteloos de compatibiliteit op verschillende apparaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

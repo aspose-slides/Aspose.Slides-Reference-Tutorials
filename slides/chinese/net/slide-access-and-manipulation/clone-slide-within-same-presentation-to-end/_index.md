@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将幻灯片复制到现有演示文稿的末尾
-
 
 ## Aspose.Slides for .NET简介
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### 我可以使用 Aspose.Slides 修改幻灯片内容吗？
 
 当然！Aspose.Slides 不仅允许您复制幻灯片，还可以通过编程方式操作其内容，例如文本、图像、形状和动画。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

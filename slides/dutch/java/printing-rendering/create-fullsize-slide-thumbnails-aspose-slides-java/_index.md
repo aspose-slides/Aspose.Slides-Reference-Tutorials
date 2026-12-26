@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak diaminiaturen op volledige grootte met Aspose.Slides voor Java: een complete handleiding
 
 ## Invoering
@@ -184,11 +179,3 @@ Klaar om deze oplossingen te implementeren? Begin vandaag nog met het maken van 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek vandaag nog alle mogelijkheden van Aspose.Slides voor Java en til uw presentaties naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

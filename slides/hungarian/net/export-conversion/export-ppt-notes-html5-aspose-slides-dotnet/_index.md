@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan exportálhatunk prezentációkat jegyzetekkel HTML5-be az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Kísérletezz más konfigurációkkal, és fedezz fel összetettebb használati 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Jó kódolást és prezentálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

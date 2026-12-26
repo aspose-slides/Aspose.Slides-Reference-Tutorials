@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить фон мастер-слайда в PowerPoint с помощью Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -136,11 +131,3 @@ pres.Save(outputDir + "SetSlideBackgroundMaster_out.pptx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Теперь, когда вы вооружены этими знаниями, смело применяйте эти методы в своем следующем презентационном проекте!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

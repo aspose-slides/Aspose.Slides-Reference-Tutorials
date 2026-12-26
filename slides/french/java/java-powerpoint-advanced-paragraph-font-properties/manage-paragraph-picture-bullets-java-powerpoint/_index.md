@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les puces d'images de paragraphe dans PowerPoint Java
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides pour Java nécessite une licence pour bénéficier de toutes ses f
 Oui, vous pouvez ajouter plusieurs paragraphes avec différents styles de puces à une seule forme automatique en créant et en configurant chaque paragraphe individuellement.
 ### Où puis-je trouver plus d’exemples et de soutien ?
 Vous pouvez trouver plus d'exemples dans le [documentation](https://reference.aspose.com/slides/java/) et obtenez le soutien de la communauté Aspose sur le [forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

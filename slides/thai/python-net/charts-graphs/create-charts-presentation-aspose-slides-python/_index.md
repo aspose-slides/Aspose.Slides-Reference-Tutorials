@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดรูปแบบแผนภูมิในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -211,11 +206,3 @@ populate_and_format_series_data()
 3. **การนำเสนอโครงการ:** ใช้แผนภูมิเพื่อแสดงความคืบหน้าและผลลัพธ์ของโครงการอย่างมีประสิทธิภาพ
 
 หากทำตามแนวทางนี้ คุณจะสามารถใช้ Aspose.Slides สำหรับ Python เพื่อสร้างงานนำเสนอที่ทรงพลังและโดดเด่นได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

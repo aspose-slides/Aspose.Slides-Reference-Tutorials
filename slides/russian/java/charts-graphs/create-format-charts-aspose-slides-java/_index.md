@@ -67,10 +67,6 @@ url: /ru/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить линии сетки к диаграмме с помощью Aspose.Slides для Java
 
 ## Введение
@@ -307,11 +303,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven dependency: Добавить и настроить диаграммы в презентациях с помощью Aspose.Slides для Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Как добавить диаграмму в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Создание и настройка тренд‑линий диаграмм Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra dina PowerPoint-presentationer med Aspose.Slides .NET: Använda avfasningseffekter på former
 
 ## Introduktion
@@ -185,12 +180,3 @@ den här handledningen utforskade vi hur man använder avfasningseffekter på fo
 - **Gratis provperiod:** Börja med en gratis provperiod på [Aspose-försök](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens:** Skaffa en tillfällig licens från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Supportforum:** Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment activer le retour arrière de l'animation dans PowerPoint avec Aspose.Slides pour Python
 
 ## Maîtriser Aspose.Slides pour Python : activer le retour arrière de l'animation sur les diapositives PowerPoint
@@ -112,11 +107,3 @@ Enregistrez vos modifications dans un nouveau fichier.
 ```python
 # Enregistrez la présentation modifiée\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

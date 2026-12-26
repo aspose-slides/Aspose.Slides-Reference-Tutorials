@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Cột vào Khung Văn bản bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí [đây](https:/
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Slides for Java như thế nào?
 Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

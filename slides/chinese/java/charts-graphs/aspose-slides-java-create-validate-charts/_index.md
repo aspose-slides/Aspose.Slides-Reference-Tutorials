@@ -61,11 +61,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Slides 添加簇状柱形图
 
 在当今数据驱动的世界中，通过图表可视化信息对于将原始数字转化为清晰洞察至关重要。如果您需要以编程方式向 PowerPoint 演示文稿 **添加簇状柱形图**，Aspose.Slides for Java 提供了干净、完全托管的 API，让您无需打开 PowerPoint 即可创建、配置和验证图表。无论您是在构建报告引擎、教育应用程序，还是实时仪表板，本教程将带您逐步完成所有步骤——从库设置到保存最终演示文稿。
@@ -250,17 +245,8 @@ A: Java 版本是跨平台的，可在 Windows、Linux 和 macOS 上运行。
 **测试环境:** Aspose.Slides for Java 25.4  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 Java 中使用 Aspose.Slides 创建图表：完整指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [使用 Aspose.Slides for Java 在 PowerPoint 中创建和验证图表布局 | SEO 优化指南](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 在演示文稿中添加和配置图表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

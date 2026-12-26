@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie der Folie eine einfache Linie hinzu
 
 ## Einführung
@@ -70,11 +64,3 @@ Absolut! Aspose.Slides bietet eine große Auswahl an Formtypen, darunter Rechtec
 Ja, Sie können der Folie mithilfe der Aspose.Slides-API Text, Bilder und andere Inhalte hinzufügen.
 ### Gibt es eine kostenlose Testversion für Aspose.Slides?
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

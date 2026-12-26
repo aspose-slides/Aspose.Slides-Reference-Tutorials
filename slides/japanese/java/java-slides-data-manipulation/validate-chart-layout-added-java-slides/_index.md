@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドに追加されたチャートレイアウトの検証
-
 
 ## Aspose.Slides for Java でのチャートレイアウトの検証の概要
 
@@ -105,12 +98,3 @@ finally
 ### 他のグラフのプロパティを変更したい場合はどうすればよいでしょうか?
 
 さまざまなチャートプロパティにアクセスし、要件に合わせてカスタマイズできます。チャート操作に関する包括的な情報については、Aspose.Slides のドキュメントをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Opsi Legenda Kustom dalam Bagan PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Menyesuaikan legenda bagan menggunakan Aspose.Slides untuk .NET dapat meningkatk
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan fitur Aspose.Slides untuk .NET, Anda dapat mengubah presentasi PowerPoint Anda menjadi tampilan yang dinamis dan informatif. Mulailah bereksperimen hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

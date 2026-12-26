@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าที่มีประสิทธิภาพของตารางใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -69,11 +63,3 @@ try {
 เยี่ยมชมฟอรั่มการสนับสนุนชุมชน [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
 ### ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ Java ได้หรือไม่
 ใช่ คุณสามารถซื้อใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

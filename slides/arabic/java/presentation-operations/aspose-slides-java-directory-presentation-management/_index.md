@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الدليل والعروض التقديمية باستخدام Aspose.Slides Java
 
 مرحبًا بكم في دليل شامل حول الاستفادة من إمكانيات Aspose.Slides لجافا لإدارة المجلدات بكفاءة وإنشاء عروض تقديمية ديناميكية. يُعد هذا البرنامج التعليمي مثاليًا إذا كنت ترغب في دمج إمكانيات العروض التقديمية المتقدمة في تطبيقات جافا.
@@ -175,11 +170,3 @@ public class PresentationManager {
 - **تنزيل Aspose.Slides:** [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
 - **رخصة الشراء:** [اشتري الآن](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [ابدأ تجربة مجانية](https://releases.aspose.com/slides/java/) | [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

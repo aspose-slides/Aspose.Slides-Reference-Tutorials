@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in teckensnittsegenskaper i Java Slides
-
 
 ## Introduktion till att ställa in teckensnittsegenskaper i Java Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Få åtkomst till och anpassa textelementens teckensnittsegenskaper här
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ασφαλίσετε τις παρουσιάσεις Aspose.Slides με προστασία εγγραφής χρησιμοποιώντας Java
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για την ασφάλεια των παρουσιάσεών σας χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides σε Java! Σήμερα, θα εμβαθύνουμε στη ρύθμιση καταλόγων, στη δημιουργία αντικειμένων παρουσίασης, στην εφαρμογή κωδικών πρόσβασης προστασίας εγγραφής και στην ασφαλή αποθήκευση των παρουσιάσεών σας. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε, αυτό το σεμινάριο θα σας εξοπλίσει με βασικές δεξιότητες για την προστασία ευαίσθητων πληροφοριών στις παρουσιάσεις σας.
@@ -170,11 +165,3 @@ A5: Βεβαιωθείτε ότι ο κατάλογος υπάρχει και ό
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δωρεάν Δοκιμές Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

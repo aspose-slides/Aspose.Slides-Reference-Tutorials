@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 幻灯片克隆技术
 
 ##  介绍
@@ -57,11 +51,3 @@
 按照我们的指南，使用 Aspose.Slides for Java 在同一演示文稿中克隆幻灯片。非常适合希望简化 PowerPoint 操作的开发人员。
 ### [在同一演示文稿中克隆幻灯片至结尾](./clone-slide-end-within-same-presentation-powerpoint/)
 本指南循序渐进，学习如何使用 Aspose.Slides for Java 将幻灯片克隆到演示文稿末尾。非常适合 Java 开发人员。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

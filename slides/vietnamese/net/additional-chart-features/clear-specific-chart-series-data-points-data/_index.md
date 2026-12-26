@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các điểm dữ liệu chuỗi biểu đồ cụ thể bằng Aspose.Slides .NET
-
 
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn làm việc với các bài thuyết trình PowerPoint theo chương trình. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình xóa các điểm dữ liệu chuỗi biểu đồ cụ thể trong bài thuyết trình PowerPoint bằng Aspose.Slides for .NET. Đến cuối hướng dẫn này, bạn sẽ có thể thao tác các điểm dữ liệu biểu đồ một cách dễ dàng.
 
@@ -103,11 +96,3 @@ Có, bạn có thể tùy chỉnh giao diện của biểu đồ bằng cách s�
 
 ### Có cộng đồng hoặc cộng đồng nhà phát triển nào dành cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể tham gia cộng đồng Aspose trên diễn đàn của họ để thảo luận, đặt câu hỏi và chia sẻ kinh nghiệm của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

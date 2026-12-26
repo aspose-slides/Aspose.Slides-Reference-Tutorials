@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar uma forma de elipse a um slide do PowerPoint usando Aspose.Slides em Python
 
 ## Introdução
@@ -136,11 +131,3 @@ Para se aprofundar no Aspose.Slides para Python:
 - **Fórum de Suporte**: [Junte-se à Comunidade](https://forum.aspose.com/c/slides/11)
 
 Comece a aprimorar suas apresentações hoje mesmo incorporando o Aspose.Slides ao seu fluxo de trabalho. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

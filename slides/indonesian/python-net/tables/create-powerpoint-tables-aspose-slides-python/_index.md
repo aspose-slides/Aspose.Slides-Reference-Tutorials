@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Tabel PowerPoint dengan Aspose.Slides & Python
 
 Membuat tabel dalam presentasi PowerPoint secara terprogram dapat menghemat waktu Anda dan memastikan konsistensi di seluruh dokumen. Baik Anda membuat laporan, membuat materi pelatihan, atau mengembangkan alat presentasi otomatis, menggunakan Aspose.Slides untuk Python menyederhanakan proses ini dengan memungkinkan integrasi pembuatan tabel yang lancar ke dalam basis kode Anda. Panduan langkah demi langkah ini akan memandu Anda melalui langkah-langkah untuk membuat tabel PowerPoint pada slide pertama menggunakan Aspose.Slides dan Python.
@@ -111,11 +106,3 @@ Terakhir, simpan presentasi Anda ke lokasi yang ditentukan:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

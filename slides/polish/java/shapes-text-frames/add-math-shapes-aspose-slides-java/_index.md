@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepszanie prezentacji: dodawanie figur matematycznych do slajdów za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -199,11 +194,3 @@ Tak, Aspose.Slides obsługuje różne formaty, w tym pliki PDF i pliki graficzne
 - **Dokumentacja:** [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Zakup:** [Kup Aspose.Slides dla Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

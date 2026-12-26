@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaを使用してPowerPointのフォント埋め込みレベルをマスターする
 ## 導入
 PowerPointプレゼンテーションを共有する際、異なるデバイスやプラットフォーム間でフォントが正しく表示されるようにするのは容易ではありません。このガイドでは、ドキュメント処理用に設計された強力なライブラリであるAspose.Slides for Javaを使用して、PowerPointファイルのフォント埋め込みレベルを取得する方法を説明します。
@@ -133,11 +128,3 @@ Aspose.Slides for Java を使用する場合は、パフォーマンスを最適
 ## 結論
 このチュートリアルでは、Aspose.Slides for Java を使って PowerPoint のフォント埋め込みレベルを取得する方法など、フォント管理機能について学びました。これらのテクニックを理解することで、異なるプラットフォーム間でプレゼンテーションの見た目の一貫性を保ち、ライセンス要件に準拠できるようになります。
 さらに詳しく調べるには、Aspose.Slides のより高度な機能を詳しく調べたり、この機能をより大規模なドキュメント処理ワークフローに統合する実験を検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

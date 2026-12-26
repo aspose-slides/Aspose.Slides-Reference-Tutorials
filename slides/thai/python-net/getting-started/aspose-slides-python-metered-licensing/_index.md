@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำระบบอนุญาตใช้งานแบบมิเตอร์ไปใช้ใน Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ A5: ตรวจสอบคีย์และให้แน่ใจว่า�
 - **ทดลองใช้งานฟรี:** ลองใช้งานจาก [หน้าเผยแพร่](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** สมัครได้ที่ [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** เข้าร่วมการสนทนาบน [ฟอรั่มสนับสนุนของ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

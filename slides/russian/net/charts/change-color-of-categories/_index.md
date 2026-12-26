@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте цвета точек данных диаграммы в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET предоставляет мощные возможности для создания и управления презентациями PowerPoint программным способом. Этот пример демонстрирует, как создать презентацию с диаграммой, изменить цвет точки данных и сохранить результат в виде файла PowerPoint. Настраивая отдельные точки данных, вы можете выделить определенную информацию в своих диаграммах, чтобы создать более впечатляющие презентации.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установите Aspose.Slides для .NET одним из следующих способов:
@@ -54,11 +43,3 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

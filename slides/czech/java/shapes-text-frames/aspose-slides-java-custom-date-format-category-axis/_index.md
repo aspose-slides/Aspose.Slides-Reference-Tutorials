@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit vlastní formát data na ose kategorií v Aspose.Slides v Javě | Průvodce vizualizací dat
 
 V dnešním světě založeném na datech je srozumitelná prezentace informací klíčová pro efektivní rozhodování. Při vytváření grafů pomocí Aspose.Slides pro Javu může úprava formátu data na ose kategorií výrazně zlepšit jak porozumění, tak kvalitu prezentace. Tato příručka vás provede nastavením vlastního formátu data v Aspose.Slides, který vylepší vizuální atraktivitu vašich snímků a srozumitelnost dat.
@@ -187,11 +182,3 @@ Přizpůsobení formátů data může být obzvláště užitečné v situacích
 - **Harmonogramy projektu:** Zvýraznění konkrétních časových rámců nebo milníků.
 
 Dodržováním tohoto návodu budete moci vylepšit své prezentace přesnými a vizuálně atraktivními formáty data pomocí Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

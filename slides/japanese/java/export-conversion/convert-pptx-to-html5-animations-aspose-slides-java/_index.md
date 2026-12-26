@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使用してPPTXをアニメーション付きのHTML5に変換する
 
 ## 導入
@@ -174,11 +169,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.SlidesとJavaを使いこなすには、これらのリソースを活用しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

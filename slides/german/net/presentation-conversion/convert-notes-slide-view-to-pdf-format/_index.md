@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die Folienansicht von Notes in das PDF-Format
-
 
 In dieser umfassenden Anleitung führen wir Sie durch die Konvertierung der Notizen-Folienansicht in das PDF-Format mit Aspose.Slides für .NET. Sie finden detaillierte Anweisungen und Codeausschnitte, um diese Aufgabe mühelos zu erledigen.
 
@@ -86,11 +79,3 @@ Absolut! Aspose.Slides für .NET bietet verschiedene Optionen zum Anpassen der P
 Weitere Tutorials und Beispiele finden Sie auf der [Aspose.Slides für .NET API-Dokumentation](https://reference.aspose.com/slides/net/).
 
 Nachdem Sie die Folienansicht von Notes erfolgreich in das PDF-Format konvertiert haben, können Sie weitere Funktionen und Möglichkeiten von Aspose.Slides für .NET erkunden, um Ihre PowerPoint-Automatisierungsaufgaben zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

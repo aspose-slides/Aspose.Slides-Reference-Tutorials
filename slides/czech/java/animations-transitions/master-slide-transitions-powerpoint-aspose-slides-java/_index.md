@@ -77,10 +77,6 @@ url: /cs/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte PowerPoint s přechody pomocí Aspose.Slides pro Java
 ## Postupný průvodce
 
@@ -261,11 +257,3 @@ A: Ujistěte se, že index snímku existuje (např. nevybírejte index 2, kdy�
 - [Jak nastavit přechody v PowerPoint snímcích pomocí Aspose.Slides pro Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Pokročilé animace snímků v Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint knihovna: přechody snímků s Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

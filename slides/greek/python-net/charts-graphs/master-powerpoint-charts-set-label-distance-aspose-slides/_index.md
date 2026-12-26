@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τα γραφήματα PowerPoint: Ορισμός απόστασης ετικέτας άξονα κατηγορίας με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για να βελτιώσετε τις παρουσιάσεις σας και μη διστάσετε να εξερευνήσετε περαιτέρω δυνατότητες με αυτό το ευέλικτο εργαλείο. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

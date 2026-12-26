@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 新增視訊幀教學
 
 ## 介紹
@@ -75,11 +69,3 @@ Aspose.Slides for .NET 支援各種視訊格式，包括 AVI、WMV 和 MP4。
 是的，您可以透過下載試用版來探索 Aspose.Slides for .NET 的功能 [這裡](https://releases。aspose.com/).
 ### 問題5：在哪裡可以找到對 Aspose.Slides for .NET 的支援？
 如有任何疑問或需要協助，請訪問 [Aspose.Slides 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

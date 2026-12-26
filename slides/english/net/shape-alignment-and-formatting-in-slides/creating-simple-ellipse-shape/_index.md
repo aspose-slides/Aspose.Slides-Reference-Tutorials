@@ -7,12 +7,6 @@ weight: 11
 url: /net/shape-alignment-and-formatting-in-slides/creating-simple-ellipse-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Ellipse Shape Easily with Aspose.Slides .NET
 
 ## Introduction
@@ -73,11 +67,3 @@ Visit the [documentation](https://reference.aspose.com/slides/net/) for comprehe
 Follow the [temporary license link](https://purchase.aspose.com/temporary-license/) to request a temporary license for testing purposes.
 ### Need assistance or have specific questions?
 Visit the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11) to get help from the community and experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

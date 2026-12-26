@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide dari Presentasi Berbeda ke Posisi Tertentu
-
 
 ## Pengenalan Pengkloningan Slide dari Presentasi Berbeda ke Posisi Tertentu
 
@@ -145,11 +138,3 @@ Tentu saja, Anda dapat mengubah konten, format, dan properti slide yang diklonin
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/slides/net/) untuk informasi terperinci, contoh, dan referensi API terkait Aspose.Slides untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

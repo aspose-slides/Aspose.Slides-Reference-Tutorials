@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中高效进行幻灯片编号
 
 在当今快节奏的专业环境中，演示文稿是必不可少的沟通工具。有效管理幻灯片编号可以显著提升演示文稿的清晰度和顺序。本教程将教您如何使用 Aspose.Slides for Python 设置和渲染幻灯片编号，确保您的 PowerPoint 演示文稿保持其预期的顺序。
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for Python 之旅，改变您处理演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

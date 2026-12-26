@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή ολόκληρης παρουσίασης σε HTML σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή ολόκληρης παρουσίασης σε HTML σε διαφάνειες Java
 
@@ -125,11 +118,3 @@ finally
 ### Μπορώ να μετατρέψω συγκεκριμένες διαφάνειες αντί για ολόκληρη την παρουσίαση;
 
 Ναι, μπορείτε να μετατρέψετε συγκεκριμένες διαφάνειες επιλέγοντάς τες στον κώδικα πριν αποθηκεύσετε την παρουσίαση. Αυτό σας δίνει τον έλεγχο του ποιες διαφάνειες μετατρέπονται σε HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

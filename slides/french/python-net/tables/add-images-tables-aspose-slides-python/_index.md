@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des images aux tableaux PowerPoint avec Aspose.Slides et Python
 ## Introduction
 Améliorez vos présentations PowerPoint en intégrant des images dans les cellules de tableau grâce à Aspose.Slides pour Python. Ce tutoriel vous guidera dans l'ajout d'une image dans une cellule de tableau d'une diapositive PowerPoint, vous permettant ainsi de créer des diapositives dynamiques et visuellement attrayantes.
@@ -132,11 +127,3 @@ Vous maîtrisez l'insertion d'images dans les cellules d'un tableau PowerPoint a
 - **Essai gratuit**: [Commencez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الشريحة حسب الفهرس التسلسلي
-
 
 ## مقدمة إلى شريحة Access حسب الفهرس التسلسلي
 
@@ -94,11 +87,3 @@ ISlide slide = presentation.Slides[slideIndex];
 ### كيف يمكنني معرفة المزيد عن أتمتة PowerPoint باستخدام Aspose.Slides؟
 
 لمعرفة المزيد عن أتمتة PowerPoint باستخدام Aspose.Slides، يمكنك استكشاف الوثائق التفصيلية وعينات التعليمات البرمجية المتوفرة على [التوثيق](https://reference.aspose.com/slides/net/) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

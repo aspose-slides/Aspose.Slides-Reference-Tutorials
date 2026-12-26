@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động cập nhật bảng PowerPoint bằng Aspose.Slides và Python
 
 ## Giới thiệu
@@ -134,11 +129,3 @@ Bạn đã sẵn sàng tự động hóa các bản cập nhật PowerPoint chư
 - **Dùng thử miễn phí**: [Gói dùng thử](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

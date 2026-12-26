@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Powtórz slajd na końcu oddzielnej prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -111,11 +104,3 @@ Oczywiście! Możesz manipulować zawartością powielonego slajdu tak jak każd
 ### Czy Aspose.Slides dla .NET działa tylko ze slajdami?
 
 Nie, Aspose.Slides dla .NET oferuje szerokie możliwości wykraczające poza slajdy. Możesz pracować z kształtami, wykresami, animacjami, a nawet wyodrębniać tekst i obrazy z prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

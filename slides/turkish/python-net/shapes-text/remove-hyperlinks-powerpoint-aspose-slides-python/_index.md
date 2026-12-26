@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'ten Köprüleri Kaldırma
 ## giriiş
 Dağınık bir PowerPoint sunumunda gezinmek sinir bozucu olabilir, özellikle de gereksiz köprülerin kaldırılması gerektiğinde. Bu eğitim, sunumlarınızdaki tüm köprüleri etkili bir şekilde kaldırmak için "Aspose.Slides for Python"ı kullanmanıza rehberlik edecektir.
@@ -105,11 +100,3 @@ A5: [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11) Diğer kullan
 - **Ücretsiz Deneme**: Deneme sürümüne şu şekilde erişin: [Aspose'un Ücretsiz Deneme Bağlantısı](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: Başvurunuzu şu adresten yapın: [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: İletişime geçin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

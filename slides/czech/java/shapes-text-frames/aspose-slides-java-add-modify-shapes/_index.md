@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace se snímky pomocí Aspose.Slides pro Javu: Přidávání a úprava tvarů
 
 ## Zavedení
@@ -193,11 +188,3 @@ Zvládnutí knihovny Aspose.Slides pro Javu vám umožní efektivně automatizov
    - Pro elegantní správu výjimek a zajištění záložních mechanismů používejte kolem kódu bloky try-catch.
 2. **Mohu přidat vlastní tvary pomocí Aspose.Slides pro Javu?**
    - Ano, můžete vytvářet vlastní tvary definováním jejich souřadnic a vlastností.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

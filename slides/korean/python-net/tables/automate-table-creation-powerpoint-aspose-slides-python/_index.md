@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 생성 자동화
 
 PowerPoint에서 구조화된 표를 만들면 데이터 표현의 명확성과 효과를 높일 수 있습니다. "Aspose.Slides for Python"을 사용하면 Python을 사용하여 프로그래밍 방식으로 이 과정을 자동화할 수 있습니다. 이 가이드는 Aspose.Slides를 설정하고, 표를 처음부터 만들고, 특정 서식 옵션을 사용하여 표를 사용자 지정하는 방법을 안내합니다.
@@ -170,11 +165,3 @@ A4: 모든 파일 경로가 정확하고 필요한 쓰기 권한이 있는지 �
 
 **Q5: Aspose.Slides는 다른 Python 라이브러리와 동시에 작동할 수 있나요?**
 A5: 네, 종속성이 제대로 관리된다면 다른 라이브러리와 통합할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

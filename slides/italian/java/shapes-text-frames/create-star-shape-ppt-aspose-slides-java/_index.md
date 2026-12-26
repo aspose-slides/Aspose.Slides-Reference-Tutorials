@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea forme di stelle personalizzate in PowerPoint utilizzando Aspose.Slides per Java
 ## Introduzione
 Creare presentazioni PowerPoint visivamente accattivanti spesso richiede forme personalizzate che catturino l'attenzione e trasmettano efficacemente il messaggio. Se desideri incorporare percorsi a stella unici nelle tue diapositive utilizzando Java, questo tutorial ti guiderà attraverso il processo con la potente libreria Aspose.Slides.
@@ -164,11 +159,3 @@ A3: scorrere le diapositive utilizzando `pres.getSlides()` e applicare la stessa
 
 **D4: Come posso cambiare il colore della forma della stella?**
 A4: Utilizza le impostazioni del formato di riempimento di Aspose.Slides per personalizzare colori e stili dopo aver creato la forma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

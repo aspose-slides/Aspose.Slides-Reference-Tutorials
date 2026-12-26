@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان النصوص العلوية والسفلية في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -219,12 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## موارد إضافية
 - [توثيق Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [دليل إعداد بيئة تطوير Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a přidat koláčový graf do prezentace pomocí Aspose.Slides pro .NET
 ## Zavedení
 Vytváření poutavých prezentací často zahrnuje více než jen text; vizuální prvky, jako jsou grafy, mohou výrazně zvýšit dopad vašeho vyprávění dat. Pokud chcete do svých prezentací v PowerPointu programově přidat dynamické koláčové grafy, **Aspose.Slides pro .NET** je výkonný nástroj, který tento úkol zjednoduší a zefektivní. Tento tutoriál vás provede přidáním koláčového grafu do snímku prezentace a jeho konfigurací s externími zdroji dat.
@@ -130,11 +125,3 @@ Prozkoumejte dále přizpůsobením stylů grafů, přidáním dalších typů g
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 Začněte integrovat Aspose.Slides do svých projektů ještě dnes a vylepšete a automatizujte své prezentace v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

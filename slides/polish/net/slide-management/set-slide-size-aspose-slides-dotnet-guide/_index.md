@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić rozmiar slajdu za pomocą Aspose.Slides dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -175,11 +170,3 @@ Dowiedz się więcej, korzystając z poniższych zasobów:
 - **Pobierać**: [Najnowsze wersje Aspose.Slides dla .NET](https://releases.aspose.com/slides/net/)
 - **Zakup i licencjonowanie**: [Kup lub uzyskaj tymczasową licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnej oceny](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

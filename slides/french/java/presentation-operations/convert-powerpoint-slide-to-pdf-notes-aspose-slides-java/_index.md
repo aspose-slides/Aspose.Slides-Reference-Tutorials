@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir une diapositive PowerPoint spécifique en PDF avec des notes à l'aide d'Aspose.Slides pour Java
 
 ## Introduction
@@ -182,11 +177,3 @@ Prêt à aller plus loin ? Essayez dès aujourd'hui d'implémenter cette soluti
 - **Essai gratuit**: [Essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

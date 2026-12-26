@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar texto en superíndice en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -170,11 +165,3 @@ Sí, también puedes implementar texto subíndice, estilos en negrita o cursiva,
 - **Prueba gratuita**Pruebe las funciones de forma gratuita utilizando la versión de prueba disponible en [Lanzamientos](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Solicitar acceso temporal si es necesario en [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones y busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

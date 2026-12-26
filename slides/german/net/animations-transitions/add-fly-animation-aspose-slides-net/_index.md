@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie Absätzen mit Aspose.Slides .NET einen „Fliegen“-Animationseffekt hinzu
 ## Einführung
 Die Erstellung ansprechender Präsentationen ist entscheidend, egal ob Sie eine Idee vorstellen oder eine Keynote halten. Dynamische Animationen wie der „Fliegen“-Effekt in PowerPoint sind eine Möglichkeit, Ihr Publikum zu fesseln. Dieses Tutorial zeigt Ihnen, wie Sie diese Animation mithilfe von Aspose.Slides für .NET in bestimmte Absätze Ihrer Folien einfügen.
@@ -126,11 +121,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, ziehen Sie diese Ressour
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das Potenzial von Aspose.Slides in Ihren Projekten zu maximieren. Viel Spaß beim Animieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

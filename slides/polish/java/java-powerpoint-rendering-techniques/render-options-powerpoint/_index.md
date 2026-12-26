@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje renderowania w programie PowerPoint
 
 ## Wstęp
@@ -83,11 +77,3 @@ Tak, możesz kontrolować sposób obsługi animacji w procesie renderowania, w t
 Oczywiście! Aspose.Slides pozwala ustawić niestandardowe tła dla slajdów przed ich renderowaniem.
 ### Czy istnieje sposób na renderowanie slajdów bezpośrednio w dokumencie PDF?
 Tak, Aspose.Slides oferuje funkcjonalność umożliwiającą bezpośrednią konwersję prezentacji PowerPoint do plików PDF o wysokiej jakości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

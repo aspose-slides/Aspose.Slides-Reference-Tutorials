@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak HTML met responsieve lay-out vanuit presentatie
 
-
 In het digitale tijdperk van vandaag is het creëren van responsieve webcontent een cruciale vaardigheid voor webontwikkelaars en -ontwerpers. Gelukkig maken tools zoals Aspose.Slides voor .NET het gemakkelijker om HTML met responsieve lay-outs te genereren vanuit presentaties. In deze stapsgewijze tutorial begeleiden we je door het proces om dit te bereiken met behulp van de meegeleverde broncode.
-
 
 ## 1. Inleiding
 In het tijdperk van multimediarijke presentaties is het essentieel om ze te kunnen omzetten naar responsieve HTML voor online delen. Aspose.Slides voor .NET is een krachtige tool waarmee ontwikkelaars dit proces kunnen automatiseren, tijd besparen en een naadloze gebruikerservaring op alle apparaten garanderen.
@@ -80,11 +72,3 @@ Hoewel basiskennis van programmeren nuttig is, biedt Aspose.Slides voor .NET uit
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 
 Nu je een uitgebreide handleiding hebt voor het maken van responsieve HTML van presentaties, ben je goed op weg om de toegankelijkheid en aantrekkingskracht van je webcontent te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

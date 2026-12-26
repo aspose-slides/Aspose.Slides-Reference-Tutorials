@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-shape-thumbnail-creation/create-summary-zoom-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Summary Zoom in PowerPoint
 
 ## Introduction
@@ -115,11 +109,3 @@ Yes, you can download a free trial of Aspose.Slides for Java from the [website](
 You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more examples and support for Aspose.Slides for Java?
 You can find more examples and seek support on the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

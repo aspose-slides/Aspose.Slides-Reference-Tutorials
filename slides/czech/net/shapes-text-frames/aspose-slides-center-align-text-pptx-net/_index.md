@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarovnání textu na střed v PPTX pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -186,11 +181,3 @@ Jste připraveni vylepšit svou prezentaci? Zkuste tyto techniky implementovat v
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí prezentací s Aspose.Slides pro .NET a sledujte, jak vaše produktivita prudce stoupá!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

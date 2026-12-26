@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus tulajdonságai PowerPointban Java-val
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Igen, az Aspose.Slides Java-hoz különféle szövegeffektus-lehetőségeket kí
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol találok további támogatást és forrásokat az Aspose.Slides for Java-hoz?
 Látogass el az Aspose.Slides fórumra [itt](https://forum.aspose.com/c/slides/11) támogatásért és dokumentációért [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

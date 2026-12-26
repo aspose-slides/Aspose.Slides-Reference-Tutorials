@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bản trình bày sang TIFF với kích thước mặc định
-
 
 ## Giới thiệu
 
@@ -94,11 +87,3 @@ Chắc chắn rồi! Aspose.Slides for .NET cung cấp nhiều tùy chọn để
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?
 
 Để có tài liệu và ví dụ toàn diện, hãy truy cập [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

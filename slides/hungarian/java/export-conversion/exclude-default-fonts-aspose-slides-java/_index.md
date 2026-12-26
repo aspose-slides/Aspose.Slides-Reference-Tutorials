@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan zárhatjuk ki az alapértelmezett betűtípusokat a HTML konverzióból az Aspose.Slides for Java használatával
 ## Bevezetés
 Prezentációk HTML-be konvertálásakor az egyéni betűtípusok megtartása kulcsfontosságú az alapértelmezett betűtípus-beállítások miatt. Ez az útmutató bemutatja, hogyan segíthet az Aspose.Slides Java-hoz készült verziója kizárni ezeket az alapértelmezett beállításokat, és hogyan biztosíthatja az egységes tipográfiát a különböző platformokon.
@@ -123,11 +118,3 @@ Kísérletezzen különböző betűtípus-kizárásokkal, és figyelje meg, hogy
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

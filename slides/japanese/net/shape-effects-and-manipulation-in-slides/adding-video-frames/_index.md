@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET を使用したビデオフレームの追加チュートリアル
 
 ## 導入
@@ -75,11 +69,3 @@ Aspose.Slides for .NET は、AVI、WMV、MP4 など、さまざまなビデオ�
 はい、試用版をダウンロードして、Aspose.Slides for .NET の機能を試すことができます。 [ここ](https://releases。aspose.com/).
 ### Q5: Aspose.Slides for .NET のサポートはどこで受けられますか?
 ご質問やサポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

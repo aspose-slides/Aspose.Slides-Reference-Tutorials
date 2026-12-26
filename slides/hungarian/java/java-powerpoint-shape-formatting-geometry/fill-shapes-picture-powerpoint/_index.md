@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok kitöltése képpel a PowerPointban
 
 ## Bevezetés
@@ -88,11 +82,3 @@ A kép méretét az alakzaton belül módosíthatod az alakzat méreteinek módo
 Az Aspose.Slides Java-ban számos képformátumot támogat, többek között JPEG, PNG, GIF, BMP és TIFF fájlokat.
 ### Alkalmazhatok effektusokat a kitöltött alakzatokra?
 Igen, az Aspose.Slides for Java átfogó API-kat biztosít különféle effektusok, például árnyékok, tükröződések és 3D forgatások alkalmazásához kitöltött alakzatokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

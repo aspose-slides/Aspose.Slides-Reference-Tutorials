@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pijlvormige lijn toevoegen in PowerPoint
 
 ## Invoering
@@ -84,11 +78,3 @@ U kunt de documentatie verkennen, de bibliotheek downloaden en toegang krijgen t
 Documentatie: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)
 Downloaden: [Aspose.Slides voor Java downloaden](https://releases.aspose.com/slides/java/)
 Steun: [Aspose.Slides voor Java Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

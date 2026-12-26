@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea's uitlijnen in PowerPoint met behulp van Java
 
 ## Invoering
@@ -80,11 +74,3 @@ Ontdek uitgebreide documentatie en codevoorbeelden op [Aspose.Slides voor Java-d
 Aspose.Slides ondersteunt een breed scala aan PowerPoint-indelingen en garandeert compatibiliteit tussen verschillende versies.
 ### Kan ik Aspose.Slides uitproberen voordat ik het koop?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

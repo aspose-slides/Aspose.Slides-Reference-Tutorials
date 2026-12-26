@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato di riempimento dei punti elenco in SmartArt utilizzando Java
 
 ## Introduzione
@@ -79,11 +73,3 @@ Aspose.Slides ti consente infatti di personalizzare ogni aspetto delle forme Sma
 Sì, puoi esplorare le funzionalità di Aspose.Slides con una prova gratuita. Basta scaricarlo da [sito web](https://releases.aspose.com/slides/java/) e inizia ad esplorare.
 ### Dove posso trovare supporto per Aspose.Slides per Java?
 Per qualsiasi domanda o assistenza, puoi visitare il forum Aspose.Slides all'indirizzo [questo collegamento](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

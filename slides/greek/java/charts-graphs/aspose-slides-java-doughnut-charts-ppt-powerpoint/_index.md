@@ -72,11 +72,6 @@ url: /el/java/charts-graphs/aspose-slides-java-doughnut-charts-ppt-powerpoint/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε το Aspose για δημιουργία διαγράμματος δακτυλίου στο PowerPoint (Java)
 
 ## Εισαγωγή
@@ -294,11 +289,3 @@ pres.save(dataDir + "/chart.pptx", SaveFormat.Pptx);
 - [Πώς να Προσθέσετε Διαγράμματα στο PowerPoint Χρησιμοποιώντας το Aspose.Slides for Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Πώς να Επεξεργαστείτε Δεδομένα Διαγράμματος PowerPoint Χρησιμοποιώντας το Aspose.Slides for Java: Αναλυτικός Οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Κινούμενα Διαγράμματα PowerPoint Χρησιμοποιώντας το Aspose.Slides for Java – Οδηγός Βήμα‑Βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε μια παρουσίαση PowerPoint σε PDF που προστατεύεται με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Slides για Python
 
 Στη σημερινή ψηφιακή εποχή, η ασφαλής κοινοποίηση παρουσιάσεων είναι ζωτικής σημασίας. Φανταστείτε να χρειάζεται να διανείμετε την επιχειρηματική σας πρόταση ή το εκπαιδευτικό σας υλικό, διασφαλίζοντας παράλληλα ότι μόνο εξουσιοδοτημένα άτομα έχουν πρόσβαση σε αυτό. Εδώ είναι που η μετατροπή της παρουσίασής σας PowerPoint σε PDF που προστατεύεται με κωδικό πρόσβασης είναι χρήσιμη. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Slides για Python για να επιτύχετε αυτήν τη λειτουργικότητα απρόσκοπτα.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # Χρήση μεθόδων προσομοίωσης για την προσομοίωση πραγματικών συναρτήσεων Aspose.Slides για λόγους απεικόνισης.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

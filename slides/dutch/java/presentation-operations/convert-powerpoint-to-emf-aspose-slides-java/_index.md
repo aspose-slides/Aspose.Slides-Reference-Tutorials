@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's converteren naar EMF-indeling met Aspose.Slides Java
 
 ## Invoering
@@ -162,11 +157,3 @@ Ontdek meer functies van Aspose.Slides, zoals het converteren van complete prese
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin uw reis met Aspose.Slides voor Java en verbeter vandaag nog uw presentatiemogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -114,10 +114,6 @@ url: /hi/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में Aspose.Slides for Java के साथ क्लस्टर्ड कॉलम चार्ट कैसे बनाएं
 
 PowerPoint फ़ाइल में क्लस्टर्ड कॉलम चार्ट बनाना पहले जटिल XML संशोधन या पूर्ण Office इंस्टॉलेशन की आवश्यकता होती थी। **Aspose.Slides for Java** के साथ आप प्रोग्रामेटिक रूप से चार्ट बना सकते हैं, उसके डेटा को समायोजित कर सकते हैं, और सेकंडों में विज़ुअल को एक्सपोर्ट कर सकते हैं। यह ट्यूटोरियल आपको एक प्रस्तुति बनाने, क्लस्टर्ड कॉलम चार्ट सम्मिलित करने, और अंतर्निहित डेटा रेंज पढ़ने के माध्यम से ले जाता है ताकि आप बाद में इसे वैधता जांच या लॉग कर सकें। अधिक जानकारी के लिए, [Aspose वेबसाइट](https://releases.aspose.com/slides/java/) पर जाएँ।
@@ -292,10 +288,3 @@ Aspose.Slides for Java के साथ चार्टिंग का आन�
 - [Aspose.Slides Java के साथ PowerPoint हेरफेर में निपुणता: प्रेजेंटेशन ऑपरेशन्स के लिए व्यापक गाइड](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Aspose.Slides Java के साथ PowerPoint स्लाइड ऑटोमेशन में निपुणता: बैच प्रोसेसिंग के लिए व्यापक गाइड](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Aspose.Slides का उपयोग करके Java में सनबर्स्ट चार्ट बनाएं: एक व्यापक गाइड](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

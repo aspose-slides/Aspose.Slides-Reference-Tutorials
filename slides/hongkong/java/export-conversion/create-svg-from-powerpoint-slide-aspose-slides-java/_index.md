@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 將 PowerPoint 投影片轉換為 SVG
 
 ## 介紹
@@ -191,11 +186,3 @@ A4：常見問題包括路徑指定不正確或未正確處理異常。確保路
 
 **Q5：如何確保 Aspose.Slides 的高性能？**
 A5：使用高效的記憶體管理方法，例如完成後處理物件並利用緩衝流進行檔案操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุแบบอักษรที่ใช้ในการนำเสนอด้วย Java
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ try {
 Aspose.Slides ไม่ได้กำหนดข้อจำกัดที่เข้มงวดเกี่ยวกับจำนวนแบบอักษรที่กำหนดเอง อย่างไรก็ตาม ควรพิจารณาถึงผลกระทบต่อประสิทธิภาพด้วย
 ### ฉันสามารถโหลดแบบอักษรแบบไดนามิกในระหว่างการรันไทม์โดยไม่ต้องฝังไว้ในแอปพลิเคชันของฉันได้หรือไม่
 ใช่ คุณสามารถโหลดแบบอักษรจากแหล่งภายนอกหรือหน่วยความจำได้ตามที่แสดงในบทช่วยสอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

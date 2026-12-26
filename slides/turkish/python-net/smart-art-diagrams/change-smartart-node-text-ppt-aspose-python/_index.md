@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak PowerPoint'te SmartArt Düğüm Metnini Değiştirme
 
 ## giriiş
@@ -133,11 +128,3 @@ A: Slaytlarınızı daha ilgi çekici hale getirmek için animasyonlar, geçişl
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu çözümü uygulamak yalnızca PowerPoint sunumlarınızı geliştirmekle kalmaz, aynı zamanda içerik güncelleme sürecini de kolaylaştırır, size zaman ve emek kazandırır. Bugün deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

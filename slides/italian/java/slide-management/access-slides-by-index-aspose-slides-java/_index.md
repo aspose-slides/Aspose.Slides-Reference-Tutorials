@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accesso alle diapositive tramite indice in Java: una guida completa all'utilizzo di Aspose.Slides
 
 ## Come accedere a una diapositiva tramite indice in Java utilizzando Aspose.Slides
@@ -153,11 +148,3 @@ Seguendo questo tutorial, ora sai come accedere alle diapositive di una presenta
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Slides per Java e sfrutta la potenza della gestione programmatica delle presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

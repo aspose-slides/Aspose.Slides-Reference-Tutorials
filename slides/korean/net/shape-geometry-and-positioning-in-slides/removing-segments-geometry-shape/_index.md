@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모양 세그먼트 제거 - Aspose.Slides .NET 튜토리얼
 
 ## 소개
@@ -76,11 +70,3 @@ try-catch 블록을 사용하여 적절한 오류 처리를 구현합니다.
 아니요, 저장 후에는 변경 사항을 되돌릴 수 없습니다. 수정하기 전에 백업을 저장하는 것이 좋습니다.
 ### 추가 지원이나 도움은 어디에서 받을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

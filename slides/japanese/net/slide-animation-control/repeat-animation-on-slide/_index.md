@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で PowerPoint アニメーションをマスターする
 
 ## 導入
@@ -74,11 +68,3 @@ Aspose.Slides は、幅広いバージョンの PowerPoint をサポートし、
 訪問 [ここ](https://purchase.aspose.com/temporary-license/) 一時ライセンスの取得に関する情報。
 ### ヘルプが必要ですか、またはさらに質問がありますか?
 Aspose.Slidesコミュニティに参加しましょう [サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

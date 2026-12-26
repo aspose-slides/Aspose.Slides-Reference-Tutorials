@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare font esterni in Java utilizzando Aspose.Slides: una guida passo passo
 
 ## Introduzione
@@ -177,11 +172,3 @@ Quando lavori con risorse esterne come i font, tieni presente quanto segue:
 
 ## Conclusione
 Ora hai imparato come caricare font esterni in Aspose.Slides per Java, migliorando l'aspetto visivo delle tue presentazioni. Seguendo questi passaggi, puoi integrare perfettamente i font personalizzati, aggiungendo un tocco professionale ai tuoi documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

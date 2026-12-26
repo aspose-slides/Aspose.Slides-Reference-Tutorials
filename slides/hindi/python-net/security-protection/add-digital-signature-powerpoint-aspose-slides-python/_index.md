@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन में डिजिटल हस्ताक्षर कैसे जोड़ें
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python के साथ डिजिटल हस्ताक्षर लागू करना आपके PowerPoint प्रस्तुतियों की सुरक्षा और अखंडता को बढ़ाने का एक सीधा तरीका है। आज ही अपने दस्तावेज़ों का अन्वेषण, एकीकरण और सुरक्षा करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

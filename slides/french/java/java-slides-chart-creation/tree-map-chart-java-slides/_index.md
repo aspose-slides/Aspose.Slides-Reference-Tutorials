@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme arborescent en diapositives Java
-
 
 ## Introduction aux diagrammes arborescents en Java (diapositives)
 
@@ -160,11 +153,3 @@ Oui, vous pouvez créer plusieurs graphiques Tree Map dans une seule présentati
 ### Comment enregistrer la présentation avec le graphique Tree Map ?
 
 Utilisez le `pres.save()` méthode pour enregistrer la présentation avec le graphique Tree Map au format souhaité (par exemple, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

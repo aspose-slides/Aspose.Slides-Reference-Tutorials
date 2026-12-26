@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides의 차트 서식 및 애니메이션
-
 
 역동적인 차트와 애니메이션을 활용하여 매력적인 프레젠테이션을 만들면 메시지의 효과를 크게 높일 수 있습니다. Aspose.Slides for .NET을 사용하면 바로 이러한 효과를 얻을 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 차트에 애니메이션을 적용하고 서식을 지정하는 과정을 안내합니다. 개념을 완벽하게 이해할 수 있도록 각 단계를 이해하기 쉬운 섹션으로 나누어 설명하겠습니다.
 
@@ -179,13 +172,3 @@ Aspose.Slides for .NET은 차트 서식 및 애니메이션을 위한 강력한 
 ### 5. Aspose.Slides for .NET에 대한 지원이나 질문은 어디에서 받을 수 있나요?
 
 지원 및 질문은 Aspose.Slides 포럼을 방문하세요. [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

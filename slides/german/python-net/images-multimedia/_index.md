@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Bilder und Multimedia-Tutorials für Aspose.Slides Python
 
 Unsere Bild- und Multimedia-Tutorials zeigen Ihnen, wie Sie PowerPoint-Präsentationen mit Aspose.Slides in Python optimieren. Diese Schritt-für-Schritt-Anleitungen behandeln das Einfügen und Formatieren von Bildern, das Hinzufügen von Audio- und Videoinhalten, die Verwaltung der Medienkomprimierung und die programmgesteuerte Steuerung der Wiedergabeeinstellungen. Jedes Tutorial enthält vollständige Python-Codebeispiele für gängige Medienintegrationsszenarien und unterstützt Sie beim Erstellen ansprechender Präsentationen, die visuelle Elemente effektiv mit umfangreichen Multimedia-Inhalten kombinieren.
@@ -122,11 +117,3 @@ Erfahren Sie, wie Sie mit der leistungsstarken Aspose.Slides-Bibliothek für Pyt
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

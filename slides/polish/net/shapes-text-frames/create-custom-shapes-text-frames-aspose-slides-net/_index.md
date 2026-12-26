@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i dostosowywać kształty i ramki tekstowe w .NET przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -140,11 +135,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego obsz
    
 2. **Jak zapisać prezentację po wprowadzeniu zmian?**
    - Użyj `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

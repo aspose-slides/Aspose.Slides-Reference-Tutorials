@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中创建直方图
 ## 介绍
 在演示文稿中，创建数据的可视化表示至关重要，而直方图是展示频率分布的绝佳工具。在 PowerPoint 中手动创建这些图表可能非常耗时。本教程利用 **Aspose.Slides for .NET**一个功能强大的库，可自动在 PowerPoint 演示文稿中创建直方图。将 Aspose.Slides 集成到您的工作流程中，可以节省时间并提高演示文稿质量。
@@ -129,11 +124,3 @@ Aspose 提供免费试用版、临时评估许可证以及商业用途的付费�
 - **免费试用**：通过以下方式开始免费试用 [发布页面](https://releases.aspose.com/slides/net/)
 - **临时执照**：通过此获取临时许可证以进行扩展评估 [关联](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**：与其他开发者互动 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

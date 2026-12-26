@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar comentários ao slide
-
 
 No mundo do gerenciamento de apresentações, a capacidade de adicionar comentários aos slides pode ser um divisor de águas. Os comentários não apenas aprimoram a colaboração, mas também auxiliam na compreensão e revisão do conteúdo dos slides. Com o Aspose.Slides para .NET, uma biblioteca poderosa e versátil, você pode incorporar comentários aos slides da sua apresentação sem esforço. Neste guia passo a passo, mostraremos o processo de adição de comentários a um slide usando o Aspose.Slides para .NET. Seja você um desenvolvedor experiente ou um novato no mundo do desenvolvimento .NET, este tutorial fornecerá todos os insights necessários.
 
@@ -112,11 +105,3 @@ Para integrar o Aspose.Slides para .NET ao seu aplicativo .NET, você pode consu
 ### 5. Posso testar o Aspose.Slides para .NET antes de comprá-lo?
 
 Sim, você pode explorar o Aspose.Slides para .NET usando uma avaliação gratuita. Visite o [Página de teste gratuito do Aspose.Slides](https://releases.aspose.com/) para começar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

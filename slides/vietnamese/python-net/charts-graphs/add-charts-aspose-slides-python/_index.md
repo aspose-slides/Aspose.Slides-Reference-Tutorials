@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm biểu đồ vào slide bằng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ Aspose.Slides có sẵn cho nhiều nền tảng, bao gồm .NET, Java và C++. 
 - **Tài liệu**: [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Aspose phát hành](https://releases.aspose.com/slides/python-net/)
 - **Mua**: [Mua Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

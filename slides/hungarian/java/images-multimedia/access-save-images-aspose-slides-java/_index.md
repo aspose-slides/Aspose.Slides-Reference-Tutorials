@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek elérése és mentése prezentációkban az Aspose.Slides Java használatával
 
 mai digitális világban a prezentációk tartalmának hatékony kezelése kulcsfontosságú az információk világos és hatékony közvetítéséhez. Ez az oktatóanyag átfogó útmutatást nyújt az Aspose.Slides Java-alapú használatához a prezentációk képeinek eléréséhez, mentéséhez és optimalizálásához.
@@ -177,11 +172,3 @@ A következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkc
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

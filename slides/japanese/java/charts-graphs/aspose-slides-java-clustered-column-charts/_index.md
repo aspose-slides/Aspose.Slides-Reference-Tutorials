@@ -47,10 +47,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Slides を使用してクラスター化された縦棒グラフを作成する方法
 
 ## はじめに
@@ -245,10 +241,3 @@ A: 公式ドキュメントとサンプルリポジトリをご覧ください: 
 - [Java で PowerPoint チャートを作成 – Aspose.Slides を使用したチャート付きプレゼンテーションの保存](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven 依存関係: Aspose.Slides for Java を使用してプレゼンテーションにチャートを追加および構成](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint チャートにアニメーションを追加 – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين عروض PowerPoint الخاصة بك باستخدام Aspose.Slides .NET: تطبيق تأثيرات الحواف على الأشكال
 
 ## مقدمة
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية في [تجارب أسبوزي](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

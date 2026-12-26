@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie PowerPoint-Präsentationen mit Aspose.Slides Python: Ein Leitfaden zur Stapelverarbeitung
 
 ## Einführung
@@ -158,11 +153,3 @@ A5: Zum Freischalten der vollen Funktionalität ist eine gültige Lizenz erforde
 - **Kostenlose Testversion**: Testen Sie die Funktionen kostenlos mit der Testversion auf [Asposes Release-Seite](https://releases.aspose.com/slides/python-net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Holen Sie sich Hilfe von der Community im Aspose-Supportforum unter [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

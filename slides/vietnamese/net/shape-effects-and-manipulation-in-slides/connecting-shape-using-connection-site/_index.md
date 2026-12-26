@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ kết nối hình dạng với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Bạn có thể sử dụng khối try-catch để xử lý các ngoại lệ. T
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

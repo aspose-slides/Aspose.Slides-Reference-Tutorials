@@ -55,11 +55,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخطط PowerPoint Java: حفظ العروض التقديمية مع المخططات باستخدام Aspose.Slides
 
 ## مقدمة
@@ -181,12 +176,3 @@ pres.save(YOUR_DOCUMENT_DIRECTORY + "AsposeChart_out.pptx", SaveFormat.Pptx);
 - [كيفية إنشاء مخطط PowerPoint باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [إنشاء مخطط في Java باستخدام Aspose.Slides – إضافة وتحقق من المخططات](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [إنشاء مخططات ديناميكية في عروض Java التقديمية: ربط بملفات عمل خارجية باستخدام Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

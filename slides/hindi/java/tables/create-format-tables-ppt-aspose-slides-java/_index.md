@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में तालिका कैसे बनाएं और प्रारूपित करें
 PowerPoint प्रस्तुतियों में तालिकाएँ बनाना डेटा को स्पष्ट और प्रभावी ढंग से व्यवस्थित करने के लिए एक आवश्यक कौशल है। Aspose.Slides for Java की शक्ति के साथ, आप इस प्रक्रिया को प्रोग्रामेटिक रूप से स्वचालित कर सकते हैं, समय की बचत कर सकते हैं और अपनी प्रस्तुतियों में एकरूपता सुनिश्चित कर सकते हैं। यह चरण-दर-चरण मार्गदर्शिका आपको Aspose.Slides का उपयोग करके तालिका बनाने, उसकी सीमाओं को अनुकूलित करने और उसे PPTX फ़ाइल के रूप में सहेजने के बारे में बताएगी।
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

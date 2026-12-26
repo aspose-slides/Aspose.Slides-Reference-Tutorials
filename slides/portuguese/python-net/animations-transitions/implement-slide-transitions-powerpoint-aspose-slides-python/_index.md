@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as transições de slides no PowerPoint com Aspose.Slides para Python
 
 ## Introdução
@@ -140,11 +135,3 @@ Você aprendeu a aplicar transições dinâmicas de slides usando o Aspose.Slide
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Aprimore suas apresentações com o Aspose.Slides para Python e eleve seu nível de apresentação hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

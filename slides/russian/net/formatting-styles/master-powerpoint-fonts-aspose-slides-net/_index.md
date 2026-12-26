@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение шрифтов PowerPoint: полное руководство по изменению абзацев с помощью Aspose.Slides .NET
 
 ## Введение
@@ -171,11 +166,3 @@ A: Убедитесь, что указанные шрифты установле
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Надеемся, этот урок был полезен. Если у вас есть вопросы или вам нужна дополнительная помощь, смело обращайтесь на форум поддержки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

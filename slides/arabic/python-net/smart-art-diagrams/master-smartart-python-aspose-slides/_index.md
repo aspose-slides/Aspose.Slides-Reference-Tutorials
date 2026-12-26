@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان SmartArt في Python باستخدام Aspose.Slides: إنشاء عروض تقديمية ديناميكية
 
 ## مقدمة
@@ -158,11 +153,3 @@ def save_presentation(presentation):
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت لتقييم المنتج بشكل كامل.
 
 **منتدى الدعم**:إذا واجهتك مشكلات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

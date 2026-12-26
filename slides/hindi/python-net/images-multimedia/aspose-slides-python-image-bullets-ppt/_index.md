@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python में महारत हासिल करना: PowerPoint PPTs में इमेज बुलेट्स कैसे जोड़ें
 
 ## परिचय
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इन संसाधनों और इस मार्गदर्शिका के साथ, आप अधिक गतिशील और दृश्यात्मक रूप से आकर्षक प्रस्तुतियाँ बनाने की दिशा में आगे बढ़ रहे हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

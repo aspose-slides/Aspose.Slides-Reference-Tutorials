@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animációs effektus hozzáadása bekezdéshez az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Az Aspose.Slides számos animációt támogat, beleértve a belépési, kilépé
 Igen, az Aspose.Slides úgy lett kialakítva, hogy a PowerPoint különböző verzióiban létrehozott prezentációkkal működjön.
 ### Hol kérhetek segítséget, ha problémákba ütközöm?
 Meglátogathatod a [támogató fórum](https://forum.aspose.com/c/slides/11) segítségért az Aspose.Slides közösségétől és támogató csapatától.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

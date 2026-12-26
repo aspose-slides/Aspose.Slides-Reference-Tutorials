@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie am Ende einer anderen Präsentation an einer bestimmten Position klonen
 
 ## Einführung
@@ -83,11 +77,3 @@ Ja, Aspose.Slides für Java unterstützt das Klonen von Folien zwischen Präsent
 Sorgen Sie bei großen Präsentationen für eine effiziente Speicherverwaltung, indem Sie die Präsentationen ordnungsgemäß entsorgen und die erweiterten Funktionen von Aspose zur Verarbeitung großer Dateien nutzen.
 ### Kann ich die geklonten Folien anpassen?
 Absolut. Nach dem Klonen können Sie die Folien mit der umfangreichen API von Aspose.Slides für Java an Ihre Bedürfnisse anpassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

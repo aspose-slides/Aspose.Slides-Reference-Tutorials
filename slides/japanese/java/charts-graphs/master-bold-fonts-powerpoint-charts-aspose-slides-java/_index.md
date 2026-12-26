@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で PowerPoint グラフの太字フォントをマスターする: 総合ガイド
 
 ## 導入
@@ -129,11 +124,3 @@ chart.getChartDataTable().getTextFormat().getPortionFormat().setFontHeight(20);
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

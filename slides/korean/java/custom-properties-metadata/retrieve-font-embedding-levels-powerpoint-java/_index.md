@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java를 사용하여 PowerPoint에서 글꼴 임베딩 레벨 마스터하기
 ## 소개
 PowerPoint 프레젠테이션을 공유할 때 다양한 기기와 플랫폼에서 글꼴이 올바르게 표시되는지 확인하는 것은 어려울 수 있습니다. 이 가이드에서는 문서 처리용으로 설계된 강력한 라이브러리인 Aspose.Slides for Java를 사용하여 PowerPoint 파일의 글꼴 임베딩 레벨을 가져오는 방법을 보여줍니다.
@@ -133,11 +128,3 @@ Java용 Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음 �
 ## 결론
 이 튜토리얼에서는 Aspose.Slides for Java를 비롯한 다양한 글꼴 관리 기능을 사용하여 PowerPoint에서 글꼴 임베딩 레벨을 가져오는 방법을 알아보았습니다. 이러한 기술을 이해하면 다양한 플랫폼에서 프레젠테이션이 일관되게 표시되고 라이선스 요구 사항을 준수하도록 할 수 있습니다.
 더 자세히 알아보려면 Aspose.Slides의 고급 기능을 살펴보거나 이 기능을 대규모 문서 처리 워크플로에 통합해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

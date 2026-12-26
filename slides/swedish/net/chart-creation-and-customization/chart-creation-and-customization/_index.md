@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapande och anpassning av diagram i Aspose.Slides
-
 
 ## Introduktion
 
@@ -118,11 +111,3 @@ Besök Asposes supportforum [här](https://forum.aspose.com/) för eventuella fr
 
 ### Kan jag köpa en tillfällig licens för Aspose.Slides för .NET?
 Ja, du kan få en tillfällig licens från Asposes webbplats [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

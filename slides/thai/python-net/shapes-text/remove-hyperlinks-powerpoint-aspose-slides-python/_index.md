@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ลบไฮเปอร์ลิงก์จาก PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 การนำทางผ่านงานนำเสนอ PowerPoint ที่เต็มไปด้วยข้อมูลมากมายอาจสร้างความหงุดหงิดได้ โดยเฉพาะอย่างยิ่งเมื่อจำเป็นต้องลบไฮเปอร์ลิงก์ที่ไม่จำเป็นออกไป บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ "Aspose.Slides สำหรับ Python" เพื่อลบไฮเปอร์ลิงก์ทั้งหมดออกจากงานนำเสนอของคุณอย่างมีประสิทธิภาพ
@@ -105,11 +100,3 @@ A5: เดอะ [ฟอรั่มชุมชน Aspose](https://forum.aspose
 - **ทดลองใช้งานฟรี**:เข้าถึงเวอร์ชันทดลองใช้งานผ่าน [ลิงค์ทดลองใช้งานฟรีของ Aspose](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**: สมัครได้ที่ [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าถึงได้ผ่าน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

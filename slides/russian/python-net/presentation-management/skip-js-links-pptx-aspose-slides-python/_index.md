@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как пропустить ссылки JavaScript в экспорте PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -140,11 +135,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/JavaScriptLink-out.pptx", slides.export.Сох�
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides и раскройте весь потенциал своих презентаций PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

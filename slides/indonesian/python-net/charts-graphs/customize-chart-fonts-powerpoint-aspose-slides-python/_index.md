@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Font Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -90,11 +85,3 @@ Terakhir, simpan presentasi Anda ke lokasi yang diinginkan:
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere note da una diapositiva specifica utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -138,11 +133,3 @@ R: Aspose.Slides non offre funzionalità di anteprima diretta. Si consiglia di g
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Slides per .NET e trasforma il modo in cui gestisci le presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

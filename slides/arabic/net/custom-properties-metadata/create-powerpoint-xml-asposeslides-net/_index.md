@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عروض تقديمية بتنسيق PowerPoint وتصديرها بتنسيق XML باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -102,11 +97,3 @@ using (Presentation pres = new Presentation())
     // حفظ العرض التقديمي في ملف
     pres.Save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

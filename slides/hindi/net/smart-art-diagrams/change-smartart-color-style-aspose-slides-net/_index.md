@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके स्मार्टआर्ट आकार रंग शैली कैसे बदलें
 
 ## परिचय
@@ -170,11 +165,3 @@ A3: का उपयोग करें `SmartArtColorType` पूर्वन�
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides के साथ अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

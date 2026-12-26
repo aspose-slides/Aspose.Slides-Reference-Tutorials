@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint-bildräkning i Python med Aspose.Slides
 
 ## Hur man öppnar och räknar bilder i en PowerPoint-presentation med hjälp av Aspose.Slides för Python
@@ -146,11 +141,3 @@ Redo att ta dina kunskaper vidare? Implementera den här lösningen och se kraft
 - **Gratis provperiod:** [Aspose Gratis Provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

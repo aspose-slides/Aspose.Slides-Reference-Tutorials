@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoofdmap ClsId in Java-dia's
-
 
 ## Inleiding tot het instellen van de rootdirectory ClsId in Aspose.Slides voor Java
 
@@ -115,11 +108,3 @@ Nee, de ClsId van de rootdirectory wordt doorgaans ingesteld op presentatienivea
 ### Zijn er beperkingen aan de CLSID's die ik kan gebruiken?
 
 De CLSID's die u kunt gebruiken, worden doorgaans bepaald door de applicaties die op het systeem zijn geïnstalleerd. Gebruik CLSID's die overeenkomen met geldige applicaties die hyperlinks kunnen verwerken. Houd er rekening mee dat het gebruik van een ongeldige CLSID tot onverwacht gedrag kan leiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez des tableaux PowerPoint avec Aspose.Slides et Python
 
 Créer des tableaux dans des présentations PowerPoint par programmation peut vous faire gagner du temps et garantir la cohérence de vos documents. Que vous génériez des rapports, créiez des supports de formation ou développiez des outils de présentation automatisés, Aspose.Slides pour Python simplifie ce processus en permettant une intégration transparente de la création de tableaux dans votre code source. Ce guide étape par étape vous guidera pas à pas pour créer un tableau PowerPoint sur la première diapositive avec Aspose.Slides et Python.
@@ -111,11 +106,3 @@ Enfin, enregistrez votre présentation à un emplacement spécifié :
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

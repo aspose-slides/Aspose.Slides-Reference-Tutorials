@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać prezentację w formacie HTML z niestandardowymi czcionkami za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -154,11 +149,3 @@ Gotowy, aby to wypróbować? Zanurz się w poniższych zasobach i zacznij wdraż
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for .NET już dziś i pewnie zmień sposób zarządzania konwersjami prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

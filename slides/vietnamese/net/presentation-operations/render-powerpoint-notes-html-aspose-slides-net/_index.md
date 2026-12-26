@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi ghi chú trình bày PowerPoint sang HTML bằng Aspose.Slides .NET
 ## Giới thiệu
 Việc chuyển đổi các bài thuyết trình PowerPoint và các ghi chú đi kèm thành định dạng HTML dễ chia sẻ thật đơn giản với Aspose.Slides .NET. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách kết xuất các slide và ghi chú thuyết trình, chuyển đổi các tệp .pptx của bạn thành các tài liệu HTML một cách dễ dàng.
@@ -117,11 +112,3 @@ Ghé thăm họ [tài liệu](https://reference.aspose.com/slides/net/) để c�
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Trợ giúp cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

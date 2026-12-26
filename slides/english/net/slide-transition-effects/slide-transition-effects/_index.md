@@ -7,12 +7,6 @@ weight: 10
 url: /net/slide-transition-effects/slide-transition-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slide Transition Effects in Aspose.Slides
 
 # Slide Transition Effects in Aspose.Slides
@@ -126,11 +120,3 @@ Have questions or need support? Visit the Aspose.Slides forum: [Support](https:/
 
 ### Is there a free trial available for Aspose.Slides for .NET?
    Yes, you can try Aspose.Slides for .NET by downloading a free trial from this link: [Free Trial](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

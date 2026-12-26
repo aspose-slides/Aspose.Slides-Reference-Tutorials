@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεση βίντεο μέσω ελέγχου ActiveX στο PowerPoint
 
 Σύνδεση βίντεο μέσω στοιχείου ελέγχου ActiveX σε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για .NET
@@ -88,11 +82,3 @@ presentation.Save(outputPresentationPath, SaveFormat.Pptx);
 Ακολουθώντας τα βήματα που περιγράφονται σε αυτόν τον οδηγό, μπορείτε εύκολα να συνδέσετε ένα βίντεο μέσω στοιχείου ελέγχου ActiveX σε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για .NET. Αυτή η λειτουργία σάς επιτρέπει να δημιουργείτε ελκυστικές και διαδραστικές παρουσιάσεις που ενσωματώνουν απρόσκοπτα περιεχόμενο πολυμέσων.
 
 Για περισσότερες λεπτομέρειες και προηγμένες επιλογές, μπορείτε να ανατρέξετε στο [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διάγραμμα χοάνης σε διαφάνειες Java
-
 
 ## Εισαγωγή στη δημιουργία ενός γραφήματος χοάνης στο Aspose.Slides για Java
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### Μπορώ να εξάγω το γράφημα σε διαφορετικές μορφές, όπως PDF ή εικόνα;
 
 Ναι, το Aspose.Slides για Java σάς επιτρέπει να εξάγετε την παρουσίαση με το Funnel Chart σε διάφορες μορφές, όπως PDF, μορφές εικόνας και άλλα. Μπορείτε να χρησιμοποιήσετε το `SaveFormat` επιλογές για να καθορίσετε την επιθυμητή μορφή εξόδου κατά την αποθήκευση της παρουσίασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

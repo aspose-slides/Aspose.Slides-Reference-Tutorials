@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ chuẩn trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ chuẩn trong Java Slides
 
@@ -248,11 +241,3 @@ Bạn có thể tùy chỉnh tiêu đề biểu đồ thêm nữa bằng cách s
 ### Làm thế nào để lưu biểu đồ sang định dạng tệp khác?
 
 Để lưu biểu đồ vào một định dạng tệp khác, hãy thay đổi `SaveFormat` tham số trong `pres.save()` phương pháp này sang định dạng mong muốn (ví dụ: PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट प्रेजेंटेशन को अनुकूलित करें: .NET के लिए Aspose.Slides का उपयोग करके एम्बेडेड फ़ॉन्ट्स को संपीड़ित करें
 ## प्रदर्शन अनुकूलन गाइड
 **यूआरएल**: ऑप्टिमाइज़-पावरपॉइंट-एस्पोज-स्लाइड्स-नेट
@@ -145,11 +140,3 @@ Aspose.Slides के साथ प्रदर्शन को अनुकू�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपने प्रेजेंटेशन वर्कफ़्लो को सरल बनाने के लिए Aspose.Slides for .NET आज़माएँ। अपनी सफलता की कहानियाँ साझा करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

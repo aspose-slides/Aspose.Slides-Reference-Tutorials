@@ -65,10 +65,6 @@ url: /ar/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تكبير الشريحة في PowerPoint باستخدام Aspose.Slides for Java – دليل
 
 ## المقدمة
@@ -254,10 +250,3 @@ presentation.getViewProperties().getNotesViewProperties().setScale(100);
 - [كيفية تغيير عرض شريحة Master في PowerPoint برمجيًا باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [إنشاء صور مصغرة لملاحظات شرائح PowerPoint باستخدام Aspose.Slides for Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [كيفية تحويل شريحة PowerPoint إلى PDF مع الملاحظات باستخدام Aspose.Slides for Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

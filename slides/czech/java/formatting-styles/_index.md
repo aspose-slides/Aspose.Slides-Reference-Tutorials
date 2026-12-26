@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro formátování a stylování PowerPointu pro Aspose.Slides v Javě
 
 Naučte se, jak vytvářet profesionálně stylizované prezentace v PowerPointu s našimi tutoriály o formátování v Javě pro Aspose.Slides. Tyto komplexní průvodce ukazují, jak používat a spravovat témata prezentací, pracovat s barevnými schématy, implementovat konzistentní styling a programově ovládat prvky rozvržení. Každý tutoriál obsahuje praktické příklady kódu v Javě, které ukazují, jak vytvářet vizuálně přitažlivé snímky s konzistentním formátováním, které vylepšuje prezentaci informací a zachovává identitu značky.
@@ -77,11 +72,3 @@ Naučte se, jak nastavit barvy pozadí snímků v prezentacích v PowerPointu po
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

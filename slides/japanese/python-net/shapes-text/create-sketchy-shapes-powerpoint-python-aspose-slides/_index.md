@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonとAspose.Slidesを使ってPowerPointでスケッチ風の図形を作成する方法
 
 ## 導入
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを調べて、Aspose.Slides for Python に関する理解と能力を深めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

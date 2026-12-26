@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε ένα γράφημα γραμμών με δείκτες σε C# χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - Πειραματιστείτε με διαφορετικούς τύπους γραφημάτων που είναι διαθέσιμοι στο Aspose.Slides.
 - Προσαρμόστε την εμφάνιση των γραφημάτων για καλύτερο οπτικό αποτέλεσμα.
 - Εξερευνήστε την πρόσθετη τεκμηρίωση στο Aspose.Slides για πιο προηγμένες λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u een macro-hyperlinkklik instelt in Aspose.Slides voor .NET
-
 
 In de wereld van moderne softwareontwikkeling is het creëren van dynamische en interactieve presentaties een belangrijk aspect. Aspose.Slides voor .NET is een krachtige bibliotheek waarmee u naadloos met presentaties kunt werken. Of u nu een zakelijke presentatie of een educatieve diavoorstelling maakt, de mogelijkheid om macro-hyperlinkkliks in te stellen kan de gebruikerservaring aanzienlijk verbeteren. In deze stapsgewijze handleiding leiden we u door het proces van het instellen van een macro-hyperlinkklik met Aspose.Slides voor .NET. 
 
@@ -114,11 +107,3 @@ Ja, u kunt het uiterlijk van de AutoVorm aanpassen door de eigenschappen ervan a
 
 ### Waar kan ik hulp of ondersteuning krijgen voor Aspose.Slides voor .NET?
 Als u problemen ondervindt of vragen heeft, kunt u hulp zoeken op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

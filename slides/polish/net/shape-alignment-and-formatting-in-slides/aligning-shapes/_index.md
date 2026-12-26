@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie wyrównywania kształtów za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -90,11 +84,3 @@ Oczywiście! Aspose.Slides udostępnia metody równomiernego rozmieszczania kszt
 Aspose.Slides for .NET jest przeznaczony przede wszystkim dla aplikacji Windows, ale Aspose udostępnia również biblioteki dla Java i innych platform.
 ### Jak mogę uzyskać dalszą pomoc lub wsparcie?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia społeczności i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatanimációs effektek elérése Pythonban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -155,11 +150,3 @@ További információkért és további tájékozódásért:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ennek az oktatóanyagnak a követésével szilárd alapot kapsz ahhoz, hogy prezentációs animációkkal dolgozz az Aspose.Slides for Python segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

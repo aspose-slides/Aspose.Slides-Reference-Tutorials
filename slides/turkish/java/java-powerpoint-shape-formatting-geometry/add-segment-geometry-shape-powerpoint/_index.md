@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Geometri Şekline Segment Ekleme
 
 ## giriiş
@@ -86,11 +80,3 @@ Java için Aspose.Slides ücretli bir kütüphanedir, ancak bir [ücretsiz denem
 Dikdörtgenler, elipsler, çizgiler ve özel geometrik şekiller dahil olmak üzere çeşitli şekiller ekleyebilirsiniz.
 ### Java için Aspose.Slides desteğini nasıl alabilirim?
 Destek alabilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Sorularınızı sorabileceğiniz ve topluluktan ve geliştiricilerden yardım alabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

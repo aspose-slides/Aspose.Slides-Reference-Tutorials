@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 데이터 레이블 백분율 기호 설정
-
 
 ## Aspose.Slides for Java에서 데이터 레이블 설정, 백분율 기호 소개
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### 차트에 시리즈를 더 추가하려면 어떻게 해야 하나요?
 
 다음을 사용하여 차트에 추가 시리즈를 추가할 수 있습니다. `add` 방법에 대한 `IChartSeriesCollection` 물체.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

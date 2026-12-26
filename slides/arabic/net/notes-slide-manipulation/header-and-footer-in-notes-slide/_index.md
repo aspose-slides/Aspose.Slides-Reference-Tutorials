@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الرأس والتذييل في Notes باستخدام Aspose.Slides .NET
-
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية شيّقة وغنية بالمعلومات مهارةً أساسية. وكجزء من هذه العملية، قد تحتاج غالبًا إلى تضمين رؤوس وتذييلات في شرائح ملاحظاتك لتوفير سياق ومعلومات إضافية. تُعد Aspose.Slides for .NET أداةً فعّالة تُمكّنك من إدارة إعدادات الرؤوس والتذييلات في شرائح الملاحظات بسهولة. في هذا الدليل المُفصّل، سنستكشف كيفية تحقيق ذلك باستخدام Aspose.Slides for .NET.
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### هل يتوفر الدعم الفني لمستخدمي Aspose.Slides لـ .NET؟
 نعم، يمكنك العثور على الدعم والمساعدة من مجتمع Aspose والخبراء في [منتدى دعم Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

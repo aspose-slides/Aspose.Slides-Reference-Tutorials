@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中製作動畫圖表系列
 
 ## 介紹
@@ -171,11 +166,3 @@ with slides.Presentation(DOCUMENT_DIRECTORY + "charts_existing_chart.pptx") as p
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for Python 增強您的簡報並讓您的資料栩栩如生！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'image comme arrière-plan de la diapositive à l'aide d'Aspose.Slides
-
 
 Dans le monde de la conception et de l'automatisation de présentations, Aspose.Slides pour .NET est un outil puissant et polyvalent qui permet aux développeurs de manipuler facilement des présentations PowerPoint. Que vous souhaitiez créer des rapports personnalisés, des présentations époustouflantes ou automatiser la génération de diapositives, Aspose.Slides pour .NET est un atout précieux. Dans ce guide étape par étape, nous vous montrerons comment définir une image comme arrière-plan de diapositive grâce à cette bibliothèque remarquable.
 
@@ -123,11 +116,3 @@ Aspose.Slides pour .NET est principalement conçu pour les environnements Window
 ### 5. Aspose.Slides pour .NET propose-t-il une version d'essai ?
 
 Oui, vous pouvez obtenir un essai gratuit d'Aspose.Slides pour .NET sur le site Web à l'adresse [ce lien](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

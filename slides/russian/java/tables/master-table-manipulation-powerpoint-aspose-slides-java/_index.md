@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение работы с таблицами в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -249,11 +244,3 @@ public class SavePresentationToFile {
 - **Презентации по анализу данных**: Эффективное отображение сложных наборов данных.
 
 Автоматизируя эти задачи, вы экономите время и обеспечиваете единообразие своих презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

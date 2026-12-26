@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst in een SmartArt-knooppunt wijzigen met Aspose.Slides voor Java
 
 Ontdek hoe u moeiteloos de tekst binnen een specifiek knooppunt van een SmartArt-afbeelding in een PowerPoint-presentatie kunt wijzigen met behulp van **Aspose.Slides voor Java**.
@@ -173,11 +168,3 @@ Klaar om te beginnen met het automatiseren van uw presentatiebewerkingen? Implem
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Benut de kracht van Aspose.Slides voor Java en til uw PowerPoint-automatiseringsvaardigheden naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

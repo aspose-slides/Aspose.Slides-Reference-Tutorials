@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Caricamento di font esterni nelle presentazioni Python con Aspose.Slides
 
 La personalizzazione dei font può migliorare significativamente l'impatto visivo delle tue presentazioni. Questa guida completa ti insegnerà come caricare font esterni utilizzando Aspose.Slides per Python, garantendo che le tue diapositive siano professionali e uniche.
@@ -141,11 +136,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a migliorare le tue presentazioni con font personalizzati, sfruttando appieno il potenziale di Aspose.Slides per Python. Provalo e scopri come trasforma i tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

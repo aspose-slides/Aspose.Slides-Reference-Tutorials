@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение данных объекта OLE в презентации с помощью Aspose.Slides
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Slides для .NET — это мощная библиотека, кото
 Да, вы можете получить доступ к бесплатной пробной версии. [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides для .NET?
 Для поддержки и обсуждений посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

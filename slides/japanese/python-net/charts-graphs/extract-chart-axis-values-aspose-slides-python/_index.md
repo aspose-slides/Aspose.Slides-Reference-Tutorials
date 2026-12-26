@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してチャートの軸の値を抽出する方法: ステップバイステップガイド
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 - **無料トライアル:** [Asposeを無料でお試しください](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Diagramme in .NET-Präsentationen mit Aspose.Slides für eine effektive Datenvisualisierung ein
 
 ## Einführung
@@ -99,11 +94,3 @@ Lassen Sie uns die Schritte zum Erstellen und Hinzufügen eines Diagramms zu Ihr
    ```csharp
    pres.Save("YOUR_DOCUMENT_DIRECTORY\\Chart_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

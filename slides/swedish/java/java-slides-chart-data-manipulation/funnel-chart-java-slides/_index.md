@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trattdiagram i Java Slides
-
 
 ## Introduktion till att skapa ett trattdiagram i Aspose.Slides för Java
 
@@ -145,11 +138,3 @@ Du kan justera positionen och storleken på trattdiagrammet genom att ändra koo
 ### Kan jag exportera diagrammet till olika format, till exempel PDF eller bild?
 
 Ja, Aspose.Slides för Java låter dig exportera presentationen med trattdiagrammet till olika format, inklusive PDF, bildformat och mer. Du kan använda `SaveFormat` alternativ för att ange önskat utdataformat när presentationen sparas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

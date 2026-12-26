@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια στοίχιση σχήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -236,11 +231,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_align_out.pptx", slides.export.SaveForma
 
 **Ε3: Υπάρχει διαθέσιμη δωρεάν έκδοση;**
 Α: Το Aspose.Slides προσφέρει μια δωρεάν δοκιμαστική άδεια χρήσης για να εξερευνήσετε τις δυνατότητές του. Για μακροχρόνια χρήση, συνιστάται η αγορά μιας άδειας χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Presentasi sebagai HTML dengan Font Kustom Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Siap untuk mencobanya? Pelajari sumber daya di bawah ini dan mulailah menerapkan
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET hari ini, dan ubah cara Anda mengelola konversi presentasi dengan percaya diri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

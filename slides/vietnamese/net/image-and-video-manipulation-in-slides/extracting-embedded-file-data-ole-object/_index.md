@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides cho .NET - Hướng dẫn trích xuất dữ liệu đối tượng OLE
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Khám phá tài liệu Aspose.Slides [đây](https://reference.aspose.com/slides
 Có, bạn có thể nhận được phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ cho các truy vấn liên quan đến Aspose.Slides như thế nào?
 Truy cập diễn đàn hỗ trợ Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा प्रस्तुतियों में चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **स्मृति प्रबंधन**: बचना `Presentation` संसाधनों को मुक्त करने के लिए तुरंत कार्रवाई करें।
 - **चार्ट लोडिंग अनुकूलित करें**यदि संभव हो तो केवल आवश्यक चार्ट तत्वों को ही मेमोरी में लोड करें।
 - **प्रचय संसाधन**एकाधिक प्रस्तुतियों को संसाधित करते समय, संसाधन खपत को प्रभावी ढंग से प्रबंधित करने के लिए उन्हें बैचों में संभालने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Informasi Format File di Java Slides
-
 
 ## Pengantar untuk Mendapatkan Informasi Format File di Slide Java
 
@@ -121,11 +114,3 @@ Aspose.Slides untuk Java adalah pustaka komersial, tetapi menawarkan versi uji c
 ### Bagaimana saya dapat menghubungi dukungan Aspose untuk mendapatkan bantuan?
 
 Anda dapat menghubungi dukungan Aspose melalui situs web mereka. Mereka menyediakan saluran dukungan khusus untuk membantu Anda dengan pertanyaan atau masalah apa pun yang mungkin Anda hadapi saat menggunakan produk mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

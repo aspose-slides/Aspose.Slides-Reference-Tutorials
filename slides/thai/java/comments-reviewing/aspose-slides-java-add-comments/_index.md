@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มความคิดเห็นในงานนำเสนอโดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -255,11 +250,3 @@ try {
 ## บทสรุป
 
 การเพิ่มความคิดเห็นในงานนำเสนอด้วย Aspose.Slides Java เป็นวิธีที่มีประสิทธิภาพในการปรับปรุงกลไกการทำงานร่วมกันและการตอบรับ เมื่อปฏิบัติตามคู่มือนี้แล้ว คุณจะมีเครื่องมือที่จำเป็นในการจัดการความคิดเห็นในงานนำเสนออย่างมีประสิทธิภาพ เรียนรู้คุณลักษณะของ Aspose.Slides ต่อไปเพื่อปรับปรุงเวิร์กโฟลว์งานนำเสนอของคุณให้ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

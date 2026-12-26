@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengkloning Slide dengan Master Slide Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur Aspose.Slides lainnya seper
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menguji fitur di [Unduhan Aspose](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dengan forum komunitas untuk pertanyaan dan diskusi di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

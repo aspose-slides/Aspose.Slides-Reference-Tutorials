@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumları Gömülü Yazı Tipleriyle HTML'ye Dönüştürün
-
 
 Günümüzün dijital çağında, sunumları ve belgeleri çevrimiçi paylaşmak yaygın bir uygulama haline geldi. Ancak, sıklıkla ortaya çıkan bir zorluk, sunumları HTML'ye dönüştürürken yazı tiplerinizin doğru şekilde görüntülendiğinden emin olmaktır. Bu adım adım eğitim, sunumları gömülü yazı tipleriyle HTML'ye dönüştürmek için Aspose.Slides for .NET'i kullanma sürecinde size rehberlik edecek ve belgelerinizin tam olarak istediğiniz gibi görünmesini sağlayacaktır.
 
@@ -128,12 +121,3 @@ Evet, Aspose.Slides for .NET, PDF, resimler ve daha fazlası dahil olmak üzere 
 ### 5. Aspose.Slides for .NET için ek kaynakları ve desteği nerede bulabilirim?
 
 Belgeler de dahil olmak üzere çok sayıda kaynağa erişebilirsiniz. [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

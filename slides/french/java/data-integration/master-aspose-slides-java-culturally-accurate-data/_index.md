@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : Définition des cultures préférées et calcul des formules de feuille de calcul pour une précision culturelle
 
 ## Introduction
@@ -184,11 +179,3 @@ A : Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pou
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Achat**: Achetez une licence via [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**:Essayez Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

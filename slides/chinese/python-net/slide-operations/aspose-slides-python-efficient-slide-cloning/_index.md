@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 高效克隆 PowerPoint 幻灯片
 
 ### 介绍
@@ -169,11 +164,3 @@ YOUR_OUTPUT_DIRECTORY = 'YOUR_OUTPUT_DIRECTORY/'
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这份全面的指南，您现在就可以使用 Aspose.Slides for Python 高效地克隆幻灯片了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

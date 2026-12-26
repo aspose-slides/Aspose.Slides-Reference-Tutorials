@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση παρουσιάσεων PowerPoint με Python: Προσθήκη σχημάτων και κινούμενων εικόνων χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 Σε αυτό το σεμινάριο, μάθατε πώς να αυτοματοποιείτε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Τώρα μπορείτε να προσθέσετε σχήματα με κείμενο, να εφαρμόσετε εφέ κίνησης και να δημιουργήσετε διαδραστικά στοιχεία με προσαρμοσμένες κινήσεις διαδρομής. Για να εξερευνήσετε περαιτέρω αυτές τις λειτουργίες, σκεφτείτε να πειραματιστείτε με διαφορετικούς τύπους σχημάτων και εφέ κίνησης.
 
 **Επόμενα βήματα**Δοκιμάστε να εφαρμόσετε αυτές τις τεχνικές στα δικά σας έργα και μοιραστείτε τις εμπειρίες σας στα σχόλια παρακάτω!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

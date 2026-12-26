@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiekgegevens uit PowerPoint halen met Aspose.Slides en Python
 
 ## Invoering
@@ -184,11 +179,3 @@ data += "Veelgestelde vragen bijgewerkt."
 Deze uitgebreide handleiding helpt je de kracht van Aspose.Slides voor Python te benutten om grafiekgegevens efficiënt te beheren en te extraheren. Veel plezier met coderen!
 
 data += "Inhoud geoptimaliseerd."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

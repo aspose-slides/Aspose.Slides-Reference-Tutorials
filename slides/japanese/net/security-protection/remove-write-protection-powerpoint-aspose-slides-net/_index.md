@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して書き込み保護を解除し、PowerPoint プレゼンテーションのロックを解除して編集する方法
 
 ## 導入
@@ -117,11 +112,3 @@ if (presentation.ProtectionManager.IsWriteProtected)
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 presentation.Save(outputDir + "File_Without_WriteProtection_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

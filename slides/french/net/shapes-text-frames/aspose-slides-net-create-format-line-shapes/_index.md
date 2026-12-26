@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et formater des lignes dans Aspose.Slides .NET : guide étape par étape
 
 Dans le monde numérique d'aujourd'hui, créer des présentations visuellement attrayantes est crucial. Que vous soyez professionnel, enseignant ou designer, créer des diapositives dynamiques avec une mise en forme personnalisée peut considérablement enrichir votre message. Avec Aspose.Slides pour .NET, ajouter et styliser des lignes dans vos présentations devient un jeu d'enfant. Ce guide vous guidera pas à pas pour vous permettre d'acquérir une expérience pratique de cette puissante bibliothèque.
@@ -189,11 +184,3 @@ Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus
 
 3. **Comment gérer efficacement de grandes présentations ?**
    - Utilisez des structures de données efficaces, un traitement par lots et supprimez les objets après utilisation pour optimiser les performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

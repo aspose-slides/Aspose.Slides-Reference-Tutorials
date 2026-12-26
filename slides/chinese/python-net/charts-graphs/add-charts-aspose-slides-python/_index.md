@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 将图表添加到幻灯片：分步指南
 
 ## 介绍
@@ -214,11 +209,3 @@ Aspose.Slides 适用于多个平台，包括 .NET、Java 和 C++。请选择最�
 - **文档**： [Aspose 文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose 版本](https://releases.aspose.com/slides/python-net/)
 - **购买**： [Aspose 购买](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria de formas e posicionamento em slides usando Aspose.Slides
-
 
 ## Introdução
 
@@ -59,11 +52,3 @@ Aprenda a integrar com eficiência dados de equipamentos de iluminação em slid
 Aprenda a aprimorar seus slides de apresentação com dados de chanfro eficazes usando o Aspose.Slides. Um guia completo com instruções passo a passo e código de exemplo.
 ### [Ocultando formas em slides de apresentação com Aspose.Slides](./hiding-shapes/)
 Aprenda a ocultar formas em slides de apresentação usando o Aspose.Slides para .NET. Guia passo a passo com código-fonte, perguntas frequentes e práticas recomendadas para apresentações dinâmicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

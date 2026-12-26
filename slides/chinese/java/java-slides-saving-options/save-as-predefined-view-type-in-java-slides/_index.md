@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中保存为预定义视图类型
-
 
 ## Java Slides 中“另存为预定义视图类型”简介
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java 支持多种输出格式，包括 PPTX、PDF、TIFF、HTM
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多信息和文档？
 
 有关 Aspose.Slides for Java 的综合文档和参考资料，请访问文档网站： [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

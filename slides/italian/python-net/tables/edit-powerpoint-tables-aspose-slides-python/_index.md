@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere una riga e una colonna da una tabella di PowerPoint utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -165,11 +160,3 @@ Ora hai imparato come rimuovere righe e colonne specifiche dalle tabelle in Powe
 - **Forum di supporto**: Per domande, visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11).
 
 Intraprendi oggi stesso il tuo viaggio per automatizzare le modifiche alle presentazioni di PowerPoint sfruttando Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

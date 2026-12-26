@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Vytváření a přizpůsobení SmartArt
 
 Využijte sílu Aspose.Slides v Javě k vytváření poutavých prezentací bezproblémovou integrací obrázků SmartArt. Postupujte podle tohoto komplexního tutoriálu a načtěte, připravte, přidejte, upravte a uložte prezentaci se SmartArt pomocí Aspose.Slides pro Javu.
@@ -219,11 +214,3 @@ A: Na vašem počítači je potřeba nainstalovaný Java Development Kit (JDK). 
 
 **Otázka: Mohu tuto příručku použít pro komerční projekty?**
 A: Ano, ale pokud plánujete distribuovat nebo prodávat aplikace pomocí jejich knihovny, zajistěte dodržování licenčních podmínek společnosti Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

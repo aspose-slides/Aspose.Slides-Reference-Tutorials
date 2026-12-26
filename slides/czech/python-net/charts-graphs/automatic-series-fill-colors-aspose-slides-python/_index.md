@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak automaticky nastavit barvy výplně řad v grafech pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -162,11 +157,3 @@ Vyzkoušejte tyto techniky a uvidíte, kolik času a úsilí můžete ušetřit!
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Žádost o dočasný přístup](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

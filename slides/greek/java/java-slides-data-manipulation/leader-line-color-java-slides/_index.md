@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρώμα γραμμής Leader σε διαφάνειες Java
-
 
 ## Εισαγωγή στο χρώμα γραμμής οδηγού στο Aspose.Slides για Java
 
@@ -124,11 +117,3 @@ pres.save(outPath, SaveFormat.Pptx);
 ### Μπορώ να χρησιμοποιήσω το Aspose.Slides για Java με άλλες βιβλιοθήκες και πλαίσια Java;
 
 Ναι, μπορείτε να ενσωματώσετε το Aspose.Slides για Java με άλλες βιβλιοθήκες και πλαίσια Java, όπως απαιτείται για το έργο σας. Το Aspose.Slides παρέχει API για εργασία με διάφορες λειτουργίες του PowerPoint, καθιστώντας δυνατό τον συνδυασμό του με άλλα εργαλεία και τεχνολογίες για τη δημιουργία ισχυρών εφαρμογών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

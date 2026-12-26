@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Thuộc tính Trình bày
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Có, bạn có thể khám phá các chức năng của Aspose.Slides bằng cá
 Đối với bất kỳ thắc mắc hoặc hỗ trợ nào, bạn có thể truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11), nơi các chuyên gia và cộng đồng luôn sẵn sàng giúp đỡ.
 ### Tôi có thể xin giấy phép tạm thời cho Aspose.Slides không?
 Có, giấy phép tạm thời có sẵn cho mục đích đánh giá hoặc thử nghiệm. Bạn có thể có được giấy phép tạm thời từ [trang mua hàng](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

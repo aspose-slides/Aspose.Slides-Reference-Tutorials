@@ -72,10 +72,6 @@ url: /cs/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte bublinový graf PowerPoint s Aspose.Slides pro Java
 
 ## Úvod
@@ -252,11 +248,3 @@ A: Rozhodně. Můžete přizpůsobit barvy, písma, okraje a popisky dat pomocí
 - [Jak přidat graf do PowerPointu pomocí Aspose.Slides pro Java: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java vytvořit PowerPoint graf pomocí Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Vytvořit PowerPoint graf v Javě – Uložit prezentace s grafy pomocí Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

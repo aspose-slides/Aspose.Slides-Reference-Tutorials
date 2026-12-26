@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo và chỉnh sửa PowerPoint SmartArt bằng Python bằng Aspose.Slides
 ## Giới thiệu
 Bạn đang muốn nâng cao bài thuyết trình PowerPoint của mình bằng cách tự động hóa đồ họa SmartArt? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Python, một thư viện mạnh mẽ giúp đơn giản hóa việc tự động hóa Microsoft Office. Đến cuối hướng dẫn này, bạn sẽ biết cách thêm và sửa đổi các nút trong sơ đồ SmartArt một cách dễ dàng.
@@ -135,11 +130,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

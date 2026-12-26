@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una chiamata a forma di ciambella in Java Slides
-
 
 ## Introduzione all'aggiunta di un callout a forma di ciambella in Java Slides utilizzando Aspose.Slides per Java
 
@@ -188,11 +181,3 @@ Sì, puoi aggiungere tutti i punti dati necessari al grafico ad anello. È suffi
 ### Come posso regolare la posizione e le dimensioni del grafico ad ciambella sulla diapositiva?
 
 È possibile modificare la posizione e la dimensione del grafico ad anello modificando i parametri nel `addChart` metodo. I quattro numeri in quel metodo corrispondono rispettivamente alle coordinate X e Y dell'angolo in alto a sinistra del grafico e alla sua larghezza e altezza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

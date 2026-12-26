@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp i zapisywanie obrazów w prezentacjach za pomocą Aspose.Slides Java
 
 dzisiejszym cyfrowym świecie skuteczne zarządzanie treścią prezentacji jest kluczowe dla jasnego i wydajnego przekazywania informacji. Ten samouczek zawiera kompleksowy przewodnik dotyczący korzystania z Aspose.Slides for Java w celu uzyskiwania dostępu, zapisywania i optymalizacji obrazów z prezentacji.
@@ -177,11 +172,3 @@ Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji As
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

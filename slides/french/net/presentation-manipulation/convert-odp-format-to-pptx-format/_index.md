@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir le format ODP en format PPTX
-
 
 À l'ère du numérique, la conversion de formats de documents est devenue une nécessité. Face à la recherche constante de compatibilité et de flexibilité pour les entreprises et les particuliers, la possibilité de convertir différents formats de fichiers est un atout précieux. Si vous souhaitez convertir des fichiers du format ODP (OpenDocument Presentation) au format PPTX (PowerPoint Presentation) avec .NET, vous êtes au bon endroit. Dans ce tutoriel étape par étape, nous allons découvrir comment réaliser cette tâche avec Aspose.Slides pour .NET.
 
@@ -91,11 +84,3 @@ Oui, vous pouvez obtenir un support technique et une assistance de la communaut�
 ### 5. Puis-je obtenir une licence temporaire pour Aspose.Slides pour .NET ?
 
 Oui, vous pouvez obtenir une licence temporaire à des fins de test et d'évaluation. En savoir plus [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

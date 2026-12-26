@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में कस्टम स्टार आकार बनाएँ
 ## परिचय
 आकर्षक पावरपॉइंट प्रेजेंटेशन बनाने में अक्सर कस्टम शेप शामिल होते हैं जो ध्यान आकर्षित करते हैं और आपके संदेश को प्रभावी ढंग से व्यक्त करते हैं। यदि आप जावा का उपयोग करके अपनी स्लाइड्स में अद्वितीय स्टार-आकार के पथ शामिल करना चाहते हैं, तो यह ट्यूटोरियल आपको शक्तिशाली Aspose.Slides लाइब्रेरी के साथ प्रक्रिया के माध्यम से मार्गदर्शन करेगा।
@@ -164,11 +159,3 @@ A3: स्लाइड्स का उपयोग करके लूप क�
 
 **प्रश्न 4: मैं तारे के आकार का रंग कैसे बदल सकता हूँ?**
 A4: आकृति बनाने के बाद रंगों और शैलियों को अनुकूलित करने के लिए Aspose.Slides की भरण प्रारूप सेटिंग्स का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الوصول إلى أشكال SmartArt ومعالجتها في عرض تقديمي باستخدام Aspose.Slides لـ Java
 ## مقدمة
 هل ترغب في التعامل مع أشكال SmartArt والوصول إليها برمجيًا في عروض PowerPoint التقديمية باستخدام Java؟ باستخدام الأدوات المناسبة، يمكنك بسهولة تحديد هذه العناصر الرسومية والتفاعل معها، مما يعزز وظائف شرائحك وجمالها. يوضح هذا الدليل كيفية الاستفادة من Aspose.Slides لـ Java لتحقيق هذه المهمة بكفاءة.
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **نسخة تجريبية مجانية:** https://releases.aspose.com/slides/java/
 - **رخصة مؤقتة:** https://purchase.aspose.com/temporary-license/
 - **يدعم:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

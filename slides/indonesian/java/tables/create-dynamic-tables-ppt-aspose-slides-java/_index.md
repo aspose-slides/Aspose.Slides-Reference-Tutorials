@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Tabel Dinamis di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 
 Dalam dunia yang digerakkan oleh data saat ini, kemampuan untuk membuat presentasi yang menarik secara visual dapat meningkatkan penyampaian pesan Anda secara signifikan. Baik Anda menyajikan laporan penjualan atau pembaruan proyek, pengorganisasian informasi ke dalam tabel yang dinamis memastikan kejelasan dan komunikasi yang efektif. Panduan langkah demi langkah ini akan memandu Anda menggunakan Aspose.Slides untuk Java untuk membuat dan memformat tabel dalam slide PowerPoint dengan mudah.
@@ -222,11 +217,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memformat tabel di P
 ## Sumber daya
 - [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Rilis Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

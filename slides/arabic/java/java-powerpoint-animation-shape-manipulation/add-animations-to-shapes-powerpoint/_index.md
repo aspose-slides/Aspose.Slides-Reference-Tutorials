@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة الرسوم المتحركة إلى الأشكال في PowerPoint
 
 ## مقدمة
@@ -116,11 +110,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 يمكنك إضافة رسوم متحركة مختلفة إلى أشكال متعددة عن طريق تكرار الخطوات لكل شكل وتحديد تأثيرات مختلفة حسب الحاجة.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 تحقق من [التوثيق](https://reference.aspose.com/slides/java/) و [منتدى الدعم](https://forum.aspose.com/c/slides/11) لمزيد من الأمثلة والمساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

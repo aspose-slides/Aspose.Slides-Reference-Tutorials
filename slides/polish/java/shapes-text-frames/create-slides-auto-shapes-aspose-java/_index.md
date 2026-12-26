@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie slajdów programu PowerPoint z Autokształtami przy użyciu Aspose.Slides dla języka Java
 ## Wstęp
 Tworzenie dynamicznych prezentacji programowo może zaoszczędzić czas i zwiększyć spójność między projektami. Niezależnie od tego, czy automatyzujesz raporty, czy generujesz slajdy w locie, opanowanie tworzenia slajdów w Javie jest nieocenione. Ten przewodnik przeprowadzi Cię przez tworzenie katalogów, generowanie prezentacji PowerPoint, dodawanie Autokształtów, formatowanie tekstu za pomocą wypunktowań i zapisywanie swojej pracy za pomocą Aspose.Slides dla Javy.
@@ -147,11 +142,3 @@ Aby uzyskać bardziej szczegółowe informacje i pomoc:
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Pobieranie Aspose](https://releases.aspose.com/slides/java/) & [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Zadaj pytanie na forum Aspose](https://forum.aspose.com/c/slides/11)
 Eksperymentuj z tymi technikami i odkryj, jak mogą pasować do Twoich projektów. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

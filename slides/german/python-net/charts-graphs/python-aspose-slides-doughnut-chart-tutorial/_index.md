@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Ringdiagramme in Python mit Aspose.Slides: Eine Schritt-für-Schritt-Anleitung
 
 Im Bereich der Datenvisualisierung kann die effektive Darstellung von Informationen das Verständnis und die Entscheidungsfindung erheblich beeinflussen. Ob Sie eine Geschäftspräsentation erstellen oder komplexe Datensätze analysieren, Diagramme sind unverzichtbare Werkzeuge. Ringdiagramme bieten unter den verschiedenen Diagrammtypen eine ansprechende Möglichkeit, proportionale Daten mit einem intuitiven Loch in der Mitte darzustellen. Diese Schritt-für-Schritt-Anleitung führt Sie durch die Erstellung eines Ringdiagramms in Python mit Aspose.Slides – einer leistungsstarken Bibliothek zur Bearbeitung von Präsentationen.
@@ -179,11 +174,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Python dyn
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

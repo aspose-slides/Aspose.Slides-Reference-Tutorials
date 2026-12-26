@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj linię w kształcie strzałki w programie PowerPoint
 
 ## Wstęp
@@ -84,11 +78,3 @@ Możesz przejrzeć dokumentację, pobrać bibliotekę i uzyskać dostęp do for�
 Dokumentacja: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)
 Pobierać: [Aspose.Slides dla Java Pobierz](https://releases.aspose.com/slides/java/)
 Wsparcie: [Aspose.Slides dla forum wsparcia Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

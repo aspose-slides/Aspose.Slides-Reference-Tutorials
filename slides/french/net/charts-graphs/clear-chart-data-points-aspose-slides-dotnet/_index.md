@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effacer les points de données des séries de graphiques dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -153,11 +148,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'implémenter la solut
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités de base.
 - **Permis temporaire**: Débloquez temporairement toutes les fonctionnalités via ceci [lien](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la communauté et obtenez de l'aide sur leurs [forum d'assistance](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

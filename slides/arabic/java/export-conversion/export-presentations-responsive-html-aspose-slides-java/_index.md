@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير عروض PowerPoint إلى HTML متجاوب باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -176,11 +171,3 @@ public class ExportToHTMLWithResponsiveLayout {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل الشامل، أنت جاهز لبدء تصدير عروضك التقديمية إلى تنسيقات HTML متجاوبة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

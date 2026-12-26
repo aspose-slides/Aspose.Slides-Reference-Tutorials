@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение внешней тени в PowerPoint с помощью Java
 
 ## Введение
@@ -129,11 +123,3 @@ presentation.save("output.pptx", SaveFormat.Pptx);
 
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Вы можете обратиться к [документация](https://reference.aspose.com/slides/java/) для получения подробных ссылок на API и изучения [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

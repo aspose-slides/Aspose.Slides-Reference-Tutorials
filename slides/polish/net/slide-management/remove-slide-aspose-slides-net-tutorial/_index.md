@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć slajd w .NET za pomocą Aspose.Slides: przewodnik krok po kroku
 
 ## Wstęp
@@ -155,11 +150,3 @@ Gotowy na automatyzację edycji slajdów? Spróbuj i zobacz różnicę!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

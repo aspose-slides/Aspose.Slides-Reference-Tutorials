@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で円グラフを作成し、カスタマイズする方法
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Slides for .NET を使用して PowerPoint で円グラフを作成およ
    - 使用 `IsColorVaried` 上の `ParentSeriesGroup` さまざまなスライスカラーを有効にします。
 3. **多くのグラフを処理するときにプレゼンテーションが遅くなる場合はどうすればよいですか?**
    - データの複雑さを軽減し、可能な場合はチャート オブジェクトを再利用して最適化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение длительности затухания звука в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -178,11 +173,3 @@ A: Aspose.Slides позволяет вам устанавливать свойс
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для Java, вы можете создавать динамичные и увлекательные презентации с профессиональными звуковыми переходами. Погрузитесь глубже в возможности библиотеки, чтобы раскрыть ее полный потенциал.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

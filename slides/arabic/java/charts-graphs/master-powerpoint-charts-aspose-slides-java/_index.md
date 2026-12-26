@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مخططات PowerPoint في Java: Aspose.Slides لتحسين العروض التقديمية الديناميكية
 
 ## مقدمة
@@ -187,11 +182,3 @@ try {
 - **الشراء والترخيص:** [شراء Aspose.Slides](https://purchase.aspose.com/buy) أو [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **نسخة تجريبية مجانية:** [جربه الآن](https://releases.aspose.com/slides/java/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

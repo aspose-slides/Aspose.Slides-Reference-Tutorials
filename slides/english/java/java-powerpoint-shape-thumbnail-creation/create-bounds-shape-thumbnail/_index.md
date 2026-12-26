@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-shape-thumbnail-creation/create-bounds-shape-thumbnail/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Bounds Shape Thumbnail
 
 ## Introduction
@@ -65,11 +59,3 @@ Yes, you can adjust the properties of the thumbnail images, such as size and qua
 Yes, Aspose.Slides for Java provides extensive functionality for working with PowerPoint presentations, including slide manipulation, text extraction, and chart generation.
 ### Is there a trial version available for Aspose.Slides for Java?
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

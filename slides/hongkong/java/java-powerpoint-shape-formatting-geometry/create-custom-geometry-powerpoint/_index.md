@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立自訂幾何圖形
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Slides for Java 提供免費試用。如需延長使用時間，您需要
 除了安裝 JDK 並在專案中包含 Aspose.Slides 庫之外，不需要任何特殊設定。
 ### 我可以在哪裡獲得 Aspose.Slides 的支援？
 您可以從 [Aspose.Slides 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

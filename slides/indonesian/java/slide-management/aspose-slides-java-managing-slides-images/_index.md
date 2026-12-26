@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Panduan Lengkap untuk Mengelola Slide dan Gambar Secara Efektif
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Kini Anda memiliki dasar yang kuat untuk mengelola slide dan gambar menggunakan 
    - Ya, Anda dapat membuka, mengedit, dan menyimpan file PPTX yang ada menggunakan Aspose.Slides.
 3. **Bagaimana cara menangani berkas gambar berukuran besar?**
    - Optimalkan gambar Anda dengan mengubah ukurannya untuk meningkatkan kinerja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

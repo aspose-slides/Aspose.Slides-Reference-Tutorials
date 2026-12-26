@@ -65,11 +65,6 @@ url: /id/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kustomisasi Diagram dalam Presentasi .NET Menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -245,17 +240,8 @@ Anda kini memiliki panduan lengkap, dari awal hingga akhir, tentang cara **menam
 **Diuji Dengan:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Diagram Kolom Bertumpuk Berbasis Persentase di .NET menggunakan Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Penguasaan Pembuatan dan Manipulasi Seri Diagram dengan Aspose.Slides .NET untuk Visualisasi Data yang Efektif](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Menghapus Titik Data Seri Diagram Spesifik dengan Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

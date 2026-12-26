@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Renkli Görüntüleri Siyah Beyaz TIFF'e Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -148,11 +143,3 @@ Artık Aspose.Slides for .NET kullanarak bir sunumdaki renkli görüntüleri siy
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile yolculuğunuza başlayın ve uygulamalarınız için güçlü görüntü işleme yeteneklerinin kilidini bugün açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Tablolarındaki En Boy Oranını Kilitleme: Kapsamlı Bir Kılavuz
 ## giriiş
 Günümüzün dinamik sunum dünyasında, profesyonel görünümlü slaytlar sunmak için tutarlı bir tasarım sürdürmek çok önemlidir. Geliştiricilerin C# kullanarak PowerPoint ile çalışırken karşılaştıkları yaygın zorluklardan biri, en boy oranlarını koruyarak tablo şekillerini ayarlamaktır. Bu kılavuz, Aspose.Slides .NET kullanarak bir PowerPoint sunumunda bir tablo şeklinin en boy oranının nasıl kilitleneceğini veya kilidinin nasıl açılacağını gösterir ve tablolarınızın her seferinde mükemmel görünmesini sağlar.
@@ -108,11 +103,3 @@ C5: Sadece gerekli öğeleri işleyerek optimizasyon yapın ve uygun imha desenl
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 Aspose.Slides ile profesyonel sunumlar oluşturma yolculuğunuza çıkın ve tüm güçlü özelliklerini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

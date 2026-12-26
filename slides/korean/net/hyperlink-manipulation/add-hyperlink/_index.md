@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 .NET에서 슬라이드에 하이퍼링크 추가
-
 
 디지털 프레젠테이션에서는 상호작용성이 핵심입니다. 슬라이드에 하이퍼링크를 추가하면 프레젠테이션을 더욱 매력적이고 유익하게 만들 수 있습니다. Aspose.Slides for .NET은 파워포인트 프레젠테이션을 프로그래밍 방식으로 만들고, 수정하고, 조작할 수 있는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 슬라이드에 하이퍼링크를 추가하는 방법을 보여줍니다. 
 
@@ -114,11 +107,3 @@ Aspose.Slides는 액션 버튼, 멀티미디어 요소, 애니메이션을 포�
 ### 5. Aspose.Slides를 다른 프로그래밍 언어에서도 사용할 수 있나요?
 
 네, Aspose.Slides는 Java와 Python을 포함한 다양한 프로그래밍 언어로 제공됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

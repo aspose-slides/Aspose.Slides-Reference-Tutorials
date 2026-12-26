@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en formaterad rektangel i PowerPoint
 
 ## Introduktion
@@ -99,11 +93,3 @@ Du kan ladda ner en gratis testversion av Aspose.Slides för Java från [här](h
 Ja, att göra sig av med `Presentation` objektet hjälper till att frigöra resurser och undvika minnesläckor.
 ### Var kan jag hitta dokumentationen för Aspose.Slides för Java?
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

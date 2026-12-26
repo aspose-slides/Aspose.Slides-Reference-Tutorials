@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel：OLE 对象框架完整指南
 
 ## 介绍
@@ -22,7 +17,6 @@
 - 使用自定义图标图像替换默认图标图像的技术。
 - 设置 OLE 对象图标标题的方法，以提高清晰度和显示质量。
   
-
 在深入研究代码之前，让我们先概述一下您开始所需的内容。
 
 ## 先决条件
@@ -211,11 +205,3 @@ using (Presentation pres = new Presentation()) {
    - 虽然您可以与嵌入的文档进行交互，但编辑需要打开原始文件格式。
 5. **我可以在没有许可证的情况下使用 Aspose.Slides for .NET 吗？**
    - 您可以尝试有限制的操作；获得许可证可以删除水印并解锁全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

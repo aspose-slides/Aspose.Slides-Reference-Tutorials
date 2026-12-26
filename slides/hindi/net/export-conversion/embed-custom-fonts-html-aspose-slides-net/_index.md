@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके HTML में कस्टम फ़ॉन्ट्स कैसे एम्बेड करें
 
 ## परिचय
@@ -119,11 +114,3 @@ A5: Aspose.Slides वर्तमान में संपूर्ण प्�
 - **मुफ्त परीक्षण**: पर उपलब्ध निःशुल्क परीक्षण के साथ आरंभ करें [Aspose रिलीज़ पेज](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

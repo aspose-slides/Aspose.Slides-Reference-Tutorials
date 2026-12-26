@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentáció tulajdonságainak módosítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -167,11 +162,3 @@ A: Győződjön meg az érvényes fájlelérési utakat, és a gyakori problém�
 - **Támogatási fórum:** [Aspose támogatási fórumok](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PowerPoint-bemutatók automatizálásának és fejlesztésének útját még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

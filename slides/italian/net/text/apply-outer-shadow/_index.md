@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare testo con effetti ombra interna in PowerPoint
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modifica programmatica di presentazioni PowerPoint. Questo esempio illustra come creare testo con effetti di ombreggiatura interna per ottenere uno stile professionale in stile WordArt nelle diapositive. Gli effetti di ombreggiatura interna aggiungono profondità e dimensione al testo, facendolo risaltare e migliorando l'aspetto visivo delle presentazioni.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides tramite NuGet Package Manager:
@@ -44,11 +33,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modific
 3. Fare riferimento alla documentazione API:
    - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
    - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

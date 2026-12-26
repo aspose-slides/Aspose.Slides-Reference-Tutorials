@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des effets d'ombre extérieure dans Java PowerPoint
 
 ## Introduction
@@ -122,11 +116,3 @@ Oui, vous pouvez utiliser Aspose.Slides pour Java avec n’importe quel IDE Java
 Vous pouvez obtenir un permis temporaire auprès du [Site Web d'Aspose](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.Slides ?
 Vous pouvez trouver plus d'exemples et une documentation détaillée sur le [Page de documentation d'Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

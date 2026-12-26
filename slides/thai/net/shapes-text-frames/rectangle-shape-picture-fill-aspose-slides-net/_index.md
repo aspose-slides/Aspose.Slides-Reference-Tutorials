@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปสี่เหลี่ยมผืนผ้าที่เต็มไปด้วยรูปภาพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 การสร้างงานนำเสนอ PowerPoint ที่มีภาพสวยงามถือเป็นสิ่งสำคัญในโลกดิจิทัลในปัจจุบัน ซึ่งการดึงดูดความสนใจของผู้ฟังสามารถส่งผลต่อประสิทธิผลของข้อความของคุณได้อย่างมาก ไม่ว่าคุณจะกำลังเตรียมการประชุมทางธุรกิจหรือการบรรยายทางวิชาการ การเพิ่มกราฟิก เช่น รูปทรงที่เต็มไปด้วยรูปภาพลงในสไลด์สามารถทำให้สไลด์น่าสนใจและน่าจดจำมากขึ้น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มรูปทรงสี่เหลี่ยมผืนผ้าที่เต็มไปด้วยรูปภาพโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/net/)
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

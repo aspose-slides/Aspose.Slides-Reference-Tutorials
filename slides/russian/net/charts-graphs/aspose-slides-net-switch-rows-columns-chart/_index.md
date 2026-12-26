@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Переключение строк и столбцов в диаграммах с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -183,11 +178,3 @@ A5: Вы можете обратиться за помощью через [Фо�
 - **Лицензии на покупку и пробную версию:** Информация доступна на [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/slides/net/).
 
 Это подробное руководство поможет вам эффективно переключать строки и столбцы в диаграммах с помощью Aspose.Slides для .NET, расширяя возможности представления данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

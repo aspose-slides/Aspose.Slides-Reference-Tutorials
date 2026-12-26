@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare lo stato di visualizzazione normale della presentazione utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -178,11 +173,3 @@ Hai imparato a configurare lo stato di visualizzazione normale in Aspose.Slides 
 - **Acquistare**: Per l'acquisto della licenza, visitare [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Inizia con una prova a [Prove gratuite di Aspose](https://releases.aspose.com/slides/java/).
 - **Supporto**: Unisciti al [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11) per supporto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

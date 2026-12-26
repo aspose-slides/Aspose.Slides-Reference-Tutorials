@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 优化 PowerPoint 网格：分步指南
 ## 介绍
 您是否想摆脱 PowerPoint 幻灯片默认间距的限制？实现最佳网格属性可以显著提升您的演示文稿，使其更具影响力和专业性。本教程将指导您使用 Aspose.Slides for Python 优化幻灯片网格属性。
@@ -120,11 +115,3 @@ Aspose.Slides 可以与 Pandas 等数据分析工具集成，用于动态幻灯�
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 利用这些资源来增强您使用 Aspose.Slides Python 对 PowerPoint 演示文稿的掌握！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

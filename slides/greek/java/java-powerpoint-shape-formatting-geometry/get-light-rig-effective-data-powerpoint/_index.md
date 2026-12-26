@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτήστε αποτελεσματικά δεδομένα από ελαφρύ εξοπλισμό στο PowerPoint
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@ System.out.println("Direction: " + threeDEffectiveData.getLightRig().getDirectio
 Η τεκμηρίωση είναι διαθέσιμη στη διεύθυνση [αυτός ο σύνδεσμος](https://reference.aspose.com/slides/java/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Μπορείτε να λάβετε υποστήριξη από το φόρουμ υποστήριξης του Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

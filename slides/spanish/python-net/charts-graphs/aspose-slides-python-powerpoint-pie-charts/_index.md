@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree gráficos circulares de PowerPoint con Aspose.Slides para Python
 
 **Categoría:** Gráficos y tablas
@@ -211,11 +206,3 @@ Siguiendo esta guía, has aprendido a crear un gráfico circular en PowerPoint c
 - "Aspose.Slides para Python"
 - "Gráfico circular de PowerPoint"
 - Gráficos de PowerPoint en Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

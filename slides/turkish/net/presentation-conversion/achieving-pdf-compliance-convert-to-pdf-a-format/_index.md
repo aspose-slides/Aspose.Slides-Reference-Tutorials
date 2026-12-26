@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'i Aspose.Slides for .NET ile PDF/A'ya dönüştürün
-
 
 # Aspose.Slides for .NET ile PDF Uyumluluğu Nasıl Sağlanır
 
@@ -107,11 +100,3 @@ Evet, geçici lisanslar da dahil olmak üzere lisanslama seçeneklerini şu adre
 
 ### Herhangi bir sorunla karşılaşırsam Aspose.Slides for .NET için desteği nerede bulabilirim?
 Sorularınız varsa veya sorunlarla karşılaşırsanız, yardım ve destek alabilirsiniz. [Aspose.Slides forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

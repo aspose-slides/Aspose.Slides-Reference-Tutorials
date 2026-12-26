@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 레이아웃 형식에 액세스하기
 
 ## 소개
@@ -168,11 +163,3 @@ A5: 필요에 따라 슬라이드를 로딩하고, 스트림을 사용하고, �
 - **무료 체험**: [시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

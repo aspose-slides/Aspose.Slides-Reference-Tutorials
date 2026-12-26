@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션에 원형 차트를 만들고 추가하는 방법
 ## 소개
 매력적인 프레젠테이션을 만드는 데는 텍스트만으로는 부족할 때가 많습니다. 차트와 같은 시각적 요소는 데이터 스토리텔링의 효과를 크게 향상시킬 수 있습니다. PowerPoint 프레젠테이션에 프로그래밍 방식으로 동적 원형 차트를 추가하려면 **.NET용 Aspose.Slides** 이 작업을 원활하고 효율적으로 수행할 수 있도록 도와주는 강력한 도구입니다. 이 튜토리얼에서는 프레젠테이션 슬라이드에 원형 차트를 추가하고 외부 데이터 원본을 사용하여 구성하는 방법을 안내합니다.
@@ -130,11 +125,3 @@ Aspose.Slides를 통합하면 다양한 도메인에서 프레젠테이션 제�
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 오늘부터 Aspose.Slides를 프로젝트에 통합하여 PowerPoint 프레젠테이션을 향상시키고 자동화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

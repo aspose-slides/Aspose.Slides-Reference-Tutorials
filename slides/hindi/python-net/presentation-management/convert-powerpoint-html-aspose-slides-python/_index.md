@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python का उपयोग करके PowerPoint को HTML में बदलें: एम्बेडेड छवियों के साथ या बिना
 
 ## परिचय
@@ -190,11 +185,3 @@ A1: हां, Aspose.Slides for Python विभिन्न विकल्प
 
 **प्रश्न 2: रूपांतरण करते समय मैं बड़ी प्रस्तुतियों को कुशलतापूर्वक कैसे संभालूँ?**
 A2: रूपांतरण से पहले छवियों को अनुकूलित करें और जहां संभव हो बैच प्रोसेसिंग का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj liczenie slajdów programu PowerPoint w Pythonie za pomocą Aspose.Slides
 
 ## Jak otwierać i liczyć slajdy w prezentacji PowerPoint za pomocą Aspose.Slides dla Pythona
@@ -146,11 +141,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdróż to rozwiązanie i zobacz mo
 - **Bezpłatna wersja próbna:** [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

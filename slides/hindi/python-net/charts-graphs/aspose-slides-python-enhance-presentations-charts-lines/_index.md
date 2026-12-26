@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएँ: Aspose.Slides का उपयोग करके चार्ट और कस्टम लाइन्स जोड़ें
 ## पायथन के लिए Aspose.Slides के साथ पावरपॉइंट प्रेजेंटेशन में चार्ट और कस्टम लाइन कैसे जोड़ें
 इस व्यापक गाइड में आपका स्वागत है, जहाँ हम यह पता लगाएँगे कि आप Aspose.Slides for Python का उपयोग करके चार्ट और कस्टम लाइन जोड़कर अपने PowerPoint प्रेजेंटेशन को कैसे बदल सकते हैं। चाहे आप डेटा विश्लेषक हों, व्यावसायिक पेशेवर हों या शिक्षक हों, चार्ट जैसे विज़ुअल तत्वों के साथ प्रेजेंटेशन को बेहतर बनाना प्रभावी संचार के लिए महत्वपूर्ण है। इस ट्यूटोरियल में, आप क्लस्टर किए गए कॉलम चार्ट जोड़ने और अपनी स्लाइड में अतिरिक्त ग्राफ़िकल सुविधाओं के साथ उन्हें कस्टमाइज़ करने की चरण-दर-चरण प्रक्रिया सीखेंगे।
@@ -182,11 +177,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - **डाउनलोड करना:** Aspose.Slides के साथ आरंभ करें [पायथन रिलीज़](https://releases.aspose.com/slides/python-net/).
 - **खरीदना:** सभी सुविधाओं तक पूर्ण पहुंच के लिए लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** खरीद के बिना सीमित संस्करण तक पहुंचें [निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

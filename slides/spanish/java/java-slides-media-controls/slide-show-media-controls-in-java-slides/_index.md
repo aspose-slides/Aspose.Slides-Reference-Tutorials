@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controles multimedia de presentación de diapositivas en Java Slides
-
 
 ## Introducción a los controles multimedia de presentación en diapositivas en Java Slides
 
@@ -116,11 +109,3 @@ Para que un video se reproduzca automáticamente cuando aparece una diapositiva,
 ### ¿Hay alguna forma de agregar subtítulos o leyendas a los videos en Java Slides?
 
 Sí, puedes añadir subtítulos a los vídeos en Java Slides añadiendo marcos de texto o formas a la diapositiva que contiene el vídeo. Después, puedes sincronizar el texto con la reproducción del vídeo mediante la configuración de tiempo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Harici Çalışma Kitabı Ayarla
-
 
 ## Java Slaytlarında Harici Çalışma Kitabı Ayarlamaya Giriş
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java, en son Java sürümleriyle uyumluluğu garantilemek içi
 ### Aynı harici çalışma kitabına referans veren birden fazla grafik ekleyebilir miyim?
 
 Evet, sununuza aynı harici çalışma kitabına başvuran birden fazla grafik ekleyebilirsiniz. Oluşturmak istediğiniz her grafik için bu eğitimde özetlenen adımları tekrarlamanız yeterlidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

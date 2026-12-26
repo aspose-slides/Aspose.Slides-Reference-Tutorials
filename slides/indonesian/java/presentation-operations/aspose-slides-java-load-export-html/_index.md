@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Memuat dan Mengekspor Presentasi ke HTML
 
 Di era digital saat ini, mengelola file presentasi secara efisien sangat penting bagi bisnis dan individu yang bergantung pada berbagi konten dinamis. Baik memperbarui manual pelatihan atau mendistribusikan promosi pemasaran, kemampuan untuk memuat dan mengekspor presentasi dengan lancar dapat menghemat waktu dan meningkatkan produktivitas. Dalam tutorial ini, kita akan membahas cara memanfaatkan Aspose.Slides untuk Java guna mengonversi file presentasi yang ada menjadi HTML—format serbaguna yang membuka jalan baru untuk distribusi konten.
@@ -206,11 +201,3 @@ Mengekspor konten presentasi, terutama teks, ke HTML dapat memfasilitasi penerbi
 ## Pertimbangan Kinerja
 
 - **Manajemen Memori:** Menggunakan `dispose()` tekun untuk membebaskan sumber daya dan mencegah kebocoran memori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

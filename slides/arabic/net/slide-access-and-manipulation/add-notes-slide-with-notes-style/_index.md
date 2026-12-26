@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تنسيق ملاحظات أنيق باستخدام Aspose.Slides لـ .NET
-
 
 في عالم العروض التقديمية، لا يقتصر الأمر على المحتوى الذي تقدمه فحسب، بل يتعلق أيضًا بكيفية تقديمه. يُمكن لتنسيق الملاحظات بشكل أنيق أن يُحدث فرقًا كبيرًا في تأثير عرضك التقديمي. مع Aspose.Slides لـ .NET، يُمكنك بسهولة تحسين عروض PowerPoint التقديمية بإضافة ملاحظات أنيقة مع نقاط ورموز. في هذا الدليل المُفصّل، سنشرح لك عملية إضافة تنسيق ملاحظات أنيق إلى شرائح PowerPoint.
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET هي مكتبة تجارية، وتتطلب ترخيصً�
 
 ### هل يوجد منتدى مجتمعي أو دعم متاح لـ Aspose.Slides لـ .NET؟
 نعم، يمكنك طلب المساعدة والمشاركة في المناقشات على منتدى مجتمع Aspose.Slides for .NET [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

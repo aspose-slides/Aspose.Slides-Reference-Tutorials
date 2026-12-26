@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 프레젠테이션에 트리맵 차트를 구현하는 방법
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만드는 것은 청중의 관심을 사로잡고 복잡한 데이터를 효과적으로 전달하는 데 매우 중요합니다. 이러한 목적에 적합한 강력한 도구 중 하나는 계층적 데이터를 이해하기 쉬운 형식으로 표현하는 데 도움이 되는 트리맵 차트입니다. 이 튜토리얼에서는 프로그래밍 방식으로 프레젠테이션 작업을 간소화하도록 설계된 다재다능한 라이브러리인 Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션에 트리맵 차트를 추가하는 방법을 안내합니다.
@@ -166,11 +161,3 @@ Aspose.Slides .NET을 사용하여 프레젠테이션에 트리맵 차트를 성
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides .NET을 사용하여 프레젠테이션에서 트리맵 차트를 완벽하게 만드는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में कनेक्टर के साथ आकृतियों को कनेक्ट करें
 
 ## परिचय
@@ -161,11 +156,3 @@ Aspose.Slides के साथ काम करते समय, निम्न
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस ज्ञान के साथ, आप पायथन के लिए Aspose.Slides का उपयोग करके परिष्कृत प्रस्तुतियाँ बनाना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

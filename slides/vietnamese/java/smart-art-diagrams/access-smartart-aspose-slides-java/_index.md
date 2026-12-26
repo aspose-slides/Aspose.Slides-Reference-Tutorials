@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập và thao tác các hình dạng SmartArt trong bài thuyết trình bằng Aspose.Slides cho Java
 ## Giới thiệu
 Bạn có muốn thao tác và truy cập các hình dạng SmartArt trong bài thuyết trình PowerPoint của mình theo chương trình sử dụng Java không? Với các công cụ phù hợp, bạn có thể dễ dàng xác định và tương tác với các thành phần đồ họa này, nâng cao cả chức năng và tính thẩm mỹ của các slide của bạn. Hướng dẫn này sẽ trình bày cách tận dụng Aspose.Slides for Java để thực hiện nhiệm vụ này một cách hiệu quả.
@@ -140,11 +135,3 @@ Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năn
 - **Dùng thử miễn phí:** https://releases.aspose.com/slides/java/
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
 - **Ủng hộ:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

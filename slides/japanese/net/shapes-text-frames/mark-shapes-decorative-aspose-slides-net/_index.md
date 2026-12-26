@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で図形を装飾としてマークする方法
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.Slides for .NET を使用して、PowerPoint で図形を装飾として�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides for .NET の理解を深め、スキルを向上させましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 3D 프레젠테이션 효과 마스터하기
 ## 소개
 매력적인 3차원 효과로 프레젠테이션을 더욱 돋보이게 하고 싶으신가요? Aspose.Slides for .NET을 사용하면 개발자는 PowerPoint 파일 내의 도형에 정교한 3D 회전을 쉽게 적용할 수 있습니다. 이 종합 가이드는 Aspose.Slides의 3D 기능을 활용하여 역동적이고 시각적으로 매력적인 프레젠테이션을 만드는 데 도움을 드립니다.
@@ -153,11 +148,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - **무료 체험**: 시험판으로 시작하세요 [Aspose의 출시 사이트](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 임시 면허를 취득하다 [여기](https://purchase.aspose.com/temporary-license).
 - **지원 포럼**Aspose에서 토론에 참여하거나 질문하세요. [지원 포럼](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

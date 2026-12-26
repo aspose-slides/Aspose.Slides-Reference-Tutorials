@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική αφαίρεση σημειώσεων διαφανειών από το PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 
 ## Εισαγωγή
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας βοήθησε να καταλάβετε πώς να χρησιμοποιήσετε το Aspose.Slides με Python για τις ανάγκες των παρουσιάσεών σας. Ξεκινήστε την εφαρμογή σήμερα και εξερευνήστε τις τεράστιες δυνατότητες αυτής της ισχυρής βιβλιοθήκης!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

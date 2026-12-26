@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk jegyzetfeldolgozásának automatizálása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Próbálja meg megvalósítani ezeket a megoldásokat a projektjeiben, és tekin
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve zökkenőmentesen integrálhatod a PowerPoint automatizálását .NET alkalmazásaidba az Aspose.Slides segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでギャップ幅を設定する
-
 
 ## Aspose.Slides for Java でのギャップ幅の設定の概要
 
@@ -166,11 +159,3 @@ presentation.save(dataDir + "GapWidth_out.pptx", SaveFormat.Pptx);
 ### さらに詳しいリソースやドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaに関する包括的なドキュメントと追加リソースは、 [Aspose ウェブサイト](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация PowerPoint: нахождение и управление фигурами на слайдах с помощью Aspose.Slides для Python
 
 ## Введение
@@ -174,12 +169,3 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Этот урок предназначен для того, чтобы вы начали автоматизировать презентации PowerPoint с помощью Python. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

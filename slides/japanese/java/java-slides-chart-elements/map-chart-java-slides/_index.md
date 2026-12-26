@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのマップチャート
-
 
 ## Aspose.Slides for Java を使用した Java スライドのマップ チャートの概要
 
@@ -139,11 +132,3 @@ try {
 ### Aspose.Slides for Java をプロジェクトに統合するにはどうすればよいですか?
 
 ライブラリをダウンロードするには [ここ](https://releases.aspose.com/slides/java/) それをプロジェクトのクラスパスに追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

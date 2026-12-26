@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在演示文稿中添加散点图：分步指南
 
 ## 介绍
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## 结论
 现在，您已成功使用 Aspose.Slides for .NET 将散点图添加到您的演示文稿中。请继续探索库中提供的其他功能和自定义功能，以增强您的数据可视化技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

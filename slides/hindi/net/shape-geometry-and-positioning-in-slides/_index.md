@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके स्लाइड्स में आकृति ज्यामिति और स्थिति निर्धारण
-
 
 ## परिचय
 
@@ -59,11 +52,3 @@ Aspose.Slides का उपयोग करके लाइट रिग डे�
 Aspose.Slides का उपयोग करके प्रभावी बेवल डेटा के साथ अपनी प्रस्तुति स्लाइड्स को बेहतर बनाने का तरीका जानें। चरण-दर-चरण निर्देशों और नमूना कोड के साथ एक व्यापक गाइड।
 ### [Aspose.Slides के साथ प्रेजेंटेशन स्लाइड में आकृतियाँ छिपाना](./hiding-shapes/)
 Aspose.Slides for .NET का उपयोग करके प्रेजेंटेशन स्लाइड में आकृतियों को छिपाने का तरीका जानें। स्रोत कोड, FAQ और गतिशील प्रेजेंटेशन के लिए सर्वोत्तम अभ्यासों के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

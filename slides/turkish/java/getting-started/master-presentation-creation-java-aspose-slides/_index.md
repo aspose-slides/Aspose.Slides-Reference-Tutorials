@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Ana Sunum Oluşturma: Kapsamlı Bir Kılavuz
 
 **Aspose.Slides for Java'yı Kullanarak Sorunsuz Şekilde Sunular Oluşturun, Özelleştirin ve Kaydedin**
@@ -247,11 +242,3 @@ En iyi performansı elde etmek için aşağıdakileri göz önünde bulundurun:
 - Büyük sunumlar için şekil ve metin oluşturmayı optimize edin.
 
 Uyumluluk açısından tüm kodun farklı ortamlarda test edildiğinden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # محاذاة الفقرات إلى المنتصف في PowerPoint باستخدام Aspose.Slides لـ Java: دليل شامل
 
 هل تواجه صعوبة في محاذاة النصوص داخل فقرات عرض تقديمي في PowerPoint باستخدام Java؟ لست وحدك. يواجه العديد من المطورين تحديات عند إدارة عروض الشرائح برمجيًا. في هذا البرنامج التعليمي، سنشرح كيفية محاذاة الفقرات في شرائح PowerPoint باستخدام مكتبة Aspose.Slides القوية لـ Java. سواء كنت تُحسّن وظائف تطبيقك أو تُؤتمت المهام المتكررة، فإن إتقان محاذاة النصوص مهارة قيّمة.
@@ -198,11 +193,3 @@ A5: تنفيذ معالجة قوية للأخطاء باستخدام كتل try-
 - **تنزيل Aspose.Slides**:يمكنك الوصول إلى أحدث الإصدارات على [تنزيلات Aspose](https://releases.aspose.com/slides/java/).
 - **الشراء والترخيص**:احصل على ترخيصك من [شراء Aspose](https://purchase.aspose.com/buy) أو ابدأ بفترة تجريبية مجانية.
 - **منتدى الدعم**:للحصول على المساعدة، انضم إلى مجتمع Aspose على [منتدى الدعم](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

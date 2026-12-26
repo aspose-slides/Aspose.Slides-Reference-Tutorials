@@ -7,14 +7,7 @@ weight: 14
 url: /java/chart-elements/funnel-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funnel Chart in Java Slides
-
 
 ## Introduction to Funnel Chart in Java Slides
 
@@ -152,11 +145,3 @@ You can handle errors and exceptions using standard Java exception handling mech
 ### Where can I find more examples and documentation for Aspose.Slides for Java?
 
 You can find more examples and detailed documentation on using Aspose.Slides for Java in the [documentation](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

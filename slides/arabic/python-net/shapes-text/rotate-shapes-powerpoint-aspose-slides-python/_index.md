@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير الأشكال في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -166,11 +161,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_rotate_out.pptx", slides.export.SaveForm
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 انغمس في هذه الموارد لتعميق فهمك وتوسيع مهاراتك مع Aspose.Slides لـ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

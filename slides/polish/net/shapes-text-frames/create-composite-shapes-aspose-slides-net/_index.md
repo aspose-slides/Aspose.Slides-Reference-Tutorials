@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie złożonych kształtów w .NET przy użyciu Aspose.Slides
 ## Wstęp
 Projektowanie złożonych prezentacji często wymaga łączenia wielu kształtów geometrycznych w spójne projekty. Dzięki Aspose.Slides dla .NET tworzenie złożonych kształtów niestandardowych staje się proste. Ta bogata w funkcje biblioteka umożliwia bezproblemowe łączenie różnych ścieżek geometrycznych, co jest idealne do tworzenia przyciągających wzrok slajdów do prezentacji biznesowych lub akademickich.
@@ -131,11 +126,3 @@ Więcej informacji znajdziesz tutaj:
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Życzymy owocnej pracy przy kodowaniu i oby Twoje prezentacje były tak dynamiczne i angażujące jak Twoje pomysły!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

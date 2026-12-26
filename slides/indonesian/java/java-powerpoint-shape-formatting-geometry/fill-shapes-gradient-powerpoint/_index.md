@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengisi Bentuk dengan Gradien di PowerPoint
 
 ## Perkenalan
@@ -114,11 +108,3 @@ Penghentian gradien merupakan titik-titik spesifik dalam gradien yang menentukan
 Untuk dukungan, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Di mana saya dapat mengunduh versi terbaru Aspose.Slides untuk Java?
 Anda dapat mengunduh versi terbaru dari [Halaman unduhan Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

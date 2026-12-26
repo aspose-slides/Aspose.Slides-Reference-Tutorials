@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的折线图自定义
 
 ## 介绍
@@ -291,11 +286,3 @@ class LineChartExample {
 ## 结论
 
 按照本指南，您可以有效地使用 Aspose.Slides for Java 在演示文稿中创建和自定义折线图。尝试不同的图表元素和样式，以增强数据的视觉吸引力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Koordinat Posisi Porsi di Java Slides
-
 
 ## Pengantar untuk Mendapatkan Koordinat Posisi Porsi di Slide Java
 
@@ -128,11 +121,3 @@ Ya, Aspose.Slides untuk Java mendukung berbagai format file PowerPoint, termasuk
 ### Bagaimana saya bisa mendapatkan dukungan atau bantuan lebih lanjut dengan Aspose.Slides untuk Java?
 
 Anda dapat mengakses dukungan dan sumber daya tambahan di situs web Aspose. Mereka menyediakan forum, dokumentasi, dan opsi dukungan premium bagi pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

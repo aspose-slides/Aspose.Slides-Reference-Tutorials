@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε HTML χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη από την κοινότητα ή επικοινωνήστε με την υποστήριξη της Aspose για επαγγελματική βοήθεια.
 ### Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java;
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια από το [σελίδα αγοράς](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

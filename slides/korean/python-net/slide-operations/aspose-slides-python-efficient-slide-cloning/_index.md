@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드를 효율적으로 복제하는 방법
 
 ### 소개
@@ -169,11 +164,3 @@ YOUR_OUTPUT_DIRECTORY = 'YOUR_OUTPUT_DIRECTORY/'
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 통해 이제 Python용 Aspose.Slides를 사용하여 슬라이드를 효과적으로 복제할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

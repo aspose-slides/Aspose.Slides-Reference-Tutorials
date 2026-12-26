@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление точечных диаграмм в презентации с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## Заключение
 Теперь вы успешно добавили диаграммы рассеяния в свои презентации с помощью Aspose.Slides для .NET. Продолжайте изучать дополнительные функции и настройки, доступные в библиотеке, чтобы улучшить свои навыки визуализации данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

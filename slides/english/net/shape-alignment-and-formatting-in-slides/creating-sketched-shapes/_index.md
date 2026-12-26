@@ -7,12 +7,6 @@ weight: 13
 url: /net/shape-alignment-and-formatting-in-slides/creating-sketched-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Stunning Sketched Shapes with Aspose.Slides
 
 ## Introduction
@@ -82,11 +76,3 @@ For any assistance or queries, visit the [Aspose.Slides forum](https://forum.asp
 To purchase Aspose.Slides for .NET, visit the [purchase page](https://purchase.aspose.com/buy).
 ### 5. Do you offer temporary licenses?
 Yes, temporary licenses are available [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

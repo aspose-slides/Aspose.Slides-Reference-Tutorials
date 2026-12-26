@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать круговые диаграммы в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - Использовать `IsColorVaried` на `ParentSeriesGroup` для обеспечения различных цветов срезов.
 3. **Что делать, если презентация работает медленно при обработке большого количества диаграмм?**
    - Оптимизируйте данные, снижая их сложность и повторно используя объекты диаграммы там, где это возможно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

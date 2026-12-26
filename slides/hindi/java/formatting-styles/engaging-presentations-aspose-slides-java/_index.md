@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides के साथ आकर्षक प्रस्तुतियाँ बनाना
 
 आज की डिजिटल दुनिया में, दर्शकों को प्रभावी ढंग से आकर्षित करने के लिए आकर्षक और इंटरैक्टिव प्रस्तुतियाँ तैयार करना महत्वपूर्ण है। यह व्यापक मार्गदर्शिका आपको इसका उपयोग करने में मार्गदर्शन करेगी **जावा के लिए Aspose.Slides** अपने प्रस्तुतिकरण प्रोजेक्ट में एनिमेशन और आकृतियाँ जोड़ने के लिए, उन्हें अधिक गतिशील और आकर्षक बनाएं।
@@ -229,11 +224,3 @@ try {
 - "Aspose.Slides for Java"
 - "जावा प्रस्तुतियाँ"
 - "गतिशील स्लाइड्स"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

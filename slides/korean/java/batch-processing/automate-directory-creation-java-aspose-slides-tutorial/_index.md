@@ -59,11 +59,6 @@ url: /ko/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 Java 디렉터리 자동 생성: 완전 가이드
 
 ## 소개
@@ -249,12 +244,3 @@ A: API 레퍼런스, 코드 샘플 및 모범 사례 가이드는 [Aspose Docume
 - [Java: Aspose.Slides를 사용해 디렉터리 생성 및 사각형 도형 추가 | 종합 가이드](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Aspose.Slides for Java를 사용해 PowerPoint 프레젠테이션 자동화: 배치 처리 종합 가이드](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java로 PowerPoint 작업 자동화: PPTX 파일 배치 처리 완전 가이드](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

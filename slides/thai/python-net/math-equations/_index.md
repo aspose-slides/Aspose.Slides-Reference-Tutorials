@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับสมการทางคณิตศาสตร์ใน PowerPoint สำหรับ Aspose.Slides Python
 
 เรียนรู้การทำงานกับเนื้อหาทางคณิตศาสตร์ใน PowerPoint ด้วยบทช่วยสอนสมการ Aspose.Slides ที่ครอบคลุมสำหรับ Python คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้าง แก้ไข และจัดรูปแบบสมการทางคณิตศาสตร์ สัญกรณ์ทางวิทยาศาสตร์ และสูตรที่ซับซ้อนด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Python ที่เป็นประโยชน์สำหรับสถานการณ์สมการทั่วไป ช่วยให้คุณสร้างงานนำเสนอที่สามารถสื่อสารแนวคิดทางคณิตศาสตร์และวิทยาศาสตร์ได้อย่างมีประสิทธิภาพด้วยสมการที่จัดรูปแบบอย่างเหมาะสม
@@ -35,11 +30,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

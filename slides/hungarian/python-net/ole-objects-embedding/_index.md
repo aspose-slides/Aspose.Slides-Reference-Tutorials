@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE objektumok és beágyazott tartalom oktatóanyagok Aspose.Slides Pythonhoz
 
 OLE objektum oktatóanyagaink bemutatják, hogyan dolgozhatsz beágyazott tartalommal PowerPoint prezentációkban az Aspose.Slides for Python használatával. Ezek az átfogó útmutatók az Excel-táblázatok, Word-dokumentumok és más fájltípusok beágyazott objektumként való beszúrását, a csatolt fájlok kezelését és az objektumok viselkedésének programozott szabályozását tárgyalják. Minden oktatóanyag gyakorlati Python kódpéldákat tartalmaz a gyakori beágyazási forgatókönyvekhez, segítve a tartalmas, több forrásból származó tartalmat zökkenőmentesen integráló prezentációk létrehozásában.
@@ -47,11 +42,3 @@ Tanuld meg, hogyan módosíthatod a TextBox szövegét, gombfeliratait és képe
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

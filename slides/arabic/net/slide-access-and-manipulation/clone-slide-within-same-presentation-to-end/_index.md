@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار الشريحة إلى نهاية العرض التقديمي الحالي
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### هل يمكنني تعديل محتوى الشريحة باستخدام Aspose.Slides؟
 
 بالتأكيد! يتيح لك Aspose.Slides ليس فقط نسخ الشرائح، بل أيضًا معالجة محتواها، مثل النصوص والصور والأشكال والرسوم المتحركة، برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

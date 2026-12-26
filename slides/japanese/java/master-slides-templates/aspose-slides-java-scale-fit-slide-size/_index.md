@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java でスライドのサイズとスケールを調整する
 ## 導入
 プレゼンテーションのコンテンツを特定のスライドサイズに収めるのに苦労していませんか？Aspose.Slides for Javaを使えば、スライドのサイズを簡単に設定し、「スケールフィット」機能を使ってコンテンツが完璧に収まるようにすることができます。この包括的なガイドでは、これらの設定をプレゼンテーションに効果的に実装する方法を解説します。
@@ -128,11 +123,3 @@ A5: はい、Aspose.Slides とその依存関係を使用してプロジェク�
 - **購入オプション**中断のないアクセスのためにライセンスを購入することを検討してください [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルとライセンス**無料トライアルから始めるか、一時ライセンスをリクエストしてください。 [Aspose 無料トライアル](https://releases.aspose.com/slides/java/) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポートコミュニティ**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

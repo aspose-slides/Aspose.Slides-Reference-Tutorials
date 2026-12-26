@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera till PDF-kompatibilitet i Java Slides
-
 
 ## Introduktion till konvertering till PDF-efterlevnad i Java Slides
 
@@ -122,11 +115,3 @@ Ja, du behöver vanligtvis en giltig licens för Aspose.Slides för Java för at
 ## Var kan jag hitta mer information om Aspose.Slides för Java och PDF-kompatibilitet?
 
 För mer detaljerad information om Aspose.Slides för Java och dess funktioner, inklusive PDF-kompatibilitetsinställningar, kan du se dokumentationen på [Aspose.Slides för Java API-referens](https://reference.aspose.com/slides/java/)Dessutom kan du utforska kodexempel och handledningar för att ytterligare förbättra dina kunskaper om biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 將箭頭形線條新增至特定投影片
 
 ## 介紹
@@ -84,11 +78,3 @@ using (Presentation pres = new Presentation())
 答：你可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### Q：我可以在哪裡購買 Aspose.Slides for .NET？
 答：您可以購買 Aspose.Slides [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

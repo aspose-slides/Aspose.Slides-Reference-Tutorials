@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ekstrakcji hiperłączy w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 Odkryj techniki bezproblemowego wyodrębniania zarówno wyświetlanych (fałszywych) adresów URL, jak i prawdziwych hiperłączy osadzonych w slajdach programu PowerPoint przy użyciu Aspose.Slides dla .NET. Ten samouczek to Twój ostateczny przewodnik po opanowaniu wyodrębniania hiperłączy, ulepszaniu automatyzacji dokumentów i zwiększaniu dokładności danych.
@@ -169,11 +164,3 @@ Nauczyłeś się, jak skonfigurować Aspose.Slides, wyodrębnić fałszywe i pra
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 W tym samouczku przedstawiono uporządkowane podejście do nauki wyodrębniania hiperłączy w plikach programu PowerPoint przy użyciu narzędzia Aspose.Slides for .NET, co pozwala na wydajną obsługę złożonych zadań automatyzacji dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

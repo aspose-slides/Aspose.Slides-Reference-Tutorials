@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hoạt hình PowerPoint với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Khám phá [tài liệu](https://reference.aspose.com/slides/net/) để có ví
 Thăm nom [đây](https://purchase.aspose.com/temporary-license/) để biết thông tin về việc xin giấy phép tạm thời.
 ### Bạn cần trợ giúp hoặc có thêm câu hỏi?
 Tham gia cộng đồng Aspose.Slides trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

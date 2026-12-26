@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 演示文稿的 SVG 转换选项
-
 
 在数字时代，视觉效果在有效传达信息方面发挥着至关重要的作用。在 .NET 中处理演示文稿时，将演示文稿元素转换为可缩放矢量图形 (SVG) 是一项非常实用的功能。Aspose.Slides for .NET 提供了强大的 SVG 转换解决方案，能够灵活地控制渲染过程。在本分步教程中，我们将探索如何利用 Aspose.Slides for .NET 将演示文稿形状转换为 SVG，并包含必要的代码片段。
 
@@ -89,12 +82,3 @@ using (FileStream stream = new FileStream(outPath + "YourFileName.svg", FileMode
 您可以在 [Aspose.Slides API 参考](https://reference。aspose.com/slides/net/).
 
 现在您已经对使用 Aspose.Slides for .NET 进行 SVG 转换有了深入的了解，您可以使用高质量的可扩展图形增强您的演示文稿。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

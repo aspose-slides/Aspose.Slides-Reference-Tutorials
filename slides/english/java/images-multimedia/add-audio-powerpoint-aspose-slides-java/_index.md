@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Add Audio to PowerPoint with Aspose.Slides for Java
 
 ## Introduction
@@ -163,11 +158,3 @@ Optimize your Java environment for performance, particularly concerning memory a
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Now, you're ready to add an auditory dimension to your presentations. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

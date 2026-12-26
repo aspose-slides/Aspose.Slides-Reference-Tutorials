@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Aufzählungspunkte meistern: Verwenden von Aspose.Slides .NET
 
 Willkommen zum umfassenden Leitfaden zum Erstellen und Anpassen von Aufzählungspunkten in PowerPoint mit Aspose.Slides für .NET. Egal, ob Sie Entwickler sind, die Präsentationserstellung automatisieren oder die erweiterten Funktionen von PowerPoint beherrschen – dieses Tutorial ist genau das Richtige für Sie. Entdecken Sie, wie Aspose.Slides Ihren Umgang mit Aufzählungspunkten in Folien verändern kann.
@@ -193,12 +188,3 @@ Bereit, deine Fähigkeiten zu verbessern? Experimentiere mit verschiedenen Aufz�
    - Verwenden `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Wo `yourCharacterCode` ist der Unicode-Code Ihres gewünschten Symbols.
 3. **Was ist, wenn mein Verzeichnispfad Leerzeichen oder Sonderzeichen enthält?**
    - Setzen Sie Ihren Pfad in Anführungszeichen, zB: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

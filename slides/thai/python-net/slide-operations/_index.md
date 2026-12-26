@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการสไลด์ PowerPoint สำหรับ Aspose.Slides Python
 
 เรียนรู้การจัดการสไลด์ด้วยบทช่วยสอน Python ของ Aspose.Slides โดยละเอียดของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้างสไลด์ใหม่ ทำซ้ำสไลด์ที่มีอยู่ จัดเรียงสไลด์ใหม่ จัดการเค้าโครงสไลด์ และจัดระเบียบการนำเสนอ PowerPoint ของคุณตามโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่ใช้งานได้ บันทึกการใช้งาน และแนวทางปฏิบัติที่ดีที่สุดเพื่อช่วยให้คุณสร้างแอปพลิเคชันที่จัดการเนื้อหาการนำเสนอได้อย่างมีประสิทธิภาพด้วยโค้ดที่สะอาดและบำรุงรักษาได้
@@ -65,11 +60,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

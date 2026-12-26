@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقيق التوافق مع PDF/A وPDF/UA باستخدام Aspose.Slides
-
 
 ## مقدمة
 
@@ -135,11 +128,3 @@ Install-Package Aspose.Slides
 ### هل التوافق مع PDF/UA ضروري لجميع المستندات؟
 
 يُعدّ التوافق مع معايير PDF/UA أمرًا بالغ الأهمية للمستندات المُصممة لتكون في متناول المستخدمين ذوي الإعاقة. ومع ذلك، فإن ضرورة التوافق مع معايير PDF/UA تعتمد على المتطلبات الخاصة لجمهورك المستهدف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

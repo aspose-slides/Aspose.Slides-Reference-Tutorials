@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中创建多级项目符号
 
 ## 介绍
@@ -117,11 +111,3 @@ Aspose.Slides 生成与 Microsoft PowerPoint 2007 及更高版本兼容的演示
 是的，Aspose.Slides 提供 API 来自动创建、修改和操作 PowerPoint 演示文稿。
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 您可以从 Aspose.Slides 社区和专家处获得支持 [Aspose.Slides 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

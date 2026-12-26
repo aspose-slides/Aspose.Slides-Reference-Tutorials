@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : ajouter et manipuler SmartArt dans les présentations
 
 ## Introduction
@@ -205,11 +200,3 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.Slides pour Java pour ajo
 - [Informations sur l'essai gratuit](https://releases.aspose.com/slides/java/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

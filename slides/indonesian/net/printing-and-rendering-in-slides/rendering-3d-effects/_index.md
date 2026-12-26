@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Efek 3D - Tutorial Aspose.Slides
 
 ## Perkenalan
@@ -85,11 +79,3 @@ Jelajahi dokumentasi Aspose.Slides [Di Sini](https://reference.aspose.com/slides
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides [Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Kunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk dukungan dan bantuan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

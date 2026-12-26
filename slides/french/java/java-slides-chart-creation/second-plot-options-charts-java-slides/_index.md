@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deuxième option de tracé pour les graphiques dans les diapositives Java
-
 
 ## Introduction aux options de tracé secondaire pour les graphiques en Java (diapositives)
 
@@ -101,11 +94,3 @@ Le `PieSplitBy` La propriété contrôle la façon dont le graphique à secteurs
 ### Comment définir la position de la division dans un graphique à secteurs ?
 
 Vous pouvez définir la position de la division dans un graphique à secteurs à l'aide de l'icône `setPieSplitPosition` méthode. Ajustez la valeur pour spécifier la position souhaitée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

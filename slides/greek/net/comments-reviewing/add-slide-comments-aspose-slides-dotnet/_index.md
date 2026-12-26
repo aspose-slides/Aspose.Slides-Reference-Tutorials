@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε σχόλια για διαφάνειες στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ IComment comment = author.Comments.AddComment(para, slide, DateTime.Now);
 - **Επιλογές Αγοράς**: [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: [Δοκιμάστε το δωρεάν](https://releases.aspose.com/slides/net/), [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα στα [Φόρουμ Υποστήριξης Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

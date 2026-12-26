@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ Slide với Aspose.Slides cho .NET
-
 
 Trong thế giới thuyết trình kỹ thuật số, việc tạo hình thu nhỏ slide hấp dẫn và nhiều thông tin là một phần thiết yếu để thu hút sự chú ý của khán giả. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn tạo hình thu nhỏ từ các slide trong ứng dụng .NET của mình. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách thực hiện điều này bằng Aspose.Slides for .NET.
 
@@ -114,12 +107,3 @@ Có, bạn có thể dùng thử miễn phí Aspose.Slides cho .NET từ [Trang 
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides dành cho .NET như thế nào nếu tôi gặp sự cố hoặc có thắc mắc?
 Bạn có thể tìm kiếm sự hỗ trợ và tham gia thảo luận trên diễn đàn hỗ trợ cộng đồng Aspose [đây](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

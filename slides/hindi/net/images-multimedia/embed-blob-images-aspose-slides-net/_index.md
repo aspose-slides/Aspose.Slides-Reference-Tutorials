@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में ब्लॉब छवियाँ एम्बेड करें
 
 ## परिचय
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **प्रलेखन**: [Aspose.Slides .NET दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/)
 - **डाउनलोड करना**: [.NET रिलीज़ के लिए Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **खरीदना**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

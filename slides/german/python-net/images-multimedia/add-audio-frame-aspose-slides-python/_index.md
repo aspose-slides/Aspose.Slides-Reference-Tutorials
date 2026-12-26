@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python einen Audiorahmen in PowerPoint hinzu
 
 ## Einführung
@@ -144,11 +139,3 @@ A5: Ja, greifen Sie nach dem Hinzufügen auf die Eigenschaften der Form zu, um i
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

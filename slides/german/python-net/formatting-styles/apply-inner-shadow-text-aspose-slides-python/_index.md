@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Slides für Python einen inneren Schatteneffekt auf Text in PowerPoint an
 
 ## Einführung
@@ -143,11 +138,3 @@ Um die Möglichkeiten von Aspose.Slides noch weiter zu erkunden, können Sie mit
 - **Kostenlose Testversion**: Probieren Sie die kostenlose Testversion aus, indem Sie sie herunterladen von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/python-net/)
 
 Nachdem Sie nun über dieses Wissen verfügen, können Sie loslegen und mit Aspose.Slides für Python experimentieren, um beeindruckende PowerPoint-Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

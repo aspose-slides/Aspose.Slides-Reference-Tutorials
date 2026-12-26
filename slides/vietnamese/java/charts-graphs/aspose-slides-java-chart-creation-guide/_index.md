@@ -44,11 +44,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Biểu Đồ Cột Nhóm trong Java với Aspose.Slides
 
 ## Cách Tạo Biểu Đồ trong Java: Giới Thiệu
@@ -257,12 +252,3 @@ A: Load the presentation again with `new Presentation("file.pptx")`, modify the 
 - [Cách tạo biểu đồ cột chồng trong Java với Aspose.Slides – Hướng dẫn toàn diện](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Cách tạo biểu đồ trong Java với Aspose.Slides – Thành thạo việc tạo và xác thực biểu đồ](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Tạo & Định dạng biểu đồ trong Java bằng Aspose.Slides: Hướng dẫn toàn diện](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

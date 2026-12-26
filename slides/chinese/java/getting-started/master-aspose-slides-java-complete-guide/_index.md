@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java：演示文稿创建和幻灯片管理完整指南
 
 欢迎使用综合指南 **Aspose.Slides for Java**，一个功能强大的库，旨在简化 Java 应用程序中演示文稿的创建和操作。如果您曾经为以编程方式管理幻灯片而苦恼，或者需要一个强大的解决方案来增强演示文稿功能，那么本教程就是为您量身定制的。
@@ -181,11 +176,3 @@ public class PresentationSetup {
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

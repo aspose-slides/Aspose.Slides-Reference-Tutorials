@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat zvuk z časové osy snímku v PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Hledáte efektivní **extrahovat zvuk** z časové osy vašich PowerPointových snímků? Ať už jde o opětovné použití multimediálního obsahu nebo integraci prezentací do jiných aplikací, extrakce zvuku může být neuvěřitelně užitečná. Tento tutoriál vás provede používáním **Aspose.Slides pro .NET** k dosažení tohoto úkolu.
@@ -128,11 +123,3 @@ A: Ten [Fórum Aspose](https://forum.aspose.com/c/slides/11) je skvělým zdroje
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí dostupnou na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Požádejte o to od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Pro další pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

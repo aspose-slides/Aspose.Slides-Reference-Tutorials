@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में फ़ॉन्ट फ़ोल्डर्स प्राप्त करें
 
 ## परिचय
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 आप Aspose.Slides फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11) समुदाय या Aspose सहायता टीम से सहायता प्राप्त करने के लिए।
 ### मैं Java के लिए Aspose.Slides कहां से खरीद सकता हूं?
 आप वेबसाइट से Java के लिए Aspose.Slides खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

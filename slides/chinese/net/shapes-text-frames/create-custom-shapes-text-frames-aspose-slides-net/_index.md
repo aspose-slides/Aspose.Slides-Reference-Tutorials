@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 中创建和自定义形状和文本框架
 
 ## 介绍
@@ -140,11 +135,3 @@ ellipse.TextFrame.Text = "Your Text Here";
    
 2. **修改后如何保存演示文稿？**
    - 使用`presentation.Save(“filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

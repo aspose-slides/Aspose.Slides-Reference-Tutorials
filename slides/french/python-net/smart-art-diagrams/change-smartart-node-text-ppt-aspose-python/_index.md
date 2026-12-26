@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modifier le texte d'un nœud SmartArt dans PowerPoint à l'aide de Python et d'Aspose.Slides
 
 ## Introduction
@@ -133,11 +128,3 @@ A : Explorez des fonctionnalités supplémentaires telles que les animations, l
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 La mise en œuvre de cette solution améliore non seulement vos présentations PowerPoint, mais simplifie également le processus de mise à jour du contenu, vous faisant gagner du temps et des efforts. Essayez-la dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

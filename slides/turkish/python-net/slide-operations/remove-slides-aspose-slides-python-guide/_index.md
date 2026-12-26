@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanarak Slaytlar Nasıl Kaldırılır: Kapsamlı Bir Kılavuz
 
 Ayrıntılı rehberimize hoş geldiniz **Python için Aspose.Slides kullanımı** Bir sunumdan slaytları referansla programatik olarak kaldırmak için. İster PowerPoint slayt yönetimini otomatikleştirin, ister diğer sistemlerle entegre edin, bu özellik vazgeçilmezdir.
@@ -152,11 +147,3 @@ Bu eğitimde, Python için Aspose.Slides kullanarak bir PowerPoint sunumundan bi
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun Python için Aspose.Slides ile slayt kaldırma konusunda ustalaşmanızda yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

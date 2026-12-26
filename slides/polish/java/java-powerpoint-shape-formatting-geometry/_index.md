@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie kształtów i geometria w programie Java PowerPoint
 
 ## Wstęp
@@ -82,11 +76,3 @@ Dowiedz się, jak pobierać dane dotyczące efektywnego wykorzystania oświetlen
 Dowiedz się, jak pobrać dane o efektywnym skosie kształtu w programie PowerPoint za pomocą Aspose.Slides dla języka Java. Ulepsz swoje prezentacje za pomocą oszałamiających efektów wizualnych.
 ### [Ukryj kształty w programie PowerPoint](./hide-shapes-powerpoint/)
 Dowiedz się, jak ukryć kształty w programie PowerPoint za pomocą Aspose.Slides dla Java dzięki naszemu szczegółowemu przewodnikowi krok po kroku. Idealne dla programistów Java na każdym poziomie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

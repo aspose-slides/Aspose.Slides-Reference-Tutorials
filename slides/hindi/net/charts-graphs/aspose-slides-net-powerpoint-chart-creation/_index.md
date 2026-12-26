@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में मास्टर चार्ट निर्माण
 
 ## परिचय
@@ -219,11 +214,3 @@ presentation.Save(dataDir + "/ConfigureRotationAndDataPoints_out.pptx", SaveForm
 
 **प्रश्न: मैं अपने चार्ट के स्वरूप को और अधिक अनुकूलित कैसे कर सकता हूँ?**
 उत्तर: रंग योजनाओं और डेटा लेबल स्वरूपण जैसे उन्नत अनुकूलन विकल्पों के लिए Aspose.Slides दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

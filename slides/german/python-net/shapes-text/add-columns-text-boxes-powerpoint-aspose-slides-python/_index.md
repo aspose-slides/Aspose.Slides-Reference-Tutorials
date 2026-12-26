@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python Spalten zu Textfeldern in PowerPoint hinzu
 
 ## Einführung
@@ -166,11 +161,3 @@ Um die Möglichkeiten weiter zu erkunden, können Sie mit anderen von Aspose.Sli
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Versuchen Sie, diese Lösung zu implementieren, um zu sehen, wie sie Ihre PowerPoint-Präsentationen verändern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

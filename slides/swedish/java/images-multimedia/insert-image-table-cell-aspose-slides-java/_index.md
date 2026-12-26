@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här infogar du en bild i en tabellcell med Aspose.Slides för Java
 
 ## Introduktion
@@ -175,11 +170,3 @@ A4: Det finns ingen specifik gräns, men var uppmärksam på prestandakonsekvens
 
 **F5: Hur kan jag få support om jag stöter på problem?**
 A5: Besök [Asposes supportforum](https://forum.aspose.com/) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

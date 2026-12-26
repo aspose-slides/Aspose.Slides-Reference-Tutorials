@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint megjegyzések és áttekintési funkciók oktatóanyagai az Aspose.Slides .NET-hez
 
 Hozzászólásaink és áttekintő oktatóanyagaink bemutatják, hogyan valósíthat meg együttműködési funkciókat PowerPoint dokumentumokban az Aspose.Slides for .NET használatával. Ezek a lépésről lépésre szóló útmutatók a megjegyzések létrehozását és kezelését, az áttekintő munkafolyamatok megvalósítását, a megjegyzések láthatóságának szabályozását és a jelölőfunkciók programozott használatát ismertetik. Minden oktatóanyag gyakorlati C# kódpéldákat tartalmaz, amelyek bemutatják, hogyan javíthatja prezentációit együttműködési annotációs képességekkel a csapatáttekintő folyamatok támogatása érdekében.
@@ -41,11 +36,3 @@ Ismerd meg, hogyan jelenítsd meg zökkenőmentesen a prezentációs megjegyzés
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

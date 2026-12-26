@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace série v Javě - Slidy
-
 
 ## Úvod do animace sérií v Aspose.Slides pro Javu
 
@@ -133,11 +126,3 @@ Smyčku můžete v kroku 3 prodloužit a přidat animace pro všechny série v g
 ### Jak mohu přizpůsobit délku a zpoždění animace?
 
 Délku a zpoždění animace můžete přizpůsobit nastavením vlastností animačních efektů. Podrobnosti o dostupných možnostech přizpůsobení naleznete v dokumentaci k Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

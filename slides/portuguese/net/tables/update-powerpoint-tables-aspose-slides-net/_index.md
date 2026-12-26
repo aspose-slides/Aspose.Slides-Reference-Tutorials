@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Atualize tabelas do PowerPoint com eficiência usando Aspose.Slides para .NET
 
 ## Introdução
@@ -171,11 +166,3 @@ Neste tutorial, você aprendeu a atualizar tabelas do PowerPoint com eficiência
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial fornece um guia abrangente para atualizar tabelas do PowerPoint usando o Aspose.Slides no .NET, garantindo que você possa gerenciar com eficiência o conteúdo da sua apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

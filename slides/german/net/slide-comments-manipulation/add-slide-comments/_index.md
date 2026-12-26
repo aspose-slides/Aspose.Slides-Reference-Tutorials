@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentare zur Folie hinzufügen
-
 
 Im Präsentationsmanagement kann die Möglichkeit, Folien Kommentare hinzuzufügen, entscheidend sein. Kommentare fördern nicht nur die Zusammenarbeit, sondern helfen auch beim Verständnis und der Überarbeitung von Folieninhalten. Mit Aspose.Slides für .NET, einer leistungsstarken und vielseitigen Bibliothek, können Sie mühelos Kommentare in Ihre Präsentationsfolien integrieren. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch den Prozess des Hinzufügens von Kommentaren zu einer Folie mit Aspose.Slides für .NET. Egal, ob Sie erfahrener Entwickler oder Neuling in der .NET-Entwicklung sind, dieses Tutorial bietet Ihnen alle wichtigen Einblicke.
 
@@ -112,11 +105,3 @@ Um Aspose.Slides für .NET in Ihre .NET-Anwendung zu integrieren, können Sie di
 ### 5. Kann ich Aspose.Slides für .NET vor dem Kauf testen?
 
 Ja, Sie können Aspose.Slides für .NET mit einer kostenlosen Testversion erkunden. Besuchen Sie die [Kostenlose Testseite von Aspose.Slides](https://releases.aspose.com/) um loszulegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

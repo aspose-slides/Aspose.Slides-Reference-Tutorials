@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afschuiningseffecten toepassen op vormen in PowerPoint
 
 ## Invoering
@@ -100,11 +94,3 @@ Met Aspose.Slides voor Java kunt u verschillende vormen toevoegen, zoals rechtho
 Ja, met Aspose.Slides voor Java kunt u verschillende 3D-effecten toepassen, waaronder diepte, belichting en camera-effecten.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt ondersteuning krijgen van de Aspose-community en het ondersteuningsteam op hun [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

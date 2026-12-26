@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中新增飛行動畫
 
 ## 介紹
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - 透過單獨處理較小的部分進行最佳化或根據需要調整投影片內容。
 5. **如何使用 Aspose.Slides 自動執行重複性任務？**
    - 使用 Python 腳本自動執行常見任務並簡化工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

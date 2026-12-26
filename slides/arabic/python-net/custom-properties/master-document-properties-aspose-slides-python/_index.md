@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة خصائص المستندات باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -161,11 +156,3 @@ A1: مكتبة قوية تمكنك من العمل مع عروض PowerPoint با
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك لإتقان Aspose.Slides for Python اليوم وقم بإحداث ثورة في طريقة تعاملك مع عروض PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มกล่องข้อความลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_TextBox_out.pptx")
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและเสริมทักษะของคุณด้วย Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

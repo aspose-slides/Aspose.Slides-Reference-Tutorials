@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet OLE objektumokat kinyerni PowerPointból az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval most már képes leszel hatékonyan kezelni és kinyerni az OLE objektumokat PowerPoint prezentációkból az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

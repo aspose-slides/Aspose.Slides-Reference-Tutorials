@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встраивать и обрезать аудио в презентации .NET с помощью Aspose.Slides
 
 ## Введение
@@ -170,11 +165,3 @@ Aspose.Slides не устанавливает конкретных ограни�
 - **Бесплатная пробная версия**: [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Это всеобъемлющее руководство поможет вам интегрировать аудио в ваши приложения .NET с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

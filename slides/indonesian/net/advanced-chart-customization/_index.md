@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi Bagan Lanjutan
-
 
 ## Perkenalan
 
@@ -41,11 +34,3 @@ Pelajari cara menyempurnakan visualisasi data Anda menggunakan Aspose.Slides for
 Pelajari cara membuat garis tren grafik menggunakan Aspose.Slides for .NET. Sempurnakan visualisasi data dengan panduan langkah demi langkah dan contoh kode.
 ### [Entitas dan Pemformatan Bagan](./chart-entities/)
 Pelajari cara membuat dan memformat bagan dinamis di PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

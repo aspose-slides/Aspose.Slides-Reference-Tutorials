@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte trychtýřové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -179,11 +174,3 @@ Gratulujeme k vytvoření trychtýřového grafu v Aspose.Slides pro Python! Nau
 - **Zakoupit licenci**: [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Žádost o dočasný přístup](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

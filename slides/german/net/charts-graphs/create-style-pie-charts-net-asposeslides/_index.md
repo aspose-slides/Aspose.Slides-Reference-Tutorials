@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Kreisdiagramme in .NET-Präsentationen mit Aspose.Slides an
 
 ## Einführung
@@ -241,11 +236,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides Kreisdiagramme in .NET-Präsent
 Um die Möglichkeiten von Aspose.Slides für .NET weiter zu erkunden, sollten Sie sich mit zusätzlichen Funktionen befassen, z. B. mit der Erstellung anderer Diagrammtypen oder der Integration komplexerer Designelemente in Ihre Folien.
 
 Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

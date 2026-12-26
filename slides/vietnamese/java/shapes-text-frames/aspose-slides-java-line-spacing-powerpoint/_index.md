@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ khoảng cách dòng trong bài thuyết trình PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -142,11 +137,3 @@ A5: Theo dõi mức sử dụng bộ nhớ, tối ưu hóa số lượng slide �
 - **Tải về**: Nhận phiên bản thư viện mới nhất từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Mua**: Tìm hiểu thêm về các tùy chọn mua hàng tại [Mua Aspose.Slides](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Kiểm tra các tính năng với giấy phép tạm thời bằng cách truy cập [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

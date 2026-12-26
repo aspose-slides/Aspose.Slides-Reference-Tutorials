@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الملاحظات من جميع الشرائح
-
 
 إذا كنت مطور .NET وتعمل على عروض PowerPoint التقديمية، فقد تحتاج إلى إزالة الملاحظات من جميع شرائح عرضك التقديمي. قد يكون هذا مفيدًا عند رغبتك في تنظيم الشرائح والتخلص من أي معلومات إضافية غير مخصصة لجمهورك. في هذا الدليل التفصيلي، سنشرح لك عملية استخدام Aspose.Slides لـ .NET لتحقيق هذه المهمة بكفاءة.
 
@@ -105,11 +98,3 @@ Aspose.Slides لـ .NET ليست مكتبة مجانية. يمكنك العثو�
 ### 5. هل يدعم Aspose.Slides for .NET أحدث تنسيقات PowerPoint؟
 
 نعم، يدعم Aspose.Slides for .NET مجموعة واسعة من تنسيقات PowerPoint، بما في ذلك أحدث الإصدارات. للمزيد من التفاصيل، يُرجى مراجعة الوثائق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

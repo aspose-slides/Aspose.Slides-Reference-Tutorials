@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken in Java maken en aanpassen met Aspose.Slides
 
 ## Invoering
@@ -164,11 +159,3 @@ Je hebt geleerd hoe je PowerPoint-grafieken kunt maken en aanpassen met Aspose.S
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

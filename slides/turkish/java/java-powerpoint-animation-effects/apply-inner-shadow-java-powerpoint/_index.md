@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Sunumlarında İç Gölgeyi Uygula
 
 ## giriiş
@@ -102,11 +96,3 @@ Aspose.Slides, şu adresten indirebileceğiniz ücretsiz bir deneme sürümü su
 Evet, bulanıklık yarıçapı, yön, mesafe ve renk gibi gölge efektinin çeşitli parametrelerini ihtiyaçlarınıza uyacak şekilde özelleştirebilirsiniz.
 ### Daha detaylı dokümanları nerede bulabilirim?
 Şuraya başvurabilirsiniz: [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Detaylı bilgi ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

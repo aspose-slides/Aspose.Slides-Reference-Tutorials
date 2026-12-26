@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET の使い方: Excel セルの値を PPT グラフのラベルとして表示する
 
 ## 導入
@@ -150,11 +145,3 @@ Aspose.Slides for .NET を統合することで、Excel ブックのデータを
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/net/)
 
 プレゼンテーションを次のレベルに引き上げる準備はできていますか? 今すぐ Aspose.Slides for .NET をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

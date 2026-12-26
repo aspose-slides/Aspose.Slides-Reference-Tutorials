@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة وحدات ماكرو VBA إلى PowerPoint باستخدام Aspose.Slides .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +165,3 @@ presentation.Save(dataDir + "AddVBAMacros_out.pptm", SaveFormat.Pptm);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يُمكّنك هذا الدليل من دمج وحدات ماكرو VBA بفعالية في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

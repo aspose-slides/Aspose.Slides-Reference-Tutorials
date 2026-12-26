@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva come tipo di visualizzazione predefinito in Java Slides
-
 
 ## Introduzione al tipo di visualizzazione predefinita Salva come in Java Slides
 
@@ -117,11 +110,3 @@ Sì, Aspose.Slides per Java è ideale per l'elaborazione in batch. È possibile 
 ### Dove posso trovare maggiori informazioni e documentazione su Aspose.Slides per Java?
 
 Per una documentazione completa e riferimenti relativi ad Aspose.Slides per Java, visitare il sito web della documentazione: [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

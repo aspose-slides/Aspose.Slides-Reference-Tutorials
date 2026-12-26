@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Tutorials zur Datenintegration für Aspose.Slides Java
 
 Unsere Tutorials zur Datenintegration zeigen Ihnen, wie Sie mit Aspose.Slides in Java datenbasierte Präsentationen erstellen. Diese detaillierten Anleitungen zeigen Ihnen, wie Sie verschiedene Datenquellen verbinden, dynamische Diagrammerstellung implementieren, datengebundene Tabellen erstellen und Präsentationsinhalte automatisch befüllen. Jedes Tutorial enthält praktische Java-Codebeispiele für gängige Datenintegrationsszenarien und unterstützt Sie beim Erstellen von Anwendungen, die Geschäftsdaten mit minimalem manuellem Aufwand in überzeugende visuelle Präsentationen umwandeln.
@@ -32,11 +27,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java dynamische Präsentationen ers
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

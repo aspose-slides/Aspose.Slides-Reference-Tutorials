@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diavetítés médiavezérlői Java Slides-ben
-
 
 ## Bevezetés a diavetítés médiavezérlőibe Java Slides-ben
 
@@ -116,11 +109,3 @@ Ha azt szeretné, hogy a videó automatikusan lejátszódjon egy dia megjelenés
 ### Van mód feliratok vagy képaláírások hozzáadására a videókhoz Java Slides-ban?
 
 Igen, feliratokat vagy képaláírásokat adhatsz a videókhoz a Java Slides-ban szövegkeretek vagy alakzatok hozzáadásával a videót tartalmazó diához. Ezután az időzítési beállítások segítségével szinkronizálhatod a szöveget a videó lejátszásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

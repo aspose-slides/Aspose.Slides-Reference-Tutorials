@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 문단 글꼴 속성 마스터하기
 
 Python을 사용하여 단락 글꼴을 동적으로 사용자 지정하여 PowerPoint 프레젠테이션을 더욱 멋지게 만들어 보세요. 이 튜토리얼은 강력한 Aspose.Slides 라이브러리를 활용하여 PowerPoint 슬라이드의 단락 글꼴 속성을 관리하는 방법을 안내합니다. 시각적으로 매력적이고 전문적인 스타일의 프레젠테이션을 손쉽게 제작할 수 있습니다.
@@ -190,11 +185,3 @@ A: 파일 경로가 올바른지, 프레젠테이션 파일이 손상되지 않�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 이제 이 튜토리얼을 완료했으니 Aspose.Slides를 사용해 실험해 보고 프레젠테이션 콘텐츠에 생기를 불어넣어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

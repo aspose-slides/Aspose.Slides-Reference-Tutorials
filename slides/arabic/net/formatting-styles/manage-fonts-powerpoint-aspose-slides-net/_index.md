@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدارة الخطوط في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## دليل التنسيق والأنماط
 
@@ -157,11 +152,3 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن بعد أن أصبحت لديك كل الأدوات والمعرفة، ابدأ في تنفيذ Aspose.Slides في تطبيقات .NET الخاصة بك لتبسيط إدارة الخطوط في عروض PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

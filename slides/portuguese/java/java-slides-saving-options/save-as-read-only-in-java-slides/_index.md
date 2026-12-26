@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar como somente leitura em slides Java
-
 
 ## Introdução a Salvar como Somente Leitura em Slides Java Usando Aspose.Slides para Java
 
@@ -135,11 +128,3 @@ Caso você esqueça a senha de proteção contra gravação, não há uma maneir
 ### Posso alterar a senha somente leitura depois de defini-la?
 
 Sim, você pode alterar a senha somente leitura após defini-la. Use o `setReadProtection(String newPassword)` método com a nova senha para atualizar a senha de proteção somente leitura.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

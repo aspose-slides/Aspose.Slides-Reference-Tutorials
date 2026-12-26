@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Text mit Aspose.Slides für Python in Spalten aufteilen: Eine Schritt-für-Schritt-Anleitung
 
 Willkommen zu dieser umfassenden Anleitung zur Automatisierung der Textaufteilung in mehrere Spalten in PowerPoint-Präsentationen mit Aspose.Slides für Python. Dieses Tutorial richtet sich sowohl an erfahrene Entwickler als auch an Neueinsteiger und führt Sie durch die effiziente Transformation von Textrahmen mit Aspose.Slides.
@@ -140,11 +135,3 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie aus und erlebe
 - **Kostenlose Testversion:** Beginnen Sie mit einer Auswertung bei [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** Fordern Sie Ihre Lizenz an [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** Nehmen Sie an den Community-Diskussionen teil auf der [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

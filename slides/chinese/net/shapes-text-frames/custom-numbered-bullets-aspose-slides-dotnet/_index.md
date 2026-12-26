@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：在 PowerPoint 中设置自定义编号项目符号
 
 ## 介绍
@@ -146,11 +141,3 @@ presentation.Save(Path.Combine(outputDir, "SetCustomBulletsNumber-slides.pptx"),
 - [免费试用版下载](https://releases.aspose.com/slides/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

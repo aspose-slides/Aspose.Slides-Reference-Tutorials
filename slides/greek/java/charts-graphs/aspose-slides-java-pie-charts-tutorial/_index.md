@@ -50,11 +50,6 @@ url: /el/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Διαγραμμάτων Πίτας με το Aspose.Slides για Java: Ένα Πλήρες Εγχειρίδιο
 
 ## Εισαγωγή
@@ -281,17 +276,8 @@ presentation.save("PieChartPresentation.pptx", SaveFormat.Pptx);
 **Δοκιμή Με:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Διαγράμματα Πίτας σε Παρουσιάσεις Java Χρησιμοποιώντας το Aspose.Slides: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Κατακτήστε τα Διαγράμματα Πίτας σε Java Χρησιμοποιώντας το Aspose.Slides: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Περιστροφή Κειμένων Διαγράμματος σε Java με το Aspose.Slides: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

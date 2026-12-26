@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des macros VBA de PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -165,11 +160,3 @@ Vous savez désormais extraire des macros VBA de présentations PowerPoint grâc
 - **Licence d'achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Téléchargement de la version d'essai](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

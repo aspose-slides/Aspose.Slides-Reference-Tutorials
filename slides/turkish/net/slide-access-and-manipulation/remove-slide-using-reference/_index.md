@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referans Üzerinden Slayt Sil
-
 
 Uzman bir SEO yazarı olarak, bir PowerPoint sunumundan bir slaydı silmek için Aspose.Slides for .NET'i kullanma konusunda kapsamlı bir kılavuz sağlamak için buradayım. Bu adım adım eğitimde, süreci yönetilebilir adımlara bölerek kolayca takip edebilmenizi sağlayacağız. Hadi başlayalım!
 
@@ -109,11 +102,3 @@ Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa, Aspose toplu
 
 ### Aspose.Slides for .NET kullanarak bir slaydın silinmesini geri alabilir miyim?
 Bir slayt kaldırıldıktan sonra kolayca geri alınamaz. Bu tür değişiklikler yapmadan önce sunumlarınızın yedeklerini tutmanız önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

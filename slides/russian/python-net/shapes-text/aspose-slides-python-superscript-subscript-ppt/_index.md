@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить надстрочный и подстрочный индекс в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -189,11 +184,3 @@ Aspose.Slides можно использовать в различных реал
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для получения дополнительной поддержки и обсуждений по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 С этим руководством вы теперь готовы создавать динамичные презентации, которые эффективно используют надстрочное и подстрочное форматирование текста. Удачной презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

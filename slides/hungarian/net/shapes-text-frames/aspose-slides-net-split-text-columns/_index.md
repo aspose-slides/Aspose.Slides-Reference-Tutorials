@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg felosztása oszlopokra az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -138,11 +133,3 @@ Az útmutató követésével megtanultad, hogyan oszthatod oszlopokra a szövege
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides for .NET megértését és elsajátítását. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

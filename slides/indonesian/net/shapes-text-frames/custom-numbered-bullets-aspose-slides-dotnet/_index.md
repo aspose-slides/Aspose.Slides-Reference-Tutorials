@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides .NET: Mengatur Poin-Poin Bernomor Kustom di PowerPoint
 
 ## Perkenalan
@@ -146,11 +141,3 @@ Anda telah menguasai pengaturan poin bernomor kustom di PowerPoint menggunakan A
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

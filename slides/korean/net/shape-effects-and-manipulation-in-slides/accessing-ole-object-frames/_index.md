@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션 슬라이드의 OLE 개체 프레임에 액세스하기
-
 
 ## 소개
 
@@ -107,11 +100,3 @@ Aspose.Slides는 내장 문서, 스프레드시트, 차트 등 다양한 OLE 개
 프레젠테이션 분야에서 OLE 개체 프레임의 강력한 기능을 활용하면 콘텐츠의 상호작용성과 참여도를 한 단계 높일 수 있습니다. Aspose.Slides for .NET은 OLE 개체 프레임에 접근하고 조작하는 과정을 간소화하여 다른 애플리케이션의 콘텐츠를 원활하게 통합하고 프레젠테이션을 더욱 풍부하게 만들 수 있도록 지원합니다. 단계별 가이드를 따르고 제공된 코드 예제를 활용하면 역동적이고 매력적인 슬라이드를 제작할 수 있는 무한한 가능성을 열어줄 것입니다.
 
 Aspose.Slides를 사용하여 OLE 개체 프레임의 잠재력을 활용하고 청중의 관심을 사로잡는 대화형 경험으로 프레젠테이션을 전환하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

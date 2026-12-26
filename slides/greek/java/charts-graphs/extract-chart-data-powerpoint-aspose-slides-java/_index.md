@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε δεδομένα γραφήματος από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 **Κατακτήστε την εξαγωγή δεδομένων γραφημάτων απευθείας από παρουσιάσεις PowerPoint με το Aspose.Slides Java για βελτιωμένη ανάλυση και αναφορά δεδομένων.**
@@ -203,11 +198,3 @@ try {
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Βυθιστείτε στον κόσμο της εξαγωγής δεδομένων με το Aspose.Slides Java και μεταμορφώστε τον τρόπο που αλληλεπιδράτε με τις παρουσιάσεις PowerPoint σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

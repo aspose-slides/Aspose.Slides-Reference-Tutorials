@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ bong bóng với nhãn dữ liệu trong Python bằng Aspose.Slides
 ## Giới thiệu
 Trực quan hóa dữ liệu là điều cần thiết để truyền tải thông tin chi tiết và xu hướng một cách hiệu quả. Việc thêm nhãn dữ liệu theo cách thủ công có thể cồng kềnh và dễ xảy ra lỗi. Hướng dẫn này trình bày cách tự động hóa quy trình này bằng Aspose.Slides for Python, cho phép bạn tạo biểu đồ bong bóng với nhãn dữ liệu tự động từ các giá trị ô trong bài thuyết trình của mình.
@@ -133,11 +128,3 @@ A: Nộp đơn qua [trang mua hàng](https://purchase.aspose.com/temporary-licen
 A: Ứng dụng này hỗ trợ nhiều loại biểu đồ, bao gồm biểu đồ bong bóng, biểu đồ thanh, biểu đồ đường và nhiều loại khác.
 **Câu hỏi 5: Làm thế nào để cập nhật nhãn dữ liệu hiện có trong biểu đồ?**
 A: Sửa đổi `value_from_cell` thuộc tính để trỏ tới các giá trị ô mới như minh họa ở trên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

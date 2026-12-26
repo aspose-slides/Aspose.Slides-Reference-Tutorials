@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos personalizados no .NET usando Aspose.Slides
 ## Como criar e personalizar gráficos no .NET usando Aspose.Slides
 ### Introdução
@@ -160,11 +155,3 @@ Pronto para experimentar? Comece a criar gráficos impactantes hoje mesmo!
 ### Recursos
 - [Documentação do Aspose Slides](https://reference.aspose.com/slides/net/)
 - [Baixe Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

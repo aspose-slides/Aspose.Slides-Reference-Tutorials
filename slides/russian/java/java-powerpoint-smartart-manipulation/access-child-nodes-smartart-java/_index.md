@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к дочерним узлам в SmartArt с помощью Java
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Slides для Java предлагает бесплатную пробну
 Документация доступна. [здесь](https://reference.aspose.com/slides/java/).
 ### Какая IDE лучше всего подходит для разработки с помощью Aspose.Slides для Java?
 IntelliJ IDEA и Eclipse — популярные среды разработки, которые хорошо работают с Aspose.Slides для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

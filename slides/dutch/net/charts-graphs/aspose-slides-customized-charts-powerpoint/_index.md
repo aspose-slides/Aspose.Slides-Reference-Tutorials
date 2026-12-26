@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste PowerPoint-grafieken in .NET met Aspose.Slides
 
 ## Invoering
@@ -226,11 +221,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-presentaties ku
 
 5. **Welke licentieopties zijn er voor het gebruik van Aspose.Slides in een commercieel project?**
    - U kunt beginnen met een gratis proefversie of tijdelijke licentie en een volledige licentie kopen voor commercieel gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

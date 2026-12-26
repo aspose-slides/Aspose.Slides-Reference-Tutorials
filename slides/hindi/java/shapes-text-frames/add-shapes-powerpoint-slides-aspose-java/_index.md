@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके स्लाइड में आकृति कैसे बनाएं और जोड़ें
 
 ## परिचय
@@ -30,7 +25,6 @@
 ### आवश्यक लाइब्रेरी और निर्भरताएँ
 - **जावा के लिए Aspose.Slides** लाइब्रेरी संस्करण 25.4 या बाद का संस्करण.
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - आपकी मशीन पर JDK 16 स्थापित है.
 
@@ -162,11 +156,3 @@ A5: पर जाएँ [Aspose.Slides दस्तावेज़ीकरण](
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अब जब आपके पास उपकरण और ज्ञान है, तो यह Aspose.Slides for Java के साथ अपनी गतिशील प्रस्तुतियाँ बनाने का समय है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

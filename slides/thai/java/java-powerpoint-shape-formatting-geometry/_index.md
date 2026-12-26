@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบรูปร่างและเรขาคณิตของ Java PowerPoint
 
 ## การแนะนำ
@@ -82,11 +76,3 @@
 เรียนรู้วิธีเรียกค้นข้อมูลที่มีประสิทธิภาพของรูปทรงเอียงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงการนำเสนอของคุณด้วยเอฟเฟกต์ภาพอันน่าทึ่ง
 ### [ซ่อนรูปร่างใน PowerPoint](./hide-shapes-powerpoint/)
 เรียนรู้วิธีซ่อนรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java พร้อมคำแนะนำทีละขั้นตอนโดยละเอียด เหมาะสำหรับนักพัฒนา Java ทุกระดับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

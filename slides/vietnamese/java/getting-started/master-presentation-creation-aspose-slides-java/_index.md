@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và trang trí bài thuyết trình với Aspose.Slides Java
 
 Việc tạo các bài thuyết trình động có thể là một nhiệm vụ khó khăn, đặc biệt là khi muốn tự động hóa quy trình này trong các ứng dụng Java của bạn. May mắn thay, **Aspose.Slides cho Java** cung cấp giải pháp hiệu quả, cho phép bạn tạo và thao tác các tệp PowerPoint theo chương trình. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Slides Java để tạo các bài thuyết trình dễ dàng, tập trung vào việc tạo slide và thêm các yếu tố trang trí.
@@ -181,11 +176,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng Aspose.Slides Java cho nhu cầu tự động hóa bài thuyết trình của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь все слайды презентации
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -147,11 +140,3 @@ Install-Package Aspose.Slides
 ### Где я могу найти более подробную информацию об Aspose.Slides для .NET?
 
 Для получения более подробной информации, ссылок на API и примеров кода вы можете посетить [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

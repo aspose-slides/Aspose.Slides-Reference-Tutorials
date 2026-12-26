@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 데이터 시각화 마스터하기: Aspose.Slides .NET을 사용하여 오차 막대가 있는 버블 차트 만들기
 
 ## 소개
@@ -216,11 +211,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 얻으려면:
 이 가이드를 따라 하면 Aspose.Slides와 C#을 사용하여 PowerPoint에서 오차 막대가 있는 거품형 차트를 만들고 사용자 지정하는 방법을 배웠습니다. 이 기술을 사용하면 데이터를 효과적으로 표현하는 능력이 향상되어 프레젠테이션을 더욱 유익하고 매력적으로 만들 수 있습니다. Aspose.Slides 라이브러리에서 제공하는 다양한 차트 유형과 사용자 지정 옵션을 실험해 보면서 더 깊이 있게 알아보세요.
 
 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

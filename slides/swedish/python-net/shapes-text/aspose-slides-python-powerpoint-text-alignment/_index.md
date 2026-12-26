@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra textjustering i PowerPoint med hjälp av Aspose.Slides Python
 
 ## Introduktion
@@ -229,11 +224,3 @@ Nästa steg kan innefatta att utforska andra funktioner i Aspose.Slides eller in
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du på god väg att bemästra textjustering i PowerPoint med Aspose.Slides i Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

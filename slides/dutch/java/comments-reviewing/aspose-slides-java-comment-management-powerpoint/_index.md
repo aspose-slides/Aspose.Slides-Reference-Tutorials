@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers commentaarbeheer in PowerPoint met Aspose.Slides Java
 
 **Efficiënt bovenliggende opmerkingen toevoegen en verwijderen in PowerPoint-presentaties met Aspose.Slides Java**
@@ -191,11 +186,3 @@ Deze tutorial heeft je geholpen bij het toevoegen en verwijderen van bovenliggen
    - Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor community-ondersteuning of neem contact op met hun klantenservice voor meer hulp.
 
 ## Bronnen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

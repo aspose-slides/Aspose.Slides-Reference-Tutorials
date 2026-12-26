@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация текстовых рамок слайдов в Python: освоение Aspose.Slides для автоподгонки и настройки
 
 ## Введение
@@ -172,11 +167,3 @@ Aspose.Slides с Python можно использовать в различны�
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Получите бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormuitlijning en opmaak in dia's
-
 
 ## Invoering
 
@@ -52,11 +45,3 @@ Leer hoe je boeiende presentatieslides maakt met geschetste vormen met Aspose.Sl
 Leer hoe je een rek-offset aan de linkerkant van een afbeeldingskader in PowerPoint kunt toevoegen met Aspose.Slides voor .NET. Stapsgewijze handleiding met een compleet broncodevoorbeeld.
 ### [Afbeeldingtitel van OLE-objectframe vervangen in presentatieslides](./substituting-picture-title-ole-object-frame/)
 Leer hoe u afbeeldingtitels van OLE-objectframes in presentatieslides kunt vervangen met Aspose.Slides voor .NET. Stapsgewijze handleiding met volledige broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

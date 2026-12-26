@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで指定した位置にスライドを複製する
 
 ## 導入
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides は、強力な機能、広範なドキュメント、優れたサポートを提供するため、PowerPoint の操作に最適です。
 ### Aspose.Slides に関するその他のチュートリアルはどこで見つかりますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/slides/java/) 包括的なチュートリアルと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

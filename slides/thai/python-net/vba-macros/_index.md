@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการแมโคร VBA ของ PowerPoint สำหรับ Aspose.Slides Python
 
 เรียนรู้การจัดการแมโคร VBA ด้วยบทช่วยสอน Aspose.Slides โดยละเอียดสำหรับนักพัฒนา Python คำแนะนำที่ครอบคลุมเหล่านี้จะแสดงวิธีการแยก รักษา แก้ไข และจัดการโปรเจ็กต์ VBA และแมโครในการนำเสนอ PowerPoint โดยใช้โปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่ใช้งานได้จริงสำหรับสถานการณ์การจัดการแมโครทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถจัดการการนำเสนอที่มีโค้ดอัตโนมัติได้อย่างมีประสิทธิภาพในขณะที่ยังคงควบคุมความปลอดภัยที่เหมาะสม
@@ -35,11 +30,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

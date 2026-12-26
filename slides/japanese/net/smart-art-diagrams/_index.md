@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint SmartArt およびダイアグラムのチュートリアル
 
 .NET開発者向けの包括的なAspose.Slidesチュートリアルで、SmartArtとダイアグラムの作成をマスターしましょう。これらのステップバイステップガイドでは、様々なSmartArtの作成方法、ノードと接続のカスタマイズ方法、組織図の実装方法、複雑な視覚的階層のプログラミング方法を解説します。各チュートリアルでは、様々なダイアグラムレイアウトを扱うための実用的なC#コード例が提供されており、明確でプロフェッショナルな視覚的関係と、情報の明瞭性を高めるプロセスを備えたプレゼンテーションの作成に役立ちます。
@@ -86,11 +81,3 @@ Aspose.Slides を使って SmartArt を操作し、.NET プレゼンテーショ
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

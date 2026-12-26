@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los efectos de presentación 3D con Aspose.Slides .NET
 ## Introducción
 ¿Buscas realzar tus presentaciones con cautivadores efectos tridimensionales? Con Aspose.Slides para .NET, los desarrolladores pueden aplicar fácilmente complejas rotaciones 3D a las formas de tus archivos de PowerPoint. Esta guía completa te ayudará a crear presentaciones dinámicas y visualmente atractivas con las funciones 3D de Aspose.Slides.
@@ -153,11 +148,3 @@ Ya puede aplicar atractivos efectos de rotación 3D con Aspose.Slides para .NET.
 - **Prueba gratuita**:Comience con una prueba en [Sitio de lanzamiento de Aspose](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Obtener una licencia temporal de [aquí](https://purchase.aspose.com/temporary-license).
 - **Foro de soporte**:Únase a la discusión o haga preguntas en Aspose's [foro de soporte](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

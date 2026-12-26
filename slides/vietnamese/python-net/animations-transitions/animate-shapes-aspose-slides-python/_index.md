@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm hoạt hình các hình dạng trong bài thuyết trình bằng Aspose.Slides & Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Trong hướng dẫn này, bạn đã học cách tạo hình dạng trong bài 
    Nó cung cấp các tính năng mở rộng để tạo và làm hoạt hình cho các slide theo chương trình.
 5. **Tôi có thể tìm thêm tài nguyên về Aspose.Slides cho Python ở đâu?**  
    Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để có hướng dẫn và ví dụ toàn diện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

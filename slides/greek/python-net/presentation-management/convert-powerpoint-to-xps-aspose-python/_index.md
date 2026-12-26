@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε XPS χρησιμοποιώντας Aspose.Slides για Python
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για τη μετατροπή μιας παρουσίασης PowerPoint σε έγγραφο XPS χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides σε Python. Είτε στοχεύετε να διατηρήσετε τις παρουσιάσεις σας με υψηλή πιστότητα είτε να βελτιστοποιήσετε τις ροές εργασίας, αυτή η λύση είναι ιδανική για εσάς.
@@ -132,11 +127,3 @@ convert_to_xps_with_options()
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για Python και ανεβάστε τη διαχείριση εγγράφων σας στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

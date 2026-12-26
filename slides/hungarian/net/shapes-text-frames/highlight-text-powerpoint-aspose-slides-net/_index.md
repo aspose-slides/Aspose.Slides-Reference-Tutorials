@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan jelöljünk ki szöveget PowerPointban az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -139,11 +134,3 @@ A: Ismételten haladjon végig az egyes diák alakjain, és alkalmazza a `Highli
 - **Ingyenes próbaverzió**: Próbálja ki a funkciókat a letöltéssel innen: [a kiadások oldala](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetésekhez a következőn: [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

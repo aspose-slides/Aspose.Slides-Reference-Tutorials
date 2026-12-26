@@ -60,11 +60,6 @@ url: /de/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man in Java ein Flächendiagramm in Präsentationen mit Aspose.Slides erstellt
 
 ## Einführung
@@ -314,17 +309,8 @@ In diesem Leitfaden wissen Sie nun, wie Sie **java create area chart**‑Objekte
 **Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Diagramme in Java mit Aspose.Slides erstellt – Meisterung der Diagrammerstellung und Validierung](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Präsentationen mit Diagrammen speichern mit Aspose.Slides für Java: Ein vollständiger Leitfaden](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Dynamische Diagramme in Java‑Präsentationen erstellen: Verknüpfung mit externen Arbeitsmappen mit Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

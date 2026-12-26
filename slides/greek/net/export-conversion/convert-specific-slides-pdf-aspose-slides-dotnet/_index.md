@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή συγκεκριμένων διαφανειών σε PDF χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -149,11 +144,3 @@ A5: Ναι, μπορείτε να προσαρμόσετε τις ρυθμίσε
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides .NET και μεταμορφώστε τον τρόπο που χειρίζεστε τις παρουσιάσεις στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

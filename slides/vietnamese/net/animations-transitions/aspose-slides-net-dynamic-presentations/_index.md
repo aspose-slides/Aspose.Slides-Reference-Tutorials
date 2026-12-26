@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trình bày động với Aspose.Slides: Thêm Slide & Phóng to trong .NET
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Khám phá thêm các chức năng của Aspose.Slides bằng cách tìm hiểu 
 - **Dùng thử miễn phí**: Kiểm tra các chức năng với bản dùng thử miễn phí có sẵn tại [Thử nghiệm Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Yêu cầu giấy phép tạm thời của bạn từ [Cấp phép Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia cộng đồng hoặc tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

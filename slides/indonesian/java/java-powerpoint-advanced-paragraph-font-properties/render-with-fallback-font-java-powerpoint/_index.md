@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render dengan Font Fallback di Java PowerPoint
 
 ## Perkenalan
@@ -96,11 +90,3 @@ Font fallback adalah font alternatif yang digunakan ketika font yang ditentukan 
 Ya, Anda dapat menambahkan beberapa aturan fallback untuk menangani rentang Unicode dan font yang berbeda.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

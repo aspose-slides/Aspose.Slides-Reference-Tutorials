@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกงานนำเสนอเป็นรูปแบบ XAML
-
 
 ในโลกของการพัฒนาซอฟต์แวร์ การมีเครื่องมือที่ช่วยลดความซับซ้อนของงานถือเป็นสิ่งสำคัญ Aspose.Slides สำหรับ .NET เป็นหนึ่งในเครื่องมือที่ช่วยให้คุณสามารถทำงานกับการนำเสนอ PowerPoint ได้ด้วยโปรแกรม ในบทช่วยสอนทีละขั้นตอนนี้ เราจะมาดูวิธีการส่งออกการนำเสนอเป็นรูปแบบ XAML โดยใช้ Aspose.Slides สำหรับ .NET 
 
@@ -121,11 +114,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารี .NET ส
 คุณสามารถค้นหาการสนับสนุนและการสนทนาของชุมชนได้ [ที่นี่](https://forum-aspose.com/).
 
 สำหรับบทช่วยสอนและทรัพยากรเพิ่มเติม โปรดไปที่ [เอกสารประกอบ API ของ Aspose.Slides](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

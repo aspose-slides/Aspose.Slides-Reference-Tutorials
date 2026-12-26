@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Tablo Düzenlemesini Otomatikleştirin
 ## giriiş
 PowerPoint sunumlarındaki tabloları manuel olarak güncellemek, özellikle büyük veri kümelerinde zorlayıcı olabilir. **.NET için Aspose.Slides** Bu görevleri otomatikleştirmek, zamandan tasarruf etmek ve hataları azaltmak için güçlü bir çözüm sunar.
@@ -139,11 +134,3 @@ Uygulamaya başlamaya hazır mısınız? Çözümü deneyin ve PowerPoint iş ak
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resaltar texto en PowerPoint con Java
 
 ## Introducción
@@ -70,11 +64,3 @@ Puede obtener una licencia temporal [aquí](https://purchase.aspose.com/temporar
 Aspose.Slides para Java permite guardar presentaciones en varios formatos, incluidos PPTX, PPT, PDF y más.
 ### ¿Aspose.Slides para Java es compatible con Java SE Development Kit?
 Sí, Aspose.Slides para Java es compatible con el Kit de desarrollo de Java SE.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

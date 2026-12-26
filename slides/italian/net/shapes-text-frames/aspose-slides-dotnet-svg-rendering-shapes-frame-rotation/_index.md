@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rendering di forme in SVG in Aspose.Slides .NET: guida alle dimensioni e alla rotazione dei frame
 
 ## Introduzione
@@ -160,11 +155,3 @@ Per ulteriori approfondimenti, fare riferimento alle seguenti risorse:
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

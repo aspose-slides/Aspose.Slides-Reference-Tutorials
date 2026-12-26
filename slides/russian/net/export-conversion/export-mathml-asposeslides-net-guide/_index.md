@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать MathML из презентаций с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -173,11 +168,3 @@ MathML позволяет отображать сложные математич
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Цель этого руководства — вооружить вас навыками, необходимыми для беспрепятственного экспорта математических выражений с помощью Aspose.Slides для .NET, что позволит расширить функциональность и охват ваших проектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

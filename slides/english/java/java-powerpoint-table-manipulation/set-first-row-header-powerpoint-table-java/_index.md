@@ -7,12 +7,6 @@ weight: 19
 url: /java/java-powerpoint-table-manipulation/set-first-row-header-powerpoint-table-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set First Row as Header in PowerPoint Table with Java
 
 ## Introduction
@@ -84,11 +78,3 @@ Yes, you can get a free trial [here](https://releases.aspose.com/).
 Detailed documentation is available [here](https://reference.aspose.com/slides/java/).
 ### How can I get support for Aspose.Slides for Java?
 You can get community support [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

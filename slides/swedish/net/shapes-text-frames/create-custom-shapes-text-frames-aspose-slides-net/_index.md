@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar former och textramar i .NET med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -140,11 +135,3 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att fördjup
    
 2. **Hur sparar jag presentationen efter att jag har gjort ändringar?**
    - Använd `presentation.Save("filnamn.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

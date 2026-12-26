@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τα εφέ 3D: Εφαρμογή περιστροφής 3D σε σχήματα χρησιμοποιώντας το Aspose.Slides για Java
 
 Στον σημερινό δυναμικό κόσμο των παρουσιάσεων, η προσθήκη βάθους και διάστασης μπορεί να κάνει τις διαφάνειές σας να ξεχωρίζουν. Είτε είστε έμπειρος προγραμματιστής είτε νέος στον προγραμματισμό, η εφαρμογή εφέ περιστροφής 3D σε σχήματα σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java μπορεί να βελτιώσει σημαντικά την οπτική ελκυστικότητα. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία δημιουργίας συναρπαστικών εφέ 3D σε ορθογώνια σχήματα.
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

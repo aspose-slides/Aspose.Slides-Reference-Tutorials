@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер выравнивания фигур в PowerPoint с использованием Aspose.Slides для Python
 
 ## Введение
@@ -236,11 +231,3 @@ A: Да, вы можете выравнивать фигуры по вертик
 
 **В3: Есть ли бесплатная версия?**
 A: Aspose.Slides предлагает бесплатную пробную лицензию для изучения его возможностей. Для долгосрочного использования рекомендуется приобрести лицензию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

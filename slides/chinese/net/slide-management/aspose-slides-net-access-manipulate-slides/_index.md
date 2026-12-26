@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：高效访问和操作演示幻灯片
 
 ## 介绍
@@ -171,11 +166,3 @@ Aspose.Slides for .NET 可以应用于各种实际场景：
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过本指南，您将能够充分发挥 Aspose.Slides for .NET 的功能，并彻底改变您在应用程序中处理演示文稿文件的方式。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

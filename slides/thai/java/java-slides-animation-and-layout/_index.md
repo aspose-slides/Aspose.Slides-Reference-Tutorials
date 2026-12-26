@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แอนิเมชั่นและเค้าโครงของ Java Slides
-
 
 คุณกำลังมองหาวิธีเพิ่มชีวิตชีวาให้กับงานนำเสนอของคุณและสร้างสไลด์ที่น่าดึงดูดด้วย Java หรือไม่ Aspose.Slides สำหรับ Java คือโซลูชันที่คุณต้องการ ในคู่มือที่ครอบคลุมนี้ เราจะสำรวจวิธีการควบคุมแอนิเมชั่นและเค้าโครงสไลด์ Java เพื่อให้แน่ใจว่างานนำเสนอของคุณโดดเด่นกว่างานนำเสนออื่นๆ
 
@@ -50,11 +43,3 @@ Aspose.Slides สำหรับ Java เป็น API ที่มีประ�
 เพิ่มประสิทธิภาพการนำเสนอของคุณด้วยแอนิเมชั่นแบบซีรีส์ใน Aspose.Slides สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราพร้อมตัวอย่างโค้ดต้นฉบับเพื่อสร้างแอนิเมชั่น PowerPoint ที่น่าสนใจ
 ### [การสร้างภาพเคลื่อนไหวให้กับองค์ประกอบซีรีส์ใน Java Slides](./animating-series-elements-java-slides/)
 เรียนรู้วิธีสร้างภาพเคลื่อนไหวให้กับองค์ประกอบในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนที่ครอบคลุมนี้พร้อมโค้ดต้นฉบับเพื่อปรับปรุงการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

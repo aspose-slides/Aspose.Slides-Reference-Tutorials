@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá csempézett képeket diákhoz az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ V: Igen, számos formátumot támogat, beleértve a PPTX-et, PDF-et és egyebeke
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11) 
 
 Próbáld ki még ma az Aspose.Slides Java-verzióját, és emeld a prezentációs képességeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

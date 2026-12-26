@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで凡例のカスタムオプションを設定する
-
 
 ## Javaスライドで凡例のカスタムオプションを設定する方法の紹介
 
@@ -139,11 +132,3 @@ finally
 ## 他の凡例属性をカスタマイズできますか?
 
 はい、凡例のフォントスタイル、境界線、背景色など、さまざまな属性をカスタマイズできます。凡例のカスタマイズに関する詳細については、Aspose.Slides のドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

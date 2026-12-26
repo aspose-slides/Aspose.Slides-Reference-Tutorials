@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Grafik dan Bagan PowerPoint untuk Aspose.Slides .NET
 
 Pelajari cara membuat visualisasi data yang menarik dengan tutorial bagan Aspose.Slides .NET kami. Panduan terperinci ini menunjukkan cara membuat berbagai jenis bagan, menyesuaikan elemen bagan, memformat komponen visual, dan menghubungkan ke sumber data dinamis. Setiap tutorial menyertakan contoh kode C# yang berfungsi yang menunjukkan cara menerapkan bagan yang tampak profesional yang memvisualisasikan data Anda secara efektif, meningkatkan kemampuan analitis aplikasi .NET berbasis PowerPoint Anda.
@@ -266,11 +261,3 @@ Pelajari cara mengganti baris dan kolom dalam bagan menggunakan Aspose.Slides fo
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

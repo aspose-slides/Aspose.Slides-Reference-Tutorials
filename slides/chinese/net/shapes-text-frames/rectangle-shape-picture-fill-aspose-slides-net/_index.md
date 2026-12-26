@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中添加填充图像的矩形
 在当今的数字时代，创建视觉上引人入胜的 PowerPoint 演示文稿至关重要，因为吸引观众的注意力会显著影响信息的有效性。无论您是在准备商务会议还是教育讲座，在幻灯片中添加图像填充形状等图形都能让幻灯片更具吸引力，令人难忘。本教程将指导您使用 Aspose.Slides for .NET 添加一个填充图像的矩形。
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [免费试用和临时许可证](https://releases.aspose.com/slides/net/)
 
 如需进一步支持，请访问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

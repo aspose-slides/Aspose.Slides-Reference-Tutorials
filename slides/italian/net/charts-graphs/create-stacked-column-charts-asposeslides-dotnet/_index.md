@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a colonne in pila basato sulla percentuale utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -186,11 +181,3 @@ A2: Supporta vari tipi di grafici, come grafici a torta, a barre, a colonne, a l
 
 **D3: Come posso iniziare a usare Aspose.Slides per .NET?**
 A3: Installa la libreria utilizzando NuGet o .NET CLI come descritto sopra. Segui la nostra documentazione per creare il tuo primo grafico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

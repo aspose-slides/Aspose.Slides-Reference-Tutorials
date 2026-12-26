@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des présentations avec Aspose.Slides pour .NET : enregistrement et extraction d'images à partir de fichiers PowerPoint
 
 ## Introduction
@@ -168,11 +163,3 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Commencez à expérim
 - **Soutien**: Pour obtenir de l'aide supplémentaire, contactez-nous via le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides et révolutionnez votre façon de gérer vos présentations !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Gradyan Arka Plan Nasıl Oluşturulur
 
 ## giriiş
@@ -145,11 +140,3 @@ Daha ileri gitmeye hazır mısınız? Aspose.Slides ile kullanılabilen ek özel
 - **Satın Al & Ücretsiz Deneme:** [Aspose.Slides'ı Ücretsiz Satın Alın veya Deneyin](https://purchase.aspose.com/buy)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Slaytlar için Aspose Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

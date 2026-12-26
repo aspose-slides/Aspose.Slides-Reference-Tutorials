@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kesinti Desteği
 
 # Java Slaytlarında Aspose.Slides for Java ile Kesinti Desteğine Giriş
@@ -141,11 +135,3 @@ Kesinti işleme, özellikle büyük sunumları işlemeniz veya zaman alıcı iş
 ### Aspose.Slides for Java için daha fazla kaynağa ve belgeye nereden erişebilirim?
 
 Java için Aspose.Slides'a yönelik kapsamlı belgeleri, eğitimleri ve örnekleri şu adreste bulabilirsiniz: [Aspose web sitesi](https://reference.aspose.com/slides/java/)Ayrıca, özel kullanım durumunuzla ilgili yardım almak için Aspose destek ekibine ulaşabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

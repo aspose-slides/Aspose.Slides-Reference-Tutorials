@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una línea con forma de flecha en PowerPoint
 
 ## Introducción
@@ -84,11 +78,3 @@ Puede explorar la documentación, descargar la biblioteca y acceder a los foros 
 Documentación: [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
 Descargar: [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 Apoyo: [Foro de soporte de Aspose.Slides para Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

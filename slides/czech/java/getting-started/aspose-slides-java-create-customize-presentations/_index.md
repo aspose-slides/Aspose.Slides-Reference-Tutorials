@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy prezentací pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -203,11 +198,3 @@ Pro zajištění optimálního výkonu zvažte následující:
 - Sledujte využití paměti během manipulace s prezentací.
 
 Použitím těchto optimalizací můžete zvýšit rychlost i efektivitu vašich prezentačních aplikací založených na Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

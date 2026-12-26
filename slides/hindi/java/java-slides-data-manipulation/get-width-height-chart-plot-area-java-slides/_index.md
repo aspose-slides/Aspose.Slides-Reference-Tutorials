@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट प्लॉट क्षेत्र से चौड़ाई और ऊंचाई प्राप्त करें
-
 
 ## परिचय
 
@@ -117,12 +110,3 @@ finally
 ### मैं Aspose.Slides for Java के बारे में अधिक कैसे जान सकता हूँ?
 
 आप Aspose.Slides for Java प्रलेखन पृष्ठ पर विस्तृत प्रलेखन और उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

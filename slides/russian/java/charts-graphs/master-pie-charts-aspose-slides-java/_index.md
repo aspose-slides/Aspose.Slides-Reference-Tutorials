@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение круговых диаграмм в Java с помощью Aspose.Slides
 
 ## Введение
@@ -181,11 +176,3 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 - **Покупка**: Получить лицензию через [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или запросите временную лицензию для длительного использования.
 - **Поддерживать**: Обратитесь за помощью на форумы Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

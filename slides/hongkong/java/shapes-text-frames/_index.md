@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 形狀和文字操作教學（Aspose.Slides Java）
 
 我們的形狀和文字操作教學提供了使用 Java 建立和修改演示元素的詳細指導。請按照這些實用指南學習如何添加各種形狀、建立和格式化文字框架、應用文字效果以及實現動態文字內容。這些教學課程包括常見形狀和文字操作的完整 Java 程式碼範例，可協助您建立能夠透過專業排版和設計元素精確控制 PowerPoint 內容的應用程式。
@@ -269,11 +264,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 범주 축을 변경하는 방법: 단계별 가이드
 
 ## 소개
@@ -160,11 +155,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음이 필요합�
 - **라이센스 구매:** [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** [여기서 시작하세요](https://releases.aspose.com/slides/python-net/) / [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

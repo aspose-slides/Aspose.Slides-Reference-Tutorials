@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение данных диаграммы из PowerPoint с помощью Aspose.Slides и Python
 
 ## Введение
@@ -184,11 +179,3 @@ data += "Data range retrieved successfully."
 Это всеобъемлющее руководство должно помочь вам использовать возможности Aspose.Slides для Python для эффективного управления и извлечения данных диаграмм. Удачного кодирования!
 
 данные += "Контент оптимизирован."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

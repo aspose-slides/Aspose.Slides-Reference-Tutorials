@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides .NET: Pemuatan dan Ekspor Presentasi yang Efisien
 ## Perkenalan
 Mengelola file presentasi bisa menjadi tantangan, terutama saat berhadapan dengan gaya font yang tidak konsisten di berbagai sistem. Tutorial ini menunjukkan cara menggunakan **Aspose.Slides untuk .NET** untuk memuat presentasi dengan font default tertentu dan mengekspornya dalam berbagai format dengan mudah. Baik Anda sedang mempersiapkan slide untuk audiens internasional atau memastikan konsistensi di berbagai platform, fitur-fitur ini akan meningkatkan alur kerja Anda.
@@ -154,11 +149,3 @@ Dengan mengintegrasikan Aspose.Slides for .NET ke dalam proyek Anda, Anda dapat 
 - **Forum Dukungan**: [Dukungan Komunitas Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai manajemen presentasi dengan Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

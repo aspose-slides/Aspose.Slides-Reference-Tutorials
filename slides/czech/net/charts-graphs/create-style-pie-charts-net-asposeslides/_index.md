@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a upravovat koláčové grafy v prezentacích .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -241,11 +236,3 @@ Nyní jste se naučili, jak vytvářet a upravovat koláčové grafy v prezentac
 Chcete-li dále prozkoumat možnosti Aspose.Slides pro .NET, zvažte ponoření se do dalších funkcí, jako je vytváření dalších typů grafů nebo integrace složitějších designových prvků do vašich slidů.
 
 Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

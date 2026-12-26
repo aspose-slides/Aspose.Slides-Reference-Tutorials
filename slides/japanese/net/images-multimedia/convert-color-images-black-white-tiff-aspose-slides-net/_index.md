@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してカラー画像を白黒 TIFF に変換する: 包括的なガイド
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Slides for .NET を使用して、プレゼンテーション内のカラ
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を導入して、今すぐアプリケーションで強力な画像処理機能を活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

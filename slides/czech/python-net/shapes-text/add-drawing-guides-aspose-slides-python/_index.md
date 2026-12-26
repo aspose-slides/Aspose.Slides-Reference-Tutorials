@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání svislých a vodorovných vodítek kreslení v PowerPointu pomocí Aspose.Slides a Pythonu
 ## Zavedení
 Vytváření vizuálně poutavých prezentací často vyžaduje přesné zarovnání a úpravy rozvržení. S Aspose.Slides pro Python můžete programově přidávat do snímků svislé a vodorovné vodítka kreslení, což zjednodušuje proces návrhu. Tento tutoriál vás provede nastavením a používáním této funkce.
@@ -113,11 +108,3 @@ Nyní víte, jak přidat svislé a vodorovné vodítka do PowerPointu pomocí As
 - [Bezplatný zkušební přístup](https://releases.aspose.com/slides/python-net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

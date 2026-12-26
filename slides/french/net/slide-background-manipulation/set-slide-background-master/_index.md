@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide complet pour définir le masque d'arrière-plan des diapositives
-
 
 En matière de conception de présentations, un arrière-plan captivant et visuellement attrayant peut faire toute la différence. Que vous créiez une présentation à des fins professionnelles, éducatives ou autres, l'arrière-plan joue un rôle crucial pour renforcer l'impact visuel. Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de manipuler et de personnaliser vos présentations en toute simplicité. Dans ce guide étape par étape, nous vous expliquerons comment définir le masque d'arrière-plan des diapositives avec Aspose.Slides pour .NET. 
 
@@ -145,17 +138,6 @@ Oui, vous pouvez définir une image d'arrière-plan en utilisant le type de remp
 
 Aspose.Slides pour .NET est conçu pour fonctionner avec différents formats PowerPoint, y compris les dernières versions. Cependant, il est essentiel de vérifier la compatibilité de certaines fonctionnalités avec votre version cible de PowerPoint.
 
-
-
-
 **Titre (maximum 60 caractères) :** Configuration de l'arrière-plan de la diapositive principale dans Aspose.Slides pour .NET
 
 Améliorez la conception de vos présentations avec Aspose.Slides pour .NET. Apprenez à définir le masque d'arrière-plan des diapositives pour des visuels captivants.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

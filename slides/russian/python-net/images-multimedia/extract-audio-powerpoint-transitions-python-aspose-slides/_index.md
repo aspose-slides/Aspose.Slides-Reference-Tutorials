@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь звук из переходов слайдов PowerPoint с помощью Python и Aspose.Slides
 
 ## Введение
@@ -174,11 +169,3 @@ Aspose.Slides поддерживает различные элементы му�
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/slides/11) 
 
 Начните свое путешествие с Aspose.Slides сегодня и раскройте весь потенциал презентаций PowerPoint на Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

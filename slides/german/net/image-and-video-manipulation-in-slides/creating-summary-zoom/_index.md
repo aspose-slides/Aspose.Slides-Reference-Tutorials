@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides – Zusammenfassende Zooms in .NET meistern
 
 ## Einführung
@@ -87,11 +81,3 @@ Absolut! Sie können Hyperlinks in Ihre Folien einfügen, die dann nahtlos im Zo
 Ab der neuesten Version gibt es keine strengen Beschränkungen hinsichtlich der Anzahl der Abschnitte, die Sie einer Präsentation hinzufügen können.
 ### Gibt es eine Testversion für Aspose.Slides?
 Ja, Sie können die Funktionen von Aspose.Slides erkunden, indem Sie die [kostenlose Testversion](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

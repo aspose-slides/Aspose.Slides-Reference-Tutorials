@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 介紹 
  
 PowerPoint 中的表格對於以清晰、有條理的方式呈現結構化資料至關重要。它們允許您以視覺上吸引人的格式顯示統計數據、比較或詳細要點等資訊。 PowerPoint 提供了多功能的表格設計工具，可讓您自訂顏色、邊框和樣式以符合您的簡報主題。無論您是在建立商業報告、學術簡報或專案時間表，掌握表格都可以顯著提高投影片的清晰度和影響力。  
 
 從插入簡單的網格到設計複雜的資料表，PowerPoint 提供了強大的功能來滿足您的需求。您可以輕鬆新增標題、調整儲存格間距、合併儲存格以及套用格式以提高可讀性。透過利用這些工具，您可以確保您的表格既資訊豐富又具有視覺吸引力，幫助您的受眾毫不費力地掌握關鍵見解。
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="使用 Aspose.Slides 將圖像新增至 PowerPoint 中的表格單元格" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="使用 Aspose.Slides 在 PowerPoint 中建立和格式化表格" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="使用 Aspose.Slides 在 PowerPoint 中建立標準化表格" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="使用 Aspose.Slides 在 PowerPoint 中設定表格透明度" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="在 PowerPoint 簡報中建立無邊框表格" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="在 PowerPoint 簡報中建立包含垂直文字的表格" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## 更多教程
 
@@ -104,11 +86,3 @@ PowerPoint 中的表格對於以清晰、有條理的方式呈現結構化資料
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

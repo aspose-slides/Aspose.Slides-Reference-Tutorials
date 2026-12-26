@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generuj niestandardowe miniatury wymiarów w Java za pomocą Aspose.Slides
 
 ## Wstęp
@@ -171,11 +166,3 @@ O: Tak. Jeśli zachowasz proporcje obrazu i wybierzesz odpowiednie wymiary, moż
 - **Bezpłatna wersja próbna**:Testuj funkcje za pomocą [bezpłatny okres próbny](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa**:Złóż wniosek o przedłużony dostęp za pośrednictwem [licencje tymczasowe](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia**:Dołącz do dyskusji i uzyskaj pomoc na temat [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

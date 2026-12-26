@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการประมวลผลแบบแบตช์ PowerPoint สำหรับ Aspose.Slides Python
 
 บทช่วยสอนการประมวลผลแบบแบตช์ของเราจะแสดงให้คุณเห็นถึงวิธีการจัดการไฟล์ PowerPoint หลายไฟล์อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides ใน Python คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงเทคนิคต่างๆ สำหรับการประมวลผลคอลเล็กชันงานนำเสนอ การนำการทำงานอัตโนมัติของเวิร์กโฟลว์มาใช้ และการสร้างระบบประมวลผลเอกสารที่ปรับขนาดได้ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่สมบูรณ์สำหรับการดำเนินการแบตช์ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพซึ่งสามารถจัดการการประมวลผลงานนำเสนอที่มีปริมาณมากด้วยประสิทธิภาพและความน่าเชื่อถือที่เหมาะสมที่สุด
@@ -29,11 +24,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

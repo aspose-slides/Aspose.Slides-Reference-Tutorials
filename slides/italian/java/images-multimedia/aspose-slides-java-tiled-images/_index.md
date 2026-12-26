@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere immagini affiancate alle diapositive utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -186,11 +181,3 @@ R: Sì, supporta vari formati, tra cui PPTX, PDF e altri.
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11) 
 
 Prova subito Aspose.Slides per Java e migliora le tue presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

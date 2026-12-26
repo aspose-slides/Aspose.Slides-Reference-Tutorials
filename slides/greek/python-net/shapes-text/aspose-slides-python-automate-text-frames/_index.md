@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση πλαισίων κειμένου διαφανειών σε Python: Εξοικείωση με το Aspose.Slides για αυτόματη προσαρμογή και προσαρμογή
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ def create_and_customize_auto_shape():
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

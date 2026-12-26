@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Slayt Yorumları Nasıl Eklenir
 
 ## giriiş
@@ -181,11 +176,3 @@ Aspose.Slides for .NET konusundaki uzmanlığınızı geliştirmek için daha fa
 - **Satın Alma Seçenekleri**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: [Ücretsiz deneyin](https://releases.aspose.com/slides/net/), [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Forumları]'nda toplulukla etkileşim kurun
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

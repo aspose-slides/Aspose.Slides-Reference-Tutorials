@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok összekapcsolása összekötőkkel Pythonban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Csomagold a kódodat try-except blokkokba, hogy hatékonyan észlelhesd a kivét
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel a tudással felkészült leszel arra, hogy kifinomult prezentációkat készíts az Aspose.Slides for Python segítségével. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

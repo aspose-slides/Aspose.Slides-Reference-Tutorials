@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 SmartArt에 사용자 지정 글머리 기호 이미지를 구현하는 방법
 
 ## 소개
@@ -167,11 +162,3 @@ Aspose.Slides를 무료 체험판으로 사용해 보세요. 장기간 사용하
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET의 강력한 기능을 활용하여 시선을 사로잡고 메시지를 효과적으로 전달하는 프레젠테이션을 제작해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

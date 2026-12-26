@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET によるプレゼンテーション自動化のマスター: 総合ガイド
 
 ## 導入
@@ -189,11 +184,3 @@ A3: もちろんです！ライブラリの API を通じて、スライド内�
 
 **Q4: Aspose.Slides を Web アプリケーションに統合できますか?**
 A4: はい、Aspose.Slides は ASP.NET アプリケーションと互換性があり、堅牢な統合が可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boxdiagram in Java-dia's
-
 
 ## Inleiding tot boxdiagram in Aspose.Slides voor Java
 
@@ -156,11 +149,3 @@ Ja, u kunt meerdere gegevensreeksen toevoegen aan het boxdiagram door extra gege
 ### Wat betekent QuartileMethodType.Exclusive?
 
 De `QuartileMethodType.Exclusive` De instelling specificeert dat de kwartielberekeningen moeten worden uitgevoerd met behulp van de exclusieve methode. U kunt verschillende kwartielberekeningsmethoden kiezen, afhankelijk van uw gegevens en vereisten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

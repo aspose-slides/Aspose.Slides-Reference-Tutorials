@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come abilitare i controlli multimediali nelle presentazioni di PowerPoint utilizzando Python e Aspose.Slides
 
 ## Introduzione
@@ -153,11 +148,3 @@ Prossimi passi? Prova a integrare questa funzionalità con altri sistemi o esplo
 - **Prova gratuita**: [Inizia con la prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

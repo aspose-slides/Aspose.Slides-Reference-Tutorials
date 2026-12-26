@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में फ़ॉन्ट गुण
 
 ## परिचय
@@ -89,11 +83,3 @@ pres.save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Slides for Java के लिए और अधिक समर्थन और संसाधन कहां पा सकता हूं?
 आप Aspose.Slides फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11) सहायता और दस्तावेज़ीकरण के लिए [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides – Formen nahtlos in .NET verbinden
 
 ## Einführung
@@ -85,11 +79,3 @@ Aspose.Slides für .NET unterstützt das Verbinden verschiedener Formen, einschl
 Informieren Sie sich in der Aspose.Slides-Dokumentation über Methoden zum Anpassen des Erscheinungsbilds von Konnektoren, beispielsweise des Linienstils und der Farbe.
 ### Gibt es ein Community-Forum für Aspose.Slides-Support?
 Ja, Sie können Hilfe finden und Ihre Erfahrungen teilen im [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

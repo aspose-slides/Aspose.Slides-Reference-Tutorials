@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobené grafy PowerPointu v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -226,11 +221,3 @@ Dodržováním tohoto návodu jste se naučili, jak vylepšit prezentace v Power
 
 5. **Jaké jsou možnosti licencování pro použití Aspose.Slides v komerčním projektu?**
    - Můžete začít s bezplatnou zkušební verzí nebo dočasnou licencí a zakoupit si plnou licenci pro komerční použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

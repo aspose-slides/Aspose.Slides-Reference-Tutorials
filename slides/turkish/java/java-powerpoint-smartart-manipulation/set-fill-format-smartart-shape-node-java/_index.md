@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da SmartArt Şekil Düğümü için Doldurma Biçimini Ayarlama
 
 ## giriiş
@@ -73,11 +67,3 @@ Aspose web sitesinde forumlar ve belgeler de dahil olmak üzere kapsamlı destek
 Kesinlikle! Aspose.Slides for Java, SmartArt şekillerinin görünümünü tercihlerinize göre uyarlamak için çok çeşitli özelleştirme seçenekleri sunar.
 ### Aspose.Slides for Java hem yeni başlayanlar hem de deneyimli geliştiriciler için uygun mudur?
 Evet, Aspose.Slides for Java, kolay entegrasyon ve kullanım sağlamak için sezgisel API'ler ve kapsamlı belgeler sunarak tüm beceri seviyelerindeki geliştiricilere hitap ediyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

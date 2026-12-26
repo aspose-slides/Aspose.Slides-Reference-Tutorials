@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Yazma Korumasını Kaldır
-
 
 ## Java Slaytlarında Yazma Korumasını Kaldırmaya Giriş
 
@@ -116,11 +109,3 @@ Evet, yazma korumasını programatik olarak kaldırmak dikkatli bir şekilde ve 
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Java için Aspose.Slides belgelerine şu adresten başvurabilirsiniz: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

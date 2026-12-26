@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: PowerPoint-presentaties maken en verbeteren
 
 ## Invoering
@@ -177,11 +172,3 @@ In deze tutorial heb je geleerd hoe je PowerPoint-presentaties maakt met Java en
 - Ontdek de automatisering van het maken van dia's voor terugkerende rapporten of dashboards.
 
 Bent u klaar om uw presentatie naar een hoger niveau te tillen?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

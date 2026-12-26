@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint에서 표 만들기 및 서식 지정: 포괄적인 가이드
 
 ## 소개
@@ -187,11 +182,3 @@ Aspose.Slides 및 대규모 프레젠테이션을 작업할 때:
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되시고, Aspose.Slides for Java로 파워포인트 프레젠테이션을 더욱 풍성하게 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

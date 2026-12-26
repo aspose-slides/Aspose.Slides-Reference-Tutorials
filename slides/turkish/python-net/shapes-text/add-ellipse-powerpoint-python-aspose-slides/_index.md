@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Bir PowerPoint Slaydına Elips Şekli Nasıl Eklenir
 
 ## giriiş
@@ -136,11 +131,3 @@ Python için Aspose.Slides'ı daha derinlemesine incelemek için:
 - **Destek Forumu**: [Topluluğa Katılın](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ı iş akışınıza dahil ederek sunumlarınızı bugün geliştirmeye başlayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

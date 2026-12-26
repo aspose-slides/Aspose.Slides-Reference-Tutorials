@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere le diapositive utilizzando Aspose.Slides per Python: una guida completa
 
 Benvenuti alla nostra guida dettagliata su **utilizzo di Aspose.Slides per Python** Per rimuovere le diapositive da una presentazione in modo programmatico, tramite riferimento. Che si voglia automatizzare la gestione delle diapositive di PowerPoint o integrarle con altri sistemi, questa funzionalità è indispensabile.
@@ -152,11 +147,3 @@ In questo tutorial, hai imparato come rimuovere una diapositiva da una presentaz
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questa guida ti sia stata utile per padroneggiare la rimozione delle slide con Aspose.Slides per Python. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

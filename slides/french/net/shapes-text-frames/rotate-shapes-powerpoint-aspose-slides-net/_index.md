@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter des formes dans PowerPoint avec Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -161,11 +156,3 @@ Les prochaines étapes incluent l'exploration plus approfondie des fonctionnalit
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

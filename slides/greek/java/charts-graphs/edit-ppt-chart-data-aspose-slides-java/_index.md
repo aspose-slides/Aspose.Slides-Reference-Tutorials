@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -87,11 +82,3 @@ class ChartEditor {
         // Αποθήκευση της παρουσίασης μετά την επεξεργασία
         pres.save("YOUR_OUTPUT_DIRECTORY/presentation_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إطلاق العنان لقوة التلاعب بالعروض التقديمية وتحويلها
 
 مرحبًا بكم في المجموعة الشاملة من دروس Aspose.Slides لـ .NET، حيث ستكتشفون فنّ التعامل مع العروض التقديمية وتحويلها ومعالجة PowerPoint. تُعدّ هذه الدروس دليلكم لإتقان إمكانيات Aspose.Slides، مما يُمكّنكم من التنقل بسلاسة عبر مختلف جوانب إنشاء العروض التقديمية وتخصيصها وتحويلها. سواء كنتم تسعى إلى أتمتة مهام PowerPoint، أو تحويل العروض التقديمية إلى صيغ مختلفة، أو تحسين الشرائح باستخدام الوسائط المتعددة، تُقدّم هذه الدروس تعليمات خطوة بخطوة تُعزّز رحلة تطويركم.
@@ -22,113 +16,18 @@
 ## التلاعب بالعروض التقديمية: كشف سحر العروض التقديمية الديناميكية
 أطلق العنان لإبداعك وكفاءتك في التعامل مع العروض التقديمية باستخدام Aspose.Slides لـ .NET. استكشف دروسًا تعليمية تشرح لك عملية إنشاء عروض PowerPoint التقديمية وتعديلها وتحسينها برمجيًا بشكل ديناميكي. بدءًا من إدارة تخطيطات الشرائح ومحتواها، وصولًا إلى دمج الرسوم المتحركة والوسائط المتعددة، تُزودك هذه الدروس التعليمية بالمهارات اللازمة لإنشاء عروض تقديمية جذابة وتفاعلية تأسر جمهورك.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [إتقان الجداول في PowerPoint باستخدام Aspose.Slides لـ .NET](./tables/)
 تعرّف على كيفية إنشاء الجداول وتنسيقها وإدارتها في PowerPoint من خلال دليلنا المُفصّل. عزّز عروضك التقديمية ببيانات وعناصر مرئية مُنظّمة.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="إضافة الصور إلى خلايا الجدول في PowerPoint باستخدام Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="إنشاء الجداول وتنسيقها في PowerPoint باستخدام Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="إنشاء جداول موحدة في PowerPoint باستخدام Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="ضبط شفافية الجدول في PowerPoint باستخدام Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="إنشاء جداول بدون حدود في عروض PowerPoint التقديمية" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="إنشاء جداول تحتوي على نص عمودي في عروض PowerPoint التقديمية" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [فئات الأشكال الأساسية في PowerPoint](./shapes/)
 تعلّم كيفية إنشاء مخططات بيانية فعّالة ومعالجتها في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. دروس تعليمية شاملة للمطورين من جميع مستويات المهارة.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="إنشاء أشكال خطوط مخصصة في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="إضافة الصور إلى شرائح PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="إنشاء تأثيرات نصية متحركة في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="إنشاء أشكال المجموعات في PowerPoint باستخدام Aspose.Slides لـ .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="إنشاء إطارات تكبير/تصغير في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="إنشاء أشكال بيضاوية مملوءة بتدرج لوني في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="إنشاء أشكال باستخدام تعبئة الصور المبلطة في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="إنشاء شكل مستطيل باستخدام تنسيق الخط المخصص في PowerPoint" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="إنشاء أشكال بيضاوية في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="إضافة أجزاء إلى GeometryShape في عروض PowerPoint التقديمية" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="تعديل مسارات الهندسة في أشكال PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="إنشاء أشكال المستطيل وتدويرها في PowerPoint" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="محاذاة الأشكال وتجميعها في عروض PowerPoint التقديمية" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="إنشاء خلفيات صور مبلطة في PowerPoint باستخدام Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [إنشاء مخطط رئيسي باستخدام Aspose.Slides لـ .NET](./charts/)
 تعلّم كيفية إنشاء مخططات بيانية فعّالة ومعالجتها في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. دروس تعليمية شاملة للمطورين من جميع مستويات المهارة.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="تخصيص ألوان نقاط بيانات الرسم البياني في PowerPoint باستخدام Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="علامات الصور المخصصة في مخططات PowerPoint الخطية باستخدام Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="إضافة خطوط الاتجاه إلى مخططات PowerPoint باستخدام Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="تعديل المخططات البيانية في PowerPoint باستخدام Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="إنشاء مخططات عمودية مجمعة باستخدام Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="إنشاء مخططات عمودية مخصصة باستخدام Aspose.Slides لـ .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="إنشاء مخطط دائري في PowerPoint باستخدام Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="إنشاء مخطط شجري في PowerPoint باستخدام Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [دليل شامل للتنسيق والتصميم](./text/)
 تعلّم كيفية إضافة نص وتنسيقه وتنسيقه في عروض PowerPoint التقديمية. أتقن محاذاة النص والخطوط والتأثيرات لإنشاء شرائح عرض مؤثرة.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="إنشاء أعمدة نصية في PowerPoint باستخدام Aspose.Slides لـ .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="تحريك النص حسب الحرف في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="إنشاء عروض تقديمية في PowerPoint باستخدام TextBox في Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="إنشاء نص مع تأثيرات الظل الداخلي في PowerPoint في Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="تدوير عناوين المخططات والملصقات في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="إنشاء عروض PowerPoint بنص منسق" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="إنشاء مربعات نص منسقة في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="إنشاء نقاط متعددة المستويات في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="إنشاء نقاط مخصصة في عروض PowerPoint التقديمية" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="توسيط النص في شرائح PowerPoint باستخدام Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="إنشاء نص عمودي في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="إضافة نص مع تأثيرات الظل في PowerPoint باستخدام Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## دروس Aspose.Slides لـ .NET
 ### [ابدء](./getting-started/)
 ابدأ رحلتك مع Aspose.Slides لـ .NET مع دروسنا التعليمية الشاملة للبدء. تعلّم كيفية التثبيت، وإعداد الترخيص، وإنشاء عروضك التقديمية الأولى برمجيًا. مثالي للمطورين الجدد على أتمتة PowerPoint!
@@ -216,11 +115,3 @@
 أدر خصائص المستندات وبياناتها الوصفية في PowerPoint باستخدام Aspose.Slides لـ .NET. تعلّم قراءة وكتابة واستخدام بيانات العرض التقديمي الوصفية لتحسين إدارة المستندات.
 ### [معالجة الدفعات](./batch-processing/)
 عالج ملفات PowerPoint متعددة بكفاءة باستخدام Aspose.Slides لـ .NET. تشرح دروسنا التعليمية التحويل الجماعي، وسير عمل الأتمتة، وتقنيات معالجة العروض التقديمية عالية الحجم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

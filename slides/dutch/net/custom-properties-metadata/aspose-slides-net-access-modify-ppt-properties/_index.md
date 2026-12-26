@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en wijziging van PowerPoint-eigenschappen met Aspose.Slides .NET
 
 In het huidige digitale tijdperk is het effectief beheren van presentatiedocumenten cruciaal voor professionals in alle sectoren. Of u nu een ontwikkelaar bent die documentworkflows automatiseert of een zakelijke professional die streeft naar efficiëntie, inzicht in hoe u documenteigenschappen kunt openen en wijzigen, kan de productiviteit aanzienlijk verhogen. Deze uitgebreide handleiding laat u zien hoe u Aspose.Slides voor .NET kunt gebruiken om presentatiemetadata naadloos te beheren.
@@ -230,11 +225,3 @@ Volgende stappen? Bekijk de uitgebreide documentatie die beschikbaar is op [Aspo
 
 **V4: Hoe kan ik grote presentaties efficiënt verzorgen?**
 - Verwerk in batches en zorg voor een goed beheer van de bronnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animación y manipulación de formas de PowerPoint en Java
-
 
 ## Introducción
 
@@ -98,11 +91,3 @@ Aprende a aplicar efectos Duotono a imágenes en PowerPoint con Aspose.Slides pa
 Aprende a incrustar fotogramas de vídeo en PowerPoint con Aspose.Slides para Java con este tutorial paso a paso. Mejora tus presentaciones fácilmente.
 ### [Extraer datos de archivos incrustados de un objeto OLE en PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Aprenda a extraer datos de archivos incrustados de presentaciones de PowerPoint utilizando Aspose.Slides para Java, mejorando las capacidades de gestión de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

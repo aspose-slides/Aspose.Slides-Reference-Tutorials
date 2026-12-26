@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में लेआउट स्लाइड फ़ॉर्मेटिंग में महारत हासिल करें
 
 ## परिचय
@@ -144,11 +139,3 @@ A5: विजिट करें [Aspose.Slides दस्तावेज़ी�
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
 
 अपने Aspose.Slides कौशल को और बढ़ाने और इसकी शक्तिशाली सुविधाओं का अधिकतम लाभ उठाने के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

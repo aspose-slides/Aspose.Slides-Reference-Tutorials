@@ -47,11 +47,6 @@ url: /th/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิโดนัทใน Java ด้วย Aspose.Slides
 
 ## บทนำ
@@ -341,11 +336,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [วิธีปรับแต่งสีแผนภูมิวงกลมใน Java ด้วย Aspose.Slides – คู่มือครบถ้วน](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [ทำแอนิเมชันให้ Categories ของแผนภูมิ PowerPoint ด้วย Aspose.Slides สำหรับ Java | คู่มือขั้นตอนต่อขั้นตอน](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

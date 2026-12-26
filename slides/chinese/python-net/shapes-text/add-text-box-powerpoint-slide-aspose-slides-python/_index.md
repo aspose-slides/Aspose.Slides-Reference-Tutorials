@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 向 PowerPoint 幻灯片添加文本框
 
 ## 介绍
@@ -178,11 +173,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_TextBox_out.pptx")
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.slides for Python 的理解，并提升您的技能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

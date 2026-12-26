@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint चार्ट को Excel से लिंक करना
 
 ## परिचय
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides की शक्ति का लाभ उठाकर, आप अपने वर्कफ़्लो को सुव्यवस्थित कर सकते हैं और डेटा-संचालित प्रस्तुतियाँ बना सकते हैं जो अलग दिखती हैं। अपने अगले प्रोजेक्ट में इस समाधान को लागू करने का प्रयास करें और देखें कि यह आपकी प्रस्तुति क्षमताओं को कैसे बदल देता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

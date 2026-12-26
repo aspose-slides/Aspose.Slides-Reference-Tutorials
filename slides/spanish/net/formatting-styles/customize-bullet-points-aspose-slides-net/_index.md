@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizar viñetas en diapositivas con Aspose.Slides .NET
 
 ## Introducción
@@ -208,11 +203,3 @@ Ya aprendió a recuperar y mostrar datos efectivos de relleno con viñetas usand
 - **Documentación:** [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Descargar:** [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Compra:** [Página de compra de Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

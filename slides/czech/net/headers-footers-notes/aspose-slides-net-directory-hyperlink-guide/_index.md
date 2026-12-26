@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides .NET: Vytváření prezentací s funkcí adresářů a hypertextových odkazů
 
 ## Zavedení
@@ -175,11 +170,3 @@ Doporučujeme vám, abyste se hlouběji ponořili do dokumentace k Aspose.Slides
 ## Sekce Často kladených otázek
 **1. Jak nainstaluji Aspose.Slides pro .NET?**
    - Můžete jej nainstalovat pomocí rozhraní .NET CLI, konzole Správce balíčků nebo uživatelského rozhraní Správce balíčků NuGet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

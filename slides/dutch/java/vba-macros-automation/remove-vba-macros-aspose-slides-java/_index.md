@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA-macro's uit PowerPoint-presentaties verwijderen met Aspose.Slides voor Java
 
 ## Invoering
@@ -157,11 +152,3 @@ A5: Ja, maar je hebt een geschikte licentie nodig. Bekijk hun [aankoopopties](ht
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop en licenties**: Meer informatie over aankoopopties en het verkrijgen van een licentie vindt u op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Gemeenschapsondersteuning**: Doe mee aan de discussie op [Aspose Forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

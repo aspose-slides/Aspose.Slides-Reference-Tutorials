@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับส่วนหัว ส่วนท้าย และบันทึกของ PowerPoint สำหรับ Aspose.Slides .NET
 
 เรียนรู้เมตาดาต้าของงานนำเสนอด้วยบทช่วยสอน Aspose.Slides โดยละเอียดของเราสำหรับส่วนหัว ส่วนท้าย และหมายเหตุใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงวิธีการสร้างงานนำเสนอระดับมืออาชีพโดยการกำหนดค่าส่วนหัวและส่วนท้าย การจัดการหมายเลขสไลด์ และการนำบันทึกย่อของวิทยากรที่ครอบคลุมไปใช้ในโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริง ซึ่งจะแสดงวิธีการนำเนื้อหาเสริมที่สอดคล้องกันไปใช้ในสไลด์หลายสไลด์ เพื่อให้แน่ใจว่างานนำเสนอของคุณมีข้อมูลบริบทที่จำเป็นทั้งหมดสำหรับทั้งผู้ฟังและผู้บรรยาย
@@ -47,11 +42,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte tvary vzorem v PowerPointu
 
 ## Zavedení
@@ -102,11 +96,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 Ano, Aspose.Slides pro Javu umožňuje otevírat, upravovat a ukládat existující prezentace v PowerPointu.
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

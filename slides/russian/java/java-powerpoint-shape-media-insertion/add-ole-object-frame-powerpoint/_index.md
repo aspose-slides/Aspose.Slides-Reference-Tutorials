@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить рамку объекта OLE в PowerPoint
 
 ## Введение
@@ -88,11 +82,3 @@ Aspose.Slides обеспечивает совместимость с широк�
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Slides для Java?
 Вы можете обратиться за поддержкой и помощью на форум Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

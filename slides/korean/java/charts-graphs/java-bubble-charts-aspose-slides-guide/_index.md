@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 활용한 Java 버블 차트 마스터하기: 완벽한 가이드
 
 ## 소개
@@ -163,11 +158,3 @@ A: Aspose.Slides 버전과 JDK 간의 호환성을 확보하세요. 설정이 �
 - **무료 체험:** [무료 체험판을 시작하세요](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [슬라이드를 위한 Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

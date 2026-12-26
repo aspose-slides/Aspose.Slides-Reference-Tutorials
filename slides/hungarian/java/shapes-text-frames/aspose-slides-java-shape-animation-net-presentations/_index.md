@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Java-ban: Alakzatok létrehozása és animálása .NET prezentációkban
 
 Üdvözlünk ebben az átfogó útmutatóban, amelyben elmélyedünk az Aspose.Slides for Java hatékony funkcióiban, különös tekintettel az alakzatok létrehozására és animálására a prezentációidban. Akár üzleti prezentációt készítesz, akár oktatási diavetítést tervezel, ezeknek a funkcióknak az elsajátítása jelentősen javíthatja a kimenetet.
@@ -188,11 +183,3 @@ A5: Csatlakozz a [Aspose fórum](https://forum.aspose.com/c/slides/11) közöss�
 - **Ingyenes próbaverzió:** [Kezdés most](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

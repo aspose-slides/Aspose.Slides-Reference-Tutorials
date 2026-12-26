@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактирование данных диаграммы во внешней рабочей книге в Java Slides
-
 
 ## Введение в редактирование данных диаграммы во внешней рабочей книге в Java Slides
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### Как можно автоматизировать этот процесс для нескольких презентаций?
 
 Вы можете создать цикл для обработки нескольких презентаций, загружая каждую из них, внося необходимые изменения и сохраняя измененные презентации одну за другой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

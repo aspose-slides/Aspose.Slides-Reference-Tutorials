@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में स्थिति अक्ष सेट करना
-
 
 ## Aspose.Slides for Java में स्थिति अक्ष सेट करने का परिचय
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 इस ट्यूटोरियल के लिए बस इतना ही। आपने सीखा कि Aspose.Slides for Java का उपयोग करके चार्ट में स्थिति अक्ष कैसे सेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

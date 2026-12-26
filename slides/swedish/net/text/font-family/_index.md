@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa formaterade textrutor i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET är ett kraftfullt API som låter utvecklare skapa, modifiera och konvertera Microsoft PowerPoint-presentationer utan att kräva installation av Microsoft Office. Det här exemplet visar hur man skapar en presentation med en formaterad textruta, och använder anpassade teckensnitt, storlekar och färger för att förbättra den visuella attraktionskraften.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera via NuGet-pakethanteraren:
@@ -49,11 +39,3 @@ Aspose.Slides för .NET är ett kraftfullt API som låter utvecklare skapa, modi
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides gratis supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

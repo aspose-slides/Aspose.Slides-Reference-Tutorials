@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Nilai Tabel dari PowerPoint Menggunakan Aspose.Slides Python
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan buka kemungkinan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda dapat mengelola dan mengekstrak data berharga dari presentasi PowerPoint Anda secara efisien menggunakan Aspose.Slides Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

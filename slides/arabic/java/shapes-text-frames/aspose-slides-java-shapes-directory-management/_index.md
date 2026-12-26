@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء العروض التقديمية باستخدام Aspose.Slides Java: إضافة الأشكال وإدارة المجلدات
 
 أهلاً بكم في دليلكم الشامل لاستخدام Aspose.Slides في جافا! إذا كنتم تواجهون صعوبة في إنشاء العروض التقديمية برمجياً أو إدارة المجلدات بكفاءة، فسيوضح لكم هذا البرنامج التعليمي كيفية إضافة أشكال مثل النقاط البيضاوية إلى الشرائح مع ضمان التعامل مع المجلدات بسلاسة. بنهاية هذا الدليل، ستتقنون استخدام Aspose.Slides في جافا لتحسين سير عمل إنشاء العروض التقديمية.
@@ -214,11 +209,3 @@ public class AddEllipseShape {
 في هذا البرنامج التعليمي، ستتقن كيفية إنشاء أدلة إن لم تكن موجودة، وإضافة أشكال بيضاوية إلى شرائح العرض التقديمي باستخدام Aspose.Slides لجافا. هذه المهارات تُحسّن بشكل كبير طريقة أتمتة العروض التقديمية وإدارتها. 
 
 ما هي الخطوات التالية؟ جرّب دمج هذه الميزات في مشروع أكبر أو استكشف إمكانيات Aspose.Slides المتقدمة لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

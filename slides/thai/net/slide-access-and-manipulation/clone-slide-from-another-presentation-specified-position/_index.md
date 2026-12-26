@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์จากการนำเสนอที่แตกต่างกันไปยังตำแหน่งที่ระบุ
-
 
 ## บทนำสู่การโคลนสไลด์จากงานนำเสนอที่แตกต่างกันไปยังตำแหน่งที่ระบุ
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ](https://reference.aspose.com/slides/net/) สำหรับข้อมูลโดยละเอียด ตัวอย่าง และการอ้างอิง API ที่เกี่ยวข้องกับ Aspose.Slides สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

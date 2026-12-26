@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PowerPoint في ملف
 
 ## مقدمة
@@ -72,11 +66,3 @@ presentation.save(dataDir + "Saved_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك إضافة الرسوم المتحركة والانتقالات والمؤثرات البصرية الأخرى إلى الشرائح بشكل ديناميكي باستخدام الميزات الغنية التي يوفرها Aspose.Slides لـ Java.
 ### أين يمكنني الحصول على المساعدة أو الدعم إذا واجهت أي مشاكل مع Aspose.Slides لـ Java؟
 إذا كانت لديك أي أسئلة أو واجهت مشكلات أثناء استخدام Aspose.Slides لـ Java، فيمكنك طلب المساعدة من منتديات المجتمع [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

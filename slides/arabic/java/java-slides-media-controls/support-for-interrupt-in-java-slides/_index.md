@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم المقاطعة في شرائح Java
 
 # مقدمة لدعم المقاطعة في شرائح Java باستخدام Aspose.Slides لـ Java
@@ -141,11 +135,3 @@ tokenSource.interrupt();
 ### أين يمكنني الوصول إلى المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك العثور على وثائق شاملة ودروس تعليمية وأمثلة لـ Aspose.Slides for Java على [موقع Aspose](https://reference.aspose.com/slides/java/)بالإضافة إلى ذلك، يمكنك التواصل مع فريق دعم Aspose للحصول على المساعدة فيما يتعلق بحالة الاستخدام الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

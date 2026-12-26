@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevenslabels instellen Percentageteken in Java-dia's
-
 
 ## Inleiding tot het instellen van gegevenslabels met percentagetekens in Aspose.Slides voor Java
 
@@ -184,12 +177,3 @@ Ja, u kunt de lettergrootte van gegevenslabels aanpassen door de `setFontHeight`
 ### Hoe kan ik meer series aan de grafiek toevoegen?
 
 U kunt extra series aan de grafiek toevoegen met behulp van de `add` methode op de `IChartSeriesCollection` voorwerp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

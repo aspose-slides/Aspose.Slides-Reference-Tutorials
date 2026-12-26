@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Medya Dosyalarını Sunumdan HTML'ye Aktar
-
 
 Bu eğitimde, Aspose.Slides for .NET kullanarak bir sunumdan medya dosyalarını HTML'ye aktarma sürecini adım adım anlatacağız. Aspose.Slides, PowerPoint sunumlarıyla programatik olarak çalışmanıza olanak tanıyan güçlü bir API'dir. Bu kılavuzun sonunda, sunumlarınızı kolaylıkla HTML formatına dönüştürebileceksiniz. Hadi başlayalım!
 
@@ -92,11 +85,3 @@ A4: Aspose forumlarında destek bulabilir ve soru sorabilirsiniz [Burada](https:
 A5: Lisansı şu adresten satın alabilirsiniz: [bu bağlantı](https://purchase.aspose.com/buy).
 
 Artık bu eğitimi tamamladığınıza göre, Aspose.Slides for .NET kullanarak PowerPoint sunumlarından medya dosyalarını HTML'ye aktarma becerisine sahipsiniz. Multimedya açısından zengin sunumlarınızı çevrimiçi paylaşmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládací prvky médií pro prezentaci v Javě Slides
-
 
 ## Úvod do ovládacích prvků médií pro prezentace v Javě Slides
 
@@ -116,11 +109,3 @@ Chcete-li, aby se video přehrávalo automaticky při zobrazení snímku, může
 ### Existuje způsob, jak přidat titulky k videím v Java Slides?
 
 Ano, v Java Slides můžete k videím přidat titulky nebo popisky přidáním textových rámečků nebo tvarů do snímku obsahujícího video. Text pak můžete synchronizovat s přehráváním videa pomocí nastavení časování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

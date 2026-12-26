@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 ShapeUtil을 사용하여 기하 도형을 만들어 보세요.
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides는 다음에서 다운로드할 수 있는 무료 평가판 버전
 그만큼 `ShapeUtil` Aspose.Slides의 클래스는 그래픽 경로를 기하학적 경로로 변환하는 등 도형 작업에 필요한 유틸리티 메서드를 제공합니다.
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

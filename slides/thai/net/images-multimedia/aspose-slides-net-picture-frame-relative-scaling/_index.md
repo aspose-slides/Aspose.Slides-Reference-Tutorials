@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มกรอบรูปด้วยการปรับขนาดสัมพันธ์ใน Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ

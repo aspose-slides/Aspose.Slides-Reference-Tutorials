@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ public class AccessGroupShapesAltText {
 
 **Ε4: Πώς μπορώ να λάβω βοήθεια εάν αντιμετωπίσω προβλήματα;**
 Α: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken maken en positioneren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -163,11 +158,3 @@ Klaar om je vaardigheden in de praktijk te brengen? Probeer deze technieken eens
 - **Gratis proefversie en tijdelijke licentie**: Test functies zonder beperkingen door een gratis proefversie of tijdelijke licentie te verkrijgen van [Aspose gratis proefversies](https://releases.aspose.com/slides/python-net/) of [Tijdelijke licenties](https://purchase.aspose.com/temporary-license/).
 
 Veel plezier met het maken van grafieken! Heb je vragen? Ga dan naar de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

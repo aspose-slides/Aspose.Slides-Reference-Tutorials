@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τη Δημιουργία και Προσαρμογή Παρουσιάσεων με το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -203,11 +198,3 @@ pres.save(YOUR_OUTPUT_DIRECTORY + "/Bavel_out.pptx", SaveFormat.Pptx);
 - Παρακολούθηση της χρήσης μνήμης κατά τον χειρισμό της παρουσίασης.
 
 Εφαρμόζοντας αυτές τις βελτιστοποιήσεις, μπορείτε να βελτιώσετε τόσο την ταχύτητα όσο και την αποτελεσματικότητα στις εφαρμογές παρουσιάσεων που βασίζονται σε Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

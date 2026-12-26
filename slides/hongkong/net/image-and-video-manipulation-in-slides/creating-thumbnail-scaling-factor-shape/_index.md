@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中建立具有形狀縮放因子的縮圖
 
 ## 介紹
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 如有任何疑問或需要協助，請隨時造訪 Aspose.Slides 支援論壇 [這裡](https://forum。aspose.com/c/slides/11).
 ### 問題5：我可以購買 Aspose.Slides for .NET 嗎？
 當然！要購買 Aspose.Slides for .NET，請造訪購買頁面 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

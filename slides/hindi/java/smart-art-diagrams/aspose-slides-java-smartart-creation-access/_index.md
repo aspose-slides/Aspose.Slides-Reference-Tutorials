@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में स्मार्टआर्ट कैसे बनाएं और एक्सेस करें
 
 ## परिचय
@@ -205,11 +200,3 @@ public class CreateAndAccessSmartArt {
    - यह जावा में प्रेजेंटेशन फ़ाइलों के प्रबंधन के लिए एक शक्तिशाली लाइब्रेरी है।
 2. **मैं Aspose.Slides कैसे स्थापित करूँ?**
    - ऊपर बताए अनुसार Maven, Gradle या सीधे डाउनलोड का उपयोग करके सेटअप चरणों का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

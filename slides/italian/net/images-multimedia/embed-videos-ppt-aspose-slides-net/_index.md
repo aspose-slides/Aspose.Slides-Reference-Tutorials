@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come incorporare video nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -184,11 +179,3 @@ A5: Visita il [Documentazione di Aspose](https://reference.aspose.com/slides/net
 - **Supporto**: Partecipa alle discussioni o fai domande su [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Inizia oggi stesso il tuo viaggio per automatizzare e migliorare le presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

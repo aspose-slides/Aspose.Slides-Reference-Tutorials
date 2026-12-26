@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint sang PDF bao gồm các slide ẩn bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -128,11 +123,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có kiến th
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides for Python, bạn được trang bị để xử lý các tác vụ xử lý trình bày phức tạp một cách dễ dàng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

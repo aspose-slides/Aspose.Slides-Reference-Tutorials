@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET में चार्ट कॉन्फ़िगरेशन में महारत हासिल करें
 
 ## परिचय
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - ".NET के लिए Aspose.Slides"
 - ".NET में चार्ट कॉन्फ़िगरेशन"
 - "Aspose.Slides चार्ट अनुकूलन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство автоматизации PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -232,11 +227,3 @@ Aspose.Slides можно использовать в различных сцен
 
 **В5:** Можно ли автоматизировать переходы слайдов с помощью Aspose.Slides Java?
 - **А:** Да, вы можете программно настраивать и автоматизировать переходы слайдов, используя функции Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

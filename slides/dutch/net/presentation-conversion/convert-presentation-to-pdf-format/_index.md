@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar PDF-formaat
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -115,11 +108,3 @@ Ja, Aspose.Slides biedt ondersteuning voor veel PowerPoint-animaties en overgang
 ### Is er een proefversie beschikbaar?
 
 Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET downloaden van de [hier](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

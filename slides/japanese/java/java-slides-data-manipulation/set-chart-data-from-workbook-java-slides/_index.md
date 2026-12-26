@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでワークブックからグラフデータを設定する
-
 
 ## Javaスライドでワークブックからグラフデータを設定する方法の紹介
 
@@ -150,11 +143,3 @@ Aspose.Slides for Java は、棒グラフ、折れ線グラフ、散布図など
 ### Aspose.Slides for Java の操作に関する詳細な例やリソースはどこで入手できますか?
 
 追加の例やリソースについては、 [Aspose ウェブサイト](https://www.aspose.com/)さらに、Aspose.Slides for Java のドキュメントでは、ライブラリの操作に関する包括的なガイダンスが提供されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

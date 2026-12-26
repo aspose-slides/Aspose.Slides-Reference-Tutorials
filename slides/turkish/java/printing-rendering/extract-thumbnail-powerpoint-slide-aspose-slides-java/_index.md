@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ve Aspose.Slides Kullanarak Bir PowerPoint Slayt Küçük Resmi Nasıl Çıkarılır
 
 ## giriiş
@@ -168,11 +163,3 @@ A4: Aspose.Slides öncelikle PPTX gibi slayt formatlarıyla çalışır. PDF'ler
 
 **S5: Bir sorunla karşılaşırsam ne olur? `MemoryLeakException` büyük dosyaları işlerken?**
 C5: Tüm kaynakları doğru şekilde kullandığınızdan emin olun ve JVM'nize tahsis edilen yığın boyutunu artırmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

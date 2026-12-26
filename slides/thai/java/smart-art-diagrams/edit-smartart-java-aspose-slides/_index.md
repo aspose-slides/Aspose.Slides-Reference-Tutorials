@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แก้ไข SmartArt ใน Java โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -215,11 +210,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **ดาวน์โหลด:** [รับ Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - **ซื้อ:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **การได้มาซึ่งใบอนุญาต:** [ตัวเลือกใบอนุญาต Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

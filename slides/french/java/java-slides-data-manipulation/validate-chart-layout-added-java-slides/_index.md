@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valider la disposition du graphique ajoutée dans les diapositives Java
-
 
 ## Introduction à la validation de la présentation des graphiques dans Aspose.Slides pour Java
 
@@ -105,12 +98,3 @@ Oui, vous pouvez personnaliser les données du graphique en ajoutant et en modif
 ### Que faire si je souhaite modifier d’autres propriétés du graphique ?
 
 Vous pouvez accéder à diverses propriétés de graphique et les personnaliser selon vos besoins. Consultez la documentation d'Aspose.Slides pour obtenir des informations complètes sur la manipulation des graphiques.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

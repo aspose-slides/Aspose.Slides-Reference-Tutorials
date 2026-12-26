@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте слайд PPT в PDF с примечаниями с помощью Aspose.Slides для .NET
 
 ## Мастерство работы с презентациями: простая конвертация слайдов с помощью Aspose.Slides
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы подготовились к тому, чтобы с легкостью управлять презентациями с помощью Aspose.Slides для .NET. Погрузитесь глубже в возможности библиотеки и трансформируйте то, как вы управляете и делитесь своим контентом презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

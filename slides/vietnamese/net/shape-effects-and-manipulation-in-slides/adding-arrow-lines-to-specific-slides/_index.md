@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các đường hình mũi tên vào các slide cụ thể bằng Aspose.Slides
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11)
 A: Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### H: Tôi có thể mua Aspose.Slides cho .NET ở đâu?
 A: Bạn có thể mua Aspose.Slides [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình chữ nhật trong PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Hãy thử những kỹ thuật này trong dự án tiếp theo của bạn và 
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

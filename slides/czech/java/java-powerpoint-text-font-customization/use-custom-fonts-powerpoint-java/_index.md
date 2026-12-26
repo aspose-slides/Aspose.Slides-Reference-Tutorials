@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vlastních písem v PowerPointu s Javou
 
 ## Zavedení
@@ -78,11 +72,3 @@ Ujistěte se, že máte příslušné licence pro distribuci veškerých vlastn�
 Aspose.Slides pro Javu podporuje použití široké škály vlastních písem a knihovna neklade žádná inherentní omezení.
 ### Mohu vložit vlastní písma přímo do souboru PowerPointu pomocí Aspose.Slides pro Javu?
 Ano, Aspose.Slides pro Javu umožňuje vkládat vlastní fonty do samotného souboru prezentace pro bezproblémovou distribuci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

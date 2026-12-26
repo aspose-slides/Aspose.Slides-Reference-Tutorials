@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a upravovat koláčové grafy v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ Nyní jste zvládli základy vytváření a konfigurace koláčových grafů v P
    - Použití `IsColorVaried` na `ParentSeriesGroup` pro povolení různých barev řezů.
 3. **Co když je moje prezentace pomalá při práci s mnoha grafy?**
    - Optimalizujte snížením složitosti dat a opětovným použitím objektů grafu, kdekoli je to možné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

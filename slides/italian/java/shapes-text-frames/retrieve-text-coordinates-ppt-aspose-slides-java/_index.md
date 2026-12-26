@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupera le coordinate delle porzioni di testo nelle diapositive di PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -146,11 +141,3 @@ Il recupero delle coordinate delle porzioni di testo con Aspose.Slides per Java 
 - **Scaricamento:** Ottieni la biblioteca da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Acquisto e licenza:** Scopri di più sugli acquisti e sulle licenze su [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita:** Inizia una prova gratuita con [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

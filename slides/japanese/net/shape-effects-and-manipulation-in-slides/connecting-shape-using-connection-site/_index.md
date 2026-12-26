@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET による図形接続の習得
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Slides では、1 つのコネクタで 2 つの図形を接続できま�
 はい、無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
 ### Aspose.Slides のサポートはどこで受けられますか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートとディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

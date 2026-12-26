@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw formatowanie tekstu wewnątrz tabeli w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -88,11 +82,3 @@ Tak, w prezentacjach programu PowerPoint można dynamicznie tworzyć i formatowa
 Wdrażaj techniki obsługi błędów, takie jak bloki try-catch, aby skutecznie zarządzać wyjątkami podczas manipulacji prezentacją.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides dla Java?
 Odwiedź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) I [forum wsparcia](https://forum.aspose.com/c/slides/11) aby uzyskać kompleksowe przewodniki, przykłady i pomoc społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

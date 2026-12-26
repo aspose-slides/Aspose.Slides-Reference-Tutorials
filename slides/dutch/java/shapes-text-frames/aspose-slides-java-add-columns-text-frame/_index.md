@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kolommen toevoegen in tekstkaders met Aspose.Slides voor Java: een stapsgewijze handleiding
 
 In de dynamische wereld van presentaties is het verbeteren van efficiëntie en personalisatie cruciaal. Het aanpassen van de tekstlay-out in PowerPoint kan de effectiviteit van uw presentatie aanzienlijk verbeteren. Deze handleiding begeleidt u bij het gebruik ervan. **Aspose.Slides voor Java** kolommen toevoegen aan een tekstkader in een presentatieslide en tegelijkertijd zorgen voor een goed beheer van de bronnen door het presentatieobject te verwijderen.
@@ -176,11 +171,3 @@ Klaar om te implementeren? Duik erin, experimenteer en ontdek hoe een verbeterde
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Met deze gids bent u helemaal klaar om uw PowerPoint-presentaties te verbeteren met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

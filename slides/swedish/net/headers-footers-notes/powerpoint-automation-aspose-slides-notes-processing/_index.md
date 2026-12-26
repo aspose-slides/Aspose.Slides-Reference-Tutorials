@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera anteckningshantering i PowerPoint-presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ Försök att implementera dessa lösningar i dina projekt och utforska den omfat
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kan du sömlöst integrera PowerPoint-automation i dina .NET-applikationer med hjälp av Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

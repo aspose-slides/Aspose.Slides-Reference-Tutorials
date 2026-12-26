@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace PowerPointu s Aspose.Slides v Javě: Podrobný průvodce
 
 ## Zavedení
@@ -168,11 +163,3 @@ Jste připraveni to vyzkoušet sami? Začněte implementovat tyto kroky a prozko
 - **Bezplatná zkušební verze**: [Začněte zde](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

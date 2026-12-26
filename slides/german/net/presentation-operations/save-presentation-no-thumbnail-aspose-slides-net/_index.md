@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie eine Präsentation, ohne ein neues Miniaturbild zu erstellen, mit Aspose.Slides für .NET
 
 ## Einführung
@@ -155,11 +150,3 @@ Weitere Informationen und Unterstützung:
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Durch die Erkundung dieser Ressourcen können Sie Ihr Verständnis vertiefen und das volle Potenzial von Aspose.Slides nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

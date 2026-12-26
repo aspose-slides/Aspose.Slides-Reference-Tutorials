@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je een ringdiagram in PowerPoint met een aangepaste gatgrootte met behulp van Aspose.Slides voor Python
 
 ## Invoering
@@ -144,11 +139,3 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u experimenteren
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

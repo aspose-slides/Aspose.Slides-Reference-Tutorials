@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Kaydetme İşlemleri
-
 
 ## giriiş
 
@@ -40,11 +33,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarını programatik olarak do
 Aspose.Slides for Java kullanarak PowerPoint sunumlarını bir akışa nasıl kaydedeceğinizi öğrenin. Sorunsuz entegrasyon için adım adım kılavuzumuzu izleyin.
 ### [PowerPoint'i Parolayla Kaydet](./save-powerpoint-with-password/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarınıza parola koruması eklemeyi öğrenin. Slaytlarınızı kolayca güvenceye alın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

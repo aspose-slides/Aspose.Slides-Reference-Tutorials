@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Πυθαγόρειο Θεώρημα στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ A5: Επίσκεψη [Φόρουμ Υποστήριξης του Aspose](https:/
 - **Αγοράστε μια άδεια χρήσης**Επίσκεψη [Σελίδα αγοράς](https://purchase.aspose.com/buy) για περισσότερες πληροφορίες σχετικά με την αδειοδότηση.
 - **Δωρεάν δοκιμή**: Ξεκινήστε την εξερεύνηση με [Δωρεάν δοκιμή του Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

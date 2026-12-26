@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer datos de archivos incrustados de un objeto OLE en PowerPoint
-
 
 ## Introducción
 En el ámbito de la programación Java, extraer datos de archivos incrustados de objetos OLE (vinculación e incrustación de objetos) en presentaciones de PowerPoint es una tarea frecuente, especialmente en aplicaciones de gestión de documentos o extracción de datos. Aspose.Slides para Java ofrece una solución robusta para gestionar presentaciones de PowerPoint mediante programación. En este tutorial, exploraremos cómo extraer datos de archivos incrustados de objetos OLE con Aspose.Slides para Java.
@@ -95,11 +88,3 @@ Sí, se requiere una licencia válida para el uso comercial de Aspose.Slides. Pu
 Por supuesto, Aspose.Slides proporciona API integrales para automatizar tareas como la extracción de datos de archivos incrustados, lo que permite un procesamiento de documentos eficiente y optimizado.
 ### ¿Dónde puedo encontrar más ayuda o soporte para Aspose.Slides?
 Para cualquier consulta, asistencia técnica o soporte de la comunidad, puede visitar el foro de Aspose.Slides o consultar la documentación. [Aspose.Diapositivas](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

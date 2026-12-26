@@ -13,11 +13,6 @@ url: /vi/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ đường với các điểm đánh dấu mặc định bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -216,11 +211,3 @@ Bây giờ bạn đã biết **cách sử dụng Aspose** để tạo một bi�
 **Cập nhật lần cuối:** 2026-03-23  
 **Kiểm thử với:** Aspose.Slides cho Java 25.4 (jdk16)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

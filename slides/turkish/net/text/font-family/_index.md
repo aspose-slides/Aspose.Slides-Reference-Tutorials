@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile PowerPoint'te Biçimlendirilmiş Metin Kutuları Oluşturma
 
 Aspose.Slides for .NET, geliştiricilerin Microsoft Office kurulumu gerektirmeden Microsoft PowerPoint sunumları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir API'dir. Bu örnek, görsel çekiciliği artırmak için özel yazı tipleri, boyutları ve renkleri uygulayarak biçimlendirilmiş bir metin kutusuyla bir sunumun nasıl oluşturulacağını gösterir.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -49,11 +39,3 @@ Aspose.Slides for .NET, geliştiricilerin Microsoft Office kurulumu gerektirmede
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides Ücretsiz Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

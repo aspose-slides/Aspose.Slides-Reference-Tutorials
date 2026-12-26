@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-hoofddia's en sjablonenhandleidingen voor Aspose.Slides .NET
 
 Onze tutorials over diamodellen en sjablonen bieden diepgaande begeleiding bij het maken van consistente presentatieontwerpen met Aspose.Slides in .NET. Deze stapsgewijze handleidingen laten zien hoe u diamodellen maakt en wijzigt, aangepaste lay-outs implementeert, herbruikbare sjablonen ontwerpt en de opmaak in presentaties consistent houdt. Elke tutorial bevat gedetailleerde C#-codevoorbeelden voor het genereren van presentaties op basis van sjablonen, waarmee u applicaties kunt bouwen die professioneel ontworpen dia's produceren met consistente branding en lay-outs.
@@ -68,11 +63,3 @@ Leer hoe u dia-indelingen in presentaties programmatisch kunt beheren met Aspose
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

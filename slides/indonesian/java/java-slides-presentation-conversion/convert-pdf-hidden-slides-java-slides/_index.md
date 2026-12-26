@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke PDF dengan Slide Tersembunyi di Java Slides
-
 
 ## Pengantar untuk Mengonversi Presentasi PowerPoint ke PDF dengan Slide Tersembunyi menggunakan Aspose.Slides untuk Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Bagaimana cara mengunduh Aspose.Slides untuk Java?
 
 Anda dapat mengunduh Aspose.Slides untuk Java dari situs web Aspose. Kunjungi [Halaman unduhan Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/) untuk mendapatkan versi terbaru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

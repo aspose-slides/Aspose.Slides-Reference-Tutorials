@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में चार्ट कैसे बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप .NET में गतिशील चार्ट के साथ पेशेवर प्रस्तुतियाँ बनाने के लिए Aspose.Slides का उपयोग शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

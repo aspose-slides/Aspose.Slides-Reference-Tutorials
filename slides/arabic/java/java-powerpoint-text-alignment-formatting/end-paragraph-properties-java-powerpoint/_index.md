@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص الفقرة النهائية في Java PowerPoint
 
 ## مقدمة
@@ -93,11 +87,3 @@ if (pres != null) {
 نعم، يمكنك إضافة الرسوم المتحركة والانتقالات إلى الشرائح من خلال واجهة برمجة التطبيقات Aspose.Slides.
 ### أين يمكنني العثور على الدعم إذا واجهت مشاكل أو كان لدي أسئلة؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم والمناقشات المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 사용자 지정 노트 추가: 포괄적인 가이드
 ## 소개
 사용자 지정 노트를 매끄럽게 추가하여 PowerPoint 프레젠테이션을 더욱 풍성하게 만들어 보세요. 숙련된 개발자든 초보자든, 이 가이드는 Aspose.Slides for .NET을 사용하여 개인화된 노트를 삽입하는 데 도움을 드립니다.
@@ -124,11 +119,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 사용자 지�
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení poznámek při převodu prezentace do HTML
-
 
 dnešní digitální době se převod prezentací do formátu HTML stal běžným požadavkem. Umožňuje vám snadno sdílet vaše prezentace na webu a zpřístupnit je širšímu publiku. Aspose.Slides for .NET je výkonný nástroj, který tento proces zjednodušuje. V tomto podrobném tutoriálu vás provedeme procesem převodu prezentace do formátu HTML pomocí Aspose.Slides for .NET.
 
@@ -87,12 +80,3 @@ Chcete-li ve svém projektu použít Aspose.Slides pro .NET, budete muset získa
 Pokud narazíte na jakékoli problémy nebo máte dotazy, můžete vyhledat pomoc na [Fórum Aspose.Slides](https://forum.aspose.com/).
 
 Pomocí těchto kroků můžete snadno převést své prezentace v PowerPointu do HTML pomocí Aspose.Slides pro .NET. Užijte si sdílení svých prezentací online s širším publikem!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

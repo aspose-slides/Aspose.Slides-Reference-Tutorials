@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## مقدمة 
  
 تُعد الجداول في PowerPoint أساسية لعرض البيانات المنظمة بوضوح وترتيب. فهي تتيح لك عرض معلومات مثل الإحصائيات والمقارنات والنقاط التفصيلية بتنسيق جذاب بصريًا. يوفر PowerPoint أدوات تصميم جداول متعددة الاستخدامات تتيح لك تخصيص الألوان والحدود والأنماط لتتناسب مع موضوع عرضك التقديمي. سواء كنت تُنشئ تقارير أعمال أو عروضًا تقديمية أكاديمية أو جداول زمنية لمشاريعك، فإن إتقان استخدام الجداول يُحسّن بشكل كبير من وضوح شرائحك وتأثيرها.  
 
 من إدراج شبكة بسيطة إلى تصميم جداول بيانات معقدة، يوفر PowerPoint ميزات فعّالة تلبي احتياجاتك. يمكنك بسهولة إضافة عناوين، وضبط مسافات الخلايا، ودمج الخلايا، وتطبيق التنسيق لتحسين قابلية القراءة. باستخدام هذه الأدوات، يمكنك ضمان أن تكون جداولك غنية بالمعلومات وجذابة بصريًا، مما يساعد جمهورك على فهم الأفكار الرئيسية بسهولة.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="إضافة الصور إلى خلايا الجدول في PowerPoint باستخدام Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="إنشاء الجداول وتنسيقها في PowerPoint باستخدام Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="إنشاء جداول موحدة في PowerPoint باستخدام Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="ضبط شفافية الجدول في PowerPoint باستخدام Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="إنشاء جداول بدون حدود في عروض PowerPoint التقديمية" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="إنشاء جداول تحتوي على نص عمودي في عروض PowerPoint التقديمية" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## المزيد من الدروس التعليمية
 
@@ -104,11 +86,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

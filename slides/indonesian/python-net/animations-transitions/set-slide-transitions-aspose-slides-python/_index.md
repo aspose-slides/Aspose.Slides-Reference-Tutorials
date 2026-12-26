@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Efek Transisi Slide Menggunakan Aspose.Slides dengan Python
 
 ## Perkenalan
@@ -148,11 +143,3 @@ A: Pastikan lingkungan Anda disiapkan dengan benar dan lihat dokumentasi Aspose 
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

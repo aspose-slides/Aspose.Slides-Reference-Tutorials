@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de la reserva de fuentes en Aspose.Slides Java
 ## Introducción
 Asegurarse de que su presentación muestre las fuentes correctas, especialmente al trabajar con varios idiomas y escrituras, puede ser un desafío. Aspose.Slides para Java ofrece soluciones robustas para gestionar las reglas de reserva de fuentes sin problemas, lo que le ayuda a mantener la integridad visual en diferentes sistemas y dispositivos.
@@ -117,11 +112,3 @@ A5: Para aplicaciones comerciales, compre una licencia de [Página de compra de 
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Compra y prueba**:Obtenga más información sobre las opciones de licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy) y comienza con una prueba gratuita.
 - **Apoyo**:Para consultas, visite el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

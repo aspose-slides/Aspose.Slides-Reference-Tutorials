@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramenheter i Java Slides
-
 
 ## Introduktion till diagramenheter i Java Slides
 
@@ -309,11 +302,3 @@ Ja, Aspose.Slides för Java stöder skapandet av 3D-diagram. Du kan ställa in `
 ### Är Aspose.Slides för Java kompatibelt med de senaste Java-versionerna?
 
 Ja, Aspose.Slides för Java uppdateras regelbundet för att stödja de senaste Java-versionerna och ger kompatibilitet över en mängd olika Java-miljöer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

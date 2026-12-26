@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Formausrichtung in PowerPoint-Präsentationen mit Aspose.Slides für Java
 Visuell ansprechende Präsentationen sind entscheidend für eine effektive Kommunikation. Eine häufige Herausforderung besteht darin, Formen präzise auszurichten, um sicherzustellen, dass Folien professionell und übersichtlich wirken. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Java zum effizienten Erstellen und Ausrichten von Formen in PowerPoint-Präsentationen.
 
@@ -195,11 +190,3 @@ Mit Aspose.Slides für Java erstellen Sie professionelle und optisch ansprechend
 - „Formausrichtung PowerPoint“
 - „Aspose.Slides Java-Tutorial“
 - "Java-Präsentationsbibliothek"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的漏斗圖
-
 
 ## Java 投影片中的漏斗圖簡介
 
@@ -152,11 +145,3 @@ finally
 ### 在哪裡可以找到更多 Aspose.Slides for Java 的範例和文件？
 
 您可以在以下位置找到有關使用 Aspose.Slides for Java 的更多範例和詳細文檔 [文件](https://docs。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить смещение растяжения для заливки изображения в PowerPoint
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides для Java может обрабатывать изображен
 Да, вы можете применять широкий спектр эффектов и преобразований к изображениям, используя обширный API Aspose.Slides для Java.
 ### Где я могу найти дополнительные ресурсы и поддержку по Aspose.Slides для Java?
 Вы можете посетить [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) для получения подробных руководств и изучения [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

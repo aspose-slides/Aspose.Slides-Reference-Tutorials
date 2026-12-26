@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 차트의 범례 글꼴을 사용자 지정하는 방법
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides는 막대형, 선형, 원형 등 다양한 차트를 지원합니�
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 오늘부터 차트 범례를 사용자 정의하여 더욱 매력적인 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

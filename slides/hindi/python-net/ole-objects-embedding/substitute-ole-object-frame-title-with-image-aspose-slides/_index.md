@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में OLE ऑब्जेक्ट फ़्रेम शीर्षक को छवि के साथ कैसे बदलें
 
 क्या आप गतिशील सामग्री को एकीकृत करके अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाना चाहते हैं? Aspose.Slides for Python के साथ, आप आसानी से OLE ऑब्जेक्ट फ़्रेम के शीर्षक को चित्र से बदल सकते हैं। यह ट्यूटोरियल आपको इस सुविधा के बारे में बताएगा, यह दिखाते हुए कि यह आपकी प्रेजेंटेशन क्षमताओं को कैसे बदल सकता है।
@@ -157,11 +152,3 @@ def replace_picture_title_of_ole_object_frame():
 - **मुफ्त परीक्षण**: [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

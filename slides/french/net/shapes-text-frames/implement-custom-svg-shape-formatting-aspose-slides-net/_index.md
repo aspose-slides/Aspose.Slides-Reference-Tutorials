@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter un formatage de forme SVG personnalisé dans Aspose.Slides pour .NET
 
 ## Introduction
@@ -96,11 +91,3 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
     // Attribuer un identifiant unique en fonction de son index
     svgShape.Id = string.Format("shape-{0}\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

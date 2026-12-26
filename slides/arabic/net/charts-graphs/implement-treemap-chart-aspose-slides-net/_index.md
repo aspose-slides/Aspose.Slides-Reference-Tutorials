@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ مخطط TreeMap في العرض التقديمي الخاص بك باستخدام Aspose.Slides .NET
 ## مقدمة
 يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية لجذب انتباه جمهورك وعرض البيانات المعقدة بفعالية. ومن الأدوات الفعّالة في هذا المجال مخطط TreeMap، الذي يُساعدك على عرض بيانات هرمية بتنسيق سهل الفهم. في هذا البرنامج التعليمي، سنرشدك خلال عملية إضافة مخطط TreeMap إلى عرض PowerPoint التقديمي باستخدام Aspose.Slides .NET، وهي مكتبة متعددة الاستخدامات مُصممة لتبسيط العمل مع العروض التقديمية برمجيًا.
@@ -166,11 +161,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/Treemap.pptx", SaveFormat.Pptx);
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان مخططات TreeMap في العروض التقديمية باستخدام Aspose.Slides .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

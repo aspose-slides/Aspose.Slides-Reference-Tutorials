@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření obdélníkových tvarů pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -69,11 +63,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Ano, můžete si zakoupit dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu dokumentaci k Aspose.Slides pro .NET?
 Viz dokumentace [zde](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Formformatierung und -Geometrie
 
 ## Einführung
@@ -82,11 +76,3 @@ Erfahren Sie in dieser ausführlichen Schritt-für-Schritt-Anleitung, wie Sie mi
 Erfahren Sie, wie Sie mit Aspose.Slides für Java effektive Daten zur Formabschrägung in PowerPoint abrufen. Optimieren Sie Ihre Präsentationen mit beeindruckenden visuellen Effekten.
 ### [Formen in PowerPoint ausblenden](./hide-shapes-powerpoint/)
 Erfahren Sie in unserer detaillierten Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Slides für Java Formen in PowerPoint ausblenden. Perfekt für Java-Entwickler aller Erfahrungsstufen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

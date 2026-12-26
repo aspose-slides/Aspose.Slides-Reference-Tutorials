@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obrázky v PowerPointu a multimediální tutoriály pro Aspose.Slides v Pythonu
 
 Naše tutoriály o obrázcích a multimédiích ukazují, jak vylepšit prezentace v PowerPointu pomocí Aspose.Slides v Pythonu. Tyto podrobné návody pokrývají vkládání a formátování obrázků, přidávání zvukového a obrazového obsahu, správu komprese médií a programové ovládání nastavení přehrávání. Každý tutoriál obsahuje kompletní příklady kódu v Pythonu pro běžné scénáře integrace médií, které vám pomohou vytvářet poutavé prezentace, jež efektivně kombinují vizuální prvky s bohatým multimediálním obsahem.
@@ -122,11 +117,3 @@ Naučte se, jak bez problémů ořezávat a vkládat videa do prezentací v Powe
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

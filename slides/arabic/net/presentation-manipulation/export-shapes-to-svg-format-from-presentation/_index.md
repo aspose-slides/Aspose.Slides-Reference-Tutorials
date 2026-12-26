@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الأشكال إلى تنسيق SVG من العرض التقديمي
-
 
 في عالمنا الرقمي اليوم، تلعب العروض التقديمية دورًا محوريًا في إيصال المعلومات بفعالية. ومع ذلك، قد نحتاج أحيانًا إلى تصدير أشكال محددة من عروضنا التقديمية إلى تنسيقات مختلفة لأغراض متعددة. ومن هذه التنسيقات تنسيق SVG (رسومات متجهية قابلة للتطوير)، المعروف بقابليته للتطوير والتكيف. في هذا البرنامج التعليمي، سنرشدك خلال عملية تصدير الأشكال إلى تنسيق SVG من عرض تقديمي باستخدام Aspose.Slides لـ .NET.
 
@@ -91,11 +84,3 @@ Scalable Vector Graphics (SVG) هو تنسيق صور متجهية يعتمد ع
 الآن بعد أن تعلمت كيفية تصدير الأشكال إلى صيغة SVG، يمكنك تحسين عروضك التقديمية وجعلها أكثر تنوعًا لأغراض مختلفة. برمجة ممتعة!
 
 لمزيد من التفاصيل والميزات المتقدمة، راجع [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

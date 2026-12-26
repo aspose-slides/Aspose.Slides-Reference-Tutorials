@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में 3D रोटेशन को लागू करना
 
 ## परिचय
@@ -191,11 +186,3 @@ pres.save("shapes_apply_3d_rotation_to_line_out.pptx", slides.export.SaveFormat.
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides Python के साथ आश्चर्यजनक प्रस्तुतिकरण बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

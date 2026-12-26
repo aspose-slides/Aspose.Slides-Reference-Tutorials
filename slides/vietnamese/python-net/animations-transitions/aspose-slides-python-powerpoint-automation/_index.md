@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa hoạt ảnh PowerPoint với Aspose.Slides cho Python: Tải và trích xuất dễ dàng
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Bây giờ bạn đã thành thạo việc tải bản trình bày PowerPoint v�
 - **Tài liệu**: Để biết thông tin tham khảo API chi tiết, hãy truy cập [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 - **Tải về**: Nhận bản dùng thử miễn phí của bạn tại [Phát hành Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Mua và cấp phép**: Để mua hoặc có được giấy phép tạm thời, hãy điều hướng đến [Cửa hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

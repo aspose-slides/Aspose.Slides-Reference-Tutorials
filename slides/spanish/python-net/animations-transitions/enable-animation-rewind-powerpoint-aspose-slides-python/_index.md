@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo habilitar el rebobinado de animación en PowerPoint con Aspose.Slides para Python
 
 ## Dominando Aspose.Slides para Python: Habilitando el rebobinado de animación en diapositivas de PowerPoint
@@ -112,11 +107,3 @@ Guarde los cambios en un nuevo archivo.
 ```python
 # Guarde la presentación modificada\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

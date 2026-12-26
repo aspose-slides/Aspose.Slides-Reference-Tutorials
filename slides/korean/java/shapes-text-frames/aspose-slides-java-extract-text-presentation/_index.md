@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 프레젠테이션에서 텍스트 추출: 포괄적인 가이드
 
 ## 소개
@@ -197,11 +192,3 @@ A5: 이 모드는 추출된 텍스트가 레이아웃을 유지하는지 여부�
 - **다운로드**: [Java 릴리스용 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **라이센스 구매**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판 시작하기](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

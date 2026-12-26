@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay văn bản trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện
 ## Giới thiệu
 Bạn đang muốn thêm nét sáng tạo vào bài thuyết trình PowerPoint của mình? Xoay văn bản có thể khiến các slide của bạn hấp dẫn và bắt mắt hơn, đặc biệt là khi bạn cần đưa thêm thông tin vào không gian hạn chế hoặc làm nổi bật các phần cụ thể. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách xoay văn bản trong PowerPoint bằng Aspose.Slides for Java.
@@ -171,11 +166,3 @@ A5: Ứng dụng có thể chạy trên mọi nền tảng hỗ trợ Java, bao 
 - **Dùng thử miễn phí:** [Hãy thử ngay](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

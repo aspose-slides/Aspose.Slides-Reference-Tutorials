@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer presentaties naar HTML met ingesloten lettertypen
-
 
 In het digitale tijdperk van vandaag is het delen van presentaties en documenten online een gangbare praktijk geworden. Een uitdaging die zich echter vaak voordoet, is ervoor te zorgen dat uw lettertypen correct worden weergegeven bij het converteren van presentaties naar HTML. Deze stapsgewijze tutorial begeleidt u door het proces van het gebruik van Aspose.Slides voor .NET om presentaties te converteren naar HTML met ingesloten lettertypen, zodat uw documenten eruitzien zoals u ze voor ogen had.
 
@@ -128,12 +121,3 @@ Ja, Aspose.Slides voor .NET ondersteunt een breed scala aan uitvoerformaten, waa
 ### 5. Waar kan ik aanvullende bronnen en ondersteuning vinden voor Aspose.Slides voor .NET?
 
 U kunt toegang krijgen tot een schat aan bronnen, waaronder documentatie, over de [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

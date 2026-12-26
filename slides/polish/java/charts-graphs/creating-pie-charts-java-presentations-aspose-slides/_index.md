@@ -75,11 +75,6 @@ url: /pl/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy kołowe w prezentacjach Java przy użyciu Aspose.Slides
 
 ## Wprowadzenie
@@ -259,12 +254,3 @@ O: Zintegruj Aspose.Slides ze źródłem danych (np. zapytaniem SQL) i odtwarzaj
 - [Jak dodać i skonfigurować wykresy w prezentacjach przy użyciu Aspose.Slides dla Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Tworzenie i dostosowywanie wykresów w prezentacjach Java przy użyciu Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Jak tworzyć i konfigurować prezentacje z Aspose.Slides Java: przewodnik krok po kroku](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

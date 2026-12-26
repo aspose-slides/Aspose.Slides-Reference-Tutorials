@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides : connectez des formes de manière transparente dans .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Aspose.Slides pour .NET prend en charge la connexion de diverses formes, notamme
 Explorez la documentation Aspose.Slides pour connaître les méthodes permettant de personnaliser l’apparence du connecteur, telles que le style de ligne et la couleur.
 ### Existe-t-il un forum communautaire pour le support d'Aspose.Slides ?
 Oui, vous pouvez trouver de l'aide et partager vos expériences dans le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

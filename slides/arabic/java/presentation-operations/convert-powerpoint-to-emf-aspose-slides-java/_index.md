@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل شرائح PowerPoint إلى تنسيق EMF باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -162,11 +157,3 @@ finally {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides for Java وقم بترقية قدراتك في التعامل مع العروض التقديمية اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

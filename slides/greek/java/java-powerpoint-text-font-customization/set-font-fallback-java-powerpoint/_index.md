@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εφεδρικής γραμματοσειράς στο Java PowerPoint
 
 ## Εισαγωγή
@@ -61,11 +55,3 @@ slide.getFontsManager().setFontFallBackRules(new IFontFallBackRule[]{firstRule, 
 Ναι, προσωρινές άδειες για προϊόντα Aspose μπορούν να ληφθούν από [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Για υποστήριξη σχετικά με το Aspose.Slides για Java, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

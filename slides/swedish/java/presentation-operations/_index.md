@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för filhantering med Aspose.Slides för Java
 
 Våra handledningar om presentationsoperationer ger omfattande vägledning för att hantera PowerPoint-filer programmatiskt i Java. Följ dessa steg-för-steg-guider för att lära dig hur du skapar nya presentationer, öppnar befintliga filer från olika källor, sparar i olika format och konverterar mellan populära presentationstyper. Dessa praktiska handledningar innehåller kompletta kodexempel för filkonvertering, hantering av presentationsegenskaper och optimeringstekniker för att bygga robusta PowerPoint-behandlingsprogram i Java.
@@ -137,11 +132,3 @@ Lär dig hur du effektivt laddar och konverterar presentationer med Aspose.Slide
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

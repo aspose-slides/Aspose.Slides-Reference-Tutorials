@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint तालिका हेरफेर को स्वचालित करें
 ## परिचय
 पावरपॉइंट प्रस्तुतियों में तालिकाओं को मैन्युअल रूप से अपडेट करना चुनौतीपूर्ण हो सकता है, विशेष रूप से बड़े डेटासेट के साथ। **.NET के लिए Aspose.Slides** इन कार्यों को स्वचालित करने, समय बचाने और त्रुटियों को कम करने के लिए एक शक्तिशाली समाधान प्रदान करता है।
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

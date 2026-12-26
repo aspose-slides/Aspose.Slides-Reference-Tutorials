@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa funkcji Interrupt w slajdach Java
 
 # Wprowadzenie do obsługi przerwań w slajdach Java z Aspose.Slides dla Java
@@ -141,11 +135,3 @@ Obsługa przerwań jest szczególnie przydatna w scenariuszach, w których trzeb
 ### Gdzie mogę uzyskać dostęp do dodatkowych materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację, samouczki i przykłady dotyczące Aspose.Slides dla języka Java można znaleźć na stronie [Strona internetowa Aspose](https://reference.aspose.com/slides/java/). Dodatkowo możesz skontaktować się z zespołem wsparcia Aspose, aby uzyskać pomoc w konkretnym przypadku użycia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

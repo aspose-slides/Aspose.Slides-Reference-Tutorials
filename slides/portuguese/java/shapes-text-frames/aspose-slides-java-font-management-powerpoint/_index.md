@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de fontes no PowerPoint com Aspose.Slides Java
 
 ## Introdução
@@ -181,11 +176,3 @@ R5: Sim, procure ajuda do [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para criar apresentações dinâmicas e visualmente atraentes do PowerPoint usando o Aspose.Slides Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

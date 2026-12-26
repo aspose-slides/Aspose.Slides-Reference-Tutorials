@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy giá trị và đơn vị tỷ lệ từ trục trong Java Slides
-
 
 ## Giới thiệu về Lấy giá trị và đơn vị tỷ lệ từ trục trong Java Slides
 
@@ -130,11 +123,3 @@ Có, bạn có thể sử dụng Aspose.Slides for Java trong các dự án thư
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các nguồn bổ sung trên [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) trang web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

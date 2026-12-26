@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Lebar Celah di Java Slides
-
 
 ## Pengantar Pengaturan Lebar Celah di Aspose.Slides untuk Java
 
@@ -166,11 +159,3 @@ Ya, Aspose.Slides untuk Java menyediakan kemampuan yang luas untuk kustomisasi b
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi?
 
 Anda dapat menemukan dokumentasi lengkap dan sumber daya tambahan di Aspose.Slides untuk Java di [Situs web Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

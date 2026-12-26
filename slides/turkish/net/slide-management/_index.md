@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Slayt Yönetimi Eğitimleri
 
 Ayrıntılı Aspose.Slides .NET eğitimlerimizle slayt manipülasyonunda ustalaşın. Bu adım adım kılavuzlar, yeni slaytlar oluşturmayı, sunumlar arasında slaytları kopyalamayı, slayt düzenini ve ana slaytları yönetmeyi ve PowerPoint sunumlarınızı programatik olarak düzenlemeyi gösterir. Her eğitim, çok slaytlı sunumları temiz, sürdürülebilir kodla verimli bir şekilde yönetmenizi sağlayacak uygulamalar oluşturmanıza yardımcı olmak için çalışan C# kod örnekleri, uygulama notları ve en iyi uygulamaları içerir.
@@ -74,11 +69,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarından slaytları programat
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

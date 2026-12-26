@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial PowerPoint SmartArt dan Diagram untuk Aspose.Slides Java
 
 Kuasai pembuatan SmartArt dan diagram dengan tutorial Aspose.Slides kami yang komprehensif untuk pengembang Java. Panduan langkah demi langkah ini menunjukkan cara membuat berbagai jenis SmartArt, menyesuaikan node dan koneksi, menerapkan bagan organisasi, dan memprogram hierarki visual yang kompleks. Setiap tutorial menyediakan contoh kode Java praktis untuk bekerja dengan tata letak diagram yang berbeda, membantu Anda membuat presentasi dengan hubungan dan proses visual yang jelas dan profesional yang meningkatkan kejelasan informasi.
@@ -83,11 +78,3 @@ Pelajari cara menyempurnakan presentasi Anda dengan SmartArt menggunakan Aspose.
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

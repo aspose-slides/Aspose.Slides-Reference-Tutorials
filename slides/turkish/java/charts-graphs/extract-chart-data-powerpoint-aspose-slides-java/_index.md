@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Sunumlarından Grafik Verileri Nasıl Çıkarılır
 
 **Gelişmiş veri analizi ve raporlama için Aspose.Slides Java ile PowerPoint sunumlarından doğrudan grafik verilerinin çıkarılmasında ustalaşın.**
@@ -203,11 +198,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Bu çözümü bugün
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides Java ile veri çıkarma dünyasına dalın ve PowerPoint sunumlarınızla etkileşiminizi dönüştürün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

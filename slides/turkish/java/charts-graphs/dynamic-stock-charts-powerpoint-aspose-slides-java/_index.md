@@ -50,10 +50,6 @@ url: /tr/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: Java ile PowerPoint'te dinamik hisse senedi grafiklerini oluşturun
 
 ## Giriş
@@ -418,11 +414,3 @@ Değişikliklerinizi yeni bir PPTX dosyasına kaydedin.
 - [aspose slides maven bağımlılığı: Aspose.Slides for Java kullanarak Sunumlarda Grafik Ekleme ve Yapılandırma](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint Grafik Oluşturma Java – Aspose.Slides Kullanarak Grafiklerle Sunumları Kaydetme](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [PowerPoint Grafiklerini Oluşturma ve Biçimlendirme Aspose Slides Java](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

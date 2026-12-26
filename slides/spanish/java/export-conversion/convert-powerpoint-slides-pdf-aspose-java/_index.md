@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo convertir diapositivas de PowerPoint a PDF con Aspose.Slides para Java
 ## Introducción
 ¿Quieres compartir solo diapositivas específicas de una presentación de PowerPoint en formato PDF? Ya sea para crear informes personalizados, compartir información selectiva o gestionar el tamaño del documento de forma eficiente, convertir diapositivas seleccionadas a PDF es crucial. En este tutorial, te mostraremos cómo lograrlo con Aspose.Slides para Java, una potente biblioteca diseñada para trabajar con archivos de PowerPoint mediante programación.
@@ -132,11 +127,3 @@ Para continuar mejorando sus habilidades, explore otras características de Aspo
 - **Prueba gratuita**:Explora las funciones con una prueba gratuita disponible [aquí](https://releases.aspose.com/slides/java/).
 - **Licencia temporal**:Obtener una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Interactúe con la comunidad en [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

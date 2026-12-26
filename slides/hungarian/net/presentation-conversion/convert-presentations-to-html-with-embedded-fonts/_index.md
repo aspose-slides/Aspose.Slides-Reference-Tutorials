@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációk konvertálása HTML-be beágyazott betűtípusokkal
-
 
 mai digitális korban a prezentációk és dokumentumok online megosztása bevett gyakorlattá vált. Azonban egy gyakran felmerülő kihívás a betűtípusok helyes megjelenítésének biztosítása a prezentációk HTML-be konvertálásakor. Ez a lépésről lépésre haladó útmutató végigvezeti Önt az Aspose.Slides for .NET használatán, amellyel beágyazott betűtípusokkal konvertálhatja prezentációit HTML-be, biztosítva, hogy dokumentumai pontosan úgy nézzenek ki, ahogyan szerette volna.
 
@@ -128,12 +121,3 @@ Igen, az Aspose.Slides for .NET számos kimeneti formátumot támogat, beleértv
 ### 5. Hol találok további forrásokat és támogatást az Aspose.Slides for .NET-hez?
 
 Számos forráshoz, beleértve a dokumentációt is, hozzáférhet a következő címen: [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

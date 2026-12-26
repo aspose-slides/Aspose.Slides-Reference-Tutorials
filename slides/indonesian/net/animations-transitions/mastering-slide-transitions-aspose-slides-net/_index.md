@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Transisi Slide di PowerPoint dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Bereksperimenlah dengan berbagai jenis transisi dan jelajahi fitur tambahan Aspo
 - **Uji Coba Gratis**: Uji fitur Aspose.Slides dengan [uji coba gratis](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**:Dapatkan lisensi sementara untuk pengujian yang diperpanjang di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Dapatkan bantuan dari komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

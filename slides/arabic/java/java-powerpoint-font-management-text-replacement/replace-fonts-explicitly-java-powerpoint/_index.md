@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخطوط صراحةً في Java PowerPoint
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Slides for Java هي مكتبة تجارية، ولكن يمكنك تنز
 لا، بمجرد تنزيل مكتبة Aspose.Slides وتضمينها في مشروعك، يمكنك استخدامها دون اتصال بالإنترنت.
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل مع Aspose.Slides؟
 يمكنك الحصول على الدعم من [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

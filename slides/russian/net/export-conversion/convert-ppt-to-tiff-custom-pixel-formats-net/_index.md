@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PPT в TIFF с пользовательскими форматами пикселей с помощью Aspose.Slides .NET
 
 ## Введение
@@ -161,11 +156,3 @@ A5: Хотя явного ограничения не существует, пр
 - **Скачать**: [Загрузки Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

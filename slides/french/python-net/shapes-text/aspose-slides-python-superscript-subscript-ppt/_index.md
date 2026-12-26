@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des exposants et des indices dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -189,11 +184,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - **Soutien**:Rejoignez le forum communautaire pour un soutien et des discussions supplémentaires à [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Grâce à ce guide, vous êtes désormais équipé pour créer des présentations dynamiques exploitant efficacement les formats de texte en exposant et en indice. Bonne présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

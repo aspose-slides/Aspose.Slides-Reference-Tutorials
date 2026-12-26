@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las propiedades de fuente de párrafo en PowerPoint con Aspose.Slides para Python
 
 Mejore sus presentaciones de PowerPoint personalizando dinámicamente las fuentes de párrafo con Python. Este tutorial le guiará en la gestión de las propiedades de las fuentes de párrafo en diapositivas de PowerPoint utilizando la potente biblioteca Aspose.Slides, lo que le permitirá crear presentaciones visualmente atractivas y con un estilo profesional sin esfuerzo.
@@ -190,11 +185,3 @@ R: Si bien este ejemplo modifica diapositivas específicas, puedes iterar sobre 
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Ahora que has completado este tutorial, comienza a experimentar con Aspose.Slides para darle vida al contenido de tu presentación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

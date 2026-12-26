@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PPTX in XPS mit Aspose.Slides .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -146,11 +141,3 @@ A: Ja, Aspose.Slides bietet umfangreiche Optionen zum Anpassen von Ausgaben, obw
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Transformieren Sie Ihren Dokumentenverarbeitungsprozess noch heute mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

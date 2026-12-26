@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและจัดการแผนภูมิในงานนำเสนอ Java ด้วย Aspose.Slides
 
 **การแนะนำ**
@@ -200,11 +195,3 @@ A4: ใช้โครงสร้างข้อมูลที่มีปร�
 
 **คำถามที่ 5: ฉันสามารถหาตัวอย่างการใช้งาน Aspose.Slides สำหรับ Java เพิ่มเติมได้ที่ไหน**
 A5: เดอะ [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/java) นำเสนอคำแนะนำและตัวอย่างที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

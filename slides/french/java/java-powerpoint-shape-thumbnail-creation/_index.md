@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de formes et de vignettes avec Java PowerPoint
 
 ## Introduction
@@ -60,11 +54,3 @@ Apprenez à créer des miniatures de notes enfants SmartArt en Java avec Aspose.
  Apprenez à créer un zoom récapitulatif dans PowerPoint à l'aide d'Aspose.Slides pour Java avec ce didacticiel complet étape par étape.
 ### [Créer un cadre de zoom dans PowerPoint](./create-zoom-frame-powerpoint/)
 Apprenez à créer des cadres de zoom attrayants dans PowerPoint avec Aspose.Slides pour Java. Suivez notre guide pour ajouter des éléments interactifs à vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

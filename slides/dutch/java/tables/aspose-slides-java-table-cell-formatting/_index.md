@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Hoofdtabelcelopmaak in PowerPoint
 
 ## De letterhoogte, tekstuitlijning en verticale tekst van tabelcellen instellen met Aspose.Slides voor Java
@@ -213,11 +208,3 @@ Klaar om deze technieken in de praktijk te brengen? Begin met het toepassen erva
 
 1. **Hoe wijzig ik de lettergrootte voor alle tekst in een tabelcel?**
    - Gebruik `PortionFormat.setFontHeight()` om de gewenste letterhoogte in alle cellen in te stellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

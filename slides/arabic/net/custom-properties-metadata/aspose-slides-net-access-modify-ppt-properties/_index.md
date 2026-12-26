@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى خصائص PowerPoint وتعديلها باستخدام Aspose.Slides .NET
 
 في عصرنا الرقمي، تُعدّ إدارة مستندات العروض التقديمية بفعالية أمرًا بالغ الأهمية للمحترفين في مختلف القطاعات. سواء كنت مطورًا تُؤتمت سير عمل المستندات أو خبيرًا في مجال الأعمال يسعى إلى الكفاءة، فإن فهم كيفية الوصول إلى خصائص المستندات وتعديلها يُعزز الإنتاجية بشكل كبير. سيوضح لك هذا الدليل الشامل كيفية استخدام Aspose.Slides لـ .NET لإدارة بيانات العرض التقديمي بسلاسة.
@@ -230,11 +225,3 @@ documentInfo.WriteBindedPresentation(resultPath);
 
 **س4: كيف أتعامل مع العروض التقديمية الكبيرة بكفاءة؟**
 - معالجة الدفعات وضمان إدارة الموارد بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

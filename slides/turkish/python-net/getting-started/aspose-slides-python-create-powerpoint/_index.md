@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Sunumu Nasıl Oluşturulur ve Kaydedilir
 
 Günümüzün hızlı tempolu iş ortamında, profesyonel sunumları hızlı bir şekilde oluşturmak hayati önem taşır. İster bir sunum hazırlıyor olun, ister bir rapor derliyor olun, bu süreci otomatikleştirmek zamandan tasarruf sağlar ve tutarlılığı garanti eder. Bu eğitim, elips şeklinde bir PowerPoint sunumu oluşturmak ve zahmetsizce kaydetmek için "Aspose.Slides for Python"u kullanmanıza rehberlik edecektir.
@@ -147,11 +142,3 @@ Ek slaytlar eklemeyi veya bu kodu daha büyük otomasyon komut dosyalarına ente
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

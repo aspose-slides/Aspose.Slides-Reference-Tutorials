@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý siêu liên kết hiệu quả trong các bài thuyết trình Java với Aspose.Slides
 
 ## Giới thiệu
@@ -130,11 +125,3 @@ A: Lặp lại tất cả các hình dạng và phần văn bản để trích x
 - **Dùng thử miễn phí:** https://releases.aspose.com/slides/java/
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
 - **Ủng hộ:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

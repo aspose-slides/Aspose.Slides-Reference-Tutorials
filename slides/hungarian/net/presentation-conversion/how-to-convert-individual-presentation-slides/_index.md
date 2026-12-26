@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk egyéni prezentációs diákat
-
 
 ## Az Aspose.Slides bemutatása .NET-hez
 
@@ -149,11 +142,3 @@ Igen, részletes dokumentációt és kódpéldákat találhat az Aspose.Slides f
 ### Testreszabhatom a diaelrendezéseket az Aspose.Slides segítségével?
 
 Igen, testreszabhatja a diaelrendezéseket, alakzatokat, képeket adhat hozzá és animációkat alkalmazhat az Aspose.Slides for .NET segítségével, így teljes mértékben kézben tarthatja prezentációit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

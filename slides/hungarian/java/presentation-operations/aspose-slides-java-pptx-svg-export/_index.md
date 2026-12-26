@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java oktatóanyag: PPTX konvertálása SVG-vé webes integrációhoz
 ## Bevezetés
 Automatizálni kell a PowerPoint-bemutatók kezelését? Akár jelentéseket kell generálni, akár diákat kell webbarát formátumba konvertálni, a prezentációs fájlokkal való munka kihívást jelenthet. Ebben az oktatóanyagban megvizsgáljuk, hogyan tölthet be és konvertálhat hatékonyan PowerPoint (PPTX) fájlokat az Aspose.Slides for Java segítségével. A végére tudni fogja, hogyan olvashatja el a meglévő prezentációkat, és hogyan alakíthatja át a diákat SVG formátumba, amely ideális webes használatra.
@@ -163,11 +158,3 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a megoldásokat a projektje
    - Igen, igénybe veheti a közösségi és szakmai támogatást a következő címen: [Aspose fórum](https://forum.aspose.com/c/slides/11).
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

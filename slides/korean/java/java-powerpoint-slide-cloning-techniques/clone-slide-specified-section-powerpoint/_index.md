@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 지정된 섹션으로 슬라이드 복제
 
 ## 소개
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 체험판에는 몇 가지 제한 사항이 있습니다. 모든 기능을 사용하려면 체험판을 구매하는 것이 좋습니다. [임시 면허](https://purchase.aspose.com/temporary-license/).
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 확인할 수 있습니다. [Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：為 PowerPoint 簡報新增圖表和公式
 
 ## 介紹
@@ -194,11 +189,3 @@ Aspose.Slides的圖表和公式功能可以應用於各種實際場景：
   是的，Aspose 為 Java、C++、Python 等提供了類似的函式庫。
 - **在哪裡可以找到有關使用 Aspose.Slides 的更多資源？**
   訪問 [Aspose 文檔](https://docs.aspose.com/slides/net/) 或加入他們的社區論壇以獲得支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác tạo độ trong suốt cho bảng PowerPoint bằng Aspose.Slides trong Java
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ A5: Luôn sử dụng phiên bản JDK tương thích với phiên bản thư vi
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và khả năng của bạn với Aspose.Slides Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

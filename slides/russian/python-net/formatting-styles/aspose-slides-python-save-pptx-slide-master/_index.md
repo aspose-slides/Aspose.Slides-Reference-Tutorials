@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить PPTX как мастер слайдов с помощью Aspose.Slides для Python
 
 В мире презентаций эффективность и контроль имеют первостепенное значение. Готовите ли вы деловое предложение или образовательную лекцию, возможность программно манипулировать слайдами может сэкономить время и обеспечить согласованность. Это руководство проведет вас через использование Aspose.Slides для Python для сохранения презентации PowerPoint в режиме мастера слайдов. Идеально подходит для разработчиков, желающих автоматизировать процессы управления слайдами.
@@ -130,11 +125,3 @@ A: Взаимодействуйте с сообществом через [Фор
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь в мир автоматизированного управления презентациями с Aspose.Slides для Python и измените способ управления слайдами. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

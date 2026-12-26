@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε μια προσαρμοσμένη εικόνα κουκκίδων στο SmartArt χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για .NET για να δημιουργήσετε παρουσιάσεις που ξεχωρίζουν και να μεταδώσετε το μήνυμά σας αποτελεσματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

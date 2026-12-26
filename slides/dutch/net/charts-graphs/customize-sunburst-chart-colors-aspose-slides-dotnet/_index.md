@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pas Sunburst-grafiekkleuren aan in .NET met Aspose.Slides
 
 ## Invoering
@@ -183,11 +178,3 @@ A: Ja, Aspose.Slides is platformonafhankelijk en kan met .NET Core of Mono worde
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door Aspose.Slides voor .NET te gebruiken, kunt u nieuwe mogelijkheden voor datapresentatie en -visualisatie ontsluiten. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

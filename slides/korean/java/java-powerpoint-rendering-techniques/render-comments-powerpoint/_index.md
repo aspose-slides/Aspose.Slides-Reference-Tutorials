@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 주석 렌더링
 
 ## 소개
@@ -80,11 +74,3 @@ try {
 네, Aspose.Slides를 사용하면 PowerPoint 응용 프로그램을 열지 않고도 이미지에 주석을 렌더링할 수 있습니다.
 ### PDF 문서에 직접 주석을 넣을 수 있는 방법이 있나요?
 네, Aspose.Slides는 PDF 문서에 직접 주석을 렌더링하는 기능을 제공하여 문서 워크플로에 원활하게 통합할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

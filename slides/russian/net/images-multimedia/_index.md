@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изображения PowerPoint и мультимедийные руководства для Aspose.Slides .NET
 
 Наши руководства по изображениям и мультимедиа покажут вам, как улучшить презентации PowerPoint с помощью мультимедийных материалов с помощью Aspose.Slides в .NET. Эти практические руководства пошагово описывают вставку и форматирование изображений, добавление аудио- и видеоклипов, создание альбомов изображений и управление параметрами воспроизведения мультимедиа. Каждое руководство содержит подробные примеры кода C# для распространенных сценариев мультимедиа, помогая вам создавать более привлекательные приложения для презентаций, которые эффективно объединяют слайды с визуальными и аудиоэлементами.
@@ -131,11 +126,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

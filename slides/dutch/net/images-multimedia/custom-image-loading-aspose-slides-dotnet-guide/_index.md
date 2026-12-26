@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste afbeeldingen laden met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -187,11 +182,3 @@ Probeer deze oplossing eens in uw volgende project! De mogelijkheden zijn eindel
 - [Aankooplicentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

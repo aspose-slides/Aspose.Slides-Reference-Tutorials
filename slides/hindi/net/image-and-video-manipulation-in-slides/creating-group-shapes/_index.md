@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET में समूह आकृतियाँ बनाना
 
 ## परिचय
@@ -106,12 +100,3 @@ Aspose.Slides पर जाएँ [मंच](https://forum.aspose.com/c/slides/
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Slides के लिए पूर्ण लाइसेंस कहां से खरीद सकता हूं?
 आप यहां से लाइसेंस खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

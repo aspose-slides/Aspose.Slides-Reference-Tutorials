@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasz hozzáadása geometriai alakzathoz PowerPointban
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Az Aspose.Slides for Java egy fizetős könyvtár, de letölthet egyet [ingyenes
 Különféle alakzatokat adhatsz hozzá, beleértve téglalapokat, ellipsziseket, vonalakat és egyéni geometriai alakzatokat.
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatást kaphatsz a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és a fejlesztőktől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

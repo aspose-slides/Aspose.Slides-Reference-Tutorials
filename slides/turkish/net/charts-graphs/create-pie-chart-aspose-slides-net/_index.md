@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Bir Sunuma Pasta Grafiği Nasıl Oluşturulur ve Eklenir
 ## giriiş
 İkna edici sunumlar oluşturmak genellikle sadece metinden fazlasını içerir; grafikler gibi görsel öğeler, veri anlatımınızın etkisini önemli ölçüde artırabilir. PowerPoint sunumlarınıza programatik olarak dinamik pasta grafikleri eklemek istiyorsanız, **.NET için Aspose.Slides** bu görevi kusursuz ve verimli hale getiren güçlü bir araçtır. Bu eğitim, bir sunum slaydına pasta grafiği ekleme ve bunu harici veri kaynaklarıyla yapılandırma konusunda size rehberlik edecektir.
@@ -130,11 +125,3 @@ Grafik stillerini özelleştirerek, daha fazla grafik türü ekleyerek veya geli
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 PowerPoint sunumlarınızı geliştirmek ve otomatikleştirmek için bugün Aspose.Slides'ı projelerinize entegre etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить ось категорий диаграммы в PowerPoint с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение
@@ -160,11 +155,3 @@ presentation.save(out_dir + "charts_change_chart_category_axis_out.pptx", slides
 - **Приобрести лицензию:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Начните здесь](https://releases.aspose.com/slides/python-net/) / [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

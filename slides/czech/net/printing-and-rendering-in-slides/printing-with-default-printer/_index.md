@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk prezentací s výchozí tiskárnou v Aspose.Slides
 
 ## Zavedení
@@ -59,11 +53,3 @@ Prozkoumejte dokumentaci [zde](https://reference.aspose.com/slides/net/) pro kom
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/) pro testování a hodnocení.
 ### Jak mohu vyhledat pomoc nebo se spojit s komunitou Aspose.Slides?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) klást otázky, sdílet postřehy a navazovat kontakty s ostatními vývojáři.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

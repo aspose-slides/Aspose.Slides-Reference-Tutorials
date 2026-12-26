@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man genererar en miniatyrbild från bildanteckningar med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -148,11 +143,3 @@ Nästa steg kan innefatta att utforska fler funktioner i Aspose.Slides eller int
 - [Gratis provversion av Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens för Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

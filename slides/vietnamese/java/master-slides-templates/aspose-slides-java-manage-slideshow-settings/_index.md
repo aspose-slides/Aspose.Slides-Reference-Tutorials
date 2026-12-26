@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides cho Java: Quản lý hiệu quả các thiết lập trình chiếu và mẫu
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những mẹo sau để c�
 
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách quản lý hiệu quả các thiết lập trình chiếu bằng Aspose.Slides for Java. Từ việc cấu hình thời gian và màu bút cho đến sao chép các slide và thiết lập phạm vi hiển thị cụ thể, các kỹ thuật này giúp các nhà phát triển nâng cao chất lượng trình bày và tự động hóa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

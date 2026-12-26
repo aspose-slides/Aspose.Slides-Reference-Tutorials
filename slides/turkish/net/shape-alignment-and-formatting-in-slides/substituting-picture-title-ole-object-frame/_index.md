@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Slides ile OLE Nesnelerini Yerleştirme Kılavuzu
 
 ## giriiş
@@ -91,11 +85,3 @@ Aspose.Slides son sürüm itibarıyla OLE nesne yerleştirme ve görüntülemeye
 Kesinlikle. OLE nesneleri üzerinde tam programatik kontrolünüz var, bu da onların özelliklerini ve görünümünü gerektiği gibi değiştirmenize olanak tanır.
 ### Gömülü OLE nesnelerinin boyutlarında herhangi bir sınırlama var mı?
 Boyut sınırlamaları olsa da, bunlar genellikle cömerttir. En iyi performansı sağlamak için belirli kullanım durumunuzla test etmeniz önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

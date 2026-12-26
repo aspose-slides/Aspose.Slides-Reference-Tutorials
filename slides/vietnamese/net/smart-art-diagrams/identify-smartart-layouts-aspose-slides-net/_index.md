@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác định và truy cập bố cục SmartArt trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập v�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao việc triển khai Aspose.Slides cho .NET trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

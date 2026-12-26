@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất đoạn văn toán học sang MathML trong bài thuyết trình
-
 
 Trong thế giới thuyết trình hiện đại, nội dung toán học thường đóng vai trò quan trọng trong việc truyền tải các ý tưởng và dữ liệu phức tạp. Nếu bạn đang làm việc với Aspose.Slides cho .NET, bạn thật may mắn! Hướng dẫn này sẽ hướng dẫn bạn quy trình xuất các đoạn văn toán học sang MathML, cho phép bạn tích hợp liền mạch nội dung toán học vào các bài thuyết trình của mình. Vì vậy, hãy cùng khám phá thế giới của MathML và Aspose.Slides.
 
@@ -81,12 +74,3 @@ Không, bạn không cần phải là chuyên gia. Aspose.Slides for .NET đơn 
 Có, bạn có thể dễ dàng tích hợp nội dung MathML vào các bài thuyết trình hiện có của mình bằng Aspose.Slides cho .NET.
 
 Bây giờ bạn đã biết cách xuất đoạn văn toán học sang MathML bằng Aspose.Slides cho .NET, bạn đã sẵn sàng tạo các bài thuyết trình năng động và hấp dẫn với nội dung toán học. Chúc bạn thuyết trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

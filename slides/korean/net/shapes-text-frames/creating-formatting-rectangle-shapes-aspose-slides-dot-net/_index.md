@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 사각형 모양을 만들고 서식을 지정하는 방법
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만들면 비즈니스 프레젠테이션이든 복잡한 데이터 프레젠테이션이든 메시지의 효과를 크게 높일 수 있습니다. 슬라이드를 돋보이게 하는 한 가지 방법은 색상과 테두리 스타일로 시선을 사로잡는 사각형처럼 정교한 서식을 적용한 사용자 지정 도형을 사용하는 것입니다.
@@ -131,11 +126,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 사각형 도형을 만�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 PowerPoint 제작 및 서식 지정을 자동화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

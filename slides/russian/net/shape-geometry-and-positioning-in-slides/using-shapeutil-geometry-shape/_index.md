@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение геометрических фигур с помощью ShapeUtil - Aspose.Slides .NET
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Slides в первую очередь поддерживает языки
 Посетите форум поддержки сообщества [здесь](https://forum.aspose.com/c/slides/11).
 ### Могу ли я приобрести временную лицензию на Aspose.Slides для .NET?
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

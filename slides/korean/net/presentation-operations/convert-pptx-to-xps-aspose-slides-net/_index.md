@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PPTX를 XPS로 변환: 단계별 가이드
 
 ## 소개
@@ -146,11 +141,3 @@ A: 네, 파일 디렉토리를 순환하여 각 파일에 개별적으로 변환
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘 Aspose.Slides for .NET으로 문서 처리 프로세스를 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

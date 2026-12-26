@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come modificare i dati dei grafici in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -171,11 +166,3 @@ Per aggiornamenti in tempo reale, valuta la possibilità di utilizzare l'API di 
 - [Prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

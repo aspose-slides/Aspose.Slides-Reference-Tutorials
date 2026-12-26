@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken koppelen aan Excel met Aspose.Slides voor Python
 
 ## Invoering
@@ -169,11 +164,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je een externe werkmap instelt 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door de kracht van Aspose.Slides voor Python te benutten, kunt u uw workflow stroomlijnen en datagestuurde presentaties maken die opvallen. Probeer deze oplossing in uw volgende project en zie hoe het uw presentatiemogelijkheden transformeert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Ukuran Halaman PDF untuk Presentasi Menggunakan Aspose.Slides untuk Java
 ## Perkenalan
 Apakah Anda ingin menyesuaikan ukuran halaman PDF yang diekspor dari presentasi Anda menggunakan Java? Baik Anda sedang mempersiapkan slide untuk dicetak atau membagikannya secara digital, pengaturan ukuran halaman yang tepat sangatlah penting. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Java guna mengatur ukuran halaman saat mengekspor presentasi ke PDF. Dengan menguasai keterampilan ini, Anda akan memastikan presentasi Anda memenuhi persyaratan format tertentu dengan lancar.
@@ -107,11 +102,3 @@ A3: Perbarui secara berkala ke versi terbaru, kelola lisensi dengan benar, dan p
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/java/)
 Jelajahi sumber daya ini untuk memperluas pengetahuan dan kemampuan Anda dengan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中管理段落字型屬性
 
 ## 介紹
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 是的，Aspose.Slides for Java 支援文字的漸層填色。
 ### 如果我想撤銷更改該怎麼辦？
 在進行更改之前，重新載入原始簡報或保留備份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

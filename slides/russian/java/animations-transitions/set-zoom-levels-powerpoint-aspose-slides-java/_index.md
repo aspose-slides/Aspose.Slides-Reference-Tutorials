@@ -66,10 +66,6 @@ url: /ru/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить масштаб слайда PowerPoint с помощью Aspose.Slides для Java – руководство
 
 ## Введение
@@ -255,11 +251,3 @@ presentation.getViewProperties().getNotesViewProperties().setScale(100);
 - [Как программно изменить просмотр образца слайда в PowerPoint с помощью Aspose.Slides для Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Создать миниатюры заметок слайда PowerPoint с помощью Aspose.Slides для Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Как конвертировать слайд PowerPoint в PDF с заметками с помощью Aspose.Slides для Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aturan Penyorotan Teks dan Fallback di PowerPoint Java
-
 
 ## Perkenalan
 
@@ -34,11 +27,3 @@ Dengan mengikuti tutorial ini, Anda akan diperlengkapi dengan baik untuk menyemp
 Pelajari cara menyorot teks di PowerPoint menggunakan Aspose.Slides untuk Java. Otomatiskan dan tingkatkan presentasi dengan mudah dengan panduan terperinci kami.
 ### [Kumpulan Aturan Fallback dalam PowerPoint Java](./fallback-rules-collection-java-powerpoint/)
 Pelajari cara mengelola aturan penggantian font dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Tingkatkan kompatibilitas di berbagai perangkat dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

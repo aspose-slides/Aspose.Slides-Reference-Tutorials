@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 获取 PowerPoint 中表格的有效值
 
 ## 介绍
@@ -69,11 +63,3 @@ try {
 访问社区支持论坛 [这里](https://forum.aspose.com/c/slides/11) 寻求帮助。
 ### 我可以购买 Aspose.Slides for Java 的临时许可证吗？
 是的，您可以购买临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

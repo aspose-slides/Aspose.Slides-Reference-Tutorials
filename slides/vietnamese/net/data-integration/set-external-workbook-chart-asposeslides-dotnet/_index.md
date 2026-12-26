@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập sổ làm việc bên ngoài cho biểu đồ trong Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Có, bằng cách định kỳ tải lại và thiết lập sổ làm việc b�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để khai thác toàn bộ tiềm năng của Aspose.Slides trong các dự án .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

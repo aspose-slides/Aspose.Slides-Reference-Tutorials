@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Folienminiaturen mit Notizen mit Aspose.Slides Java
 ## Drucken und Rendern
 ### Eine Schritt-für-Schritt-Anleitung
@@ -159,11 +154,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Slides
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie diese Ressourcen für detailliertere Informationen und Unterstützung bei der Implementierung von Aspose.Slides in Ihren Java-Projekten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

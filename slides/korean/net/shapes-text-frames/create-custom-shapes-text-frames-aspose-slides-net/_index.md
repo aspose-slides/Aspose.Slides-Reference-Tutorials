@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 모양 및 텍스트 프레임을 만들고 사용자 지정하는 방법
 
 ## 소개
@@ -140,11 +135,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 포괄적인 설명서�
    
 2. **프레젠테이션을 변경한 후 어떻게 저장합니까?**
    - `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

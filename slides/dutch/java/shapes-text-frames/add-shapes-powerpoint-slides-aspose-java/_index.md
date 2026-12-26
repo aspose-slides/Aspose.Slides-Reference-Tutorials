@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een vorm maken en toevoegen aan een dia met Aspose.Slides voor Java
 
 ## Invoering
@@ -30,7 +25,6 @@ Om deze tutorial te kunnen volgen, heb je het volgende nodig:
 ### Vereiste bibliotheken en afhankelijkheden
 - **Aspose.Slides voor Java** bibliotheekversie 25.4 of later.
   
-
 ### Vereisten voor omgevingsinstellingen
 - JDK 16 op uw machine geïnstalleerd.
 
@@ -162,11 +156,3 @@ A5: Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/j
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Nu u over de tools en kennis beschikt, is het tijd om dynamische presentaties te maken met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

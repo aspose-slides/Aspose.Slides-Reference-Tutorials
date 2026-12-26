@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java プレゼンテーションでの効率的なハイパーリンク管理
 
 ## 導入
@@ -130,11 +125,3 @@ A: すべての図形とテキスト部分を反復処理して、必要に応�
 - **無料トライアル:** https://releases.aspose.com/slides/java/
 - **一時ライセンス:** https://purchase.aspose.com/temporary-license/
 - **サポート：** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

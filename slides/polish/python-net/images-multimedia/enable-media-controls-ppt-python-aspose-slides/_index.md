@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak włączyć sterowanie multimediami w prezentacjach PowerPoint za pomocą Pythona i Aspose.Slides
 
 ## Wstęp
@@ -153,11 +148,3 @@ Następne kroki? Spróbuj zintegrować tę funkcję z innymi systemami lub zbada
 - **Bezpłatna wersja próbna**: [Rozpocznij z bezpłatną wersją próbną](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

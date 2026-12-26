@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các phương trình toán học trong bài thuyết trình: Hướng dẫn đầy đủ về cách sử dụng Aspose.Slides Java
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Sẵn sàng để bắt đầu? Truy cập [Tài liệu Aspose.Slides cho Java](
 5. **Làm thế nào để tối ưu hóa hiệu suất khi làm việc với các bài thuyết trình lớn?**
    
    Quản lý tài nguyên hiệu quả và xử lý kịp thời các vật dụng không sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将图像设置为幻灯片背景
-
 
 在演示文稿设计和自动化领域，Aspose.Slides for .NET 是一款功能强大且用途广泛的工具，可帮助开发人员轻松操作 PowerPoint 演示文稿。无论您是构建自定义报告、创建精美的演示文稿，还是自动生成幻灯片，Aspose.Slides for .NET 都是一项宝贵的资源。在本分步指南中，我们将向您展示如何使用这个出色的库将图像设置为幻灯片背景。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET 主要设计用于 Windows 环境。对于 macOS，请考
 ### 5. Aspose.Slides for .NET 提供试用版吗？
 
 是的，您可以从以下网站免费试用 Aspose.Slides for .NET： [此链接](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

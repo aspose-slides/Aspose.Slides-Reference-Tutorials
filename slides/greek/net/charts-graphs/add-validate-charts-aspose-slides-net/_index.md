@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη και επικύρωση γραφημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ Install-Package Aspose.Slides
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με μια δωρεάν δοκιμή](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε την προσωρινή σας άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

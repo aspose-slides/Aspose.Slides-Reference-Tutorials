@@ -72,10 +72,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Java elsajátítása: diagramok és képletek hozzáadása PowerPoint prezentációkhoz
 
 ## Bevezetés
@@ -303,17 +299,8 @@ Fedezzen fel további forrásokat az alábbi linkeken keresztül:
 **Tesztelve:** Aspose.Slides 25.4 (JDK 16)  
 **Szerző:** Aspose  
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [aspose slides maven függőség: diagramok hozzáadása és konfigurálása prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Diagramkészítési útmutató Java-ban az Aspose.Slides segítségével](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Java PowerPoint diagram létrehozása az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

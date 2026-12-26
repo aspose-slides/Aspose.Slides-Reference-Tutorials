@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 텍스트를 열로 분할하기: 단계별 가이드
 
 Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 텍스트를 여러 열로 분할하는 과정을 자동화하는 포괄적인 가이드에 오신 것을 환영합니다. 이 튜토리얼은 숙련된 개발자와 초보자 모두를 위해 설계되었으며, Aspose.Slides를 활용하여 텍스트 프레임을 효율적으로 변환하는 방법을 안내합니다.
@@ -140,11 +135,3 @@ Aspose.Slides의 텍스트를 열로 나누는 기능은 다양한 시나리오�
 - **무료 체험:** 평가부터 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/)
 - **임시 면허:** 라이센스를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** 커뮤니티 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

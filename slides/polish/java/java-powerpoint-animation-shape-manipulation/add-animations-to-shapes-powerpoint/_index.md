@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie animacji do kształtów w programie PowerPoint
 
 ## Wstęp
@@ -116,11 +110,3 @@ Aspose.Slides obsługuje Java SE 6 i nowsze.
 Możesz dodać różne animacje do wielu kształtów, powtarzając kroki dla każdego kształtu i określając różne efekty w razie potrzeby.
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Sprawdź [dokumentacja](https://reference.aspose.com/slides/java/) I [forum wsparcia](https://forum.aspose.com/c/slides/11) aby uzyskać więcej przykładów i pomocy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

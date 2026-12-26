@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Ukuran Halaman PDF Menggunakan Aspose.Slides di Python: Panduan Pengembang
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Siap untuk mulai mengekspor presentasi Anda seperti seorang profesional? Cobalah
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Terapkan solusi ini hari ini dan tingkatkan kemampuan manajemen presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

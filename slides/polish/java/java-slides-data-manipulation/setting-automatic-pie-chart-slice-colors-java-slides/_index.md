@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie automatycznych kolorów wycinków wykresu kołowego w slajdach Java
-
 
 ## Wprowadzenie do ustawiania automatycznych kolorów wycinków wykresu kołowego w slajdach Java
 
@@ -206,11 +199,3 @@ chart.getChartTitle().getTextFrameForOverriding().getParagraphs().get_Item(0).ge
 ```
 
 W razie potrzeby możesz dostosować rozmiar czcionki, pogrubienie i kursywę.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

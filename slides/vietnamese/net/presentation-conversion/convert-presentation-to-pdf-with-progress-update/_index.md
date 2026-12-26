@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bản trình bày sang PDF với Cập nhật tiến trình
-
 
 Trong thời đại kỹ thuật số ngày nay, việc chuyển đổi bài thuyết trình sang PDF là một yêu cầu phổ biến, đặc biệt là trong các lĩnh vực kinh doanh và giáo dục. Aspose.Slides for .NET cung cấp một giải pháp mạnh mẽ để hoàn thành nhiệm vụ này một cách dễ dàng. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn qua quy trình chuyển đổi bài thuyết trình sang PDF trong khi vẫn theo dõi tiến trình chuyển đổi.
 
@@ -93,11 +86,3 @@ A: Có, bạn có thể truy cập dùng thử miễn phí tại [https://releas
 
 ### H: Tôi có thể nhận hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 A: Bạn có thể tìm thấy sự hỗ trợ và thảo luận của cộng đồng tại [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

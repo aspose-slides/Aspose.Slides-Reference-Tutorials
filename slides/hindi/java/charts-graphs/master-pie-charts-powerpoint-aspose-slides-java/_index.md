@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint में पाई चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -189,11 +184,3 @@ A3: बड़े डेटासेट को कुशलतापूर्व�
 
 **प्रश्न 4: क्या पाई चार्ट को अन्य प्रारूपों में निर्यात करना संभव है?**
 A4: हां, Aspose.Slides व्यापक संगतता के लिए विभिन्न छवि और दस्तावेज़ प्रारूपों में चार्ट निर्यात करने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

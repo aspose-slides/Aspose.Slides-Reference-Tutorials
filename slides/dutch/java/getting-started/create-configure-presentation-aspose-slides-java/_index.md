@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een presentatie maken en configureren met Aspose.Slides Java
 
 Het programmatisch creëren van dynamische presentaties kan workflows stroomlijnen, vooral bij datavisualisatie zoals grafieken. In deze tutorial leert u hoe u presentaties kunt maken en configureren met Aspose.Slides voor Java, waarmee u de generatie van visueel aantrekkelijke en informatieve presentaties kunt automatiseren.
@@ -194,11 +189,3 @@ A5: Zorg ervoor dat alle bronnen op de juiste manier worden verwijderd en contro
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

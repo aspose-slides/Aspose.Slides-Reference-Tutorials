@@ -7,12 +7,6 @@ weight: 22
 url: /java/java-powerpoint-text-font-customization/specify-fonts-used-presentation-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Fonts Used in Presentation with Java
 
 ## Introduction
@@ -79,11 +73,3 @@ Yes, you can specify fonts at various levels including slide, shape, or text fra
 Aspose.Slides does not impose strict limitations on the number of custom fonts; however, consider performance implications.
 ### Can I dynamically load fonts at runtime without embedding them in my application?
 Yes, you can load fonts from external sources or memory as demonstrated in this tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε τα χρώματα σειρών γραφημάτων πίτας σε Python χρησιμοποιώντας το Aspose.Slides: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_changing_series_color_out.pptx", slides.
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

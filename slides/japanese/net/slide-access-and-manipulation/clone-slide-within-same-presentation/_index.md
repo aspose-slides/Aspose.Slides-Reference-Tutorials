@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 同じプレゼンテーション内でスライドを複製する
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -113,11 +106,3 @@ Aspose.Slides for .NETはNuGetパッケージマネージャーを使ってイ�
 ### Aspose.Slides for .NET の詳細情報はどこで入手できますか?
 
 より詳細なドキュメントと例については、 [Aspose.Slides for .NET ドキュメント](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

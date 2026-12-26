@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porovnání snímků v rámci prezentace
-
 
 ## Úvod do porovnávání snímků v prezentaci
 
@@ -151,11 +144,3 @@ Srovnávací zprávy můžete exportovat do formátů jako PDF, DOCX a HTML pro 
 ### Existují nějaké osvědčené postupy pro optimalizaci výkonu porovnávání prezentací?
 
 Ano, implementace efektivních algoritmů a správa využití paměti jsou klíčové pro optimalizaci výkonu porovnávání prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

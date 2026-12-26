@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u audio uit PowerPoint-hyperlinks kunt extraheren met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -147,11 +142,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Slides voor Python 
 - [Gratis proefversie](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

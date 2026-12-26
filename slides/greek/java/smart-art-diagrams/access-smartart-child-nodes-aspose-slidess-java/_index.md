@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε θυγατρικούς κόμβους SmartArt με το Aspose.Slides για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ A5: Ναι, υποστηρίζει ένα ευρύ φάσμα μορφών Power
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Aspose.Slides για αναφορά σε Java](https://reference.aspose.com/slides/java/)
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

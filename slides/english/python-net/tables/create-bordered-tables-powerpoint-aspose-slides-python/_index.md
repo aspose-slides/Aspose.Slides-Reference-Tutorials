@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Format Bordered Tables in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -172,11 +167,3 @@ A5: Yes, you can set individual widths using `border_top.width`, `border_bottom.
 - **Purchase**: Secure a license through [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: Test features with a [Free Trial License](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: Obtain a temporary
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

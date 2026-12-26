@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz miniaturę kształtu w programie PowerPoint
 
 ## Wstęp
@@ -68,11 +62,3 @@ Tak, Aspose.Slides oferuje licencje komercyjne dla firm i organizacji. Możesz k
 Oczywiście! Możesz pobrać bezpłatną wersję próbną Aspose.Slides z [Tutaj](https://releases.aspose.com/) aby ocenić jego funkcje i możliwości.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Slides?
 Jeśli masz jakiekolwiek pytania lub potrzebujesz pomocy w zakresie Aspose.Slides, możesz odwiedzić stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

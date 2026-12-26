@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatiecreatie en -aanpassing onder de knie krijgen met Aspose.Slides voor Java
 
 ## Invoering
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Slides voor Java kunt gebruiken om PowerPoint-presentaties programmatisch te maken en aan te passen. Deze aanpak bespaart niet alleen tijd, maar verbetert ook de consistentie in zakelijke documenten. Ontdek meer door u te verdiepen in andere functies van de Aspose.Slides-bibliotheek, zoals het toevoegen van animaties of het importeren van gegevens uit externe bronnen.
 
 Voor aanvullende bronnen, bekijk de [Aspose.Slides voor Java-documentatie](https://docs.aspose.com/slides/java/) en overweeg om lid te worden van hun communityforums om in contact te komen met andere ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

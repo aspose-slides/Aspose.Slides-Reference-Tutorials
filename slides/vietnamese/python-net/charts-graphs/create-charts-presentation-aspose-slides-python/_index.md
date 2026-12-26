@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng biểu đồ trong bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Sử dụng Aspose.Slides để thêm và định dạng biểu đồ trong bài
 3. **Trình bày dự án:** Sử dụng biểu đồ để minh họa tiến độ và kết quả của dự án một cách hiệu quả.
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tận dụng Aspose.Slides for Python để tạo ra các bài thuyết trình có sức ảnh hưởng và nổi bật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

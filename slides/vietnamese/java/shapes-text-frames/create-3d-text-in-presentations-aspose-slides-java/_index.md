@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo văn bản 3D trong bài thuyết trình PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Khám phá các tính năng bổ sung trong [Tài liệu Aspose.Slides](https://
 - "Aspose.Slides cho Java"
 - "Văn bản 3D trong bài thuyết trình PowerPoint"
 - "Thư viện Java PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

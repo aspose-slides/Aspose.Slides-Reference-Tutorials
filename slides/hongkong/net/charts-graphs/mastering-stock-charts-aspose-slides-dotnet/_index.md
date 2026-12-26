@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET 中的股票圖表：綜合指南
 
 ## 介紹
@@ -187,11 +182,3 @@ closeSeries.DataPoints.AddDataPointForStockSeries(wb.GetCell(0, 3, 4, 50));
 - “Aspose.Slides .NET”
 - “股票圖表創建”
 - “財務報告可視化”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

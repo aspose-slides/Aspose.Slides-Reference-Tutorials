@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trychtýřový graf v Javě Slides
-
 
 ## Úvod do trychtýřového grafu v Javě – Slides
 
@@ -152,11 +145,3 @@ Chyby a výjimky můžete ošetřit pomocí standardních mechanismů pro zpraco
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides pro Javu?
 
 Další příklady a podrobnou dokumentaci k používání Aspose.Slides pro Javu naleznete v [dokumentace](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása a PowerPoint megadott szakaszába
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Ingyenes próbaverziót tölthet le a következő címről: [Aspose.Slides ingye
 A próbaverziónak vannak bizonyos korlátai. A teljes funkcionalitás eléréséhez érdemes lehet beszerezni egyet. [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 ### Hol találok részletesebb dokumentációt?
 Részletes dokumentáció elérhető a [Aspose.Slides dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

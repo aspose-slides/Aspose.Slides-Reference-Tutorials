@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opmaak- en stylinghandleidingen voor Aspose.Slides Java
 
 Leer hoe u professioneel vormgegeven PowerPoint-presentaties maakt met onze Aspose.Slides Java-opmaaktutorials. Deze uitgebreide handleidingen laten zien hoe u presentatiethema's kunt toepassen en beheren, met kleurenschema's kunt werken, consistente styling kunt implementeren en lay-outelementen programmatisch kunt beheren. Elke tutorial bevat praktische Java-codevoorbeelden die laten zien hoe u visueel aantrekkelijke dia's kunt maken met consistente opmaak die de presentatie van informatie verbetert en de merkidentiteit behoudt.
@@ -77,11 +72,3 @@ Leer hoe u achtergrondkleuren voor dia's in PowerPoint-presentaties instelt met 
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

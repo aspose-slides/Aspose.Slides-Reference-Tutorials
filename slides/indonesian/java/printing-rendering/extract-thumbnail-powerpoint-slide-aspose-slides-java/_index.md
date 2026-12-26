@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Thumbnail Slide PowerPoint Menggunakan Java dan Aspose.Slides
 
 ## Perkenalan
@@ -168,11 +163,3 @@ A4: Aspose.Slides terutama berfungsi dengan format slide seperti PPTX. Untuk PDF
 
 **Q5: Bagaimana jika saya menemui `MemoryLeakException` saat memproses file besar?**
 A5: Pastikan Anda membuang semua sumber daya dengan benar dan pertimbangkan untuk meningkatkan ukuran tumpukan yang dialokasikan ke JVM Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Table Creation in PowerPoint with Aspose.Slides for Python
 
 Creating structured tables in PowerPoint can enhance data presentation clarity and impact. With "Aspose.Slides for Python," you can automate this process programmatically using Python. This guide will help you set up Aspose.Slides, create a table from scratch, and customize it with specific formatting options.
@@ -175,11 +170,3 @@ A4: Ensure all file paths are correct and you have the necessary write permissio
 
 **Q5: Can Aspose.Slides work with other Python libraries simultaneously?**
 A5: Yes, it can be integrated with other libraries as long as dependencies are managed properly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonování snímků v prezentacích pomocí Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -164,11 +159,3 @@ A: Optimalizujte využití paměti správou zdrojů a používáním efektivníc
 - **Fórum podpory**Zapojte se do komunity nebo vyhledejte podporu na [Asposeovo fórum](https://forum.aspose.com/c/slides/11).
 
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování a užijte si používání Aspose.Slides pro vaše prezentace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

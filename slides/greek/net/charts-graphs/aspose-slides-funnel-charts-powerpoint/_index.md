@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε γραφήματα χοάνης στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ A5: Ενώ είναι ισχυρές, ορισμένες λειτουργίες 
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο σάς παρέχει τα εργαλεία και τις γνώσεις που χρειάζεστε για να ξεκινήσετε να δημιουργείτε αποτελεσματικά γραφήματα χοάνης στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

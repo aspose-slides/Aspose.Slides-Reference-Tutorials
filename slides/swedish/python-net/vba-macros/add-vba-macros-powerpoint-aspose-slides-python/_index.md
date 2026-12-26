@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till VBA-makron till PowerPoint med hjälp av Aspose.Slides och Python
 
 ## Introduktion
@@ -200,11 +195,3 @@ Redo att ta det vidare? Försök att implementera dessa tekniker i ditt nästa p
 - **Köpa**Utforska licensalternativ på [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Testa funktioner gratis på [Aspose Gratis Testperioder](https://releases.aspose.com/slides/python-net/).
 - **Tillfällig licens**Ansök om en tillfällig licens på Asposes webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

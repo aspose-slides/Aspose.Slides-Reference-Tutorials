@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: PowerPoint 프레젠테이션에서 SmartArt 조작하기
 
 ## 소개
@@ -173,11 +168,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 Smart
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 이 강력한 기능을 구현하여 PowerPoint 프레젠테이션을 처리하는 방식을 바꿔보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

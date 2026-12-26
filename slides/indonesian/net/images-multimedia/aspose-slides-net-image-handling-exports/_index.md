@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan dan Ekspor Gambar di PowerPoint Menggunakan Aspose.Slides .NET
 
 Di era digital saat ini, membuat presentasi yang menarik menjadi lebih penting dari sebelumnya. Baik Anda seorang pengembang yang membuat alat pembuatan laporan otomatis atau seorang individu yang mengelola tayangan slide profesional, penanganan gambar yang efisien dalam file PowerPoint dapat meningkatkan alur kerja Anda secara signifikan. Dalam tutorial ini, kita akan membahas cara memanfaatkan Aspose.Slides for .NET untuk memuat presentasi dan mengelola ekspor gambar dengan mudah dan tepat.
@@ -208,11 +203,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Tera
 
 4. **Apa saja masalah umum saat bekerja dengan gambar di PowerPoint menggunakan Aspose.Slides?**
    - Masalah umum meliputi penanganan koleksi gambar nol, mengoptimalkan penggunaan sumber daya, dan memastikan kompatibilitas di berbagai versi .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

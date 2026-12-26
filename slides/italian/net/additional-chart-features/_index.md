@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funzionalità aggiuntive del grafico
-
 
 ## Introduzione
 
@@ -40,11 +33,3 @@ Scopri come estrarre i dati dei grafici in modo efficiente utilizzando Aspose.Sl
 Scopri come recuperare una cartella di lavoro da un grafico utilizzando Aspose.Slides per .NET. Estrai i dati dei grafici e crea cartelle di lavoro Excel tramite codice.
 ### [Cancella i punti dati specifici della serie di grafici](./clear-specific-chart-series-data-points-data/)
 Scopri come cancellare punti dati specifici di un grafico in Aspose.Slides per .NET. Guida dettagliata con codice sorgente incluso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

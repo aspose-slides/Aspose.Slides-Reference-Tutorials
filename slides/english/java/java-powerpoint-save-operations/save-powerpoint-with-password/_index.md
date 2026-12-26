@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-save-operations/save-powerpoint-with-password/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PowerPoint with Password
 
 ## Introduction
@@ -75,11 +69,3 @@ Yes, Aspose.Slides allows you to set separate passwords for editing and viewing 
 Yes, you can download a free trial from the Aspose [website](https://releases.aspose.com/).
 ### How can I get technical support for Aspose.Slides?
 You can visit the Aspose.Slides forum for technical assistance from the community and Aspose support staff.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

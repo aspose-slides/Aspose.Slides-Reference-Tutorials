@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء الأشكال والصور المصغرة في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -60,11 +54,3 @@
  تعرف على كيفية إنشاء تكبير/تصغير ملخص في PowerPoint باستخدام Aspose.Slides لـ Java من خلال هذا البرنامج التعليمي الشامل خطوة بخطوة.
 ### [إنشاء إطار تكبير/تصغير في PowerPoint](./create-zoom-frame-powerpoint/)
 تعرّف على كيفية إنشاء إطارات تكبير/تصغير جذابة في PowerPoint باستخدام Aspose.Slides لجافا. اتبع دليلنا لإضافة عناصر تفاعلية إلى عروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

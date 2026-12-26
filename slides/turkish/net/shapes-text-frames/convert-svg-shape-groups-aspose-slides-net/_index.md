@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sunumlarınızı Dönüştürün: Aspose.Slides .NET kullanarak SVG Görüntülerini Şekil Gruplarına Dönüştürün
 
 ## giriiş
@@ -30,7 +25,6 @@ Başlamadan önce aşağıdakilerin mevcut olduğundan emin olun:
 ### Gerekli Kütüphaneler ve Bağımlılıklar
 - **.NET için Aspose.Slides**: Bu kütüphane, PowerPoint dosyalarını programlı olarak düzenlemek için gereklidir. 21.7 veya sonraki bir sürüme sahip olduğunuzdan emin olun.
   
-
 ### Çevre Kurulum Gereksinimleri
 - C#'ı destekleyen bir geliştirme ortamı (örneğin, Visual Studio).
 - .NET programlamanın temel bilgisi.
@@ -150,11 +144,3 @@ Aspose.Slides for .NET kullanarak SVG görsellerini şekil gruplarına dönüşt
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/net/).
 - **Satın al ve Ücretsiz Deneme**Ziyaret etmek [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisans edinme hakkında daha fazla bilgi için.
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

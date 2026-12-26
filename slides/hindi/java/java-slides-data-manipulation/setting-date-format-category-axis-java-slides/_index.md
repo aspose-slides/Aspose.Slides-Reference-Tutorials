@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में श्रेणी अक्ष के लिए दिनांक प्रारूप सेट करना
-
 
 ## जावा स्लाइड्स में श्रेणी अक्ष के लिए दिनांक प्रारूप सेट करने का परिचय
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### मैं चार्ट में अधिक डेटा बिंदु कैसे जोड़ूं?
 
 चार्ट में अधिक डेटा बिंदु जोड़ने के लिए, का उपयोग करें `getDataPoints().addDataPointForLineSeries` डेटा श्रृंखला पर विधि और डेटा मान प्रदान करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

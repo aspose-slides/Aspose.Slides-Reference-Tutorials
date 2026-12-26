@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar con fuente de reserva en PowerPoint con Java
 
 ## Introducción
@@ -96,11 +90,3 @@ Las fuentes de respaldo son fuentes alternativas que se utilizan cuando la fuent
 Sí, puedes agregar múltiples reglas de respaldo para manejar diferentes rangos y fuentes Unicode.
 ### ¿Dónde puedo obtener soporte para Aspose.Slides?
 Puede obtener ayuda de la [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

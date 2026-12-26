@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中设置默认字体
 
 ## 介绍
@@ -154,11 +149,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/text_default_fonts.pptx", load
 - **免费试用**： [免费试用 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

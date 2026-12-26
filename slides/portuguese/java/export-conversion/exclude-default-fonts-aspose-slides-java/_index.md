@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como excluir fontes padrão da conversão HTML usando Aspose.Slides para Java
 ## Introdução
 Ao converter apresentações para HTML, manter suas fontes personalizadas é crucial devido às configurações de fonte padrão. Este guia demonstra como o Aspose.Slides para Java pode ajudar você a eliminar esses padrões e garantir uma tipografia consistente em diversas plataformas.
@@ -123,11 +118,3 @@ Experimente diferentes exclusões de fontes e veja como elas impactam o resultad
 - [Teste grátis](https://releases.aspose.com/slides/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

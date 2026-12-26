@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में कनेक्टर्स का उपयोग करके आकृतियाँ कनेक्ट करें
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Slides for Java विभिन्न पावरपॉइंट प्�
 बिल्कुल, आप आसानी से जावा के लिए Aspose.Slides का उपयोग करके आकृतियों और कनेक्टर्स में प्रोग्रामेटिक रूप से पाठ जोड़ सकते हैं।
 ### क्या जावा उपयोगकर्ताओं के लिए Aspose.Slides हेतु कोई सामुदायिक फोरम या सहायता चैनल उपलब्ध है?
 हां, आप Aspose.Slides फ़ोरम पर सहायक संसाधन पा सकते हैं, प्रश्न पूछ सकते हैं और अन्य उपयोगकर्ताओं के साथ जुड़ सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

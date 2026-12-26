@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία δυναμικών διαγραμμάτων ραντάρ PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -222,11 +217,3 @@ A5: Το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c
 - **Υποστήριξη**: [Λάβετε βοήθεια στο Φόρουμ](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε το Aspose.Slides για .NET για να αναβαθμίσετε τις παρουσιάσεις σας με εκπληκτικά γραφήματα Radar και πολλά άλλα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

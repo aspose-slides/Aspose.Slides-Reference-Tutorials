@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar segmentos personalizados a formas no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -180,11 +175,3 @@ R5: Além de adicionar segmentos, você pode manipular quadros de texto, aplicar
 - **Teste gratuito:** [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

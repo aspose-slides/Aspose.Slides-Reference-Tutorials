@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les en-têtes, pieds de page et notes PowerPoint pour Aspose.Slides .NET
 
 Maîtrisez les métadonnées de vos présentations grâce à nos tutoriels Aspose.Slides détaillés sur les en-têtes, pieds de page et notes en .NET. Ces guides pratiques expliquent comment créer des présentations professionnelles en configurant les en-têtes et pieds de page, en gérant la numérotation des diapositives et en intégrant des notes complètes pour le présentateur par programmation. Chaque tutoriel inclut des exemples de code C# fonctionnels qui montrent comment intégrer du contenu complémentaire cohérent sur plusieurs diapositives, garantissant ainsi que vos présentations incluent toutes les informations contextuelles nécessaires, tant pour le public que pour les présentateurs.
@@ -47,11 +42,3 @@ Apprenez à gérer la visibilité des pieds de page sur toutes les diapositives 
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

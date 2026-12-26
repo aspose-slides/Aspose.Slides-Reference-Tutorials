@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट में डिफ़ॉल्ट मार्कर
-
 
 ## जावा स्लाइड्स में चार्ट में डिफ़ॉल्ट मार्कर का परिचय
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### क्या मैं डेटा बिंदुओं में लेबल जोड़ सकता हूँ?
 
 हां, आप इसका उपयोग करके डेटा बिंदुओं में लेबल जोड़ सकते हैं `IDataPoint.getLabel()` विधि का चयन करें और आवश्यकतानुसार उन्हें अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

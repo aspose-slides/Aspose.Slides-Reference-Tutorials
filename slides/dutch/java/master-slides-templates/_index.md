@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-hoofddia's en sjablonen, tutorials voor Aspose.Slides Java
 
 Onze tutorials over diamodellen en sjablonen bieden diepgaande begeleiding bij het maken van consistente presentatieontwerpen met Aspose.Slides in Java. Deze stapsgewijze handleidingen laten zien hoe u diamodellen kunt maken en aanpassen, aangepaste lay-outs kunt implementeren, herbruikbare sjablonen kunt ontwerpen en de opmaak in presentaties consistent kunt houden. Elke tutorial bevat gedetailleerde Java-codevoorbeelden voor het genereren van presentaties op basis van sjablonen, waarmee u applicaties kunt bouwen die professioneel ontworpen dia's produceren met consistente branding en lay-outs.
@@ -44,11 +39,3 @@ Leer hoe u de achtergrondkleur van de hoofddia in PowerPoint-presentaties instel
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv kloning av bilder mellan presentationer med Aspose.Slides Java API
 
 ## Introduktion
@@ -193,11 +188,3 @@ Redo att ta nästa steg? Försök att implementera den här lösningen i dina pr
 - [Köp Aspose.Slides-prenumerationer](https://purchase.aspose.com/buy)
 - [Information om gratis provperiod och tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

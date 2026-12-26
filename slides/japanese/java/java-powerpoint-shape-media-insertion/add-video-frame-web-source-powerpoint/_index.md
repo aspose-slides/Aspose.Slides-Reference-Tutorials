@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint で Web ソースからビデオ フレームを追加する
 
 ## 導入
@@ -92,11 +86,3 @@ pres.save("YOUR_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFormat.Pptx)
 Aspose.Slides は幅広いバージョンの PowerPoint をサポートし、さまざまなプラットフォーム間での互換性を保証します。
 ### Aspose.Slides に関するその他のリソースやサポートはどこで見つかりますか?
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 支援、ドキュメント、コミュニティ サポート。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

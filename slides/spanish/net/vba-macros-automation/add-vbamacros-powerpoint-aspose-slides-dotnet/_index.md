@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar macros de VBA a PowerPoint con Aspose.Slides .NET: guía paso a paso
 
 ## Introducción
@@ -170,11 +165,3 @@ Siguiendo esta guía, ha aprendido a agregar macros de VBA a una presentación d
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía te capacita para integrar eficazmente macros de VBA en presentaciones de PowerPoint usando Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

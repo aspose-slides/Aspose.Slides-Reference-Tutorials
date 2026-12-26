@@ -76,10 +76,6 @@ url: /ar/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PowerPoint مع الانتقالات باستخدام Aspose.Slides for Java
 ## دليل خطوة بخطوة
 
@@ -260,11 +256,3 @@ presentation.save(dataDir + "/BetterTransitions_out.pptx", SaveFormat.Pptx);
 - [كيف تضبط الانتقالات في شرائح PowerPoint باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - إتقان الرسوم المتحركة المتقدمة للشرائح في Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [مكتبة java powerpoint: انتقالات الشرائح مع Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

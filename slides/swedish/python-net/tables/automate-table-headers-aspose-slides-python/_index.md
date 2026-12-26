@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera tabellrubriker i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -159,11 +154,3 @@ Utforska ytterligare funktioner i Aspose.Slides för att förbättra dina färdi
 - **Gratis provperiod**: [Prova Aspose gratis](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

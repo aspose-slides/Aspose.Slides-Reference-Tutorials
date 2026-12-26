@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres kolumnowy oparty na procentach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -186,11 +181,3 @@ A2: Obsługuje różne wykresy, takie jak wykres kołowy, słupkowy, kolumnowy, 
 
 **P3: Jak rozpocząć korzystanie z Aspose.Slides dla platformy .NET?**
 A3: Zainstaluj bibliotekę za pomocą NuGet lub .NET CLI, jak opisano powyżej. Postępuj zgodnie z naszą dokumentacją, aby utworzyć swój pierwszy wykres.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

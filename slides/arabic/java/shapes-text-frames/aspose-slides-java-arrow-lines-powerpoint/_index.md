@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة خطوط الأسهم في PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -178,11 +173,3 @@ public class AddArrowShapedLine {
 1. **إدارة المشاريع:** إنشاء جداول زمنية وتبعيات المهام تلقائيًا باستخدام الأسهم الاتجاهية لتوضيح التقدم.
 2. **الأدوات التعليمية:** إنشاء مخططات تفاعلية تساعد في شرح المفاهيم المعقدة باستخدام مسارات واضحة ومشار إليها بالسهام.
 3. **التقارير التجارية:** قم بتعزيز مخططات التدفق وخرائط العمليات في التقارير باستخدام خطوط الأسهم القابلة للتخصيص لتحقيق الوضوح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

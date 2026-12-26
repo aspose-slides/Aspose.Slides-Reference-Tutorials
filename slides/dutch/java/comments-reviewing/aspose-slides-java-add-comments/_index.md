@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u opmerkingen toevoegt aan presentaties met Aspose.Slides Java
 
 ## Invoering
@@ -255,11 +250,3 @@ try {
 ## Conclusie
 
 Het toevoegen van opmerkingen aan presentaties met Aspose.Slides Java is een krachtige manier om samenwerking en feedbackmechanismen te verbeteren. Door deze handleiding te volgen, beschikt u nu over de tools die u nodig hebt om opmerkingen in presentaties efficiënt te beheren. Ontdek verder de functies van Aspose.Slides om uw presentatieworkflows verder te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

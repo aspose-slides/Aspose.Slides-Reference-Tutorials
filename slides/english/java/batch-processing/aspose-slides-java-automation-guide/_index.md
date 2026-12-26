@@ -59,11 +59,6 @@ schemas:
     answer: JDK 16 or later.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Tasks with Aspose.Slides for Java: A Complete Guide to Batch Processing PPTX Files
 
 ## Introduction
@@ -261,17 +256,8 @@ Now that you’ve mastered the basics, you can start automating your presentatio
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Automate Text Replacement in PowerPoint Using Aspose.Slides for Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [Automate Presentation Saving in Java with Aspose.Slides: A Step-by-Step Guide](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Optimize PPTX Files Using Aspose.Slides for Java: A Complete Guide to Performance Optimization](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

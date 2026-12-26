@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة وتنسيق إطارات الصور في PowerPoint باستخدام مكتبة Aspose.Slides Python
 
 ## مقدمة
@@ -196,11 +191,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/python-net/).
 - **شراء**:فكر في شراء ترخيص للاستخدام الموسع في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:قم باختبار Aspose.Slides باستخدام النسخة التجريبية المجانية أو الترخيص المؤقت.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

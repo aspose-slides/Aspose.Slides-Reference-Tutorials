@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort segment från geometrisk form i PowerPoint
 
 ## Introduktion
@@ -79,11 +73,3 @@ Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.
 Ja, du behöver en licens för full funktionalitet. Du kan köpa en. [här](https://purchase.aspose.com/buy) eller skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta mer dokumentation om Aspose.Slides för Java?
 Omfattande dokumentation finns tillgänglig [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

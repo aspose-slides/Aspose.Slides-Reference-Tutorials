@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entitas Bagan dalam Slide Java
-
 
 ## Pengenalan Entitas Bagan di Slide Java
 
@@ -309,11 +302,3 @@ Ya, Aspose.Slides untuk Java mendukung pembuatan grafik 3D. Anda dapat mengatur 
 ### Apakah Aspose.Slides untuk Java kompatibel dengan versi Java terbaru?
 
 Ya, Aspose.Slides untuk Java diperbarui secara berkala untuk mendukung versi Java terbaru dan menyediakan kompatibilitas di berbagai lingkungan Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

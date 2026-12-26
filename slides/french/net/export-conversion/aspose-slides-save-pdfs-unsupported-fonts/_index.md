@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment gérer les polices non prises en charge lors de l'enregistrement de présentations au format PDF avec Aspose.Slides .NET
 ## Introduction
 Dans le paysage numérique actuel, les présentations sont essentielles pour communiquer efficacement. Cependant, l'exportation de présentations au format PDF pose souvent problème en raison de styles de police non pris en charge. Ces problèmes peuvent entraîner des incohérences de mise en forme qui nuisent à la lisibilité du contenu. Ce tutoriel montre comment résoudre ce problème avec Aspose.Slides .NET en utilisant le `PdfOptions.RasterizeUnsupportedFontStyles` propriété, garantissant que toutes les polices non prises en charge sont pixellisées sous forme de bitmaps dans le PDF résultant.
@@ -120,11 +115,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui dans vos
 - **Essai gratuit**: [Essayez la version d'évaluation gratuite](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

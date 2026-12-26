@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnaliser la mise en forme du texte des cellules de tableau dans Aspose.Slides .NET pour des présentations améliorées
 
 Dans le monde numérique actuel, où tout va très vite, créer des présentations visuellement attrayantes et informatives est crucial. Que vous prépariez un pitch commercial ou un séminaire de formation, la mise en forme de votre contenu peut avoir un impact significatif sur son efficacité. Ce tutoriel vous guide dans la personnalisation de la mise en forme du texte des cellules de tableau avec Aspose.Slides pour .NET, un outil puissant qui simplifie la création et la manipulation de présentations.
@@ -224,11 +219,3 @@ A : Visitez le forum Aspose pour le support communautaire et officiel.
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Passez à l’étape suivante et commencez à expérimenter avec Aspose.Slides .NET pour créer des présentations époustouflantes qui captivent votre public !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir gráfico de cores de preenchimento invertido em slides Java
-
 
 ## Introdução ao gráfico de cores de preenchimento invertido em slides Java
 
@@ -161,11 +154,3 @@ Sim, você pode personalizar vários aspectos da aparência do gráfico, incluin
 ### Posso salvar o gráfico em formatos diferentes?
 
 Sim, você pode salvar o gráfico em diferentes formatos usando o Aspose.Slides para Java. No exemplo de código fornecido, salvamos a apresentação como um arquivo PPTX. Você pode usar diferentes `SaveFormat` opções para salvá-lo em outros formatos, como PDF, PNG ou SVG, dependendo de suas necessidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

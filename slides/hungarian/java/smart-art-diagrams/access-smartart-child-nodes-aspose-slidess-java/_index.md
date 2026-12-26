@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt gyermekcsomópontok elérése az Aspose.Slides segítségével Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -176,11 +171,3 @@ A5: Igen, a PowerPoint formátumok széles skáláját támogatja különböző 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

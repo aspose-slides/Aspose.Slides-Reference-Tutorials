@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd ShapeUtil för geometrisk form i PowerPoint
 
 ## Introduktion
@@ -83,11 +77,3 @@ Aspose.Slides erbjuder en gratis testversion som du kan ladda ner från [här](h
 De `ShapeUtil` Klassen i Aspose.Slides tillhandahåller verktygsmetoder för att arbeta med former, till exempel att konvertera grafiska banor till geometriska banor.
 ### Var kan jag få support för Aspose.Slides?
 Du kan få stöd från [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

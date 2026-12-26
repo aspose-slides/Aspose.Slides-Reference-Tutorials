@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการส่วนหัวและส่วนท้ายของ PowerPoint ด้วย Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ A5: ใช้สคริปต์ Python เพื่อปรับเปล�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคู่มือนี้ คุณจะสามารถจัดการองค์ประกอบการนำเสนออย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Python และสร้างสไลด์ระดับมืออาชีพได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

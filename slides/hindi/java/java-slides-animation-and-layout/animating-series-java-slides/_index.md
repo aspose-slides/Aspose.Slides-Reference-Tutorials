@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में श्रृंखला को एनिमेट करना
-
 
 ## Aspose.Slides for Java में सीरीज को एनिमेट करने का परिचय
 
@@ -133,11 +126,3 @@ finally
 ### मैं एनीमेशन अवधि और विलंब को कैसे अनुकूलित कर सकता हूं?
 
 आप एनीमेशन प्रभाव पर गुण सेट करके एनीमेशन अवधि और देरी को अनुकूलित कर सकते हैं। उपलब्ध अनुकूलन विकल्पों के विवरण के लिए Aspose.Slides for Java दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

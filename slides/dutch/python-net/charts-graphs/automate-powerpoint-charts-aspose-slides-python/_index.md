@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-grafiekmanipulatie met Aspose.Slides in Python
 
 Ontgrendel de kracht van geautomatiseerd grafiekbeheer in uw PowerPoint-presentaties met Aspose.Slides voor Python. Of u nu data-analist of -ontwikkelaar bent, deze handleiding laat u zien hoe u grafieken in PPTX-bestanden efficiënt en naadloos kunt openen, wijzigen en verbeteren.
@@ -188,11 +183,3 @@ A: Controleer op veelvoorkomende valkuilen, zoals onjuiste vormindices of niet-o
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides voor Python en revolutioneer vandaag nog uw mogelijkheden voor grafiekmanipulatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

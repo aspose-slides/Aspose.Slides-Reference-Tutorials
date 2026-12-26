@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επαληθεύσετε τους κωδικούς πρόσβασης για παρουσιάσεις PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ catch (Exception ex)
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Δοκιμάστε να εφαρμόσετε αυτά τα βήματα για να αξιοποιήσετε στο έπακρο τις δυνατότητες του Aspose.Slides για .NET στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

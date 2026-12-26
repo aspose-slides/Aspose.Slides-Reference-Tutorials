@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapande och manipulering av masterdiagramserier med Aspose.Slides .NET för effektiv datavisualisering
 
 ## Introduktion
@@ -152,11 +147,3 @@ Redo att ta dina presentationer till nästa nivå? Testa att implementera den h�
 - **Gratis provperiod**Börja med en provperiod [här](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: Skaffa en från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**Delta i diskussionerna på [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlink-extractie in PowerPoint onder de knie krijgen met Aspose.Slides voor .NET
 
 Ontdek de technieken om zowel zichtbare (nep-)URL's als echte hyperlinks in PowerPoint-dia's naadloos te extraheren met Aspose.Slides voor .NET. Deze tutorial is dé ultieme gids voor het beheersen van hyperlinkextractie, het verbeteren van documentautomatisering en het verbeteren van de datanauwkeurigheid.
@@ -169,11 +164,3 @@ Je hebt geleerd hoe je Aspose.Slides instelt, nep- en echte hyperlinks uit Power
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial biedt een gestructureerde aanpak voor het onder de knie krijgen van het extraheren van hyperlinks in PowerPoint-bestanden met behulp van Aspose.Slides voor .NET, zodat u complexe taken voor document automatisering efficiënt kunt uitvoeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

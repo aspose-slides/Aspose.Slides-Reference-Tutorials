@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके PowerPoint में आकृतियों पर बेवल प्रभाव कैसे लागू करें
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides को अपने डेटा सिस्टम के सा�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides की विशाल क्षमताओं का अन्वेषण करना शुरू करें और आज अपनी प्रस्तुतियों को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diajegyzetek hatékony eltávolítása PowerPointból az Aspose.Slides Python használatával
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Következő lépésként fedezze fel az Aspose.Slides további funkcióit, vagy 
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag segített bemutatni, hogyan használható az Aspose.Slides Pythonnal prezentációs igényeidhez. Kezdd el a megvalósítást még ma, és fedezd fel ennek a hatékony könyvtárnak a hatalmas lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

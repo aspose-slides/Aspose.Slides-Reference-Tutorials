@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить параметры рендеринга слайдов в Python с помощью Aspose.Slides
 
 ## Введение
@@ -166,11 +161,3 @@ Aspose.Slides легко интегрируется в системы на ба�
 - **Лицензия на покупку**: [Купить продукцию Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose бесплатно](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

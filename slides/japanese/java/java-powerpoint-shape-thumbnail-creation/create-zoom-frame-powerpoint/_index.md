@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでズームフレームを作成する
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Slides for Javaは以下からダウンロードできます。 [Webサ�
 もちろんです！画像ファイルを読み込んでプレゼンテーションに追加することで、ズームフレームにカスタム画像を追加できます。
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 包括的なドキュメントと例については、 [Aspose.Slides for Java ドキュメント ページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

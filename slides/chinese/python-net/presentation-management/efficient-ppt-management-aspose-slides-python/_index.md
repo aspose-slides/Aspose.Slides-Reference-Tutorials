@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握大型 PowerPoint 演示文稿：Aspose.Slides for Python
 
 ## 介绍
@@ -160,11 +155,3 @@ A1：是的，通过配置适当的 Blob 管理选项，Aspose.Slides 可以通�
 
 **问题 2：我需要付费许可证才能使用这些功能吗？**
 A2：免费试用可享受全部功能。如需长期使用，请考虑购买
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

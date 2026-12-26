@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπερσυνδέσμου σε πλαίσιο κειμένου στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 Ναι, οι προσωρινές άδειες είναι διαθέσιμες προς αγορά [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Είναι το Aspose.Slides συμβατό με άλλες βιβλιοθήκες Java;
 Το Aspose.Slides ενσωματώνεται άψογα με διάφορες βιβλιοθήκες Java για ολοκληρωμένο χειρισμό του PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

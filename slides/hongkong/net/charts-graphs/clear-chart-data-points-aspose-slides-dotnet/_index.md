@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 清除 PowerPoint 中的圖表系列資料點
 
 ## 介紹
@@ -153,11 +148,3 @@ pres.Save(dataDir + "/ModifiedPresentation.pptx", SaveFormat.Pptx);
 - **免費試用**：從免費試用開始探索基本功能。
 - **臨時執照**：透過此方式暫時解鎖全部功能 [關聯](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並獲得協助 [支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

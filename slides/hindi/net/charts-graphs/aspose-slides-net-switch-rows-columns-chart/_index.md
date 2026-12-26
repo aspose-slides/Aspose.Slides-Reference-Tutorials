@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके चार्ट में पंक्तियों और स्तंभों को स्विच करें
 
 ## परिचय
@@ -183,11 +178,3 @@ A5: आप इसके माध्यम से सहायता प्र�
 - **खरीद और परीक्षण लाइसेंस:** जानकारी उपलब्ध है [Aspose खरीद](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
 
 यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Slides का उपयोग करके चार्ट में पंक्तियों और स्तंभों को प्रभावी ढंग से स्विच करने में मदद करेगी, जिससे आपकी डेटा प्रस्तुति क्षमताओं में वृद्धि होगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

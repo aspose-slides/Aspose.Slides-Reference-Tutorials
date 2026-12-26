@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar, manipulerar och sparar PowerPoint-presentationer med hjälp av Aspose.Slides Java
 
 dagens digitala värld är det viktigt för både affärsmän, lärare och innehållsskapare att skapa dynamiska presentationer. Att redigera PowerPoint-filer programmatiskt kan vara skrämmande utan rätt verktyg. Den här omfattande guiden visar dig hur du använder Aspose.Slides Java för att ladda, manipulera och spara PowerPoint-presentationer sömlöst.
@@ -171,11 +166,3 @@ I den här handledningen har du lärt dig hur du laddar, manipulerar och sparar 
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

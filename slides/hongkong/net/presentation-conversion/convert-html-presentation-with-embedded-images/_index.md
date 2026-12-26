@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換嵌入圖像的 HTML 簡報
-
 
 在當今的數位世界中，將 PowerPoint 簡報轉換為 HTML 的需求變得越來越重要。無論是在線上分享內容還是建立基於網路的演示文稿，將 PowerPoint 文件轉換為 HTML 的能力都是一項寶貴的資產。 Aspose.Slides for .NET 是一個強大的函式庫，可讓您無縫地執行此類轉換。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 轉換帶有嵌入圖像的 HTML 簡報的過程。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET 支援轉換包含各種元素（包括動畫）的簡報
 
 ### 使用 Aspose.Slides for .NET 我可以將 PowerPoint 簡報轉換為哪些其他格式？
 Aspose.Slides for .NET 支援轉換為各種格式，包括 PDF、圖像等。查看文件以取得受支援格式的完整清單。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

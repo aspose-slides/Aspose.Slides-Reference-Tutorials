@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 동적 PieOfPie 차트를 만드는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Slides for .NET을 사용하여 PieOfPie 차트를 추가하는 방법을
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 통해 이해를 높이고 역량을 확장할 수 있는 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

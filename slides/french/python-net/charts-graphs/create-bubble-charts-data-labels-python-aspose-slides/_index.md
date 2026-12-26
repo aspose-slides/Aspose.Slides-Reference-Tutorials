@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des graphiques à bulles avec des étiquettes de données en Python avec Aspose.Slides
 ## Introduction
 La visualisation des données est essentielle pour transmettre efficacement des informations et des tendances. Ajouter manuellement des étiquettes de données peut être fastidieux et source d'erreurs. Ce tutoriel montre comment automatiser ce processus avec Aspose.Slides pour Python, vous permettant de créer des graphiques à bulles avec étiquetage automatique des données à partir des valeurs des cellules de vos présentations.
@@ -133,11 +128,3 @@ A : Postulez via le [page d'achat](https://purchase.aspose.com/temporary-license
 R : Il prend en charge divers graphiques, notamment à bulles, à barres, à lignes, etc.
 **Q5 : Comment mettre à jour les étiquettes de données existantes dans un graphique ?**
 A : Modifier le `value_from_cell` propriété pour pointer vers de nouvelles valeurs de cellule comme démontré ci-dessus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

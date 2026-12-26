@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till anpassade rader i Java-bilder
-
 
 ## Introduktion till att lägga till anpassade rader i Java Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Ställ in linjetjockleken till 2 punkter
 ### Är det möjligt att lägga till flera rader i en bild?
 
 Ja, du kan lägga till flera rader i en bild genom att upprepa stegen som nämns i den här handledningen. Varje rad kan anpassas oberoende av varandra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

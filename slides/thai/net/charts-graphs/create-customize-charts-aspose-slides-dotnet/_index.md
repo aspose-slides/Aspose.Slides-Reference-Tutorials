@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งแผนภูมิด้วย Aspose.Slides .NET: แสดงเปอร์เซ็นต์เป็นป้ายกำกับ
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ A2: ใช่ สามารถรวมเข้ากับแอปพลิ
 
 **คำถามที่ 3: สามารถส่งออกแผนภูมิที่สร้างด้วย Aspose.Slides ไปยังรูปแบบอื่นได้หรือไม่**
 A3: แน่นอน! คุณสามารถส่งออกงานนำเสนอที่มีแผนภูมิที่คุณปรับแต่งเองเป็นรูปแบบต่างๆ เช่น ไฟล์ PDF และไฟล์รูปภาพโดยใช้ความสามารถของไลบรารี
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

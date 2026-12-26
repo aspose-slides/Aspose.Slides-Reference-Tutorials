@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod zobrazení snímků s poznámkami v Javě Slides
-
 
 ## Úvod do převodu zobrazení snímků s poznámkami v Javě pomocí Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides je navržen pro práci s různými formáty PowerPointu, včetně 
 ### Kde najdu další příklady kódu a návody pro Aspose.Slides pro Javu?
 
 Množství příkladů kódu a tutoriálů najdete v [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)Prostudujte si dokumentaci a dozvíte se více o možnostech této výkonné knihovny.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

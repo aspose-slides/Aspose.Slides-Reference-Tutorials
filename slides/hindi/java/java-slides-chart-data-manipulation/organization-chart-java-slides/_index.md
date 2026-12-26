@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में संगठन चार्ट
-
 
 ## Aspose.Slides का उपयोग करके Java स्लाइड्स में संगठन चार्ट बनाने का परिचय
 
@@ -111,11 +104,3 @@ finally
 ### क्या अनेक स्तरों वाली जटिल संगठनात्मक संरचनाएं बनाना संभव है?
 
 हां, Aspose.Slides आपको संगठन चार्ट के भीतर आकृतियों को जोड़कर और व्यवस्थित करके कई स्तरों के साथ जटिल संगठनात्मक संरचनाएं बनाने की अनुमति देता है। आप वांछित संरचना का प्रतिनिधित्व करने के लिए आकृतियों के बीच पदानुक्रमिक संबंधों को परिभाषित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

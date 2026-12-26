@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất văn bản từ các nút SmartArt bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách trích xuất văn 
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự động trích xuất văn bản từ các nút SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

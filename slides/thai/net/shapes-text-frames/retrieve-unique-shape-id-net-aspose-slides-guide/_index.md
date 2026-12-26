@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึง ID รูปร่างที่ไม่ซ้ำกันใน .NET โดยใช้ Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เมื่อนำแนวทางนี้ไปใช้ คุณก็พร้อมที่จะจัดการการระบุรูปร่างในแอปพลิเคชัน .NET ด้วย Aspose.Slides แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

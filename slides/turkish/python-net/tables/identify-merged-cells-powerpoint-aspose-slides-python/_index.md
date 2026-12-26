@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Tablolarında Birleştirilmiş Hücreler Nasıl Tanımlanır ve Yönetilir
 
 ## giriiş
@@ -143,11 +138,3 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü mevcut projelerinizd
 - **Satın almak:** https://purchase.aspose.com/buy
 - **Ücretsiz Deneme:** https://releases.aspose.com/slides/python-net/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar flechas en PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -178,11 +173,3 @@ Aspose.Slides Java ofrece numerosas posibilidades para integrar funciones de pre
 1. **Gestión de proyectos:** Genere automáticamente líneas de tiempo y dependencias de tareas con flechas direccionales para visualizar el progreso.
 2. **Herramientas educativas:** Cree diagramas interactivos que ayuden a explicar conceptos complejos con rutas claras indicadas por flechas.
 3. **Informes comerciales:** Mejore los diagramas de flujo y los mapas de procesos en los informes utilizando líneas de flecha personalizables para mayor claridad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

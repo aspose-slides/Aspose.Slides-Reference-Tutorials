@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إضافة خلفيات الشرائح وتصميمها باستخدام تأثيرات Duotone
 
 ## مقدمة
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## خاتمة
 باتباع هذا الدليل، ستتعلم كيفية تحسين عروضك التقديمية باستخدام Aspose.Slides لجافا. يمكنك الآن إضافة صور مخصصة كخلفيات للشرائح وتطبيق تأثيرات ثنائية اللون أنيقة لإنشاء شرائح جذابة بصريًا. جرّب ألوانًا وصورًا مختلفة للعثور على المزيج المثالي لعروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

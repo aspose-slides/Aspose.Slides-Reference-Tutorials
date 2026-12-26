@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿转换为 HTML 并在 Java 幻灯片中保留原始字体
-
 
 ## Java 幻灯片中如何将演示文稿转换为 HTML 并保留原始字体
 
@@ -119,11 +112,3 @@ finally
 ### 我如何进一步自定义 HTML 输出？
 
 您可以探索 `HtmlOptions` 类来定制 HTML 输出的各个方面，例如幻灯片大小、图像质量等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

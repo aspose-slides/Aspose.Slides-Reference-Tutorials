@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides cho Java: Làm chủ việc xử lý bảng và văn bản PPTX trong bài thuyết trình PowerPoint
 
 Tự động hóa các tác vụ PowerPoint của bạn một cách dễ dàng bằng cách sử dụng **Aspose.Slides cho Java** để thao tác bảng và văn bản trong tệp PPTX. Hướng dẫn này hướng dẫn bạn cách khởi tạo bản trình bày, truy cập trang chiếu, thêm và tùy chỉnh bảng, thao tác văn bản ô, sao chép hàng và cột và lưu các thay đổi của bạn một cách hiệu quả.
@@ -216,11 +211,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về cách sử d�
 - "Aspose.Slides cho Java"
 - "Điều khiển bảng PPTX"
 - "Tự động hóa PowerPoint với Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

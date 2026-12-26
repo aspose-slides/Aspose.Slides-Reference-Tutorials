@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पावरपॉइंट स्लाइड्स के लिए ज़ूम स्तर कैसे सेट करें
 
 ## परिचय
@@ -151,11 +146,3 @@ Aspose.Slides को अन्य प्रणालियों, जैसे �
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

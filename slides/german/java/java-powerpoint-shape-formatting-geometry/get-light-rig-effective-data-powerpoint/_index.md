@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erhalten Sie Daten zur Lichtanlage-Effektivität in PowerPoint
 
 ## Einführung
@@ -74,11 +68,3 @@ Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temp
 Die Dokumentation ist verfügbar unter [dieser Link](https://reference.aspose.com/slides/java/).
 ### Wie erhalte ich Support für Aspose.Slides?
 Sie erhalten Unterstützung im Aspose.Slides-Supportforum [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

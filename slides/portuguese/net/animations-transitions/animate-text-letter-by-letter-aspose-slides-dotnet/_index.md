@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animar texto por letra no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -156,11 +151,3 @@ Animar texto letra por letra usando o Aspose.Slides para .NET pode aprimorar sig
 - **Teste grátis**: Teste os recursos com uma avaliação gratuita em [Teste gratuito do Aspose](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Inscreva-se aqui: [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Precisa de ajuda? Entre em contato pelo [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsuk el a nem használt fő és elrendezési diákat PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Fontold meg az Aspose.Slides könyvtár további funkcióinak felfedezését, ho
 - **Támogatási fórum:** [Csatlakozz a közösséghez](https://forum.aspose.com/c/slides/11)
 
 Készen állsz PowerPoint-bemutatóid optimalizálására? Kezdd el még ma az Aspose.Slides for .NET megoldásainak bevezetésével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

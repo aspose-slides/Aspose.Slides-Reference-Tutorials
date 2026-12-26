@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir un fichier PPT en TIFF, y compris les annotations, avec Aspose.Slides en Python
 
 ## Introduction
@@ -145,11 +140,3 @@ Envisagez d'explorer des fonctionnalités supplémentaires d'Aspose.Slides telle
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中建立多層項目符號
 
 ## 介紹
@@ -117,11 +111,3 @@ Aspose.Slides 產生與 Microsoft PowerPoint 2007 及更高版本相容的簡報
 是的，Aspose.Slides 提供 API 來自動建立、修改和操作 PowerPoint 簡報。
 ### 在哪裡可以獲得 Aspose.Slides for Java 的支援？
 您可以從 Aspose.Slides 社區和專家處獲得支持 [Aspose.Slides 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

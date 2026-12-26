@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπιλεγμένοι δείκτες σε γράφημα σε διαφάνειες Java
-
 
 ## Εισαγωγή στους προεπιλεγμένους δείκτες σε διαφάνειες γραφημάτων σε Java
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### Μπορώ να προσθέσω ετικέτες στα σημεία δεδομένων;
 
 Ναι, μπορείτε να προσθέσετε ετικέτες σε σημεία δεδομένων χρησιμοποιώντας το `IDataPoint.getLabel()` μέθοδο και προσαρμόστε τα όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

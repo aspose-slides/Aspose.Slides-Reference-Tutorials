@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar viñetas de imágenes de párrafos en PowerPoint con Java
 
 ## Introducción
@@ -112,11 +106,3 @@ Aspose.Slides para Java requiere una licencia para su funcionalidad completa. Pu
 Sí, puedes agregar varios párrafos con diferentes estilos de viñetas a una sola autoforma creando y configurando cada párrafo individualmente.
 ### ¿Dónde puedo encontrar más ejemplos y apoyo?
 Puede encontrar más ejemplos en el [documentación](https://reference.aspose.com/slides/java/) y obtenga apoyo de la comunidad Aspose en el [foros](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

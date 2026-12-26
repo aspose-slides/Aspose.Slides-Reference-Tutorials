@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kiemelése PowerPointban Java segítségével
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Ideiglenes jogosítványt szerezhet [itt](https://purchase.aspose.com/temporary-
 Az Aspose.Slides Java-ban különféle formátumokban támogatja a prezentációk mentését, beleértve a PPTX, PPT, PDF és egyebeket.
 ### Kompatibilis az Aspose.Slides Java-hoz készült verziója a Java SE Development Kittel?
 Igen, az Aspose.Slides for Java kompatibilis a Java SE Development Kittel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

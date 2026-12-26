@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie Notizen von allen Folien mit Aspose.Slides .NET
 
 ## Einführung
@@ -173,11 +168,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Proje
 - **Kaufen**: Für eine kommerzielle Lizenz besuchen Sie [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Beginnen Sie mit einer Testversion, um die Funktionen zu bewerten bei [Aspose Slides-Veröffentlichungen](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine kostenlose temporäre Lizenz von [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animációs effektek elsajátítása Pythonban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Fedezzen fel fejlettebb funkciókat, például egyéni animációkat, vagy integ
 - [Ingyenes próbaverzió információi](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély adatai](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

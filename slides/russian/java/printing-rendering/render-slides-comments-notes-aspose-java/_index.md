@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как визуализировать слайды с комментариями и заметками в Java с помощью Aspose.Slides
 ## Введение
 Рендеринг слайдов с комментариями и примечаниями имеет решающее значение для улучшения презентаций. Aspose.Slides для Java позволяет визуализировать все аспекты презентации, гарантируя, что ни одна важная обратная связь или информация не будет упущена. Независимо от того, готовите ли вы отчет или просматриваете обратную связь от команды, интеграция комментариев и примечаний непосредственно в рендеринг слайдов может оптимизировать ваш процесс.
@@ -132,11 +127,3 @@ public class Main {
 - **Скачать:** Получите последнюю версию с сайта [Загрузки Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Лицензии на покупку и пробную версию:** Посещать [Страница покупки Aspose](https://purchase.aspose.com/buy) или начните с бесплатной пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/).
 - **Форум поддержки:** Если у вас есть вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

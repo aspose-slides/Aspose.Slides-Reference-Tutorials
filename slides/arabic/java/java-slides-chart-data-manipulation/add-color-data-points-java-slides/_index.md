@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة اللون إلى نقاط البيانات في شرائح Java
-
 
 ## مقدمة لإضافة اللون إلى نقاط البيانات في شرائح Java
 
@@ -125,11 +118,3 @@ finally
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 
 يمكنك العثور على المزيد من الأمثلة والوثائق التفصيلية حول استخدام Aspose.Slides لـ Java على [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) موقع إلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

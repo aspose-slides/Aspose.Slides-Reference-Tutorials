@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videókeret hozzáadása webes forrásból PowerPointban
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Abszolút! Az Aspose.Slides széleskörű lehetőségeket kínál a videoképkoc
 Az Aspose.Slides a PowerPoint verziók széles skáláját támogatja, biztosítva a kompatibilitást a különböző platformok között.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítségért, dokumentációért és közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

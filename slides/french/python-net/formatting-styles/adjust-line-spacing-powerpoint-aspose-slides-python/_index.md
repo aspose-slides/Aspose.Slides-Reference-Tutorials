@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajuster l'espacement des lignes dans les diapositives PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -196,11 +191,3 @@ Ce tutoriel vous a permis d'acquérir les compétences nécessaires pour ajuster
 - **Essai gratuit :** [Commencez par un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

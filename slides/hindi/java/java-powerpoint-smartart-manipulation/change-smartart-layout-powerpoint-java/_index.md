@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में स्मार्टआर्ट लेआउट बदलें
 
 ## परिचय
@@ -68,11 +62,3 @@ Aspose.Slides, PowerPoint के विभिन्न संस्करणो�
 बिल्कुल, आप प्रोग्रामेटिक रूप से स्मार्टआर्ट ग्राफिक्स बना सकते हैं या अपनी आवश्यकताओं के अनुरूप मौजूदा ग्राफिक्स को संशोधित कर सकते हैं।
 ### क्या कोई सामुदायिक मंच है जहां मैं Aspose.Slides के संबंध में सहायता मांग सकता हूं?
 हां, आप Aspose.Slides फोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11) प्रश्न पूछने और समुदाय के साथ जुड़ने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

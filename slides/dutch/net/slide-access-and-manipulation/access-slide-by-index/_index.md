@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot dia's via sequentiële index
-
 
 ## Inleiding tot Access Slide by Sequentiële Index
 
@@ -94,11 +87,3 @@ Aspose.Slides voor .NET biedt een breed scala aan functionaliteiten, waaronder h
 ### Hoe kan ik meer leren over PowerPoint-automatisering met behulp van Aspose.Slides?
 
 Als u meer wilt weten over PowerPoint-automatisering met Aspose.Slides, kunt u de gedetailleerde documentatie en codevoorbeelden bekijken die beschikbaar zijn op hun website. [documentatie](https://reference.aspose.com/slides/net/) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

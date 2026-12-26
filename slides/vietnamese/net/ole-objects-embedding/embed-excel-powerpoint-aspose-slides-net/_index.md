@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Excel vào PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhúng khung 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khi hoàn thành hướng dẫn này, bạn đã đi đúng hướng để thành thạo việc tự động hóa bài thuyết trình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

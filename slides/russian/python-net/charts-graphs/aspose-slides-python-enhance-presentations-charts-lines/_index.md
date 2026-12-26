@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшите свои презентации PowerPoint: добавьте диаграммы и пользовательские линии с помощью Aspose.Slides
 ## Как добавлять диаграммы и пользовательские линии в презентации PowerPoint с помощью Aspose.Slides для Python
 Добро пожаловать в это всеобъемлющее руководство, в котором мы рассмотрим, как можно преобразовать презентации PowerPoint, добавляя диаграммы и пользовательские линии с помощью Aspose.Slides для Python. Независимо от того, являетесь ли вы аналитиком данных, бизнес-профессионалом или преподавателем, улучшение презентаций с помощью визуальных элементов, таких как диаграммы, имеет решающее значение для эффективной коммуникации. В этом руководстве вы узнаете пошаговый процесс добавления кластеризованных столбчатых диаграмм и их настройки с помощью дополнительных графических функций на слайдах.
@@ -182,11 +177,3 @@ add_custom_lines_to_chart()
 - **Скачать:** Начните работу с Aspose.Slides через [Релизы Python](https://releases.aspose.com/slides/python-net/).
 - **Покупка:** Купите лицензию для полного доступа ко всем функциям на [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Получите доступ к ограниченной версии без покупки через [Страница бесплатной пробной версии](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

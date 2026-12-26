@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความจากโหนด SmartArt โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ foreach (ISmartArtNode smartArtNode in smartArtNodes)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมแล้วที่จะแยกข้อความจากโหนด SmartArt ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET โดยอัตโนมัติ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

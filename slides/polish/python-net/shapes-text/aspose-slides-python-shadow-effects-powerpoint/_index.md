@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie efektów cienia do kształtów w programie PowerPoint za pomocą Aspose.Slides Python
 ## Wstęp
 Ulepsz swoje prezentacje PowerPoint, dodając wizualnie atrakcyjne efekty cieni do kształtów za pomocą Pythona i potężnej biblioteki Aspose.Slides. Ten samouczek przeprowadzi Cię przez programowe stosowanie dynamicznych cieni, poprawiając zarówno estetykę, jak i zaangażowanie.
@@ -109,11 +104,3 @@ Zapisz prezentację do pliku w określonym katalogu wyjściowym:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

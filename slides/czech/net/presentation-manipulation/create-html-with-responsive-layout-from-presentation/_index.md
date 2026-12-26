@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte HTML s responzivním rozvržením z prezentace
 
-
 V dnešní digitální době je tvorba responzivního webového obsahu klíčovou dovedností pro webové vývojáře a designéry. Naštěstí nástroje jako Aspose.Slides pro .NET usnadňují generování HTML s responzivním rozvržením z prezentací. V tomto podrobném tutoriálu vás provedeme procesem, jak toho dosáhnout pomocí poskytnutého zdrojového kódu.
-
 
 ## 1. Úvod
 V době multimediálních prezentací je nezbytné umět je převést do responzivního HTML pro online sdílení. Aspose.Slides pro .NET je výkonný nástroj, který umožňuje vývojářům tento proces automatizovat, šetří čas a zajišťuje bezproblémový uživatelský zážitek napříč zařízeními.
@@ -80,11 +72,3 @@ I když jsou základní znalosti programování užitečné, Aspose.Slides pro .
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 
 Nyní, když máte komplexního průvodce tvorbou responzivního HTML z prezentací, jste na dobré cestě ke zlepšení přístupnosti a atraktivity vašeho webového obsahu. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

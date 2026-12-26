@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在不載入的情況下驗證 PowerPoint 格式
 
 ## 介紹
@@ -167,11 +162,3 @@ else
 - **免費試用**：從免費試用開始 [Aspose 下載](https://releases。aspose.com/slides/net/).
 - **臨時執照**：從以下機構取得延長測試的臨時許可證 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有任何疑問或問題，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

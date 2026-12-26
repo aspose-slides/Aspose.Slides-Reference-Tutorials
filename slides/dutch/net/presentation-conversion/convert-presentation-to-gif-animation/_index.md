@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar GIF-animatie
-
 
 In het digitale tijdperk van vandaag speelt visuele content een cruciale rol in communicatie. Soms moet je een presentatie omzetten naar een GIF-animatie om deze aantrekkelijker en deelbaarder te maken. Gelukkig is dit met Aspose.Slides voor .NET een fluitje van een cent. In deze tutorial leiden we je door het proces van het omzetten van een presentatie naar een GIF-animatie met behulp van de volgende broncode.
 
@@ -88,11 +81,3 @@ Ja, u kunt overgangseffecten en andere parameters in de code aanpassen om een GI
 
 ### V5: Waar kan ik de broncode voor deze tutorial vinden?
 De broncode en meer tutorials vindt u op Aspose.Slides in de documentatie [hier](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

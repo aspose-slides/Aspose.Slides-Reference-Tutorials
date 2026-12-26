@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 차트 정보 숨기기
-
 
 ## Java Slides에서 차트에서 정보 숨기기 소개
 
@@ -180,11 +173,3 @@ finally
 ### 차트의 제목과 축 레이블을 프로그래밍 방식으로 변경하려면 어떻게 해야 합니까?
 
 차트와 축의 제목과 레이블을 설정하려면 해당 속성에 액세스하고 원하는 텍스트와 서식을 설정하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

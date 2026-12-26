@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come visualizzare le etichette dei grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -142,11 +137,3 @@ Seguendo questo tutorial, hai imparato a visualizzare le etichette dei grafici i
 - Prova gratuita: [Scarica la versione di prova](https://releases.aspose.com/slides/python-net/)
 - Licenza temporanea: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

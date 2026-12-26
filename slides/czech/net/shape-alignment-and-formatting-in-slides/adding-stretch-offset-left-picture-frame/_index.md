@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání roztaženého odsazení doleva v PowerPointu pomocí Aspose.Slide
 
 ## Zavedení
@@ -93,11 +87,3 @@ A: Aspose.Slides je pravidelně aktualizován, aby byla zajištěna kompatibilit
 A: Prozkoumejte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/net/) pro komplexní příklady a pokyny.
 ### Otázka: Mohu na jeden tvar použít více odsazení roztažením?
 A: Ano, můžete kombinovat více odsazení roztažení a dosáhnout tak složitých a přizpůsobených vizuálních efektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

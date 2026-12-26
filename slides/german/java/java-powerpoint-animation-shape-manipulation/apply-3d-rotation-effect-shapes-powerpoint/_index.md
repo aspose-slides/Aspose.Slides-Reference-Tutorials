@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-Rotationseffekt auf Formen in PowerPoint anwenden
 
 ## Einführung
@@ -92,11 +86,3 @@ Sie können verschiedenen Formen wie Rechtecken, Linien, Ellipsen und benutzerde
 Besuchen Sie die [Support-Forum](https://forum.aspose.com/c/slides/11) um Hilfe zu erhalten und etwaige Probleme zu besprechen.
 ### Kann ich Aspose.Slides für Java in kommerziellen Projekten verwenden?
 Ja, aber Sie müssen eine Lizenz erwerben. Sie können eine Lizenz erwerben bei [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

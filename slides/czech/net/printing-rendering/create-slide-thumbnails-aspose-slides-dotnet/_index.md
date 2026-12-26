@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Snadno vytvářejte miniatury snímků v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -173,11 +168,3 @@ A5: Ano, pro přístup k plným funkcím po uplynutí zkušební doby je nutná 
 - **Nákup**Pro potřeby licencování navštivte [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Prozkoumejte možnosti zkušební verze na [Aspose Releases](https://releases.aspose.com/slides/net/) a získat dočasnou licenci prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora**V případě dotazů se obraťte na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

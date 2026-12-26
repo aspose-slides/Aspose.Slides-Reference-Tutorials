@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 고급 단락 및 글꼴 속성
 
 ## 소개
@@ -43,11 +37,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 사용자 지�
 이 자세하고 단계별 튜토리얼을 통해 Aspose.Slides for Java를 사용하여 PowerPoint에서 부분 사각형을 만드는 방법을 알아보세요. Java 개발자에게 안성맞춤입니다.
 ### [Java PowerPoint에서 Fallback Font로 렌더링](./render-with-fallback-font-java-powerpoint/)
 Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션에서 대체 글꼴로 텍스트를 렌더링하는 방법을 알아보세요. 원활한 구현을 위한 단계별 가이드를 따라해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

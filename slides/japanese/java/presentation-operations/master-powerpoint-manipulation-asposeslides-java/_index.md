@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使ってPowerPointの表の透明度を操作する
 
 ## 導入
@@ -210,11 +205,3 @@ A5: ドキュメントに指定されているように、Aspose.Slides ライ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides Java の理解と活用を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

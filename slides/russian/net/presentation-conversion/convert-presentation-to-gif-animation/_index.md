@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать презентацию в GIF-анимацию
-
 
 В сегодняшнюю цифровую эпоху визуальный контент играет важную роль в общении. Иногда вам может понадобиться преобразовать презентацию в GIF-анимацию, чтобы сделать ее более интересной и доступной для совместного использования. К счастью, с помощью Aspose.Slides для .NET эта задача становится простой. В этом уроке мы проведем вас через процесс преобразования презентации в GIF-анимацию, используя следующий исходный код.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### В5: Где я могу получить доступ к исходному коду этого урока?
 Исходный код и дополнительные руководства по Aspose.Slides можно найти в документации. [здесь](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

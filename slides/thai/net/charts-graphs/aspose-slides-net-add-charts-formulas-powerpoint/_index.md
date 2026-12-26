@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides .NET: การเพิ่มแผนภูมิและสูตรลงในงานนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ presentation.Save(outpptxFile, SaveFormat.Pptx);
   ใช่ Aspose มีไลบรารีคล้ายๆ กันสำหรับ Java, C++, Python และอื่นๆ อีกมากมาย
 - **ฉันสามารถหาแหล่งข้อมูลเพิ่มเติมเกี่ยวกับการใช้ Aspose.Slides ได้จากที่ใด**
   เยี่ยมชม [เอกสารประกอบ Aspose](https://docs.aspose.com/slides/net/) หรือเข้าร่วมฟอรัมชุมชนของพวกเขาเพื่อรับการสนับสนุน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

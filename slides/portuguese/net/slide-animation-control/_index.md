@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle de animação de slides
-
 
 ## Introdução:
 
@@ -44,11 +37,3 @@ Aprenda a controlar os tipos de animação em slides do PowerPoint usando o Aspo
 Aprenda a repetir animações em um slide usando o Aspose.Slides para .NET. Este guia passo a passo fornece código-fonte e instruções claras para adicionar animações cativantes a apresentações do PowerPoint programaticamente.
 ### [Animação de retrocesso no slide](./rewind-animation-on-slide/)
 Aprenda a retroceder animações em slides do PowerPoint usando o Aspose.Slides para .NET. Siga este guia passo a passo com exemplos completos de código-fonte para aprimorar suas apresentações dinamicamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

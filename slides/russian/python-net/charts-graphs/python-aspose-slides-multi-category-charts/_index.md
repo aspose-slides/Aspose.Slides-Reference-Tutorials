@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание многокатегорийных кластеризованных столбчатых диаграмм на Python с помощью Aspose.Slides
 
 ## Введение
@@ -199,11 +194,3 @@ A5: Производительность может варьироваться �
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к созданию захватывающих презентаций с помощью Aspose.Slides и Python уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

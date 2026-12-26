@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Twórz olśniewające gradienty w programie PowerPoint za pomocą Aspose.Slides
 
 ## Wstęp
@@ -81,11 +75,3 @@ A: Tak, możesz skorzystać z bezpłatnej wersji próbnej [Tutaj](https://releas
 A: Poszukaj pomocy i zaangażuj się w społeczność [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### P: Czy mogę kupić tymczasową licencję na Aspose.Slides dla platformy .NET?
 A: Oczywiście, że możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

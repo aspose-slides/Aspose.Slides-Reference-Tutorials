@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε προσαρμοσμένη γεωμετρία αστεριών σε Python χρησιμοποιώντας το Aspose.Slides για παρουσιάσεις
 
 ## Εισαγωγή
@@ -203,11 +198,3 @@ def create_presentation_with_custom_shape():
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να δοκιμάσετε να δημιουργήσετε προσαρμοσμένες γεωμετρίες στις παρουσιάσεις σας; Ξεκινήστε σήμερα με το Aspose.Slides για Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

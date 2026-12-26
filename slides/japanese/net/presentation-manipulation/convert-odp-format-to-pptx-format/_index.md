@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODP形式をPPTX形式に変換する
-
 
 今日のデジタル時代において、ドキュメント形式の変換はもはや当たり前の要件となっています。企業や個人が互換性と柔軟性を追求する中で、異なるファイル形式間の変換機能は非常に重要です。.NETを使用してODP（OpenDocumentプレゼンテーション）形式からPPTX（PowerPointプレゼンテーション）形式へのファイル変換をお考えなら、まさにうってつけのツールです。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使ってこのタスクを実行する方法を説明します。
 
@@ -91,11 +84,3 @@ Aspose.Slides for .NETは、.NETアプリケーション向けに特別に設計
 ### 5. Aspose.Slides for .NET の一時ライセンスを取得できますか?
 
 はい、テストや評価目的で一時ライセンスを取得することができます。詳細はこちらをご覧ください。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

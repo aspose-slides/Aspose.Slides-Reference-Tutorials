@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Presentasi PowerPoint ke PDF dengan Font yang Tidak Didukung Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang l
    - Ya, Aspose.Slides mendukung berbagai format ekspor seperti PPTX, XLSX, dan banyak lagi.
 4. **Bagaimana jika presentasi saya berisi gambar atau berkas multimedia?**
    - Aspose.Slides secara efisien menangani media yang tertanam dalam presentasi selama konversi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

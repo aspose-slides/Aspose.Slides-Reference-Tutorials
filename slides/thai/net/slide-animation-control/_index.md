@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การควบคุมแอนิเมชั่นสไลด์
-
 
 ## การแนะนำ:
 
@@ -44,11 +37,3 @@
 เรียนรู้วิธีการทำซ้ำแอนิเมชันบนสไลด์โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนนี้ประกอบด้วยโค้ดต้นฉบับและคำแนะนำที่ชัดเจนสำหรับการเพิ่มแอนิเมชันที่น่าสนใจลงในงานนำเสนอ PowerPoint ด้วยโปรแกรม
 ### [การย้อนกลับแอนิเมชั่นบนสไลด์](./rewind-animation-on-slide/)
 เรียนรู้วิธีการย้อนกลับแอนิเมชั่นบนสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้ซึ่งมีตัวอย่างโค้ดต้นฉบับครบถ้วนเพื่อปรับปรุงการนำเสนอของคุณอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

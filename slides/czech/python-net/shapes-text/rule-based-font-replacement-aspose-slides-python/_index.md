@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat nahrazování písma na základě pravidel v prezentacích pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -171,11 +166,3 @@ Dodržováním tohoto návodu jste se naučili, jak implementovat nahrazování 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni uvést své nové dovednosti do praxe? Začněte plně prozkoumávat potenciál Aspose.Slides pro Python ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

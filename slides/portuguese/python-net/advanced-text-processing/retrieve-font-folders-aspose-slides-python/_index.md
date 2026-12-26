@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar pastas de fontes em Python usando Aspose.Slides: um guia completo
 
 ## Introdução
@@ -144,11 +139,3 @@ Neste tutorial, abordamos como recuperar pastas de fontes usando o Aspose.Slides
 - **Apoiar**: [Junte-se ao Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará bem equipado para gerenciar diretórios de fontes com eficiência usando o Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

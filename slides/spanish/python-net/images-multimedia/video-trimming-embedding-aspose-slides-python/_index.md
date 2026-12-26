@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recortar e incrustar vídeos en PowerPoint con Aspose.Slides Python: una guía completa
 
 ## Introducción
@@ -158,11 +153,3 @@ Ahora sabe cómo recortar e incrustar vídeos en diapositivas de PowerPoint con 
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Sumérjase, explore las posibilidades y mejore sus presentaciones con Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

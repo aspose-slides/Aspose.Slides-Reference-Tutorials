@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So überspringen Sie JavaScript-Links in PowerPoint-Exporten mit Aspose.Slides für Python
 
 ## Einführung
@@ -140,11 +135,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich mit Aspose.Slides auf Ihre Reise und schöpfen Sie das volle Potenzial Ihrer PowerPoint-Präsentationen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

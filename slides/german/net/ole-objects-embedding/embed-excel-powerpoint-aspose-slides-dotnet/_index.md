@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Einbetten von Excel in PowerPoint mit Aspose.Slides für .NET: Eine vollständige Anleitung zu OLE-Objektrahmen
 
 ## Einführung
@@ -22,7 +17,6 @@ Das Einbetten komplexer Dokumente wie Excel-Tabellen in PowerPoint-Präsentation
 - Techniken zum Ersetzen eines Standardsymbolbilds durch ein benutzerdefiniertes.
 - Methoden zum Festlegen von Beschriftungen für OLE-Objektsymbole, um die Übersichtlichkeit und Präsentationsqualität zu verbessern.
   
-
 Bevor wir uns in den Code vertiefen, wollen wir kurz darlegen, was Sie für den Einstieg benötigen.
 
 ## Voraussetzungen
@@ -211,11 +205,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie OLE-Objektrahmen mit Aspose.Slides
    - Sie können zwar mit dem eingebetteten Dokument interagieren, für die Bearbeitung müssen Sie jedoch das ursprüngliche Dateiformat öffnen.
 5. **Kann ich Aspose.Slides für .NET ohne Lizenz verwenden?**
    - Sie können es mit Einschränkungen ausprobieren. Durch den Erwerb einer Lizenz werden Wasserzeichen entfernt und die volle Funktionalität freigeschaltet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

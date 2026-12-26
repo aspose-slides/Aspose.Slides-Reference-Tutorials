@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 커넥터 선 각도 계산
 ## 소개
 PowerPoint 프레젠테이션에서 연결선의 정확한 각도를 계산하는 데 어려움을 겪어 본 적이 있나요? 슬라이드 디자인을 자동화하든 역동적인 프레젠테이션을 만들든, 적절한 도구 없이는 이러한 각도를 정확하게 계산하는 것이 어려울 수 있습니다. Enter **Python용 Aspose.Slides**—이 과정을 쉽게 단순화하는 강력한 라이브러리입니다.
@@ -155,11 +150,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
    - 이 튜토리얼에서는 선과 연결선에 초점을 맞춥니다. 다른 모양에는 다른 접근 방식이 필요할 수 있습니다.
 4. **이것을 다른 시스템과 어떻게 통합할 수 있나요?**
    - 다음과 같은 Python 라이브러리를 사용하세요. `requests` 또는 `smtplib` 계산된 데이터를 외부 애플리케이션과 공유합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

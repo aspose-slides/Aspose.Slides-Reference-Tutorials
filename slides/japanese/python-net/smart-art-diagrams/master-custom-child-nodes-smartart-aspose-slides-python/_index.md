@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint の SmartArt カスタム子ノードをマスターする
 
 今日のめまぐるしく変化するビジネスおよび教育環境において、視覚的に魅力的で構造化されたグラフィックを作成することは、効果的なコミュニケーションに不可欠です。企業のプロフェッショナルであれ、教育関係者であれ、PowerPointなどのツールを使いこなすことで、プレゼンテーションスキルは飛躍的に向上します。SmartArtグラフィック内の子ノードの操作は、時に難しく、時間のかかる作業です。このチュートリアルでは、Aspose.Slides for Pythonを使用してこのプロセスを簡素化し、SmartArtをシームレスにカスタマイズする方法を説明します。
@@ -173,11 +168,3 @@ Aspose.Slides for Python を使用して SmartArt の子ノードを効果的に
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、Aspose.Slides for Python を使って PowerPoint で SmartArt を操作する方法をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

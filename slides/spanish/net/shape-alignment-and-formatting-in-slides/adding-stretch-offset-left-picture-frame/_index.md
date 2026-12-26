@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar desplazamiento de estiramiento a la izquierda en PowerPoint con Aspose.Slide
 
 ## Introducción
@@ -93,11 +87,3 @@ R: Aspose.Slides se actualiza periódicamente para garantizar la compatibilidad 
 A: Explora el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/) para obtener ejemplos completos y orientación.
 ### P: ¿Puedo aplicar múltiples desplazamientos de estiramiento a una sola forma?
 R: Sí, puedes combinar múltiples desplazamientos de estiramiento para lograr efectos visuales complejos y personalizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

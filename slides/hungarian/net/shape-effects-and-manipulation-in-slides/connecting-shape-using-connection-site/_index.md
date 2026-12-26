@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatkapcsolat-kezelés az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -86,11 +80,3 @@ A kivételek kezelésére try-catch blokkokat használhat. Lásd a [dokumentáci
 Igen, letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

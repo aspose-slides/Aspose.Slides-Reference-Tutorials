@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงงานนำเสนอ PowerPoint เป็น HTML ที่ตอบสนองได้โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ A: แน่นอน! คุณสามารถใช้ CSS เพื่อ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางในการสร้างงานนำเสนอเว็บที่ตอบสนองแบบไดนามิกวันนี้ด้วย Aspose.Slides สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

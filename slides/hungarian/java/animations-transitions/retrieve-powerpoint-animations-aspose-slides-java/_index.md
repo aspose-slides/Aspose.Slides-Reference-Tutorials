@@ -71,10 +71,6 @@ url: /hu/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint animációs hatások kinyerése az Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -270,10 +266,3 @@ A: Ellenőrizd a könyvtár verziókat, győződj meg a prezentáció útvonalá
 - [Dinamikus PowerPoint létrehozása Java – Aspose.Slides animáció típusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java használatával – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [PowerPoint automatizálás mestersége az Aspose.Slides Java&#58; Lépésről‑lépésre útmutató](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

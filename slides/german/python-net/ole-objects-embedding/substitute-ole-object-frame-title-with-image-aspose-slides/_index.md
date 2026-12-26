@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ersetzen Sie den OLE-Objektrahmentitel durch ein Bild in PowerPoint mit Aspose.Slides für Python
 
 Möchten Sie Ihre PowerPoint-Präsentationen durch die Integration dynamischer Inhalte verbessern? Mit Aspose.Slides für Python können Sie den Titel eines OLE-Objektrahmens mühelos durch ein Bild ersetzen. Dieses Tutorial führt Sie durch diese Funktion und zeigt Ihnen, wie sie Ihre Präsentationsmöglichkeiten verändert.
@@ -157,11 +152,3 @@ A: Kostenlose Testversionen unterliegen möglicherweise Nutzungsbeschränkungen.
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PPT'yi Özel Yazı Tipleriyle HTML/PDF'ye Dönüştürme
 
 PowerPoint sunumlarını varsayılan normal yazı tipini belirtirken HTML ve PDF biçimlerine dönüştürmek için Aspose.Slides for Java'yı kullanma konusunda kapsamlı bu kılavuza hoş geldiniz. Platformlar arasında tutarlı bir tipografi hedefliyor veya belge yönetimi iş akışınızı kolaylaştırmak istiyorsanız, bu eğitim Aspose.Slides'ın gücünden zahmetsizce yararlanmanıza yardımcı olacaktır.
@@ -146,11 +141,3 @@ Bu dönüşümleri projelerinize uygulamayı deneyin veya Aspose.Slides kitaplı
 - **İndirmek:** Kütüphaneyi şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Deneme Lisansları:** Ziyaret etmek [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) Daha detaylı bilgi için.
 - **Destek:** İletişime geçin [Destek Forumu](https://forum.aspose.com/c/slides/11) Yardıma ihtiyacınız varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

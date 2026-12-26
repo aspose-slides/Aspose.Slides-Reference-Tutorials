@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi PowerPoint dengan Java: Ekstrak Data Bentuk Bevel dengan Aspose.Slides
 
 ## Perkenalan
@@ -31,7 +26,6 @@ Sekarang, mari beralih ke prasyarat yang diperlukan sebelum masuk ke detail impl
 Untuk mengimplementasikan fitur ini, Anda memerlukan:
 - **Aspose.Slides untuk Java**: Sebuah pustaka canggih yang dirancang khusus untuk mengelola file PowerPoint. Versi yang digunakan dalam tutorial ini adalah `25.4` dengan `jdk16` penggolong.
   
-
 ### Persyaratan Pengaturan Lingkungan
 
 Pastikan Anda memiliki pengaturan berikut pada mesin Anda:
@@ -190,11 +184,3 @@ J: Meski hebat, efek kompleks atau animasi khusus tertentu mungkin tidak sepenuh
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

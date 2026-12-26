@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع نص إلى الشريحة برمجيًا باستخدام Java
 
 ## مقدمة
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) من Aspose.
 ### هل يدعم Aspose.Slides تحويل العروض التقديمية إلى تنسيقات أخرى؟
 نعم، فهو يدعم تنسيقات مختلفة بما في ذلك PDF والصور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint에서 스케치 모양을 만드는 방법
 
 ## 소개
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides에 대한 이해와 역량을 심화하기 위해 다음 리소스를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

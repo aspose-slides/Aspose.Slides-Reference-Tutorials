@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaméret és méretezés elsajátítása Aspose.Slides Java-ban
 ## Bevezetés
 Nehezen illeszkedik a prezentáció tartalma a megadott diák méretéhez? Az Aspose.Slides Java verziójával könnyedén beállíthatja a diák méretét, és a „Méretezés” funkcióval biztosíthatja, hogy a tartalom tökéletesen illeszkedjen. Ez az átfogó útmutató bemutatja, hogyan valósíthatja meg ezeket a beállításokat hatékonyan a prezentációiban.
@@ -128,11 +123,3 @@ V5: Igen, amennyiben helyesen konfigurálta a projektet az Aspose.Slides és ann
 - **Vásárlási lehetőségek**: Fontolja meg a megszakítás nélküli hozzáféréshez szükséges licenc megvásárlását a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és licencelés**: Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogató közösség**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Python: добавление и извлечение макета диаграммы
 
 Визуальные элементы играют решающую роль в привлечении внимания и эффективной передаче информации в презентациях. С Aspose.Slides для Python вы можете программно добавлять сложные диаграммы на слайды и легко получать их размеры макета. Это руководство проведет вас через добавление и управление макетами диаграмм с помощью Aspose.Slides, что позволит вам создавать увлекательные презентации без усилий.
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

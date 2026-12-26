@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أشكال الهدف للرسوم المتحركة في PowerPoint
 
 ## مقدمة
@@ -70,11 +64,3 @@ try {
 يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني شراء Aspose.Slides لـ Java؟
 يمكنك شراء Aspose.Slides لـ Java من موقع الويب [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava objektů OLE v PowerPointu pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -200,11 +195,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí Aspose.
 - [Dokumentace Aspose](https://reference.aspose.com/slides/net/)
 - [Stáhnout Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Fórum komunity](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

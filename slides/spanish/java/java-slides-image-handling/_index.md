@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de imágenes en diapositivas de Java con Aspose.Slides para Java
-
 
 ¿Listo para mejorar tus diapositivas de Java con imágenes impactantes? En este artículo, profundizaremos en el mundo del manejo de imágenes con tutoriales de Aspose.Slides para Java. Tanto si eres un desarrollador experimentado como si estás empezando, esta guía completa te guiará paso a paso por el proceso.
 
@@ -50,11 +43,3 @@ Aprende a añadir imágenes SVG a diapositivas de Java con Aspose.Slides para Ja
 Aprenda a agregar imágenes SVG vectoriales de recursos externos a diapositivas de Java con Aspose.Slides. Cree presentaciones impactantes con imágenes de alta calidad.
 ### [Convertir un objeto de imagen SVG en un grupo de formas en diapositivas de Java](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Aprende a convertir imágenes SVG en un grupo de formas en Java Slides usando Aspose.Slides para Java. Guía paso a paso con ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

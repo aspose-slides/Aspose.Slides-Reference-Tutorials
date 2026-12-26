@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中克隆形状
 
 ## 介绍
@@ -65,11 +59,3 @@ srcPres.save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 是的，您可以使用 Aspose.Slides for Java 克隆 PowerPoint 演示文稿中的幻灯片、文本、图像和其他元素。
 ### Aspose.Slides for Java 有试用版吗？
 是的，您可以从 [网站](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

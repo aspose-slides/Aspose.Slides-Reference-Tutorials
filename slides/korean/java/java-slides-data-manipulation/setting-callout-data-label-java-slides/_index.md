@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 데이터 레이블에 대한 콜아웃 설정
-
 
 ## Java용 Aspose.Slides에서 데이터 레이블에 대한 콜아웃 설정 소개
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 다음은 Aspose.Slides for Java에서 데이터 레이블과 콜아웃에 대한 몇 가지 일반적인 사용자 지정 옵션입니다. 특정 요구 사항에 맞게 모양을 더욱 세부적으로 조정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

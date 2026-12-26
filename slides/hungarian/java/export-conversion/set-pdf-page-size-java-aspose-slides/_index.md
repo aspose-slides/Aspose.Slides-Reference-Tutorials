@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF oldalméret beállítása prezentációkhoz az Aspose.Slides for Java használatával
 ## Bevezetés
 Szeretnéd testre szabni egy Java segítségével exportált PDF oldalméretét? Akár nyomtatásra készíted elő a diákat, akár digitálisan osztod meg őket, a megfelelő oldalméret beállítása kulcsfontosságú. Ez az oktatóanyag végigvezet az Aspose.Slides Java-ban való használatán, hogy beállítsd az oldalméretet egy prezentáció PDF-be exportálásakor. Ennek a készségnek az elsajátításával biztosíthatod, hogy prezentációid zökkenőmentesen megfeleljenek a formázási követelményeknek.
@@ -107,11 +102,3 @@ A3: Rendszeresen frissítsen a legújabb verzióra, kezelje megfelelően a licen
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/java/)
 Fedezd fel ezeket az erőforrásokat, hogy bővítsd tudásodat és képességeidet az Aspose.Slides for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

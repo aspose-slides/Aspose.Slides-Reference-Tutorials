@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: إضافة SmartArt وتخصيصه بسهولة في PowerPoint
 
 ## مقدمة
@@ -182,11 +177,3 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", حفظ 
 - **نسخة تجريبية مجانية**: [ابدأ باستخدام النسخة التجريبية المجانية من Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

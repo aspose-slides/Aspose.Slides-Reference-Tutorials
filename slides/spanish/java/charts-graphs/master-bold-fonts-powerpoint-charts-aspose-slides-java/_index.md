@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar las fuentes en negrita en gráficos de PowerPoint con Aspose.Slides Java: una guía completa
 
 ## Introducción
@@ -129,11 +124,3 @@ Por último, guarde su presentación con los cambios aplicados.
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

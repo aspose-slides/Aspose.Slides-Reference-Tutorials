@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل: تنفيذ عمليات فحص حماية الكتابة للعروض التقديمية باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -171,12 +166,3 @@ if (presentationInfo.isPasswordProtected()) {
    يمكنك إضافته كتبعي لـ Maven أو Gradle، أو تنزيل ملفات JAR مباشرة من صفحة الإصدارات الخاصة بها.
 3. **هل يمكنني التحقق من حماية كلمة المرور عند فتح وحفظ الإجراءات بشكل منفصل؟**  
    نعم استخدم `IPresentationInfo` لكلمات المرور المفتوحة و `IProtectionManager` لإدارة حماية الكتابة المتعلقة بالحفظ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

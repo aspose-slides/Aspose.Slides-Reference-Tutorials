@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa textu a odstavců v PowerPointu v Javě
 
 ## Zavedení
@@ -63,11 +57,3 @@ Naučte se, jak přidávat odrážky odstavců do slidů v PowerPointu pomocí A
 Naučte se, jak programově nastavit odsazení odstavců v PowerPointových slidech pomocí Aspose.Slides pro Javu. Vylepšete formátování prezentací bez námahy.
 ### [Zarovnání odstavců v PowerPointu pomocí Javy](./align-paragraphs-powerpoint-java/)
 Naučte se, jak zarovnat odstavce v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu. Pro přesné formátování postupujte podle našeho podrobného návodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

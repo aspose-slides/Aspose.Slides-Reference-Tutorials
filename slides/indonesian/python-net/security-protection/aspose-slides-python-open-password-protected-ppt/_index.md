@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuka Kunci PPT yang Dilindungi Kata Sandi dengan Aspose.Slides di Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -145,11 +140,3 @@ Jelajahi lebih banyak fitur Aspose.Slides dengan mempelajari dokumentasinya yang
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan komprehensif ini menyediakan semua yang Anda butuhkan untuk memanfaatkan Aspose.Slides untuk Python secara efektif, membuatnya lebih mudah dari sebelumnya untuk menangani presentasi yang dilindungi kata sandi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

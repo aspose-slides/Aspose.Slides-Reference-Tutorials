@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les diapositives et modèles PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels sur les modèles et les masques de diapositives vous guident en détail pour créer des présentations cohérentes avec Aspose.Slides dans .NET. Ces guides pas à pas expliquent comment créer et modifier des masques de diapositives, implémenter des mises en page personnalisées, concevoir des modèles réutilisables et garantir la cohérence de la mise en forme entre les présentations. Chaque tutoriel inclut des exemples détaillés de code C# pour la génération de présentations à partir de modèles, vous aidant ainsi à créer des applications produisant des diapositives professionnelles avec une image de marque et des mises en page cohérentes.
@@ -68,11 +63,3 @@ Apprenez à gérer par programmation les mises en page des diapositives de vos p
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير العرض التقديمي إلى تنسيق XAML
-
 
 في عالم تطوير البرمجيات، من الضروري وجود أدوات تُبسّط المهام المعقدة. تُعدّ Aspose.Slides for .NET إحدى هذه الأدوات التي تُمكّنك من العمل مع عروض PowerPoint التقديمية برمجيًا. في هذا البرنامج التعليمي المُفصّل، سنستكشف كيفية تصدير عرض تقديمي إلى صيغة XAML باستخدام Aspose.Slides for .NET. 
 
@@ -121,11 +114,3 @@ Aspose.Slides for .NET هي مكتبة .NET للعمل مع عروض PowerPoint 
 يمكنك العثور على الدعم ومناقشات المجتمع [هنا](https://forum.aspose.com/).
 
 لمزيد من الدروس والموارد، قم بزيارة [وثائق واجهة برمجة التطبيقات Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

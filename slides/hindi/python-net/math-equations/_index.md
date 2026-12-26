@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides पायथन के लिए पावरपॉइंट गणित समीकरण ट्यूटोरियल
 
 पायथन के लिए हमारे व्यापक Aspose.Slides समीकरण ट्यूटोरियल के साथ PowerPoint में गणितीय सामग्री के साथ काम करना सीखें। ये चरण-दर-चरण मार्गदर्शिकाएँ गणितीय समीकरणों, वैज्ञानिक संकेतनों और जटिल सूत्रों को प्रोग्रामेटिक रूप से बनाने, संपादित करने और प्रारूपित करने का तरीका प्रदर्शित करती हैं। प्रत्येक ट्यूटोरियल सामान्य समीकरण परिदृश्यों के लिए व्यावहारिक पायथन कोड उदाहरण प्रदान करता है, जिससे आपको ऐसे प्रस्तुतीकरण बनाने में मदद मिलती है जो उचित रूप से प्रारूपित समीकरणों के साथ गणितीय और वैज्ञानिक अवधारणाओं को प्रभावी ढंग से संप्रेषित कर सकते हैं।
@@ -35,11 +30,3 @@ Aspose.Slides for Python के साथ अपने PowerPoint प्रे�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

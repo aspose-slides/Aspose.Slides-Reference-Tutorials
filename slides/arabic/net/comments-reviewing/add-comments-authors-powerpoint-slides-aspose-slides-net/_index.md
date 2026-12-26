@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات ومؤلفين إلى شرائح PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -87,11 +82,3 @@ using (Presentation pres = new Presentation())
 // أضف مؤلفًا للتعليقات
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

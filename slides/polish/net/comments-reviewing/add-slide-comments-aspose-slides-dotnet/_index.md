@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać komentarze do slajdów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -181,11 +176,3 @@ Przeglądaj inne zasoby, które pomogą Ci lepiej opanować Aspose.Slides dla pl
 - **Opcje zakupu**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: [Wypróbuj za darmo](https://releases.aspose.com/slides/net/), [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**:Współpracuj ze społecznością na [Forum wsparcia Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

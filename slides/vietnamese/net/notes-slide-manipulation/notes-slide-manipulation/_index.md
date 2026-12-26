@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi chú Thao tác Slide bằng Aspose.Slides
-
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn là một kỹ năng thiết yếu. Aspose.Slides for .NET là một công cụ mạnh mẽ cho phép bạn dễ dàng thao tác và tùy chỉnh các slide thuyết trình của mình. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn một số tác vụ thiết yếu khi sử dụng Aspose.Slides for .NET. Chúng tôi sẽ đề cập đến cách quản lý tiêu đề và chân trang trong các slide ghi chú, xóa ghi chú ở các slide cụ thể và xóa ghi chú khỏi tất cả các slide.
 
@@ -173,12 +166,3 @@ Có, bạn có thể xin giấy phép tạm thời cho mục đích thử nghi�
 ### Tôi có thể thao tác các khía cạnh khác của bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET không?
 
 Có, Aspose.Slides for .NET cung cấp nhiều tính năng để thao tác bản trình bày PowerPoint, bao gồm slide, hình dạng, văn bản, v.v. Khám phá tài liệu để biết chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

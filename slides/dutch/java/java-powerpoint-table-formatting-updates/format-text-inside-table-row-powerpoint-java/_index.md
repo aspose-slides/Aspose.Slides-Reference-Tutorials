@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in tabelrij opmaken in PowerPoint met Java
 
 ## Invoering
@@ -93,11 +87,3 @@ U kunt ondersteuning krijgen van de Aspose-community door hun website te bezoeke
 Ja, u kunt een licentie kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
 ### Welke bestandsformaten ondersteunt Aspose.Slides voor Java?
 Aspose.Slides voor Java ondersteunt verschillende formaten, waaronder PPT, PPTX, ODP en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

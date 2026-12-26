@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása jelszóval védett PDF-be Java Slides-ben
-
 
 ## Bevezetés a prezentációk jelszóval védett PDF-be konvertálásához Java Slides-ben
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Gratulálunk! Sikeresen konvertáltál egy prezentációt jelszóval védett PDF-be az Aspose.Slides for Java segítségével.
-
 
 ## Teljes forráskód a prezentáció jelszóval védett PDF-be konvertálásához Java Slides-ben
 
@@ -154,11 +146,3 @@ Igen, automatizálhatja több prezentáció jelszóval védett PDF-fájlokká ko
 ### Alkalmas kereskedelmi használatra az Aspose.Slides Java-hoz?
 
 Igen, az Aspose.Slides Java-alapú változata alkalmas kereskedelmi használatra. Számos funkciót kínál a PowerPoint-bemutatók Java-alkalmazásokban történő kezeléséhez, és széles körben használják az iparban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

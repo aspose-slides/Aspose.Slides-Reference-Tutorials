@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern der Formreihenfolge in PowerPoint
 
 ## Einführung
@@ -81,11 +75,3 @@ Ja, Aspose.Slides für Java unterstützt PPT, PPTX und andere PowerPoint-Formate
 Sie können eine kostenlose Testversion herunterladen von der [Aspose.Slides für Java-Downloadseite](https://releases.aspose.com/).
 ### Wo finde ich weitere Dokumentation zu Aspose.Slides für Java?
 Eine ausführliche Dokumentation finden Sie auf der [Aspose.Slides für Java-Dokumentationsseite](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do slajdów i manipulacja
 
 ## Wstęp:
@@ -52,11 +46,3 @@ Dowiedz się, jak dostosować położenie slajdów w prezentacjach za pomocą As
 Dowiedz się, jak krok po kroku usuwać slajdy programu PowerPoint za pomocą Aspose.Slides dla .NET. Nasz przewodnik zawiera jasne instrukcje i kompletny kod źródłowy, które pomogą Ci programowo usuwać slajdy według ich sekwencyjnego indeksu.
 ### [Usuń slajd za pomocą odniesienia](./remove-slide-using-reference/)
 Dowiedz się, jak programowo usuwać slajdy w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Uprość manipulację prezentacją dzięki temu przewodnikowi krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

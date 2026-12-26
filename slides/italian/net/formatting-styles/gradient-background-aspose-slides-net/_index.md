@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare uno sfondo sfumato in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -145,11 +140,3 @@ Pronti a spingervi oltre? Scoprite le funzionalità aggiuntive e le opzioni di p
 - **Acquisto e prova gratuita:** [Acquista o prova Aspose.Slides gratuitamente](https://purchase.aspose.com/buy)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

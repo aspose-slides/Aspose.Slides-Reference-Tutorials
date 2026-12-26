@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 SmartArt 中特定位置的节点
 
 ## 介绍
@@ -70,11 +64,3 @@ Aspose.Slides for Java 是一个商业库，但您可以免费试用，探索其
 要购买 Aspose.Slides for Java，请访问购买页面 [这里](https://purchase。aspose.com/buy).
 ### 在哪里可以找到 Aspose.Slides for Java 的详细文档？
 您可以访问综合文档 [这里](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

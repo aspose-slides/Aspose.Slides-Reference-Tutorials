@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - การสร้างรูปทรงกลุ่มใน .NET
 
 ## การแนะนำ
@@ -106,12 +100,3 @@ pres.Save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 คุณสามารถรับใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถซื้อลิขสิทธิ์เต็มรูปแบบสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

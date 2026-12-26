@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตคุณสมบัติการนำเสนอโดยใช้การนำเสนออื่นเป็นเทมเพลตใน Java Slides
-
 
 ## บทนำเกี่ยวกับการอัปเดตคุณสมบัติการนำเสนอโดยใช้การนำเสนออื่นเป็นเทมเพลตใน Java Slides
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### มีข้อจำกัดใด ๆ เกี่ยวกับประเภทของการนำเสนอที่สามารถอัปเดตได้หรือไม่?
 
 ไม่ คุณสามารถอัปเดตคุณสมบัติสำหรับการนำเสนอในรูปแบบต่างๆ รวมถึง PPTX, ODP และ PPT
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

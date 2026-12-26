@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 修改 PowerPoint 形状：综合指南
 
 ## 介绍
@@ -141,11 +136,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/PresetGeometry_out.pptx', slides.export.SaveFor
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides 和 Python 掌握 PowerPoint 演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

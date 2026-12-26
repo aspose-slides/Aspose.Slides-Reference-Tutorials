@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat hypertextové odkazy v PowerPointu pomocí Aspose.Slides pro Python
 
 Vytváření poutavých a interaktivních prezentací je v dnešní digitální krajině klíčové, ať už jste obchodní profesionál nebo pedagog. Přidávání hypertextových odkazů výrazně zvyšuje interaktivitu. S Aspose.Slides pro Python je integrace hypertextových odkazů do vašich snímků v PowerPointu snadná. Tento tutoriál vás provede přidáváním hypertextových odkazů do textu v PowerPointu pomocí Aspose.Slides: Python.

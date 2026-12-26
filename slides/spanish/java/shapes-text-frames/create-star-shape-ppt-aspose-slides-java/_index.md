@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree formas de estrella personalizadas en PowerPoint con Aspose.Slides para Java
 ## Introducción
 Crear presentaciones de PowerPoint visualmente atractivas suele implicar formas personalizadas que captan la atención y transmiten eficazmente el mensaje. Si busca incorporar rutas únicas en forma de estrella en sus diapositivas con Java, este tutorial le guiará en el proceso con la potente biblioteca Aspose.Slides.
@@ -164,11 +159,3 @@ A3: Recorre las diapositivas usando `pres.getSlides()` y aplicar la misma lógic
 
 **P4: ¿Cómo puedo cambiar el color de la forma de estrella?**
 A4: Utilice la configuración de formato de relleno de Aspose.Slides para personalizar colores y estilos después de crear la forma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

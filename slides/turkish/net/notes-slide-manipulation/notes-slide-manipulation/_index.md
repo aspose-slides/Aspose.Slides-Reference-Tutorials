@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak Notlar Slayt Düzenlemesi
-
 
 Günümüzün dijital çağında, ilgi çekici sunumlar oluşturmak temel bir beceridir. Aspose.Slides for .NET, sunum slaytlarınızı kolaylıkla düzenlemenize ve özelleştirmenize olanak tanıyan güçlü bir araçtır. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bazı temel görevlerde size yol göstereceğiz. Not slaytlarında üst bilgi ve alt bilgiyi nasıl yöneteceğinizi, belirli slaytlardaki notları nasıl kaldıracağınızı ve tüm slaytlardan notları nasıl kaldıracağınızı ele alacağız.
 
@@ -173,12 +166,3 @@ Evet, test amaçlı geçici bir lisans alabilirsiniz. [bu bağlantı](https://pu
 ### Aspose.Slides for .NET ile PowerPoint sunumlarının diğer yönlerini değiştirebilir miyim?
 
 Evet, Aspose.Slides for .NET, slaytlar, şekiller, metin ve daha fazlası dahil olmak üzere PowerPoint sunum düzenleme için geniş bir özellik yelpazesi sunar. Ayrıntılar için belgeleri inceleyin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

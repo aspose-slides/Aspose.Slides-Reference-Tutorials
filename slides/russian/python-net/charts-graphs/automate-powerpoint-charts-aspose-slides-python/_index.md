@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация работы с диаграммами PowerPoint с помощью Aspose.Slides на Python
 
 Откройте для себя возможности автоматизированного управления диаграммами в презентациях PowerPoint, используя Aspose.Slides для Python. Независимо от того, являетесь ли вы аналитиком данных или разработчиком, это руководство покажет вам, как эффективно получать доступ, изменять и улучшать диаграммы в файлах PPTX.
@@ -188,11 +183,3 @@ A: Проверьте наличие распространенных ошибо
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь возможностями Aspose.Slides для Python и улучшите свои возможности по работе с диаграммами уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

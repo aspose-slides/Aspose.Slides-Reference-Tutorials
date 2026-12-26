@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen weergeven in PowerPoint
 
 ## Invoering
@@ -80,11 +74,3 @@ Ja, naast PNG kunt u ook opmerkingen weergeven in andere afbeeldingsformaten die
 Ja, met Aspose.Slides kunt u opmerkingen aan afbeeldingen toevoegen zonder dat u de PowerPoint-toepassing hoeft te openen.
 ### Is er een manier om opmerkingen rechtstreeks in een PDF-document weer te geven?
 Ja, Aspose.Slides biedt functionaliteit om opmerkingen rechtstreeks in PDF-documenten weer te geven, wat zorgt voor een naadloze integratie in uw documentworkflow.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

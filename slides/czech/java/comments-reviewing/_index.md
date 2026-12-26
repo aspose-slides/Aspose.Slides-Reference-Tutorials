@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro funkce komentářů a recenzí v PowerPointu pro Aspose.Slides v Javě
 
 Naše tutoriály pro komentáře a recenze vám ukážou, jak implementovat funkce pro spolupráci v dokumentech PowerPoint pomocí Aspose.Slides pro Javu. Tyto podrobné návody pokrývají vytváření a správu komentářů, implementaci pracovních postupů recenze, řízení viditelnosti komentářů a programovou práci s funkcemi pro značení. Každý tutoriál obsahuje praktické příklady kódu v Javě, které demonstrují, jak vylepšit vaše prezentace o funkce pro spolupráci anotací na podporu procesů týmové recenze.
@@ -32,11 +27,3 @@ Naučte se, jak efektivně přidávat a odebírat komentáře a odpovědi v Powe
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

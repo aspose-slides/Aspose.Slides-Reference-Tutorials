@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generuj miniatury kształtów slajdów programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -148,11 +143,3 @@ Poznaj więcej funkcji pakietu Aspose.Slides i rozważ jego integrację z więks
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementacja Aspose.Slides dla .NET w projekcie otwiera wiele możliwości. Wypróbuj i zacznij ulepszać swoje aplikacje już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

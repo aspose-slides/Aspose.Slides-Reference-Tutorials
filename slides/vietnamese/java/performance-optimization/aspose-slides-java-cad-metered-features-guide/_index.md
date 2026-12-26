@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai các tính năng CAD Metered trong Aspose.Slides Java để quản lý dữ liệu hiệu quả
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ Các bước tiếp theo bao gồm khám phá các chức năng nâng cao hơn c
 - **Ủng hộ**: Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của Aspose.Slides Java và các tính năng đo lường của nó. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

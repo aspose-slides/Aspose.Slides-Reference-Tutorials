@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý họ phông chữ trong Java PowerPoint
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Có, Aspose.Slides cho phép bạn nhúng phông chữ tùy chỉnh vào bài th
 Có, Aspose.Slides cung cấp API để tạo, sửa đổi và thao tác các bài thuyết trình PowerPoint hoàn toàn thông qua mã.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides cho Java từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

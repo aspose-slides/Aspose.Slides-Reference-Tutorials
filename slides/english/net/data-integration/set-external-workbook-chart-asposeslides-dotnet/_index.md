@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set an External Workbook for a Chart in Aspose.Slides .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -188,11 +183,3 @@ Yes, by periodically re-fetching and setting the external workbook, your charts 
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 With these resources, you're well-equipped to harness the full potential of Aspose.Slides in your .NET projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair áudio de linhas do tempo de slides do PowerPoint usando Aspose.Slides Java: um guia passo a passo
 
 ## Introdução
@@ -167,11 +162,3 @@ R5: Considere dividir suas tarefas e processar slides em lotes para gerenciar me
 - **Comprar**: Obtenha sua licença diretamente em [Loja Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Comece a experimentar com uma licença temporária disponível no site deles.
 - **Fórum de Suporte**: Junte-se à comunidade e obtenha suporte em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 實作 Aspose.Slides for Java：使用 SmartArt 圖形增強簡報
 
 ## 介紹
@@ -223,11 +218,3 @@ A3：是的，它可以與桌面和網路應用程式很好地整合。探索其
 
 **問題 4：有沒有可以取代 Aspose.Slides 用 Java 創建 SmartArt 的工具？**
 A4：雖然 Aspose.Slides 因其豐富的功能和易用性而受到強烈推薦，但如果有特定需求，請考慮探索其他函式庫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

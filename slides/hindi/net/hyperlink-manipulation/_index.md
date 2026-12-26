@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हाइपरलिंक हेरफेर
-
 
 ## परिचय:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint में 
 Aspose.Slides for .NET का उपयोग करके प्रस्तुतियों में हाइपरलिंक्स को प्रभावी ढंग से प्रबंधित करना सीखें। कार्यों को स्वचालित करें, इंटरैक्टिव मेनू बनाएँ और उपयोगकर्ता सहभागिता बढ़ाएँ।
 ### [परिवर्तनीय हाइपरलिंक निर्माण](./mutable-hyperlink/)
 .NET के लिए Aspose.Slides का उपयोग करके परिवर्तनशील हाइपरलिंक बनाना सीखें। गतिशील प्रस्तुतियों के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

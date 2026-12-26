@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u dia-achtergrondeigenschappen kunt ophalen en manipuleren met Aspose.Slides .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Je hebt nu geleerd hoe je de eigenschappen van dia-achtergronden kunt ophalen en
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

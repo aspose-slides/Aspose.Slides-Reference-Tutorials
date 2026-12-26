@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres Pobierz zakres w slajdach Java
-
 
 ## Wprowadzenie do wykresu Pobierz zakres w slajdach Java
 
@@ -106,12 +99,3 @@ Tak, możesz dostosować wygląd wykresów, np. zmieniając kolory, czcionki i s
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.Slides dla języka Java można znaleźć na stronie: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

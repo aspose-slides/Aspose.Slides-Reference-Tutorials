@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Donat di PowerPoint Menggunakan Aspose.Slides untuk .NET
 Membuat bagan yang menarik secara visual sangat penting untuk penyajian data yang efektif. Bagan donat sangat cocok untuk mengilustrasikan bagian-bagian dari keseluruhan, sehingga cocok untuk visualisasi data berbasis persentase. Tutorial ini akan memandu Anda membuat bagan donat yang dinamis di PowerPoint menggunakan pustaka Aspose.Slides for .NET yang canggih.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bagan donat dinamis di PowerPoint menggunakan Aspose.Slides for .NET. Pustaka canggih ini memungkinkan kustomisasi yang luas, sehingga Anda dapat menyesuaikan bagan secara tepat dengan kebutuhan presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

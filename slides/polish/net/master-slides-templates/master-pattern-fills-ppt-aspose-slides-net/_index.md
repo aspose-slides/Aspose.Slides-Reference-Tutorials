@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wypełnień wzorami w programie PowerPoint przy użyciu Aspose.Slides .NET
 
 ## Wstęp
@@ -177,11 +172,3 @@ Aby jeszcze lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie
 - **Forum wsparcia**: [Fora Aspose - Slajdy](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij już dziś przygodę z tworzeniem zachwycających prezentacji z Aspose.Slides for .NET i daj się ponieść kreatywności w sposób, którego nigdy nie uważałeś za możliwy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

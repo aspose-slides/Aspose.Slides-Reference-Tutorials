@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como identificar e gerenciar células mescladas em tabelas do PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -143,11 +138,3 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar a sol
 - **Comprar:** https://purchase.aspose.com/buy
 - **Teste gratuito:** https://releases.aspose.com/slides/python-net/
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

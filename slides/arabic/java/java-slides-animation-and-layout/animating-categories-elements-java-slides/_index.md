@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك عناصر الفئات في شرائح Java
-
 
 ## مقدمة حول تحريك عناصر الفئات في شرائح Java
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 أخيرًا، احفظ العرض التقديمي المُعدَّل مع الرسم البياني المتحرك في ملف جديد. استبدل `"AnimatingCategoriesElements_out.pptx"` مع اسم ملف الإخراج المطلوب.
 
-
 ## الكود المصدر الكامل لتحريك عناصر الفئات في شرائح Java
 ```java
 // المسار إلى دليل المستندات.
@@ -125,12 +117,3 @@ finally
 ### كيف يمكنني معرفة المزيد عن Aspose.Slides لـ Java؟
 
 للحصول على توثيق شامل وموارد إضافية، قم بزيارة [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/). يمكنك أيضًا تنزيل المكتبة من [هنا](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

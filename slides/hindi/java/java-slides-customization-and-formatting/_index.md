@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड अनुकूलन और स्वरूपण
-
 
 इस लेख में, हम Aspose.Slides for Java का उपयोग करके Java स्लाइड अनुकूलन और स्वरूपण की दुनिया में गहराई से जाएंगे। चाहे आप एक अनुभवी डेवलपर हों या Java प्रस्तुतियों के साथ अभी शुरुआत कर रहे हों, हमारी ट्यूटोरियल सूची Aspose.Slides की पूरी क्षमता का दोहन करने के लिए आपकी मार्गदर्शिका होगी। |
 
@@ -57,11 +50,3 @@ Aspose.Slides for Java का उपयोग करके Java स्लाइ�
 Java के लिए Aspose.Slides के साथ अपने चार्ट को बेहतर बनाएँ। Java स्लाइड में स्थिति अक्ष सेट करना, शानदार प्रस्तुतियाँ बनाना और चार्ट लेआउट को आसानी से कस्टमाइज़ करना सीखें।
 ### [जावा स्लाइड्स में रोटेशन कोण सेट करना](./setting-rotation-angle-java-slides/)
 Aspose.Slides for Java के साथ अपनी Java स्लाइड्स को ऑप्टिमाइज़ करें। टेक्स्ट एलिमेंट्स के लिए रोटेशन एंगल सेट करना सीखें। सोर्स कोड के साथ चरण-दर-चरण गाइड।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Második diagrambeállítások Java diákban
-
 
 ## Bevezetés a Java-diagramok második diagrambeállításaiba
 
@@ -101,11 +94,3 @@ A `PieSplitBy` tulajdonság szabályozza, hogy a kördiagram hogyan legyen felos
 ### Hogyan tudom beállítani a felosztás pozícióját egy kördiagramban?
 
 A kördiagram felosztásának pozícióját a következővel állíthatja be: `setPieSplitPosition` módszer. Módosítsa az értéket a kívánt pozíció megadásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してプレゼンテーションを読み取り専用モードに設定する
 
 ## 導入
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 これらの手順とリソースを理解することで、Aspose.Slides for .NET を使用してプレゼンテーションのセキュリティを効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

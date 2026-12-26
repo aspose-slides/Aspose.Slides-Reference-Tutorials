@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片中的形状效果和操作
-
 
 ## 介绍
 
@@ -71,11 +64,3 @@ Aspose.Slides 为 .NET 开发人员提供了一系列量身定制的形状操作
 学习如何使用 Aspose.Slides 在演示文稿幻灯片中使用连接器连接形状，提升您的演示能力。立即提升您的视觉叙事能力！
 ### [使用 Aspose.Slides 在演示幻灯片中使用连接站点连接形状](./connecting-shape-using-connection-site/)
 学习如何使用 Aspose.Slides 在演示文稿幻灯片中使用连接点连接形状，提升您的演示技巧。请遵循我们详细的指南和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

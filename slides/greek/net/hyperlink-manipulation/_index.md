@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός υπερσυνδέσμων
-
 
 ## Εισαγωγή:
 
@@ -35,11 +28,3 @@
 Μάθετε πώς να διαχειρίζεστε αποτελεσματικά τους υπερσυνδέσμους σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET. Αυτοματοποιήστε εργασίες, δημιουργήστε διαδραστικά μενού και βελτιώστε την αλληλεπίδραση των χρηστών.
 ### [Δημιουργία Μεταβλητού Υπερσυνδέσμου](./mutable-hyperlink/)
 Μάθετε να δημιουργείτε μεταβλητούς υπερσυνδέσμους χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα για δυναμικές παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 動畫和過渡教學（適用於 Aspose.Slides .NET）
 
 我們的動畫教學示範如何使用 Aspose.Slides for .NET 建立動態簡報。這些詳細的指南涵蓋瞭如何實現幻燈片切換、應用進入和退出效果、創建自訂動畫序列以及以編程方式控制時間和觸發器。每個教學課程都包含常見動畫場景的 C# 程式碼範例，可協助您建立可產生具有專業運動效果的引人入勝的互動式 PowerPoint 簡報的應用程式。
@@ -71,11 +66,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y dar formato a un rectángulo en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -202,11 +197,3 @@ A: Asegúrese de que las rutas de directorio sean válidas y escribibles. `creat
 
 **P: ¿Existen limitaciones al utilizar Aspose.Slides para Java?**
 R: La biblioteca tiene muchas funciones, pero revise siempre la documentación más reciente para conocer las restricciones de uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

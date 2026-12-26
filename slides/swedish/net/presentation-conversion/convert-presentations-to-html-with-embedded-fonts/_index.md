@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentationer till HTML med inbäddade teckensnitt
-
 
 dagens digitala tidsålder har det blivit vanligt att dela presentationer och dokument online. En utmaning som ofta uppstår är dock att se till att dina teckensnitt visas korrekt när du konverterar presentationer till HTML. Den här steg-för-steg-handledningen guidar dig genom processen att använda Aspose.Slides för .NET för att konvertera presentationer till HTML med inbäddade teckensnitt, vilket säkerställer att dina dokument ser ut precis som du tänkt dig.
 
@@ -128,12 +121,3 @@ Ja, Aspose.Slides för .NET stöder en mängd olika utdataformat, inklusive PDF,
 ### 5. Var kan jag hitta ytterligare resurser och support för Aspose.Slides för .NET?
 
 Du kan få tillgång till en mängd resurser, inklusive dokumentation, på [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

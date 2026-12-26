@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení textu a písma v PowerPointu v Javě
 
 ## Zavedení
@@ -110,11 +104,3 @@ Naučte se, jak programově přidat textové pole do slajdů PowerPointu pomocí
 Naučte se, jak integrovat vlastní písma do prezentací v PowerPointu pomocí Aspose.Slides pro Javu. Vylepšete vizuální atraktivitu bez námahy.
 ### [Vytvořte WordArt v PowerPointu pomocí Javy](./create-wordart-powerpoint-java/)
 Naučte se, jak vytvářet poutavé objekty WordArt v prezentacích v PowerPointu pomocí Javy s Aspose.Slides. Podrobný návod pro vývojáře.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

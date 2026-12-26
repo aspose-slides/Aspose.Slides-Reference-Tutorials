@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML prezentáció konvertálása beágyazott képekkel
-
 
 mai digitális világban egyre fontosabbá válik a PowerPoint-bemutatók HTML-be konvertálása. Akár online tartalommegosztásról, akár webes prezentációk létrehozásáról van szó, a PowerPoint-fájlok HTML-be konvertálásának képessége értékes eszköz lehet. Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi az ilyen konverziók zökkenőmentes végrehajtását. Ebben a lépésről lépésre bemutatjuk, hogyan konvertálhat beágyazott képeket tartalmazó HTML-bemutatót az Aspose.Slides for .NET segítségével.
 
@@ -123,11 +116,3 @@ Az Aspose.Slides for .NET támogatja a prezentációk különféle elemekkel, be
 
 ### Milyen más formátumokba konvertálhatok PowerPoint prezentációkat az Aspose.Slides for .NET segítségével?
 Az Aspose.Slides for .NET támogatja a konverziót különféle formátumokba, beleértve a PDF-et, képeket és egyebeket. A támogatott formátumok teljes listáját a dokumentációban találja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

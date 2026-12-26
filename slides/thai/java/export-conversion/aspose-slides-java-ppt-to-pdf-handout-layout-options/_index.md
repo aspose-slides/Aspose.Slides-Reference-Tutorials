@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น PDF ด้วย Handout Layout โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A: ตัวเลือกเค้าโครงสามารถกำห�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้จะช่วยให้คุณมีความรู้ในการใช้ฟีเจอร์การแปลงงานนำเสนออันซับซ้อนโดยใช้ Aspose.Slides สำหรับ Java เริ่มทดลองใช้และผสานรวมฟีเจอร์เหล่านี้เข้ากับโปรเจ็กต์ของคุณได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

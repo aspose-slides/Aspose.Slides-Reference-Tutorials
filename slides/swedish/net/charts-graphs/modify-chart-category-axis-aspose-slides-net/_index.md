@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar diagramkategoriaxeln i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -111,11 +106,3 @@ Spara slutligen din presentation med det modifierade diagrammet till en ny fil.
     // Spara den uppdaterade presentationen
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

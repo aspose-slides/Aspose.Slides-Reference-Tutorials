@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握簡報管理：載入、存取和計算
 
 在當今快節奏的數位世界中，高效管理 PowerPoint 簡報對於各行各業的專業人士來說至關重要。無論您是自動化報告工具的開發人員還是簡化簡報工作流程的商業專業人士，掌握 PPTX 檔案的程式處理都可以顯著提高工作效率。本教學將引導您使用 Aspose.Slides .NET 輕鬆載入、存取和處理 PowerPoint 簡報。
@@ -211,11 +206,3 @@ class LineDirectionCalculator
 - **購買許可證：** 訪問 [購買 Aspose.Slides](https://purchase.aspose.com/buy) 購買選項。
 - **免費試用和臨時許可證：** 開始免費試用或取得臨時許可證 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社群討論 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求支持和提示
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان جافا باوربوينت: تطبيق الظل الداخلي على النص باستخدام Aspose.Slides
 
 ## مقدمة
@@ -192,11 +187,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/ApplyInnerShadow_out.pptx", SaveFormat.Pptx);
 - **التوثيق**:استكشف الإرشادات التفصيلية في [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **تحميل**:احصل على أحدث إصدار من [الإصدارات](https://releases.aspose.com/slides/java/).
 - **شراء**:احصل على الترخيص مباشرة من خلال [صفحة شراء Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

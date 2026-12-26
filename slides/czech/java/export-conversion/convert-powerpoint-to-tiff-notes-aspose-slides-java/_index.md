@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do TIFF s poznámkami pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -112,11 +107,3 @@ try {
     // Uložte prezentaci ve formátu TIFF s přizpůsobenými možnostmi
     pres.save(dir + "TestNotes_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

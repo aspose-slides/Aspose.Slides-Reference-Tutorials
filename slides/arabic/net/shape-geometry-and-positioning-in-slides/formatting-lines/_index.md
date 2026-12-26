@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق خطوط العرض التقديمي باستخدام برنامج Aspose.Slides .NET التعليمي
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.Save(dataDir + "RectShpLn_out.pptx", SaveFormat.Pptx);
 يمكنك الحصول على ترخيص مؤقت من [ترخيص Aspose.Slides المؤقت](https://purchase.aspose.com/temporary-license/).
 ### س5: أين يمكنني شراء Aspose.Slides لـ .NET؟
 يمكنك شراء المنتج من [شراء Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

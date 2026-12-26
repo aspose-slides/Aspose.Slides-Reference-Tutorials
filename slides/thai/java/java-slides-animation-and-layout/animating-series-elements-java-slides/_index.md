@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพเคลื่อนไหวให้กับองค์ประกอบซีรีส์ใน Java Slides
-
 
 ## การแนะนำการสร้างแอนิเมชันองค์ประกอบซีรีส์ใน Java Slides
 
@@ -134,11 +127,3 @@ finally
 ### มีตัวเลือกแอนิเมชันขั้นสูงเพิ่มเติมใน Aspose.Slides สำหรับ Java หรือไม่
 
 ใช่ Aspose.Slides สำหรับ Java นำเสนอตัวเลือกแอนิเมชันขั้นสูงมากมาย รวมถึงเส้นทางการเคลื่อนไหว การกำหนดเวลา และแอนิเมชันแบบโต้ตอบ คุณสามารถสำรวจเอกสารประกอบและตัวอย่างที่ Aspose.Slides จัดเตรียมไว้เพื่อนำแอนิเมชันขั้นสูงไปใช้กับงานนำเสนอของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

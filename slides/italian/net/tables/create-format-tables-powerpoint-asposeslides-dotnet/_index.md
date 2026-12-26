@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e formatta tabelle in PowerPoint con Aspose.Slides per .NET
 
 ## Come creare e formattare una tabella in PowerPoint utilizzando Aspose.Slides per .NET
@@ -171,11 +166,3 @@ I prossimi passi prevedono la sperimentazione di diversi stili di tabella o l'in
 - **Prova gratuita:** [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

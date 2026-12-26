@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình nhóm trong PowerPoint
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Hoàn toàn có thể, bạn có thể thêm hình ảnh cùng với các hình 
 Aspose.Slides for Java không áp đặt giới hạn nghiêm ngặt nào về số lượng hình dạng có thể thêm vào một nhóm hình dạng.
 ### Tôi có thể áp dụng hoạt ảnh để nhóm các hình dạng bằng Aspose.Slides cho Java không?
 Có, Aspose.Slides for Java cung cấp hỗ trợ toàn diện cho việc áp dụng hoạt ảnh vào nhóm hình dạng, cho phép tạo các bài thuyết trình động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

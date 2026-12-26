@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un gráfico de líneas con marcadores en PowerPoint usando Aspose.Slides para Python
 
 ## Introducción
@@ -211,11 +206,3 @@ Siguiendo esta guía, has aprendido a crear un gráfico de líneas con marcadore
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al usar Aspose.Slides para Python, podrá crear presentaciones atractivas e informativas fácilmente. ¡Que disfrute creando gráficos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

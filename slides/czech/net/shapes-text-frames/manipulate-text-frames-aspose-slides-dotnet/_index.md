@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s textovými rámečky v PowerPointu s Aspose.Slides pro .NET
 ## Zavedení
 Setkali jste se někdy s problémem programově upravovat textové rámečky v prezentaci v PowerPointu? Ať už automatizujete generování sestav nebo upravujete šablony, manipulace s prezentacemi může ušetřit čas a zvýšit efektivitu. Tento tutoriál vás provede používáním... **Aspose.Slides pro .NET** načíst soubor PowerPoint a bezproblémově upravit vlastnosti textového rámečku.
@@ -120,11 +115,3 @@ Zvažte hlubší ponoření se do Aspose.Slides a objevte pokročilejší funkce
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إزاحة التمدد لملء الصورة في PowerPoint
 
 ## مقدمة
@@ -72,11 +66,3 @@ pres.save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تطبيق مجموعة واسعة من التأثيرات والتحويلات على الصور باستخدام Aspose.Slides لواجهة برمجة التطبيقات الشاملة الخاصة بـ Java.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides لـ Java؟
 يمكنك زيارة [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) للحصول على أدلة مفصلة واستكشاف [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لدعم المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

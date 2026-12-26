@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointのアスペクト比をロックする
 
 ## 導入
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 Aspose.Slidesコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
 ### 購入前に Aspose.Slides for Java を試すにはどうすればいいですか?
 無料試用版を入手できます [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

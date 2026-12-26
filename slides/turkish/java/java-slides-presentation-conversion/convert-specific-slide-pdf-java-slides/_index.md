@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Belirli Slaydı PDF'ye Dönüştürme
-
 
 ## Java Slaytlarında Belirli Slaytları PDF'ye Dönüştürmeye Giriş
 
@@ -115,11 +108,3 @@ Dönüştürülen PDF'in görünümünü, PDF olarak kaydetmeden önce sunumunuz
 ### Aspose.Slides for Java için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Aspose.Slides for Java dokümantasyon sayfasında kapsamlı dokümantasyon ve kod örnekleri bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/)Daha fazla özellik ve kullanım örneği keşfetmek için belgeleri inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

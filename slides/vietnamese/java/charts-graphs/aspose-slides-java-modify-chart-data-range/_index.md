@@ -68,11 +68,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-modify-chart-data-range/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thành thạo Aspose.Slides cho Java: Truy cập và Sửa đổi Phạm vi Dữ liệu Biểu đồ trong Bản trình chiếu PowerPoint
 
 ## Giới thiệu
@@ -239,17 +234,8 @@ A: Giấy phép dùng thử miễn phí đủ cho phát triển và kiểm tra. 
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách chỉnh sửa dữ liệu biểu đồ PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Cách thêm biểu đồ vào PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hoạt hình biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση μορφοποίησης πλαισίων κειμένου PowerPoint με το Aspose.Slides
 
 ## Εξοικείωση με την Προσαρμογή Διαφανειών σε Python: Εξαγωγή Δεδομένων Μορφής Πλαισίου Κειμένου
@@ -167,11 +162,3 @@ if effective_text_frame_format:
 - **Δωρεάν δοκιμαστική πρόσβαση**: [Ξεκινήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/slides/python-net/)
 - **Πληροφορίες Προσωρινής Άδειας Χρήσης**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

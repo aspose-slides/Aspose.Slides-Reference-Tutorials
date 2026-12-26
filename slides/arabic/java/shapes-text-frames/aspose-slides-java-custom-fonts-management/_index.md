@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الخطوط المخصصة باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -157,11 +152,3 @@ public class ClearFontCache {
 - [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه التقنيات، ستكون جاهزًا تمامًا لإنشاء عروض تقديمية رائعة بخطوط مخصصة باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

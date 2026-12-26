@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cắt và thêm video trong PowerPoint bằng Aspose.Slides cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn là rất quan trọng để thu hút sự chú ý của khán giả. Một cách hiệu quả để thực hiện điều này là thêm các thành phần đa phương tiện như video. Tuy nhiên, việc tích hợp nội dung video vào bài thuyết trình có thể là một thách thức, đặc biệt là khi xử lý các yêu cầu cụ thể như cắt thời gian bắt đầu và kết thúc. Hướng dẫn này sẽ hướng dẫn bạn quy trình sử dụng Aspose.Slides for Java để thêm và cắt video trong bài thuyết trình PowerPoint của bạn một cách liền mạch.
@@ -191,11 +186,3 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm ca
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

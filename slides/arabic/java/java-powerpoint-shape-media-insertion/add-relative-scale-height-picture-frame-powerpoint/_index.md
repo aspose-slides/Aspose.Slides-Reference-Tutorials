@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطار صورة بارتفاع مقياس نسبي في PowerPoint
 
 ## مقدمة
@@ -76,11 +70,3 @@ presentation.save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx",
 نعم، يدعم Aspose.Slides for Java تنسيقات الصور المختلفة، بما في ذلك PNG وGIF وBMP والمزيد.
 ### هل يوجد منتدى مجتمعي أو قناة دعم متاحة لمستخدمي Aspose.Slides؟
 نعم، يمكنك زيارة منتدى Aspose.Slides لأي أسئلة أو مناقشات أو مساعدة بخصوص المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

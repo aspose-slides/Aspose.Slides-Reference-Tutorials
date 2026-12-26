@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 和 Python 设置幻灯片过渡效果
 
 ## 介绍
@@ -148,11 +143,3 @@ Aspose.Slides 提供的不仅仅是设置过渡效果。以下是一些实际应
 - **免费试用**： [获取免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

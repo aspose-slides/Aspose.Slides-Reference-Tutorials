@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie efektów 3D - samouczek Aspose.Slides
 
 ## Wstęp
@@ -85,11 +79,3 @@ Przeglądaj dokumentację Aspose.Slides [Tutaj](https://reference.aspose.com/sli
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides [Tutaj](https://releases.aspose.com/).
 ### Jak mogę uzyskać pomoc, jeśli napotkam problemy?
 Odwiedź forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i pomocy społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

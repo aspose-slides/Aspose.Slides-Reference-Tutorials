@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการกล่องข้อความใน PowerPoint ของ Java
 
 ## การแนะนำ
@@ -60,11 +54,3 @@
 เรียนรู้วิธีใช้รูปแบบการเติมหัวข้อย่อยใน Java PowerPoint โดยใช้ Aspose.Slides สำหรับ Java เชี่ยวชาญรูปแบบหัวข้อย่อยและปรับปรุงการนำเสนอของคุณ
 ### [เอฟเฟกต์กล่องข้อความย่อหน้าใน Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 เรียนรู้วิธีปรับปรุงการนำเสนอ PowerPoint ใน Java ด้วยเอฟเฟกต์ข้อความแบบไดนามิกโดยใช้ Aspose.Slides เพื่อการบูรณาการและการปรับแต่งที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 3D 效果：使用 Aspose.Slides for Java 对形状应用 3D 旋转
 
 在当今动态演示的世界中，增加深度和维度可以让您的幻灯片脱颖而出。无论您是经验丰富的开发人员还是编程新手，使用 Aspose.Slides for Java 为 PowerPoint 演示文稿中的形状应用 3D 旋转效果都可以显著提升视觉吸引力。本教程将指导您在矩形形状上创建引人入胜的 3D 效果。
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

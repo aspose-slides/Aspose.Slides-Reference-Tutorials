@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ चार्ट निर्माण को स्वचालित करें: एक संपूर्ण गाइड
 
 ## पायथन के लिए Aspose.Slides का उपयोग करके चार्ट लेआउट कैसे बनाएं और मान्य करें
@@ -157,11 +152,3 @@
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Python के लिए Aspose.Slides का अन्वेषण शुरू करें और अपने प्रस्तुति कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

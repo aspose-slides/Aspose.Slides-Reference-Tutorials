@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 프레임의 앵커 위치를 설정하는 방법
 
 ## 소개
@@ -148,11 +143,3 @@ portion.text = "A quick brown fox jumps over the lazy dog. A quick brown fox jum
 ```python
 # 출력 디렉토리를 정의하고 프레젠테이션\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\를 저장합니다.
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

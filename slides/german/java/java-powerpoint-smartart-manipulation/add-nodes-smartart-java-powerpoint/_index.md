@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Knoten zu SmartArt in Java PowerPoint
 
 ## Einführung
@@ -79,11 +73,3 @@ Auf jeden Fall können Sie Folien durchlaufen und nach Bedarf SmartArt-Knoten hi
 Ja, Aspose.Slides für Java bietet eine umfassende Suite an Funktionen zur PowerPoint-Bearbeitung, einschließlich Folienerstellung, Animation und Formverwaltung.
 ### Wo kann ich Hilfe oder Support für Aspose.Slides für Java erhalten?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder erkunden Sie die Dokumentation für detaillierte Anleitungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj tworzenie prezentacji w Javie przy użyciu Aspose.Slides: kompleksowy przewodnik
 
 **Twórz, dostosowuj i zapisuj prezentacje bezproblemowo, korzystając z Aspose.Slides dla Java**
@@ -247,11 +242,3 @@ Aby uzyskać optymalną wydajność, należy wziąć pod uwagę następujące kw
 - Optymalizacja kształtów i renderowania tekstu w przypadku dużych prezentacji.
 
 Upewnij się, że cały kod został przetestowany w różnych środowiskach pod kątem zgodności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

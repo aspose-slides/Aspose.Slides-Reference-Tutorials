@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中新增嵌入字體
 
 ## 介紹
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 Aspose.Slides for Java 支援嵌入 TrueType 字體，涵蓋了簡報中常用的各種字體。
 ### 我可以使用 Aspose.Slides for Java 以程式設計方式嵌入字體嗎？
 是的，如本教學所示，您可以使用 Aspose.Slides for Java API 以程式設計方式嵌入字體。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

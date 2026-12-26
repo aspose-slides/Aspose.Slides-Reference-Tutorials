@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट श्रेणी अक्ष को कैसे बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -160,11 +155,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - **लाइसेंस खरीदें:** [अभी खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [यहां से शुरू करें](https://releases.aspose.com/slides/python-net/) / [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

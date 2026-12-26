@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में निर्दिष्ट अनुभाग में स्लाइड क्लोन करें
 
 ## परिचय
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 परीक्षण संस्करण में कुछ सीमाएँ हैं। पूर्ण सुविधाओं के लिए, एक प्राप्त करने पर विचार करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 विस्तृत दस्तावेज यहां उपलब्ध है [Aspose.Slides दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

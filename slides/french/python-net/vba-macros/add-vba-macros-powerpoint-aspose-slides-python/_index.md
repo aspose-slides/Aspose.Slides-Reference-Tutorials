@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des macros VBA à PowerPoint avec Aspose.Slides et Python
 
 ## Introduction
@@ -200,11 +195,3 @@ Prêt à aller plus loin ? Essayez d'appliquer ces techniques à votre prochain
 - **Achat**: Explorez les options de licence sur le [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Essayez gratuitement les fonctionnalités sur [Essais gratuits d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Permis temporaire**:Demandez une licence temporaire sur le site Web d'Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

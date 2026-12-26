@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Соедините фигуры с помощью соединителей в PowerPoint
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Slides для Java поддерживает различные форма
 Конечно, вы можете легко добавлять текст к фигурам и соединителям программным способом с помощью Aspose.Slides для Java.
 ### Существует ли форум сообщества или канал поддержки для пользователей Aspose.Slides для Java?
 Да, вы можете найти полезные ресурсы, задать вопросы и пообщаться с другими пользователями на форуме Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

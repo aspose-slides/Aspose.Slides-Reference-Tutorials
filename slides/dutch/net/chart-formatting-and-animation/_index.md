@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekopmaak en animatie
-
 
 ## Invoering
 
@@ -43,11 +36,3 @@ Leer hoe u boeiende animaties toevoegt aan grafiekcategorie-elementen met Aspose
 Leer hoe u grafiekreeksen kunt animeren met Aspose.Slides voor .NET. Maak dynamische presentaties met boeiende datavisualisaties.
 ### [Animeren van serie-elementen in een grafiek](./animating-series-elements/)
 Leer hoe je diagramreeksen animeert met Aspose.Slides voor .NET. Maak boeiende presentaties met dynamische beelden. Deskundige handleiding met codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

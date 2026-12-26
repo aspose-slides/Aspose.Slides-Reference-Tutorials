@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen und Entfernen von Videountertiteln in Aspose.Slides .NET: Eine umfassende Anleitung
 
 Im digitalen Zeitalter ist es wichtiger denn je, die Aufmerksamkeit Ihres Publikums bei Präsentationen zu fesseln. Untertitel in Videos können die Interaktion und Zugänglichkeit deutlich verbessern. Egal, ob Sie Entwickler oder Präsentationsdesigner sind: Die Verwaltung von Videountertiteln mit Aspose.Slides für .NET ist unerlässlich.
@@ -192,11 +187,3 @@ A5: Obwohl Aspose.Slides große Dateien effizient verarbeitet, sollten Sie die M
 - **Lizenz erwerben**: [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

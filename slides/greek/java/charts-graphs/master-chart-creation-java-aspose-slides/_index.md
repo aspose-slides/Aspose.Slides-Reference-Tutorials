@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας και προσαρμογής γραφημάτων σε διαφάνειες Java με το Aspose.Slides
 
 Ξεκλειδώστε τη δύναμη της οπτικοποίησης δεδομένων, τελειοποιώντας τη δημιουργία και την προσαρμογή γραφημάτων χρησιμοποιώντας το Aspose.Slides για Java. Αυτό το ολοκληρωμένο σεμινάριο σας καθοδηγεί στη δημιουργία, τη διαμόρφωση και την αποθήκευση γραφημάτων σε διαφάνειες του PowerPoint, ώστε τα δεδομένα σας να είναι ελκυστικά και διορατικά.
@@ -219,11 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ## Πόροι
 - [Τεκμηρίωση Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

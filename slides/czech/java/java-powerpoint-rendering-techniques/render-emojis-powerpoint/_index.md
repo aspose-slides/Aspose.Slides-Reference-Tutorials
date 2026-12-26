@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení emotikonů v PowerPointu
 
 ## Zavedení
@@ -60,11 +54,3 @@ Ano, velikost, polohu a další vlastnosti vykreslených emoji můžete programo
 Ano, Aspose.Slides pro Javu je kompatibilní se všemi verzemi PowerPointu, což zajišťuje bezproblémové vykreslování emoji napříč různými platformami.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro Javu z [webové stránky](https://releases.aspose.com/) prozkoumat jeho vlastnosti před nákupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

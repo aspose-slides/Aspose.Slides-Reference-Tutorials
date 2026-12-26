@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε κανόνες εφεδρικής γραμματοσειράς στο Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -115,11 +110,3 @@ uint endUnicodeIndexEmoji = 0x1F64F;   // Τέλος εύρους emoji
 ```csharp
 string[] fontNamesEmoji = { "Segoe UI Emoji, Segoe UI Symbol\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：在簡報中新增和操作 SmartArt
 
 ## 介紹
@@ -205,11 +200,3 @@ try {
 - [免費試用訊息](https://releases.aspose.com/slides/java/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

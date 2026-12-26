@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover Layout Master não utilizado em Slides Java
-
 
 ## Introdução à remoção do layout mestre não utilizado em slides Java
 
@@ -131,11 +124,3 @@ Não, remover layouts mestres não utilizados não afetará a formatação dos s
 ### Onde posso acessar o código-fonte usado neste artigo?
 
 Você pode encontrar o código-fonte usado neste artigo nos trechos de código fornecidos em cada etapa. Basta copiar e colar o código no seu projeto Java para implementar a remoção de layouts mestres não utilizados em suas apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

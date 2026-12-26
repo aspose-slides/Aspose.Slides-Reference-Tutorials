@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Hyperlinks zu Folien in .NET mit Aspose.Slides
-
 
 In der Welt digitaler Präsentationen ist Interaktivität entscheidend. Durch das Hinzufügen von Hyperlinks zu Ihren Folien können Sie Ihre Präsentation ansprechender und informativer gestalten. Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, mit der Sie PowerPoint-Präsentationen programmgesteuert erstellen, bearbeiten und bearbeiten können. In diesem Tutorial zeigen wir Ihnen, wie Sie mit Aspose.Slides für .NET Hyperlinks zu Ihren Folien hinzufügen. 
 
@@ -114,11 +107,3 @@ Aspose.Slides bietet eine breite Palette interaktiver Funktionen, darunter Aktio
 ### 5. Ist Aspose.Slides für andere Programmiersprachen verfügbar?
 
 Ja, Aspose.Slides ist für verschiedene Programmiersprachen verfügbar, darunter Java und Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

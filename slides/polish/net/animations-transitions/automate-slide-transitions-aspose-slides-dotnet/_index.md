@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja przejść slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ### Wstęp
@@ -196,11 +191,3 @@ W tym samouczku sprawdziliśmy, jak stosować przejścia slajdów i zapisywać p
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Slides za darmo](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Dołącz do forum Aspose, aby uzyskać wsparcie](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

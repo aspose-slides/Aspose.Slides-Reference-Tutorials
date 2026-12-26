@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte úpravu písma v PowerPointových slidech pomocí Aspose.Slides pro Python
 Objevte sílu snadného vylepšení textových stylů vašich prezentací pomocí knihovny Aspose.Slides pro Python. Tato komplexní příručka vás provede nastavením vlastností písma v obrazcích, aby vaše snímky byly vizuálně přitažlivé.
 
@@ -171,11 +166,3 @@ Zkuste aplikovat to, co jste se naučili, úpravou prezentace pro reálný proje
 ## Zdroje
 - [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Stáhnout Aspose.Slides pro Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint SmartArt 축소판 생성 자동화
 
 ## 소개
@@ -162,11 +157,3 @@ PowerPoint 자동화 기술을 한 단계 업그레이드할 준비가 되셨나
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 PowerPoint 프레젠테이션을 자동화하고 Aspose.Slides for .NET의 모든 잠재력을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

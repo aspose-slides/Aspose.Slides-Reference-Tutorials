@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la diapositive via la référence
-
 
 En tant que rédacteur SEO expérimenté, je vous propose un guide complet sur l'utilisation d'Aspose.Slides pour .NET pour supprimer une diapositive d'une présentation PowerPoint. Dans ce tutoriel pas à pas, nous décomposerons le processus en étapes faciles à suivre. Alors, c'est parti !
 
@@ -109,11 +102,3 @@ Si vous rencontrez des problèmes ou avez des questions, vous pouvez demander de
 
 ### Puis-je annuler la suppression d'une diapositive à l'aide d'Aspose.Slides pour .NET ?
 Une fois une diapositive supprimée, il est impossible de l'annuler facilement. Il est conseillé de conserver des sauvegardes de vos présentations avant d'effectuer de telles modifications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

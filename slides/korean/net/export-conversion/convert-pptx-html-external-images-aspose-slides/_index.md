@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 외부 이미지가 포함된 PPTX를 HTML로 변환하는 방법
 
 ## 소개
@@ -163,11 +158,3 @@ A: 물론입니다. 변환 후 HTML 파일의 CSS 및 기타 부분을 수정할
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 솔루션을 프로젝트에 구현하여 웹 플랫폼에서 프레젠테이션의 접근성과 사용성을 향상시켜 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

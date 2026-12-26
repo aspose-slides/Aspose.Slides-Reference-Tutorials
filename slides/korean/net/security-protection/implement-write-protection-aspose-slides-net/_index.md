@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션에 쓰기 보호 구현
 
 ## 소개
@@ -164,11 +159,3 @@ PowerPoint 파일 보안을 시작할 준비가 되셨나요? 지금 바로 솔�
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

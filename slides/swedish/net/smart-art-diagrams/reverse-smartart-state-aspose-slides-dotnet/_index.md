@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här vänder du SmartArt-tillstånd med Aspose.Slides för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,11 +162,3 @@ Nästa steg? Överväg att utforska andra SmartArt-manipulationer eller fördjup
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

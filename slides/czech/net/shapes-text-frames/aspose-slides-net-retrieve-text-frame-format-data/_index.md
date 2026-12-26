@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Zvládnutí Aspose.Slides .NET: Načtení a správa efektivních dat formátu textových rámců v PowerPointu\n\n## Úvod\nChcete automatizovat extrakci a správu vlastností textových rámců ve slidech PowerPointu? **Aspose.Slides pro .NET** usnadňuje tento úkol. V tomto tutoriálu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

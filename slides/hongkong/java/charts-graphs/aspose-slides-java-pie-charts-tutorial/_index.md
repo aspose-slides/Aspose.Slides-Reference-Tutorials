@@ -45,11 +45,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立圓餅圖：完整教學
 
 ## 介紹
@@ -276,17 +271,8 @@ A: 當然可以——Aspose.Slides for Java 與作業系統無關，只要有相
 **測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Slides 在 Java 簡報中建立圓餅圖：完整指南](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [精通 Java 圓餅圖使用 Aspose.Slides：完整指南](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [在 Java 中使用 Aspose.Slides 旋轉圖表文字：完整指南](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

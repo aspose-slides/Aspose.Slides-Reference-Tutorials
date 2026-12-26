@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando a rotação 3D em apresentações com Aspose.Slides para .NET
 
 ## Introdução
@@ -68,11 +62,3 @@ Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 ### Onde posso encontrar documentação detalhada do Aspose.Slides para .NET?
 A documentação está disponível [aqui](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

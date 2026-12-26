@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập sổ làm việc bên ngoài với dữ liệu biểu đồ cập nhật trong Java Slides
-
 
 ## Giới thiệu về Set External Workbook With Update Chart Data trong Java Slides
 
@@ -107,11 +100,3 @@ Có, bạn có thể tùy chỉnh giao diện của biểu đồ, bao gồm tiê
 ### Tôi có thể tìm thêm tài liệu và tài nguyên về Aspose.Slides for Java ở đâu?
 
 Để biết tài liệu chi tiết và các tài nguyên bổ sung, hãy truy cập tài liệu Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

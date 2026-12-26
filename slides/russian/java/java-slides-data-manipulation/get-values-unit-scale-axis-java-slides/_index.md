@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить значения и шкалу единиц из осей в Java Slides
-
 
 ## Введение в получение значений и шкалы единиц из осей в слайдах Java
 
@@ -130,11 +123,3 @@ Aspose.Slides для Java регулярно обновляется для по�
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Slides для Java?
 
 Подробную документацию и дополнительные ресурсы можно найти на сайте [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) веб-сайт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

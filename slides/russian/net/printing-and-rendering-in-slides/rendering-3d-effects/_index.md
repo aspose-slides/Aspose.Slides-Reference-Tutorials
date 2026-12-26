@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение 3D-эффектов — учебник Aspose.Slides
 
 ## Введение
@@ -85,11 +79,3 @@ pres.Slides[0].GetThumbnail(2, 2).Save(outPngFile, ImageFormat.Png);
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides. [здесь](https://releases.aspose.com/).
 ### Как я могу получить поддержку, если у меня возникнут проблемы?
 Посетите форум Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11) за общественную поддержку и помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -110,10 +110,6 @@ url: /zh/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中创建簇状柱形图
 
 创建 PowerPoint 文件中的簇状柱形图过去需要繁琐的 XML 操作或完整的 Office 安装。使用 **Aspose.Slides for Java**，您可以以编程方式生成图表、调整数据，并在几秒钟内导出可视化效果。本教程将指导您构建演示文稿、插入簇状柱形图，并读取底层数据范围，以便后续验证或记录。更多背景信息，请访问 [Aspose website](https://releases.aspose.com/slides/java/)。
@@ -286,10 +282,3 @@ A: 访问 [Aspose's support forum](https://forum.aspose.com/c/slides/11) 获取�
 - [掌握 Aspose.Slides Java 的 PowerPoint 操作：演示文稿操作全指南](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [掌握 Aspose.Slides Java 的 PowerPoint 幻灯片自动化：批量处理全指南](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [使用 Aspose.Slides 在 Java 中创建旭辉图：完整指南](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

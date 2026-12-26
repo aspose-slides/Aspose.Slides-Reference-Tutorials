@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและแก้ไข PowerPoint SmartArt โดยอัตโนมัติด้วย Python โดยใช้ Aspose.Slides
 ## การแนะนำ
 ต้องการยกระดับการนำเสนอ PowerPoint ของคุณด้วยการใช้กราฟิก SmartArt อัตโนมัติหรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของการทำงานอัตโนมัติของ Microsoft Office เมื่ออ่านคู่มือนี้จบ คุณจะรู้วิธีการเพิ่มและแก้ไขโหนดในไดอะแกรม SmartArt ได้อย่างง่ายดาย
@@ -135,11 +130,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

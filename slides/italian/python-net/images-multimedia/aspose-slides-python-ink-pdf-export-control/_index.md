@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il controllo dell'inchiostro nelle esportazioni PDF con Aspose.Slides per Python
 
 ## Introduzione
@@ -156,11 +151,3 @@ Padroneggiando il controllo dell'input penna con Aspose.Slides per Python, puoi 
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Sperimenta queste funzionalità ed esplora le ulteriori potenzialità offerte da Aspose.Slides per Python. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera text inuti tabellrad i PowerPoint med Java
 
 ## Introduktion
@@ -93,11 +87,3 @@ Du kan få stöd från Aspose-communityn genom att besöka deras [supportforum](
 Ja, du kan köpa en licens från [köpsida](https://purchase.aspose.com/buy).
 ### Vilka filformat stöder Aspose.Slides för Java?
 Aspose.Slides för Java stöder en mängd olika format, inklusive PPT, PPTX, ODP och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące funkcji komentarzy i recenzji programu PowerPoint dla Aspose.Slides Java
 
 Nasze komentarze i samouczki dotyczące recenzji pokazują, jak wdrażać funkcje współpracy w dokumentach PowerPoint przy użyciu Aspose.Slides for Java. Te przewodniki krok po kroku obejmują tworzenie i zarządzanie komentarzami, wdrażanie przepływów pracy recenzji, kontrolowanie widoczności komentarzy i programową pracę z funkcjami znaczników. Każdy samouczek zawiera praktyczne przykłady kodu Java, które pokazują, jak ulepszyć prezentacje dzięki możliwościom współpracy adnotacyjnej w celu wsparcia procesów recenzji zespołowych.
@@ -32,11 +27,3 @@ Dowiedz się, jak skutecznie dodawać i usuwać komentarze i odpowiedzi w slajda
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

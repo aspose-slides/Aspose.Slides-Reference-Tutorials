@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان خطوط PowerPoint: دليل شامل لتعديل الفقرات باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -171,11 +166,3 @@ presentation.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة، فلا تتردد في التواصل معنا عبر منتدى الدعم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PDF 내보내기 시 잉크 제어 마스터하기
 
 ## 소개
@@ -156,11 +151,3 @@ Python용 Aspose.Slides를 사용하여 잉크 제어를 완벽하게 구현하�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 기능들을 시험해 보고 Aspose.Slides for Python의 더욱 다양한 기능을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

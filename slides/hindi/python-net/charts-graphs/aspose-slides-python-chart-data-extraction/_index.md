@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट चार्ट डेटा निष्कर्षण को स्वचालित करें
 
 ## परिचय
@@ -176,11 +171,3 @@ A5: अपनी प्रस्तुति संरचना की जाँ
 - **मुफ्त परीक्षण**क्षमताओं का पता लगाने के लिए निःशुल्क परीक्षण से शुरुआत करें।
 - **अस्थायी लाइसेंस**: सभी सुविधाओं को अनलॉक करने के लिए एक अस्थायी लाइसेंस प्राप्त करें।
 - **सहायता**: समर्थन और चर्चा के लिए Aspose सामुदायिक मंच पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

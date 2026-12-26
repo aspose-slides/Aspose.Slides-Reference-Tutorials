@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyembunyikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Sebagai langkah berikutnya, jelajahi fitur-fitur lain yang disediakan oleh Aspos
 - **Uji Coba Gratis:** [Cobalah Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

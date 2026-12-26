@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk készítésének és fejlesztésének elsajátítása Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányoz
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 添加时尚的笔记格式
-
 
 在演示文稿的世界里，重要的不仅仅是您传递的内容，还有您呈现内容的方式。时尚的注释格式可以显著提升演示文稿的效果。使用 Aspose.Slides for .NET，您可以轻松添加带有项目符号和符号的时尚注释，从而增强您的 PowerPoint 演示文稿。在本分步指南中，我们将引导您完成在 PowerPoint 幻灯片中添加时尚注释格式的过程。
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET 是一个商业库，需要许可证才能完整使用。
 
 ### 是否有针对 Aspose.Slides for .NET 的社区论坛或支持？
 是的，您可以在 Aspose.Slides for .NET 社区论坛上寻求帮助并参与讨论 [这里](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

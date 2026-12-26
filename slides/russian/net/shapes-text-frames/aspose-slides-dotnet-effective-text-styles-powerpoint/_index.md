@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение эффективных стилей текста в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -185,11 +180,3 @@ for (int i = 0; i <= 8; i++)
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

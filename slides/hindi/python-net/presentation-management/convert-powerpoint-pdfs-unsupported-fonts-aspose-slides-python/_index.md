@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके असमर्थित फ़ॉन्ट्स के साथ PowerPoint प्रस्तुतियों को PDF में कैसे परिवर्तित करें
 
 ## परिचय
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - हां, Aspose.Slides विभिन्न निर्यात प्रारूपों जैसे PPTX, XLSX, आदि का समर्थन करता है।
 4. **यदि मेरी प्रस्तुति में चित्र या मल्टीमीडिया फ़ाइलें हों तो क्या होगा?**
    - Aspose.Slides रूपांतरण के दौरान प्रस्तुतियों के भीतर एम्बेडेड मीडिया को कुशलतापूर्वक संभालता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

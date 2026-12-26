@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderuj emotikony w programie PowerPoint
 
 ## Wstęp
@@ -60,11 +54,3 @@ Tak, możesz programowo dostosować rozmiar, pozycję i inne właściwości rend
 Tak, Aspose.Slides for Java jest kompatybilny ze wszystkimi wersjami programu PowerPoint, zapewniając płynne renderowanie emotikonów na różnych platformach.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla Java ze strony [strona internetowa](https://releases.aspose.com/) aby zapoznać się z jego funkcjami przed zakupem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

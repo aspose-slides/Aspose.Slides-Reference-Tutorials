@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить эффект анимации «Летать» к абзацам с помощью Aspose.Slides .NET
 ## Введение
 Создание увлекательных презентаций имеет решающее значение, независимо от того, представляете ли вы идею или выступаете с программной речью. Один из способов увлечь аудиторию — использовать динамическую анимацию, например эффект «Летать» в PowerPoint. В этом руководстве вы узнаете, как добавить эту анимацию в определенные абзацы слайдов с помощью Aspose.Slides для .NET.
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и максимально использовать потенциал Aspose.Slides в своих проектах. Удачной анимации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

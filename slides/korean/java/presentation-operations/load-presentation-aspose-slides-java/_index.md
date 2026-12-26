@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 프레젠테이션을 로드하는 방법
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides for Java를 사용하여 프레젠테이션을 로드하는 방법
 - **선적 서류 비치:** 포괄적인 가이드 및 API 참조 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
 - **다운로드:** Aspose.Slides의 최신 버전에 액세스하세요. [Aspose 릴리스](https://releases.aspose.com/slides/java/).
 - **구입:** 상업적 사용을 위한 구매 옵션 살펴보기 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et formater une forme rectangulaire dans PowerPoint à l'aide d'Aspose.Slides pour Java
 
 ## Introduction
@@ -202,11 +197,3 @@ A : Assurez-vous que les chemins d’accès aux répertoires sont valides et ac
 
 **Q : Existe-t-il des limitations lors de l’utilisation d’Aspose.Slides pour Java ?**
 R : La bibliothèque est riche en fonctionnalités, mais consultez toujours la documentation la plus récente pour connaître les éventuelles contraintes d'utilisation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

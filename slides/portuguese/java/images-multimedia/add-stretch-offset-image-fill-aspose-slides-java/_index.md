@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar preenchimento de imagem com deslocamento de alongamento no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -173,11 +168,3 @@ Para explorar mais, considere experimentar outros recursos do Aspose.Slides, com
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará preparado para criar apresentações poderosas com preenchimentos dinâmicos de imagens usando o Aspose.Slides para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

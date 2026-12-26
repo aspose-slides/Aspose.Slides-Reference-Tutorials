@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء أشكال نجمية مخصصة في PowerPoint باستخدام Aspose.Slides لـ Java
 ## مقدمة
 غالبًا ما يتطلب إنشاء عروض PowerPoint جذابة بصريًا أشكالًا مخصصة تجذب الانتباه وتنقل رسالتك بفعالية. إذا كنت ترغب في دمج مسارات نجمية فريدة في شرائحك باستخدام جافا، فسيرشدك هذا البرنامج التعليمي خلال العملية باستخدام مكتبة Aspose.Slides القوية.
@@ -164,11 +159,3 @@ A3: قم بالتنقل عبر الشرائح باستخدام `pres.getSlides()
 
 **س4: كيف يمكنني تغيير لون شكل النجمة؟**
 A4: استخدم إعدادات تنسيق التعبئة الخاصة بـ Aspose.Slides لتخصيص الألوان والأنماط بعد إنشاء الشكل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

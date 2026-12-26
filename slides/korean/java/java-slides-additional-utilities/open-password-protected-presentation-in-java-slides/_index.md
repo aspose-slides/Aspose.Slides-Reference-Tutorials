@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 암호로 보호된 프레젠테이션 열기
-
 
 ## Java Slides에서 암호로 보호된 프레젠테이션 열기 소개
 
@@ -121,11 +114,3 @@ Aspose.Slides는 프레젠테이션의 비밀번호를 설정하고 변경하는
 ### Java용 Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 문서와 추가 예제는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 그리고 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

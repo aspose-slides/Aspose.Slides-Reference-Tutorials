@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolorowanie wykresów za pomocą Aspose.Slides dla .NET
-
 
 tym przewodniku krok po kroku przeprowadzimy Cię przez proces dodawania koloru do punktów danych na wykresie przy użyciu Aspose.Slides dla .NET. Aspose.Slides to potężna biblioteka do pracy z prezentacjami PowerPoint w aplikacjach .NET. Dodanie koloru do punktów danych na wykresie może sprawić, że Twoje prezentacje będą bardziej atrakcyjne wizualnie i łatwiejsze do zrozumienia.
 
@@ -39,7 +32,6 @@ Zanim zaczniesz pracować z Aspose.Slides dla .NET, musisz zaimportować niezbę
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 tym przykładzie dodamy kolor do punktów danych na wykresie, korzystając z wykresu słonecznego.
 
@@ -123,11 +115,3 @@ Dodawanie kolorów do punktów danych na wykresie to skuteczny sposób na uczyni
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Slides dla platformy .NET?
    Aby uzyskać wsparcie i wziąć udział w dyskusjach, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή έγχρωμων εικόνων σε ασπρόμαυρο TIFF χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ using (Presentation presentation = new Presentation(presentationName))
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για .NET και ξεκλειδώστε ισχυρές δυνατότητες επεξεργασίας εικόνας για τις εφαρμογές σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

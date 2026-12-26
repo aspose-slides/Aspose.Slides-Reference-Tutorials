@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучение линий тренда диаграммы в Aspose.Slides для .NET
-
 
 В мире визуализации и представления данных включение диаграмм может быть мощным способом эффективной передачи информации. Aspose.Slides для .NET предоставляет богатый набор инструментов для работы с диаграммами, включая возможность добавлять линии тренда к вашим диаграммам. В этом руководстве мы углубимся в процесс добавления линий тренда к диаграмме шаг за шагом с помощью Aspose.Slides для .NET. 
 
@@ -153,11 +146,3 @@ Aspose.Slides для .NET — это универсальная библиоте
 
 ### Нужна ли мне временная лицензия для Aspose.Slides для .NET?
 Вы можете получить временную лицензию на Aspose.Slides для .NET по адресу [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

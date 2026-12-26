@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit průhlednost stínu textu v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -36,7 +31,6 @@ Než začnete s kódováním, ujistěte se, že:
 - Vývojové prostředí s podporou C#, například Visual Studio.
 - .NET Core nebo .NET Framework, v závislosti na potřebách vašeho projektu.
   
-
 ### Předpoklady znalostí
 - Základní znalost programování v C# a principů objektově orientovaného programování.
 - Zkušenosti s programovou prací s PowerPointovými soubory jsou výhodou, ale nejsou povinné.
@@ -83,11 +77,3 @@ Načtěte soubor PowerPoint pomocí Aspose.Slides pro .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

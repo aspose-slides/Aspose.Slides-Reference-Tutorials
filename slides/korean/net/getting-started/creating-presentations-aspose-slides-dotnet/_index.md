@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션을 만드는 방법: 종합 가이드
 
 ## 소개
@@ -149,11 +144,3 @@ Aspose.Slides for .NET을 사용하여 디렉터리를 설정하고 프레젠테
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 .NET용 Aspose.Slides를 완벽하게 익히고 프레젠테이션 자동화 역량을 강화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

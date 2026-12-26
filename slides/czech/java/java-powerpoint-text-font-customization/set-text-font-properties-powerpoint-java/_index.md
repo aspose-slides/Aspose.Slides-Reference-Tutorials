@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastností písma textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -93,11 +87,3 @@ Ano, Aspose.Slides můžete použít pro práci s šablonami PowerPointu.
 Ano, Aspose.Slides umožňuje export prezentací do různých formátů včetně PDF.
 ### Kde najdu další pomoc a podporu pro Aspose.Slides?
 Návštěva [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a vedení komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

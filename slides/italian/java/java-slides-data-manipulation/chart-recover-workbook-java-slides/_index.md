@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupera cartella di lavoro del grafico in Java Slides
-
 
 ## Introduzione al recupero del grafico della cartella di lavoro in Java Slides
 
@@ -117,11 +110,3 @@ Assolutamente sì! Aspose.Slides per Java è una potente libreria per l'automazi
 ### Come posso accedere ad ulteriore documentazione per Aspose.Slides per Java?
 
 Per documentazione dettagliata e riferimenti su Aspose.Slides per Java, visitare la pagina della documentazione all'indirizzo [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

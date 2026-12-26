@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 활용한 SmartArt 제작 및 조작 마스터하기
 
 ## 소개
@@ -160,11 +155,3 @@ Aspose.Slides for .NET을 사용하여 SmartArt 그래픽을 만들고 조작하
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드가 프레젠테이션에 멋진 SmartArt 그래픽을 만드는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

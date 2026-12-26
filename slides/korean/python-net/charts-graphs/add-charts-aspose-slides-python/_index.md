@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 슬라이드에 차트를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -214,11 +209,3 @@ Aspose.Slides는 .NET, Java, C++ 등 다양한 플랫폼에서 사용할 수 있
 - **선적 서류 비치**: [Aspose 문서](https://reference.aspose.com/slides/python-net/)
 - **다운로드**: [Aspose 릴리스](https://releases.aspose.com/slides/python-net/)
 - **구입**: [Aspose 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

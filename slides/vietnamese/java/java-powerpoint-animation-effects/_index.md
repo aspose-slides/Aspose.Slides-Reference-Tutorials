@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng và hoạt ảnh Java PowerPoint
 
 ## Giới thiệu
@@ -43,11 +37,3 @@ Tìm hiểu cách dễ dàng áp dụng hiệu ứng đổ bóng ngoài trong b�
 Tìm hiểu cách áp dụng hiệu ứng đổ bóng bên trong cho hình dạng trong bản trình bày Java PowerPoint bằng Aspose.Slides. Cải thiện slide của bạn bằng hướng dẫn từng bước này.
 ### [Áp dụng Outer Shadow trong PowerPoint bằng Java](./apply-outer-shadow-powerpoint-java/)
 Tìm hiểu cách áp dụng hiệu ứng bóng đổ bên ngoài trong PowerPoint bằng Java với Aspose.Slides. Tăng cường bài thuyết trình của bạn với chiều sâu và sức hấp dẫn trực quan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

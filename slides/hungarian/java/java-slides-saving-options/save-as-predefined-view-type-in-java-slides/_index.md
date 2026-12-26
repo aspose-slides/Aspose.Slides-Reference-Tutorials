@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés előre definiált nézettípusként Java diákban
-
 
 ## Bevezetés a Mentés előre definiált nézettípusként funkcióba Java diákban
 
@@ -117,11 +110,3 @@ Igen, az Aspose.Slides Java-ban jól használható kötegelt feldolgozási felad
 ### Hol találok további információt és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides for Java programmal kapcsolatos átfogó dokumentációért és referenciákért kérjük, látogassa meg a dokumentációs weboldalt: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

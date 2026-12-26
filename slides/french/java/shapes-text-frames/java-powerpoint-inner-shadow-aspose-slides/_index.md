@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Java PowerPoint : Appliquer une ombre intérieure au texte avec Aspose.Slides
 
 ## Introduction
@@ -192,11 +187,3 @@ A : Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides
 - **Documentation**: Explorez des conseils détaillés sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués](https://releases.aspose.com/slides/java/).
 - **Achat**: Acquérir une licence directement via [Page d'achat d'Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

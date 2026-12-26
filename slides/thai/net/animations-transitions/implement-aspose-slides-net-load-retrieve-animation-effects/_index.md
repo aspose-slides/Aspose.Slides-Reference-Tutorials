@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีใช้ Aspose.Slides สำหรับ .NET: โหลดและดึงเอฟเฟ็กต์แอนิเมชันในงานนำเสนอ PowerPoint
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การนำเสนอถือเป็นเครื่องมือสำคัญในการถ่ายทอดข้อมูลอย่างมีประสิทธิภาพ อย่างไรก็ตาม การจัดการและปรับเปลี่ยนการนำเสนอเหล่านี้ด้วยโปรแกรมอาจเป็นเรื่องท้าทาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ .NET เพื่อโหลดการนำเสนอ PowerPoint และดึงเอฟเฟ็กต์แอนิเมชันจากรูปร่างต่างๆ ซึ่งจะทำให้เวิร์กโฟลว์ของคุณราบรื่นขึ้นและปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการการนำเสนอ
@@ -169,11 +164,3 @@ IEffect[] masterShapeEffects = slide.LayoutSlide.MasterSlide.Timeline.MainSequen
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้ช่วยให้คุณมีเครื่องมือและความรู้เพื่อใช้ Aspose.Slides สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

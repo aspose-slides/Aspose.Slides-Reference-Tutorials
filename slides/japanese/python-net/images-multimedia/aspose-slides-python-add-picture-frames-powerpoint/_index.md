@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ライブラリを使用して PowerPoint に画像フレームを追加およびフォーマットする
 
 ## 導入
@@ -196,11 +191,3 @@ Aspose.Slides for Python を使って、PowerPoint に図枠を追加し、書�
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/python-net/).
 - **購入**延長使用のライセンスを購入することを検討してください [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**無料トライアルまたは一時ライセンスを使用して Aspose.Slides をテストしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

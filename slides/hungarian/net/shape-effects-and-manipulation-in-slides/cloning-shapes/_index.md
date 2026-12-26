@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok klónozása prezentációs diákon az Aspose.Slides segítségével
-
 
 ## Bevezetés
 
@@ -105,11 +98,3 @@ A klónozott alakzatok megőrzik a forrásalakzatból származó interakcióikat
 ## Következtetés
 
 Az Aspose.Slides segítségével a prezentációs diákon található alakzatok klónozásának erejének felszabadítása a kreatív lehetőségek világát nyitja meg mind a tartalomkészítők, mind a fejlesztők számára. Ez az útmutató végigvezetett a folyamaton, a telepítéstől a speciális testreszabásig, és megadja a szükséges eszközöket ahhoz, hogy prezentációid kiemelkedőek legyenek. Az Aspose.Slides segítségével egyszerűsítheted a munkafolyamatodat, és könnyedén életre keltheted prezentációs elképzeléseidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

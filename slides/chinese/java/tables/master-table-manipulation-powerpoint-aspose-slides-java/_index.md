@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的表格操作
 
 ## 介绍
@@ -249,11 +244,3 @@ public class SavePresentationToFile {
 - **数据分析演示**：高效显示复杂数据集。
 
 通过自动执行这些任务，您可以节省时间并确保演示文稿的一致性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be számformátumokat a diagram adatpontjaiban az Aspose.Slides for Java használatával?
 
 Nehezen tudod formázni a diagramok adatpontjait Java használatával? Akár prezentációkat készítesz, akár pontos számformátumokra van szükséged, ez az oktatóanyag végigvezet a diagram adatpontjainak beállításán és testreszabásán az Aspose.Slides segítségével. 
@@ -215,11 +210,3 @@ Készen állsz mélyebbre merülni? Tekints meg további forrásokat:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató hasznos volt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

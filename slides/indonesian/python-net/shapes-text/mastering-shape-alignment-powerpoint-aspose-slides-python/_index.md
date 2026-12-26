@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyelarasan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -236,11 +231,3 @@ A: Ya, Anda dapat menyelaraskan bentuk secara vertikal maupun horizontal, baik s
 
 **Q3: Apakah ada versi gratis yang tersedia?**
 A: Aspose.Slides menawarkan lisensi uji coba gratis untuk menjelajahi fitur-fiturnya. Untuk penggunaan jangka panjang, sebaiknya beli lisensi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

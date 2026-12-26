@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: การจัดรูปแบบเซลล์ตารางหลักใน PowerPoint
 
 ## วิธีตั้งค่าความสูงของฟอนต์ การจัดตำแหน่งข้อความ และประเภทแนวตั้งของเซลล์ตารางโดยใช้ Aspose.Slides สำหรับ Java
@@ -213,11 +208,3 @@ someTable.setTextFormat(textFrameFormat); // ใช้รูปแบบนี�
 
 1. **ฉันจะเปลี่ยนขนาดแบบอักษรสำหรับข้อความทั้งหมดในเซลล์ตารางได้อย่างไร**
    - ใช้ `PortionFormat.setFontHeight()` เพื่อตั้งค่าความสูงของฟอนต์ที่ต้องการในทุกเซลล์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

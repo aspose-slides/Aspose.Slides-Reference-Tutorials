@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET PowerPoint 튜토리얼을 통한 Python 활용: Python용 Aspose.Slides 마스터하기(2025년 가이드)
 
 ## .NET을 통해 Python을 위한 Aspose.Slides를 선택해야 하는 이유는 무엇일까요? 완벽한 튜토리얼 리소스
@@ -125,11 +119,3 @@ pip install aspose-slides
 - **최신 소식을 받아보세요** 우리와 함께 [블로그](https://blog.aspose.com/category/slides/) 최신 기능과 개발 팁을 제공합니다
 
 지금 당장 .NET을 통한 Python용 Aspose.Slides로 여정을 시작하고 프로그래밍 방식으로 PowerPoint 프레젠테이션을 만들고 관리하는 방식을 혁신하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

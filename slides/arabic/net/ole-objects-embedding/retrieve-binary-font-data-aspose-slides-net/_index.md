@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج بيانات الخط الثنائي من PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل سبق لك أن احتجت إلى استخراج بيانات الخطوط مباشرةً من عروض PowerPoint التقديمية؟ سواءً لإنشاء تصاميم مخصصة أو لضمان الاتساق بين المستندات، فإن استرداد بيانات الخطوط الثنائية يُعدّ أمرًا بالغ الأهمية. يستفيد هذا البرنامج التعليمي من قوة **Aspose.Slides لـ .NET** لتحقيق هذه المهمة بسهولة.
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **يدعم**: [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 انطلق في رحلتك للاستفادة القصوى من إمكانات العروض التقديمية مع Aspose.Slides لـ .NET. جرّب تطبيق هذه التقنيات اليوم واكتشف إمكانيات جديدة في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

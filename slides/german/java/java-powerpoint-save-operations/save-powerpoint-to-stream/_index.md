@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint zum Streamen speichern
 
 ## Einführung
@@ -73,11 +67,3 @@ Absolut! Mit Aspose.Slides für Java können Sie Folienlayouts bearbeiten, Theme
 Ja, Sie können eine kostenlose Testversion herunterladen von der [Webseite](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Slides für Java?
 Technische Hilfe und Community-Support erhalten Sie auf der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

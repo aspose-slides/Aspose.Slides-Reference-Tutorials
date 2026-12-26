@@ -65,10 +65,6 @@ url: /zh/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中以编程方式创建演示文稿：使用 Aspose.Slides 自动化 PowerPoint 过渡
 
 ## 介绍
@@ -267,11 +263,3 @@ A: 对于大批量自动化，建议使用 **temporary license** 进行评估或
 - [添加幻灯片过渡 – Aspose.Slides for Java 教程](/slides/java/animations-transitions/)
 - [如何在 Java 中使用 Aspose.Slides 创建演示文稿过渡](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [如何在 Java 中使用 Aspose.Slides 创建动画 PowerPoint - 轻松加载和动画演示文稿](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

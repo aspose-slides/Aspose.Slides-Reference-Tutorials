@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint megjegyzések és áttekintési funkciók – oktatóanyagok az Aspose.Slides Java-hoz
 
 Hozzászólásaink és áttekintő oktatóanyagaink bemutatják, hogyan valósíthat meg együttműködési funkciókat PowerPoint dokumentumokban az Aspose.Slides for Java használatával. Ezek a lépésről lépésre szóló útmutatók a megjegyzések létrehozását és kezelését, az áttekintő munkafolyamatok megvalósítását, a megjegyzések láthatóságának szabályozását és a jelölési funkciók programozott használatát ismertetik. Minden oktatóanyag gyakorlati Java kódpéldákat tartalmaz, amelyek bemutatják, hogyan javíthatja prezentációit együttműködési annotációs képességekkel a csapatáttekintő folyamatok támogatása érdekében.
@@ -32,11 +27,3 @@ Tanuld meg, hogyan adhatsz hozzá és távolíthatsz el hatékonyan megjegyzése
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

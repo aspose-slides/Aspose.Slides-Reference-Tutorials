@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中设置本地字体高度值
 
 ## 介绍
@@ -73,11 +67,3 @@ Aspose.Slides for Java 是一个功能强大的 API，用于以编程方式操�
 如需支持，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
 ### 我可以在哪里购买 Aspose.Slides for Java 的许可证？
 您可以购买许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

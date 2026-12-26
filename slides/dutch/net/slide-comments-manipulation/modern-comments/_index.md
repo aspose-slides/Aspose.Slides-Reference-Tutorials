@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modern commentaarbeheer met Aspose.Slides
-
 
 Aspose.Slides voor .NET is een krachtige bibliotheek waarmee ontwikkelaars programmatisch met PowerPoint-presentaties kunnen werken. Een van de functies is modern commentaarbeheer, waarmee u naadloos commentaar in uw presentaties kunt toevoegen, wijzigen en ermee kunt werken. In deze stapsgewijze handleiding leiden we u door het proces van het beheren van modern commentaar met Aspose.Slides voor .NET.
 
@@ -117,11 +110,3 @@ U kunt moderne opmerkingen programmatisch bijwerken of verwijderen door de opmer
 ### 5. Kan ik Aspose.Slides voor .NET uitproberen voordat ik het koop?
 
 Zeker! Je kunt een gratis proefversie van Aspose.Slides voor .NET downloaden via [gratis proeflink](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ màu tô tự động cho chuỗi biểu đồ .NET với Aspose.Slides
 
 ## Giới thiệu
@@ -108,11 +103,3 @@ Lưu bản trình bày với cấu hình biểu đồ mới:
 ```csharp
 // Lưu ở định dạng PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

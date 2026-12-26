@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 中的 Aspose.Slides 从 PowerPoint 演示文稿中提取和保存字体
 
 ## 介绍
@@ -163,11 +158,3 @@ with open("YOUR_OUTPUT_DIRECTORY/" + fonts[0].font_name + ".ttf", "wb") as f:
 - [获取支持](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您就可以使用 Aspose.Slides for Python 深入探索 PowerPoint 操作的世界。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

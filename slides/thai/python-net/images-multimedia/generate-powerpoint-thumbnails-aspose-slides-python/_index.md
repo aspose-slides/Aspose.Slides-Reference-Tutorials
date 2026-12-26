@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างภาพขนาดย่อของสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -145,11 +140,3 @@ img.save(output_directory + "thumbnail_from_slide_out.jpg", slides.ImageFormat.J
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides สำหรับ Python เพื่อปลดล็อคศักยภาพใหม่ ๆ ในโครงการการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

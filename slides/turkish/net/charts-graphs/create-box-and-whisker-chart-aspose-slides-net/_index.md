@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Kutu ve Bıyık Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -172,11 +167,3 @@ Sizin emin olun `dataDir` path doğrudur ve uygulamanızın yürütme bağlamın
 - **Satın almak:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

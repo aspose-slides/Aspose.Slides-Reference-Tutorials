@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でカスタムの星型ジオメトリをプレゼンテーション用に作成する
 
 ## 導入
@@ -203,11 +198,3 @@ Aspose.Slides の機能をさらに探求するには、アニメーションや
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 プレゼンテーションでカスタムジオメトリを作成してみませんか? 今すぐ Aspose.Slides for Python を使い始めましょう!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

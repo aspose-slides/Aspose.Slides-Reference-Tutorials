@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中按字母制作动画文本
 
 Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式在 PowerPoint 演示文稿中创建高级动画。此示例演示了如何创建逐字逐句显示的文本动画，并可自定义每个字母出现的时间间隔。
@@ -19,11 +13,6 @@ Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式在 Po
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装 Aspose.Slides for .NET：
@@ -42,11 +31,3 @@ Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式在 Po
 
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

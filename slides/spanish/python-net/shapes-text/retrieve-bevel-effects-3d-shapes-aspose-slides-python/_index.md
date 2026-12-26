@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar propiedades de efecto biselado de formas 3D con Aspose.Slides para Python
 
 ## Introducción
@@ -158,11 +153,3 @@ Este tutorial le permitió administrar las propiedades de bisel en formas 3D en 
 - **Prueba gratuita**: [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

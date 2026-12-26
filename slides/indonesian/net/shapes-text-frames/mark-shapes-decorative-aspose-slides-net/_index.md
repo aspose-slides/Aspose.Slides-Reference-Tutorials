@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menandai Bentuk sebagai Dekoratif di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Mengapa tidak mencoba menerapkan solusi ini dalam proyek presentasi Anda berikut
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan Anda dengan Aspose.Slides untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

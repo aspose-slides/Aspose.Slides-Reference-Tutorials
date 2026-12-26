@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te ActiveX Denetimini Yönetme
 
 ActiveX denetimleri, PowerPoint sunumlarınızın işlevselliğini ve etkileşimini artırabilecek güçlü öğelerdir. Bu denetimler, multimedya oynatıcılar, veri girişi formları ve daha fazlası gibi nesneleri doğrudan slaytlarınıza yerleştirmenize ve düzenlemenize olanak tanır. Bu makalede, PowerPoint'te ActiveX denetimlerinin, .NET uygulamalarınızda PowerPoint dosyalarının sorunsuz entegrasyonunu ve düzenlemesini sağlayan çok yönlü bir kitaplık olan Aspose.Slides for .NET kullanarak nasıl yönetileceğini inceleyeceğiz.
@@ -157,11 +151,3 @@ Kesinlikle, ActiveX denetimlerinin görünümünü özelleştirebilirsiniz. `Set
 ### Bir slayttan ActiveX denetimini kaldırabilir miyim?
 
 Evet, bir slayttan ActiveX denetimini kaldırmak için şunu kullanabilirsiniz: `Remove` yöntemi `Shapes` koleksiyon. Referansı şuraya geçirin: `IOleObjectFrame` kontrolü bir argüman olarak temsil etmek `Remove` yöntemi uygulanacaktır ve kontrol slayttan kaldırılacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chỉnh sửa hình dạng PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Hãy thử áp dụng những gì bạn đã học vào một dự án thực t�
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
 - **Mua và cấp phép**Thăm nom [Mua Aspose](https://purchase.aspose.com/buy) để có các lựa chọn cấp phép.
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận hoặc đặt câu hỏi tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

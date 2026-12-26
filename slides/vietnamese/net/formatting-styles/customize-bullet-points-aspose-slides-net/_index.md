@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh các điểm đánh dấu trong Slides với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải xuống:** [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Mua:** [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

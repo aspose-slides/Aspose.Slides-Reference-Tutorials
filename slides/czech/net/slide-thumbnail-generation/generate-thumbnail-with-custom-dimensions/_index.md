@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování miniatur ve slidech s vlastními rozměry
-
 
 Vytváření vlastních miniatur vašich prezentací v PowerPointu může být cenným přínosem, ať už vytváříte interaktivní aplikaci, vylepšujete uživatelský zážitek nebo optimalizujete obsah pro různé platformy. V tomto tutoriálu vás provedeme procesem generování vlastních miniatur z prezentací v PowerPointu pomocí knihovny Aspose.Slides pro .NET. Tato výkonná knihovna umožňuje programově manipulovat, převádět a vylepšovat soubory PowerPointu v aplikacích .NET.
 
@@ -123,11 +116,3 @@ I když je znalost programování v .NET výhodou, Aspose.Slides pro .NET poskyt
 
 ### Je k dispozici technická podpora pro Aspose.Slides pro .NET?
 Ano, máte přístup k technické podpoře a komunitním fórům [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

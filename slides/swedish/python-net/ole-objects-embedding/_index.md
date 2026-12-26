@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE-objekt och inbäddat innehållshandledning för Aspose.Slides Python
 
 Våra handledningar för OLE-objekt visar hur man arbetar med inbäddat innehåll i PowerPoint-presentationer med Aspose.Slides för Python. Dessa omfattande guider täcker hur man infogar Excel-kalkylblad, Word-dokument och andra filtyper som inbäddade objekt, hanterar länkade filer och kontrollerar objektbeteende programmatiskt. Varje handledning innehåller praktiska Python-kodexempel för vanliga inbäddningsscenarier, vilket hjälper dig att bygga innehållsrika presentationer som sömlöst integrerar innehåll från flera källor.
@@ -47,11 +42,3 @@ Lär dig hur du ändrar textboxtext, knapptexter och bilder i PowerPoint med hj�
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

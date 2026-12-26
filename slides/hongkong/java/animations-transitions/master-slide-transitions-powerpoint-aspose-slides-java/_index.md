@@ -73,10 +73,6 @@ url: /zh-hant/java/animations-transitions/master-slide-transitions-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 儲存含轉場效果的 PowerPoint
 ## 步驟說明
 
@@ -259,10 +255,3 @@ A: 確認投影片索引存在（例如，當只有兩張投影片時避免存�
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 投影片設定轉場](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - 在 Java 中掌握進階投影片動畫](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint library: 使用 Aspose.Slides 的投影片轉場](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

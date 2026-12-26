@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Establecer el diseño del área de trazado de un gráfico en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -150,11 +145,3 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere experimen
 - **Foro de soporte**:Interactúe con la comunidad y obtenga apoyo en [Foros de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con este tutorial, ya estás preparado para mejorar tus presentaciones con Aspose.Slides .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

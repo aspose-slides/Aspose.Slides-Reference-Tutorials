@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összetett objektumok létrehozása geometriai alakzatokban
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Igen, de licencet kell vásárolnia. További részleteket a következő helyen 
 Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol találok további dokumentációt és támogatást?
 Nézd meg a [dokumentáció](https://reference.aspose.com/slides/java/) és [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krachtige grafiekanimaties met Aspose.Slides voor .NET
-
 
 In de wereld van presentaties kunnen animaties je content tot leven brengen, vooral bij grafieken. Aspose.Slides voor .NET biedt een scala aan krachtige functies waarmee je verbluffende animaties voor je grafieken kunt maken. In deze stapsgewijze handleiding leiden we je door het proces van het animeren van categorie-elementen in een grafiek met Aspose.Slides voor .NET.
 
@@ -131,12 +124,3 @@ U kunt een tijdelijke licentie voor Aspose.Slides voor .NET verkrijgen [hier](ht
 
 ### 5. Bestaat er een communityforum voor Aspose.Slides voor .NET-ondersteuning?
 Ja, er is een ondersteunend communityforum voor Aspose.Slides voor .NET [hier](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

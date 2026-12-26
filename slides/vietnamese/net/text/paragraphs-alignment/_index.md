@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn giữa văn bản trong slide PowerPoint với Aspose.Slides cho .NET
 
 Hướng dẫn này trình bày cách căn giữa văn bản theo chương trình trong các slide trình bày PowerPoint bằng Aspose.Slides cho .NET. Ví dụ cho thấy cách tải một bài thuyết trình hiện có, truy cập khung văn bản trong hình dạng, sửa đổi nội dung văn bản và áp dụng căn giữa cho các đoạn văn. Điều này hữu ích để tạo các bài thuyết trình được định dạng nhất quán hoặc để tự động hóa quá trình căn chỉnh văn bản trên nhiều slide.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -48,11 +37,3 @@ Hướng dẫn này trình bày cách căn giữa văn bản theo chương trìn
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

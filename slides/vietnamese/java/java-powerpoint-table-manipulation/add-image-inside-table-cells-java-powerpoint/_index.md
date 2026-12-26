@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào ô bảng trong Java PowerPoint
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Aspose.Slides hỗ trợ nhiều định dạng hình ảnh bao gồm JPEG, PNG,
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/slides/java/) để biết thêm thông tin chi tiết và ví dụ.
 ### Làm thế nào tôi có thể mua Aspose.Slides cho Java?
 Bạn có thể mua nó từ [Trang web Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

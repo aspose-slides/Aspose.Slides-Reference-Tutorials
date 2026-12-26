@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la formattazione delle diapositive in Aspose.Slides Java
 
 ## Introduzione
@@ -144,11 +139,3 @@ A5: Visita [Documentazione di Aspose.Slides](https://reference.aspose.com/slides
 - **Supporto**: [Forum della comunità](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per migliorare ulteriormente le tue competenze su Aspose.Slides e sfruttare al massimo le sue potenti funzionalità!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

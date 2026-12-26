@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k podřízeným uzlům SmartArt pomocí Aspose.Slides pro Javu: Podrobný průvodce
 
 ## Zavedení
@@ -176,11 +171,3 @@ A5: Ano, podporuje širokou škálu formátů PowerPointu z různých verzí, co
 ## Zdroje
 - **Dokumentace**: [Aspose.Slides pro referenční příručku Javy](https://reference.aspose.com/slides/java/)
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendu avec police de secours dans PowerPoint Java
 
 ## Introduction
@@ -96,11 +90,3 @@ Les polices de secours sont des polices alternatives utilisées lorsque la polic
 Oui, vous pouvez ajouter plusieurs règles de secours pour gérer différentes plages et polices Unicode.
 ### Où puis-je obtenir de l'aide pour Aspose.Slides ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Yerleşik Özelliklere Erişim
 
 ## giriiş
@@ -109,11 +103,3 @@ Evet, yerleşik özelliklerin yanı sıra Aspose.Slides for Java'yı kullanarak 
 Evet, kapsamlı dokümanları bulabilir ve destek forumlarına erişebilirsiniz. [Aspose web sitesi](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

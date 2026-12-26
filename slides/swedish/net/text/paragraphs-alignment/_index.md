@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centrera text i PowerPoint-bilder med Aspose.Slides för .NET
 
 Den här handledningen visar hur man programmatiskt centrerar text i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Exemplet visar hur man laddar en befintlig presentation, öppnar textramar i former, ändrar textinnehåll och tillämpar centreringsjustering på stycken. Detta är användbart för att skapa konsekvent formaterade presentationer eller för att automatisera processen för textjustering över flera bilder.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera via NuGet-pakethanteraren:
@@ -48,11 +37,3 @@ Den här handledningen visar hur man programmatiskt centrerar text i PowerPoint-
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

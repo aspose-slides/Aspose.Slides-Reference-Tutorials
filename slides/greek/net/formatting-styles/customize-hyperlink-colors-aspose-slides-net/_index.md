@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Προσαρμογή χρωμάτων υπερσυνδέσμων στο PowerPoint
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ shape2.TextFrame.Paragraphs[0].Portions[0].PortionFormat.HyperlinkClick = new Hy
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις του PowerPoint σας με ζωντανούς υπερσυνδέσμους χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

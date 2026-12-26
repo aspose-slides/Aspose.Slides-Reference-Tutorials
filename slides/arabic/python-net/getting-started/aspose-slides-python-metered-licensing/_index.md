@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ الترخيص المقنن في Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -182,11 +177,3 @@ A5: تحقق من المفاتيح وتأكد من إدخالها بشكل صح�
 - **نسخة تجريبية مجانية:** جربه من [صفحة الإصدارات](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة:** تقدم بطلبك في [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** انضم إلى المناقشات على [منتديات دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

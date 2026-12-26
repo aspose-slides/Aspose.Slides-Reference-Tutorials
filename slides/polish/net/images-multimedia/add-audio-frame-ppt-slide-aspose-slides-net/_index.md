@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać ramkę audio do slajdu programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Wypróbuj bezpłatną wersję próbną:** [Zacznij tutaj](https://releases.aspose.com/slides/net/)
 - **Wniosek o licencję tymczasową:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

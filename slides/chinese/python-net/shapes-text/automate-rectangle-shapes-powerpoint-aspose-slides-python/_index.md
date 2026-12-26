@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和格式化矩形
 ## 介绍
 您是否曾遇到过需要在 PowerPoint 演示文稿中快速添加自定义形状，但却苦于缺乏自动化功能的情况？如果您厌倦了逐张幻灯片手动设置矩形格式，那么本教程可以帮助您。利用“Aspose.Slides for Python”，我们将仅用几行代码即可自动添加和设置矩形形状的样式。学习本指南后，您将掌握：
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

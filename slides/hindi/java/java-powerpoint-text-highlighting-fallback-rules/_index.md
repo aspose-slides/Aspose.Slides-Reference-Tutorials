@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेक्स्ट हाइलाइटिंग और फ़ॉलबैक नियम
-
 
 ## परिचय
 
@@ -34,11 +27,3 @@
 Aspose.Slides for Java का उपयोग करके PowerPoint में टेक्स्ट हाइलाइट करना सीखें। हमारे विस्तृत गाइड के साथ आसानी से प्रेजेंटेशन को स्वचालित और बेहतर बनाएँ।
 ### [जावा पावरपॉइंट में फ़ॉलबैक नियम संग्रह](./fallback-rules-collection-java-powerpoint/)
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में फ़ॉन्ट फ़ॉलबैक नियमों को प्रबंधित करना सीखें। सभी डिवाइस में सहजता से संगतता बढ़ाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

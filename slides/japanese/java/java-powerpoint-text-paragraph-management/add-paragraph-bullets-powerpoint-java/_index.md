@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointに段落の箇条書きを追加する
 
 ## 導入
@@ -97,11 +91,3 @@ Aspose.Slides for Java を使えば、PowerPoint に段落の箇条書きを簡�
 はい、Aspose.Slides は Java 11 以降のバージョンをサポートしています。
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 訪問 [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/) 包括的なガイドと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

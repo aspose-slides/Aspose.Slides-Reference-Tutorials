@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 프레젠테이션 변환: Aspose.Slides .NET을 사용하여 SVG 이미지를 모양 그룹으로 변환
 
 ## 소개
@@ -30,7 +25,6 @@
 ### 필수 라이브러리 및 종속성
 - **.NET용 Aspose.Slides**: 이 라이브러리는 PowerPoint 파일을 프로그래밍 방식으로 조작하는 데 필수적입니다. 21.7 이상 버전을 사용하세요.
   
-
 ### 환경 설정 요구 사항
 - C#을 지원하는 개발 환경(예: Visual Studio).
 - .NET 프로그래밍에 대한 기본 지식.
@@ -150,11 +144,3 @@ Aspose.Slides for .NET을 사용하여 SVG 이미지를 도형 그룹으로 변�
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/net/).
 - **구매 및 무료 체험**방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 라이센스 취득에 대한 자세한 내용은 여기를 참조하세요.
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

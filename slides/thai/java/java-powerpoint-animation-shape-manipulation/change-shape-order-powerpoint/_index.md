@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนลำดับรูปร่างใน PowerPoint
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ Aspose.Slides สำหรับ Java เป็น Java API สำหรับ�
 คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [หน้าดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases-aspose.com/).
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถค้นหาเอกสารรายละเอียดได้ที่ [หน้าเอกสาร Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

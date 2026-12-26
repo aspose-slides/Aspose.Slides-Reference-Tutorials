@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال الخطوط في Java PowerPoint
 
 ## مقدمة
@@ -98,11 +92,3 @@ if (pres != null) pres.dispose();
 
 ### هل الدعم الفني متاح لمستخدمي Aspose.Slides؟
 نعم، تقدم Aspose الدعم الفني الشامل لمستخدمي Aspose.Slides من خلال منتدياتها المخصصة، مما يوفر المساعدة والتوجيه للتنفيذ واستكشاف الأخطاء وإصلاحها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

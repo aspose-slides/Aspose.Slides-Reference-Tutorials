@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้การเชื่อมต่อรูปร่างด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Slides ช่วยให้คุณเชื่อมต่อรูป
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ไหน
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

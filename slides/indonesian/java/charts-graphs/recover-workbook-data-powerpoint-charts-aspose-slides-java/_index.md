@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memulihkan Data Buku Kerja dari Bagan PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memulihkan data buku kerja dari 
 - **Uji Coba Gratis**: [Coba Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

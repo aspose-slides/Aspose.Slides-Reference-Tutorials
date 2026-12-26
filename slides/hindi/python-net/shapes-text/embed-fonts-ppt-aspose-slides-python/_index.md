@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट प्रस्तुतियों में फ़ॉन्ट एम्बेड करें
 
 ## परिचय
@@ -146,11 +141,3 @@ A5: फ़ॉन्ट एम्बेडिंग सुविधा Aspose.Sli
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों का लाभ उठाकर, आप अपने कौशल को बढ़ा सकते हैं और पायथन के लिए Aspose.Slides का पूरी क्षमता से उपयोग कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

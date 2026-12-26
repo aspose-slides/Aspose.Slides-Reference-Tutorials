@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regelbaserade teckensnittsersättningar i Java PowerPoint
 
 ## Introduktion
@@ -85,11 +79,3 @@ Ja, Aspose.Slides låter utvecklare definiera anpassade regler för teckensnitts
 Ja, Aspose.Slides erbjuder robust stöd för Java-applikationer, vilket möjliggör sömlös integration och manipulation av PowerPoint-filer.
 ### Var kan jag hitta fler resurser och support för Aspose.Slides?
 För ytterligare resurser, dokumentation och support, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

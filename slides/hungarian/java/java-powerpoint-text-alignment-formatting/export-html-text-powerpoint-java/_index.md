@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML szöveg exportálása PowerPointban Java használatával
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Igen, index vagy tartomány szerint is megadhatja a diákat az exportálási mű
 Igen, érvényes licencre van szüksége az Aspose.Slides kereskedelmi alkalmazásokban való használatához.
 ### Hol találok további példákat és dokumentációt az Aspose.Slides-hez?
 Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

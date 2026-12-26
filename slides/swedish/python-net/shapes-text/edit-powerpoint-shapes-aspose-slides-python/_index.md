@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Redigera PowerPoint-former med Aspose.Slides för Python
 
 ## Introduktion
@@ -204,11 +199,3 @@ Försök att tillämpa det du lärt dig i ett verkligt projekt eller skapa din e
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köp och licensiering**Besök [Aspose-köp](https://purchase.aspose.com/buy) för licensalternativ.
 - **Supportforum**Delta i diskussioner eller ställ frågor på [Aspose-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

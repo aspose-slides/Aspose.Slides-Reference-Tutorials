@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint でピタゴラスの定理を実装する方法
 
 ## 導入
@@ -180,11 +175,3 @@ A5: 訪問 [Aspose のサポートフォーラム](https://forum.aspose.com/c/sl
 - **ライセンスを購入する**： 訪問 [購入ページ](https://purchase.aspose.com/buy) ライセンスの詳細については、こちらをご覧ください。
 - **無料トライアル**探索を始める [Asposeの無料トライアル](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**一時ライセンスを取得する [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

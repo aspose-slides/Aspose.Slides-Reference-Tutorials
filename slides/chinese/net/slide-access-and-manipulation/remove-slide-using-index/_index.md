@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按顺序索引擦除幻灯片
-
 
 ## 通过顺序索引擦除幻灯片的介绍
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### 如何了解有关 Aspose.Slides for .NET 的更多信息？
 
 您可以在以下位置探索 Aspose.Slides for .NET 的详细文档和 API 参考 [文档页面](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

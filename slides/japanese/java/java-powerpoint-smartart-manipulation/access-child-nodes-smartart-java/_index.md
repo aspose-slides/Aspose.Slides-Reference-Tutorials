@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してSmartArtの子ノードにアクセスする
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slides for Javaは無料トライアルを提供しています。継続�
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java で開発するのに最適な IDE は何ですか?
 IntelliJ IDEA と Eclipse は、Aspose.Slides for Java と連携する人気の IDE です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

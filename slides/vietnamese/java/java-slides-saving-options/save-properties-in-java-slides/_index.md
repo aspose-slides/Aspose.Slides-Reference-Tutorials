@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Thuộc tính trong Java Slides
-
 
 ## Giới thiệu về Lưu Thuộc tính trong Java Slides
 
@@ -178,11 +171,3 @@ finally {
 ### Làm thế nào tôi có thể tìm hiểu thêm về Aspose.Slides for Java và các tính năng của nó?
 
 Bạn có thể khám phá tài liệu Aspose.Slides cho Java tại [đây](https://docs.aspose.com/slides/java/) để biết thông tin chi tiết, hướng dẫn và ví dụ về cách sử dụng thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

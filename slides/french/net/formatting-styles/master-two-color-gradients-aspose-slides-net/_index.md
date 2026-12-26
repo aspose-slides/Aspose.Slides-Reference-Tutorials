@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer des dégradés bicolores dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Essayez de mettre en œuvre ces étapes dans votre prochain projet pour voir ave
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour maîtriser l'automatisation des présentations avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

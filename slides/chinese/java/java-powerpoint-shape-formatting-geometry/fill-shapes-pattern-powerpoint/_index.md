@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中使用图案填充形状
 
 ## 介绍
@@ -102,11 +96,3 @@ Aspose.Slides for Java 是一个强大的 API，允许开发人员在 Java 应�
 是的，Aspose.Slides for Java 允许您打开、编辑和保存现有的 PowerPoint 演示文稿。
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 您可以从 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro PowerPoint SmartArt a diagramy v Aspose.Slides v Pythonu
 
 Zvládněte tvorbu vizuálních diagramů s našimi podrobnými tutoriály Aspose.Slides SmartArt pro Python. Tyto podrobné návody ukazují, jak generovat různé typy SmartArt, přizpůsobovat prvky diagramů, implementovat organizační schémata a programově vytvářet vizualizace procesů. Každý tutoriál obsahuje kompletní příklady kódu v Pythonu pro práci s těmito výkonnými funkcemi PowerPointu, které vám pomohou vytvářet prezentace, které efektivně sdělují složité vztahy a hierarchické informace prostřednictvím vizuálních diagramů.
@@ -86,11 +81,3 @@ Naučte se, jak změnit text uzlu SmartArt v prezentacích PowerPointu pomocí P
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

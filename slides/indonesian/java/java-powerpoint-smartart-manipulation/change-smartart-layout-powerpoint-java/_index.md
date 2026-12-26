@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Tata Letak SmartArt di PowerPoint dengan Java
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Ya, Aspose.Slides tersedia untuk berbagai bahasa pemrograman, termasuk .NET, Pyt
 Tentu saja, Anda dapat membuat grafik SmartArt secara terprogram atau memodifikasi grafik yang sudah ada untuk memenuhi kebutuhan Anda.
 ### Apakah ada forum komunitas tempat saya dapat mencari bantuan mengenai Aspose.Slides?
 Ya, Anda dapat mengunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan dan terlibat dengan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

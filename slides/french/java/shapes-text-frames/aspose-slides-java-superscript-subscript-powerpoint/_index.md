@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les exposants et les indices dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -219,12 +214,3 @@ Prêt à donner une nouvelle dimension à vos présentations ? Commencez à app
 ## Ressources supplémentaires
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Guide de configuration de l'environnement de développement Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

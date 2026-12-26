@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora e ritaglia l'audio in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -149,11 +144,3 @@ I prossimi passi includono l'esplorazione di funzionalità aggiuntive di Aspose.
   - Licenza temporanea: [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio per creare presentazioni dinamiche e multimediali con Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας σχήματος στο PowerPoint
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 Απολύτως! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides από [εδώ](https://releases.aspose.com/) για να αξιολογήσει τα χαρακτηριστικά και τις δυνατότητές του.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides;
 Εάν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε βοήθεια με το Aspose.Slides, μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

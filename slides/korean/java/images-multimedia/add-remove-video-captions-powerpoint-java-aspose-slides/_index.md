@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides를 사용하여 PowerPoint에서 비디오 캡션을 추가 및 제거하는 방법
 
 ## 소개
@@ -191,11 +186,3 @@ Java에서 비디오 및 캡션 데이터를 사용할 때 다음과 같은 모�
 
 ## 자원
 - [Aspose.Slides 문서](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

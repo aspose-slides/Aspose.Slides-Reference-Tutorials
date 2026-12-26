@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Erstellung und Bearbeitung von Diagrammreihen mit Aspose.Slides .NET für eine effektive Datenvisualisierung
 
 ## Einführung
@@ -152,11 +147,3 @@ Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Probieren
 - **Kostenlose Testversion**: Beginnen Sie mit einem Test [Hier](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: Besorgen Sie sich eines von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: Nehmen Sie an Diskussionen teil auf der [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

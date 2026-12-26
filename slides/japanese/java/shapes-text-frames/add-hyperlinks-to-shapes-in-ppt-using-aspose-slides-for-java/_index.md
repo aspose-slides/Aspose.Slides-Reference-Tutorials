@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の図形にハイパーリンクを追加する方法
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.Slides for Javaを使用してPowerPointの図形にハイパーリンク
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルがお役に立てば幸いです。コーディングとプレゼンテーションを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

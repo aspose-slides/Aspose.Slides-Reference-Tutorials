@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดเผยความมหัศจรรย์ของการดึงข้อมูลเอียงที่มีประสิทธิภาพในสไลด์
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 ใช่ คุณสามารถซื้อ Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://purchase.aspose.com/buy) เพื่อปลดล็อคคุณสมบัติพรีเมียมสำหรับโครงการเชิงพาณิชย์
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาในระหว่างการใช้งาน?
 ขอความช่วยเหลือจากชุมชน Aspose.Slides สำหรับ .NET บน [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) เพื่อการแก้ไขปัญหาที่รวดเร็วและมีประโยชน์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

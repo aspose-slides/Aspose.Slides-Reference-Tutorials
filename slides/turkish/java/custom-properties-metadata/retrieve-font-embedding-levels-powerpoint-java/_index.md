@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Kullanarak PowerPoint'te Ana Yazı Tipi Gömme Düzeyleri
 ## giriiş
 PowerPoint sunumlarını paylaşırken yazı tiplerinizin farklı aygıtlar ve platformlar arasında doğru şekilde görüntülenmesini sağlamak zor olabilir. Bu kılavuz, belge işleme için tasarlanmış güçlü bir kütüphane olan Aspose.Slides for Java'yı kullanarak bir PowerPoint dosyasının yazı tipi yerleştirme düzeylerinin nasıl alınacağını gösterir.
@@ -133,11 +128,3 @@ Java için Aspose.Slides ile çalışırken performansı optimize etmek için ş
 ## Çözüm
 Bu eğitimde, Aspose.Slides for Java'yı ve diğer font yönetim özelliklerini kullanarak PowerPoint'te font yerleştirme düzeyini nasıl alacağınızı öğrendiniz. Bu teknikleri anlayarak, sunumlarınızın farklı platformlarda tutarlı görünmesini ve lisanslama gereksinimlerine uymasını sağlayabilirsiniz.
 Daha detaylı keşif için Aspose.Slides'ın daha gelişmiş özelliklerini incelemeyi veya bu işlevselliği daha büyük belge işleme iş akışlarına entegre etmeyi deneyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

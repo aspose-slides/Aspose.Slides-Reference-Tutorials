@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de comentários de slides
-
 
 ## Introdução
 
@@ -35,11 +28,3 @@ Aprenda a aprimorar suas apresentações com elementos interativos adicionando c
 Adicione profundidade e interação às suas apresentações com a API Aspose.Slides. Aprenda a integrar comentários facilmente aos seus slides usando .NET. Aumente o engajamento e cative seu público.
 ### [Gerenciamento de comentários moderno](./modern-comments/)
 Aprimore os processos de colaboração e feedback com o gerenciamento moderno de comentários usando o Aspose.Slides. Aprenda a otimizar a comunicação em suas apresentações e maximizar a produtividade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

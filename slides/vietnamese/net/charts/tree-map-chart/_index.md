@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Tạo biểu đồ Treemap trong PowerPoint bằng Aspose.Slides
   
 Tạo biểu đồ Treemap trong PowerPoint có thể dễ dàng với Aspose.Slides for .NET. API mạnh mẽ này cho phép bạn thiết kế các bài thuyết trình trực quan tuyệt đẹp bằng mã. Trong hướng dẫn này, bạn sẽ học cách tạo biểu đồ Treemap với các nhánh, thân và lá phân cấp để biểu diễn dữ liệu hiệu quả. Cho dù bạn đang tạo báo cáo động hay trực quan hóa các tập dữ liệu phức tạp, Aspose.Slides đều giúp bạn thực hiện một cách đơn giản và hiệu quả. Làm theo hướng dẫn từng bước bên dưới để triển khai giải pháp này trong ứng dụng .NET của bạn.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt:  
 Để bắt đầu sử dụng Aspose.Slides cho .NET, hãy làm theo các bước sau:  
@@ -46,11 +34,3 @@ Tạo biểu đồ Treemap trong PowerPoint có thể dễ dàng với Aspose.Sl
 [Tài liệu tham khảo Aspose.Slides cho API .NET](https://reference.aspose.com/slides/net/)
 
 Để được hỗ trợ và giải đáp thắc mắc, hãy truy cập [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

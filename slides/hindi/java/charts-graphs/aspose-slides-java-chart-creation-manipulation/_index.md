@@ -60,11 +60,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides के साथ प्रस्तुतियों में एरिया चार्ट कैसे बनाएं
 
 ## परिचय
@@ -313,17 +308,8 @@ Aspose.Slides Java एक शक्तिशाली लाइब्रेर�
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [जावा में Aspose.Slides के साथ चार्ट कैसे बनाएं – चार्ट निर्माण और वैधता में महारत](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides for Java का उपयोग करके चार्ट के साथ प्रस्तुतियों को सहेजें: एक पूर्ण गाइड](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [जावा प्रस्तुतियों में डायनेमिक चार्ट बनाएं: Aspose.Slides के साथ बाहरी वर्कबुक को लिंक करना](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Slides를 사용하여 PowerPoint에서 마스터 모양 복제: 개발자 가이드
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 고급 기능을 살
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 이러한 지식을 갖추었으니, 전문가처럼 PowerPoint 프레젠테이션에서 모양을 복제해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

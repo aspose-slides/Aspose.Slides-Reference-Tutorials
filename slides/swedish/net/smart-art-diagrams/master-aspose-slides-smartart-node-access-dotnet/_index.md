@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides: SmartArt-nodåtkomst i .NET
 
 ## Introduktion
@@ -177,11 +172,3 @@ Du har lärt dig hur du laddar och navigerar i presentationer, öppnar SmartArt-
 - **Stöd**: [Aspose-forum för bilder](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för .NET för att höja dina möjligheter till presentationsautomation idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

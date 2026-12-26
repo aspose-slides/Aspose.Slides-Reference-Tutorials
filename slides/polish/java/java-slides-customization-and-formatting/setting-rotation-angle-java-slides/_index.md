@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie kąta obrotu w slajdach Java
-
 
 ## Wprowadzenie do ustawiania kąta obrotu w slajdach Java
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java oferuje różne opcje formatowania tytułów wykresów, w
 ### Czy można animować obrót tekstu w tytule osi wykresu?
 
 Tak, możesz dodawać efekty animacji do elementów tekstowych, w tym tytuły osi wykresu, używając Aspose.Slides dla Java. Zapoznaj się z dokumentacją, aby uzyskać informacje na temat dodawania animacji do prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

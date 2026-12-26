@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握簡報中的 3D 旋轉
 
 ## 介紹
@@ -68,11 +62,3 @@ pres.Save("Your Document Directory" + "Rotation_out.pptx", SaveFormat.Pptx);
 是的，您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 在哪裡可以找到 Aspose.Slides for .NET 的詳細文件？
 文件可用 [這裡](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

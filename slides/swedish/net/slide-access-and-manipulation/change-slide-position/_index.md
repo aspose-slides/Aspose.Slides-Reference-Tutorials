@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera bildposition i presentationen med Aspose.Slides
-
 
 Vill du omorganisera dina presentationsbilder och undrar hur du justerar deras positioner med Aspose.Slides för .NET? Den här steg-för-steg-guiden guidar dig genom processen och säkerställer att du förstår varje steg tydligt. Innan vi går in i handledningen ska vi gå igenom de förutsättningar och importnamnrymder du behöver för att komma igång.
 
@@ -119,11 +112,3 @@ Ja, Aspose.Slides för .NET erbjuder ett brett utbud av funktioner för att arbe
 ### 5. Kan jag prova Aspose.Slides för .NET innan jag köper det?
 
 Ja, du kan utforska en gratis testversion av Aspose.Slides för .NET på [Aspose.Slides för .NET Gratis provperiod](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

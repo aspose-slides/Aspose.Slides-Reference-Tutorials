@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مخططات PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -276,11 +271,3 @@ class Program
 ## خاتمة
 
 من خلال اتباع هذا الدليل الشامل، يمكنك إتقان إنشاء مخططات PowerPoint وتخصيصها باستخدام **Aspose.Slides لـ .NET**. لقد غطى هذا البرنامج التعليمي كل شيء بدءًا من إعداد البيئة الخاصة بك وحتى تحسين الصور المرئية للمخطط وحفظ العرض التقديمي الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

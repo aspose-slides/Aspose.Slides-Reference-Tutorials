@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्लाइड दृश्य और लेआउट हेरफेर
 
-
 सॉफ़्टवेयर डेवलपमेंट की दुनिया में, PowerPoint प्रेजेंटेशन को प्रोग्रामेटिक रूप से बनाना और उसमें हेरफेर करना एक आम ज़रूरत है। Aspose.Slides for .NET एक शक्तिशाली टूलकिट प्रदान करता है जो डेवलपर्स को PowerPoint फ़ाइलों के साथ सहजता से काम करने की अनुमति देता है। प्रेजेंटेशन के साथ काम करने का एक महत्वपूर्ण पहलू स्लाइड व्यू और लेआउट में हेरफेर है। इस गाइड में, हम स्लाइड व्यू और लेआउट को प्रबंधित करने के लिए Aspose.Slides for .NET का उपयोग करने की प्रक्रिया में गहराई से जाएँगे, चरण-दर-चरण निर्देश और कोड उदाहरण पेश करेंगे।
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -140,12 +132,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ## निष्कर्ष
 
 .NET के लिए Aspose.Slides प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों के साथ काम करने की प्रक्रिया को सरल बनाता है। इस गाइड में, हमने स्लाइड व्यू और लेआउट हेरफेर के मूलभूत चरणों का पता लगाया। प्रस्तुतियों को लोड करने से लेकर स्लाइड सामग्री को अनुकूलित करने तक, Aspose.Slides डेवलपर्स को आसानी से गतिशील और आकर्षक प्रस्तुतियाँ बनाने के लिए एक मजबूत टूलकिट प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

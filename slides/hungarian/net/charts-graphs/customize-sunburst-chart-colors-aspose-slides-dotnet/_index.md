@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sunburst diagram színeinek testreszabása .NET-ben az Aspose.Slides használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ V: Igen, az Aspose.Slides többplatformos, és használható .NET Core-ral vagy 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides for .NET kihasználásával új lehetőségeket nyithatsz meg az adatmegjelenítés és -vizualizáció terén. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

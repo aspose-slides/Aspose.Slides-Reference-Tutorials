@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java에서 글꼴 대체 구현
 ## 소개
 프레젠테이션에 올바른 글꼴을 표시하는 것은, 특히 여러 언어와 문자를 사용하는 경우 어려울 수 있습니다. Aspose.Slides for Java는 글꼴 대체 규칙을 원활하게 관리하는 강력한 솔루션을 제공하여 다양한 시스템과 기기에서 시각적 무결성을 유지할 수 있도록 지원합니다.
@@ -117,11 +112,3 @@ A5: 상업용 애플리케이션의 경우 라이센스를 구매하세요. [Asp
 - **다운로드**: 최신 버전을 받으세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/).
 - **구매 및 체험**: 라이선스 옵션에 대해 자세히 알아보세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy) 무료 체험판으로 시작해 보세요.
 - **지원하다**: 문의사항은 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

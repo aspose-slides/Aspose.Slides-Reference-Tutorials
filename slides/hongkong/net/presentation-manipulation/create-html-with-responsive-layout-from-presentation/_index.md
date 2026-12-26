@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從簡報建立具有響應式佈局的 HTML
 
-
 在當今數位時代，創建響應式網路內容是網頁開發人員和設計人員的關鍵技能。幸運的是，像 Aspose.Slides for .NET 這樣的工具可以更輕鬆地從簡報產生具有響應式佈局的 HTML。在本逐步教程中，我們將指導您使用提供的原始程式碼完成此過程。
-
 
 ## 1. 簡介
 在多媒體演示的時代，將其轉換為響應式 HTML 以便在線上共享至關重要。 Aspose.Slides for .NET 是一款功能強大的工具，可協助開發人員自動化此流程，從而節省時間並確保跨裝置的無縫使用者體驗。
@@ -80,11 +72,3 @@ Aspose.Slides for .NET 是一款商業產品，但您可以免費試用 [這裡]
 是的，您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 
 現在您已經掌握了從簡報建立響應式 HTML 的綜合指南，您可以順利地提高 Web 內容的可存取性和吸引力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

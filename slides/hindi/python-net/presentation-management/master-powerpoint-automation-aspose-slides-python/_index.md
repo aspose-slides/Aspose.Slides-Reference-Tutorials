@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पावरपॉइंट प्रस्तुतियों को स्वचालित करें
 
 ## परिचय
@@ -180,11 +175,3 @@ new_pres.save(YOUR_OUTPUT_DIRECTORY + "activex_linking_video_activex_control_out
 - [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

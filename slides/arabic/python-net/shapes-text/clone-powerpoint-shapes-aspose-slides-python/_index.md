@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استنساخ أشكال PowerPoint باستخدام Aspose.Slides في Python: دليل المطور
 
 ## مقدمة
@@ -163,11 +158,3 @@ pres.save(dir + "shapes_clone_out.pptx", slides.export.SaveFormat.PPTX)
 - **شراء**: [اشتري ترخيص اليوم](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:متوفر على الموقع الرسمي لـ Aspose
 - **منتدى الدعم**يزور [دعم Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

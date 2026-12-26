@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o dimensionamento do gráfico de bolhas no Aspose.Slides para .NET
 
 ## Introdução
@@ -163,11 +158,3 @@ Para leitura adicional e recursos:
 - **Comprar uma licença:** [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Começar](https://releases.aspose.com/slides/net/) & [Licenciamento Temporário](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

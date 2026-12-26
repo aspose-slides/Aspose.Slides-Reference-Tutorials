@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать форматированный прямоугольник в PowerPoint
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Slides для Java — это библиотека, которая поз
 Да, утилизация `Presentation` объект помогает освободить ресурсы и избежать утечек памяти.
 ### Где я могу найти документацию по Aspose.Slides для Java?
 Документация доступна. [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

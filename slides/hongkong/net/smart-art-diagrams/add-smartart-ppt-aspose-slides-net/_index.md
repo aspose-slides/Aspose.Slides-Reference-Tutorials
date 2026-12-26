@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 將 SmartArt 新增至 PowerPoint
 使用 Aspose.Slides for .NET 輕鬆釋放專業簡報的強大功能！本綜合教學將引導您建立 PowerPoint 簡報，並使用 Aspose.Slides 函式庫透過視覺上吸引人的 SmartArt 圖形進行增強。無論您是經驗豐富的開發人員還是 C# 程式設計新手，本逐步指南旨在協助您將 SmartArt 無縫整合到簡報中。
 
@@ -178,11 +173,3 @@ Aspose.Slides for .NET 可以在各種場景中使用：
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/net/)
 - [NuGet 套件 Aspose.Slides](https://www.nuget.org/packages/Aspose.Slides.NET/) 
 - [Aspose 許可證資訊](https://purchase.aspose.com/buy)，
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

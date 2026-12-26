@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τρύπα γραφήματος ντόνατ σε διαφάνειες Java
-
 
 ## Εισαγωγή στο γράφημα ντόνατ με τρύπα στις διαφάνειες Java
 
@@ -102,11 +95,3 @@ finally
 ### Είναι δυνατόν να προσθέσω έναν τίτλο στο διάγραμμα;
 
 Σίγουρα! Μπορείτε να προσθέσετε έναν τίτλο στο γράφημα χρησιμοποιώντας το `setTitle` μέθοδος στο `IChart` αντικείμενο και παρέχοντας το επιθυμητό κείμενο τίτλου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

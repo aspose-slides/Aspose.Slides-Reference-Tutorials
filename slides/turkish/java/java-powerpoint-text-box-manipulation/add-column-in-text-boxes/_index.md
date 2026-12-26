@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Slides ile Metin Kutularına Sütun Ekleme
 
 ## giriiş
@@ -90,11 +84,3 @@ Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-
 Hayır, Aspose.Slides'ı çalıştırmak için bilgisayarınızda Microsoft Office'in yüklü olması gerekmez.
 ### Aspose.Slides for Java hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

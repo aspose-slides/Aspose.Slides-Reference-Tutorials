@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการการส่งออก SVG ด้วย Aspose.Slides สำหรับ .NET: คำแนะนำในการจัดรูปแบบรูปร่างและข้อความ
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ A: ระวังแบบอักษรที่หายไปและต�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทาง SVG ของคุณด้วย Aspose.Slides วันนี้ และยกระดับคุณภาพโปรเจกต์การนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

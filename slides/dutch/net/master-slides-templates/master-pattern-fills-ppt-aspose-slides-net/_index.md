@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van patroonvullingen in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -177,11 +172,3 @@ Als u de mogelijkheden van Aspose.Slides verder wilt ontdekken, kunt u ook exper
 - **Ondersteuningsforum**: [Aspose Forums - Dia's](https://forum.aspose.com/c/slides/11)
 
 Ga vandaag nog aan de slag met het maken van verbluffende presentaties met Aspose.Slides voor .NET en laat uw creativiteit de vrije loop op manieren die u nooit voor mogelijk had gehouden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή της μορφής συμπλήρωσης κουκκίδων αποτελεσματικά σε Java PowerPoint
 
 ## Εισαγωγή
@@ -98,11 +92,3 @@ if (bulletFormatEffective.getType() != BulletType.None) {
 Ναι, το Aspose.Slides για Java προσφέρει API για ενσωματώσεις που βασίζονται στο cloud.
 ### Μπορώ να δοκιμάσω το Aspose.Slides για Java πριν το αγοράσω;
 Ναι, μπορείτε να ξεκινήσετε με ένα [δωρεάν δοκιμή](https://releases.aspose.com/) να αξιολογήσει τα χαρακτηριστικά του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

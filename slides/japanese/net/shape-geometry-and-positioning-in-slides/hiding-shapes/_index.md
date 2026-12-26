@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET チュートリアルで PowerPoint の図形を非表示にする
 
 ## 導入
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 はい、臨時免許証を取得できます [ここ](https://purchase.aspose.com/temporary-license/) テスト目的のため。
 ### Aspose.Slides のコミュニティ サポートを受けるにはどうすればよいですか?
 Aspose.Slidesコミュニティに参加しましょう [フォーラム](https://forum.aspose.com/c/slides/11) 議論と支援のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

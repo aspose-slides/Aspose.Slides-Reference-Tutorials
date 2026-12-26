@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg hatékony felosztása oszlopokra PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Fontold meg az Aspose.Slides további funkcióinak felfedezését, vagy a megold
 - **Támogatási fórum:** [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/slides/11)
 
 Nyugodtan kísérletezz és fedezd fel a továbbiakat az Aspose.Slides for Java segítségével, és olyan módon fokozd prezentációid minőségét, amiről korábban nem is gondoltál volna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

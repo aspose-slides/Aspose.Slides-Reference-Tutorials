@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram formázása és animációja
-
 
 ## Bevezetés
 
@@ -43,11 +36,3 @@ Tanuld meg, hogyan adhatsz lebilincselő animációkat a diagram kategóriaeleme
 Tanuld meg, hogyan animálhatsz diagramsorozatokat az Aspose.Slides for .NET segítségével. Készíts dinamikus prezentációkat lebilincselő adatvizualizációkkal.
 ### [Sorozatelemek animálása a diagramban](./animating-series-elements/)
 Tanulj meg diagramsorozatokat animálni az Aspose.Slides for .NET segítségével. Készíts lebilincselő prezentációkat dinamikus vizuális elemekkel. Szakértői útmutató kódpéldákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

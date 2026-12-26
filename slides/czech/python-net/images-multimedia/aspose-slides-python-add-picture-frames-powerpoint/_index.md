@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání a formátování obrazových rámečků v PowerPointu pomocí knihovny Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -196,11 +191,3 @@ Gratulujeme k zvládnutí umění přidávání a formátování obrazových rá
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Nákup**Zvažte zakoupení licence pro delší používání na adrese [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si Aspose.Slides s bezplatnou zkušební verzí nebo dočasnou licencí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

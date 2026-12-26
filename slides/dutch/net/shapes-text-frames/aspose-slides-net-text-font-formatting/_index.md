@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers tekst- en lettertypeopmaak in presentaties met Aspose.Slides voor .NET
 
 In het digitale tijdperk van vandaag is het maken van visueel aantrekkelijke presentaties cruciaal – of het nu gaat om zakelijke bijeenkomsten, educatieve lezingen of persoonlijke projecten. Effectief presentatieontwerp hangt vaak af van de mogelijkheid om tekst op te maken binnen vormen zoals rechthoeken of cirkels. Deze tutorial begeleidt je bij het gebruik ervan. **Aspose.Slides voor .NET** om uw dia's te verfraaien met aangepaste tekst- en lettertypestijlen.
@@ -204,11 +199,3 @@ Experimenteer nog verder met extra functies, zoals animaties of het integreren v
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

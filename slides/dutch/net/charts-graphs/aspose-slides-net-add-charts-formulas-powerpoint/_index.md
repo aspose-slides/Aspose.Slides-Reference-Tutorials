@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET onder de knie krijgen: grafieken en formules toevoegen aan PowerPoint-presentaties
 
 ## Invoering
@@ -194,11 +189,3 @@ Je hebt nu ontdekt hoe je Aspose.Slides voor .NET kunt gebruiken om dynamische g
   Ja, Aspose biedt vergelijkbare bibliotheken voor Java, C++, Python en meer.
 - **Waar kan ik meer informatie vinden over het gebruik van Aspose.Slides?**
   Bezoek de [Aspose-documentatie](https://docs.aspose.com/slides/net/) of word lid van hun communityforums voor ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

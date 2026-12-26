@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड का आकार कैसे सेट करें
 
 क्या आप Python का उपयोग करके अपने PowerPoint प्रस्तुतियों के स्लाइड आकार को प्रोग्रामेटिक रूप से अनुकूलित करना चाहते हैं? यह व्यापक मार्गदर्शिका आपको Python के लिए Aspose.Slides का उपयोग करके PowerPoint फ़ाइलों में स्लाइड आकार सेट करने के बारे में बताएगी। इस ट्यूटोरियल का पालन करके, आप अपनी ज़रूरतों के हिसाब से अपने प्रेजेंटेशन लेआउट को ठीक से तैयार कर पाएँगे।
@@ -141,11 +136,3 @@ license.set_license("path_to_your_license.lic")
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 
 Aspose.Slides for Python के साथ अपने प्रस्तुति स्वचालन कौशल को और बढ़ाने के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

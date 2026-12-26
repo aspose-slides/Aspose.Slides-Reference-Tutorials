@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer presentatiebeveiliging in Java Slides
-
 
 ## Inleiding tot het controleren van presentatiebeveiliging in Java-dia's
 
@@ -121,11 +114,3 @@ Als u het wachtwoord voor een presentatie vergeet, is er geen ingebouwde manier 
 ### Is Aspose.Slides voor Java compatibel met de nieuwste PowerPoint-bestandsindelingen?
 
 Ja, Aspose.Slides voor Java ondersteunt de nieuwste PowerPoint-bestandsindelingen, inclusief .pptx-bestanden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

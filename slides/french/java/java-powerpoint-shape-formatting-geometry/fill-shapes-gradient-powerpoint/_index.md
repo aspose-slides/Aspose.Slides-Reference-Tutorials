@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplir des formes avec un dégradé dans PowerPoint
 
 ## Introduction
@@ -114,11 +108,3 @@ Les arrêts de dégradé sont des points spécifiques dans un dégradé qui déf
 Pour obtenir de l'aide, visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Où puis-je télécharger la dernière version d'Aspose.Slides pour Java ?
 Vous pouvez télécharger la dernière version à partir du [Page de téléchargement d'Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

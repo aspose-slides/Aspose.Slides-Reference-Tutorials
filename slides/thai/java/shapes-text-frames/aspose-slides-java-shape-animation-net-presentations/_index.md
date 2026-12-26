@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides สำหรับ Java: การสร้างและการสร้างภาพเคลื่อนไหวของรูปทรงในงานนำเสนอ .NET
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์นี้ ซึ่งเราจะเจาะลึกฟีเจอร์อันทรงพลังของ Aspose.Slides สำหรับ Java โดยเน้นที่การสร้างและเคลื่อนไหวรูปร่างภายในงานนำเสนอของคุณ ไม่ว่าคุณจะกำลังเตรียมงานนำเสนอทางธุรกิจหรือออกแบบสไลด์โชว์เพื่อการศึกษา การเชี่ยวชาญฟังก์ชันเหล่านี้สามารถปรับปรุงผลงานของคุณได้อย่างมาก
@@ -188,11 +183,3 @@ A5: เข้าร่วม [ฟอรั่ม Aspose](https://forum.aspose.co
 - **ทดลองใช้งานฟรี:** [เริ่มเลยตอนนี้](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว:** [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

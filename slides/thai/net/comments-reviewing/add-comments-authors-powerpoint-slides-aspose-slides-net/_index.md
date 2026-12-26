@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มความคิดเห็นและผู้เขียนลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -87,11 +82,3 @@ using (Presentation pres = new Presentation())
 // เพิ่มผู้เขียนสำหรับความคิดเห็น
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

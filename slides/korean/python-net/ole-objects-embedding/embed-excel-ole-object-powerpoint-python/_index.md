@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python을 사용하여 PowerPoint에 Excel을 OLE 개체로 포함하기
 
 ## 소개
@@ -162,11 +157,3 @@ A5: 원본 Excel 파일을 업데이트하고 내장 스크립트를 다시 실�
 - **다운로드**: [Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - **라이센스 구매**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판 받기](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

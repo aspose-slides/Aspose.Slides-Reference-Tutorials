@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro vlastní vlastnosti a metadata PowerPointu v Aspose.Slides .NET
 
 Naše tutoriály o uživatelských vlastnostech ukazují, jak spravovat metadata dokumentů pomocí Aspose.Slides v .NET. Tyto praktické průvodce vám ukážou, jak číst a zapisovat vestavěné vlastnosti dokumentů, vytvářet vlastní pole metadat, implementovat systémy kategorizace a využívat metadata pro správu dokumentů. Každý tutoriál obsahuje funkční příklady kódu C# pro běžné scénáře metadat, které vám pomohou vytvářet aplikace, jež uchovávají komplexní informace o prezentaci pro lepší organizaci a vyhledávání.
@@ -59,11 +54,3 @@ Naučte se, jak programově aktualizovat vlastnosti prezentace v PowerPointu, ja
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ana Sunum Dönüştürme ve PowerPoint İşleme
-
 
 Aspose.Slides for .NET, PowerPoint işlemenin çeşitli yönleri için kapsamlı öğreticiler sunar. Bu öğreticilerden biri sunum dönüşümüne odaklanarak, kullanıcıları sunumların farklı formatlara sorunsuz bir şekilde dönüştürülmesinde yönlendirir. Bu öğretici, geliştiricilere sunum dönüşümünü verimli ve etkili bir şekilde ele alma bilgisini sağlayarak, çok yönlü çıktılar üretme yeteneklerini genişletir.
 
@@ -27,7 +20,6 @@ Aspose.Slides for .NET kullanarak etkili sunum dışa aktarma sırlarını keşf
 
 ## PowerPoint İşleme: 
 Bir dizi gelişmiş tekniği kapsayan Aspose.Slides for .NET eğitimleriyle PowerPoint işleme yeteneklerinizi yükseltin. PowerPoint dosyalarını programatik olarak nasıl işleyeceğinizi, tekrarlayan görevleri nasıl otomatikleştireceğinizi ve sunum iş akışlarınızın verimliliğini nasıl artıracağınızı keşfedin. Veri çıkarmadan dinamik içerik oluşturmaya kadar, bu eğitimler PowerPoint işlemenin potansiyelini en üst düzeye çıkarmanızı sağlar.
-
 
 ## Sunum Dönüştürme Eğitimleri
 ### [Notlarla Sunumları TIFF Formatına Dönüştürme](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Aspose.Slides for .NET kullanarak sunumları XAML formatına nasıl aktaracağı
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarını SWF formatına nasıl dönüştüreceğinizi öğrenin. Zahmetsizce dinamik içerik oluşturun!
 ### [Sunumu İlerleme Güncellemesiyle PDF'ye Dönüştür](./convert-presentation-to-pdf-with-progress-update/)
 Aspose.Slides for .NET kullanarak sunumları ilerleme güncellemeleriyle PDF'ye nasıl dönüştüreceğinizi öğrenin. Kaynak kodu dahil adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

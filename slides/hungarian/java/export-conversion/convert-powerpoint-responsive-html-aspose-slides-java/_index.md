@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk konvertálása reszponzív HTML-lé az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ V: Természetesen! A CSS segítségével igény szerint formázhatod a reszponz�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Lépj be a dinamikus, reszponzív webes prezentációk készítésének útjára még ma az Aspose.Slides for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

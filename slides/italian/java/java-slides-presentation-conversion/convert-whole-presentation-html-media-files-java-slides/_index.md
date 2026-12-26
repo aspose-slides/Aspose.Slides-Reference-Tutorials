@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti l'intera presentazione in HTML con file multimediali in Java Slides
-
 
 ## Introduzione alla conversione dell'intera presentazione in HTML con file multimediali in Java Slides
 
@@ -133,11 +126,3 @@ Sì, Aspose.Slides per Java è una soluzione affidabile e commercialmente valida
 ### Come posso accedere alla presentazione HTML convertita?
 
 Una volta completata la conversione, è possibile accedere alla presentazione HTML individuando il file specificato nel `htmlDocumentFileName` variabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

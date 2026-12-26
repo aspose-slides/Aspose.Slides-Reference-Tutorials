@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте форматирование текста и шрифтов в презентациях с помощью Aspose.Slides для .NET
 
 В сегодняшнюю цифровую эпоху создание визуально привлекательных презентаций имеет решающее значение — будь то деловые встречи, образовательные лекции или личные проекты. Эффективный дизайн презентации часто зависит от возможности форматировать текст внутри таких фигур, как прямоугольники или круги. Это руководство проведет вас через использование **Aspose.Slides для .NET** чтобы улучшить свои слайды с помощью пользовательских стилей текста и шрифтов.
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

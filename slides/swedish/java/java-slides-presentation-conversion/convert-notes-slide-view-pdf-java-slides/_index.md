@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera anteckningsbildvyn till PDF i Java-bilder
-
 
 ## Introduktion till att konvertera anteckningsbildvyn till PDF i Java-bilder
 
@@ -114,11 +107,3 @@ Ja, Aspose.Slides kräver en giltig licens för kommersiellt bruk. Du kan få en
 ### Var kan jag hitta mer dokumentation och exempel?
 
 Du hittar omfattande dokumentation och exempel för Aspose.Slides för Java på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

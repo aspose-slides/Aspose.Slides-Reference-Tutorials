@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar sidfotstext i presentationer med Aspose.Slides för Java
 
 dagens konkurrensutsatta affärsmiljö är det avgörande att skapa professionella presentationer. En sidfot med eget varumärke kan förbättra din presentation genom att tillhandahålla kontaktinformation eller sessionsanteckningar. Om du använder Java för att automatisera denna process med Aspose.Slides har det aldrig varit enklare att konfigurera sidfot. Den här handledningen guidar dig genom implementeringen av funktionen "Ange sidfotstext" i Aspose.Slides för Java.
@@ -184,11 +179,3 @@ A5: Utforska den omfattande [Aspose.Slides-dokumentation](https://reference.aspo
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Nu när du har den här kunskapen, varför inte börja sätta upp sidfoten i dina presentationer idag? Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

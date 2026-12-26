@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания SmartArt и изменения макета с помощью Aspose.Slides .NET
 
 Создание визуально привлекательных презентаций имеет решающее значение для эффективной коммуникации, независимо от того, представляете ли вы бизнес-идею или проводите технический семинар. Один из эффективных способов улучшить слайды — это включить графику SmartArt — функцию PowerPoint, которая позволяет вам без труда добавлять профессионально выглядящие диаграммы. Однако что делать, если вы хотите дополнительно настроить эту графику? В этом руководстве рассматривается, как создавать и изменять макеты SmartArt с помощью Aspose.Slides .NET, расширенной библиотеки для программного управления файлами презентаций.
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - «Купить»: https://purchase.aspose.com/buy
 - **Бесплатная пробная версия**: https://releases.aspose.com/slides/net/
 - **Временная лицензия**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

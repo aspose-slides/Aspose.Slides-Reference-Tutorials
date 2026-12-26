@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek hozzáadása PowerPoint diákhoz az Aspose.Slides segítségével
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók programozott létrehozásához és módosításához. Ez a példa bemutatja, hogyan tölthet be egy külső képet, és hogyan adhat hozzá azt egy bemutató diájához képkeretként – ez gyakori követelmény jelentések generálásakor, sablonok létrehozásakor vagy adatforrásokból dinamikusan építve fel bemutatókat.
@@ -19,11 +13,6 @@ Az alábbi kód mindent kezel, az új prezentáció létrehozásától a kép ho
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítse az Aspose.Slides for .NET programot az alábbi módszerek egyikével:
@@ -41,11 +30,3 @@ Az alábbi kód mindent kezel, az új prezentáció létrehozásától a kép ho
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

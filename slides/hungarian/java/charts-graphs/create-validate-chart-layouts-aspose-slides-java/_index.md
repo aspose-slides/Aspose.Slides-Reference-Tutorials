@@ -68,11 +68,6 @@ url: /hu/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagram elrendezések létrehozása Aspose.Slides for Java segítségével
 
 A **PowerPoint-diagram** létrehozása, amely professzionális megjelenésű és illeszkedik az adatmeséléshez, manuálisan időigényes lehet. Az **Aspose.Slides for Java** segítségével programozottan generálhat és ellenőrizhet diagram elrendezéseket, biztosítva a konzisztenciát nagy prezentációkban. Ez az útmutató végigvezeti a teljes folyamaton – a könyvtár beállításától a csoportosított oszlopdiagram hozzáadásáig, az elrendezés ellenőrzéséig és a diagramterület méreteinek kinyeréséig a finom pozícionáláshoz.
@@ -260,12 +255,3 @@ V: Az Aspose.Slides hivatalos dokumentációja rengeteg mintát és API‑refere
 - [Hogyan adjunk hozzá diagramokat PowerPoint‑hoz Aspose.Slides for Java‑val: Lépés‑ről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hogyan adjunk hozzá csoportosított oszlopdiagramot PowerPoint‑ban Aspose.Slides for Java‑val](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Diagramok animálása PowerPoint‑ban Aspose.Slides for Java‑val – Lépés‑ről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

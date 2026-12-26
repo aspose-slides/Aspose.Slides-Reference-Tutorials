@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir una presentación a HTML conservando las fuentes originales en Java Slides
-
 
 ## Introducción a la conversión de presentaciones a HTML con conservación de fuentes originales en diapositivas de Java
 
@@ -119,11 +112,3 @@ Este ejemplo de código está diseñado para archivos PPTX. Si necesita converti
 ### ¿Cómo puedo personalizar aún más la salida HTML?
 
 Puedes explorar el `HtmlOptions` Clase para personalizar varios aspectos de la salida HTML, como el tamaño de la diapositiva, la calidad de la imagen y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

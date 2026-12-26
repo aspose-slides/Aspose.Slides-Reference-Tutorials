@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по параметрам экспорта PDF в Aspose.Slides для Java
 
 ## Введение
@@ -188,11 +183,3 @@ A5: Подробную документацию можно найти по ад�
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к освоению экспорта PDF с помощью Aspose.Slides Java и измените способ представления информации в цифровых форматах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

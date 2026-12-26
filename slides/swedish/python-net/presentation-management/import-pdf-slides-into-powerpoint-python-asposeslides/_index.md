@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man importerar PDF-bilder till PowerPoint med hjälp av Python och Aspose.Slides
 
 ## Introduktion
@@ -151,11 +146,3 @@ Du har nu lärt dig hur du importerar bilder från en PDF-fil till PowerPoint me
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här guiden har varit till hjälp. Om du har ytterligare frågor kan du gärna utforska resurserna eller kontakta Aspose-communityn på deras supportforum. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

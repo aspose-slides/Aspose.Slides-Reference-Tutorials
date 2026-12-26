@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagram adattartományának beállítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Készen állsz a megvalósításra? Csapj bele, és kezdd el átalakítani Power
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az Aspose.Slides elsajátításába még ma, és emeld PowerPoint prezentációid színvonalát dinamikus adatintegrációval!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

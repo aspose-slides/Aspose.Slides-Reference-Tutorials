@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh biểu đồ phân tán trong PowerPoint bằng Python và Aspose.Slides
 
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để truyền tải hiệu quả các thông tin chi tiết dựa trên dữ liệu. Với sự gia tăng của trực quan hóa dữ liệu, việc tích hợp các biểu đồ động như biểu đồ phân tán vào bài thuyết trình của bạn chưa bao giờ dễ dàng hơn khi sử dụng các công cụ như Aspose.Slides for Python. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và tùy chỉnh các biểu đồ phân tán trong bài thuyết trình PowerPoint bằng Python.
@@ -203,11 +198,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và tùy chỉnh biểu 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường tạo ra các bài thuyết trình năng động và hấp dẫn về mặt hình ảnh bằng Python thông qua Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

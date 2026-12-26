@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड्स में आकार संरेखण और स्वरूपण
-
 
 ## परिचय
 
@@ -52,11 +45,3 @@ Aspose.Slides for .NET का उपयोग करके प्रेजें
 जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint में पिक्चर फ्रेम के लिए बाईं ओर स्ट्रेच ऑफ़सेट कैसे जोड़ें। संपूर्ण स्रोत कोड उदाहरण के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [प्रस्तुति स्लाइड में OLE ऑब्जेक्ट फ़्रेम का चित्र शीर्षक प्रतिस्थापित करना](./substituting-picture-title-ole-object-frame/)
 Aspose.Slides for .NET का उपयोग करके प्रेजेंटेशन स्लाइड में OLE ऑब्जेक्ट फ़्रेम के चित्र शीर्षकों को प्रतिस्थापित करना सीखें। संपूर्ण स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

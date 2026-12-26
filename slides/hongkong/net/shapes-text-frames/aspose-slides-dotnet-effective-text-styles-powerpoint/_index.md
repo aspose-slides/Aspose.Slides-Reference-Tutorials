@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的有效文字樣式
 
 ## 介紹
@@ -185,11 +180,3 @@ for (int i = 0; i <= 8; i++)
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

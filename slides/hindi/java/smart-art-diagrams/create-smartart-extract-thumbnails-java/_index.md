@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके स्मार्टआर्ट कैसे बनाएं और थंबनेल कैसे निकालें
 
 चाहे आप कोई व्यावसायिक रिपोर्ट तैयार कर रहे हों या कोई शैक्षणिक स्लाइड शो, दिखने में आकर्षक प्रस्तुतियाँ बनाना बहुत ज़रूरी है। अपनी प्रस्तुतियों को बेहतर बनाने का एक तरीका है, जानकारी को प्रभावी ढंग से व्यक्त करने के लिए स्मार्टआर्ट ग्राफ़िक्स का उपयोग करना। यह ट्यूटोरियल आपको प्रस्तुति में स्मार्टआर्ट आकार बनाने और Aspose.Slides for Java का उपयोग करके उसके चाइल्ड नोट से थंबनेल निकालने में मार्गदर्शन करेगा।
@@ -166,11 +161,3 @@ Aspose.Slides का उपयोग करते समय, इष्टतम 
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Java के लिए Aspose.Slides के साथ प्रयोग करें और अपनी प्रस्तुतियों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide dalam Presentasi yang Sama
 
 ## Perkenalan
@@ -75,11 +69,3 @@ Ya, Anda dapat mengakses uji coba gratis Aspose.Slides untuk Java dengan mengunj
 Dokumentasi untuk Aspose.Slides untuk Java tersedia di [Situs web Aspose](https://reference.aspose.com/slides/java/).
 ### Bagaimana saya dapat membeli Aspose.Slides untuk Java?
 Anda dapat membeli Aspose.Slides untuk Java dengan mengunjungi [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze hlavních prezentací a zpracování PowerPointu
-
 
 Aspose.Slides pro .NET nabízí komplexní tutoriály pro různé aspekty zpracování prezentací v PowerPointu. Jeden takový tutoriál se zaměřuje na konverzi prezentací a provede uživatele bezproblémovou transformací prezentací do různých formátů. Tento tutoriál vybaví vývojáře znalostmi pro efektivní a účinné zpracování konverze prezentací a rozšíří jejich schopnosti vytvářet všestranné výstupy.
 
@@ -27,7 +20,6 @@ Odhalte tajemství efektivního exportu prezentací pomocí Aspose.Slides pro .N
 
 ## Zpracování PowerPointu: 
 Zvyšte své schopnosti zpracování prezentací v PowerPointu s tutoriály Aspose.Slides pro .NET, které pokrývají řadu pokročilých technik. Objevte, jak programově manipulovat se soubory PowerPointu, automatizovat opakující se úkoly a zvýšit efektivitu vašich prezentačních pracovních postupů. Od extrakce dat až po generování dynamického obsahu vám tyto tutoriály umožní maximalizovat potenciál zpracování prezentací v PowerPointu.
-
 
 ## Návody na konverzi prezentací
 ### [Převod prezentací do formátu TIFF s poznámkami](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Naučte se, jak exportovat prezentace do formátu XAML pomocí Aspose.Slides pro
 Naučte se, jak převádět prezentace v PowerPointu do formátu SWF pomocí Aspose.Slides pro .NET. Vytvářejte dynamický obsah bez námahy!
 ### [Převod prezentace do PDF s aktualizací průběhu](./convert-presentation-to-pdf-with-progress-update/)
 Naučte se, jak převádět prezentace do PDF s aktualizacemi průběhu pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

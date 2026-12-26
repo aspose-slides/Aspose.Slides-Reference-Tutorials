@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε ένα γράφημα TreeMap στην παρουσίασή σας χρησιμοποιώντας το Aspose.Slides .NET
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας για να τραβήξετε την προσοχή του κοινού σας και να μεταφέρετε αποτελεσματικά σύνθετα δεδομένα. Ένα ισχυρό εργαλείο για αυτόν τον σκοπό είναι το γράφημα TreeMap, το οποίο μπορεί να σας βοηθήσει να παρουσιάσετε ιεραρχικά δεδομένα σε μια εύκολα εύπεπτη μορφή. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στην προσθήκη ενός γραφήματος TreeMap στην παρουσίαση του PowerPoint σας χρησιμοποιώντας το Aspose.Slides .NET, μια ευέλικτη βιβλιοθήκη που έχει σχεδιαστεί για να απλοποιεί την εργασία με παρουσιάσεις μέσω προγραμματισμού.
@@ -166,11 +161,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/Treemap.pptx", SaveFormat.Pptx);
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε σε καλό δρόμο για να τελειοποιήσετε τα γραφήματα TreeMap σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

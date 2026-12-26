@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dela upp text i kolumner med Aspose.Slides för Python: En steg-för-steg-guide
 
 Välkommen till den här omfattande guiden om hur du automatiserar processen att dela upp text i flera kolumner i PowerPoint-presentationer med hjälp av Aspose.Slides för Python. Den här handledningen är utformad för både erfarna utvecklare och nybörjare och guidar dig genom att använda Aspose.Slides för att effektivt transformera textramar.
@@ -140,11 +135,3 @@ Redo att implementera den här lösningen? Testa den och se vilken skillnad det 
 - **Gratis provperiod:** Börja med en utvärdering kl. [Aspose Gratis Provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** Begär din licens [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** Delta i gemenskapens diskussioner om [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

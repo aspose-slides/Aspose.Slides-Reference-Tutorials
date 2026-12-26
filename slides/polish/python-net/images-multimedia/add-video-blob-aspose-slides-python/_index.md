@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać wideobloba do programu PowerPoint za pomocą Aspose.Slides dla języka Python: kompleksowy przewodnik
 
 Witamy w tym szczegółowym przewodniku dotyczącym bezproblemowej integracji plików wideo z prezentacjami PowerPoint przy użyciu Aspose.Slides dla Pythona. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, ten samouczek wyposaży Cię w umiejętności potrzebne do skutecznego dodawania elementów multimedialnych.
@@ -164,11 +159,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem bardziej dynamicznych i angażujących prezentacji już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

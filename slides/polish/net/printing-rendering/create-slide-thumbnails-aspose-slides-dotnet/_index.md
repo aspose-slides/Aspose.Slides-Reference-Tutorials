@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łatwe tworzenie miniatur slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -173,11 +168,3 @@ O5: Tak, aby mieć dostęp do wszystkich funkcji po zakończeniu okresu próbneg
 - **Zakup**:Aby uzyskać informacje dotyczące licencji, odwiedź stronę [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Przeglądaj opcje próbne na [Wydania Aspose](https://releases.aspose.com/slides/net/) i uzyskaj tymczasową licencję za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań należy udać się do [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

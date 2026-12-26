@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके नोट्स के साथ PPT स्लाइड को PDF में बदलें
 
 ## मास्टर प्रेजेंटेशन ऑपरेशन: Aspose.Slides के साथ स्लाइड्स को सहजता से परिवर्तित करें
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.Slides का उपयोग करके आसानी से प्रस्तुतियों को संभालने के लिए खुद को तैयार कर लिया है। लाइब्रेरी की क्षमताओं में गहराई से गोता लगाएँ और अपनी प्रस्तुति सामग्री को प्रबंधित करने और साझा करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

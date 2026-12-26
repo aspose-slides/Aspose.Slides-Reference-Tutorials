@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Footer Text in Presentations Using Aspose.Slides for Java
 
 In today's competitive business environment, crafting professional presentations is crucial. A branded footer can enhance your presentation by providing contact information or session notes. If you're using Java to automate this process with Aspose.Slides, setting up footers has never been easier. This tutorial will guide you through implementing "Set Footer Text" functionality in Aspose.Slides for Java.
@@ -189,11 +184,3 @@ A5: Explore the comprehensive [Aspose.Slides documentation](https://reference.as
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Now that you're equipped with this knowledge, why not start setting up your presentation footers today? Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

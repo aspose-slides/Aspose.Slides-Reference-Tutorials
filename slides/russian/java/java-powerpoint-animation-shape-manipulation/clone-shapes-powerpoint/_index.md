@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать фигуры в PowerPoint
 
 ## Введение
@@ -65,11 +59,3 @@ srcPres.save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 Да, вы можете клонировать слайды, текст, изображения и другие элементы в презентации PowerPoint с помощью Aspose.Slides для Java.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides для Java с сайта [веб-сайт](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

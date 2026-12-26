@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेक्स्ट फ़्रेम के लिए कस्टम रोटेशन कोण
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides for Java के लिए विस्तृत दस्ताव
 हां, Aspose.Slides को पावरपॉइंट प्रस्तुतियों को बनाने और प्रबंधित करने के लिए एंटरप्राइज़-स्तर की आवश्यकताओं को संभालने के लिए डिज़ाइन किया गया है।
 ### मैं Java के लिए Aspose.Slides का समर्थन कैसे प्राप्त करूं?
 तकनीकी सहायता और सामुदायिक संपर्क के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

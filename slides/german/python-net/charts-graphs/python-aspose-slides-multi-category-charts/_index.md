@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie mit Aspose.Slides gruppierte Säulendiagramme mit mehreren Kategorien in Python
 
 ## Einführung
@@ -199,11 +194,3 @@ A5: Die Leistung kann je nach Systemressourcen variieren. Testen Sie mit Ihrem s
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Erstellung überzeugender Präsentationen mit Aspose.Slides und Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar imágenes a celdas de tablas en PowerPoint con Aspose.Slides
 
 Esta guía muestra cómo agregar imágenes a celdas de tabla en presentaciones de PowerPoint mediante programación con Aspose.Slides para .NET. El ejemplo muestra cómo crear una presentación, agregar una tabla con dimensiones personalizadas, cargar una imagen y colocarla dentro de una celda de tabla con el formato adecuado. Esta técnica es útil para crear presentaciones profesionales con contenido visual enriquecido y datos tabulares organizados.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/add-image-inside-table-cell" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instale Aspose.Slides para .NET utilizando uno de estos métodos:
@@ -38,11 +27,3 @@ Esta guía muestra cómo agregar imágenes a celdas de tabla en presentaciones d
 3. Descargar documentación y referencia API:
    - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
    - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So setzen Sie die Diagrammachsenskala mit Aspose.Slides Python auf KEINE
 ## Einführung
 Für die Erstellung optisch ansprechender Diagramme ist oft eine Feinabstimmung der Achsenskalen erforderlich. Dieses Tutorial zeigt, wie Sie die Haupteinheitsskala der horizontalen Achse auf `NONE` für ein Diagramm mit Aspose.Slides in Python, perfekt zum Anpassen der Datenvisualisierung in Ihren Präsentationen.
@@ -117,11 +112,3 @@ Implementieren Sie diese Lösung in einem Projekt zur Verbesserung der Datenprä
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

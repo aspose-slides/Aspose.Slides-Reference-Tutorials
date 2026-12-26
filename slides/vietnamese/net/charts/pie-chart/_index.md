@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides
 
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint một cách liền mạch. Trong hướng dẫn này, bạn sẽ học cách tạo biểu đồ hình tròn tùy chỉnh trong PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn bao gồm mọi thứ từ khởi tạo bài thuyết trình đến thêm điểm dữ liệu, định dạng nhãn và lưu bài thuyết trình cuối cùng. Bằng cách làm theo hướng dẫn từng bước này, bạn sẽ có thể xây dựng các biểu đồ PowerPoint hấp dẫn về mặt hình ảnh trong thời gian ngắn. Để biết tài liệu chi tiết,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 Để bắt đầu sử dụng Aspose.Slides cho .NET, hãy làm theo các bước sau:
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà ph�
 ## Tài nguyên
 [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Tài liệu tham khảo API Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

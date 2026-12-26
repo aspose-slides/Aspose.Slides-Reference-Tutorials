@@ -73,10 +73,6 @@ url: /id/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan animasi ke diagram PowerPoint menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -312,10 +308,3 @@ Siap menghidupkan data Anda? Mulailah dan lihat dampak diagram PowerPoint berani
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑Demi‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Buat PowerPoint Dinamis dengan Java – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Cara Mengonversi PowerPoint ke GIF Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑Demi‑Langkah](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

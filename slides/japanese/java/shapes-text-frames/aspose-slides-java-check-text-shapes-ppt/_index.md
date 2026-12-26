@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaを使用してPowerPointプレゼンテーションのテキストボックス検出を自動化する
 
 ## 導入
@@ -154,11 +149,3 @@ for (IShape shape : pres.getSlides().get_Item(0).getShapes()) {
 - [無料試用ライセンス](https://releases.aspose.com/slides/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

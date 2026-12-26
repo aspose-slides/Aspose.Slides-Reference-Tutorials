@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst uit SmartArt-knooppunten extraheren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -157,11 +152,3 @@ Om uw toepassing verder te verbeteren, kunt u de extra functies van Aspose.Slide
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u nu in staat om tekst automatisch te extraheren uit SmartArt-knooppunten in PowerPoint-presentaties met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

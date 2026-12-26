@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des présentations Java au format PDF avec des polices non prises en charge à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -165,11 +160,3 @@ Prêt à l'essayer ? Consultez les ressources ci-dessous et commencez à l'util
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

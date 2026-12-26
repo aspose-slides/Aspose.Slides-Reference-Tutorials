@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-presentatienotities naar HTML met Aspose.Slides .NET
 ## Invoering
 Met Aspose.Slides .NET transformeert u uw PowerPoint-presentaties en bijbehorende notities eenvoudig naar een gemakkelijk te delen HTML-formaat. Deze uitgebreide handleiding begeleidt u bij het renderen van presentatieslides en notities en zet uw .pptx-bestanden eenvoudig om in HTML-documenten.
@@ -117,11 +112,3 @@ Bezoek hun [documentatie](https://reference.aspose.com/slides/net/) voor uitgebr
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Help](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

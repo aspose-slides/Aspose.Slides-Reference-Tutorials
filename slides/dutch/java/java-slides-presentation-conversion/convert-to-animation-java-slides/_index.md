@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren naar animatie in Java-dia's
-
 
 # Inleiding tot het converteren van Java-dia's naar animatie met Aspose.Slides voor Java
 
@@ -138,12 +131,3 @@ Ja, u kunt het bestandsformaat van de geëxporteerde frames aanpassen. In ons vo
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en bronnen voor Aspose.Slides voor Java vindt u op de [Aspose.Slides voor Java API-referentie](https://reference.aspose.com/slides/java/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

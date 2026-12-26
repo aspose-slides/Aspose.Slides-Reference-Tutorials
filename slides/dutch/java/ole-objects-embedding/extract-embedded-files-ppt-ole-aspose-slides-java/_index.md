@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten bestanden uit PowerPoint OLE-objecten extraheren met Aspose.Slides Java
 
 ## Invoering
@@ -177,11 +172,3 @@ A: Hoewel er een gratis proefversie beschikbaar is, moet u voor langdurig gebrui
 - **Ondersteuning en gemeenschap**: Neem deel aan discussies of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11). 
 
 Begin vandaag nog aan uw reis om het volledige potentieel van presentaties te benutten met Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

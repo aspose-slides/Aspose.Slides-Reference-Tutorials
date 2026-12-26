@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 實作 PowerPoint 投影片自動切換
 
 ### 介紹
@@ -196,11 +191,3 @@ using (Presentation presentation = new Presentation(dataDir + "/AccessSlides.ppt
 - **免費試用**： [免費試用 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [加入 Aspose 論壇獲取支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

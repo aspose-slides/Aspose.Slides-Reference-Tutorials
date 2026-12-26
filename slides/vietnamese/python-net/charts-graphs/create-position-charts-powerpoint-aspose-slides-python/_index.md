@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định vị biểu đồ trong PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Sẵn sàng áp dụng các kỹ năng của bạn vào thực tế? Hãy thử 
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Kiểm tra các tính năng không giới hạn bằng cách lấy bản dùng thử miễn phí hoặc giấy phép tạm thời từ [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/) hoặc [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
 Chúc bạn lập biểu đồ vui vẻ! Nếu bạn có thắc mắc, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

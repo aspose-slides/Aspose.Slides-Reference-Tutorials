@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내장된 이미지가 있는 HTML 프레젠테이션 변환
-
 
 오늘날 디지털 세상에서 PowerPoint 프레젠테이션을 HTML로 변환하는 것은 점점 더 중요해지고 있습니다. 온라인에서 콘텐츠를 공유하거나 웹 기반 프레젠테이션을 제작할 때 PowerPoint 파일을 HTML로 변환하는 기능은 매우 중요한 자산이 될 수 있습니다. Aspose.Slides for .NET은 이러한 변환을 원활하게 수행할 수 있는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 이미지가 포함된 HTML 프레젠테이션을 변환하는 과정을 안내합니다.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET은 애니메이션을 포함한 다양한 요소가 포�
 
 ### Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 어떤 다른 형식으로 변환할 수 있나요?
 Aspose.Slides for .NET은 PDF, 이미지 등 다양한 형식으로의 변환을 지원합니다. 지원되는 형식의 전체 목록은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

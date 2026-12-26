@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # आधुनिक UI विकास के लिए Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों को XAML में कैसे परिवर्तित करें
 
 ## परिचय
@@ -173,11 +168,3 @@ for (Map.Entry<String, String> pair : newXamlSaver.getResults().entrySet()) {
 - **मुफ्त परीक्षण**Aspose.Slides की क्षमताओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें।
 - **अस्थायी लाइसेंस**विस्तारित उपयोग के लिए अस्थायी लाइसेंस प्राप्त करें।
 - **सहायता**: दौरा करना [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक और व्यावसायिक सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

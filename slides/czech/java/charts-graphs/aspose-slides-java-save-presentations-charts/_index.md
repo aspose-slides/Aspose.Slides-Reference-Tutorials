@@ -56,11 +56,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte PowerPoint graf v Javě: Uložte prezentace s grafy pomocí Aspose.Slides
 
 ## Úvod
@@ -182,12 +177,3 @@ Nyní máte kompletní, připravenou roadmapu pro projekty **create PowerPoint c
 - [Jak vytvořit PowerPoint graf s Aspose.Slides pro Javu](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Vytvořte graf v Javě s Aspose.Slides – Přidání a ověření grafů](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Vytvořte dynamické grafy v Java prezentacích: Propojení s externími sešity pomocí Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

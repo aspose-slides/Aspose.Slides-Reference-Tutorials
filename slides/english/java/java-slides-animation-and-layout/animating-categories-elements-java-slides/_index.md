@@ -7,14 +7,7 @@ weight: 10
 url: /java/animation-and-layout/animating-categories-elements-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animating Categories Elements in Java Slides
-
 
 ## Introduction to Animating Categories Elements in Java Slides
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Finally, save the modified presentation with the animated chart to a new file. Replace `"AnimatingCategoriesElements_out.pptx"` with your desired output file name.
 
-
 ## Complete Source Code For Animating Categories Elements in Java Slides
 ```java
 // The path to the documents directory.
@@ -125,12 +117,3 @@ Yes, you can apply similar animations to other types of charts by modifying the 
 ### How do I learn more about Aspose.Slides for Java?
 
 For comprehensive documentation and additional resources, visit the [Aspose.Slides for Java API Reference](https://reference.aspose.com/slides/java/). You can also download the library from [here](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

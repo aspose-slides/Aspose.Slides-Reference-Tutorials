@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen vanuit SVG-object in Java-dia's
-
 
 ## Inleiding tot het toevoegen van een afbeelding vanuit een SVG-object in Java-dia's
 
@@ -128,11 +121,3 @@ Aspose.Slides voor Java kan een breed scala aan SVG-afbeeldingen verwerken. Zeer
 ### Kan ik het uiterlijk van de SVG-afbeelding, zoals kleuren en stijlen, aanpassen nadat ik deze aan de dia heb toegevoegd?
 
 Ja, u kunt het uiterlijk van de SVG-afbeelding aanpassen met de uitgebreide API van Aspose.Slides voor Java. U kunt kleuren wijzigen, stijlen toepassen en andere aanpassingen maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

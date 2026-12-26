@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับ Java: จัดการ PowerPoint และแก้ไข SmartArt โดยอัตโนมัติ
 
 ## การแนะนำ
@@ -256,11 +251,3 @@ try {
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะจัดการ PowerPoint โดยอัตโนมัติได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java ซึ่งรวมถึงการโหลดงานนำเสนอ การเข้าถึงสไลด์และรูปร่างเฉพาะ การจัดการองค์ประกอบ SmartArt และการดึงข้อมูลข้อความ ความสามารถเหล่านี้มีความจำเป็นสำหรับนักพัฒนาที่ต้องการปรับปรุงเวิร์กโฟลว์ของตนด้วยการจัดการงานนำเสนออัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

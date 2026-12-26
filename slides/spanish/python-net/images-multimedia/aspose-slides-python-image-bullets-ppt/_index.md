@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Python: Cómo añadir viñetas de imágenes en presentaciones de PowerPoint
 
 ## Introducción
@@ -184,11 +179,3 @@ estas alturas, ya deberías estar bien preparado para añadir viñetas de imáge
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Con estos recursos y esta guía, estará bien encaminado para crear presentaciones más dinámicas y visualmente atractivas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

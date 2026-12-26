@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diabélyegképek generálása az Aspose.Slides for .NET segítségével
-
 
 digitális prezentációk világában a vonzó és informatív diabélyegképek létrehozása elengedhetetlen a közönség figyelmének felkeltéséhez. Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi miniatűrök létrehozását diákból .NET alkalmazásaiban. Ebben a lépésről lépésre bemutatjuk, hogyan érheti el ezt az Aspose.Slides for .NET segítségével.
 
@@ -114,12 +107,3 @@ Igen, ingyenes próbaverziót szerezhet az Aspose.Slides for .NET alkalmazásbó
 
 ### Hogyan kaphatok támogatást az Aspose.Slides for .NET-hez, ha problémákba ütközöm vagy kérdéseim vannak?
 Segítséget kérhetsz és csatlakozhatsz a beszélgetésekhez az Aspose közösségi támogató fórumon. [itt](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

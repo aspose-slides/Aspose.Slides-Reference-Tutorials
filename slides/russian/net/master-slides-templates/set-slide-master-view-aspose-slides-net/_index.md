@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить вид мастера слайдов в PPTX с помощью Aspose.Slides .NET: подробное руководство
 
 ## Введение
@@ -155,11 +150,3 @@ presentation.Save(outputDirectory + "/SetViewType_out.pptx", SaveFormat.Pptx);
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы теперь готовы использовать мощь Aspose.Slides для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

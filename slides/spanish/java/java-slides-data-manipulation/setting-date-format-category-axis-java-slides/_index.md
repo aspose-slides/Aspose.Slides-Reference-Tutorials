@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del formato de fecha para el eje de categorías en diapositivas de Java
-
 
 ## Introducción a la configuración del formato de fecha para el eje de categorías en diapositivas de Java
 
@@ -147,11 +140,3 @@ Sí, puede configurar diferentes formatos de fecha para los ejes de categorías 
 ### ¿Cómo agrego más puntos de datos al gráfico?
 
 Para agregar más puntos de datos al gráfico, utilice el `getDataPoints().addDataPointForLineSeries` método sobre la serie de datos y proporcionar los valores de los datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

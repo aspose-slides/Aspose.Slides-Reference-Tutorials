@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET によるチャートの色付け
-
 
 このステップバイステップガイドでは、Aspose.Slides for .NET を使用してグラフのデータポイントに色を追加する手順を詳しく説明します。Aspose.Slides は、.NET アプリケーションで PowerPoint プレゼンテーションを操作するための強力なライブラリです。グラフのデータポイントに色を追加すると、プレゼンテーションの視覚的な魅力が向上し、理解しやすくなります。
 
@@ -39,7 +32,6 @@ Aspose.Slides for .NET を使用する前に、必要な名前空間をインポ
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 この例では、サンバースト チャート タイプを使用して、チャートのデータ ポイントに色を追加します。
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET のサポートを受けるにはどうすればよいですか?
    サポートやディスカッションについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile PowerPoint Sunumlarını Optimize Edin
 
 ## Aspose.Slides for Java Kullanılarak Kullanılmayan Ana ve Düzen Slaytları Kaldırılarak Dosya Boyutu Nasıl Azaltılır ve Performans Nasıl İyileştirilir
@@ -173,11 +168,3 @@ Bir sonraki adım olarak, slayt dönüştürme veya gelişmiş düzenleme özell
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzla artık Java'da Aspose.Slides kullanarak PowerPoint sunumlarınızı optimize etmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

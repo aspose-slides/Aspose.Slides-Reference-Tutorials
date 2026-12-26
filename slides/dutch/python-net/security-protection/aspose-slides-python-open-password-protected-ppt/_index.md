@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ontgrendel wachtwoordbeveiligde PPT's met Aspose.Slides in Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -145,11 +140,3 @@ Ontdek meer functies van Aspose.Slides door de uitgebreide documentatie te raadp
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze uitgebreide gids biedt alles wat u nodig hebt om Aspose.Slides voor Python effectief te gebruiken. Hierdoor kunt u eenvoudiger dan ooit omgaan met presentaties die met een wachtwoord zijn beveiligd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 克隆另一个演示文稿末尾的特定位置的幻灯片
 
 ## 介绍
@@ -83,11 +77,3 @@ Aspose.Slides for Java 提供免费试用。如需完整功能，您需要购买
 对于大型演示文稿，通过正确处理演示文稿并考虑使用 Aspose 的高级功能来处理大型文件，确保高效的内存管理。
 ### 我可以自定义克隆的幻灯片吗？
 当然可以。克隆后，您可以使用 Aspose.Slides for Java 丰富的 API 来操作幻灯片，以满足您的需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

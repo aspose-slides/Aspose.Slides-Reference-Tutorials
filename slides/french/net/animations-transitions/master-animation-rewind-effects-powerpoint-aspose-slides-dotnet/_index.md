@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les effets de rembobinage d'animation dans PowerPoint avec Aspose.Slides pour .NET
 
 Dans le monde des présentations, captiver votre public est essentiel. Une animation captivante peut transformer une diapositive banale en une expérience immersive. Cependant, une fois terminée, une animation disparaît souvent, sans laisser de trace. Avec Aspose.Slides pour .NET, vous pouvez améliorer vos animations en leur permettant de revenir en arrière, permettant ainsi à votre public de consulter facilement du contenu dynamique. Ce tutoriel vous guidera dans la gestion de l'effet de retour en arrière d'une animation avec Aspose.Slides pour .NET.
@@ -181,11 +176,3 @@ A5 : Oui, Aspose.Slides prend en charge une large gamme de fonctionnalités Pow
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Essayez de mettre en œuvre ces solutions dans votre prochain projet de présentation et regardez votre public s’engager avec votre contenu comme jamais auparavant !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

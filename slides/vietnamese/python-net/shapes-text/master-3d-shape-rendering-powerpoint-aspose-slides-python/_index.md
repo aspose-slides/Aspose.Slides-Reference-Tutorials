@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc kết xuất hình dạng 3D trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Thông tin dùng thử và cấp phép miễn phí](https://releases.aspose.com/slides/python-net/)
 
 Chúng tôi hy vọng hướng dẫn này sẽ giúp bạn khai thác sức mạnh của hình dạng 3D trong bài thuyết trình của mình. Chúc bạn thuyết trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

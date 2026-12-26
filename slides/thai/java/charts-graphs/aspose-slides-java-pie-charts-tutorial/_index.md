@@ -47,11 +47,6 @@ url: /th/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิวงกลมด้วย Aspose.Slides for Java: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -280,17 +275,8 @@ A: แน่นอน — Aspose.Slides for Java เป็นอิสระแ�
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [How to Create Pie Charts in Java Presentations Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Master Pie Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Rotate Chart Texts in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

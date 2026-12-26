@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod konkrétního snímku do PDF v aplikaci Java Slides
-
 
 ## Úvod do převodu konkrétního snímku do PDF v aplikaci Java Slides
 
@@ -115,11 +108,3 @@ Vzhled převedeného PDF souboru si můžete přizpůsobit úpravou obsahu sním
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci a příklady kódu naleznete na stránce dokumentace k Aspose.Slides pro Javu. [zde](https://reference.aspose.com/slides/java/)Prozkoumejte dokumentaci a objevte další funkce a případy použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

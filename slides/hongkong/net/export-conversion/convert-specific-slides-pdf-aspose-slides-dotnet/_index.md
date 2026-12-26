@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將特定投影片轉換為 PDF：逐步指南
 
 ## 介紹
@@ -149,11 +144,3 @@ A5：是的，您可以透過 `Save` 方法。
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides .NET 之旅，改變您在應用程式中處理簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

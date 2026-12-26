@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen roteren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -166,11 +161,3 @@ A5: Instellen `shape.rotation` naar de gewenste graadwaarde en zorg ervoor dat d
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Duik in deze bronnen om uw begrip te verdiepen en uw vaardigheden met Aspose.Slides voor Python uit te breiden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

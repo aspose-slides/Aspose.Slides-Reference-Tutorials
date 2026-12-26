@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ノートのスライドからサムネイルを生成する
-
 
 現代のプレゼンテーションの世界では、ビジュアルコンテンツが非常に重要です。魅力的なスライドを作成することは、効果的なコミュニケーションに不可欠です。プレゼンテーションの質を高める方法の一つは、スライドからサムネイルを生成することです。特に、特定の詳細を強調したり、概要を共有したりしたい場合には効果的です。Aspose.Slides for .NETは、これをシームレスに実現できる強力なツールです。このステップバイステップガイドでは、Aspose.Slides for .NETを使用して、プレゼンテーションのノートセクションにあるスライドからサムネイルを生成する手順を詳しく説明します。
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### Aspose.Slides for .NET に関するサポートや追加の支援はどこで受けられますか?
 Asposeコミュニティのヘルプや参加については、 [Aspose サポートフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

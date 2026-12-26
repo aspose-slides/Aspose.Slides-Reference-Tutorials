@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Net Grafik Serisi Veri Noktaları
 
 ## giriiş
@@ -153,11 +148,3 @@ Bu bilgiyi eyleme geçirmeye hazır mısınız? Çözümü bir sonraki projenizd
 - **Ücretsiz Deneme**:Temel özellikleri keşfetmek için ücretsiz denemeyle başlayın.
 - **Geçici Lisans**: Bu yolla tüm yeteneklerin kilidini geçici olarak açın [bağlantı](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve onların yardımını alın [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

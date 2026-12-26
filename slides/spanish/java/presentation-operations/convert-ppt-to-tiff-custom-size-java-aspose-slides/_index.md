@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint a TIFF con tamaño personalizado en Java usando Aspose.Slides
 ## Operaciones de presentación
 ### Introducción
@@ -136,11 +131,3 @@ En este tutorial, exploramos cómo convertir presentaciones de PowerPoint a imá
 ## Recursos
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

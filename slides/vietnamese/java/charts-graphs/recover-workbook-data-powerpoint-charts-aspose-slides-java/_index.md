@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phục hồi dữ liệu sổ làm việc từ biểu đồ PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Trong hướng dẫn này, bạn đã học cách khôi phục dữ liệu sổ 
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

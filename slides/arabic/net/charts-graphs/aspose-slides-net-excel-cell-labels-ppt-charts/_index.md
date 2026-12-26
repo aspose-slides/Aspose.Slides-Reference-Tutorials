@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose.Slides لـ .NET: قيم خلايا Excel كعناوين مخططات PPT
 
 ## مقدمة
@@ -150,11 +145,3 @@ pres.Save(dataDir + "resultchart.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/net/)
 
 هل أنت مستعد للارتقاء بعروضك التقديمية إلى مستوى أعلى؟ انضم إلى Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

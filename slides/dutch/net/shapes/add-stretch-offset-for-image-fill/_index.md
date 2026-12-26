@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen toevoegen aan PowerPoint-dia's met Aspose.Slides
 
 Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch maken en wijzigen van PowerPoint-presentaties. Dit voorbeeld laat zien hoe u een externe afbeelding laadt en deze als kader aan een presentatiedia toevoegt - een veelvoorkomende vereiste bij het genereren van rapporten, het maken van sjablonen of het dynamisch samenstellen van presentaties op basis van gegevensbronnen.
@@ -19,11 +13,6 @@ Met de onderstaande code kunt u alles regelen, van het maken van een nieuwe pres
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeer Aspose.Slides voor .NET met behulp van een van de volgende methoden:
@@ -41,11 +30,3 @@ Met de onderstaande code kunt u alles regelen, van het maken van een nieuwe pres
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

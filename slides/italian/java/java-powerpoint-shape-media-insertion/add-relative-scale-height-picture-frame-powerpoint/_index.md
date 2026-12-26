@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi l'altezza relativa della cornice per immagini in PowerPoint
 
 ## Introduzione
@@ -76,11 +70,3 @@ Assolutamente, puoi regolare i parametri di posizione e dimensione nel `addPictu
 Sì, Aspose.Slides per Java supporta vari formati di immagine, tra cui PNG, GIF, BMP e altri.
 ### Esiste un forum della community o un canale di supporto disponibile per gli utenti di Aspose.Slides?
 Sì, puoi visitare il forum di Aspose.Slides per qualsiasi domanda, discussione o assistenza riguardante la libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

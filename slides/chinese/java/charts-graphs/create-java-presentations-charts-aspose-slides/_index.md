@@ -10,11 +10,6 @@ url: /zh/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 向演示文稿添加图表
 
 ## 介绍
@@ -272,11 +267,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで埋め込みフォントを管理する
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Slides for Java は JDK 8 以降のバージョンと互換性があり�
 埋め込みフォントを管理すると、さまざまなデバイスやプラットフォーム間でプレゼンテーションの外観が統一され、不要なフォントが削除されてファイル サイズが削減されます。
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overlap van grafiekreeksen instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van grafiekreeksoverlap in Java-dia's
 
@@ -118,11 +111,3 @@ Absoluut! Aspose.Slides voor Java biedt API's waarmee je presentaties helemaal z
 ### Waar kan ik meer bronnen en voorbeelden vinden voor Aspose.Slides voor Java?
 
 Voor uitgebreide documentatie en voorbeelden kunt u terecht op de Aspose.Slides voor Java-referentiepagina: [Aspose.Slides voor Java API-referentie](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

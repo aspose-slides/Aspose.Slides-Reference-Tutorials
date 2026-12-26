@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trendvonalak diagramja Java diákban
-
 
 ## Bevezetés a Java diák trendvonalainak diagramkészítésébe: lépésről lépésre útmutató
 
@@ -198,11 +191,3 @@ Igen, testreszabhatja a trendvonal-egyenlet megjelenítését a `setDisplayEquat
 ### Hogyan férhetek hozzá további forrásokhoz és példákhoz az Aspose.Slides for Java-hoz?
 
 További forrásokat, dokumentációt és példákat az Aspose.Slides for Java-hoz a következő címen érhet el: [Aspose weboldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

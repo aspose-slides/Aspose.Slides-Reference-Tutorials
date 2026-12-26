@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till OLE-objektram i PowerPoint
 
 ## Introduktion
@@ -88,11 +82,3 @@ Absolut! Aspose.Slides erbjuder omfattande alternativ för att anpassa utseendet
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Slides för Java?
 Du kan söka stöd och hjälp från Aspose.Slides-forumet. [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

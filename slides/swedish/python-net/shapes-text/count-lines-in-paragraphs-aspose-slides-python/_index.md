@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man räknar rader i stycken med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -167,11 +162,3 @@ Utforska vidare genom att dyka ner i Aspose.Slides omfattande dokumentation elle
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

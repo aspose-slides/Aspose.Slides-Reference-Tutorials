@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立格式化橢圓
 
 ## 介紹
@@ -103,11 +97,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可讓開發人員以
 您可以在 Aspose.Slides for Java 上找到詳細文檔 [文件頁面](https://reference。aspose.com/slides/java/).
 ### 是否有對 Aspose.Slides 的支援？
 是的，Aspose 透過其 [論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

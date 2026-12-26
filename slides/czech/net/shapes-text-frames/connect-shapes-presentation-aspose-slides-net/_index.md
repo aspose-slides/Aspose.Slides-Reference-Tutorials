@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak propojit tvary pomocí spojnic v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Další kroky: Zvažte prozkoumání pokročilých funkcí, jako jsou animace ne
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

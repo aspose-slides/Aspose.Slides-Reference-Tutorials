@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة الرسوم المتحركة في PowerPoint باستخدام Aspose.Slides لـ Python: التحميل والاستخراج بسهولة
 
 ## مقدمة
@@ -154,11 +149,3 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 - **التوثيق**:للحصول على مراجع API التفصيلية، قم بزيارة [وثائق Aspose](https://reference.aspose.com/slides/python-net/).
 - **تحميل**:احصل على نسختك التجريبية المجانية على [إصدارات Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **الشراء والترخيص**:لشراء أو الحصول على ترخيص مؤقت، انتقل إلى [متجر أسبوس](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

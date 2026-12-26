@@ -58,11 +58,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser la dépendance Maven Aspose Slides pour Java : ajouter des marqueurs d’image aux graphiques
 
 ## Introduction
@@ -320,17 +315,8 @@ En suivant ce guide, vous savez maintenant **comment utiliser la dépendance Mav
 **Testé avec :** Aspose.Slides for Java 25.4 (jdk16)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Create chart in Java with Aspose.Slides – Add & Validate Charts](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Create Line Charts with Default Markers Using Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Enhance PowerPoint Charts with Custom Lines Using Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

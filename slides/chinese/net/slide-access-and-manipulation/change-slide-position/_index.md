@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 调整演示文稿中的幻灯片位置
-
 
 您是否正在考虑重新组织演示文稿幻灯片，并想知道如何使用 Aspose.Slides for .NET 调整它们的位置？本分步指南将引导您完成整个过程，确保您清晰地理解每个步骤。在深入学习本教程之前，让我们先了解一下入门所需的先决条件和导入命名空间。
 
@@ -119,11 +112,3 @@ Aspose.Slides for .NET 是一个库，允许开发人员在 .NET 应用程序中
 ### 5. 我可以在购买之前试用 Aspose.Slides for .NET 吗？
 
 是的，您可以免费试用 Aspose.Slides for .NET，网址： [Aspose.Slides for .NET 免费试用](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

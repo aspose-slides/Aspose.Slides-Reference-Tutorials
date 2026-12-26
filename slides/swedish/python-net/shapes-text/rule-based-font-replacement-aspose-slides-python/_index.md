@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar regelbaserad teckensnittsersättning i presentationer med Aspose.Slides för Python
 
 ## Introduktion
@@ -171,11 +166,3 @@ Genom att följa den här guiden har du lärt dig hur du implementerar regelbase
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Redo att omsätta dina nya färdigheter i praktiken? Börja utforska Aspose.Slides fulla potential för Python idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

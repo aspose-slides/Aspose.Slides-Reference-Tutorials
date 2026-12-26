@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Özel Yazı Tipleriyle Bir Sunumu HTML Olarak Nasıl Kaydedebilirsiniz
 
 ## giriiş
@@ -154,11 +149,3 @@ Denemeye hazır mısınız? Aşağıdaki kaynaklara göz atın ve özel HTML sun
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile yolculuğunuza bugün başlayın ve sunum dönüşümlerini güvenle yönetme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

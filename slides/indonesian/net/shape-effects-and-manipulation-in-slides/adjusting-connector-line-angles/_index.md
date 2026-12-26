@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Sudut Garis Konektor di PowerPoint dengan Aspose.Slides
 
 ## Perkenalan
@@ -95,11 +89,3 @@ Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/net/).
 Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Apakah ada forum dukungan untuk Aspose.Slides?
 Ya, Anda dapat mengunjungi forum dukungan [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить большие видео в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -156,11 +151,3 @@ pres.Slides[0].Shapes.AddVideoFrame(0, 0, 480, 270, video);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к созданию увлекательных, насыщенных мультимедиа презентаций уже сегодня с Aspose.Slides для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

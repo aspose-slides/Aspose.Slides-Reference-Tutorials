@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcola le formule in Java Slides
-
 
 ## Introduzione al calcolo delle formule in Java Slides utilizzando Aspose.Slides
 
@@ -122,12 +115,3 @@ In questa guida abbiamo imparato a calcolare le formule in Java Slides utilizzan
 ### Come calcolo le formule in una cartella di lavoro?
 
 È possibile calcolare le formule in una cartella di lavoro utilizzando `calculateFormulas` metodo di `IChartDataWorkbook` in Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

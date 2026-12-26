@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un décalage d'étirement pour le remplissage d'image dans PowerPoint
 
 ## Introduction
@@ -72,11 +66,3 @@ Aspose.Slides pour Java peut gérer des images de différentes tailles, mais il 
 Oui, vous pouvez appliquer une large gamme d'effets et de transformations aux images à l'aide de l'API étendue d'Aspose.Slides pour Java.
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Slides pour Java ?
 Vous pouvez visiter le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) pour des guides détaillés et explorer le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassade animationseffekter i presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ den här handledningen har du lärt dig hur du implementerar olika anpassade ani
 - [Ladda ner](https://releases.aspose.com/slides/net/)
 - [Köpa](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

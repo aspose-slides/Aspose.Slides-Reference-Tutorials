@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan Bagan PowerPoint ke Excel dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengatur buku kerja e
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan kekuatan Aspose.Slides untuk Python, Anda dapat menyederhanakan alur kerja dan membuat presentasi berbasis data yang menonjol. Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk melihat bagaimana solusi ini mengubah kemampuan presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

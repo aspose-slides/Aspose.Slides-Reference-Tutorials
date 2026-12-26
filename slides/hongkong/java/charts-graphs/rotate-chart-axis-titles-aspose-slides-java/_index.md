@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中旋轉圖表軸標題：逐步指南
 ## 介紹
 您是否對 PowerPoint 簡報中圖表軸標題的方向感到困惑？旋轉圖表軸標題可以顯著增強簡報的可讀性和美感。在本教學中，我們將探討如何使用 Aspose.Slides for Java 設定圖表軸標題的旋轉角度，讓您精確控制 PowerPoint 圖表。
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 我們希望本指南能幫助您掌握使用 Aspose.Slides for Java 在 PowerPoint 中旋轉圖表軸標題的技巧。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

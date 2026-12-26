@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के साथ Aspose.Slides और Regex का उपयोग करके PowerPoint में टेक्स्ट हाइलाइटिंग को स्वचालित करें
 
 ## परिचय
@@ -156,11 +151,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_highlight_regex_out.pptx", slides.
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पावरपॉइंट प्रस्तुतियों को स्वचालित करने के लिए अपनी यात्रा शुरू करें और Aspose.Slides पायथन के साथ अपने समय का अधिकतम लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

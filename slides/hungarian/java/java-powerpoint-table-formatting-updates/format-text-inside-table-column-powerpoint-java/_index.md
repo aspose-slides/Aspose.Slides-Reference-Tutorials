@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg formázása a táblázat oszlopában PowerPointban Java használatával
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Abszolút! Az Aspose.Slides széleskörű formázási lehetőségeket kínál, b
 Ingyenes próbaverziót tölthet le a következő címről: [Aspose ingyenes próbaoldal](https://releases.aspose.com/).
 ### Hol találok további példákat és dokumentációt?
 Nézd meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes példákért és útmutatókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แทนที่ข้อความอัตโนมัติใน PowerPoint ด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ A5: ตรวจสอบให้แน่ใจว่าคุณกำลั�
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อ**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

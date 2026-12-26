@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ενσωματωμένα αρχεία από αντικείμενα OLE του PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ finally {
 - **Υποστήριξη και Κοινότητα**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11). 
 
 Ξεκινήστε σήμερα το ταξίδι σας για να ξεκλειδώσετε όλες τις δυνατότητες των παρουσιάσεων με το Aspose.Slides για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

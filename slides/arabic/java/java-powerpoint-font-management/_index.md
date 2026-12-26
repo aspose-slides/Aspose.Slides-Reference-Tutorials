@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة خطوط Java PowerPoint
 
 ## مقدمة
@@ -80,11 +74,3 @@
 تعلّم تنسيق إطارات النصوص في عروض PowerPoint التقديمية بلغة جافا باستخدام Aspose.Slides لجافا. حسّن مظهر شرائحك بسهولة.
 ### [بيانات أنماط النص الفعالة في Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 أتقن التعامل مع أنماط النصوص في عروض PowerPoint التقديمية بلغة جافا باستخدام Aspose.Slides. خصّص التنسيق ديناميكيًا لإنشاء محتوى مؤثر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

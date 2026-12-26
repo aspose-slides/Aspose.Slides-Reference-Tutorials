@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod slidů do PDF s poznámkami v aplikaci Java Slides
-
 
 ## Úvod do převodu snímků do PDF s poznámkami v Javě
 
@@ -132,11 +125,3 @@ Jistě! Snímky v prezentaci můžete procházet a klonovat je do nové prezenta
 ### Kde najdu další dokumentaci k Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci k Aspose.Slides pro Javu naleznete na webu: [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

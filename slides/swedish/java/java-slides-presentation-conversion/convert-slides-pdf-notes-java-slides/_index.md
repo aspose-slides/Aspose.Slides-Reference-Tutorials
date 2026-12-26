@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bilder till PDF med anteckningar i Java-bilder
-
 
 ## Introduktion till att konvertera bilder till PDF med anteckningar i Java
 
@@ -132,11 +125,3 @@ Absolut! Du kan loopa igenom bilderna i din presentation och klona dem till den 
 ### Var kan jag hitta mer dokumentation för Aspose.Slides för Java?
 
 Du hittar detaljerad dokumentation för Aspose.Slides för Java på webbplatsen: [Aspose.Slides för Java API-referens](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

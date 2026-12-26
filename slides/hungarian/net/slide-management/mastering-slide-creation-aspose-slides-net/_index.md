@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diakészítés elsajátítása: Szöveg hozzáadása és testreszabása .NET diákban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Fedezze fel a továbbiakat kísérletezve különböző diaelemekkel, például 
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).
 - **Letöltés:** A legújabb verzió elérése innen: [Kiadások oldala](https://releases.aspose.com/slides/net/).
 - **Vásárlás és próbaverzió:** Tudjon meg többet a licencelési lehetőségekről és az ingyenes próbaverziókról a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea grafici azionari con Aspose.Slides in Python
 
 Nell'attuale mondo basato sui dati, visualizzare le informazioni finanziarie è fondamentale per prendere decisioni consapevoli. Che si tratti di presentare opportunità di investimento o di analizzare le tendenze di mercato, i grafici azionari offrono un modo chiaro e conciso per rappresentare set di dati complessi. Questa guida passo passo ti aiuterà a creare un grafico azionario utilizzando la potente libreria Aspose.Slides in Python.
@@ -162,11 +157,3 @@ Creare grafici azionari utilizzando Aspose.Slides per Python è un modo semplice
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/python-net/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

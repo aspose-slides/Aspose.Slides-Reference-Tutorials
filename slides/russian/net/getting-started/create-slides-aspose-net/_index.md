@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать слайды с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -209,11 +204,3 @@ Aspose.Slides для .NET можно использовать в различн�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь обращаться на форум Aspose, если у вас есть дополнительные вопросы или вы столкнулись с определенными трудностями. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar tabla en PowerPoint con Java
 
 ## Introducción
@@ -127,11 +121,3 @@ Sí, puedes descargar una versión de prueba gratuita desde [página de descarga
 Sí, necesita una licencia para el uso en producción. Puede obtener una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo obtener soporte para Aspose.Slides?
 Puede obtener ayuda de Aspose.Slides [foro de soporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

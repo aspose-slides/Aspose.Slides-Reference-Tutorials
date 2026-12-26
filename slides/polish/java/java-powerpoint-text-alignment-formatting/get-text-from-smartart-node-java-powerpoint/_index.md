@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz tekst z węzła SmartArt w programie Java PowerPoint
 
 ## Wstęp
@@ -74,11 +68,3 @@ Tak, Aspose.Slides dla Java może być używany komercyjnie. Możesz kupić lice
 Tak, możesz otrzymać bezpłatną wersję próbną Aspose.Slides dla Java [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Aby uzyskać pomoc techniczną i wsparcie społeczności, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

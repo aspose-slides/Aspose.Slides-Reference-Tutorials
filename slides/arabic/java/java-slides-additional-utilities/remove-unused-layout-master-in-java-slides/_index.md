@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة تخطيط رئيسي غير مستخدم في شرائح Java
-
 
 ## مقدمة لإزالة تخطيط رئيسي غير مستخدم في شرائح Java
 
@@ -131,11 +124,3 @@ System.out.println("Layout slides number in result presentation = " + pres.getLa
 ### أين يمكنني الوصول إلى الكود المصدر المستخدم في هذه المقالة؟
 
 يمكنك العثور على الكود المصدري المستخدم في هذه المقالة ضمن مقتطفات الكود المُقدمة في كل خطوة. ما عليك سوى نسخ الكود ولصقه في مشروع جافا الخاص بك لإزالة نماذج التخطيط الرئيسية غير المستخدمة في عروضك التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดรูปแบบตารางที่มีเส้นขอบใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ A5: ใช่ คุณสามารถตั้งค่าความกว
 - **ซื้อ**:รับใบอนุญาตผ่านทาง [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติด้วย [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**:รับชั่วคราว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

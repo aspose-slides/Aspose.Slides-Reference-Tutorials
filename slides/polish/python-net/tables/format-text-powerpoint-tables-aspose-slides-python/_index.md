@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaimplementować formatowanie tekstu w wierszu tabeli programu PowerPoint za pomocą Aspose.Slides Python
 
 ## Wstęp
@@ -180,11 +175,3 @@ Ten samouczek zawiera przewodnik krok po kroku dotyczący formatowania tekstu w 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystaj te zasoby na najwyższym poziomie i zacznij z łatwością tworzyć zachwycające prezentacje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

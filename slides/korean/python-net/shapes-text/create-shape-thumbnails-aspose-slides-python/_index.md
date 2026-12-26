@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 모양 썸네일 만들기
 
 ## Python용 Aspose.Slides를 사용하여 모양 썸네일을 만드는 방법
@@ -163,11 +158,3 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for Python으로 여정을 시작하고 PowerPoint 프레젠테이션 관리에서 새로운 효율성을 경험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

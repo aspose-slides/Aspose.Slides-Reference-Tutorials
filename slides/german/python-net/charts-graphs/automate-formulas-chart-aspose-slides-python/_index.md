@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie Diagrammformeln in Python mit Aspose.Slides: Ein umfassender Leitfaden
 
 ## Einführung
@@ -185,11 +180,3 @@ Zum weiteren Lernen und zur Fehlerbehebung:
 - **Kauflizenz:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/)
 - **Support-Foren:** [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الشرائح باستخدام Aspose.Slides لـ Python: دليل شامل
 
 مرحباً بكم في دليلنا المفصل حول **استخدام Aspose.Slides لـ Python** لإزالة الشرائح من عرض تقديمي برمجيًا بالرجوع إليها. سواء كنت تُؤتمت إدارة شرائح PowerPoint أو تُدمجها مع أنظمة أخرى، فهذه الميزة لا غنى عنها.
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا الدليل مفيدًا في إتقان إزالة الشرائح باستخدام Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

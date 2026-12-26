@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенная настройка диаграмм в Aspose.Slides
-
 
 Создание визуально привлекательных и информативных диаграмм является неотъемлемой частью представления данных во многих приложениях. Aspose.Slides для .NET предоставляет надежные инструменты для настройки диаграмм, позволяя вам точно настроить каждый аспект ваших диаграмм. В этом руководстве мы рассмотрим расширенные методы настройки диаграмм с использованием Aspose.Slides для .NET.
 
@@ -312,11 +305,3 @@ Aspose.Slides для .NET поддерживает различные верси
 
 ### Где я могу найти больше руководств и примеров по Aspose.Slides для .NET?
 Вы можете найти множество учебных пособий, примеров кода и документации на Aspose.Slides. [веб-сайт](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

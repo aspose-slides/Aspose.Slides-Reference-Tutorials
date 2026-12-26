@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер создания диаграмм в PowerPoint с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -219,11 +214,3 @@ A: Да, диаграммы, созданные с помощью Aspose.Slides,
 
 **В: Как я могу еще больше настроить внешний вид своей диаграммы?**
 A: Изучите документацию Aspose.Slides для получения информации о дополнительных параметрах настройки, таких как цветовые схемы и форматирование меток данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

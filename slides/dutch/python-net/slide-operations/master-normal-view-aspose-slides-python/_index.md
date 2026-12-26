@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Normal View State in presentaties met Aspose.Slides voor Python
 ## Invoering
 Het effectief beheren van presentatieweergaven is cruciaal voor het verbeteren van de gebruikersbetrokkenheid en het stroomlijnen van workflows. Deze tutorial laat zien hoe je de instellingen voor de normale weergave kunt aanpassen met Aspose.Slides voor Python, waardoor het eenvoudiger wordt om de status van horizontale en verticale balken aan te passen, de eigenschappen voor herstel bovenaan te configureren en de zichtbaarheid van omtrekpictogrammen te beheren.
@@ -119,11 +114,3 @@ Overweeg als volgende stap om te experimenteren met andere Aspose.Slides-functie
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 创建演示文稿：综合指南
 
 ## 介绍
@@ -149,11 +144,3 @@ presentation.Save(filePath, Aspose.Slides.Export.SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您就可以掌握 Aspose.Slides for .NET 并增强您的演示自动化能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So sichern Sie PDFs mit Aspose.Slides für Java: Ein Leitfaden zu Zugriffsberechtigungen
 
 ## Einführung
@@ -164,11 +159,3 @@ Um die Erkundung fortzusetzen, können Sie mit verschiedenen Einstellungen exper
 - **Kostenlose Testversion und temporäre Lizenz**: [Testen Sie Aspose.Slides für Java](https://releases.aspose.com/slides/java/)
 
 Beginnen Sie noch heute damit, Ihre PDFs mit Aspose.Slides für Java zu sichern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

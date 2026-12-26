@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบพื้นที่ครอบตัดออกจากกรอบรูปใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 คุณกำลังประสบปัญหาเกี่ยวกับส่วนที่ถูกตัดออกโดยไม่จำเป็นในรูปภาพของ PowerPoint หรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการลบส่วนเหล่านี้โดยใช้ไลบรารี Aspose.Slides สำหรับ Python หากทำตามขั้นตอนเหล่านี้ทีละขั้นตอน คุณจะปรับปรุงความสามารถในการจัดการรูปภาพภายในสไลด์ของ PowerPoint ได้อย่างมีประสิทธิภาพ
@@ -111,11 +106,3 @@ A5: ใช้เครื่องมือดีบักของ Python แ�
 - [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

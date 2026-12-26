@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Workbook ngoài trong Java Slides
-
 
 ## Giới thiệu về Set External Workbook trong Java Slides
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java được cập nhật thường xuyên để đảm bảo
 ### Tôi có thể thêm nhiều biểu đồ tham chiếu đến cùng một bảng tính ngoài không?
 
 Có, bạn có thể thêm nhiều biểu đồ vào bài thuyết trình của mình, tất cả đều tham chiếu đến cùng một sổ làm việc bên ngoài. Chỉ cần lặp lại các bước được nêu trong hướng dẫn này cho mỗi biểu đồ bạn muốn tạo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

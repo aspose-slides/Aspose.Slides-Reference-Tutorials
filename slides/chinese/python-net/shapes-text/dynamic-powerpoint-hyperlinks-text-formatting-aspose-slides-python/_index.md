@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中添加超链接和格式化文本
 
 ## 介绍
@@ -216,11 +211,3 @@ def create_and_format_text():
    - 是的，您可以使用 Aspose.Slides 将超链接应用于 PowerPoint 中的各种文本元素。
 3. **设置 Aspose.Slides for Python 时有哪些常见问题？**
    - 确保您拥有正确版本的 Python，并且所有依赖项都已正确安装。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

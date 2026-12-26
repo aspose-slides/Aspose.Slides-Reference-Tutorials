@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเส้นรูปลูกศรลงในสไลด์เฉพาะด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ A: ใช่ คุณสามารถเข้าถึงการทดล�
 A: คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ถาม: ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 A: คุณสามารถซื้อ Aspose.Slides ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

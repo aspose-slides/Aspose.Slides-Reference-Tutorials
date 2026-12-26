@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác Slide với Aspose.Slides cho Java: Thêm và sửa đổi hình dạng
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Làm chủ Aspose.Slides for Java cho phép bạn tự động tạo slide, thê
    - Sử dụng các khối try-catch xung quanh mã của bạn để quản lý các ngoại lệ một cách khéo léo và cung cấp cơ chế dự phòng.
 2. **Tôi có thể thêm hình dạng tùy chỉnh bằng Aspose.Slides cho Java không?**
    - Có, bạn có thể tạo các hình dạng tùy chỉnh bằng cách xác định tọa độ và thuộc tính của chúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

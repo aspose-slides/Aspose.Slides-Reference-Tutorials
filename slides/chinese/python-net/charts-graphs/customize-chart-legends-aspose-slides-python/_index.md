@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中自定义图表图例
 
 ## 介绍
@@ -140,11 +135,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 踏上您的旅程，使用 Aspose.Slides for Python 创建更具动态和视觉吸引力的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

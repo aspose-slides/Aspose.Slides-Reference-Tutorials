@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra hantering av sidhuvud och sidfot i Python-presentationer med Aspose.Slides
 
 ## Introduktion
@@ -180,11 +175,3 @@ Experimentera med andra funktioner i Aspose.Slides för att ytterligare anpassa 
 ## Vanliga frågor och svar (H2)
 1. **Hur ställer jag in en anpassad sidfotstext?**
    - Använd `set_footer_and_child_footers_text` metod med önskad text som parameter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

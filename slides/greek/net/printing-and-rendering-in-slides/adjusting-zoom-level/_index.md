@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμόστε τα επίπεδα ζουμ εύκολα με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ presentation.Save(dataDir + "Zoom_out.pptx", SaveFormat.Pptx);
 Για τυχόν ερωτήσεις ή προβλήματα, επισκεφθείτε το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11) να αναζητήσουν την κοινότητα και την υποστήριξη.
 ### 5. Πώς μπορώ να αγοράσω το Aspose.Slides για .NET;
 Για να αγοράσετε το Aspose.Slides για .NET, κάντε κλικ στο [εδώ](https://purchase.aspose.com/buy) για να διερευνηθούν οι επιλογές αδειοδότησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

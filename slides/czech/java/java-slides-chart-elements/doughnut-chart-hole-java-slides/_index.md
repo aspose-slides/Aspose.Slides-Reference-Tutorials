@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Díra v prstencovém grafu v Javě Slides
-
 
 ## Úvod do prstencového grafu s dírou v Javě Slides
 
@@ -102,11 +95,3 @@ Ano, k segmentům prstencového grafu můžete přidat popisky pomocí `setDataP
 ### Je možné přidat k grafu název?
 
 Jistě! Název grafu můžete přidat pomocí `setTitle` metoda na `IChart` objektu a zadáním požadovaného textu titulku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

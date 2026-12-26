@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Gambar Blob di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya untuk merasakan manfa
 - **Dokumentasi**: [Dokumentasi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Aspose.Slides untuk Rilisan .NET](https://releases.aspose.com/slides/net/)
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

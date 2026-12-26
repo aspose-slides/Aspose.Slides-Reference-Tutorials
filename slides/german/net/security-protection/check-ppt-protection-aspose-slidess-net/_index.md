@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Überprüfen Sie den PPT-Schutz mit Aspose.Slides für .NET: Ein umfassender Leitfaden
 
 Beim Sichern von Präsentationen ist die Überprüfung ihres Schutzes entscheidend. Ob beim Umgang mit sensiblen Geschäftsdaten oder persönlichen Projekten – das Wissen, wie man den Schutz von PowerPoint-Dateien überprüft, kann entscheidend sein. Diese Anleitung erläutert die Verwendung der Aspose.Slides für .NET-Bibliothek zur Überprüfung des Präsentationsschutzes mit `IPresentationInfo` und mehr.
@@ -160,11 +155,3 @@ A: Kapseln Sie die in diesem Handbuch bereitgestellten Codeausschnitte bei Bedar
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Durch die Implementierung dieser Funktionen erhöhen Sie die Sicherheit Ihrer Anwendung und können vertrauliche PowerPoint-Dateien beruhigt verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

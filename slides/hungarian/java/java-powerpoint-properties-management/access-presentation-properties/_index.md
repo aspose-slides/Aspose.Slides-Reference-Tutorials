@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés a bemutató tulajdonságaihoz
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Igen, az Aspose.Slides funkcióit felfedezheti az ingyenes próbaverzió igényb
 Bármilyen kérdés vagy segítség esetén látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11), ahol a szakértők és a közösség készséggel állnak rendelkezésre a segítségnyújtáshoz.
 ### Szerezhetek ideiglenes licencet az Aspose.Slides-hoz?
 Igen, ideiglenes licencek állnak rendelkezésre értékelési vagy tesztelési célokra. Ideiglenes licencet szerezhet be a következő címen: [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

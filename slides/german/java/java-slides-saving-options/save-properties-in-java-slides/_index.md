@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschaften in Java-Folien speichern
-
 
 ## Einführung in das Speichern von Eigenschaften in Java-Folien
 
@@ -178,11 +171,3 @@ Dies hilft, Speicherlecks in Ihrer Anwendung zu verhindern.
 ### Wie kann ich mehr über Aspose.Slides für Java und seine Funktionen erfahren?
 
 Sie können die Aspose.Slides für Java-Dokumentation unter folgender Adresse erkunden: [Hier](https://docs.aspose.com/slides/java/) für detaillierte Informationen, Tutorials und Beispiele zur Verwendung der Bibliothek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

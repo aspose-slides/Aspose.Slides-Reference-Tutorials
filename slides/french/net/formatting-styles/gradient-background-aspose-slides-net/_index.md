@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un arrière-plan dégradé dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -145,11 +140,3 @@ Prêt à aller plus loin ? Découvrez les fonctionnalités supplémentaires et 
 - **Achat et essai gratuit :** [Achetez ou essayez Aspose.Slides gratuitement](https://purchase.aspose.com/buy)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET में स्लाइड की पृष्ठभूमि कैसे बदलें
-
 
 प्रेजेंटेशन डिज़ाइन की दुनिया में, आकर्षक और आकर्षक स्लाइड बनाना बहुत ज़रूरी है। Aspose.Slides for .NET एक शक्तिशाली टूल है जो आपको प्रोग्रामेटिक रूप से PowerPoint प्रेजेंटेशन में हेरफेर करने की अनुमति देता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके स्लाइड की पृष्ठभूमि कैसे बदलें। यह आपकी प्रेजेंटेशन की दृश्य अपील को बढ़ाने और उन्हें अधिक प्रभावशाली बनाने में आपकी मदद कर सकता है। 
 
@@ -107,11 +100,3 @@ Aspose.Slides for .NET को PowerPoint के कई संस्करणो�
 ### 5. मैं Aspose.Slides for .NET के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 
 यदि आपको अपने प्रोजेक्ट के लिए अस्थायी लाइसेंस की आवश्यकता है, तो आप इसे यहां से प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

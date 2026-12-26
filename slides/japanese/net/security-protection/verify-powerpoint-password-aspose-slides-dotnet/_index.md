@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint プレゼンテーションのパスワードを検証する方法
 
 ## 導入
@@ -164,11 +159,3 @@ A: 公式ウェブサイトをご覧ください [Aspose ドキュメント](htt
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらの手順を実装して、プロジェクトで Aspose.Slides for .NET の可能性を最大限に引き出してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

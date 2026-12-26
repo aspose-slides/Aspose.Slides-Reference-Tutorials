@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να μορφοποιήσετε πίνακες με περίγραμμα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ A5: Ναι, μπορείτε να ορίσετε μεμονωμένα πλάτη
 - **Αγορά**: Εξασφαλίστε μια άδεια μέσω [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Δοκιμή χαρακτηριστικών με ένα [Άδεια Δωρεάν Δοκιμής](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

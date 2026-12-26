@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: PowerPoint'te Ana Tablo Hücre Biçimlendirmesi
 
 ## Java için Aspose.Slides Kullanılarak Tablo Hücrelerinin Yazı Tipi Yüksekliği, Metin Hizalaması ve Dikey Türü Nasıl Ayarlanır
@@ -213,11 +208,3 @@ Bu teknikleri uygulamaya koymaya hazır mısınız? Bir sonraki projenize uygula
 
 1. **Bir tablo hücresindeki tüm metnin yazı tipi boyutunu nasıl değiştiririm?**
    - Kullanmak `PortionFormat.setFontHeight()` Tüm hücrelerde istenilen yazı tipi yüksekliğini ayarlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

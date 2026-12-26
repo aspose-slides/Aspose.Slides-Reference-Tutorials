@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات تنظيمية باستخدام Aspose.Slides لـ .NET: دليل شامل
 قد يكون إنشاء مخطط تنظيمي أمرًا شاقًا إذا تم يدويًا، خاصةً للفرق الكبيرة أو الهياكل المعقدة. **Aspose.Slides لـ .NET**يمكنك أتمتة هذه العملية بكفاءة ودقة. يرشدك هذا الدليل إلى كيفية إنشاء مخطط تنظيمي أساسي باستخدام Aspose.Slides لـ .NET.
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد للتجربة؟ ابدأ بإعداد بيئتك ودمج Aspose.Slides في مشروعك التالي لإنشاء مخطط تنظيمي سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

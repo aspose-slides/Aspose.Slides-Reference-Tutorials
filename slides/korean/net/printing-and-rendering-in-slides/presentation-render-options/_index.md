@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 렌더링 옵션 - 프레젠테이션을 더욱 돋보이게 하세요
 
 멋진 프레젠테이션을 만들려면 원하는 시각적 효과를 얻기 위해 렌더링 옵션을 미세하게 조정해야 하는 경우가 많습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드의 렌더링 옵션을 자세히 살펴보겠습니다. 자세한 단계와 예제를 통해 프레젠테이션을 최적화하는 방법을 알아보세요.
@@ -78,11 +72,3 @@ A: 설정 `DefaultRegularFont` 렌더링 옵션에서 속성을 원하는 글꼴
 A: 예, 다음을 사용하여 글꼴 파일 경로를 지정하세요. `AddFonts` 방법 `FontsLoader` 수업.
 ### 질문: 어디에서 도움을 받거나 지역 사회와 소통할 수 있나요?
 A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원과 지역 사회 참여를 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

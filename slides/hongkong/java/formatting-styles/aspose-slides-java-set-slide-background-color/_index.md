@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 設定投影片背景顏色：綜合指南
 
 ## 介紹
@@ -156,11 +151,3 @@ A5：是的，使用 `pres.getSlides().get_Item(index)` 並根據需要應用獨
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 透過掌握這些技術，您就可以充分利用 Aspose.Slides Java 實現強大的簡報自動化和客製化。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

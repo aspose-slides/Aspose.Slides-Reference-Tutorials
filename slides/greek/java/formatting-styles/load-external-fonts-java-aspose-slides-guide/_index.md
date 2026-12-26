@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε εξωτερικές γραμματοσειρές σε Java χρησιμοποιώντας το Aspose.Slides: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## Σύναψη
 Τώρα μάθατε πώς να φορτώνετε εξωτερικές γραμματοσειρές στο Aspose.Slides για Java, βελτιώνοντας την οπτική ελκυστικότητα των παρουσιάσεών σας. Ακολουθώντας αυτά τα βήματα, μπορείτε να ενσωματώσετε απρόσκοπτα προσαρμοσμένες γραμματοσειρές, προσθέτοντας μια επαγγελματική πινελιά στα έγγραφά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

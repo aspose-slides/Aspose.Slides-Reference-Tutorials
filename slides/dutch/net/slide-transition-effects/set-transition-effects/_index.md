@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overgangseffecten instellen op dia's in Aspose.Slides voor .NET
-
 
 In de wereld van dynamische en boeiende presentaties spelen visuele overgangen een cruciale rol. Aspose.Slides voor .NET biedt een krachtig en veelzijdig platform om presentaties te maken met verbluffende overgangseffecten. In deze stapsgewijze handleiding laten we zien hoe je overgangseffecten op dia's instelt met Aspose.Slides voor .NET, waardoor je presentaties in fascinerende meesterwerken veranderen.
 
@@ -124,11 +117,3 @@ Gedetailleerde documentatie en toegang tot de ondersteuningscommunity vindt u op
 ### 5. Is er een gratis proefversie beschikbaar voor Aspose.Slides voor .NET?
 
 Ja, u kunt Aspose.Slides voor .NET verkennen door een gratis proefversie te downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

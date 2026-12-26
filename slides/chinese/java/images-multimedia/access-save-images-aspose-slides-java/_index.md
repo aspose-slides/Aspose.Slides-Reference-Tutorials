@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 访问和保存演示文稿中的图像
 
 在当今的数字世界中，有效地管理演示文稿内容对于清晰高效地传达信息至关重要。本教程提供了使用 Aspose.Slides for Java 访问、保存和优化演示文稿中图像的全面指南。
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

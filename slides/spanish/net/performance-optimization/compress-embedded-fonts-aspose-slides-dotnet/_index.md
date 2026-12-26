@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimice sus presentaciones de PowerPoint: comprima fuentes incrustadas con Aspose.Slides para .NET
 ## Guía de optimización del rendimiento
 **URL**: optimizar-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Esta guía muestra cómo comprimir fuentes incrustadas con Aspose.Slides para .N
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Prueba Aspose.Slides para .NET y optimiza tus presentaciones. ¡Comparte tus historias de éxito!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

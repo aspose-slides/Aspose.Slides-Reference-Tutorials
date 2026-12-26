@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션에서 비디오 및 오디오 내보내기
 
 ## 소개
@@ -192,11 +187,3 @@ PowerPoint 프레젠테이션에서 미디어를 추출할 준비가 되셨나�
    - 광범위한 문서가 포함된 강력한 API입니다.
 2. **프레젠테이션에서 다른 유형의 미디어를 추출할 수 있나요?**
    - 현재 이 튜토리얼에서는 비디오와 오디오에 중점을 두고 있습니다. 하지만 Aspose.Slides는 다양한 미디어 유형 추출을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar ljud från tidslinjer i PowerPoint-bilder med hjälp av Aspose.Slides Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,11 +162,3 @@ A5: Överväg att dela upp dina uppgifter och bearbeta bilder i omgångar för a
 - **Köpa**Skaffa din licens direkt på [Aspose-butik](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Börja experimentera med en tillfällig licens som finns tillgänglig på deras webbplats.
 - **Supportforum**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

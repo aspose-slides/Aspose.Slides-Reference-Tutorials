@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace zvýrazňování textu v PowerPointu pomocí Aspose.Slides a regexu s Pythonem
 
 ## Zavedení
@@ -156,11 +151,3 @@ Zvažte prozkoumání dalších funkcí, které Aspose.Slides nabízí, abyste s
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k automatizaci prezentací v PowerPointu a využijte svůj čas naplno s Aspose.Slides v Pythonu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

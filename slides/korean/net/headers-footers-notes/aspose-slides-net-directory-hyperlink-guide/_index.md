@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: 디렉토리 및 하이퍼링크 기능을 활용한 프레젠테이션 구축
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Slides 문서를 자세히 살펴보고 프로젝트에 적용해 보시�
 ## FAQ 섹션
 **1. Aspose.Slides for .NET을 어떻게 설치하나요?**
    - .NET CLI, 패키지 관리자 콘솔 또는 NuGet 패키지 관리자 UI를 통해 설치할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint jelszavak ellenőrzése az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -182,11 +177,3 @@ Készen állsz a megvalósításra? Merülj el a kódban, és nézd meg működ�
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Most, hogy megvannak a szükséges ismeretek és erőforrások, próbáld meg megvalósítani ezt a megoldást a Java projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

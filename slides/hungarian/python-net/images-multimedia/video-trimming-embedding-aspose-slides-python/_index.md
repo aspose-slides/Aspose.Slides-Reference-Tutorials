@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videók vágása és beágyazása PowerPointban az Aspose.Slides Python használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Most már rendelkezik azzal a tudással, hogy videókat vágjon és ágyazzon be
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Merülj el a témában, fedezd fel a lehetőségeket, és tedd még jobbá prezentációidat az Aspose.Slides Pythonhoz készült változatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

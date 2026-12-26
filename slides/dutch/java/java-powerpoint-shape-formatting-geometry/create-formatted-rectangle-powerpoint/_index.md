@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een opgemaakte rechthoek in PowerPoint
 
 ## Invoering
@@ -99,11 +93,3 @@ U kunt een gratis proefversie van Aspose.Slides voor Java downloaden van [hier](
 Ja, het afvoeren van de `Presentation` object helpt bronnen vrij te maken en geheugenlekken te voorkomen.
 ### Waar kan ik de documentatie voor Aspose.Slides voor Java vinden?
 De documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

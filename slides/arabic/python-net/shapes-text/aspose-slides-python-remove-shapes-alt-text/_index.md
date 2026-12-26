@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الأشكال من النص البديل باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -150,11 +145,3 @@ class PresentationManager:
 - [شراء الترخيص](https://purchase.aspose.com/buy)
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/slides/python-net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

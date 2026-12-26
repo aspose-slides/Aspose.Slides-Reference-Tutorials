@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Video's in PowerPoint-presentaties insluiten met Aspose.Slides voor .NET
 
 ## Invoering
@@ -184,11 +179,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/net/) vo
 - **Steun**: Neem deel aan discussies of stel vragen op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Begin vandaag nog met het automatiseren en verbeteren van PowerPoint-presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

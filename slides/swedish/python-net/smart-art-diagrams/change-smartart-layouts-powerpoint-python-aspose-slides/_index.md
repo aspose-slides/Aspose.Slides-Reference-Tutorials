@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar SmartArt-layouter i PowerPoint med hjälp av Python och Aspose.Slides
 
 ## Introduktion
@@ -155,11 +150,3 @@ A: Utforska den officiella [Aspose-dokumentation](https://reference.aspose.com/s
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

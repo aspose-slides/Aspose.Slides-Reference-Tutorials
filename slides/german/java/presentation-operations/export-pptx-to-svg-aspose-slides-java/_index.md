@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportieren Sie PowerPoint PPTX in benutzerdefiniertes SVG mit Aspose.Slides für Java: Eine Schritt-für-Schritt-Anleitung
 
 In der heutigen digitalen Welt erfordern Präsentationen oft Formate, die über das Traditionelle hinausgehen. Ob für die Webentwicklung oder die Datenvisualisierung – benutzerdefinierte SVG-Exporte können die Optik und Funktionalität deutlich verbessern. Diese Anleitung zeigt Ihnen, wie Sie PowerPoint-Folien mit Aspose.Slides für Java als SVG-Dateien exportieren und dabei die Formatierung präzise steuern können.
@@ -173,11 +168,3 @@ Benutzerdefinierte SVG-Exporte dienen verschiedenen praktischen Zwecken:
 Beim Arbeiten mit komplexen PowerPoint-Präsentationen:
 - **Ressourcen optimieren**: Verwalten Sie Ressourcen effektiv, um eine reibungslose Leistung sicherzustellen und Speicherprobleme zu vermeiden.
 - **Effiziente Codierungspraktiken**: Schreiben Sie effizienten Code, um die Verarbeitungszeit und Ressourcennutzung beim SVG-Export zu minimieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a criação de gráficos e cálculos de fórmulas no PowerPoint com Aspose.Slides para Python
 
 Criar gráficos dinâmicos e realizar cálculos de fórmulas em uma apresentação do PowerPoint pode melhorar significativamente o apelo visual e os insights baseados em dados dos seus slides. Com **Aspose.Slides para Python**, você pode automatizar essas tarefas com eficiência, tornando-o uma ferramenta inestimável para desenvolvedores que buscam gerar apresentações profissionais programaticamente. Este tutorial guiará você na criação de gráficos de colunas agrupadas e no cálculo de fórmulas em pastas de trabalho de dados de gráficos usando o Aspose.Slides para Python.
@@ -209,11 +204,3 @@ Seguindo este guia, você poderá usar o Aspose.Slides para Python com eficiênc
 - **Palavra-chave primária**: Aspose.Slides para Python
 - **Palavra-chave secundária 1**: Criação de gráficos em PowerPoint
 - **Palavra-chave secundária 2**: Cálculos de fórmulas no PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

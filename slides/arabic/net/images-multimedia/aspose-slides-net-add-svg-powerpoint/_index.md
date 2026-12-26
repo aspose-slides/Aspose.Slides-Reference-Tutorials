@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: إضافة صور SVG إلى عروض PowerPoint التقديمية
 
 ## مقدمة
@@ -171,11 +166,3 @@ class ExternalResourceResolver : IExternalResourceResolver
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بإصدار تجريبي مجاني أو ترخيص مؤقت من [تنزيلات Aspose](https://releases.aspose.com/slides/net/) 
 
 بفضل هذه المعرفة والموارد المتاحة، ستكون جاهزًا تمامًا لتحسين عروض PowerPoint التقديمية باستخدام صور SVG مع Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

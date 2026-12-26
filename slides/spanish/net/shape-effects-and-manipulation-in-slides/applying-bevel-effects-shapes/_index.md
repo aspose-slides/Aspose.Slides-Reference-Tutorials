@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando los efectos de bisel en Aspose.Slides: tutorial paso a paso
 
 ## Introducción
@@ -83,11 +77,3 @@ Sí, Aspose.Slides se actualiza periódicamente para garantizar la compatibilida
 Aunque no es común, puedes experimentar apilando múltiples formas o manipulando las propiedades del bisel para lograr un efecto similar.
 ### 5. ¿Hay otros efectos 3D disponibles en Aspose.Slides?
 ¡Por supuesto! Aspose.Slides ofrece una variedad de efectos 3D para añadir profundidad y realismo a tus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握投影片建立：使用 Aspose.Slides 在 .NET 投影片中新增和自訂文本
 
 ## 介紹
@@ -159,11 +154,3 @@ Aspose.Slides for .NET 不僅僅是添加文字。以下是一些實際應用：
 - **文件:** 詳細指南請見 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 - **下載：** 造訪最新版本 [發布頁面](https://releases。aspose.com/slides/net/).
 - **購買和試用：** 詳細了解授權選項和免費試用版 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

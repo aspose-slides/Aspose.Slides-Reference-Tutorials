@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การฝังวิดีโอ YouTube ลงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ def add_video_frame_from_web_source():
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณจะพร้อมแล้วที่จะใช้งาน Aspose.Slides สำหรับ Python เพื่อเพิ่มเนื้อหาวิดีโอแบบไดนามิกให้กับงานนำเสนอ PowerPoint ของคุณ นำเสนอให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

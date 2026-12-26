@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 许可和初始化
-
 
 在 Java Slides 的世界里，授权和初始化是至关重要的第一步。Aspose.Slides for Java 提供了一个强大的平台，可用于创建令人惊叹的演示文稿和幻灯片。在本文中，我们将指导您完成 Aspose.Slides for Java 的授权和初始化过程，确保您拥有创建引人入胜的演示文稿所需的所有工具。
 
@@ -46,11 +39,3 @@
 ## Java Slides 许可和初始化教程
 ### [Java 中的计量许可幻灯片](./metered-licensing-java-slides/)
 使用计量许可优化您的 Aspose.Slides for Java 使用情况。了解如何设置并监控您的 API 消耗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

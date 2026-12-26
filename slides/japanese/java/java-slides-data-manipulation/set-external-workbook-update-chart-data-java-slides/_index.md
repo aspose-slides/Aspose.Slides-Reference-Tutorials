@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでグラフデータの更新を使用して外部ワークブックを設定する
-
 
 ## Javaスライドでグラフデータを更新する外部ワークブックを設定する方法の紹介
 
@@ -107,11 +100,3 @@ finally
 ### Aspose.Slides for Java に関する詳細なドキュメントやリソースはどこで入手できますか?
 
 詳細なドキュメントと追加のリソースについては、Aspose.Slides for Javaのドキュメントを参照してください。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

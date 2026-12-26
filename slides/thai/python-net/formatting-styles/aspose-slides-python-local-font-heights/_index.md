@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าความสูงของฟอนต์ท้องถิ่นในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Python
 
 ในโลกปัจจุบันที่เน้นการนำเสนอ การปรับแต่งสไลด์จึงมีความจำเป็น ไม่ว่าคุณจะนำเสนอต่อนักลงทุนหรือจะนำเสนอในงานสัมมนา วิธีนำเสนอของคุณอาจมีความสำคัญพอๆ กับสิ่งที่คุณนำเสนอ นั่นคือจุดที่ **Aspose.Slides สำหรับ Python** เข้ามาพร้อมเครื่องมือสำหรับสร้างงานนำเสนอที่สวยงามได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าความสูงของแบบอักษรภายในกรอบข้อความโดยใช้ Aspose.Slides ซึ่งเป็นฟีเจอร์ที่ช่วยให้ข้อความสำคัญของคุณโดดเด่น
@@ -139,11 +134,3 @@ A5: ใช้ลูปเพื่อทำซ้ำในคอลเลกช�
 - **ซื้อ**:หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/python-net/).
 - **สนับสนุน**: สำหรับคำถามหรือการสนับสนุน โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

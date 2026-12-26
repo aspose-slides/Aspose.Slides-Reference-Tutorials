@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar y formatear varios párrafos en PowerPoint con Aspose.Slides para Python
 
 La creación de presentaciones de PowerPoint dinámicas y visualmente atractivas se puede mejorar significativamente añadiendo y formateando texto programáticamente. Este tutorial te guía en el uso de Aspose.Slides para Python para añadir varios párrafos con formato personalizado a tus diapositivas, agilizando la creación de presentaciones o la integración con aplicaciones.
@@ -177,11 +172,3 @@ A5: Utilice técnicas de gestión de recursos como la eliminación de objetos cu
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Ejemplos de GitHub**:Explore ejemplos de código en el repositorio de GitHub de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

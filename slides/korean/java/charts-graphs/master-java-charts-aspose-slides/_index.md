@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 활용한 Java 프레젠테이션의 차트 생성 및 관리 마스터하기
 
 **소개**
@@ -200,11 +195,3 @@ A4: 효율적인 데이터 구조를 사용하고, 불필요한 객체 생성을
 
 **질문 5: Java에서 Aspose.Slides를 사용하는 더 많은 예는 어디에서 볼 수 있나요?**
 A5: 그 [Aspose 문서](https://reference.aspose.com/slides/java) 포괄적인 가이드와 예시를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

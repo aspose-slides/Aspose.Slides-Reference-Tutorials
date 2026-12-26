@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Identifizierung von SmartArt-Layouts in PowerPoint mithilfe von Java mit Aspose.Slides
 
 ## Einführung
@@ -166,11 +161,3 @@ A: Optimieren Sie, indem Sie die Ressourcen sorgfältig verwalten und, wenn mög
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: PowerPoint स्लाइड्स में तीर के आकार की रेखाएँ जोड़ना
 
 ## परिचय
@@ -175,12 +170,3 @@ A5: नवीनतम रिलीज़ यहाँ से डाउनलो
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना:** [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 為 Aspose.Slides 簡報設定寫入保護
 
 歡迎閱讀本指南，了解如何使用 Java 中強大的 Aspose.Slides 庫來保護您的簡報！今天，我們將深入研究如何設定目錄、實例化簡報物件、應用寫入保護密碼以及安全地保存簡報。無論您是經驗豐富的開發人員還是剛剛入門，本教學都將為您提供保護簡報中敏感資訊的基本技能。
@@ -170,11 +165,3 @@ A5：確保該目錄存在並且您具有寫入權限。另外，檢查保存操
 - **購買許可證**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用**： [Aspose.Slides 免費試用](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

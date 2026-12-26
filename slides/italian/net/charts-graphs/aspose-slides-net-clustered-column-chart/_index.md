@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e convalida di grafici a colonne raggruppate con Aspose.Slides .NET
 
 Nel dinamico mondo della presentazione dei dati, i grafici sono strumenti indispensabili per trasmettere informazioni complesse in modo efficiente. Questo tutorial vi guiderà nella creazione e nella convalida di un grafico a colonne cluster utilizzando **Aspose.Slides per .NET**.
@@ -143,11 +138,3 @@ A5: Esplora la documentazione di Aspose.Slides per scoprire configurazioni aggiu
 - **Forum di supporto**: [Supporto per Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Padroneggiando queste tecniche, potrai creare grafici visivamente accattivanti e funzionali che arricchiranno le tue presentazioni. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

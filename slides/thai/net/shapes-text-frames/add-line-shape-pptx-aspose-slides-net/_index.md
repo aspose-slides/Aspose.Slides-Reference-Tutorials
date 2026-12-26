@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปร่างเส้นลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -116,11 +111,3 @@ sld.Shapes.AddAutoShape(ShapeType.Line, 50, 150, 300, 0);
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

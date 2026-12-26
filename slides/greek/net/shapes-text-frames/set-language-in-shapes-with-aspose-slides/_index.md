@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε γλώσσα σε σχήματα του PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 Στον κόσμο των ψηφιακών παρουσιάσεων, η διασφάλιση ότι το περιεχόμενό σας είναι προσβάσιμο και σωστά μορφοποιημένο σε διαφορετικές γλώσσες μπορεί να αποτελέσει πρόκληση. Με το Aspose.Slides για .NET, μπορείτε να ορίσετε εύκολα χαρακτηριστικά γλώσσας για κείμενο μέσα σε σχήματα σε διαφάνειες PowerPoint. Αυτή η λειτουργία είναι ιδιαίτερα χρήσιμη κατά την προετοιμασία πολυγλωσσικών εγγράφων ή τη διασφάλιση της συνέπειας στις παγκόσμιες επικοινωνίες.
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

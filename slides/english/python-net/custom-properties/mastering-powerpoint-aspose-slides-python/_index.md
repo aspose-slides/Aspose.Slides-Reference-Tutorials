@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Custom Properties to PowerPoint Files Using Aspose.Slides in Python
 ## Introduction
 Managing PowerPoint presentations that require detailed, customized metadata—such as authorship details or version tracking—can be challenging. **Aspose.Slides for Python** simplifies this by allowing seamless addition of custom document properties to your PowerPoint files. By leveraging this powerful library, you can automate and customize presentation management tasks with ease.
@@ -127,11 +122,3 @@ We encourage you to try implementing these solutions in your next project. If yo
 - [Free Trial](https://releases.aspose.com/slides/python-net/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

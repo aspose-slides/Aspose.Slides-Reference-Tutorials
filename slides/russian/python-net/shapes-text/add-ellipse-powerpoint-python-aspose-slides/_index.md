@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить форму эллипса на слайд PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -136,11 +131,3 @@ def add_ellipse_to_slide():
 - **Форум поддержки**: [Присоединяйтесь к сообществу](https://forum.aspose.com/c/slides/11)
 
 Начните улучшать свои презентации сегодня, включив Aspose.Slides в свой рабочий процесс. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

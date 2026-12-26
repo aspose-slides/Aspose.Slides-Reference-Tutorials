@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعديل كائنات OLE في PowerPoint باستخدام Aspose.Slides وJava
 
 ## مقدمة
@@ -176,11 +171,3 @@ try {
    - تأكد من إغلاق كافة التدفقات بشكل صحيح وكتابة البيانات بشكل صحيح إلى كائن OLE.
 4. **هل هناك قيود على حجم الملفات التي يمكنني تعديلها باستخدام هذه الطريقة؟**
    - على الرغم من عدم وجود حد صارم، تأكد من أن نظامك يحتوي على ذاكرة كافية لعمليات الملفات الكبيرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

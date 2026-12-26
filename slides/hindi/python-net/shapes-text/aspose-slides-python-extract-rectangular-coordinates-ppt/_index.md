@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट से आयताकार निर्देशांक कैसे निकालें
 
 ## परिचय
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/).
 - **खरीदें और निःशुल्क परीक्षण करें**: के माध्यम से अधिक संसाधनों तक पहुँचें [Aspose खरीद](https://purchase.aspose.com/buy) या यहां से निःशुल्क परीक्षण शुरू करें [Aspose डाउनलोड](https://releases.aspose.com/slides/python-net/).
 - **सहायता**: समर्थन के लिए समुदाय में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

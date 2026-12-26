@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de rosca no PowerPoint com tamanho de furo personalizado usando Aspose.Slides para Python
 
 ## Introdução
@@ -144,11 +139,3 @@ Para explorar ainda mais os recursos do Aspose.Slides, considere experimentar ou
 - [Teste grátis](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint PPTX फ़ाइलों में मास्टर टेबल हेरफेर
 Aspose.Slides for Java का उपयोग करके PowerPoint (PPTX) फ़ाइलों में टेबल मैनिपुलेशन में महारत हासिल करके अपनी प्रस्तुतियों की क्षमता को अनलॉक करें। यह विस्तृत गाइड आपको PPTX दस्तावेज़ के भीतर टेबल बनाने, एक्सेस करने और संशोधित करने के बारे में बताएगी।
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **सहायता:** https://forum.aspose.com/c/slides/11
 
 आज ही Aspose.Slides for Java के साथ अपनी यात्रा शुरू करें और अपनी परियोजनाओं में प्रस्तुति फ़ाइलों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать переходы слайдов в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **Документация:** Доступ к руководствам и ссылкам API по адресу [Документация Aspose](https://reference.aspose.com/slides/net/).
 - **Загрузки:** Найдите последние релизы через [Загрузки Aspose](https://releases.aspose.com/slides/net/).
 - **Покупка и пробная версия:** Изучите варианты лицензирования на сайте [Покупка Aspose](https://purchase.aspose.com/buy) или начните бесплатную пробную версию на [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Συμπίεση γραμματοσειρών PowerPoint χρησιμοποιώντας το Aspose.Slides Java για μικρότερα μεγέθη αρχείων
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να εφαρμόσετε αυτήν τη λύση στις δικές σας παρουσιάσεις; Βουτήξτε στο Aspose.Slides για Java και εξερευνήστε όλες τις δυνατότητες της αυτοματοποιημένης συμπίεσης γραμματοσειρών!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

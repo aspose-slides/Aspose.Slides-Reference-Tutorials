@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die Diagrammkategorieachse in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -111,11 +106,3 @@ Speichern Sie abschließend Ihre Präsentation mit dem geänderten Diagramm in e
     // Speichern der aktualisierten Präsentation
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

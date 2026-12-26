@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งแผนภูมิในงานนำเสนอ .NET โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ Aspose.Slides สามารถบูรณาการกับระบบอ
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วในการเริ่มใช้ Aspose.Slides เพื่อสร้างงานนำเสนอระดับมืออาชีพด้วยแผนภูมิแบบไดนามิกใน .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

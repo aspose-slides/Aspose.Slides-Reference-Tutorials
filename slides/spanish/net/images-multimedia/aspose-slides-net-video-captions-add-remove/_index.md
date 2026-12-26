@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar y eliminar subtítulos de vídeo en Aspose.Slides .NET: una guía completa
 
 En la era digital actual, captar la atención de la audiencia durante las presentaciones es más importante que nunca. Añadir subtítulos a los vídeos en las diapositivas puede mejorar significativamente la interacción y la accesibilidad. Tanto si eres desarrollador como diseñador de presentaciones, dominar la gestión de subtítulos de vídeo con Aspose.Slides para .NET es esencial.
@@ -192,11 +187,3 @@ A5: Si bien Aspose.Slides maneja archivos grandes de manera eficiente, considere
 - **Licencia de compra**: [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

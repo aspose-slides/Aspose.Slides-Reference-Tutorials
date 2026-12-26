@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Thumbnail dengan Batasan untuk Bentuk di Aspose.Slides
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Ya, Anda dapat mengakses uji coba gratis [Di Sini](https://releases.aspose.com/)
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk terhubung dengan komunitas dan mencari bantuan dari pengembang berpengalaman.
 ### Bisakah saya memperoleh lisensi sementara untuk Aspose.Slides?
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/) untuk kebutuhan proyek jangka pendek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện: Triển khai kiểm tra bảo vệ ghi bản trình bày bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -171,12 +166,3 @@ Bây giờ bạn đã biết cách kiểm tra bảo vệ ghi trình bày bằng 
    Bạn có thể thêm nó dưới dạng phụ thuộc Maven hoặc Gradle hoặc tải xuống tệp JAR trực tiếp từ trang phát hành của chúng.
 3. **Tôi có thể kiểm tra mật khẩu bảo vệ khi thực hiện các thao tác mở và lưu riêng biệt không?**  
    Có, sử dụng `IPresentationInfo` để mở mật khẩu và `IProtectionManager` để quản lý bảo vệ ghi liên quan đến việc lưu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

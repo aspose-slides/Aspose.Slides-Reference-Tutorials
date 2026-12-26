@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Sunumdaki Tüm Slaytları Al
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -147,11 +140,3 @@ Kesinlikle. Aspose.Slides'ın kapsamlı API'sini kullanarak slaytlarınıza meti
 ### Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha detaylı bilgi, API referansları ve kod örnekleri için şu adresi ziyaret edebilirsiniz: [Aspose.Slides for .NET belgeleri](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

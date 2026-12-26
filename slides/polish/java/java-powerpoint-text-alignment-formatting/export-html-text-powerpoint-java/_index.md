@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj tekst HTML do programu PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -86,11 +80,3 @@ Tak, można określić slajdy według indeksu lub zakresu na potrzeby operacji e
 Tak, aby używać Aspose.Slides w aplikacjach komercyjnych, musisz posiadać ważną licencję.
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Slides?
 Odwiedź [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

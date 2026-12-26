@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε προσαρμοσμένα PDF με το Aspose.Slides σε Java
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ pres.save(outputPath + "/Custom_Option_Pdf_Conversion_out.pdf", SaveFormat.Pdf, 
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

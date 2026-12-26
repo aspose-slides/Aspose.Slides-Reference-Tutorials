@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตรวจสอบรหัสผ่านการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ A: Aspose.Slides อนุญาตให้แก้ไขคุณสมบั
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ลองนำขั้นตอนเหล่านี้มาใช้เพื่อปลดล็อกศักยภาพของ Aspose.Slides สำหรับ .NET ในโครงการของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

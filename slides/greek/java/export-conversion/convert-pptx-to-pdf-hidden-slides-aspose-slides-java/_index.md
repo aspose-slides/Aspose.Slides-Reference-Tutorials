@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε PDF συμπεριλαμβανομένων κρυφών διαφανειών με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ presentation.save(outputDir + "/PDFWithHiddenSlides_out.pdf", SaveFormat.Pdf, pd
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

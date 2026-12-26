@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: łączenie kształtów w programie PowerPoint
 
 **Wstęp**
@@ -156,11 +151,3 @@ A5: Upewnij się, że ścieżka do pliku jest prawidłowa i sprawdź, czy podcza
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Pobieranie Aspose](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa**:Złóż wniosek za pośrednictwem [ten link](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Uzyskaj pomoc od społeczności na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε ένα απλό ορθογώνιο στο PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 ## Εισαγωγή
 Χρειάστηκε ποτέ να αυτοματοποιήσετε τη δημιουργία σχημάτων σε παρουσιάσεις PowerPoint; Είτε προετοιμάζετε παρουσιάσεις διαφανειών για επαγγελματικές συναντήσεις είτε για εκπαιδευτικούς σκοπούς, η προσθήκη συνεπών στοιχείων σχεδίασης, όπως ορθογώνια, μπορεί να βελτιώσει σημαντικά την οπτική ελκυστικότητα της παρουσίασής σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία και αποθήκευση ενός απλού ορθογωνίου σχήματος στην πρώτη διαφάνεια μιας νέας παρουσίασης PowerPoint χρησιμοποιώντας το Aspose.Slides για Python.
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_rectangle_out.pptx", slides.export.S
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/slides/python-net/)
 - [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

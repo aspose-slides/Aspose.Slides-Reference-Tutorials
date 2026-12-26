@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Melewati Tautan JavaScript dalam Ekspor PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya!
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides dan buka potensi penuh presentasi PowerPoint Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

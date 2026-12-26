@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中获取灯光装备有效数据
 
 ## 介绍
@@ -74,11 +68,3 @@ Aspose.Slides for Java 是一个功能强大的库，用于使用 Java 创建、
 该文档可在以下位置获取： [此链接](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides 的支持？
 您可以从 Aspose.Slides 支持论坛获得支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

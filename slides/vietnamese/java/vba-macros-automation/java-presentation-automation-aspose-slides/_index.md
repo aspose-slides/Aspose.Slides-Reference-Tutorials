@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa trình bày Java với Aspose.Slides: Thêm và định dạng hình dạng
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc tạo các bài thuyết trình hấp dẫn là rất quan trọng để truyền đạt ý tưởng một cách hiệu quả. Việc thêm hình dạng và định dạng chi tiết thủ công trong PowerPoint có thể rất tẻ nhạt và dễ xảy ra lỗi. Hướng dẫn này tận dụng sức mạnh của Aspose.Slides for Java để tự động hóa các tác vụ này một cách hiệu quả. Hãy làm theo hướng dẫn này để tìm hiểu cách tạo thư mục, khởi tạo bài thuyết trình, thêm hình dạng tự động, đặt màu tô, định dạng dòng và lưu bài thuyết trình của bạn—tất cả đều dễ dàng.
@@ -215,11 +210,3 @@ Bạn đã sẵn sàng thử chưa? Hãy triển khai giải pháp này vào d�
 
 4. **Có giới hạn số lượng slide tôi có thể tạo bằng thư viện này không?**
    - Mặc dù giới hạn thực tế phụ thuộc vào tài nguyên hệ thống của bạn, Aspose.Slides được thiết kế để xử lý các bài thuyết trình lớn một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folienhintergrundmanipulation mit Aspose.Slides
-
 
 ## Einführung
 
@@ -45,11 +38,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET ein Bild als Folienhintergrund
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie Folienhintergründe mit Aspose.Slides optimal gestalten. Bringen Sie Ihre Präsentationen mit ansprechenden Grafiken auf das nächste Level.
 ### [Normalen Folienhintergrund ändern](./change-slide-background-normal/)
 Erfahren Sie, wie Sie den normalen Folienhintergrund ändern, um Ihr Publikum zu fesseln. Folgen Sie dieser umfassenden Anleitung mit Aspose.Slides für .NET, komplett mit Schritt-für-Schritt-Anleitungen und Codebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

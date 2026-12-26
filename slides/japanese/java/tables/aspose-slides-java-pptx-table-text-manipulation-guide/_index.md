@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java: PowerPoint プレゼンテーションでの PPTX テーブルとテキスト操作をマスターする
 
 PowerPointのタスクを簡単に自動化するには **Aspose.Slides for Java** PPTXファイル内の表やテキストを操作する方法。このチュートリアルでは、プレゼンテーションの初期化、スライドへのアクセス、表の追加とカスタマイズ、セルテキストの操作、行と列の複製、そして変更の効率的な保存方法について解説します。
@@ -216,11 +211,3 @@ Aspose.Slides for Javaを使ってPPTXファイル内の表やテキストを操
 - 「Aspose.Slides for Java」
 - 「PPTXテーブル操作」
 - 「Java による PowerPoint の自動化」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image vidéo intégrée dans PowerPoint
 
 ## Introduction
@@ -101,11 +95,3 @@ Aspose.Slides prend en charge divers formats vidéo, notamment MP4, AVI et WMV.
 Oui, vous avez besoin d'une licence valide pour utiliser Aspose.Slides. Vous pouvez obtenir une licence temporaire pour l'évaluation.
 ### Puis-je personnaliser la taille et la position de l'image vidéo ?
 Oui, vous pouvez personnaliser la taille et la position en définissant les paramètres appropriés lors de l'ajout de l'image vidéo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

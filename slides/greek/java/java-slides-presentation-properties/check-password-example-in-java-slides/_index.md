@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα ελέγχου κωδικού πρόσβασης σε διαφάνειες Java
-
 
 ## Εισαγωγή στο παράδειγμα ελέγχου κωδικού πρόσβασης σε διαφάνειες Java
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση για το Aspose.Slides για Java στον ιστότοπο της Aspose. [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

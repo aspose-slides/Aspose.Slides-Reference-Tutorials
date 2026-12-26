@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'i Özel Boyutla TIFF'e Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -177,11 +172,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri bir sonraki projenizde u
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

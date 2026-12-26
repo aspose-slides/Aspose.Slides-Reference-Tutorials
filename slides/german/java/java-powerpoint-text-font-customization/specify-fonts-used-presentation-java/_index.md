@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie die in der Präsentation verwendeten Schriftarten mit Java an
 
 ## Einführung
@@ -79,11 +73,3 @@ Ja, Sie können Schriftarten auf verschiedenen Ebenen angeben, einschließlich F
 Aspose.Slides legt keine strengen Beschränkungen hinsichtlich der Anzahl benutzerdefinierter Schriftarten fest. Bedenken Sie jedoch die Auswirkungen auf die Leistung.
 ### Kann ich Schriftarten zur Laufzeit dynamisch laden, ohne sie in meine Anwendung einzubetten?
 Ja, Sie können Schriftarten aus externen Quellen oder dem Speicher laden, wie in diesem Tutorial gezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Helyőrzők hozzáadása Java diákhoz az Aspose.Slides segítségével: Átfogó útmutató fejlesztőknek
 
 ## Bevezetés
@@ -187,11 +182,3 @@ A5: Optimalizálás a nem használt objektumok eltávolításával és a memóri
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java dokumentáció](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Szerezd meg az Aspose.Slides-t Java-hoz](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da PowerPoint Slayt Sayımını Otomatikleştirin
 
 ## Aspose.Slides for Python Kullanarak Bir PowerPoint Sunumunda Slaytları Açma ve Sayma
@@ -146,11 +141,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümü uygul
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

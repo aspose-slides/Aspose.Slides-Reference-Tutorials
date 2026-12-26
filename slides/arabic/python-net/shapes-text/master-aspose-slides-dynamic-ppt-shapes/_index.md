@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لأشكال PowerPoint الديناميكية
 ## إنشاء الشرائح وتنسيقها في بايثون: دليل شامل
 ### مقدمة
@@ -152,11 +147,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_line_format_out.pptx", slides.export.Sav
    - نعم استخدم `FillType.GRADIENT` في مكانه `FILL_TYPE.SOLID`.
 3. **ماذا لو تداخلت الأشكال الخاصة بي؟**
    - قم بضبط مواضع الأشكال أو ترتيب الطبقات باستخدام خاصية الترتيب z.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

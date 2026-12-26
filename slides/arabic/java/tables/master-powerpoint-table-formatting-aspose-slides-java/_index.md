@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق جداول PowerPoint باستخدام Aspose.Slides Java: دليل شامل
 
 استفد من قوة Aspose.Slides لجافا لاستخراج وتطبيق تنسيقات جداول فعّالة في عروض PowerPoint التقديمية بسهولة. يقدم هذا الدليل إرشادات شاملة حول استرداد خصائص التنسيق، مثل تنسيقات التعبئة، مما يجعل عروضك التقديمية مبهرة بصريًا ومُحسّنة باحترافية.
@@ -174,11 +169,3 @@ finally {
 - **تحميل**: [Aspose.Slides لإصدارات Java](https://releases.aspose.com/slides/java/)
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

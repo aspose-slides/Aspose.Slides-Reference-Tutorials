@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint 조작 마스터하기: Aspose.Slides를 사용하여 모양 베벨 데이터 추출
 
 ## 소개
@@ -31,7 +26,6 @@ PowerPoint 프레젠테이션 작업 시 베벨 속성과 같은 특정 도형 �
 이 기능을 구현하려면 다음이 필요합니다.
 - **Java용 Aspose.Slides**: PowerPoint 파일 관리를 위해 특별히 설계된 강력한 라이브러리입니다. 이 튜토리얼에서 사용하는 버전은 다음과 같습니다. `25.4` 와 함께 `jdk16` 분류기.
   
-
 ### 환경 설정 요구 사항
 
 컴퓨터에 다음 설정이 있는지 확인하세요.
@@ -190,11 +184,3 @@ A: 강력하지만 일부 복잡한 효과나 사용자 지정 애니메이션�
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

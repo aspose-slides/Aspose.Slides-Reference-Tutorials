@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cirkeldiagrammen in Java onder de knie krijgen met Aspose.Slides
 
 ## Invoering
@@ -181,11 +176,3 @@ Je beheerst nu het maken en aanpassen van cirkeldiagrammen met Aspose.Slides voo
 - **Aankoop**:Een licentie verkrijgen via [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan voor uitgebreid gebruik.
 - **Steun**: Zoek hulp op de Aspose Forums.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

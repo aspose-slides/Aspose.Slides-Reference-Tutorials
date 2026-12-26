@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatação de formas e geometria do PowerPoint em Java
 
 ## Introdução
@@ -82,11 +76,3 @@ Aprenda como recuperar dados efetivos de iluminação de apresentações do Powe
 Aprenda a recuperar dados efetivos de chanfro de forma no PowerPoint usando o Aspose.Slides para Java. Aprimore suas apresentações com efeitos visuais impressionantes.
 ### [Ocultar formas no PowerPoint](./hide-shapes-powerpoint/)
 Aprenda a ocultar formas no PowerPoint usando o Aspose.Slides para Java com nosso guia passo a passo detalhado. Perfeito para desenvolvedores Java de todos os níveis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

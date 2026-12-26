@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání zástupných symbolů do snímků v Javě pomocí Aspose.Slides: Komplexní průvodce pro vývojáře
 
 ## Zavedení
@@ -187,11 +182,3 @@ A5: Optimalizujte likvidací nepoužívaných objektů a efektivní správou pam
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Slides v Javě](https://reference.aspose.com/slides/java/)
 - **Stáhnout**: [Získejte Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

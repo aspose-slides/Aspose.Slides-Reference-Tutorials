@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で図形を作成し、画像で塗りつぶす方法
 
 ## 導入
@@ -174,11 +169,3 @@ A5: すべてのファイル パスが有効であること、ディレクトリ
 - **無料トライアル:** [始める](https://releases.aspose.com/slides/net/)
 - **一時ライセンス:** [ここから入手](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

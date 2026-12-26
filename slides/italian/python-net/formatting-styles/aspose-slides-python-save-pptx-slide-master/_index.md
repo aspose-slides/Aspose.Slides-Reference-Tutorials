@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare PPTX come Slide Master con Aspose.Slides per Python
 
 Nel mondo delle presentazioni, efficienza e controllo sono fondamentali. Che tu stia preparando una proposta commerciale o una lezione, poter manipolare le diapositive a livello di programmazione può farti risparmiare tempo e garantire coerenza. Questo tutorial ti guiderà nell'utilizzo di Aspose.Slides per Python per salvare una presentazione PowerPoint nella visualizzazione Schema diapositiva. Perfetto per gli sviluppatori che desiderano automatizzare i processi di gestione delle diapositive.
@@ -130,11 +125,3 @@ A: Coinvolgere la comunità attraverso il [Forum Aspose](https://forum.aspose.co
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Immergiti nel mondo della gestione automatizzata delle presentazioni con Aspose.Slides per Python e trasforma il modo in cui gestisci le tue slide. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

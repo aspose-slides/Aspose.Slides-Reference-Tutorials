@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint Sunumlarında Görüntü Doldurma için Germe Ofseti Ekleme
 
 ## giriiş
@@ -79,11 +73,3 @@ Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplum
 Şuna bakın: [belgeleme](https://reference.aspose.com/slides/net/) Detaylı bilgi için.
 ### Aspose.Slides for .NET'i satın alabilir miyim?
 Evet, ürünü satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд в указанном месте в PowerPoint
 
 ## Введение
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides предлагает надежные функции, обширную документацию и превосходную поддержку, что делает его предпочтительным выбором для работы с PowerPoint.
 ### Где я могу найти больше руководств по Aspose.Slides?
 Проверьте [документация](https://reference.aspose.com/slides/java/) для получения подробных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PPTX в HTML, сохраняя шрифты, используя Aspose.Slides для Python
 
 ## Введение
@@ -182,11 +177,3 @@ pres.save(out_dir + "convert_to_html_with_preserving_original_fonts_out.html",
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

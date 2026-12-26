@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان محاذاة النص عموديًا في جداول PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -162,11 +157,3 @@ A4: على الرغم من أن Aspose.Slides يدعم الرسوم المتحر
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية جذابة باستخدام Aspose.Slides for Python اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

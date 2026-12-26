@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoom keretek létrehozása PowerPointban az Aspose.Slides segítségével
 
 Az Aspose.Slides for .NET lehetővé teszi a fejlesztők számára interaktív PowerPoint-bemutatók készítését a Zoom Frames segítségével – ez egy hatékony funkció, amely lehetővé teszi a felhasználók számára a diák közötti vizuális miniatűrökkel való navigálást. Ez a példa bemutatja, hogyan hozhat létre több diából álló bemutatót, hogyan szabhatja testre a hátterüket, hogyan adhat hozzá szöveges tartalmat, és hogyan valósíthat meg zoom kereteket különböző formázási lehetőségekkel a navigáció és a vizuális megjelenés javítása érdekében.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -42,11 +31,3 @@ Az Aspose.Slides for .NET lehetővé teszi a fejlesztők számára interaktív P
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

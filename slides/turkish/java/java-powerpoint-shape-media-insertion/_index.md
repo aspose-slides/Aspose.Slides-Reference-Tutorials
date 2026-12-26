@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Şekil ve Medya Ekleme
-
 
 ## giriiş
 
@@ -61,11 +54,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarında görüntü dolgusu i�
 Aspose.Slides for Java kullanarak PowerPoint sunumlarına video içeriklerini sorunsuz bir şekilde nasıl entegre edeceğinizi öğrenin. İzleyicilerinizin ilgisini çekmek için slaytlarınız multimedya öğeleriyle dolu.
 ### [PowerPoint'te Web Kaynağından Video Çerçevesi Ekleme](./add-video-frame-web-source-powerpoint/)
 Aspose.Slides for Java'yı kullanarak web kaynaklarından video kareleri ekleyerek PowerPoint sunumlarınızı nasıl geliştirebileceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

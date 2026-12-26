@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中設定圖表軸單位
 
 ## 介紹
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for Python，您可以使用自訂圖表軸單位增強您的 PowerPoint 簡報，確保您的資料既可存取又專業。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e utilizzare font personalizzati nelle presentazioni .NET con Aspose.Slides
 
 ## Introduzione
@@ -178,11 +173,3 @@ A: Ottimizza riducendo il numero di font caricati e cancellando quelli inutilizz
 - **Prova gratuita:** [Prove gratuite di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างจุดหัวข้อย่อยแบบกำหนดเองใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 การสร้างงานนำเสนอ PowerPoint ที่น่าสนใจและจัดระบบอย่างดีถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับข้อมูลที่ซับซ้อนหรือคำแนะนำโดยละเอียด คุณลักษณะอันทรงพลังอย่างหนึ่งที่สามารถเพิ่มความชัดเจนและความเป็นมืออาชีพของสไลด์ของคุณได้ก็คือจุดหัวข้อแบบมีหมายเลขที่กำหนดเอง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งานฟังก์ชันนี้โดยใช้ Aspose.Slides สำหรับ Java
@@ -199,11 +194,3 @@ A: ปัญหาทั่วไป ได้แก่ การจัดรู
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

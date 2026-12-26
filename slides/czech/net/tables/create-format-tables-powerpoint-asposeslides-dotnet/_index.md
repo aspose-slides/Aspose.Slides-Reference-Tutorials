@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a formátujte tabulky v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Jak vytvořit a formátovat tabulku v PowerPointu pomocí Aspose.Slides pro .NET
@@ -171,11 +166,3 @@ Dalšími kroky jsou experimentování s různými styly tabulek nebo integrace 
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fóra podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

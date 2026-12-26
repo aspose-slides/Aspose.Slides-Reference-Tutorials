@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok létrehozásának automatizálása az Aspose.Slides Pythonhoz segítségével – lépésről lépésre útmutató
 
 A PowerPointban a diagramkészítés automatizálása jelentősen javíthatja a prezentáció vizuális hatását, miközben időt takaríthat meg a manuális adatvizualizációs feladatokon. Ez az átfogó útmutató az Aspose.Slides Pythonhoz való használatára összpontosít, amellyel diagramokat hozhat létre és testreszabhat PowerPoint-prezentációkban, ideális megoldást kínálva azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a munkafolyamatukat.
@@ -185,11 +180,3 @@ Megtanultad, hogyan inicializálhatsz egy PowerPoint prezentációt, hogyan adha
 - [Aspose.Slides letöltése](https://releases.aspose.com/slides/python-net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

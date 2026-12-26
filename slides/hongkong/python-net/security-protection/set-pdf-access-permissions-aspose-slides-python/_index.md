@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 設定 PDF 存取權限
 
 在當今數位時代，保護您的文件比以往任何時候都更加重要。無論您是商務專業人士還是自由工作者，確保敏感資訊保持機密同時仍允許必要的存取權限都是一項挑戰。本綜合指南將引導您使用 Python 中的 Aspose.Slides 設定從 PowerPoint 簡報建立的 PDF 文件的存取權。
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **下載**：造訪最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
 - **購買和許可**：探索購買選項或申請臨時許可證 [Aspose 購買](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase.aspose.com/temporary-license/)， 分別。
 - **支援**：如需更多協助，請查閱 Aspose 支援論壇。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

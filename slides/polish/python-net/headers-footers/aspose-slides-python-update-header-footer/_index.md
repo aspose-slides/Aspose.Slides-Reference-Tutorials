@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj aktualizacje nagłówków i stopek w prezentacjach za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -157,11 +152,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zautomatyzować 
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Uzyskaj bezpłatną wersję próbną lub licencję tymczasową](https://releases.aspose.com/slides/python-net/)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i zastosowanie Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -112,10 +112,6 @@ url: /ru/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать кластерную столбчатую диаграмму в PowerPoint с помощью Aspose.Slides для Java
 
 Создание кластерной столбчатой диаграммы в файле PowerPoint ранее требовало утомительной работы с XML или полной установки Office. С **Aspose.Slides for Java** вы можете генерировать диаграмму программно, корректировать её данные и экспортировать визуализацию за секунды. Этот учебник проведёт вас через создание презентации, вставку кластерной столбчатой диаграммы и чтение базового диапазона данных, чтобы вы могли проверить или записать его позже. Для получения дополнительной информации посетите [веб‑сайт Aspose](https://releases.aspose.com/slides/java/).
@@ -290,10 +286,3 @@ A: Посетите [Aspose's support forum](https://forum.aspose.com/c/slides/1
 - [Полное руководство по работе с PowerPoint с Aspose.Slides Java: всестороннее руководство по операциям с презентациями](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Полное руководство по автоматизации слайдов PowerPoint с Aspose.Slides Java: всестороннее руководство по пакетной обработке](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Создание Sunburst‑диаграмм в Java с использованием Aspose.Slides: всестороннее руководство](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

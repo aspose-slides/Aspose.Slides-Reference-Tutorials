@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Java: Membuat Presentasi Dinamis
 
 ## Perkenalan
@@ -175,11 +170,3 @@ A: Unduh pustaka melalui Maven/Gradle atau langsung, dan mulailah dengan membuat
 - **Dokumentasi**: Pelajari lebih dalam fitur-fitur di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**:Dapatkan versi terbaru dari [Aspose.Slides untuk rilis Java](https://releases.aspose.com/slides/java/)
 - **Pembelian**: Jelajahi opsi pembelian di [Aspose Pembelian](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

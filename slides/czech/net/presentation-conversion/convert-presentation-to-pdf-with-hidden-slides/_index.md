@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do PDF se skrytými snímky
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -103,11 +96,3 @@ Knihovnu Aspose.Slides pro .NET si můžete stáhnout z [zde](https://releases.a
 ### Existuje nějaká dokumentace k Aspose.Slides pro .NET?
 
 Ano, dokumentaci a příklady použití pro Aspose.Slides pro .NET najdete na adrese [zde](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

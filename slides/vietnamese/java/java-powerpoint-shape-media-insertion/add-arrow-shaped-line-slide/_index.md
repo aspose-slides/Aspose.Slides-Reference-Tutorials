@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Đường Hình Mũi Tên Vào Slide
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau, đảm b�
 Có, bạn có thể thêm văn bản vào dòng bằng cách tạo TextFrame và thiết lập thuộc tính cho nó theo đó.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ và khám phá [tài liệu](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

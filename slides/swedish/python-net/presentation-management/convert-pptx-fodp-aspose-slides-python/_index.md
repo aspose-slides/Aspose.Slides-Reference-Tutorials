@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PPTX till FODP och vice versa med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -161,11 +156,3 @@ Du har lärt dig hur man konverterar mellan PPTX- och FODP-format med hjälp av 
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa inom presentationshantering med Aspose.Slides för Python och förbättra dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

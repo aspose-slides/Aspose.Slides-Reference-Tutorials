@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить пример базового заполнителя
-
 
 В мире разработки .NET создание динамичных и увлекательных презентаций PowerPoint является обычным требованием. Aspose.Slides для .NET — это мощная библиотека, которая позволяет разработчикам работать с файлами PowerPoint без проблем. В этом пошаговом руководстве мы проведем вас через процесс начала работы с Aspose.Slides для .NET, разбив каждый пример на несколько шагов. К концу этого руководства вы будете хорошо подготовлены к использованию возможностей Aspose.Slides для .NET для создания потрясающих презентаций. Давайте погрузимся!
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET — мощная библиотека для работы
 
 ### 5. Где я могу получить поддержку или задать вопросы по Aspose.Slides для .NET?
 Для поддержки и обсуждений вы можете посетить форум Aspose.Slides for .NET [здесь](https://forum.aspose.com/)Это отличное место, где можно получить помощь и присоединиться к сообществу Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

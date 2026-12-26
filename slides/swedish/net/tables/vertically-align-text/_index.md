@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tabeller med vertikal text i PowerPoint-presentationer
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt skapa och manipulera PowerPoint-presentationer. Det här exemplet visar hur man skapar en tabell med anpassad formatering, inklusive vertikal textjustering och rotation – ett vanligt krav för specialiserade affärspresentationer och datavisualisering.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/vertically-align-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET via NuGet Package Manager:
@@ -43,11 +32,3 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt s
 3. Ladda ner dokumentationsresurser:
    - [API-referens](https://reference.aspose.com/slides/net/)
    - [Utvecklarguide](https://docs.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

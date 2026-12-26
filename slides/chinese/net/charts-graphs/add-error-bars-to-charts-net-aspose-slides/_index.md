@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 向 .NET 图表添加误差线
 
 ## 介绍
@@ -155,11 +150,3 @@ presentation.Save(dataDir + "ErrorBars_out.pptx");
 - **下载：** 获取最新版本 [Aspose 版本](https://releases.aspose.com/slides/net/)
 - **购买或免费试用：** 开始免费试用 [Aspose 购买](https://purchase.aspose.com/buy)
 - **支持：** 需要帮助？请访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

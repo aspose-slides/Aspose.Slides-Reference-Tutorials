@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effacer les données des séries de graphiques spécifiques dans les diapositives Java
-
 
 ## Introduction à la suppression de données de séries de graphiques spécifiques (diapositives Java)
 
@@ -129,11 +122,3 @@ Pour ajouter de nouveaux points de données à une série de graphiques, vous po
 ### Où puis-je trouver plus d'informations sur Aspose.Slides pour Java ?
 
 Vous trouverez une documentation complète et des exemples dans le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

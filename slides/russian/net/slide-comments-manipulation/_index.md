@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляция с комментариями слайдов
-
 
 ## Введение
 
@@ -35,11 +28,3 @@
 Добавьте глубины и интерактивности в свои презентации с помощью API Aspose.Slides. Узнайте, как легко интегрировать комментарии в слайды с помощью .NET. Повысьте вовлеченность и увлеките свою аудиторию.
 ### [Современное управление комментариями](./modern-comments/)
 Улучшите процессы совместной работы и обратной связи с помощью современного управления комментариями с помощью Aspose.Slides. Узнайте, как оптимизировать коммуникацию в презентациях и максимизировать производительность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

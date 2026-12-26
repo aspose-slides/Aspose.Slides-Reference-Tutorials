@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις κεφαλίδες πίνακα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ pres.save(output_pptx_path, slides.export.SaveFormat.PPTX)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose δωρεάν.](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμός κελιών σε πίνακα PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ try {
 Μπορείτε να λάβετε υποστήριξη από το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
 ### Μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java;
 Ναι, μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

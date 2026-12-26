@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Formatting with Aspose.Slides .NET: A Comprehensive Guide
 
 ## Introduction
@@ -137,11 +132,3 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

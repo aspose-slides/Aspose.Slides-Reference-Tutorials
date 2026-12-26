@@ -62,10 +62,6 @@ url: /pt/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domínio da criação de gráfico de funil no PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -371,11 +367,3 @@ A: Uma licença temporária é suficiente para avaliação; uma licença comerci
 - [Como adicionar gráfico ao PowerPoint usando Aspose.Slides para Java: um guia passo a passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Como editar dados de gráfico do PowerPoint usando Aspose.Slides para Java: um guia abrangente](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Adicionar animação a gráfico do PowerPoint usando Aspose.Slides para Java – um guia passo a passo](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

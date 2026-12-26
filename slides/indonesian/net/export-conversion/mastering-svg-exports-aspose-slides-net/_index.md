@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekspor SVG dengan Aspose.Slides untuk .NET: Panduan Pemformatan Bentuk dan Teks
 
 ## Perkenalan
@@ -177,11 +172,3 @@ A: Perhatikan font yang hilang dan pastikan semua sumber daya (gambar, dll.) ter
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan SVG Anda dengan Aspose.Slides hari ini, dan tingkatkan kualitas proyek presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

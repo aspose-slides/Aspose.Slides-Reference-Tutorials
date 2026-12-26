@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint のグラフ軸タイトルを回転する方法: ステップバイステップガイド
 ## 導入
 PowerPointプレゼンテーションでグラフの軸タイトルの向きに困っていませんか？グラフの軸タイトルを回転させることによって、プレゼンテーションの読みやすさと見た目を大幅に向上させることができます。このチュートリアルでは、Aspose.Slides for Javaを使用してグラフの軸タイトルの回転角度を設定する方法を学び、PowerPointのグラフを正確に制御する方法を学びます。
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 このガイドが、Aspose.Slides for Java を使用して PowerPoint のグラフ軸タイトルを回転させる方法を習得する一助になれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

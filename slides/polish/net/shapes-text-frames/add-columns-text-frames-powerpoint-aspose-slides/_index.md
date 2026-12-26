@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kolumny do ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Organizowanie treści w kolumnach w obrębie kształtu w programie PowerPoint może znacznie ulepszyć Twoje prezentacje. Ten samouczek przeprowadzi Cię przez proces dodawania kolumn do ramek tekstowych za pomocą Aspose.Slides dla .NET, poprawiając zarówno estetykę, jak i wydajność przepływu pracy.
@@ -130,11 +125,3 @@ Spróbuj wdrożyć te kroki i poeksperymentuj z różnymi konfiguracjami. Nie za
 - [Kup licencje](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/net/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

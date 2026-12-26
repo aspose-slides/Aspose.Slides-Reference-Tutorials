@@ -70,10 +70,6 @@ url: /ru/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как нарисовать рамку вокруг текста и создать таблицы в PowerPoint с помощью Aspose.Slides for Java
 
 ## Введение
@@ -313,17 +309,8 @@ A: API потоково передаёт данные и освобождает 
 **Тестировано с:** Aspose.Slides for Java 25.4 (jdk16)  
 **Автор:** Aspose  
 
-
-
 ## Связанные руководства
 
 - [Aspose.Slides for Java: мастерство работы с таблицами PPTX и манипуляции текстом в презентациях PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Как создать динамические текстовые фреймы в PowerPoint с использованием Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Добавить столбцы в текстовый фрейм с помощью Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

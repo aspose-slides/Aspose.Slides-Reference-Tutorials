@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć notatki z określonego slajdu za pomocą Aspose.Slides .NET
-
 
 tym przewodniku krok po kroku przeprowadzimy Cię przez proces usuwania notatek na określonym slajdzie prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET. Aspose.Slides to potężna biblioteka, która umożliwia programową pracę z plikami PowerPoint. Niezależnie od tego, czy jesteś programistą, czy osobą, która chce zautomatyzować zadania w prezentacjach PowerPoint, ten samouczek pomoże Ci to osiągnąć z łatwością.
 
@@ -90,11 +83,3 @@ Choć pewna wiedza programistyczna może być pomocna, Aspose.Slides udostępnia
 
 ### Czy jest dostępna wersja próbna Aspose.Slides dla platformy .NET?
 Tak, możesz wypróbować Aspose.Slides, pobierając bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

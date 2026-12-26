@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić niestandardowe opcje legendy na wykresach programu PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -178,11 +173,3 @@ Dostosowywanie legend wykresów za pomocą Aspose.Slides dla .NET może znacznie
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując funkcje Aspose.Slides dla .NET, możesz przekształcić swoje prezentacje PowerPoint w dynamiczne i informacyjne wyświetlacze. Zacznij eksperymentować już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

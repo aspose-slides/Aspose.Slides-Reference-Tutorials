@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animatiedoelen onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -70,11 +64,3 @@ Nee, met Aspose.Slides kunt u een vrijwel onbeperkt aantal vormen in een present
 Ja, Aspose.Slides biedt opties om de duur en timing van elke animatie aan te passen.
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.Slides vinden?
 Ontdek de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

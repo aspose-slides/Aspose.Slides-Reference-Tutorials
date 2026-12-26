@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ตารางไดนามิกใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน ความสามารถในการสร้างงานนำเสนอที่ดึงดูดสายตาสามารถปรับปรุงการนำเสนอข้อความของคุณได้อย่างมาก ไม่ว่าคุณจะนำเสนอรายงานการขายหรือการอัปเดตโครงการ การจัดระเบียบข้อมูลลงในตารางแบบไดนามิกจะช่วยให้เกิดความชัดเจนและการสื่อสารที่มีประสิทธิภาพ คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อสร้างและจัดรูปแบบตารางภายในสไลด์ PowerPoint ได้อย่างง่ายดาย
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## ทรัพยากร
 - [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java Releases](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

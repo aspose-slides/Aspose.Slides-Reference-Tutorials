@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penggantian Font dalam Presentasi Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -204,11 +199,3 @@ Siap menerapkan apa yang telah Anda pelajari? Pelajari lebih dalam dengan bereks
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah menerapkan teknik ini hari ini dan tingkatkan presentasi Anda dengan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

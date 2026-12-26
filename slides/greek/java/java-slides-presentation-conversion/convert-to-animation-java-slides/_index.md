@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε κινούμενη εικόνα σε διαφάνειες Java
-
 
 # Εισαγωγή στη μετατροπή σε κινούμενη εικόνα σε διαφάνειες Java με το Aspose.Slides για Java
 
@@ -138,12 +131,3 @@ try {
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και πόρους για το Aspose.Slides για Java στο [Aspose.Slides για αναφορά API Java](https://reference.aspose.com/slides/java/) σελίδα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

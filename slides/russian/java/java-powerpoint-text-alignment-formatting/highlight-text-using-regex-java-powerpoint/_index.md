@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выделение текста с помощью регулярных выражений в Java PowerPoint
 
 ## Введение
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 Безусловно, помимо выделения текста он предлагает обширные функции для работы с текстом, включая стили шрифтов, выравнивание и многое другое.
 ### Могу ли я попробовать Aspose.Slides для Java перед покупкой?
 Да, вы можете начать с [бесплатная пробная версия](https://releases.aspose.com/) для оценки его возможностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

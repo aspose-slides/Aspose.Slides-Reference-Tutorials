@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在表格单元格内插入图像
 
 ## 介绍
@@ -175,11 +170,3 @@ A4：没有具体的限制，但要注意大型演示文稿或大量高分辨率
 
 **Q5：如果我遇到问题，如何获得支持？**
 A5：参观 [Aspose 的支持论坛](https://forum.aspose.com/) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar Markdown-indeling
-
 
 In het digitale tijdperk van vandaag is de noodzaak om presentaties naar verschillende formaten te converteren steeds belangrijker geworden. Of je nu student, professional of content creator bent, het kan waardevol zijn om je PowerPoint-presentaties naar Markdown-formaat te kunnen converteren. Markdown is een lichtgewicht opmaaktaal die veel wordt gebruikt voor het opmaken van tekstdocumenten en webcontent. In deze stapsgewijze tutorial begeleiden we je door het proces van het converteren van presentaties naar Markdown-formaat met behulp van Aspose.Slides voor .NET.
 
@@ -106,12 +99,3 @@ Ja, Aspose.Slides voor .NET ondersteunt conversie naar verschillende formaten, w
 ### V5: Waar kan ik een tijdelijke licentie voor Aspose.Slides voor .NET krijgen?
 
 U kunt een tijdelijke licentie voor Aspose.Slides voor .NET verkrijgen op [https://purchase.aspose.com/tijdelijke-licentie/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

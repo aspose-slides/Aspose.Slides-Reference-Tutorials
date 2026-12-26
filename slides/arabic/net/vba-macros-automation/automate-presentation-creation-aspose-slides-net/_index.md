@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء عرض تقديمي لبرنامج PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - مكتبة تمكن المطورين من العمل مع عروض PowerPoint برمجيًا دون الحاجة إلى تثبيت Microsoft Office.
 2. **كيف يمكنني الحصول على ترخيص لـ Aspose.Slides؟**
    - يزور [شراء aspose.com](https://purchase.aspose.com/buy) للحصول على مزيد من المعلومات حول شراء أو طلب ترخيص تجريبي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

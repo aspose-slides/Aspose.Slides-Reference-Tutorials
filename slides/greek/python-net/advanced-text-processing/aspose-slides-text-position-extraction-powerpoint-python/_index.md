@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή θέσεων κειμένου από το PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτό το σεμινάριο, είστε εξοπλισμένοι για να χειρίζεστε αποτελεσματικά τις θέσεις κειμένου σε διαφάνειες του PowerPoint. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

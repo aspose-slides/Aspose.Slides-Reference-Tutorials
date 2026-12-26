@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ क्लस्टर्ड कॉलम चार्ट बनाना
 
 Aspose.Slides for .NET प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों को बनाने और उनमें हेरफेर करने के लिए शक्तिशाली क्षमताएँ प्रदान करता है। यह उदाहरण दर्शाता है कि कस्टम श्रेणियों और डेटा श्रृंखला के साथ क्लस्टर किए गए कॉलम चार्ट को कैसे बनाया जाए।
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/multi-category-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## इंस्टालेशन
 
@@ -40,11 +28,3 @@ Install-Package Aspose.Slides
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

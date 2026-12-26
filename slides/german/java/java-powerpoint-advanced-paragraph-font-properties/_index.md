@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Absatz- und Schriftarteigenschaften in Java PowerPoint
 
 ## Einführung
@@ -43,11 +37,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java benutzerdefinierte Bildaufzäh
 Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Slides für Java ein Portionsrechteck in PowerPoint erstellen. Perfekt für Java-Entwickler.
 ### [Rendern mit Fallback-Schriftart in Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Erfahren Sie, wie Sie mit Aspose.Slides Text mit Ersatzschriftarten in Java-PowerPoint-Präsentationen rendern. Folgen Sie dieser Schritt-für-Schritt-Anleitung für eine reibungslose Implementierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение 3D-рендеринга фигур в PowerPoint с использованием Aspose.Slides для Python
 
 ## Введение
@@ -171,11 +166,3 @@ def render_3d_shape():
 - [Бесплатная пробная версия и информация о лицензировании](https://releases.aspose.com/slides/python-net/)
 
 Мы надеемся, что это руководство поможет вам использовать силу 3D-форм в ваших презентациях. Удачной презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van tekstkadermanipulatie in PowerPoint met Aspose.Slides voor .NET
 ## Invoering
 Heb je ooit te maken gehad met de uitdaging om tekstkaders in een PowerPoint-presentatie programmatisch aan te passen? Of het nu gaat om het automatisch genereren van rapporten of het aanpassen van sjablonen, het bewerken van presentaties kan tijd besparen en de efficiëntie verbeteren. Deze tutorial begeleidt je bij het gebruik ervan. **Aspose.Slides voor .NET** om een PowerPoint-bestand te laden en de eigenschappen van het tekstkader naadloos aan te passen.
@@ -120,11 +115,3 @@ Duik eens dieper in Aspose.Slides om meer geavanceerde functionaliteiten te ontd
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

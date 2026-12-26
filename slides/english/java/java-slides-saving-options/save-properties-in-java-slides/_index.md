@@ -7,14 +7,7 @@ weight: 12
 url: /java/saving-options/save-properties-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Properties in Java Slides
-
 
 ## Introduction to Saving Properties in Java Slides
 
@@ -178,11 +171,3 @@ This helps prevent memory leaks in your application.
 ### How can I learn more about Aspose.Slides for Java and its features?
 
 You can explore the Aspose.Slides for Java documentation at [here](https://docs.aspose.com/slides/java/) for detailed information, tutorials, and examples on using the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

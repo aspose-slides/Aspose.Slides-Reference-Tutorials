@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/A és PDF/UA megfelelőség elérése az Aspose.Slides segítségével
-
 
 ## Bevezetés
 
@@ -135,11 +128,3 @@ A PDF/UA dokumentumok akadálymentesítésének biztosításához az Aspose.Slid
 ### Minden dokumentum esetében szükséges a PDF/UA-megfelelőség?
 
 PDF/UA-megfelelőség különösen fontos azoknál a dokumentumoknál, amelyeket fogyatékkal élő felhasználók számára is hozzáférhetővé kívánnak tenni. A PDF/UA-megfelelőség szükségessége azonban a célközönség konkrét igényeitől függ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

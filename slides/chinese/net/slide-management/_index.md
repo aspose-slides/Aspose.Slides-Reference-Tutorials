@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 的 PowerPoint 幻灯片管理教程
 
 使用我们详细的 Aspose.Slides .NET 教程掌握幻灯片操作。这些分步指南演示了如何创建新幻灯片、在演示文稿之间复制幻灯片、管理幻灯片布局和母版幻灯片，以及如何以编程方式组织 PowerPoint 演示文稿。每个教程都包含 C# 代码示例、实现说明和最佳实践，帮助您构建能够使用简洁易维护的代码高效管理多幻灯片演示文稿的应用程序。
@@ -74,11 +69,3 @@
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Thêm hình ảnh SVG vào bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Bây giờ bạn đã thành thạo cách thêm hình ảnh SVG từ các nguồ
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc giấy phép tạm thời từ [Tải xuống Aspose](https://releases.aspose.com/slides/net/) 
 
 Với kiến thức này và các nguồn lực sẵn có, bạn đã có đủ khả năng để nâng cao bài thuyết trình PowerPoint của mình bằng hình ảnh SVG với Aspose.Slides for .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

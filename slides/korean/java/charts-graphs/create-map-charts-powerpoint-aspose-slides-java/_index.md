@@ -11,11 +11,6 @@ url: /ko/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint에서 Aspose.Slides for Java를 사용해 지도 차트 만들기
 
 ## 소개
@@ -224,11 +219,3 @@ A: 저장하기 전에 `presentation.getProtectionManager().setPassword("yourPas
 **작성자:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

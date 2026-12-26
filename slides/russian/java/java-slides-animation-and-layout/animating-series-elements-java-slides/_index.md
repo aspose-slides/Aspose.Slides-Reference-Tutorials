@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация элементов серии в слайдах Java
-
 
 ## Введение в анимацию элементов серии в Java Slides
 
@@ -134,11 +127,3 @@ finally
 ### Доступны ли в Aspose.Slides для Java более продвинутые возможности анимации?
 
 Да, Aspose.Slides для Java предлагает широкий спектр расширенных возможностей анимации, включая пути движения, синхронизацию и интерактивную анимацию. Вы можете изучить документацию и примеры, предоставленные Aspose.Slides, чтобы реализовать расширенные анимации в своих презентациях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

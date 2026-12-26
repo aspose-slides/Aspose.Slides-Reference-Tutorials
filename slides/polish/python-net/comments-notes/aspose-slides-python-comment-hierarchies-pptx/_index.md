@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie hierarchii komentarzy w PPTX z Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -233,11 +228,3 @@ Dzięki zintegrowaniu Aspose.Slides for Python z Twoim przepływem pracy możesz
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania zarządzania komentarzami w programie PowerPoint przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

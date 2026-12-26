@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramok módosítása PowerPointban az Aspose.Slides segítségével
 
 Az Aspose.Slides for .NET hatékony API-kat biztosít PowerPoint-bemutatók programozott létrehozásához és módosításához. Ez a példa bemutatja, hogyan dolgozhat diagramokkal a meglévő prezentációkban a diagramadatok frissítésével, új sorozatok hozzáadásával és a diagramtípusok módosításával – mindezt a Microsoft PowerPoint telepítése nélkül.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások
 
@@ -45,11 +33,3 @@ Az Aspose.Slides for .NET hatékony API-kat biztosít PowerPoint-bemutatók prog
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

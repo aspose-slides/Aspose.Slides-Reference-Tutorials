@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un lien hypertexte à une zone de texte dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -84,11 +78,3 @@ Vous pouvez obtenir du soutien de la communauté Aspose [ici](https://forum.aspo
 Oui, des licences temporaires sont disponibles à l'achat [ici](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides est-il compatible avec d'autres bibliothèques Java ?
 Aspose.Slides s'intègre bien avec diverses bibliothèques Java pour une manipulation complète de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

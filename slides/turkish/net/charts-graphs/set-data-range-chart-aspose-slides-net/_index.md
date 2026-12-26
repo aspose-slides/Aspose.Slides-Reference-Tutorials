@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Bir Grafikte Veri Aralığı Nasıl Ayarlanır
 
 ## giriiş
@@ -141,11 +136,3 @@ Uygulamaya başlamaya hazır mısınız? Çözümü bugün deneyin ve sunum gün
 - **Destek Forumu:** [Aspose.Slides Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile yolculuğunuza başlayın ve PowerPoint sunumlarınızı yönetme biçiminizde devrim yaratın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

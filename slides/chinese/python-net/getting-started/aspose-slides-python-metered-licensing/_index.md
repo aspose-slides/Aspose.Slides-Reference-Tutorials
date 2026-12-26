@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for Python 中实现计量许可：综合指南
 
 ## 介绍
@@ -182,11 +177,3 @@ A5：验证密钥并确保正确输入；如果问题仍然存在，请咨询 As
 - **免费试用：** 从 [发布页面](https://releases.aspose.com/slides/python-net/)
 - **临时执照：** 申请 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** 加入讨论 [Aspose 的支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

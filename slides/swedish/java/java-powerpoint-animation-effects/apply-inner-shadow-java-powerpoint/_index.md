@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda inre skugga i Java PowerPoint-presentationer
 
 ## Introduktion
@@ -102,11 +96,3 @@ Du kan lägga till olika former med hjälp av `addAutoShape` metod och ange form
 Ja, du kan anpassa olika parametrar för skuggeffekten, såsom oskärpa radie, riktning, avstånd och färg, för att passa dina behov.
 ### Var kan jag hitta mer detaljerad dokumentation?
 Du kan hänvisa till [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för detaljerad information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

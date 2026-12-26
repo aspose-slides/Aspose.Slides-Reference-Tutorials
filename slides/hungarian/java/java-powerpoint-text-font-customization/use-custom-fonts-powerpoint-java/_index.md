@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni betűtípusok használata PowerPointban Java-val
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Győződjön meg arról, hogy rendelkezik a megfelelő licencekkel a prezentáci
 Az Aspose.Slides for Java számos egyéni betűtípust támogat, és a könyvtár nem szab semmilyen inherens korlátozást.
 ### Beágyazhatok egyéni betűtípusokat közvetlenül a PowerPoint fájlba az Aspose.Slides for Java használatával?
 Igen, az Aspose.Slides Java-hoz lehetővé teszi egyéni betűtípusok beágyazását magába a prezentációs fájlba a zökkenőmentes terjesztés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

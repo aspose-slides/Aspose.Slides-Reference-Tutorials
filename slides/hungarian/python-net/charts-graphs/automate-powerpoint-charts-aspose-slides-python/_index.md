@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagramok manipulálásának automatizálása az Aspose.Slides segítségével Pythonban
 
 Engedd szabadjára az automatizált diagramkezelés erejét PowerPoint-prezentációidban az Aspose.Slides Pythonhoz való használatával. Akár adatelemző, akár fejlesztő vagy, ez az útmutató megmutatja, hogyan érheted el, módosíthatod és javíthatod zökkenőmentesen a diagramokat PPTX fájlokban.
@@ -188,11 +183,3 @@ A: Ellenőrizze a gyakori buktatókat, például a helytelen alakindexeket vagy 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ragadd magadhoz az Aspose.Slides for Python erejét, és forradalmasítsd a diagrammanipulációs képességeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

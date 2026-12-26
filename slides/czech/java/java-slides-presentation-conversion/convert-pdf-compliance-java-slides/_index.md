@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shoda s předpisy pro převod do PDF v Java Slides
-
 
 ## Úvod do kompatibility s převodem do PDF v Java Slides
 
@@ -122,11 +115,3 @@ Ano, pro používání pokročilých funkcí Aspose.Slides for Java, včetně na
 ## Kde najdu více informací o Aspose.Slides pro Javu a kompatibilitě s PDF?
 
 Podrobnější informace o Aspose.Slides pro Javu a jeho funkcích, včetně nastavení kompatibility s PDF, naleznete v dokumentaci k nástroji. [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/)Kromě toho si můžete prohlédnout příklady kódu a tutoriály, abyste si dále rozšířili znalosti knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

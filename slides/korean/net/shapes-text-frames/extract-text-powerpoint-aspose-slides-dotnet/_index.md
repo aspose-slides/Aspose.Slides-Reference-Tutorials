@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 원시 텍스트를 추출하는 방법 - 포괄적인 가이드
 
 ### 소개
@@ -150,11 +145,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 종합 가이드는 Aspose.Slides를 사용하여 .NET 애플리케이션에 텍스트 추출 기능을 원활하게 통합하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

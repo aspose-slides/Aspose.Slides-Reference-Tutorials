@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการคุณสมบัติเอกสารที่กำหนดเองใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 ## การแนะนำ
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการเพิ่ม เข้าถึง และลบคุณสมบัติเอกสารที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการจัดการข้อมูลเมตาของการนำเสนอเพื่อปรับแต่งเนื้อหาให้เหมาะกับความต้องการทางธุรกิจโดยเฉพาะ
@@ -144,11 +139,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceso y manipulación de diapositivas
 
 ## Introducción:
@@ -52,11 +46,3 @@ Aprenda a ajustar la posición de las diapositivas en sus presentaciones con Asp
 Aprenda a borrar diapositivas de PowerPoint paso a paso con Aspose.Slides para .NET. Nuestra guía ofrece instrucciones claras y el código fuente completo para ayudarle a eliminar diapositivas mediante programación según su índice secuencial.
 ### [Eliminar diapositiva por referencia](./remove-slide-using-reference/)
 Aprenda a eliminar diapositivas mediante programación en presentaciones de PowerPoint con Aspose.Slides para .NET. Simplifique la manipulación de presentaciones con esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

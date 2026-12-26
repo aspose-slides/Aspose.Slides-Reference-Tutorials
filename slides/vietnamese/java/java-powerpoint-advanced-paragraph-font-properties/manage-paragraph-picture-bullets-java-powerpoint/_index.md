@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý hình ảnh đoạn văn Bullets trong Java PowerPoint
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Aspose.Slides for Java yêu cầu giấy phép để có đầy đủ chức nă
 Có, bạn có thể thêm nhiều đoạn văn với các kiểu dấu đầu dòng khác nhau vào một AutoShape bằng cách tạo và cấu hình từng đoạn văn riêng lẻ.
 ### Tôi có thể tìm thêm ví dụ và hỗ trợ ở đâu?
 Bạn có thể tìm thấy nhiều ví dụ hơn trong [tài liệu](https://reference.aspose.com/slides/java/) và nhận được sự hỗ trợ từ cộng đồng Aspose trên [diễn đàn](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

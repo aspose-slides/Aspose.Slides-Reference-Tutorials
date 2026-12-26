@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf Layoutformate in .NET mit Aspose.Slides
 
 ## Einführung
@@ -168,11 +163,3 @@ A5: Erwägen Sie, Folien nach Bedarf zu laden, Streams zu verwenden und eine eff
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

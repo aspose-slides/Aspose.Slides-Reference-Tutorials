@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเฟรมวิดีโอที่ฝังไว้ใน PowerPoint
 
 ## การแนะนำ
@@ -101,11 +95,3 @@ Aspose.Slides รองรับรูปแบบวิดีโอต่าง
 ใช่ คุณต้องมีใบอนุญาตที่ถูกต้องเพื่อใช้ Aspose.Slides คุณสามารถขอใบอนุญาตชั่วคราวเพื่อทดลองใช้ได้
 ### ฉันสามารถปรับแต่งขนาดและตำแหน่งของเฟรมวิดีโอได้หรือไม่
 ใช่ คุณสามารถปรับแต่งขนาดและตำแหน่งได้โดยตั้งค่าพารามิเตอร์ที่เหมาะสมเมื่อเพิ่มเฟรมวิดีโอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

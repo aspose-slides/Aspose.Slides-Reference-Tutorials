@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man gör en PowerPoint-presentation skrivskyddad med Aspose.Slides i Python
 
 ## Introduktion
@@ -147,11 +142,3 @@ Testa gärna att implementera den här lösningen i dina projekt idag!
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Utforska gärna dessa resurser för att fördjupa din förståelse och utnyttja Aspose.Slides fulla potential i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

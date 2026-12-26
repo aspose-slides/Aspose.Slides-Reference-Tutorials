@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Audio aus PowerPoint-Folienzeitleisten mit Aspose.Slides Java: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -167,11 +162,3 @@ A5: Erwägen Sie, Ihre Aufgaben aufzuteilen und Folien in Stapeln zu verarbeiten
 - **Kaufen**: Holen Sie sich Ihre Lizenz direkt bei [Aspose Store](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Beginnen Sie mit dem Experimentieren mit einer temporären Lizenz, die auf ihrer Website verfügbar ist.
 - **Support-Forum**: Treten Sie der Community bei und erhalten Sie Unterstützung unter [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

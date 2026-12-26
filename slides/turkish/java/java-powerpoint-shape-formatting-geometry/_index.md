@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Şekil Biçimlendirme ve Geometri
 
 ## giriiş
@@ -82,11 +76,3 @@ Bu ayrıntılı, adım adım kılavuzda Aspose.Slides for Java'yı kullanarak Po
 Aspose.Slides for Java kullanarak PowerPoint'te şekil eğimi etkili verilerinin nasıl alınacağını öğrenin. Sunumlarınızı çarpıcı görsel efektlerle geliştirin.
 ### [PowerPoint'te Şekilleri Gizle](./hide-shapes-powerpoint/)
 Ayrıntılı adım adım kılavuzumuzla Aspose.Slides for Java'yı kullanarak PowerPoint'te şekilleri nasıl gizleyeceğinizi öğrenin. Her seviyedeki Java geliştiricisi için mükemmeldir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

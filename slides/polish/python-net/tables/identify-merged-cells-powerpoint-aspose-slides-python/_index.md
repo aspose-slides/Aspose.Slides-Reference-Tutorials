@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak identyfikować i zarządzać scalonymi komórkami w tabelach programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -143,11 +138,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć rozwiązanie
 - **Zakup:** https://purchase.aspose.com/buy
 - **Bezpłatna wersja próbna:** https://releases.aspose.com/slides/python-net/
 - **Licencja tymczasowa:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

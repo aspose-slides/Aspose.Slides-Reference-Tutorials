@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 차트 시리즈 색상을 변경하는 방법
 
 ## 소개
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 완벽하게 활용하면 특정 요구 사항에 맞춰 역동적이고 시각적으로 매력적인 프레젠테이션을 제작할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

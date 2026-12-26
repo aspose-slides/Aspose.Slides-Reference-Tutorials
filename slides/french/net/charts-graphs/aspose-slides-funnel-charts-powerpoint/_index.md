@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des graphiques en entonnoir dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -161,11 +156,3 @@ A5 : Bien que robustes, certaines fonctionnalités peuvent nécessiter une lice
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce tutoriel vous fournit les outils et les connaissances nécessaires pour créer des graphiques en entonnoir percutants dans PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

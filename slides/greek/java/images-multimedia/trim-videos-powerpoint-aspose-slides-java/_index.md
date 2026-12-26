@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περικοπή και προσθήκη βίντεο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Στη σημερινή ψηφιακή εποχή, η δημιουργία ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας για να τραβήξετε την προσοχή του κοινού σας. Ένας αποτελεσματικός τρόπος για να το κάνετε αυτό είναι η προσθήκη στοιχείων πολυμέσων, όπως βίντεο. Ωστόσο, η ενσωμάτωση περιεχομένου βίντεο σε μια παρουσίαση μπορεί να είναι δύσκολη, ειδικά όταν πρόκειται για συγκεκριμένες απαιτήσεις, όπως η περικοπή των ωρών έναρξης και λήξης. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία χρήσης του Aspose.Slides για Java για την απρόσκοπτη προσθήκη και περικοπή βίντεο στις παρουσιάσεις PowerPoint.
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/slides/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

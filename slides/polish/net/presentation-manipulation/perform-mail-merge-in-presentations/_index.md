@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonywanie korespondencji seryjnej w prezentacjach
 
 ## Wstęp
@@ -158,11 +152,3 @@ Aby uzyskać wsparcie i pomoc, możesz odwiedzić stronę [Forum Aspose.Slides](
 Oczywiście! Możesz skorzystać z bezpłatnej wersji próbnej Aspose.Slides dla .NET z [Tutaj](https://releases.aspose.com/).
 ## Wniosek
 tym samouczku zbadaliśmy ekscytujące możliwości Aspose.Slides dla .NET w zakresie wykonywania korespondencji seryjnej w prezentacjach. Postępując zgodnie z przewodnikiem krok po kroku, możesz bez wysiłku tworzyć dynamiczne i spersonalizowane prezentacje. Podnieś poziom swojego doświadczenia w zakresie tworzenia .NET dzięki Aspose.Slides, aby bezproblemowo generować prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でテーブル セルのテキスト書式をカスタマイズしてプレゼンテーションを強化する
 
 今日のめまぐるしく変化するデジタル世界では、視覚的に魅力的で情報量の多いプレゼンテーションを作成することが不可欠です。ビジネスプレゼンテーションでも教育セミナーでも、コンテンツの書式設定はプレゼンテーションの効果を大きく左右します。このチュートリアルでは、プレゼンテーションの作成と操作を簡素化する強力なツール、Aspose.Slides for .NET を使用して、表のセルのテキスト書式をカスタマイズする方法を説明します。
@@ -224,11 +219,3 @@ A: コミュニティと公式サポートについては、Aspose フォーラ�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 次のステップに進み、Aspose.Slides .NET を試して、視聴者を魅了する魅力的なプレゼンテーションを作成しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

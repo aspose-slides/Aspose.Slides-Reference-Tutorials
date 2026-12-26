@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj prezentacje do formatu HTML z osadzonymi czcionkami
-
 
 dzisiejszej erze cyfrowej udostępnianie prezentacji i dokumentów online stało się powszechną praktyką. Jednak często pojawia się wyzwanie, aby upewnić się, że czcionki są poprawnie wyświetlane podczas konwersji prezentacji do HTML. Ten samouczek krok po kroku przeprowadzi Cię przez proces używania Aspose.Slides dla .NET do konwersji prezentacji do HTML z osadzonymi czcionkami, zapewniając, że Twoje dokumenty będą wyglądać dokładnie tak, jak zamierzałeś.
 
@@ -128,12 +121,3 @@ Tak, Aspose.Slides dla .NET obsługuje szeroki zakres formatów wyjściowych, w 
 ### 5. Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Slides dla platformy .NET?
 
 Na stronie można uzyskać dostęp do wielu zasobów, w tym dokumentacji. [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

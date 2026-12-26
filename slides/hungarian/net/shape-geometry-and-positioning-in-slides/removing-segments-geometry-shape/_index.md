@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatszegmensek eltávolítása - Aspose.Slides .NET oktatóanyag
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Implementáljon megfelelő hibakezelést try-catch blokkok használatával.
 Nem, a változtatások a mentés után visszafordíthatatlanok. Fontolja meg a biztonsági mentések elkészítését a módosítás előtt.
 ### Hol kérhetek további támogatást vagy segítséget?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

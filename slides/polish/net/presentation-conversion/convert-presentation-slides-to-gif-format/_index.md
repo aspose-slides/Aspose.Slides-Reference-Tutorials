@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj slajdy prezentacji do formatu GIF
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -141,11 +134,3 @@ Tak, Aspose.Slides dla .NET można używać zarówno w projektach osobistych, ja
 ### Gdzie mogę znaleźć więcej przykładów kodu i dokumentacji?
 
 Więcej przykładów kodu i szczegółową dokumentację dotyczącą korzystania z Aspose.Slides dla .NET można znaleźć w [dokumentacja](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

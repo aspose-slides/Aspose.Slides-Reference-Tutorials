@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ पायथन में बहु-श्रेणी क्लस्टर्ड कॉलम चार्ट बनाएं
 
 ## परिचय
@@ -199,11 +194,3 @@ A5: सिस्टम संसाधनों के आधार पर प�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides और Python के साथ आकर्षक प्रस्तुतियाँ बनाने की अपनी यात्रा पर आज ही आगे बढ़ें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les puces numérotées personnalisées dans PowerPoint avec Aspose.Slides pour Java
 
 Créer des présentations PowerPoint attrayantes et bien organisées est essentiel, surtout lorsqu'il s'agit de données complexes ou d'instructions détaillées. Les puces numérotées personnalisées sont une fonctionnalité puissante qui peut améliorer la clarté et le professionnalisme de vos diapositives. Ce tutoriel vous guidera dans la mise en œuvre de cette fonctionnalité avec Aspose.Slides pour Java.
@@ -199,11 +194,3 @@ R : Les problèmes courants incluent un formatage de paragraphe incorrect ou de
 - **Essai gratuit**: [Essai gratuit d'Aspose](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

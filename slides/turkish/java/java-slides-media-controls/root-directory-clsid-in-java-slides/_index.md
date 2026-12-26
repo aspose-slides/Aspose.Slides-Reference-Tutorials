@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kök Dizin ClsId
-
 
 ## Java için Aspose.Slides'da Kök Dizin ClsId'yi Ayarlamaya Giriş
 
@@ -115,11 +108,3 @@ Hayır, Root Directory ClsId genellikle sunum düzeyinde ayarlanır ve sunumdaki
 ### Kullanabileceğim CLSID'lerde herhangi bir sınırlama var mı?
 
 Kullanabileceğiniz CLSID'ler genellikle sisteme yüklenen uygulamalar tarafından belirlenir. Köprüleri işleyebilen geçerli uygulamalara karşılık gelen CLSID'leri kullanmalısınız. Geçersiz bir CLSID kullanmanın beklenmeyen davranışlara yol açabileceğini unutmayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

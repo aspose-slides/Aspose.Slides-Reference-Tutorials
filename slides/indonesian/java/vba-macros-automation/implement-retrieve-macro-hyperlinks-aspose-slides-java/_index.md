@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan dan Mengambil Hyperlink Makro di Aspose.Slides untuk Java
 
 Di era presentasi digital modern, menambahkan elemen dinamis seperti hyperlink makro dapat mengubah slide Anda menjadi alat interaktif. Panduan lengkap ini akan memandu Anda menerapkan dan mengambil fungsi hyperlink makro menggunakan Aspose.Slides untuk Java—pustaka canggih yang memperkaya kemampuan presentasi Anda.
@@ -170,11 +165,3 @@ Dalam tutorial ini, kami mengeksplorasi cara menambahkan dan mengambil hyperlink
 - **Opsi Pembelian**:Jelajahi pilihan pembelian di sini: [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis dan Lisensi Sementara**: Mulai uji coba gratis atau dapatkan lisensi sementara di: [Uji Coba Gratis](https://releases.aspose.com/slides/java/) Bahasa Indonesia: [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dengan forum komunitas untuk mendapatkan dukungan: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

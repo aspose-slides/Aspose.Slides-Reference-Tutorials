@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animera serieelement i Java-bilder
-
 
 ## Introduktion till animering av serieelement i Java-presentationer
 
@@ -134,11 +127,3 @@ Ja, efter att du har sparat presentationen kan du öppna den i PowerPoint-progra
 ### Finns det mer avancerade animationsalternativ tillgängliga i Aspose.Slides för Java?
 
 Ja, Aspose.Slides för Java erbjuder ett brett utbud av avancerade animationsalternativ, inklusive rörelsebanor, timing och interaktiva animationer. Du kan utforska dokumentationen och exemplen som tillhandahålls av Aspose.Slides för att implementera avancerade animationer i dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

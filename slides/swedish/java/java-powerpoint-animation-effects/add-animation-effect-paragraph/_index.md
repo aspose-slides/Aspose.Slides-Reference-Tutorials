@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till animeringseffekt i stycke med Aspose.Slides för Java
 
 ## Introduktion
@@ -89,11 +83,3 @@ Aspose.Slides stöder ett brett utbud av animationer, inklusive ingångs-, utgå
 Ja, Aspose.Slides är utformat för att fungera med presentationer skapade i olika versioner av PowerPoint.
 ### Var kan jag få hjälp om jag stöter på problem?
 Du kan besöka [supportforum](https://forum.aspose.com/c/slides/11) för hjälp från Aspose.Slides community och supportteam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

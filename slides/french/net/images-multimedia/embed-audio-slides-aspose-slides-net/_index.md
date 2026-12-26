@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégrer l'audio dans les diapositives avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -166,11 +161,3 @@ Pour plus de lectures et de ressources :
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour automatiser l'intégration audio dans les présentations avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

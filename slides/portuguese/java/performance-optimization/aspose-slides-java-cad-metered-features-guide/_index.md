@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando recursos de medição CAD no Aspose.Slides Java para gerenciamento eficaz de dados
 
 ## Introdução
@@ -206,11 +201,3 @@ Os próximos passos incluem explorar funcionalidades mais avançadas da bibliote
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você estará bem equipado para aproveitar o poder do Aspose.Slides Java e seus recursos de medição. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

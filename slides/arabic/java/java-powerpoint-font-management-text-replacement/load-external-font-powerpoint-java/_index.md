@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل الخط الخارجي في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -71,11 +65,3 @@ finally
 طالما أن ملف الخط بتنسيق TrueType (.ttf) وضمن حدود الحجم المعقولة، فيجب أن تتمكن من تحميله بنجاح.
 ### هل يؤثر تحميل الخطوط الخارجية على توافق العرض التقديمي مع إصدارات PowerPoint المختلفة؟
 لا، يظل العرض التقديمي متوافقًا مع إصدارات PowerPoint المختلفة طالما تم تضمين الخطوط أو تحميلها خارجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

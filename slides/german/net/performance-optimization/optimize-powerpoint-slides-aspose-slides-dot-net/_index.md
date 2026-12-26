@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimieren Sie PowerPoint-Folien mit Aspose.Slides .NET
 
 ## Einführung
@@ -171,11 +166,3 @@ Versuchen Sie, diese Techniken in Ihrem nächsten Projekt zu implementieren, um 
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Nachdem Sie nun über das Wissen zur Optimierung der Foliengröße mit Aspose.Slides .NET verfügen, können Sie loslegen und Präsentationen erstellen, die sich von der Masse abheben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

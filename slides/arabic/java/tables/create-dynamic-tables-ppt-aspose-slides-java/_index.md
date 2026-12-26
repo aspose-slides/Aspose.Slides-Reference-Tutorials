@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان الجداول الديناميكية في PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُحسّن القدرة على إنشاء عروض تقديمية جذابة بصريًا من توصيل رسالتك بشكل ملحوظ. سواء كنت تُقدّم تقارير مبيعات أو تحديثات مشاريع، فإن تنظيم المعلومات في جداول ديناميكية يضمن الوضوح والتواصل الفعال. سيُرشدك هذا الدليل المُفصّل خطوة بخطوة إلى كيفية استخدام Aspose.Slides for Java لإنشاء وتنسيق الجداول داخل شرائح PowerPoint بسهولة.
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## موارد
 - [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - [تنزيل Aspose.Slides لإصدارات Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

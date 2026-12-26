@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint でタイル画像背景を作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための強力な機能を提供します。この例では、四角形をタイル状の画像パターンで塗りつぶしたプレゼンテーションを作成する方法を示します。このコードは、画像を読み込み、それを四角形の背景としてスライドに追加し、オフセット、スケール、配置、反転オプションなどのさまざまなタイルプロパティを適用する方法を示しています。この手法は、タイルの動作を正確に制御しながら、プレゼンテーションにカスタム背景、透かし、装飾要素を作成するのに役立ちます。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/tile-picture-fill-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャーを使用して Aspose.Slides for .NET をインストールします。
@@ -44,11 +33,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 ## ドキュメントリソース
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

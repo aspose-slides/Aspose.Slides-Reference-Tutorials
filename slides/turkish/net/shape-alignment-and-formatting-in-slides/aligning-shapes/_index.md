@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Şekil Hizalamada Ustalaşma
 
 ## giriiş
@@ -90,11 +84,3 @@ Kesinlikle! Aspose.Slides şekilleri hem yatay hem de dikey olarak eşit şekild
 Aspose.Slides for .NET öncelikli olarak Windows uygulamaları için tasarlanmıştır, ancak Aspose Java ve diğer platformlar için de kütüphaneler sağlar.
 ### Daha fazla yardım veya desteği nasıl alabilirim?
 Ziyaret edin [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği ve tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

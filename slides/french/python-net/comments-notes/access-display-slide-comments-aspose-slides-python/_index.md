@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder et afficher les commentaires des diapositives avec Aspose.Slides en Python
 
 ## Introduction
@@ -176,11 +171,3 @@ Essayez d’implémenter le code de ce tutoriel pour améliorer vos présentatio
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

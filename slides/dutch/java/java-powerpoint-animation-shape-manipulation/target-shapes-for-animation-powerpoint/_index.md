@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doelvormen voor animatie in PowerPoint
 
 ## Invoering
@@ -70,11 +64,3 @@ U kunt ondersteuning en hulp krijgen via het Aspose.Slides communityforum [hier]
 U kunt een tijdelijke licentie verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik Aspose.Slides voor Java kopen?
 U kunt Aspose.Slides voor Java kopen op de website [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

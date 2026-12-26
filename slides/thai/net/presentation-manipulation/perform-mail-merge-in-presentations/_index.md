@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดำเนินการผสานจดหมายในงานนำเสนอ
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Aspose.Slides สำหรับ .NET รองรับแผนภูมิต
 แน่นอน! คุณสามารถใช้ประโยชน์จากการทดลองใช้ Aspose.Slides สำหรับ .NET ฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ## บทสรุป
 ในบทช่วยสอนนี้ เราได้สำรวจความสามารถที่น่าสนใจของ Aspose.Slides สำหรับ .NET ในการทำจดหมายเวียนในงานนำเสนอ โดยปฏิบัติตามคำแนะนำทีละขั้นตอน คุณสามารถสร้างงานนำเสนอแบบไดนามิกและปรับแต่งได้เองอย่างง่ายดาย ยกระดับประสบการณ์การพัฒนา .NET ของคุณด้วย Aspose.Slides เพื่อการสร้างงานนำเสนอที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

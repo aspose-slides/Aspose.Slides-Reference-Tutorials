@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中创建动态气泡图：完整指南
 
 ## 介绍
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **支持论坛**： [加入社区](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides 深入研究动态图表创建并立即解锁数据可视化的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

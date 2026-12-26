@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قسم التكبير في PowerPoint
-
 
 ## مقدمة
 في هذا البرنامج التعليمي، سنتعمق في إنشاء تكبير/تصغير للمقاطع في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. يُعدّ تكبير/تصغير المقاطع ميزة فعّالة تتيح لك التنقل بسلاسة بين أقسام عرضك التقديمي المختلفة، مما يُحسّن تنظيم العرض التقديمي وتجربة المستخدم بشكل عام. من خلال تقسيم العروض التقديمية المعقدة إلى أقسام سهلة الفهم، يمكنك إيصال رسالتك بفعالية وجذب جمهورك.
@@ -80,11 +73,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 نعم، يمكنك إضافة تكبير/تصغير الأقسام إلى العروض التقديمية الموجودة باستخدام Aspose.Slides for Java من خلال اتباع الخطوات المماثلة الموضحة في هذا البرنامج التعليمي.
 ### أين يمكنني العثور على الدعم أو المساعدة الإضافية مع Aspose.Slides لـ Java؟
 للحصول على دعم أو مساعدة إضافية، يمكنك زيارة منتدى Aspose.Slides for Java [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

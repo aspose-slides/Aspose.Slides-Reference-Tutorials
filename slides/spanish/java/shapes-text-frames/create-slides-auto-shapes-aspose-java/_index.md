@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree diapositivas de PowerPoint con autoformas usando Aspose.Slides para Java
 ## Introducción
 Crear presentaciones dinámicas mediante programación puede ahorrar tiempo y mejorar la coherencia entre proyectos. Ya sea para automatizar informes o generar presentaciones sobre la marcha, dominar la creación de diapositivas en Java es fundamental. Esta guía le guiará en la creación de directorios, la generación de presentaciones de PowerPoint, la adición de autoformas, el formato de texto con viñetas y el guardado de su trabajo con Aspose.Slides para Java.
@@ -147,11 +142,3 @@ Para obtener información más detallada y asistencia:
 - **Prueba gratuita y licencia temporal:** [Descargas de Aspose](https://releases.aspose.com/slides/java/) & [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Haga preguntas en el foro de Aspose](https://forum.aspose.com/c/slides/11)
 Experimenta con estas técnicas y explora cómo pueden integrarse en tus proyectos. ¡Feliz programación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

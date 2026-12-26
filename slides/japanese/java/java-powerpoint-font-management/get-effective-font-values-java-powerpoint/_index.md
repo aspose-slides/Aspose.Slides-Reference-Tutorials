@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで効果的なフォント値を取得する
 
 ## 導入
@@ -70,11 +64,3 @@ try-catch ブロックなどのエラー処理メカニズムを実装して、�
 はい、Aspose.Slides では、正しい資格情報を提供すれば、パスワードで保護されたプレゼンテーションのフォント値にアクセスできます。
 ### 取得できるフォントプロパティに制限はありますか?
 Aspose.Slides は、一般的な書式設定のほとんどをカバーする、幅広いフォントプロパティ取得機能を提供しています。ただし、一部の高度なフォント機能や特殊なフォント機能は、この方法では利用できない場合があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

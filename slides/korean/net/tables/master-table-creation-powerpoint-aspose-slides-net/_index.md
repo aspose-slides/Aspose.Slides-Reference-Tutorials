@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 테이블 만들기 및 사용자 지정 마스터하기
 
 ## 소개
@@ -204,11 +199,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 표 �
 ## 자원
 - [공식 Aspose.Slides 문서](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 제품 페이지](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

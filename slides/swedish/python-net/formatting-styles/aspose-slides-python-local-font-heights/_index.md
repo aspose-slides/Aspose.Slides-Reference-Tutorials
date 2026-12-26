@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in lokala teckensnittshöjder i presentationer med Aspose.Slides för Python
 
 I dagens presentationsdrivna värld är det viktigt att anpassa bilder. Oavsett om du pitchar för investerare eller presenterar på konferenser kan hur du presenterar vara lika avgörande som vad du presenterar. Det är där **Aspose.Slides för Python** kommer in och tillhandahåller verktyg för att enkelt skapa visuellt fantastiska presentationer. Den här handledningen guidar dig genom att ställa in lokala teckensnittshöjder i textramar med hjälp av Aspose.Slides – en funktion som säkerställer att dina huvudbudskap sticker ut.
@@ -139,11 +134,3 @@ A5: Använd loopar för att iterera över bildsamlingar och tillämpa anpassning
 - **Köpa**För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/slides/python-net/).
 - **Stöd**För frågor eller support, besök [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

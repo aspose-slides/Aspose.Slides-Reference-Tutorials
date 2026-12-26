@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u grafieken in PowerPoint kunt maken en bewerken met Aspose.Slides voor Python
 
 Het maken van visueel aantrekkelijke grafieken in een PowerPoint-presentatie kan de gegevenspresentatie aanzienlijk verbeteren, waardoor het gemakkelijker wordt om complexe informatie effectief over te brengen. Met de krachtige bibliotheek **Aspose.Slides voor Python**, kunt u het maken en bewerken van grafieken automatiseren, rechtstreeks vanuit uw Python-scripts. Deze tutorial begeleidt u bij het maken van een geclusterde kolomgrafiek, het toevoegen van reeksdatapunten en het aanpassen van eigenschappen zoals `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) 
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 
 Met deze bronnen en de kennis die je in deze tutorial hebt opgedaan, ben je goed toegerust om dynamische presentaties te maken met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

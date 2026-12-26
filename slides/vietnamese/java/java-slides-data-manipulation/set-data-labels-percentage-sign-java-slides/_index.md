@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt nhãn dữ liệu Phần trăm Đăng nhập Java Slides
-
 
 ## Giới thiệu về Đặt nhãn dữ liệu Phần trăm Đăng nhập Aspose.Slides cho Java
 
@@ -184,12 +177,3 @@ Có, bạn có thể tùy chỉnh kích thước phông chữ của nhãn dữ l
 ### Làm thế nào tôi có thể thêm nhiều chuỗi vào biểu đồ?
 
 Bạn có thể thêm các chuỗi bổ sung vào biểu đồ bằng cách sử dụng `add` phương pháp trên `IChartSeriesCollection` sự vật.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

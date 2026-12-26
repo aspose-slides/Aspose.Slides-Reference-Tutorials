@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj kolory punktów danych wykresu w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć prezentację z wykresem, zmodyfikować kolor punktu danych i zapisać wynik jako plik PowerPoint. Dostosowując poszczególne punkty danych, możesz wyróżnić określone informacje na wykresach, aby tworzyć bardziej efektowne prezentacje.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla platformy .NET, korzystając z jednej z następujących metod:
@@ -54,11 +43,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

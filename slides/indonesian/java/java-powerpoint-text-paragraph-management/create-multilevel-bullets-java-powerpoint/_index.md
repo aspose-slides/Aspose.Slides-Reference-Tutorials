@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Poin Bertingkat di Java PowerPoint
 
 ## Perkenalan
@@ -117,11 +111,3 @@ Aspose.Slides menghasilkan presentasi yang kompatibel dengan Microsoft PowerPoin
 Ya, Aspose.Slides menyediakan API untuk mengotomatiskan pembuatan, modifikasi, dan manipulasi presentasi PowerPoint.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan dari komunitas dan pakar Aspose.Slides di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

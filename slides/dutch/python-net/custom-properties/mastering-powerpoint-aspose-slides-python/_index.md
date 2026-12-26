@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste eigenschappen toevoegen aan PowerPoint-bestanden met Aspose.Slides in Python
 ## Invoering
 Het beheren van PowerPoint-presentaties waarvoor gedetailleerde, aangepaste metagegevens nodig zijn, zoals auteursgegevens of versiebeheer, kan een uitdaging zijn. **Aspose.Slides voor Python** vereenvoudigt dit door naadloze toevoeging van aangepaste documenteigenschappen aan uw PowerPoint-bestanden mogelijk te maken. Door gebruik te maken van deze krachtige bibliotheek kunt u presentatiebeheertaken eenvoudig automatiseren en aanpassen.
@@ -122,11 +117,3 @@ We raden u aan deze oplossingen in uw volgende project te implementeren. Raadple
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

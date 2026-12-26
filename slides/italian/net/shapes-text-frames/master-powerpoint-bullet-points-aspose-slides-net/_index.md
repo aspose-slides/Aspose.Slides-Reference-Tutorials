@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i punti elenco di PowerPoint: utilizzo di Aspose.Slides .NET
 
 Benvenuti alla guida completa sulla creazione e la personalizzazione di elenchi puntati in PowerPoint utilizzando Aspose.Slides per .NET. Che siate sviluppatori che automatizzano la creazione di presentazioni o che stiate padroneggiando le funzionalità avanzate di PowerPoint, questo tutorial è pensato per voi. Scoprite come Aspose.Slides può trasformare il vostro approccio alla gestione degli elenchi puntati nelle diapositive.
@@ -193,12 +188,3 @@ Pronto a migliorare le tue abilità? Sperimenta diversi stili di proiettile e in
    - Utilizzo `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Dove `yourCharacterCode` è il codice Unicode del simbolo desiderato.
 3. **Cosa succede se il percorso della mia directory contiene spazi o caratteri speciali?**
    - Racchiudi il tuo percorso tra virgolette, ad esempio, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

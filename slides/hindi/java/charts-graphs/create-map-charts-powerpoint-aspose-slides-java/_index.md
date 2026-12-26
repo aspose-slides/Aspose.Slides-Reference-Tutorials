@@ -12,11 +12,6 @@ url: /hi/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint में Aspose.Slides for Java के साथ मानचित्र चार्ट कैसे बनाएं
 
 ## परिचय
@@ -234,11 +229,3 @@ A: सहेजने से पहले `presentation.getProtectionManager().s
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

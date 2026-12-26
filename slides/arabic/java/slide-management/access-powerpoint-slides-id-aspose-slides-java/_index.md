@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى شرائح PowerPoint عن طريق معرف باستخدام Aspose.Slides Java: دليل شامل
 
 ### مقدمة
@@ -144,11 +139,3 @@ IBaseSlide slide = presentation.getSlideById(id);
 - **منتدى الدعم**: [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ Java وقم بتبسيط مهام إدارة العرض التقديمي لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

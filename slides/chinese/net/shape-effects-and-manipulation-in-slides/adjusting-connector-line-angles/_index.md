@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 调整 PowerPoint 中的连接线角度
 
 ## 介绍
@@ -95,11 +89,3 @@ public static double getDirection(float w, float h, bool flipH, bool flipV)
 您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides 有支持论坛吗？
 是的，您可以访问支持论坛 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

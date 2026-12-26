@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Aspose.Slides を使用して PowerPoint でツリーマップ チャートを作成する
   
 Aspose.Slides for .NETを使えば、PowerPointでツリーマップチャートを簡単に作成できます。この強力なAPIを使えば、コードを使って魅力的なビジュアルプレゼンテーションをデザインできます。このチュートリアルでは、階層的な枝、幹、葉を持つツリーマップチャートを作成し、データを効果的に表現する方法を学びます。動的なレポートを作成する場合でも、複雑なデータセットを視覚化する場合でも、Aspose.Slidesを使えばシンプルかつ効率的に作業を進めることができます。以下のステップバイステップガイドに従って、このソリューションを.NETアプリケーションに実装してください。  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順:  
 Aspose.Slides for .NET を使い始めるには、次の手順に従います。  
@@ -46,11 +34,3 @@ Aspose.Slides for .NET を使い始めるには、次の手順に従います。
 [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
 
 サポートやお問い合わせについては、 [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

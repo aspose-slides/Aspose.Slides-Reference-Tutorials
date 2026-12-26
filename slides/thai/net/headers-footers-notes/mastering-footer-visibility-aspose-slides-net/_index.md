@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การมองเห็นส่วนท้ายหลักใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // เปิดใ
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเริ่มปรับปรุงการนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ .NET เขียนโค้ดให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

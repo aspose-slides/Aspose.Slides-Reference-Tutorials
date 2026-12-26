@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सभी स्लाइडों से नोट्स हटाएँ
-
 
 यदि आप PowerPoint प्रस्तुतियों के साथ काम करने वाले .NET डेवलपर हैं, तो आपको अपनी प्रस्तुति में सभी स्लाइडों से नोट्स हटाने की आवश्यकता हो सकती है। यह तब उपयोगी हो सकता है जब आप अपनी स्लाइडों को साफ करना चाहते हैं और ऐसी कोई भी अतिरिक्त जानकारी हटाना चाहते हैं जो आपके दर्शकों के लिए अभिप्रेत नहीं है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको इस कार्य को कुशलतापूर्वक पूरा करने के लिए .NET के लिए Aspose.Slides का उपयोग करने की प्रक्रिया के बारे में बताएँगे।
 
@@ -105,11 +98,3 @@ Aspose.Slides for .NET एक निःशुल्क लाइब्रेर�
 ### 5. क्या Aspose.Slides for .NET नवीनतम PowerPoint प्रारूपों का समर्थन करता है?
 
 हां, Aspose.Slides for .NET, PowerPoint के कई प्रारूपों का समर्थन करता है, जिसमें नवीनतम संस्करण भी शामिल हैं। विवरण के लिए आप दस्तावेज़ देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /hi/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose (Java) के साथ PowerPoint में Sunburst चार्ट कैसे जोड़ें
 
 ## परिचय
@@ -286,17 +281,8 @@ pres.save(dataDir + "/AddColorToDataPoints.pptx", SaveFormat.Pptx);
 **परीक्षित संस्करण:** Aspose.Slides for Java 24.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट एनीमेट करें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Java में Aspose.Slides के साथ चार्ट बनाएं – जोड़ें और वैधता जांचें](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PowerPoint स्लाइड ट्रांज़िशन से ऑडियो कैसे निकालें
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.Slides विभिन्न मल्टीमीडिया तत्�
 - **सहायता:** [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11) 
 
 आज ही Aspose.Slides के साथ अपनी यात्रा शुरू करें और पायथन में पावरपॉइंट प्रस्तुतियों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hiệu quả các thư mục và thêm hình dạng hình ảnh vào bài thuyết trình bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy thử triển khai các gi�
 - **Ủng hộ:** Truy cập hỗ trợ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này nhằm mục đích trang bị cho bạn các kỹ năng thực tế để quản lý thư mục và cải thiện bài thuyết trình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

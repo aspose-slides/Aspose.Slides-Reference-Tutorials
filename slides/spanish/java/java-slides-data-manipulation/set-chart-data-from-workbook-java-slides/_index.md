@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer datos de gráficos desde el libro de trabajo en diapositivas de Java
-
 
 ## Introducción a la creación de gráficos de datos desde un libro de trabajo en Java
 
@@ -150,11 +143,3 @@ Sí, puede actualizar los datos del gráfico de forma dinámica en una presentac
 ### ¿Dónde puedo encontrar más ejemplos y recursos para trabajar con Aspose.Slides para Java?
 
 Puede explorar ejemplos y recursos adicionales en [Sitio web de Aspose](https://www.aspose.com/)Además, la documentación de Aspose.Slides para Java proporciona una guía completa sobre cómo trabajar con la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

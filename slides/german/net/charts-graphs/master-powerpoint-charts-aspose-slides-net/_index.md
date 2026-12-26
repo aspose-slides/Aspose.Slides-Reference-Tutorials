@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Diagramme mit Aspose.Slides .NET meistern
 
 ## Einführung
@@ -276,11 +271,3 @@ class Program
 ## Abschluss
 
 Mit diesem umfassenden Leitfaden können Sie PowerPoint-Diagramme erstellen und anpassen mit **Aspose.Slides für .NET**. Dieses Tutorial behandelt alles, vom Einrichten Ihrer Umgebung über die Verbesserung der Diagrammdarstellung bis hin zum Speichern Ihrer Präsentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

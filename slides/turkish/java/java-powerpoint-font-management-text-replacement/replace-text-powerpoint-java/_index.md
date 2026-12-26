@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Metni Değiştirme
 
 ## giriiş
@@ -88,11 +82,3 @@ JAR dosyasını şuradan indirin: [indirme sayfası](https://releases.aspose.com
 Evet, Aspose.Slides for Java büyük ve karmaşık sunumları etkili bir şekilde yönetmek için tasarlanmıştır.
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Ayrıntılı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Java için Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

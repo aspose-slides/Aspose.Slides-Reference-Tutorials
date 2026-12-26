@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trendlijnen in Java-dia's weergeven
-
 
 ## Inleiding tot trendlijnen in grafieken in Java-dia's: een stapsgewijze handleiding
 
@@ -198,11 +191,3 @@ Ja, u kunt de weergave van de trendlijnvergelijking aanpassen met behulp van de 
 ### Hoe kan ik meer bronnen en voorbeelden voor Aspose.Slides voor Java krijgen?
 
 U kunt toegang krijgen tot aanvullende bronnen, documentatie en voorbeelden voor Aspose.Slides voor Java op de [Aspose-website](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

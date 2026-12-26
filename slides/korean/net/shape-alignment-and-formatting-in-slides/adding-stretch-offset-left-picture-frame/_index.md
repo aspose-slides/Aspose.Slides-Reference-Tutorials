@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slide를 사용하여 PowerPoint에서 왼쪽에 스트레치 오프셋 추가
 
 ## 소개
@@ -93,11 +87,3 @@ A: 원하는 시각적 효과를 얻으려면 다양한 오프셋 값을 실험�
 A: 탐색하다 [Aspose.Slides 문서](https://reference.aspose.com/slides/net/) 포괄적인 예와 지침을 확인하세요.
 ### 질문: 하나의 모양에 여러 개의 스트레치 오프셋을 적용할 수 있나요?
 A: 네, 여러 개의 스트레치 오프셋을 결합하여 복잡하고 사용자 정의된 시각적 효과를 얻을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

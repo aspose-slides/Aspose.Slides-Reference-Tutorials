@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear la relación de aspecto en PowerPoint usando Java
 
 ## Introducción
@@ -69,11 +63,3 @@ Sí, Aspose.Slides para Java está diseñado para manejar escenarios complejos e
 Puede buscar ayuda de la comunidad Aspose.Slides [aquí](https://forum.aspose.com/c/slides/11).
 ### ¿Cómo puedo probar Aspose.Slides para Java antes de comprarlo?
 Puede obtener una versión de prueba gratuita [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

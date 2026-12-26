@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come escludere i font predefiniti dalla conversione HTML utilizzando Aspose.Slides per Java
 ## Introduzione
 Quando si convertono presentazioni in HTML, è fondamentale mantenere i font personalizzati, a causa delle impostazioni predefinite. Questa guida illustra come Aspose.Slides per Java può aiutare a escludere queste impostazioni predefinite e garantire una tipografia coerente su diverse piattaforme.
@@ -123,11 +118,3 @@ Sperimenta diverse esclusioni di font e osserva come influiscono sull'output HTM
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

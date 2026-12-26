@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení úhlu natočení v Java Slides
-
 
 ## Úvod do nastavení úhlu natočení v Javě Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides pro Javu nabízí různé možnosti formátování názvů grafů,
 ### Je možné animovat rotaci textu v názvu osy grafu?
 
 Ano, k textovým prvkům, včetně názvů os grafu, můžete přidávat animační efekty pomocí Aspose.Slides pro Javu. Informace o přidávání animací do prezentací naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

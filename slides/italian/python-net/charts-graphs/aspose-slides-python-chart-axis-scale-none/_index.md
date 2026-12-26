@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare la scala dell'asse del grafico su NESSUNO utilizzando Aspose.Slides Python
 ## Introduzione
 La creazione di grafici visivamente accattivanti richiede spesso la regolazione fine delle scale degli assi. Questo tutorial illustra come impostare la scala dell'unità principale dell'asse orizzontale su `NONE` per un grafico che utilizza Aspose.Slides in Python, perfetto per personalizzare la visualizzazione dei dati nelle tue presentazioni.
@@ -117,11 +112,3 @@ Implementa questa soluzione in un progetto per migliorare la presentazione dei d
 - [Prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

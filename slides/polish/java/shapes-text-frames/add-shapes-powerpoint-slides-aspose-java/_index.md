@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i dodać kształt do slajdu za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -30,7 +25,6 @@ Aby skorzystać z tego samouczka, będziesz potrzebować:
 ### Wymagane biblioteki i zależności
 - **Aspose.Slides dla Java** wersja biblioteki 25.4 lub nowsza.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - JDK 16 zainstalowany na Twoim komputerze.
 
@@ -162,11 +156,3 @@ A5: Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/ja
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy dysponujesz już odpowiednimi narzędziami i wiedzą, czas utworzyć dynamiczne prezentacje za pomocą Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ url: /hu/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre térképes diagrammákat PowerPointban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -224,11 +219,3 @@ A: A mentés előtt hívja meg a `presentation.getProtectionManager().setPasswor
 **Utoljára frissítve:** 2026-03-26  
 **Tesztelve a következővel:** Aspose.Slides for Java 25.4  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

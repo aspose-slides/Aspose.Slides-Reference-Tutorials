@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إيقاف الصوت السابق في الرسوم المتحركة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -146,11 +141,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationStopSound-out.pptx", s
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 قم بتنفيذ هذا الحل اليوم للتحكم في انتقالات الصوت في PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

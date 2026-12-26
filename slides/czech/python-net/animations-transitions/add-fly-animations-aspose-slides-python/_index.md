@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat animace létání v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -186,11 +181,3 @@ Jste připraveni začít s animací? Zkuste tyto techniky implementovat ve svém
    - Optimalizujte zpracováním menších částí jednotlivě nebo úpravou obsahu snímků podle potřeby.
 5. **Jak mohu automatizovat opakující se úkoly pomocí Aspose.Slides?**
    - Používejte skripty Pythonu k automatizaci běžných úkolů a zefektivnění pracovního postupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションでのSVGのフォーマット
-
 
 目を引くSVGシェイプを使ってプレゼンテーションを魅力的に演出したいとお考えですか？Aspose.Slides for .NETは、まさにそれを実現する究極のツールです。この包括的なチュートリアルでは、Aspose.Slides for .NETを使ってプレゼンテーションでSVGシェイプを書式設定するプロセスを詳しく説明します。付属のソースコードに沿って操作すれば、プレゼンテーションが視覚的に魅力的な傑作へと生まれ変わります。
 
@@ -123,12 +116,3 @@ Aspose コミュニティ フォーラム (上記のリンク) にアクセス�
 視覚的に魅力的なプレゼンテーションを作成するには、デザインの一貫性を重視し、高品質のグラフィックを使用し、コンテンツを簡潔かつ魅力的に保つことが重要です。このチュートリアルで紹介されているように、さまざまな書式設定オプションを試してみてください。
 
 さあ、これらのテクニックを適用して、聴衆を魅了する素晴らしいプレゼンテーションを作成してみましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

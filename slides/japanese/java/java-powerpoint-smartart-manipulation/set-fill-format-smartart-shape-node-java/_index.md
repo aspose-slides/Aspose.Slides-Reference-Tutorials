@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでSmartArt図形ノードの塗りつぶし形式を設定する
 
 ## 導入
@@ -73,11 +67,3 @@ Aspose Web サイトには、フォーラムやドキュメントなどの広範
 もちろんです! Aspose.Slides for Java には、SmartArt 図形の外観を好みに合わせてカスタマイズするための幅広いカスタマイズ オプションが用意されています。
 ### Aspose.Slides for Java は初心者と経験豊富な開発者の両方に適していますか?
 はい、Aspose.Slides for Java は、あらゆるスキル レベルの開発者のニーズに対応し、簡単に統合して使用できるように直感的な API と包括的なドキュメントを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

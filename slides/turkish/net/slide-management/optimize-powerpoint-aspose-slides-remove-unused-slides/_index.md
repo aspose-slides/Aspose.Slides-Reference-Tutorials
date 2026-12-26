@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint'te Kullanılmayan Ana ve Düzen Slaytları Nasıl Kaldırılır
 
 ## giriiş
@@ -177,11 +172,3 @@ Sunum yeteneklerinizi daha da geliştirmek için Aspose.Slides kitaplığındaki
 - **Destek Forumu:** [Topluluğa Katılın](https://forum.aspose.com/c/slides/11)
 
 PowerPoint sunumlarınızı optimize etmeye hazır mısınız? Bugün Aspose.Slides for .NET ile bu çözümleri uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

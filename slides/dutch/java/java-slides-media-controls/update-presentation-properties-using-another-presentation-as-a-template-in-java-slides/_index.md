@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie-eigenschappen bijwerken met een andere presentatie als sjabloon in Java Slides
-
 
 ## Inleiding tot het bijwerken van presentatie-eigenschappen met een andere presentatie als sjabloon in Java Slides
 
@@ -130,11 +123,3 @@ Ja, u kunt de code aanpassen om specifieke eigenschappen bij te werken op basis 
 ### Zijn er beperkingen aan het type presentaties dat kan worden bijgewerkt?
 
 Nee, u kunt eigenschappen bijwerken voor presentaties in verschillende formaten, waaronder PPTX, ODP en PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja FODP do PPTX i odwrotnie za pomocą Aspose.Slides dla Java: Kompletny przewodnik
 
 ## Wstęp
@@ -30,7 +25,6 @@ Zanim zaczniesz, upewnij się, że masz następujące rzeczy:
 ### Wymagane biblioteki
 - **Aspose.Slides dla Java** Do wykonania tych konwersji wymagana jest wersja 25.4 lub nowsza.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - Na Twoim komputerze musi być zainstalowany Java Development Kit (JDK) w wersji 16 lub nowszej.
 
@@ -172,11 +166,3 @@ Opanowałeś już proces konwersji FODP na PPTX i z powrotem za pomocą Aspose.S
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

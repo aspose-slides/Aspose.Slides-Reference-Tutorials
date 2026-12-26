@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la transparence d'un tableau dans PowerPoint avec Aspose.Slides
 
 Aspose.Slides pour .NET permet aux développeurs de manipuler des présentations PowerPoint par programmation. Cet exemple montre comment ajuster le niveau de transparence d'un tableau dans une présentation, ce qui peut être utile pour créer des diapositives visuellement attrayantes où du texte ou d'autres éléments doivent transparaître.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer Aspose.Slides pour .NET :
@@ -47,11 +36,3 @@ Aspose.Slides pour .NET permet aux développeurs de manipuler des présentations
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

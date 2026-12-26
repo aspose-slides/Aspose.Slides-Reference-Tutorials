@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Kullanarak Sunumlar İçin Slayt Numaralarını Ayarlama
 
 ## giriiş
@@ -71,11 +65,3 @@ Kesinlikle! Aspose.Slides, yazı tipi, boyutu ve rengi de dahil olmak üzere sla
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk tabanlı destek için veya premium destek seçeneklerini keşfedin.
 ### Satın almadan önce Aspose.Slides'ı deneyebilir miyim?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

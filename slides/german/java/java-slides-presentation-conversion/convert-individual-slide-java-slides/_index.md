@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einzelne Folien in Java-Folien konvertieren
-
 
 ## Einführung zum Konvertieren einzelner Folien in Java-Folien
 
@@ -178,11 +171,3 @@ Ja, Sie können den Code so ändern, dass er mehrere Präsentationsdateien durch
 ### Wie gehe ich mit zusätzlicher Formatierung für Formen und Text in Folien um?
 
 Sie können die `CustomFormattingController` Klasse zur Handhabung formspezifischer Formatierungen durch Implementierung der `writeShapeStart` Und `writeShapeEnd` Methoden und Anwenden einer benutzerdefinierten Formatierungslogik darin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

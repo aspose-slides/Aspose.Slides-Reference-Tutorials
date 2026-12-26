@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo biểu đồ với Aspose.Slides trong Python: Hướng dẫn đầy đủ
 
 ## Cách tạo và xác thực bố cục biểu đồ bằng Aspose.Slides cho Python
@@ -157,11 +152,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và xác thực bố c�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu khám phá Aspose.Slides cho Python ngay hôm nay và nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

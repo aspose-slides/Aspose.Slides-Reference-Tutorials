@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη δεδομένων που είναι αποτελεσματικά από την κάμερα στο PowerPoint
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ if (pres != null) pres.dispose();
 Ναι, μπορούν να αγοραστούν εμπορικές άδειες [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Slides για Java;
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

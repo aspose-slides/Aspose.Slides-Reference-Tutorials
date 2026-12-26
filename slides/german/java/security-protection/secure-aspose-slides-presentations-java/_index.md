@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So sichern Sie Aspose.Slides-Präsentationen mit Schreibschutz mithilfe von Java
 
 Willkommen zu diesem umfassenden Leitfaden zum Sichern Ihrer Präsentationen mit der leistungsstarken Aspose.Slides-Bibliothek in Java! Heute beschäftigen wir uns mit dem Einrichten von Verzeichnissen, dem Instanziieren von Präsentationsobjekten, dem Anwenden von Schreibschutzkennwörtern und dem sicheren Speichern Ihrer Präsentationen. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst anfangen – dieses Tutorial vermittelt Ihnen wichtige Kenntnisse zum Schutz vertraulicher Informationen in Ihren Präsentationen.
@@ -170,11 +165,3 @@ A5: Stellen Sie sicher, dass das Verzeichnis existiert und Sie über Schreibbere
 - **Lizenz erwerben**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Kostenlose Testversionen von Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

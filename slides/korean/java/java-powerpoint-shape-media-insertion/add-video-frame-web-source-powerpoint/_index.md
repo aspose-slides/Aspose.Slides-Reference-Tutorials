@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 웹 소스의 비디오 프레임 추가
 
 ## 소개
@@ -92,11 +86,3 @@ pres.save("YOUR_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFormat.Pptx)
 Aspose.Slides는 다양한 플랫폼 간의 호환성을 보장하며, 다양한 PowerPoint 버전을 지원합니다.
 ### Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 도움, 문서, 커뮤니티 지원을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

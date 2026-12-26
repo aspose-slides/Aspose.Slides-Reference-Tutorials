@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 自動化 PowerPoint 簡報：綜合指南
 
 ## 介紹
@@ -187,11 +182,3 @@ public class AccessGroupShapesAltText {
 
 **Q4：遇到問題如何獲得協助？**
 答：訪問 [Aspose 支援論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

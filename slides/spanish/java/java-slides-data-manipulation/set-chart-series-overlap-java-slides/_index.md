@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la superposición de series de gráficos en diapositivas de Java
-
 
 ## Introducción a la superposición de series de gráficos de conjuntos en diapositivas de Java
 
@@ -118,11 +111,3 @@ Sí, Aspose.Slides para Java es una potente biblioteca para crear y manipular pr
 ### ¿Dónde puedo encontrar más recursos y ejemplos de Aspose.Slides para Java?
 
 Para obtener documentación completa y ejemplos, visite la página de referencia de Aspose.Slides para Java: [Referencia de la API de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

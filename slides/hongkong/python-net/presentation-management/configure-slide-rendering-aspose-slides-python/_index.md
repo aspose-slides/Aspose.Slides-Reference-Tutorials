@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中配置投影片渲染選項
 
 ## 介紹
@@ -166,11 +161,3 @@ Aspose.Slides 無縫整合到基於 Python 的系統中，非常適合開發人�
 - **購買許可證**： [購買 Aspose 產品](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

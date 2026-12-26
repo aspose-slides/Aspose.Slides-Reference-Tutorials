@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos de pizza do PowerPoint com Aspose.Slides para Python
 
 **Categoria:** Gráficos e tabelas
@@ -211,11 +206,3 @@ Seguindo este guia, você aprendeu a criar um gráfico de pizza no PowerPoint us
 - "Aspose.Slides para Python"
 - "Gráfico de pizza do PowerPoint"
 - "Gráficos do PowerPoint em Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός σχολίων διαφανειών
-
 
 ## Εισαγωγή
 
@@ -35,11 +28,3 @@
 Προσθέστε βάθος και αλληλεπίδραση στις παρουσιάσεις σας με το Aspose.Slides API. Μάθετε πώς να ενσωματώνετε εύκολα σχόλια στις διαφάνειές σας χρησιμοποιώντας το .NET. Βελτιώστε την αλληλεπίδραση και αιχμαλωτίστε το κοινό σας.
 ### [Σύγχρονη Διαχείριση Σχολίων](./modern-comments/)
 Βελτιώστε τις διαδικασίες συνεργασίας και ανατροφοδότησης με σύγχρονη διαχείριση σχολίων χρησιμοποιώντας το Aspose.Slides. Μάθετε πώς να βελτιστοποιείτε την επικοινωνία στις παρουσιάσεις σας και να μεγιστοποιείτε την παραγωγικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

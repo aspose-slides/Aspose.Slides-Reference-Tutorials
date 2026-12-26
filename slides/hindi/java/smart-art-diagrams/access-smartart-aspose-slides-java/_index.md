@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके किसी प्रेजेंटेशन में स्मार्टआर्ट आकृतियों तक कैसे पहुँचें और उनमें हेरफेर करें
 ## परिचय
 क्या आप जावा का उपयोग करके अपने पावरपॉइंट प्रेजेंटेशन में स्मार्टआर्ट आकृतियों को प्रोग्रामेटिक रूप से हेरफेर और एक्सेस करना चाहते हैं? सही टूल के साथ, आप इन ग्राफ़िक तत्वों को आसानी से पहचान सकते हैं और उनसे इंटरैक्ट कर सकते हैं, जिससे आपकी स्लाइड की कार्यक्षमता और सौंदर्य दोनों में वृद्धि होगी। यह गाइड प्रदर्शित करेगा कि इस कार्य को कुशलतापूर्वक पूरा करने के लिए जावा के लिए Aspose.Slides का लाभ कैसे उठाया जाए।
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **मुफ्त परीक्षण:** https://releases.aspose.com/slides/java/
 - **अस्थायी लाइसेंस:** https://purchase.aspose.com/temporary-license/
 - **सहायता:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

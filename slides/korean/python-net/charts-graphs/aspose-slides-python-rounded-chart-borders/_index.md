@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides에서 둥근 테두리로 PowerPoint 차트 개선하기
 
 ## 소개
@@ -166,11 +161,3 @@ Aspose.Slides를 기존 시스템과 통합하면 보고서 생성을 자동화�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for Python으로 PowerPoint 프레젠테이션을 더욱 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Compactar imagens no PowerPoint usando Aspose.Slides para Java: um guia passo a passo
 
 ## Introdução
@@ -197,11 +192,3 @@ Este guia oferece um passo a passo completo sobre como usar o Aspose.Slides para
 - "Compactar imagens no PowerPoint"
 - "Aspose.Slides para Java"
 - "Ferramentas de otimização do PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

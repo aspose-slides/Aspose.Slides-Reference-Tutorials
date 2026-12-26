@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u fotolijsten met relatieve schaal toevoegt in Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering

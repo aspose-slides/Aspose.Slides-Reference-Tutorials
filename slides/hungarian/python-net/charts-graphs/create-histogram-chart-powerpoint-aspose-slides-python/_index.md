@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk hisztogramdiagramot PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Készen állsz fejleszteni prezentációs készségeidet? Próbáld ki ezt a meg
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag strukturált megközelítést kínál hisztogramdiagramok létrehozásához PowerPointban az Aspose.Slides for Python használatával, felvértezve Önt a meggyőző, adatvezérelt prezentációk készítéséhez szükséges eszközökkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

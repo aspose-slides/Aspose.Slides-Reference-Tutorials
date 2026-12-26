@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schemat organizacyjny w slajdach Java
-
 
 ## Wprowadzenie do tworzenia schematu organizacyjnego w slajdach Java przy użyciu Aspose.Slides
 
@@ -111,11 +104,3 @@ Możesz eksportować prezentację zawierającą schemat organizacyjny do różny
 ### Czy możliwe jest stworzenie złożonych struktur organizacyjnych z wieloma poziomami?
 
 Tak, Aspose.Slides pozwala tworzyć złożone struktury organizacyjne z wieloma poziomami poprzez dodawanie i układanie kształtów w schemacie organizacyjnym. Możesz zdefiniować hierarchiczne relacje między kształtami, aby przedstawić pożądaną strukturę.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

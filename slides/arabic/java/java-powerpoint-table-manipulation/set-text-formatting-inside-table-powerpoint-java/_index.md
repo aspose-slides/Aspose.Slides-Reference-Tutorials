@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق النص داخل الجدول في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -88,11 +82,3 @@ presentation.save(dataDir + "result.pptx", SaveFormat.Pptx);
 تنفيذ تقنيات معالجة الأخطاء مثل كتل try-catch لإدارة الاستثناءات بشكل فعال أثناء معالجة العرض التقديمي.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides لـ Java؟
 قم بزيارة [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) و [منتدى الدعم](https://forum.aspose.com/c/slides/11) للحصول على أدلة شاملة وأمثلة ومساعدة المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

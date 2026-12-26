@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกนิพจน์ทางคณิตศาสตร์ไปยัง LaTeX ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ string latexString = mathParagraph.ToLatex();
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณสู่การเชี่ยวชาญการนำเสนอทางคณิตศาสตร์ด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

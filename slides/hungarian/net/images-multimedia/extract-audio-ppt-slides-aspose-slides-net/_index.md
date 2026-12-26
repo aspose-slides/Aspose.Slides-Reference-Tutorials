@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet hangot kinyerni PowerPoint diákból az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ V5: Az Aspose.Slides for .NET platformfüggetlen, de mindig ellenőrizze a kompa
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el hanganyag-kinyerési útját még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

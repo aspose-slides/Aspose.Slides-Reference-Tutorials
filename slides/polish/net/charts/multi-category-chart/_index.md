@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wykresów kolumnowych klastrowanych za pomocą Aspose.Slides dla .NET
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć wykres kolumnowy klastrowany z niestandardowymi kategoriami i seriami danych.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/multi-category-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instalacja
 
@@ -40,11 +28,3 @@ Lub dodaj następujące odniesienie do pliku projektu:
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มเส้นลูกศรใน PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ Aspose.Slides Java นำเสนอความเป็นไปได้ม�
 1. **การจัดการโครงการ:** สร้างไทม์ไลน์และความสัมพันธ์ของงานโดยอัตโนมัติพร้อมลูกศรทิศทางเพื่อแสดงความคืบหน้า
 2. **เครื่องมือทางการศึกษา:** สร้างแผนภาพเชิงโต้ตอบที่ช่วยอธิบายแนวคิดที่ซับซ้อนโดยมีเส้นทางที่ชัดเจนและมีลูกศรชี้
 3. **รายงานทางธุรกิจ:** ปรับปรุงผังงานและแผนที่กระบวนการในรายงานโดยใช้เส้นลูกศรที่ปรับแต่งได้เพื่อความชัดเจน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで箇条書きの塗りつぶし形式を効果的に適用する
 
 ## 導入
@@ -98,11 +92,3 @@ Aspose.Slides for Java を使用してPowerPointプレゼンテーションの�
 はい、Aspose.Slides for Java はクラウドベースの統合用の API を提供しています。
 ### 購入前に Aspose.Slides for Java を試すことはできますか?
 はい、まずは [無料トライアル](https://releases.aspose.com/) その機能を評価します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE 物件和 Aspose.Slides Python 嵌入內容教學
 
 我們的 OLE 物件教學示範如何使用 Aspose.Slides for Python 處理 PowerPoint 簡報中的嵌入內容。這些全面的指南涵蓋了將 Excel 電子表格、Word 文件和其他文件類型作為嵌入對象插入、管理連結文件以及以程式方式控制對象行為。每個教學都包含常見嵌入場景的實用 Python 程式碼範例，幫助您建立豐富的簡報，無縫整合來自多個來源的內容。
@@ -47,11 +42,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

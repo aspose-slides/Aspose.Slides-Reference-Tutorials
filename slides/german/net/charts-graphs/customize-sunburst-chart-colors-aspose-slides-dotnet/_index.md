@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Passen Sie die Farben von Sunburst-Diagrammen in .NET mit Aspose.Slides an
 
 ## Einführung
@@ -183,11 +178,3 @@ A: Ja, Aspose.Slides ist plattformübergreifend und kann mit .NET Core oder Mono
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für .NET erschließen Sie neue Möglichkeiten in der Datenpräsentation und -visualisierung. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

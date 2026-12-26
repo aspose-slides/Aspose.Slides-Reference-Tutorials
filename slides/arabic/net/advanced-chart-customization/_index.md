@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص الرسم البياني المتقدم
-
 
 ## مقدمة
 
@@ -41,11 +34,3 @@
 تعلّم كيفية إنشاء خطوط اتجاهات الرسم البياني باستخدام Aspose.Slides لـ .NET. حسّن تصورات البيانات من خلال إرشادات خطوة بخطوة وأمثلة برمجية.
 ### [كيانات الرسم البياني والتنسيق](./chart-entities/)
 تعلم كيفية إنشاء وتنسيق المخططات الديناميكية في PowerPoint باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

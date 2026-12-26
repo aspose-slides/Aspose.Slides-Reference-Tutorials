@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание эскизных фигур в .NET с помощью Aspose.Slides: пошаговое руководство
 
 ## Введение
@@ -195,11 +190,3 @@ Aspose.Slides .NET предлагает универсальные решени�
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Используя эти ресурсы, вы сможете еще больше улучшить свои навыки и раскрыть весь потенциал Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 形狀中設定語言
 
 在數位簡報領域，確保您的內容在不同語言中均可存取且格式正確可能是一個挑戰。使用 Aspose.Slides for .NET，您可以輕鬆地為 PowerPoint 投影片中形狀內的文字設定語言屬性。此功能在準備多語言文件或確保全球通訊一致性時尤其有用。
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

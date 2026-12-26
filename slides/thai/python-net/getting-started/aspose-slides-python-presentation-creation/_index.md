@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและปรับปรุงงานนำเสนอด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ pres.save(output_directory + "shapes_add_summary_zoom_frame.pptx", slides.export
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/slides/python-net/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

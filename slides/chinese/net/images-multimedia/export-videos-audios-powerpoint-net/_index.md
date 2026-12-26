@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 从 PowerPoint 演示文稿导出视频和音频
 
 ## 介绍
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - 具有丰富文档的强大 API。
 2. **我可以从演示文稿中提取其他类型的媒体吗？**
    - 目前本教程主要介绍视频和音频。不过，Aspose.Slides 支持提取各种媒体类型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

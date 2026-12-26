@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Slayt Notlarından Küçük Resim Nasıl Oluşturulur
 
 ## giriiş
@@ -148,11 +143,3 @@ Sonraki adımlar arasında Aspose.Slides'ın daha fazla özelliğini keşfetmek 
 - [Aspose.Slides'ın Ücretsiz Denemesi](https://releases.aspose.com/slides/python-net/)
 - [Aspose.Slides için Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

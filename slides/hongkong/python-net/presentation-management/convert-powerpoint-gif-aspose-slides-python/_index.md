@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自動將 PowerPoint 轉換為動畫 GIF
 
 ## 介紹
@@ -139,11 +134,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_gif_out.gif", slides.export.
 - **下載：** [Aspose.Slides 發布](https://releases.aspose.com/slides/python-net/)
 - **購買和授權：** [購買 Aspose.Slides](https://purchase.aspose.com/buy)， [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

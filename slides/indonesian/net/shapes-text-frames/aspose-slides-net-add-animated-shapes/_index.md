@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Bentuk Animasi dalam Presentasi Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -223,11 +218,3 @@ Sekarang, Anda seharusnya sudah dibekali dengan pengetahuan untuk membuat direkt
 
 5. **Di mana saya dapat menemukan lebih banyak sumber daya atau dukungan untuk Aspose.Slides?**
    - Kunjungi [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk mengajukan pertanyaan dan berbagi pengalaman dengan pengguna lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドのコメントにアクセスし管理する方法
 
 ## 導入
@@ -161,11 +156,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - **無料トライアル**無料トライアルから始めましょう [リリースページ](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**一時ライセンスを申請する [Aspose 一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

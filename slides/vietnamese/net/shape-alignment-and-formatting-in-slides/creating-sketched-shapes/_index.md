@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình dạng phác thảo tuyệt đẹp với Aspose.Slides
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Chắc chắn rồi! Bạn có thể khám phá bản dùng thử miễn phí c�
 Để mua Aspose.Slides cho .NET, hãy truy cập [trang mua hàng](https://purchase.aspose.com/buy).
 ### 5. Bạn có cung cấp giấy phép tạm thời không?
 Có, giấy phép tạm thời có sẵn [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

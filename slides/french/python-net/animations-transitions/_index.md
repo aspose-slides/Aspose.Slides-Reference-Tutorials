@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'animations et de transitions PowerPoint pour Aspose.Slides Python
 
 Apprenez à créer des présentations dynamiques grâce à nos tutoriels d'animation Aspose.Slides pour développeurs Python. Ces guides détaillés vous expliquent comment ajouter des transitions entre diapositives, implémenter des animations d'éléments, configurer le timing et les effets, et créer des séquences interactives par programmation. Chaque tutoriel inclut des exemples concrets de code Python qui montrent comment créer des présentations captivantes avec des effets d'animation professionnels pour améliorer la diffusion du contenu et l'engagement du public.
@@ -92,11 +87,3 @@ Découvrez comment personnaliser de manière transparente les effets post-animat
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

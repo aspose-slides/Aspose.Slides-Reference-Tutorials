@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Agregar y aplicar estilo a fondos de diapositivas con efectos duotono
 
 ## Introducción
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Conclusión
 Siguiendo esta guía, has aprendido a mejorar tus presentaciones con Aspose.Slides para Java. Ahora puedes añadir imágenes personalizadas como fondo de diapositivas y aplicar elegantes efectos duotono para crear diapositivas visualmente atractivas. Experimenta con diferentes colores e imágenes para encontrar la combinación perfecta para tus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

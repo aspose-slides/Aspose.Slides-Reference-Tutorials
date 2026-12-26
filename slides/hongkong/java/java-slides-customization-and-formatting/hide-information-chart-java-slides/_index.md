@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隱藏 Java 投影片中的圖表訊息
-
 
 ## Java 投影片中隱藏圖表資訊的介紹
 
@@ -180,11 +173,3 @@ finally
 ### 如何以程式設計方式更改圖表的標題和軸標籤？
 
 您可以透過存取圖表和軸各自的屬性並設定所需的文字和格式來設定圖表和軸的標題和標籤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

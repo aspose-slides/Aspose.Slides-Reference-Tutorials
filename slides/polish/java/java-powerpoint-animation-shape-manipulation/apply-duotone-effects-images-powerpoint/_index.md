@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj efekty duotonowe do obrazów w programie PowerPoint
 
 ## Wstęp
@@ -94,11 +88,3 @@ Tak, Aspose.Slides for Java jest kompatybilny ze wszystkimi głównymi środowis
 Tak, możesz otrzymać bezpłatną wersję próbną [Strona bezpłatnej wersji próbnej Aspose.Slides](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji Aspose.Slides dla Java?
 Pełną dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

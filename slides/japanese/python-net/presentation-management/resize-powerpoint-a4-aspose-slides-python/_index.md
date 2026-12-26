@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使ってPowerPointスライドをA4サイズに変更する：包括的なガイド
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Slides を使用する場合は、次のヒントを考慮してくださ
 ## リソース
 - **ドキュメント**詳細なガイドをご覧ください [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/)
 - **Aspose.Slides をダウンロード**最新バージョンを入手する [Asposeのウェブサイト](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

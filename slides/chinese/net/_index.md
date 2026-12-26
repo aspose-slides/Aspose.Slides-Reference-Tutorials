@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 释放演示操作和转换的力量
 
 欢迎来到 Aspose.Slides for .NET 的综合教程合集，在这里您将探索演示文稿操作、转换和 PowerPoint 处理的艺术。这些教程将指导您掌握 Aspose.Slides 的功能，让您能够无缝地浏览演示文稿创建、自定义和转换的各个方面。无论您是想自动化 PowerPoint 任务、将演示文稿转换为不同格式，还是使用多媒体增强幻灯片效果，这些教程都将提供循序渐进的指导，助您开启开发之旅。
@@ -22,113 +16,18 @@
 ## 演示操控：揭开动态演示的魔力
 使用 Aspose.Slides for .NET 释放您的创造力，提高演示文稿处理的效率。探索教程，了解如何以编程方式动态创建、修改和增强 PowerPoint 演示文稿。从管理幻灯片布局和内容到整合动画和多媒体，这些教程将帮助您掌握制作引人入胜的交互式演示文稿的技能，从而吸引观众。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Slides for .NET 掌握 PowerPoint 中的表格](./tables/)
 通过我们的详细指南，了解如何在 PowerPoint 中创建、格式化和管理表格。使用井然有序的数据和视觉效果增强您的演示文稿。
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="使用 Aspose.Slides 将图像添加到 PowerPoint 中的表格单元格" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="使用 Aspose.Slides 在 PowerPoint 中创建和格式化表格" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="使用 Aspose.Slides 在 PowerPoint 中创建标准化表格" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="使用 Aspose.Slides 在 PowerPoint 中设置表格透明度" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="在 PowerPoint 演示文稿中创建无边框表格" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="在 PowerPoint 演示文稿中创建包含垂直文本的表格" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [基本 PowerPoint 形状类别](./shapes/)
 学习如何使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中创建和操作功能强大的图表。面向所有技能水平的开发人员的完整教程。
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="使用 Aspose.Slides 在 PowerPoint 中创建自定义线形" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="使用 Aspose.Slides 将图像添加到 PowerPoint 幻灯片" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="使用 Aspose.Slides 在 PowerPoint 中创建动画文本效果" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="使用 Aspose.Slides for .NET 在 PowerPoint 中创建组形状" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="使用 Aspose.Slides 在 PowerPoint 中创建缩放框架" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="使用 Aspose.Slides 在 PowerPoint 中创建渐变填充椭圆形" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="使用 Aspose.Slides 在 PowerPoint 中创建带有平铺图像填充的形状" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="在 PowerPoint 中创建具有自定义线条格式的矩形" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="使用 Aspose.Slides 在 PowerPoint 中创建椭圆形" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="在 PowerPoint 演示文稿中向 GeometryShape 添加线段" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="使用 Aspose.Slides 修改 PowerPoint 形状中的几何路径" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="在 PowerPoint 中创建和旋转矩形" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="在 PowerPoint 演示文稿中对齐和分组形状" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="使用 Aspose.Slides 在 PowerPoint 中创建平铺图像背景" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Slides for .NET 制作大师图表](./charts/)
 学习如何使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中创建和操作功能强大的图表。面向所有技能水平的开发人员的完整教程。
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="使用 Aspose.Slides 在 PowerPoint 中自定义图表数据点颜色" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="使用 Aspose.Slides 在 PowerPoint 折线图中自定义图像标记" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="使用 Aspose.Slides 将趋势线添加到 PowerPoint 图表" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="使用 Aspose.Slides 修改 PowerPoint 中的图表" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="使用 Aspose.Slides 创建簇状柱形图" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="使用 Aspose.Slides for .NET 创建自定义柱形图" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="使用 Aspose.Slides 在 PowerPoint 中创建饼图" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="使用 Aspose.Slides 在 PowerPoint 中创建树形图" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [格式和样式综合指南](./text/)
 学习如何在 PowerPoint 演示文稿中添加、格式化和设置文本样式。掌握文本对齐、字体和效果，打造引人入胜的幻灯片。
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="使用 Aspose.Slides for .NET 在 PowerPoint 中创建文本列" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="使用 Aspose.Slides 在 PowerPoint 中按字母制作动画文本" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="在 Aspose.Slides 中使用 TextBox 创建 PowerPoint 演示文稿" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="使用 Aspose.Slides 在 PowerPoint 中创建具有内阴影效果的文本" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="使用 Aspose.Slides 在 PowerPoint 中旋转图表标题和标签" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="使用格式化文本创建 PowerPoint 演示文稿" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="使用 Aspose.Slides 在 PowerPoint 中创建格式化文本框" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="使用 Aspose.Slides 在 PowerPoint 中创建多级项目符号" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="在 PowerPoint 演示文稿中创建自定义项目符号" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="使用 Aspose.Slides 将 PowerPoint 幻灯片中的文本居中" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="使用 Aspose.Slides 在 PowerPoint 中创建垂直文本" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="使用 Aspose.Slides 在 PowerPoint 中添加带有阴影效果的文本" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Slides for .NET教程
 ### [入门](./getting-started/)
 通过我们全面的入门教程，开启您的 Aspose.Slides for .NET 之旅。学习如何安装、设置许可证以及如何以编程方式创建您的首个演示文稿。非常适合 PowerPoint 自动化新手！
@@ -216,11 +115,3 @@
 使用 Aspose.Slides for .NET 管理 PowerPoint 中的文档属性和元数据。学习如何读取、编写和利用演示文稿元数据，以改进文档管理。
 ### [批处理](./batch-processing/)
 使用 Aspose.Slides for .NET 高效处理多个 PowerPoint 文件。我们的教程演示了批量转换、自动化工作流程以及大容量演示文稿处理技术。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

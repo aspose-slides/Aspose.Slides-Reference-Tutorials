@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Propojování tvarů v PowerPointu
 
 **Zavedení**
@@ -156,11 +151,3 @@ A5: Ujistěte se, že je cesta k souboru správná, a během operace ukládání
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Soubory ke stažení Aspose](https://releases.aspose.com/slides/java/).
 - **Dočasná licence**Požádejte o to prostřednictvím [tento odkaz](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Získejte pomoc od komunity na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

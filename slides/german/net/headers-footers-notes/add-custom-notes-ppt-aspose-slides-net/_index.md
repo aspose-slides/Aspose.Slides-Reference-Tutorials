@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen benutzerdefinierter Notizen zu PowerPoint-Folien mit Aspose.Slides für .NET: Ein umfassender Leitfaden
 ## Einführung
 Optimieren Sie Ihre PowerPoint-Präsentationen durch nahtloses Hinzufügen benutzerdefinierter Notizen. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst anfangen – diese Anleitung hilft Ihnen beim Einbetten personalisierter Notizen mit Aspose.Slides für .NET.
@@ -124,11 +119,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für .NET benutzerdefinierte Notize
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

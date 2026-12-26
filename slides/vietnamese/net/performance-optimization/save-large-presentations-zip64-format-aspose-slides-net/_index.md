@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu các bài thuyết trình lớn ở định dạng ZIP64 bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Khám phá các tính năng nâng cao hơn hoặc tích hợp Aspose.Slides vào
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och formaterar en rektangelform i PowerPoint med hjälp av Aspose.Slides för .NET
 ## Introduktion
 Att skapa visuellt tilltalande presentationer kan avsevärt öka effekten av ditt budskap, oavsett om du levererar en affärspresentation eller presenterar komplex data. Ett sätt att få dina bilder att sticka ut är att använda anpassade former med exakt formatering – som rektanglar som drar blickarna till sig med sin färg och kantlinje.
@@ -131,11 +126,3 @@ Experimentera med olika färger och kantstilar för att se hur de kan förbättr
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att automatisera skapande och formatering av PowerPoint med Aspose.Slides för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

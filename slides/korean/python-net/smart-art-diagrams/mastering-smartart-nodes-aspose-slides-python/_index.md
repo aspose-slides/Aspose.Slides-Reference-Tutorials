@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 노드 마스터하기
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Slides와 Python 사용을 최적화하세요.
 - **라이센스 구매**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: [시작하기](https://releases.aspose.com/slides/python-net/)
 - **지원 포럼**: [질문하기](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

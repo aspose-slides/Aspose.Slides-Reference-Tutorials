@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Pasta Grafiği
-
 
 ## Aspose.Slides kullanarak Java Slaytlarında Pasta Grafiği Oluşturmaya Giriş
 
@@ -291,11 +284,3 @@ Evet, Java için Aspose.Slides, Çubuk Grafikler, Çizgi Grafikler ve daha fazla
 ### Java için Aspose.Slides ile çalışmaya ilişkin daha fazla bilgi ve örneği nasıl bulabilirim?
 
 Daha fazla bilgi, ayrıntılı belgeler ve ek örnekler için şu adresi ziyaret edebilirsiniz: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)Kütüphaneyi etkin bir şekilde kullanmanıza yardımcı olacak kapsamlı kaynaklar sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

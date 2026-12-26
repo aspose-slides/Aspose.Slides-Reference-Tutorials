@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar och hämtar makrohyperlänkar i Aspose.Slides för Java
 
 I den moderna eran av digitala presentationer kan du förvandla dina bilder till interaktiva verktyg genom att lägga till dynamiska element som makrohyperlänkar. Den här omfattande guiden guidar dig genom implementering och hämtning av makrohyperlänkfunktioner med Aspose.Slides för Java – ett kraftfullt bibliotek som berikar dina presentationsmöjligheter.
@@ -170,11 +165,3 @@ den här handledningen utforskade vi hur man lägger till och hämtar makrohyper
 - **Köpalternativ**Utforska köpalternativ här: [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**Starta en gratis provperiod eller skaffa en tillfällig licens på: [Gratis provperioder](https://releases.aspose.com/slides/java/) | [Tillfälliga licenser](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i communityforumet för support: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

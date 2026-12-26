@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات الوالدين إلى الشريحة باستخدام Aspose.Slides
-
 
 هل ترغب في تحسين عروض PowerPoint التقديمية بميزات تفاعلية؟ يتيح لك Aspose.Slides for .NET دمج التعليقات والردود، مما يخلق تجربة تفاعلية وجذابة لجمهورك. في هذا البرنامج التعليمي المفصل، سنوضح لك كيفية إضافة تعليقات رئيسية إلى الشرائح باستخدام Aspose.Slides for .NET. لنبدأ باستكشاف هذه الميزة الشيقة.
 
@@ -168,11 +161,3 @@ pres.Save(outPptxFile + "remove_comment.pptx", SaveFormat.Pptx);
 
 ### هل هناك أي خيارات ترخيص متاحة لـ Aspose.Slides لـ .NET؟
 نعم، يمكنك استكشاف خيارات الترخيص، بما في ذلك التراخيص المؤقتة، على موقع Aspose الإلكتروني [هنا](https://purchase.aspose.com/buy) أو جرب النسخة التجريبية المجانية [هنا](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

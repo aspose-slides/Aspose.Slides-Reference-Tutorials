@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt-Miniaturansicht für untergeordnete Notizen erstellen
 
 ## Einführung
@@ -78,11 +72,3 @@ Ja, Aspose.Slides ist darauf ausgelegt, PowerPoint-Automatisierungsaufgaben auf 
 Sicher! Aspose.Slides bietet umfassende Unterstützung für die Erstellung und Bearbeitung von SmartArt-Diagrammen unterschiedlicher Komplexität.
 ### Bietet Aspose.Slides technischen Support für Entwickler?
 Ja, Aspose.Slides bietet dedizierten technischen Support für Entwickler über ihre [Forum](https://forum.aspose.com/c/slides/11) und andere Kanäle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

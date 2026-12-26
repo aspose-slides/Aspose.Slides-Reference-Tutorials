@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自动化演示属性
 
 ## 介绍
@@ -156,11 +151,3 @@ A：添加附加属性 `create_template_properties` 并根据需要调整更新�
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 通过遵循这份全面的指南，您可以使用 Aspose.Slides for Python 有效地管理和自动更新演示文稿属性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

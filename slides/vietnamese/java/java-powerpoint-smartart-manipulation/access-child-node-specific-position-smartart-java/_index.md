@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập nút con ở vị trí cụ thể trong SmartArt
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Aspose.Slides hỗ trợ nhiều bố cục SmartArt khác nhau như List, Proce
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) hoặc tham khảo rộng rãi [tài liệu](https://reference.aspose.com/slides/java/).
 ### Tôi có thể mua giấy phép đầy đủ cho Aspose.Slides cho Java không?
 Có, bạn có thể mua giấy phép đầy đủ từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

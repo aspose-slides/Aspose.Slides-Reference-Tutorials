@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中识别和访问 SmartArt 布局
 
 ## 介绍
@@ -176,11 +171,3 @@ if (smartArt.Layout == SmartArtLayoutType.BasicBlockList)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您的理解，并增强您在项目中对 Aspose.Slides for .NET 的实施。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

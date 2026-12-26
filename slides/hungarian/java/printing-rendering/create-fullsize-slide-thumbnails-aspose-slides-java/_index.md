@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Teljes méretű diabélyegképek létrehozása az Aspose.Slides használatával Java-ban: Teljes körű útmutató
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz a megoldások bevezetésére? Kezdj el lenyűgöző prezentáció
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdd el felfedezni az Aspose.Slides Java-alapú verziójának teljes képességeit még ma, és emeld a prezentációkezelést a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

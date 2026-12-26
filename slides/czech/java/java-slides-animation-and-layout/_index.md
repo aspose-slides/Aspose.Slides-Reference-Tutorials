@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace a rozvržení snímků v Javě
-
 
 Chcete vdechnout život svým prezentacím a vytvořit poutavé snímky v Javě? Aspose.Slides pro Javu je to pravé řešení. V této komplexní příručce prozkoumáme, jak zvládnout animaci a rozvržení snímků v Javě a zajistit, aby vaše prezentace vyčnívaly z řady ostatních.
 
@@ -50,11 +43,3 @@ Optimalizujte své prezentace v Javě pomocí Aspose.Slides pro Javu. Naučte se
 Optimalizujte své prezentace pomocí sériových animací v Aspose.Slides pro Javu. Postupujte podle našeho podrobného návodu s příklady zdrojového kódu a vytvořte poutavé animace v PowerPointu.
 ### [Animace prvků série v Javě Slides](./animating-series-elements-java-slides/)
 Naučte se, jak animovat prvky série v PowerPointových slidech pomocí Aspose.Slides pro Javu. Postupujte podle tohoto komplexního podrobného návodu se zdrojovým kódem a vylepšete své prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

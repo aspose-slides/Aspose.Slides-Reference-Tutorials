@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में VBA मैक्रोज़ कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -170,11 +165,3 @@ PowerPoint प्रस्तुतियों में VBA जोड़ने
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यह गाइड आपको Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में VBA मैक्रोज़ को प्रभावी ढंग से एकीकृत करने के लिए सक्षम बनाता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

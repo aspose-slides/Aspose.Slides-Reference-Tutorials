@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python Spalten in einen Textrahmen ein
 
 ## Einführung
@@ -157,11 +152,3 @@ Sie sollten nun gut verstehen, wie Sie mit Aspose.Slides für Python Spalten in 
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Viel Spaß beim Präsentieren und experimentieren Sie mit Aspose.Slides, um Ihre PowerPoint-Präsentationen aufzuwerten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

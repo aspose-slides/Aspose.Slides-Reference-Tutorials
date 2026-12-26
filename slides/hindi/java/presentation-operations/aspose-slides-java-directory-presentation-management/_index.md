@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ डायरेक्टरी और प्रेजेंटेशन प्रबंधन में महारत हासिल करें
 
 Aspose.Slides for Java की शक्ति का लाभ उठाने के लिए निर्देशिकाओं को कुशलतापूर्वक प्रबंधित करने और गतिशील प्रस्तुतियाँ बनाने के लिए एक व्यापक गाइड में आपका स्वागत है। यदि आप अपने Java अनुप्रयोगों में उन्नत प्रस्तुति क्षमताओं को एकीकृत करना चाहते हैं तो यह ट्यूटोरियल आदर्श है।
@@ -175,11 +170,3 @@ Aspose.Slides for Java का उपयोग विभिन्न वास्
 - **Aspose.Slides डाउनलोड करें:** [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
 - **क्रय लाइसेंस:** [अभी खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/slides/java/) | [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

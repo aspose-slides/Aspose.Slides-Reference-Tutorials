@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中设置数据范围
-
 
 ## Java 幻灯片中设置数据范围的介绍
 
@@ -105,11 +98,3 @@ presentation.save(dataDir + "SetDataRange_out.pptx", SaveFormat.Pptx);
 ### 在哪里可以找到更多有关 Aspose.Slides for Java 的文档和示例？
 
 您可以在 Aspose 文档网站上找到有关 Aspose.Slides for Java 的大量文档和示例： [Aspose.Slides for Java API 参考](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

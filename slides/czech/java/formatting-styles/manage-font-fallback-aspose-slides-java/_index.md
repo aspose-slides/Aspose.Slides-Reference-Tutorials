@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa záložních fontů v Javě pomocí Aspose.Slides: Kompletní průvodce
 
 ## Zavedení
@@ -186,11 +181,3 @@ A: Zaměřte se na efektivní správu paměti likvidací nevyužitých zdrojů a
 
 **Otázka: Kde najdu další příklady použití Aspose.Slides?**
 A: Prozkoumejte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) pro komplexní průvodce, ukázky kódu a tutoriály.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

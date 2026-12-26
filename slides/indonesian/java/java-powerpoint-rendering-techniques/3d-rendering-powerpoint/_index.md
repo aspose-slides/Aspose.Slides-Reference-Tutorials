@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering 3D di PowerPoint
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Tentu saja! Aspose.Slides menyediakan dukungan ekstensif untuk menambahkan anima
 Meskipun Aspose.Slides menawarkan fitur rendering 3D tingkat lanjut, penting untuk mempertimbangkan implikasi kinerja, terutama saat bekerja dengan adegan kompleks atau presentasi besar.
 ### Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Slides?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk bantuan, dokumentasi, dan dukungan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

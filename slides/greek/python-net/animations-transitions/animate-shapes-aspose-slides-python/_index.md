@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κίνησης σε σχήματα σε παρουσιάσεις χρησιμοποιώντας Aspose.Slides & Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ def save_presentation():
    Προσφέρει εκτεταμένες δυνατότητες για τη δημιουργία και την κίνηση διαφανειών μέσω προγραμματισμού.
 5. **Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Slides για Python;**  
    Επισκεφθείτε το [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/python-net/) για αναλυτικούς οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

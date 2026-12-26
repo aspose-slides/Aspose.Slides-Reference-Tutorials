@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đánh dấu hình dạng là trang trí trong Aspose.Slides cho Python: Hướng dẫn toàn diện
 
 Trong thế giới thuyết trình nhanh chóng, việc kiểm soát mọi chi tiết là rất quan trọng. Cho dù bạn đang chuẩn bị slide cho hội nghị hay cuộc họp nhóm, nội dung hấp dẫn về mặt hình ảnh có thể tạo nên sự khác biệt. Một tính năng thường bị bỏ qua nhưng mạnh mẽ trong thiết kế thuyết trình là đánh dấu một số hình dạng là trang trí. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Slides for Python để tạo và đánh dấu các hình dạng là trang trí một cách liền mạch, nâng cao tính thẩm mỹ của slide mà không làm thay đổi chức năng cốt lõi của chúng.
@@ -138,11 +133,3 @@ Bạn đã học cách sử dụng Aspose.Slides for Python để thêm và đá
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này nhằm mục đích cung cấp hiểu biết toàn diện về việc đánh dấu hình dạng như trang trí bằng Aspose.Slides cho Python. Hãy thử và xem cách nó có thể cải thiện thiết kế bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

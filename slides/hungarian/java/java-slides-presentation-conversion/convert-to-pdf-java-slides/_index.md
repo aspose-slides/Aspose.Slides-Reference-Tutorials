@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-be konvertálás Java Slides-ben
-
 
 ## Bevezetés a PowerPoint prezentációk PDF-be konvertálásához Java-ban az Aspose.Slides for Java használatával
 
@@ -121,11 +114,3 @@ catch (Exception ex)
     ex.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

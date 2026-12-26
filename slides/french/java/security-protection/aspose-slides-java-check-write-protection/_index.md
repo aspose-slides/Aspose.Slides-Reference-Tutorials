@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet : Implémentation des contrôles de protection en écriture des présentations avec Aspose.Slides Java
 
 ## Introduction
@@ -171,12 +166,3 @@ Vous savez maintenant comment vérifier la protection en écriture d'une présen
    Vous pouvez l'ajouter en tant que dépendance Maven ou Gradle, ou télécharger les fichiers JAR directement depuis leur page de versions.
 3. **Puis-je vérifier la protection par mot de passe lors des actions d'ouverture et d'enregistrement séparément ?**  
    Oui, utilisez `IPresentationInfo` pour les mots de passe ouverts et `IProtectionManager` pour gérer la protection en écriture liée à la sauvegarde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

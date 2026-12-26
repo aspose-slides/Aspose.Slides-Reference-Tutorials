@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java에서 SVG를 모양으로 변환하기: 완벽한 가이드
 ## 소개
 SVG 이미지를 편집 가능한 도형 그룹으로 통합하여 프레젠테이션을 더욱 풍성하게 만들고 싶으신가요? Aspose.Slides for Java를 사용하면 복잡한 SVG 그래픽을 유연한 도형 그룹으로 쉽게 변환할 수 있습니다. 이 가이드에서는 Java 기반 프레젠테이션 애플리케이션에서 SVG 이미지를 도형 컬렉션으로 변환하는 방법을 안내합니다.
@@ -146,11 +141,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음 팁을 �
 - **무료 체험:** [무료 버전을 사용해 보세요](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

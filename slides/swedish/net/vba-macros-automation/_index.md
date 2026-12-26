@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA-makron och automatiseringshandledningar för Aspose.Slides .NET
 
 Bemästra presentationsautomation med våra Aspose.Slides-handledningar för VBA- och makrohantering i .NET. Dessa omfattande guider visar hur du arbetar med befintliga makron, implementerar presentationsautomation, skapar skriptade sekvenser och programmatiskt styr PowerPoint-beteende. Varje handledning innehåller detaljerade C#-kodexempel för vanliga automatiseringsscenarier, vilket hjälper dig att bygga applikationer som kan utnyttja befintlig PowerPoint-automation samtidigt som de utökar funktionerna utöver de ursprungliga PowerPoint-begränsningarna.
@@ -50,11 +45,3 @@ Lär dig hur du programmatiskt ställer in makrohyperlänkar på former i PowerP
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

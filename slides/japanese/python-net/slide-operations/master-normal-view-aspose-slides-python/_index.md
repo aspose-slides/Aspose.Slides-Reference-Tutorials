@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションの通常のビューステートをマスターする
 ## 導入
 プレゼンテーションビューを効果的に管理することは、ユーザーエンゲージメントの向上とワークフローの効率化に不可欠です。このチュートリアルでは、Aspose.Slides for Python を使用して通常のビュー設定をカスタマイズする方法を説明します。これにより、水平バーと垂直バーの状態の調整、上部の復元プロパティの設定、アウトラインアイコンの表示/非表示の管理が容易になります。
@@ -119,11 +114,3 @@ Aspose.Slides for Python を使用してプレゼンテーションの通常の�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

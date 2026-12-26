@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abschrägungseffekte in Aspose.Slides meistern – Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -83,11 +77,3 @@ Ja, Aspose.Slides wird regelmäßig aktualisiert, um die Kompatibilität mit den
 Obwohl dies nicht üblich ist, können Sie mit dem Stapeln mehrerer Formen oder dem Bearbeiten der Abschrägungseigenschaften experimentieren, um einen ähnlichen Effekt zu erzielen.
 ### 5. Sind in Aspose.Slides andere 3D-Effekte verfügbar?
 Absolut! Aspose.Slides bietet eine Vielzahl von 3D-Effekten, um Ihren Präsentationselementen Tiefe und Realismus zu verleihen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inverser la couleur de remplissage dans les graphiques .NET avec Aspose.Slides : Guide du développeur
 ## Introduction
 Créer des présentations visuellement attrayantes nécessite souvent l'ajout de graphiques qui communiquent efficacement les informations issues des données. Si vous développez des présentations avec Aspose.Slides pour .NET, ce guide vous montrera comment créer un graphique simple et implémenter une fonction de couleur de remplissage inversée, un outil puissant pour mettre en évidence les valeurs négatives dans vos jeux de données. Ce tutoriel est destiné aux développeurs qui souhaitent améliorer leurs présentations en exploitant les fonctionnalités performantes d'Aspose.Slides.
@@ -141,11 +136,3 @@ Pour une exploration plus approfondie, envisagez d'intégrer des graphiques dans
 - **Achat**: Achetez des licences directement via [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Testez les fonctionnalités via le [page d'essai](https://releases.aspose.com/slides/net/) ou obtenir un permis temporaire sur leur [page de licence](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

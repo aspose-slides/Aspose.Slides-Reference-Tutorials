@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-kopteksten en -voetteksten tutorials voor Aspose.Slides Python
 
 Onze tutorials over kop- en voetteksten laten zien hoe je consistente branding en informatie over dia's implementeert met Aspose.Slides in Python. Deze uitgebreide handleidingen laten zien hoe je bedrijfslogo's, paginanummers, datum-/tijdinformatie en aangepaste metadata programmatisch aan presentaties toevoegt. Elke tutorial biedt werkende Python-codevoorbeelden voor veelvoorkomende scenario's met kop- en voetteksten, zodat je applicaties kunt bouwen die professioneel vormgegeven presentaties produceren met consistente informatie op alle dia's.
@@ -38,11 +33,3 @@ Leer hoe u kop- en voetteksten in PowerPoint-presentaties efficiënt kunt behere
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

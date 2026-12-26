@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ चार्ट श्रृंखला को एनिमेट करें
-
 
 क्या आप एनिमेटेड चार्ट के साथ अपनी प्रस्तुतियों में कुछ चमक जोड़ना चाहते हैं? Aspose.Slides for .NET आपके चार्ट को जीवंत बनाने के लिए यहाँ है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके चार्ट में श्रृंखला को कैसे एनिमेट किया जाए। लेकिन इससे पहले कि हम कार्रवाई में उतरें, आइए पूर्वापेक्षाओं को कवर करें।
 
@@ -31,7 +24,6 @@ Aspose.Slides for .NET का उपयोग करके चार्ट म�
 किसी मौजूदा चार्ट के साथ एक पावरपॉइंट प्रेजेंटेशन (PPTX) तैयार करें जिसे आप एनिमेट करना चाहते हैं।
 
 अब जबकि हमने सभी पूर्वापेक्षाओं को पूरा कर लिया है, तो आइए चार्ट श्रृंखला को एनिमेट करने के लिए प्रक्रिया को चरणों की एक श्रृंखला में विभाजित करें।
-
 
 ## चरण 1: आवश्यक नामस्थान आयात करें
 
@@ -117,11 +109,3 @@ Aspose.Slides for .NET विभिन्न PowerPoint संस्करणो
 
 ### मैं Aspose.Slides for .NET का लाइसेंस कहां से खरीद सकता हूं?
 आप खरीद पृष्ठ से .NET के लिए Aspose.Slides का लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

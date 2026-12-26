@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 프레젠테이션에 사용되는 글꼴 지정
 
 ## 소개
@@ -79,11 +73,3 @@ try {
 Aspose.Slides는 사용자 정의 글꼴의 수에 엄격한 제한을 두지 않습니다. 그러나 성능에 미치는 영향을 고려하세요.
 ### 애플리케이션에 글꼴을 포함하지 않고 런타임에 동적으로 글꼴을 로드할 수 있나요?
 네, 이 튜토리얼에서 보여주는 것처럼 외부 소스나 메모리에서 글꼴을 로드할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

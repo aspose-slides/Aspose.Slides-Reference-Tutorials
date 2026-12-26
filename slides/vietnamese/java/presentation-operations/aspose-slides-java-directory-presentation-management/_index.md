@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý thư mục và trình bày với Aspose.Slides Java
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách tận dụng sức mạnh của Aspose.Slides for Java để quản lý hiệu quả các thư mục và tạo các bài thuyết trình động. Hướng dẫn này lý tưởng nếu bạn đang muốn tích hợp các khả năng trình bày nâng cao vào các ứng dụng Java của mình.
@@ -175,11 +170,3 @@ Bây giờ bạn đã học cách quản lý hiệu quả các thư mục và t�
 - **Tải xuống Aspose.Slides:** [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - **Giấy phép mua hàng:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/java/) | [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

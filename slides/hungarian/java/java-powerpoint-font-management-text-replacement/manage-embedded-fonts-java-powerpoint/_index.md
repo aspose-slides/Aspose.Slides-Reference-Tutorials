@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott betűtípusok kezelése Java PowerPointban
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Az Aspose.Slides Java-ban kompatibilis a JDK 8-as és újabb verzióival.
 A beágyazott betűtípusok kezelése biztosítja, hogy a prezentációk egységesen jelenjenek meg a különböző eszközökön és platformokon, és a felesleges betűtípusok eltávolításával segít csökkenteni a fájlméretet.
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatást kaphatsz a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

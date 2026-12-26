@@ -56,10 +56,6 @@ url: /vi/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt ảnh văn bản theo chữ trong Java bằng Aspose.Slides
 
 Việc tạo các bài thuyết trình bắt mắt là điều thiết yếu trong môi trường kinh doanh nhanh chóng ngày nay, và **cách hoạt ảnh văn bản** một cách hiệu quả có thể làm cho các slide của bạn nổi bật. Trong hướng dẫn này, bạn sẽ khám phá cách hoạt ảnh văn bản theo chữ sao cho mỗi ký tự xuất hiện lần lượt, mang lại cho bài thuyết trình của bạn vẻ ngoài tinh tế, chuyên nghiệp.
@@ -272,10 +268,3 @@ A: Gọi `presentation.save("output.pptx", SaveFormat.Pptx);` như đã minh h�
 - [Phụ thuộc Maven Aspose Slides – Hoạt ảnh PowerPoint với Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Lưu PowerPoint với hoạt ảnh bằng Aspose.Slides cho Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - Nắm vững hoạt ảnh slide nâng cao trong Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

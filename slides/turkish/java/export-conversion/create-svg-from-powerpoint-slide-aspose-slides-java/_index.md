@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Slaytlarını SVG'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -191,11 +186,3 @@ A4: Yaygın sorunlar arasında yanlış yol belirtimleri veya istisnaların düz
 
 **S5: Aspose.Slides ile yüksek performansı nasıl sağlayabilirim?**
 C5: İşiniz bittiğinde nesnelerden kurtulmak ve dosya işlemleri için arabellekli akışları kullanmak gibi verimli bellek yönetimi uygulamalarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

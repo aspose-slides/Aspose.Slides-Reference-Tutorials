@@ -75,11 +75,6 @@ url: /vi/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Tạo Biểu Đồ Tròn trong Bài Thuyết Trình Java Sử Dụng Aspose.Slides
 
 ## Giới thiệu
@@ -256,12 +251,3 @@ A: Tích hợp Aspose.Slides với nguồn dữ liệu (ví dụ, truy vấn SQL
 - [Cách Thêm và Cấu hình Biểu đồ trong Bài Thuyết Trình Sử Dụng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Tạo và Tùy chỉnh Biểu đồ trong Bài Thuyết Trình Java Sử Dụng Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Cách Tạo và Cấu hình Bài Thuyết Trình với Aspose.Slides Java: Hướng Dẫn Từng Bước](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

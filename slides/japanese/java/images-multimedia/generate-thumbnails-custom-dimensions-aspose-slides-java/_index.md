@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java でカスタム ディメンション サムネイルを生成する
 
 ## 導入
@@ -171,11 +166,3 @@ A: はい、アスペクト比を維持し、適切な寸法を選択するこ�
 - **無料トライアル**機能をテストする [無料トライアル](https://releases。aspose.com/slides/java/).
 - **一時ライセンス**延長アクセスを申請するには [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**ディスカッションに参加してヘルプを得る [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

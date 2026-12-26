@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление пользовательских строк в слайды Java
-
 
 ## Введение в добавление пользовательских строк в Java Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Установить толщину лин
 ### Можно ли добавить несколько строк на слайд?
 
 Да, вы можете добавить несколько строк на слайд, повторив шаги, указанные в этом руководстве. Каждую строку можно настроить независимо.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

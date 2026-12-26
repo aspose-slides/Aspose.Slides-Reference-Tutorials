@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PowerPoint ke PDF Termasuk Slide Tersembunyi dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -153,11 +148,3 @@ Jelajahi lebih jauh dengan menyesuaikan PdfOptions dan bereksperimen dengan fitu
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Cobalah menerapkan solusi ini hari ini dan sederhanakan proses manajemen presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

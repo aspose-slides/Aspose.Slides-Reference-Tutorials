@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace prezentací s Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -189,11 +184,3 @@ A3: Rozhodně! Animační efekty tvarů v rámci snímků můžete vytvářet a 
 
 **Q4: Mohu integrovat Aspose.Slides do webové aplikace?**
 A4: Ano, Aspose.Slides je kompatibilní s aplikacemi ASP.NET, což umožňuje robustní integraci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

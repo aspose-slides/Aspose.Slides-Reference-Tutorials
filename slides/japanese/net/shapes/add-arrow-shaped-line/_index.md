@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint でカスタムの線図形を作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための強力な機能を提供します。この例では、線のスタイル、幅、破線パターン、矢印、色など、さまざまな書式設定オプションを使用して、カスタマイズされた線図形を作成する方法を示します。
@@ -19,11 +13,6 @@ Aspose.Slidesを使えば、Microsoft PowerPointをマシンにインストー�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -44,11 +33,3 @@ Aspose.Slidesを使えば、Microsoft PowerPointをマシンにインストー�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

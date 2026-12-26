@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie pola tekstowego na slajdzie programowo za pomocą języka Java
 
 ## Wstęp
@@ -75,11 +69,3 @@ Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 Możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) z Aspose.
 ### Czy Aspose.Slides obsługuje konwersję prezentacji do innych formatów?
 Tak, obsługuje różne formaty, w tym PDF i obrazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

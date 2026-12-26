@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에서 시리즈 요소 애니메이션
-
 
 눈길을 사로잡는 차트와 애니메이션으로 파워포인트 프레젠테이션을 더욱 돋보이게 하고 싶으신가요? Aspose.Slides for .NET이 바로 그 해답을 제시합니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 차트의 시리즈 요소에 애니메이션을 적용하는 방법을 보여줍니다. 이 강력한 라이브러리를 사용하면 파워포인트 프레젠테이션을 프로그래밍 방식으로 제작, 조작 및 사용자 지정할 수 있으며, 슬라이드와 콘텐츠를 완벽하게 제어할 수 있습니다.
 
@@ -111,12 +104,3 @@ C#과 PowerPoint에 대한 기본적인 이해가 도움이 되지만, Aspose.Sl
 ### 5. Aspose.Slides for .NET에 대한 커뮤니티 지원이나 도움을 받으려면 어떻게 해야 하나요?
 
 질문이 있거나 도움이 필요하면 다음을 방문하세요. [.NET 포럼용 Aspose.Slides](https://forum.aspose.com/) 지역사회 지원을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

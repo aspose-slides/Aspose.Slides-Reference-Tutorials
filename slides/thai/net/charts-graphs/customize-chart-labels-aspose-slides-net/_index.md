@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งป้ายชื่อแผนภูมิ PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ Aspose.Slides .NET นำเสนอความเป็นไปได้ม�
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดเข้าร่วมการสนทนาใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 
 เริ่มต้นการเดินทางของคุณในการสร้างสรรค์งานนำเสนอที่มีชีวิตชีวาและน่าดึงดูดใจวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

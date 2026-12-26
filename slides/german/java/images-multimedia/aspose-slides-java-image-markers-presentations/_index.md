@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen ansprechender Präsentationen mit Bildmarkierungen in Aspose.Slides Java
 
 ## Einführung
@@ -221,11 +216,3 @@ Mit diesen Schritten erstellen Sie mit Aspose.Slides für Java visuell anspreche
 - „Erstellen spannender Präsentationen“
 - „Bildmarkierungen in Diagrammen“
 - „Aspose.Slides für Java“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

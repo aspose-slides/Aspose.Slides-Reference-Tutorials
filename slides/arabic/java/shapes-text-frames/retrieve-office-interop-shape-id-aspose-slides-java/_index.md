@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد معرف شكل Office Interop في Java باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 ## مقدمة
@@ -164,11 +159,3 @@ long officeInteropShapeId = firstSlideShapes.get_Item(0).getOfficeInteropShapeId
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

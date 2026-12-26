@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion des polices dans les présentations .NET avec Python et Aspose.Slides
 ## Introduction
 Vous souhaitez maîtriser la gestion des polices dans vos présentations PowerPoint .NET grâce à Python ? Que vous créiez une présentation de toutes pièces ou que vous en amélioriez une existante, une gestion efficace des polices peut transformer la perception de votre contenu. Ce tutoriel vous guide dans la gestion des polices dans vos présentations .NET avec Aspose.Slides pour Python, une puissante bibliothèque simplifiant la manipulation des fichiers PowerPoint.
@@ -142,11 +137,3 @@ Vous maîtrisez désormais la gestion des polices dans les présentations .NET g
 - **Documentation**: [Référence Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

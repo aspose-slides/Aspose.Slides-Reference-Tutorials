@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Grup Şekli Oluşturma
 
 ## giriiş
@@ -83,11 +77,3 @@ Kesinlikle, Aspose.Slides for Java kullanarak şekilleri gruplamak için diğer 
 Java için Aspose.Slides, bir grup şekline eklenebilecek şekil sayısı konusunda katı bir sınırlama getirmez.
 ### Aspose.Slides for Java'yı kullanarak grup şekillerine animasyon uygulayabilir miyim?
 Evet, Aspose.Slides for Java, grup şekillerine animasyon uygulamak için kapsamlı destek sağlayarak dinamik sunumlar yapılmasını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

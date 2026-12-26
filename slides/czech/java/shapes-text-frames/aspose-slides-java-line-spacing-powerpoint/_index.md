@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí řádkování v prezentacích v PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -142,11 +137,3 @@ A5: Sledujte využití paměti, optimalizujte počet snímků načtených najedn
 - **Stáhnout**Získejte nejnovější verze knihoven z [Vydání Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Nákup**Více informací o možnostech nákupu naleznete na [Koupit Aspose.Slides](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Otestujte si funkce s dočasnou licencí na adrese [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 서식 있는 사각형 만들기
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Slides for Java의 무료 평가판을 다운로드할 수 있습니다. 
 네, 폐기합니다 `Presentation` 객체는 리소스를 확보하고 메모리 누수를 방지하는 데 도움이 됩니다.
 ### Java용 Aspose.Slides에 대한 문서는 어디에서 찾을 수 있나요?
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

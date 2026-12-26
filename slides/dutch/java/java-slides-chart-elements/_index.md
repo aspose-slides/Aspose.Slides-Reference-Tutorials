@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides-diagramelementen
-
 
 Ben je klaar om je presentatievaardigheden naar een hoger niveau te tillen? Duik in de wereld van dynamische grafieken in Java-dia's met Aspose.Slides voor Java. In deze uitgebreide gids leggen we je alles uit wat je moet weten om grafiekelementen onder de knie te krijgen en je presentaties echt te laten opvallen.
 
@@ -66,11 +59,3 @@ Ontdek Aspose.Slides voor Java met stapsgewijze tutorials. Maak verbluffende tre
 Maak verbluffende diagrammen in PowerPoint-presentaties met Aspose.Slides voor Java. Stapsgewijze handleiding en broncode voor Java-ontwikkelaars.
 ### [Zonnestraaldiagram in Java-dia's](./sunburst-chart-java-slides/)
 Maak verbluffende sunburst-grafieken in Java Slides met Aspose.Slides. Leer stapsgewijs hoe je grafieken maakt en gegevens bewerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

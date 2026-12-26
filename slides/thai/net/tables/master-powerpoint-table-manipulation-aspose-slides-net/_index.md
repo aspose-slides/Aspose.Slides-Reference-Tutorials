@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการตาราง PowerPoint แบบอัตโนมัติด้วย Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การอัปเดตตารางในงานนำเสนอ PowerPoint อาจเป็นเรื่องท้าทายเมื่อทำด้วยตนเอง โดยเฉพาะอย่างยิ่งกับชุดข้อมูลขนาดใหญ่ **Aspose.Slides สำหรับ .NET** นำเสนอโซลูชันอันทรงพลังในการทำให้ภารกิจเหล่านี้เป็นแบบอัตโนมัติ ช่วยประหยัดเวลาและลดข้อผิดพลาด
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

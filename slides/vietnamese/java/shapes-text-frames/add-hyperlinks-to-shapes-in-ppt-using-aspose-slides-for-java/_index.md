@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm siêu liên kết vào hình dạng trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Bạn đã học cách thêm siêu liên kết vào hình dạng trong PowerPoin
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã và trình bày vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

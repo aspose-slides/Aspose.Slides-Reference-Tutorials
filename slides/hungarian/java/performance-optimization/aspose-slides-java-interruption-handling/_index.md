@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Megszakítási tokenek kezelésének elsajátítása Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Fedezze fel a lehetőségeket különböző megszakítási forgatókönyvek kís
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Ismerkedés az Aspose.Slides-szel](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

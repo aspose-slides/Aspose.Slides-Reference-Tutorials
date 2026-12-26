@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงโหนดย่อย SmartArt ด้วย Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ A5: ใช่ รองรับรูปแบบ PowerPoint หลากหล
 ## ทรัพยากร
 - **เอกสารประกอบ**- [อ้างอิง Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

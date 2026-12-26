@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Vytváření a vylepšování prezentací v PowerPointu
 
 ## Zavedení
@@ -177,11 +172,3 @@ tomto tutoriálu jste se naučili, jak vytvářet prezentace v PowerPointu v Jav
 - Prozkoumejte automatizaci vytváření snímků pro opakující se reporty nebo dashboardy.
 
 Jste připraveni posunout svou prezentaci na další úroveň?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

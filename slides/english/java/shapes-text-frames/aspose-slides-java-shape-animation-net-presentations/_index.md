@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides for Java: Creating and Animating Shapes in .NET Presentations
 
 Welcome to this comprehensive guide where we delve into the powerful features of Aspose.Slides for Java, focusing on creating and animating shapes within your presentations. Whether you're preparing a business presentation or designing an educational slideshow, mastering these functionalities can significantly enhance your output.
@@ -193,11 +188,3 @@ A5: Join the [Aspose forum](https://forum.aspose.com/c/slides/11) for community 
 - **Free Trial:** [Start Now](https://releases.aspose.com/slides/java/)
 - **Temporary License:** [Apply Here](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

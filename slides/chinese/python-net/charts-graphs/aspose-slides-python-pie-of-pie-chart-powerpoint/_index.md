@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建饼状图
 
 创建像饼状图这样视觉上有吸引力的图表，可以显著提升您的 PowerPoint 演示文稿的呈现效果，使复杂的信息更容易理解。本教程将指导您使用 Aspose.Slides for Python 创建饼状图。
@@ -152,11 +147,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_second_plot_options_out.pptx", s
 - **下载**：从获取最新版本 [发布](https://releases。aspose.com/slides/python-net/).
 - **购买和免费试用**：访问许可证选项 [Aspose 购买](https://purchase.aspose.com/buy) 或者尝试 [免费试用](https://releases。aspose.com/slides/python-net/).
 - **支持**加入讨论 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

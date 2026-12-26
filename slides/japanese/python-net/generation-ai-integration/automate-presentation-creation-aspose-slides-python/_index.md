@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用してプレゼンテーション作成を自動化する: 包括的なガイド
 
 ## 導入
@@ -178,11 +173,3 @@ A: もちろんです! バックエンド環境で Aspose.Slides を使用して
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

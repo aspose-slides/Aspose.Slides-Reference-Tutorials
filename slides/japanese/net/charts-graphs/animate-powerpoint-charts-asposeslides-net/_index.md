@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint チャートのアニメーション化をマスターする: 開発者ガイド
 ## 導入
 ダイナミックで視覚的に魅力的なプレゼンテーションを作成することは、特にPowerPointファイル内のグラフをプログラムでアニメーション化する場合、非常に重要です。 **Aspose.Slides .NET 版**.NETアプリケーションからグラフカテゴリーにアニメーションをシームレスに統合できます。このチュートリアルでは、Aspose.Slidesを使用してPowerPointプレゼンテーションを読み込み、操作、アニメーション化、保存する方法を、グラフアニメーションを中心に解説します。
@@ -161,11 +156,3 @@ PowerPoint プレゼンテーションを次のレベルに引き上げる準備
 - **Aspose.Slides をダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/net/).
 - **ライセンスを購入する**商用利用の場合は、 [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアル**無料トライアルから始めましょう [Aspose 無料トライアル](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

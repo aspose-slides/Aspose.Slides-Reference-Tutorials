@@ -69,10 +69,6 @@ url: /el/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή εφέ κίνησης PowerPoint με Aspose.Slides Java
 
 ## Εισαγωγή
@@ -270,10 +266,3 @@ A: Επαληθεύστε τις εκδόσεις των βιβλιοθηκών,
 - [Δημιουργία Δυναμικού Powerpoint Java – Οδηγός Τύπων Κίνησης Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Προσθήκη κίνησης σε γράφημα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Κατακτήστε την Αυτοματοποίηση PowerPoint με Aspose.Slides Java: Οδηγός βήμα‑βήμα](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

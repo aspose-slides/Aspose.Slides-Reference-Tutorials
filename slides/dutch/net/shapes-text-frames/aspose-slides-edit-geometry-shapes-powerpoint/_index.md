@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer geometrische vormbewerking in PowerPoint met Aspose.Slides voor .NET | C#-zelfstudie
 
 ## Invoering
@@ -213,11 +208,3 @@ A: Hoewel Aspose.Slides een breed scala aan vormen ondersteunt, vereisen sommige
 - **Gratis proefperiode**: [Ontvang een gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Gemeenschapsondersteuning**: [Aspose Dia's Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

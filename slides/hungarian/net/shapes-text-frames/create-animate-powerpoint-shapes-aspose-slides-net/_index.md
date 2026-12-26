@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok létrehozása és animálása az Aspose.Slides for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -34,7 +29,6 @@ Mielőtt elkezdené, győződjön meg arról, hogy megfelel a következő követ
 ### Környezeti beállítási követelmények
 - Telepített .NET fejlesztői környezet (pl. Visual Studio).
   
-
 ### Előfeltételek a tudáshoz
 - C# alapismeretek és jártasság az objektumorientált programozásban.
 - Előnyt jelenthet némi ismeret a PowerPoint prezentációk kezeléséről.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Mentse a prezentációt a megadott elérési útra PPTX formátumban
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

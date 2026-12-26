@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace prezentací v PowerPointu pomocí Aspose.Slides v Pythonu: Průvodce dávkovým zpracováním
 
 ## Zavedení
@@ -158,11 +153,3 @@ A5: Pro odemknutí plné funkčnosti je vyžadována platná licence; pro testov
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce zdarma pomocí zkušební verze na [Stránka s vydáním Aspose](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Získejte pomoc od komunity na fóru podpory Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

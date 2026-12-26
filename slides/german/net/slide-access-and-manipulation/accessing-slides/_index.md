@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Folien in Aspose.Slides
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -142,11 +135,3 @@ Sie können auf die Sprechernotizen zugreifen, indem Sie `NotesSlideManager` Von
 ### Ist Aspose.Slides zum Erstellen von Präsentationen von Grund auf geeignet?
 
 Absolut! Mit Aspose.Slides können Sie neue Präsentationen von Grund auf neu erstellen, Folien hinzufügen, Layouts festlegen und mit Inhalten füllen. So haben Sie die volle Kontrolle über den Erstellungsprozess der Präsentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte nahrazování písem v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ A5: Rozhodně! Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/sli
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.Slides s 30denní zkušební verzí [zde](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Získejte pomoc od komunity Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

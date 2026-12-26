@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: गतिशील प्रस्तुतियाँ बनाएँ
 
 ## परिचय
@@ -175,11 +170,3 @@ public class SavePresentation {
 - **प्रलेखन**: सुविधाओं के बारे में अधिक जानकारी के लिए यहां क्लिक करें [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose.Slides for Java रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना**: यहां खरीदारी के विकल्प खोजें [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός χρώματος φόντου διαφάνειας χρησιμοποιώντας το Aspose.Slides Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ A5: Ναι, επανάληψη σε διαφάνειες χρησιμοποιώ�
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Κατακτώντας αυτές τις τεχνικές, είστε σε καλό δρόμο για να αξιοποιήσετε το Aspose.Slides Java για ισχυρό αυτοματισμό και προσαρμογή παρουσιάσεων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

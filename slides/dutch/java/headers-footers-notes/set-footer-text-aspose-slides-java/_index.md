@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Voettekst implementeren in presentaties met Aspose.Slides voor Java
 
 In de huidige competitieve zakelijke omgeving is het maken van professionele presentaties cruciaal. Een voettekst met uw merkidentiteit kan uw presentatie verbeteren door contactgegevens of sessienotities te tonen. Als u Java gebruikt om dit proces te automatiseren met Aspose.Slides, is het instellen van voetteksten nog nooit zo eenvoudig geweest. Deze tutorial begeleidt u bij het implementeren van de functionaliteit 'Voettekst instellen' in Aspose.Slides voor Java.
@@ -184,11 +179,3 @@ A5: Ontdek de uitgebreide [Aspose.Slides-documentatie](https://reference.aspose.
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Nu je over deze kennis beschikt, kun je vandaag nog beginnen met het instellen van je presentatievoetteksten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Tabel Standar di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat, membaca, menulis, memodifikasi, dan mengonversi presentasi PowerPoint secara terprogram tanpa memerlukan Microsoft PowerPoint. Contoh ini menunjukkan cara membuat tabel standar dengan batas berformat khusus dalam presentasi PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/standard-tables" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -45,11 +34,3 @@ Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

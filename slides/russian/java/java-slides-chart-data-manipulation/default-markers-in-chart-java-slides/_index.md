@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Маркеры по умолчанию в диаграмме в Java Slides
-
 
 ## Введение в маркеры по умолчанию в диаграммах в Java Slides
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### Могу ли я добавлять метки к точкам данных?
 
 Да, вы можете добавлять метки к точкам данных с помощью `IDataPoint.getLabel()` метод и настройте их по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

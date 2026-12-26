@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション スライドの図形を複製する
-
 
 ## 導入
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## 結論
 
 Aspose.Slides でプレゼンテーションスライド内の図形を複製する機能を活用すれば、コンテンツ作成者と開発者の両方にとって、クリエイティブな可能性の世界が広がります。このガイドでは、インストールから高度なカスタマイズまで、プロセスを順を追って解説し、プレゼンテーションを際立たせるために必要なツールをご紹介します。Aspose.Slides を使えば、ワークフローを効率化し、プレゼンテーションのビジョンを簡単に実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur van SmartArt-kindnotitie maken
 
 ## Invoering
@@ -78,11 +72,3 @@ Ja, Aspose.Slides is ontworpen om PowerPoint-automatiseringstaken op onderneming
 Zeker! Aspose.Slides biedt uitgebreide ondersteuning voor het maken en bewerken van SmartArt-diagrammen van verschillende complexiteiten.
 ### Biedt Aspose.Slides technische ondersteuning voor ontwikkelaars?
 Ja, Aspose.Slides biedt toegewijde technische ondersteuning voor ontwikkelaars via hun [forum](https://forum.aspose.com/c/slides/11) en andere kanalen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

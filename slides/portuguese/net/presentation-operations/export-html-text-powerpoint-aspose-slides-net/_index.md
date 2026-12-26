@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como exportar texto HTML de slides do PowerPoint com Aspose.Slides .NET
 
 ## Introdução
@@ -168,11 +163,3 @@ R: Verifique a formatação e o estilo do texto na sua apresentação original. 
 - **Fórum de Suporte**: [Fazer perguntas](https://forum.aspose.com/c/slides/11)
 
 Explore estes recursos para aprimorar sua compreensão e habilidades com o Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

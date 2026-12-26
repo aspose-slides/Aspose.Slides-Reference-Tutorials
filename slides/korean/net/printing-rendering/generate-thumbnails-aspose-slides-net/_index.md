@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 슬라이드 모양의 썸네일 생성
 
 ## 소개
@@ -148,11 +143,3 @@ Aspose.Slides의 추가 기능을 살펴보고 포괄적인 PowerPoint 관리 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 프로젝트에 구현하면 수많은 가능성이 열립니다. 지금 바로 사용해 보고 애플리케이션 개선을 시작해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

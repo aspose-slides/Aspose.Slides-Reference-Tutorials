@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare la posizione di ancoraggio delle cornici di testo in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -148,11 +143,3 @@ Infine, salva la presentazione nella posizione desiderata:
 ```python
 # Definisci la directory di output e salva la presentazione\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

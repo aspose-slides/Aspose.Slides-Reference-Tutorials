@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Histogram Charts in PowerPoint Using Aspose.Slides for .NET
 ## Introduction
 Creating visual representations of data is essential in presentations, and histograms are excellent tools for displaying frequency distributions. Manually creating these charts in PowerPoint can be time-consuming. This tutorial leverages **Aspose.Slides for .NET**, a powerful library that automates the creation of histogram charts in PowerPoint presentations. By integrating Aspose.Slides into your workflow, you'll save time and enhance your presentation quality.
@@ -134,11 +129,3 @@ Join the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) to ask que
 - **Free Trial**: Start with a free trial via the [releases page](https://releases.aspose.com/slides/net/)
 - **Temporary License**: Obtain a temporary license for extended evaluation through this [link](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: Engage with other developers on the [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

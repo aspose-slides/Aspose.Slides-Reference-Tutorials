@@ -65,10 +65,6 @@ url: /ko/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 프로그래밍 방식으로 프레젠테이션 만들기: Aspose.Slides로 PowerPoint 전환 자동화
 
 ## 소개
@@ -259,11 +255,3 @@ A: 대량 자동화를 위해서는 평가용 **temporary license** 또는 프�
 - [슬라이드 전환 추가 – Aspose.Slides for Java 튜토리얼](/slides/java/animations-transitions/)
 - [Java에서 Aspose.Slides로 프레젠테이션 전환 만들기](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [Aspose.Slides를 사용한 Java에서 애니메이션 PowerPoint 만들기 - 프레젠테이션을 손쉽게 로드하고 애니메이션 적용](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

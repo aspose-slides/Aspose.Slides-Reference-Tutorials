@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία SVG με προσαρμοσμένα αναγνωριστικά σχημάτων σε παρουσιάσεις
-
 
 Θέλετε να αξιοποιήσετε τη δύναμη του Aspose.Slides για .NET για να δημιουργήσετε αρχεία SVG με προσαρμοσμένα αναγνωριστικά σχήματος; Βρίσκεστε στο σωστό μέρος! Σε αυτό το βήμα προς βήμα σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία χρησιμοποιώντας το ακόλουθο απόσπασμα πηγαίου κώδικα. Στο τέλος, θα είστε πλήρως εξοπλισμένοι για να δημιουργήσετε αρχεία SVG με προσαρμοσμένα αναγνωριστικά σχήματος στις παρουσιάσεις σας.
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    Για επιπλέον τεκμηρίωση, επισκεφθείτε την [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/).
 
 Τώρα, προχωρήστε και εξερευνήστε τις ατελείωτες δυνατότητες της δημιουργίας SVG με το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

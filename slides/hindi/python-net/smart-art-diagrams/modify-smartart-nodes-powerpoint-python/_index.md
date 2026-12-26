@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के साथ Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट नोड्स को कैसे संशोधित करें
 
 ## परिचय
@@ -157,11 +152,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint をファイルに保存
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides for Java は、PPT、PPTX、PPS、PPSX などのさまざまな Po
 はい、Aspose.Slides for Java が提供する豊富な機能を使用して、アニメーション、トランジション、その他の視覚効果をスライドに動的に追加できます。
 ### Aspose.Slides for Java で問題が発生した場合、どこでヘルプやサポートを受けることができますか?
 Aspose.Slides for Javaの使用中に質問や問題が発生した場合には、コミュニティフォーラムで支援を求めることができます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

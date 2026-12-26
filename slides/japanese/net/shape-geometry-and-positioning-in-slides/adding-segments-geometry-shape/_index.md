@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ビジュアルをマスターする - .NET で Aspose.Slides を使用してセグメントを追加する
 
 ## 導入
@@ -80,11 +74,3 @@ Aspose.Slides for .NET は、高度なプレゼンテーション作成機能を
 探索する [ドキュメント](https://reference.aspose.com/slides/net/) 包括的なガイドと例については、こちらをご覧ください。
 ### 購入前に Aspose.Slides を無料で試すことはできますか?
 はい、無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

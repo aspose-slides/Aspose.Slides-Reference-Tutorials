@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bản trình bày PowerPoint sang XAML bằng Aspose.Slides Java để phát triển giao diện người dùng hiện đại
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ A: Có, bạn có thể lặp lại một thư mục các tệp PowerPoint và �
 - **Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng của Aspose.Slides.
 - **Giấy phép tạm thời**Xin giấy phép tạm thời để sử dụng lâu dài.
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chuyên gia hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

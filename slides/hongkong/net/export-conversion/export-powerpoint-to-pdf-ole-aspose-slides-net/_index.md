@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報匯出為包含嵌入 OLE 資料的 PDF
 
 ## 介紹
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // 確保字體嵌入在 PDF 中
 // 將簡報儲存為帶有 OLE 資料的 PDF。
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

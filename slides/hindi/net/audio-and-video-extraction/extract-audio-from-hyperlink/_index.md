@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint हाइपरलिंक से ऑडियो निकालें
-
 
 मल्टीमीडिया प्रस्तुतियों की दुनिया में, ऑडियो आपकी स्लाइड्स के समग्र प्रभाव को बढ़ाने में महत्वपूर्ण भूमिका निभाता है। क्या आपने कभी ऑडियो हाइपरलिंक्स के साथ पावरपॉइंट प्रेजेंटेशन देखा है और सोचा है कि अन्य उपयोगों के लिए ऑडियो कैसे निकाला जाए? Aspose.Slides for .NET के साथ, आप आसानी से यह कार्य कर सकते हैं। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको पावरपॉइंट प्रेजेंटेशन में हाइपरलिंक से ऑडियो निकालने की प्रक्रिया के बारे में बताएँगे।
 
@@ -113,12 +106,3 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों मे�
 
 ### क्या MPG के अलावा निष्कर्षण के लिए अन्य ऑडियो प्रारूप भी समर्थित हैं?
 Aspose.Slides for .NET आपको विभिन्न प्रारूपों में ऑडियो निकालने की अनुमति देता है, जो MPG तक सीमित नहीं है। निष्कर्षण के बाद आप इसे अपने पसंदीदा प्रारूप में परिवर्तित कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

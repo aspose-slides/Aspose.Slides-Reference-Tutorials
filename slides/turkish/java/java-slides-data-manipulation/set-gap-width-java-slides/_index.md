@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Boşluk Genişliğini Ayarlama
-
 
 ## Java için Aspose.Slides'ta Boşluk Genişliğini Ayarlamaya Giriş
 
@@ -166,11 +159,3 @@ Evet, Java için Aspose.Slides grafik özelleştirmesi için kapsamlı yetenekle
 ### Daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides hakkında kapsamlı belgeler ve ek kaynaklar bulabilirsiniz [Aspose web sitesi](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

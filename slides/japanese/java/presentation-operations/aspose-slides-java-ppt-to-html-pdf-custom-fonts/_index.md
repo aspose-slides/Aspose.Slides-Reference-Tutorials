@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して、カスタム フォントで PPT を HTML/PDF に変換する
 
 Aspose.Slides for Java を活用して、デフォルトの標準フォントを指定しながら PowerPoint プレゼンテーションを HTML および PDF 形式に変換する方法を解説する包括的なガイドへようこそ。プラットフォーム間で一貫したタイポグラフィを実現したい場合でも、ドキュメント管理ワークフローを効率化したい場合でも、このチュートリアルは Aspose.Slides のパワーをスムーズに活用するのに役立ちます。
@@ -146,11 +141,3 @@ Aspose.Slides を使用する際にパフォーマンスを最適化するには
 - **ダウンロード：** ライブラリを入手する [Aspose.Slides リリース](https://releases。aspose.com/slides/java/).
 - **購入および試用ライセンス:** 訪問 [Aspose 購入ページ](https://purchase.aspose.com/buy) 詳細についてはこちらをご覧ください。
 - **サポート：** を通じて手を差し伸べる [サポートフォーラム](https://forum.aspose.com/c/slides/11) 助けが必要な場合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

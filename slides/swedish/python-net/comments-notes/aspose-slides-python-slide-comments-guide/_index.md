@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till och visar kommentarer på PowerPoint-bilder med hjälp av Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -80,11 +75,3 @@ Definiera vem som lägger till kommentaren och var den ska visas på bilden:
 # Lägg till en kommentarförfattare
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

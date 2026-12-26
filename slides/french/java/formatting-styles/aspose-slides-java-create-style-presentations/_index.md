@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide étape par étape pour créer et styliser des présentations avec Aspose.Slides pour Java
 
 ## Introduction
@@ -228,11 +223,3 @@ Voici quelques scénarios réels dans lesquels Aspose.Slides pour Java peut êtr
 1. **Génération automatisée de rapports**:Créez et distribuez automatiquement des rapports avec des données dynamiques.
 2. **Outils pédagogiques**:Développer des applications qui génèrent des présentations personnalisées à des fins éducatives.
 3. **Campagnes marketing**:Concevez des présentations visuellement attrayantes pour soutenir les efforts de marketing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

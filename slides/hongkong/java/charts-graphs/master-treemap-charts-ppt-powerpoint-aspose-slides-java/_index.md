@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的 TreeMap 圖表
 
 ## 介紹
@@ -194,11 +189,3 @@ TreeMap 圖表用途廣泛，可用於各種場景：
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您就可以繼續探索 Aspose.Slides 的功能，以增強您的 PowerPoint 簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

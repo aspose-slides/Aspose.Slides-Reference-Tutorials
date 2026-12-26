@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 슬라이드의 도넛 차트 구멍
-
 
 ## Java 슬라이드에 구멍이 있는 도넛형 차트 소개
 
@@ -102,11 +95,3 @@ finally
 ### 차트에 제목을 추가할 수 있나요?
 
 물론입니다! 차트에 제목을 추가할 수 있습니다. `setTitle` 방법에 대한 `IChart` 객체를 선택하고 원하는 제목 텍스트를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

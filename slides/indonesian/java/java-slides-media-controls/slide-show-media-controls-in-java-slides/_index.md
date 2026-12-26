@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Media Peragaan Slide di Java Slides
-
 
 ## Pengenalan Kontrol Media Slide Show di Java Slides
 
@@ -116,11 +109,3 @@ Untuk membuat video diputar secara otomatis saat slide muncul, Anda dapat mengat
 ### Apakah ada cara untuk menambahkan subtitle atau teks pada video di Java Slides?
 
 Ya, Anda dapat menambahkan subtitel atau teks ke video di Java Slides dengan menambahkan bingkai atau bentuk teks ke slide yang berisi video tersebut. Anda kemudian dapat menyinkronkan teks dengan pemutaran video menggunakan pengaturan waktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

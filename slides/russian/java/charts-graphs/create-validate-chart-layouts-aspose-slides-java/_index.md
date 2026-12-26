@@ -67,11 +67,6 @@ url: /ru/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание макетов диаграмм PowerPoint с помощью Aspose.Slides для Java
 
 Создание **диаграммы PowerPoint**, которая выглядит профессионально и соответствует вашей истории данных, может занимать много времени, если делать её вручную. С **Aspose.Slides для Java** вы можете программно генерировать и проверять макеты диаграмм, гарантируя согласованность в больших наборах слайдов. Этот учебник проведёт вас через весь процесс — от настройки библиотеки до добавления сгруппированной столбчатой диаграммы, проверки её макета и извлечения размеров области построения для точного позиционирования.
@@ -259,12 +254,3 @@ double h = chart.getPlotArea().getActualHeight();
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to add clustered column chart in PowerPoint using Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

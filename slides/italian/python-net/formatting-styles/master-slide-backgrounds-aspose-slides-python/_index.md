@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare gli sfondi delle diapositive con Aspose.Slides per Python
 Sfrutta il potenziale delle presentazioni PowerPoint imparando ad accedere e manipolare i valori di sfondo delle diapositive utilizzando Aspose.Slides per Python. Questo tutorial completo ti guiderà attraverso ogni passaggio necessario per implementare efficacemente questa funzionalità, garantendo che la tua presentazione si distingua.
 
@@ -150,11 +145,3 @@ Ora hai imparato ad accedere e manipolare i valori dello sfondo delle diapositiv
 - [Prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

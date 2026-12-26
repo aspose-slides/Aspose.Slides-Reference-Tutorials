@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドにビデオフレームを埋め込む方法
 
 ## 導入
@@ -188,11 +183,3 @@ Aspose.Slides for Python を使用してPowerPointのスライドに動画を埋
 - [無料トライアルを受ける](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

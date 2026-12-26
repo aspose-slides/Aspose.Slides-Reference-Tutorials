@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自动替换 PowerPoint 幻灯片中的文本
 
 ## 介绍
@@ -185,11 +180,3 @@ foreach (ISlide slide in pres.Slides)
 - [社区支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for .NET 实现自动化的强大功能，改变您今天管理演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

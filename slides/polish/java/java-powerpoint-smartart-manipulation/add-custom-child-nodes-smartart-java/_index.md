@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie niestandardowych węzłów podrzędnych w SmartArt przy użyciu Java
 
 ## Wstęp
@@ -87,11 +81,3 @@ Oczywiście! Dzięki Aspose.Slides for Java możesz programowo dostosować wygl�
 Tak, na stronie internetowej Aspose można znaleźć kompleksową dokumentację i uzyskać dostęp do forów wsparcia społeczności.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla Java ze strony internetowej, aby zapoznać się z jej funkcjami i możliwościami przed dokonaniem zakupu [Tutaj](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

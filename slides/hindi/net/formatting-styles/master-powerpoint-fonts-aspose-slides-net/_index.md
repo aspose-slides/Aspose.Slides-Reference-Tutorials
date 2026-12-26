@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट फ़ॉन्ट्स में महारत हासिल करना: Aspose.Slides .NET के साथ पैराग्राफ़ को संशोधित करने के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। अगर आपके कोई प्रश्न हैं या आपको और सहायता की ज़रूरत है, तो बेझिझक सहायता फ़ोरम के ज़रिए हमसे संपर्क करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

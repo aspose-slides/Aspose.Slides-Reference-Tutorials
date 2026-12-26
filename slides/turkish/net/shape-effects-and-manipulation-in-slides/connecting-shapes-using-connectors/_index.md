@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Şekilleri .NET'te Sorunsuz Bir Şekilde Bağlayın
 
 ## giriiş
@@ -85,11 +79,3 @@ Aspose.Slides for .NET, temel şekiller, akıllı resimler ve özel şekiller de
 Bağlayıcı görünümünü özelleştirme yöntemleri (çizgi stili ve renk gibi) için Aspose.Slides belgelerini inceleyin.
 ### Aspose.Slides desteği için bir topluluk forumu var mı?
 Evet, yardım alabilir ve deneyimlerinizi paylaşabilirsiniz. [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

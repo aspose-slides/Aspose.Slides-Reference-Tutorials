@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drugie opcje wykresów dla wykresów w slajdach Java
-
 
 ## Wprowadzenie do drugich opcji wykresów dla wykresów w slajdach Java
 
@@ -101,11 +94,3 @@ Ten `PieSplitBy` właściwość kontroluje sposób podziału wykresu kołowego. 
 ### Jak ustawić pozycję podziału na wykresie kołowym?
 
 Pozycję podziału na wykresie kołowym można ustawić za pomocą `setPieSplitPosition` metoda. Dostosuj wartość, aby określić żądaną pozycję.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

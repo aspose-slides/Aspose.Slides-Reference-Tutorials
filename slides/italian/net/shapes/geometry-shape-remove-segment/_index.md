@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare i percorsi geometrici nelle forme di PowerPoint con Aspose.Slides
 
 Aspose.Slides per .NET offre potenti funzionalità per la modifica programmatica delle presentazioni PowerPoint, inclusa la manipolazione avanzata delle forme. Questo esempio illustra come creare forme personalizzate modificando il percorso geometrico di una forma esistente, in particolare rimuovendo un segmento da una forma a forma di cuore per creare una variante unica.
@@ -19,11 +13,6 @@ Il percorso geometrico definisce il contorno di una forma attraverso una serie d
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa tramite NuGet Package Manager:
@@ -52,11 +41,3 @@ Il percorso geometrico definisce il contorno di una forma attraverso una serie d
 ## Risorse di documentazione
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

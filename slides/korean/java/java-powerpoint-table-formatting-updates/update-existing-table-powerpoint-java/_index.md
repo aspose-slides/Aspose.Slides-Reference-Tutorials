@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 기존 테이블 업데이트
 
 ## 소개
@@ -100,11 +94,3 @@ Aspose.Slides for Java를 사용하면 Java를 사용하여 PowerPoint 프레젠
 네, Aspose.Slides는 .NET, Python, C++ 등 여러 프로그래밍 언어를 지원합니다.
 ### Aspose.Slides에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

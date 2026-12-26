@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la création de tableaux dans PowerPoint avec Aspose.Slides pour Python : guide étape par étape
 
 ## Introduction
@@ -150,11 +145,3 @@ Les prochaines étapes pourraient inclure l’exploration de davantage de foncti
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous maîtriserez parfaitement la manipulation de tableaux dans PowerPoint avec Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

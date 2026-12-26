@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Coördinaten van tekstgedeelten ophalen met Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -170,11 +165,3 @@ A5: Hoewel Aspose.Slides robuust is, vereisen zeer grote bestanden mogelijk extr
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin met de implementatie van deze oplossingen in uw projecten en ontdek het volledige potentieel van Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

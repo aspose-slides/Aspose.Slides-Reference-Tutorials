@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งแผนภูมิวงกลมในงานนำเสนอ .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 หากต้องการสำรวจความสามารถของ Aspose.Slides สำหรับ .NET เพิ่มเติม โปรดพิจารณาเจาะลึกคุณลักษณะเพิ่มเติม เช่น การสร้างประเภทแผนภูมิอื่น หรือการรวมองค์ประกอบการออกแบบที่ซับซ้อนมากขึ้นลงในสไลด์ของคุณ
 
 สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve lettertypewaarden verkrijgen in Java PowerPoint
 
 ## Invoering
@@ -70,11 +64,3 @@ kunt mechanismen voor foutverwerking, zoals try-catch-blokken, implementeren om 
 Ja, met Aspose.Slides hebt u toegang tot lettertypewaarden in presentaties die met een wachtwoord zijn beveiligd, op voorwaarde dat u de juiste inloggegevens opgeeft.
 ### Zijn er beperkingen aan de lettertype-eigenschappen die kunnen worden opgehaald?
 Aspose.Slides biedt uitgebreide mogelijkheden voor het ophalen van lettertype-eigenschappen, inclusief de meest voorkomende opmaakaspecten. Bepaalde geavanceerde of gespecialiseerde lettertypefuncties zijn echter mogelijk niet toegankelijk via deze methode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

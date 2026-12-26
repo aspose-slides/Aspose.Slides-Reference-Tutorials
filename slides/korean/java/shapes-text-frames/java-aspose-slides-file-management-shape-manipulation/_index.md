@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 Java에서의 마스터 파일 관리 및 모양 조작
 
 ## 소개
@@ -212,11 +207,3 @@ Aspose.Slides를 사용하면 프로그래밍 방식으로 PowerPoint 프레젠�
 
 **질문 3: Aspose.Slides에서 Presentation 객체를 삭제하는 것을 잊어버리면 어떻게 되나요?**
 폐기하는 것을 잊어버리면 메모리 누수와 비효율적인 리소스 사용으로 이어져 애플리케이션 성능에 영향을 미칩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

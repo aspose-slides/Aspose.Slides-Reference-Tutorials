@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt hình các thành phần danh mục trong Java Slides
-
 
 ## Giới thiệu về hoạt hình các phần tử danh mục trong Java Slides
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Cuối cùng, lưu bản trình bày đã sửa đổi với biểu đồ hoạt hình vào một tệp mới. Thay thế `"AnimatingCategoriesElements_out.pptx"` với tên tập tin đầu ra bạn mong muốn.
 
-
 ## Mã nguồn hoàn chỉnh để tạo hiệu ứng động cho các thành phần danh mục trong Java Slides
 ```java
 // Đường dẫn đến thư mục tài liệu.
@@ -125,12 +117,3 @@ Có, bạn có thể áp dụng các hoạt ảnh tương tự cho các loại b
 ### Làm thế nào để tôi tìm hiểu thêm về Aspose.Slides cho Java?
 
 Để có tài liệu toàn diện và các nguồn bổ sung, hãy truy cập [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/). Bạn cũng có thể tải xuống thư viện từ [đây](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

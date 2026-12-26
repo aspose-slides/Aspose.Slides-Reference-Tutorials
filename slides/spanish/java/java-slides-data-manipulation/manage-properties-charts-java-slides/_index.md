@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar gráficos de propiedades en diapositivas de Java
-
 
 ## Introducción a la gestión de propiedades y gráficos en diapositivas de Java con Aspose.Slides
 
@@ -206,11 +199,3 @@ Para establecer un ángulo de rotación diferente para los ejes X e Y, utilice `
 ### ¿Qué otras propiedades 3D puedo personalizar?
 
 Puede explorar otras propiedades 3D del gráfico, como la profundidad, la perspectiva y la iluminación, consultando la documentación de Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

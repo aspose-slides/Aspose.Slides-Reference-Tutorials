@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando deslocamento de alongamento para preenchimento de imagem em apresentações do PowerPoint
 
 ## Introdução
@@ -79,11 +73,3 @@ Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio
 Consulte o [documentação](https://reference.aspose.com/slides/net/) para obter informações detalhadas.
 ### Posso comprar o Aspose.Slides para .NET?
 Sim, você pode comprar o produto [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

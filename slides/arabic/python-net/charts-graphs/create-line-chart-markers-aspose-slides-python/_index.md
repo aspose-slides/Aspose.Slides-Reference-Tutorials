@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط خطي مع علامات في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لبايثون، ستتمكن من إنشاء عروض تقديمية جذابة وغنية بالمعلومات بسهولة. استمتع بالرسم البياني!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

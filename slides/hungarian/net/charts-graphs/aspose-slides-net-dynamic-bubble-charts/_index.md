@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus buborékdiagramok .NET-ben az Aspose.Slides segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 - **Támogatási fórum**: [Csatlakozz a közösséghez](https://forum.aspose.com/c/slides/11)
 
 Merülj el a dinamikus diagramkészítés világában az Aspose.Slides segítségével, és fedezd fel az adatvizualizáció új lehetőségeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิ PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ Python - คำแนะนำทีละขั้นตอน
 
 การสร้างแผนภูมิอัตโนมัติใน PowerPoint สามารถเพิ่มผลกระทบทางภาพของงานนำเสนอของคุณได้อย่างมาก ในขณะเดียวกันก็ประหยัดเวลาในการทำงานแสดงข้อมูลด้วยตนเอง คู่มือที่ครอบคลุมนี้เน้นที่การใช้ Aspose.Slides สำหรับ Python เพื่อสร้างและปรับแต่งแผนภูมิภายในงานนำเสนอ PowerPoint ซึ่งเหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงเวิร์กโฟลว์ของตน
@@ -185,11 +180,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - [ดาวน์โหลด Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

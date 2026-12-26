@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Justera textskuggtransparens i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -150,11 +145,3 @@ Utforska vidare genom att experimentera med andra effekter i Aspose.Slides eller
 - **Tillfällig licens**Skaffa en här: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Den här guiden ger dig möjlighet att förbättra dina PowerPoint-presentationer effektivt med hjälp av Aspose.Slides för Python. Skapa enkelt fantastiska bilder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

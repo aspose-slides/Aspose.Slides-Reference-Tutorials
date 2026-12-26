@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างรูปร่างคร่าวๆ ใน PowerPoint โดยใช้ Python และ Aspose.Slides
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Slides สำหรับ Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

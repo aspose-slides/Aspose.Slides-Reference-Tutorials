@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Kustom Legenda di Slide Java
-
 
 ## Pengantar untuk Mengatur Opsi Kustom Legenda di Slide Java
 
@@ -139,11 +132,3 @@ Anda dapat menyesuaikan ukuran legenda dengan menggunakan `setWidth` Dan `setHei
 ## Bisakah saya menyesuaikan atribut legenda lainnya?
 
 Ya, Anda dapat menyesuaikan berbagai atribut legenda, seperti gaya font, border, warna latar belakang, dan banyak lagi. Jelajahi dokumentasi Aspose.Slides untuk informasi terperinci tentang penyesuaian legenda lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

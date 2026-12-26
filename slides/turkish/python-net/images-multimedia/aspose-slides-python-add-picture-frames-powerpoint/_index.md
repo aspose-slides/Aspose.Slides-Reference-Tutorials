@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kütüphanesini Kullanarak PowerPoint'te Resim Çerçeveleri Ekleyin ve Biçimlendirin
 
 ## giriiş
@@ -196,11 +191,3 @@ Aspose.Slides for Python ile PowerPoint'te resim çerçeveleri ekleme ve biçiml
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Satın almak**: Genişletilmiş kullanım için bir lisans satın almayı düşünün [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose.Slides'ı ücretsiz deneme veya geçici lisansla deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

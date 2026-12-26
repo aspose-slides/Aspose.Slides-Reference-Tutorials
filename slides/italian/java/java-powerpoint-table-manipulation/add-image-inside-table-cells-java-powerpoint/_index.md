@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un'immagine all'interno delle celle della tabella in Java PowerPoint
 
 ## Introduzione
@@ -112,11 +106,3 @@ Aspose.Slides supporta vari formati di immagine, tra cui JPEG, PNG, BMP e altri.
 Puoi fare riferimento al [documentazione](https://reference.aspose.com/slides/java/) per informazioni più dettagliate ed esempi.
 ### Come posso acquistare Aspose.Slides per Java?
 Puoi acquistarlo da [Sito web di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

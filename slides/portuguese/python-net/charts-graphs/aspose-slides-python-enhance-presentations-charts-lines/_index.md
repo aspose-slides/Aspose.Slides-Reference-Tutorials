@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimore suas apresentações do PowerPoint: adicione gráficos e linhas personalizadas usando o Aspose.Slides
 ## Como adicionar gráficos e linhas personalizadas a apresentações do PowerPoint com Aspose.Slides para Python
 Bem-vindo a este guia completo, onde exploraremos como você pode transformar suas apresentações do PowerPoint adicionando gráficos e linhas personalizadas usando o Aspose.Slides para Python. Seja você um analista de dados, profissional de negócios ou educador, aprimorar apresentações com elementos visuais, como gráficos, é crucial para uma comunicação eficaz. Neste tutorial, você aprenderá o processo passo a passo para adicionar gráficos de colunas agrupadas e personalizá-los com recursos gráficos adicionais em seus slides.
@@ -182,11 +177,3 @@ Neste tutorial, abordamos como adicionar gráficos e linhas personalizadas a apr
 - **Download:** Comece a usar o Aspose.Slides via [Lançamentos do Python](https://releases.aspose.com/slides/python-net/).
 - **Comprar:** Compre uma licença para acesso total a todos os recursos em [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste gratuito:** Acesse uma versão limitada sem compra através do [Página de teste gratuito](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

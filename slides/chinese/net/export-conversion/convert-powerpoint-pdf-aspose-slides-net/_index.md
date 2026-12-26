@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 将 PowerPoint 转换为 PDF：完整指南
 
 ## 介绍
@@ -175,11 +170,3 @@ pres.Save(dataDir + "/Custom_Option_Pdf_Conversion_out.pdf", SaveFormat.Pdf, pdf
 - **免费试用：** [尝试 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持和论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

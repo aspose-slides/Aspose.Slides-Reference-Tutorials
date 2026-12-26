@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε μια διαφάνεια μέσα στην ίδια παρουσίαση χρησιμοποιώντας το Aspose.Slides για Java
 
 Η κλωνοποίηση διαφανειών μέσα στην ίδια παρουσίαση μπορεί να σας εξοικονομήσει χρόνο και προσπάθεια, ειδικά όταν εργάζεστε σε μεγάλες ή σύνθετες παρουσιάσεις. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στην κλωνοποίηση μιας διαφάνειας χρησιμοποιώντας το Aspose.Slides για Java, έναν αποτελεσματικό τρόπο διαχείρισης των αρχείων PowerPoint μέσω προγραμματισμού.
@@ -182,11 +177,3 @@ pres.save(dataDir + "Aspose_CloneWithinSamePresentationToEnd_out.pptx", SaveForm
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

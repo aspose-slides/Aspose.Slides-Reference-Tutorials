@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder a formatos de diseño en .NET con Aspose.Slides
 
 ## Introducción
@@ -168,11 +163,3 @@ A5: Considere cargar diapositivas según sea necesario, utilizar transmisiones y
 - **Prueba gratuita**: [Empezar](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Hacer las cuestiones](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

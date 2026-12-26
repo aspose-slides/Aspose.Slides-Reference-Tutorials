@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint に 3D 回転を実装する
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.Slides と Python を使用して 3D 回転効果を追加する方法を
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides Python を使用して、視覚的に魅力的なプレゼンテーションを作成する旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

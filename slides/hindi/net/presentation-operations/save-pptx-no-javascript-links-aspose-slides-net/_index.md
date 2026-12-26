@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके जावास्क्रिप्ट हाइपरलिंक के बिना पावरपॉइंट प्रेजेंटेशन कैसे सेव करें
 
 ## परिचय
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस समाधान को लागू करके, आप .NET के लिए Aspose.Slides की शक्तिशाली सुविधाओं का लाभ उठाते हुए अपने PowerPoint प्रस्तुतियों की सुरक्षा बढ़ाते हैं। आज ही इसे आज़माएँ और जानें कि Aspose.Slides क्या पेशकश कर सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट्स के साथ स्लाइड्स को पीडीएफ में बदलें
-
 
 # .NET के लिए Aspose.Slides का उपयोग करके नोट्स के साथ स्लाइड्स को PDF में परिवर्तित करने पर चरण दर चरण ट्यूटोरियल गाइड लिखें
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 हां, आप यहां से अस्थायी लाइसेंस खरीद सकते हैं [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 निष्कर्ष में, Aspose.Slides for .NET का उपयोग करके, आप आसानी से PowerPoint स्लाइड्स को नोट्स के साथ PDF प्रारूप में परिवर्तित कर सकते हैं। यह उन पेशेवरों के लिए एक मूल्यवान उपकरण है जिन्हें सहकर्मियों और ग्राहकों के साथ प्रस्तुतियाँ साझा करने की आवश्यकता होती है, जबकि यह सुनिश्चित करना होता है कि महत्वपूर्ण संदर्भ खो न जाए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

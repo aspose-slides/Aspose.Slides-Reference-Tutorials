@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Add a Shape to a Slide Using Aspose.Slides for Java
 
 ## Introduction
@@ -35,7 +30,6 @@ To follow along with this tutorial, you'll need:
 ### Required Libraries and Dependencies
 - **Aspose.Slides for Java** library version 25.4 or later.
   
-
 ### Environment Setup Requirements
 - JDK 16 installed on your machine.
 
@@ -167,11 +161,3 @@ A5: Visit the [Aspose.Slides Documentation](https://reference.aspose.com/slides/
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Now that you have the tools and knowledge, it's time to create your dynamic presentations with Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

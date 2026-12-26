@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie kształtów za pomocą łączników w programie PowerPoint
 
 ## Wstęp
@@ -90,11 +84,3 @@ Tak, możesz łączyć wiele kształtów za pomocą złożonych łączników udo
 Oczywiście, możesz łatwo dodawać tekst do kształtów i łączników programowo, korzystając z Aspose.Slides dla Java.
 ### Czy istnieje forum społecznościowe lub kanał wsparcia dla użytkowników Aspose.Slides for Java?
 Tak, na forum Aspose.Slides możesz znaleźć przydatne zasoby, zadawać pytania i nawiązywać kontakty z innymi użytkownikami [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

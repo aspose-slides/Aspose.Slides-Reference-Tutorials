@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で効果的なライト リグ データをマスターする
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides は主に C# などの .NET 言語をサポートしています�
 サポートフォーラムをご覧ください [ここ](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for .NET の一時ライセンスを購入できますか?
 はい、臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

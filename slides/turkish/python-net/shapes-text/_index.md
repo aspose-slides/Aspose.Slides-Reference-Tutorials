@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Şekilleri ve Metin İşleme Eğitimleri
 
 Şekillerimiz ve metin eğitimlerimiz, Python ile PowerPoint sunumlarındaki görsel öğeleri düzenleme konusunda ayrıntılı rehberlik sağlar. Çeşitli şekilleri nasıl oluşturacağınızı, biçimlendireceğinizi ve konumlandıracağınızı, şekillerin içine metin ekleyip biçimlendireceğinizi, metin kutularıyla nasıl çalışacağınızı ve gelişmiş metin biçimlendirmeyi nasıl uygulayacağınızı öğrenmek için bu pratik kılavuzları izleyin. Bu eğitimler, sunum içeriğini tek tek görsel öğelere kadar hassas bir şekilde kontrol edebilen uygulamalar oluşturmanıza yardımcı olan yaygın şekil ve metin işlemleri için eksiksiz Python kod örnekleri içerir.
@@ -257,11 +252,3 @@ Aspose.Slides Python kullanarak PowerPoint şekilleri içindeki metinler için d
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

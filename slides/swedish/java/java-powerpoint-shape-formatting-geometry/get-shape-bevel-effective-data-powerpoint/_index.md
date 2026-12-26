@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta effektiva data för formfasning i PowerPoint
 
 ## Introduktion
@@ -66,11 +60,3 @@ Aspose.Slides säkerställer kompatibilitet med olika versioner av PowerPoint, v
 Absolut, du har full kontroll över avfasningseffektens egenskaper och kan anpassa dem efter dina behov.
 ### Var kan jag hitta fler resurser och support för Aspose.Slides?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för eventuella frågor, support eller ytterligare resurser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar gráficos de bolhas com rótulos de dados em Python usando Aspose.Slides
 ## Introdução
 A visualização de dados é essencial para transmitir insights e tendências de forma eficaz. Adicionar rótulos de dados manualmente pode ser trabalhoso e propenso a erros. Este tutorial demonstra como automatizar esse processo usando o Aspose.Slides para Python, permitindo que você crie gráficos de bolhas com rotulagem automática de dados a partir de valores de células em suas apresentações.
@@ -133,11 +128,3 @@ A: Inscreva-se através do [página de compra](https://purchase.aspose.com/tempo
 R: Ele suporta vários gráficos, incluindo bolhas, barras, linhas e muito mais.
 **P5: Como atualizo rótulos de dados existentes em um gráfico?**
 A: Modifique o `value_from_cell` propriedade para apontar para novos valores de célula, conforme demonstrado acima.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

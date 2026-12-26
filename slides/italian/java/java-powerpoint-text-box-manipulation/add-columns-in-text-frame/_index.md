@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere colonne nella cornice di testo utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -89,11 +83,3 @@ Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose
 È disponibile la documentazione dettagliata [Qui](https://reference.aspose.com/slides/java/).
 ### Come posso ottenere supporto tecnico per Aspose.Slides per Java?
 Puoi cercare supporto dalla comunità [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

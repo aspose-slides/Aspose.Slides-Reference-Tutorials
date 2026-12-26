@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में श्रेणियों के तत्वों को एनिमेट करना
-
 
 ## जावा स्लाइड्स में कैटेगरी तत्वों को एनिमेट करने का परिचय
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 अंत में, संशोधित प्रस्तुति को एनिमेटेड चार्ट के साथ एक नई फ़ाइल में सहेजें। `"AnimatingCategoriesElements_out.pptx"` अपने इच्छित आउटपुट फ़ाइल नाम के साथ.
 
-
 ## जावा स्लाइड्स में श्रेणियों के तत्वों को एनिमेट करने के लिए पूर्ण स्रोत कोड
 ```java
 // दस्तावेज़ निर्देशिका का पथ.
@@ -125,12 +117,3 @@ finally
 ### मैं Aspose.Slides for Java के बारे में अधिक कैसे जान सकता हूँ?
 
 विस्तृत दस्तावेज़ीकरण और अतिरिक्त संसाधनों के लिए, कृपया देखें [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/). आप लाइब्रेरी को यहां से भी डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

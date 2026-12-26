@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط دائري في PowerPoint باستخدام Aspose.Slides
 
 Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن المطورين من إنشاء عروض PowerPoint التقديمية وتحريرها وتعديلها بسلاسة. في هذا البرنامج التعليمي، ستتعلم كيفية إنشاء مخطط دائري مُخصّص في PowerPoint باستخدام Aspose.Slides for .NET. يغطي هذا الدليل كل شيء، بدءًا من تهيئة العرض التقديمي، ومرورًا بإضافة نقاط البيانات، وتنسيق التسميات، وحفظ العرض التقديمي النهائي. باتباع هذا الدليل المُفصّل، ستتمكن من إنشاء مخططات PowerPoint جذابة بصريًا في وقت قصير. لمزيد من التفاصيل، يُرجى زيارة:
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 للبدء في استخدام Aspose.Slides لـ .NET، اتبع الخطوات التالية:
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن المطوري�
 ## موارد
 [توثيق Aspose.Slides](https://docs.aspose.com/slides/net/)
 [مرجع واجهة برمجة التطبيقات Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

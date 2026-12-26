@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Ok Şeklinde Çizgi Ekleme
 
 ## giriiş
@@ -84,11 +78,3 @@ Aşağıdaki bağlantılardan dokümanları inceleyebilir, kütüphaneyi indireb
 Belgeler: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)
 İndirmek: [Java için Aspose.Slides İndir](https://releases.aspose.com/slides/java/)
 Destek: [Java Destek Forumu için Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

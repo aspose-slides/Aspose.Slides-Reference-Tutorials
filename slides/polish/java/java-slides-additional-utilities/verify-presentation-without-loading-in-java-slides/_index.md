@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weryfikacja prezentacji bez ładowania slajdów Java
-
 
 ## Wprowadzenie do weryfikacji prezentacji bez ładowania slajdów w Javie
 
@@ -88,11 +81,3 @@ Oczywiście! Aspose.Slides for Java oferuje szeroki zakres funkcji do pracy z pr
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.Slides dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/slides/java/)Ta dokumentacja pomoże Ci w opanowaniu API i jego funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

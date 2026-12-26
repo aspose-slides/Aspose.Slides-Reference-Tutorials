@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกและบันทึกแบบอักษรจากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ with open("YOUR_OUTPUT_DIRECTORY/" + fonts[0].font_name + ".ttf", "wb") as f:
 - [รับการสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการเจาะลึกเข้าไปในโลกของการจัดการ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Metin Gölge Saydamlığı Nasıl Ayarlanır
 
 ## giriiş
@@ -36,7 +31,6 @@ Kodlamaya başlamadan önce aşağıdakilerden emin olun:
 - Visual Studio gibi C# destekleyen bir geliştirme ortamı.
 - Projenizin ihtiyaçlarına bağlı olarak .NET Core veya .NET Framework.
   
-
 ### Bilgi Önkoşulları
 - C# programlama ve nesne yönelimli prensiplerin temel anlayışı.
 - PowerPoint dosyalarıyla programatik olarak çalışma deneyimi faydalıdır ancak zorunlu değildir.
@@ -83,11 +77,3 @@ PowerPoint dosyanızı Aspose.Slides for .NET kullanarak yükleyin.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

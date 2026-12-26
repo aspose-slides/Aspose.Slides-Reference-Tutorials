@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Térképdiagram Java diákban
-
 
 ## Bevezetés a térképdiagramok használatába Java diákban az Aspose.Slides for Java használatával
 
@@ -139,11 +132,3 @@ Igen, annyi adatpontot és kategóriát adhatsz hozzá, amennyire szükséged va
 ### Hogyan integrálhatom az Aspose.Slides for Java-t a projektembe?
 
 Töltsd le a könyvtárat innen [itt](https://releases.aspose.com/slides/java/) és add hozzá a projekted osztályútvonalához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

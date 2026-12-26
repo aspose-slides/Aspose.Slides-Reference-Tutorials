@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la mise en surbrillance de texte dans PowerPoint avec Aspose.Slides et Regex
 
 ## Introduction
@@ -159,11 +154,3 @@ Prêt à approfondir vos connaissances ? Explorez les fonctionnalités supplém
 - [Obtenez un essai gratuit](https://releases.aspose.com/slides/net/)
 - [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

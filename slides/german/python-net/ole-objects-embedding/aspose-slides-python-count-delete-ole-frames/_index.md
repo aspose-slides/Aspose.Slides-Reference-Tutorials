@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zählen und Löschen von OLE-Objektrahmen mit Aspose.Slides für Python
 
 In der modernen digitalen Landschaft ist effektives Präsentationsmanagement entscheidend. Dieses Tutorial zeigt Ihnen, wie Sie **Aspose.Slides für Python** zum Zählen und Löschen von OLE-Frames (Object Linking and Embedding) in PowerPoint-Präsentationen und optimiert so sowohl die Inhaltsqualität als auch die Dateileistung.
@@ -149,11 +144,3 @@ Nächste Schritte? Versuchen Sie, diese Funktionen in eine größere automatisie
 - [Laden Sie Aspose.Slides für Python herunter](https://releases.aspose.com/slides/python-net/)
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 自动化：文本和形状
 
 ## 介绍
@@ -168,11 +163,3 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 - **支持论坛**： [Aspose.Slides 支持](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您的理解，并增强使用 Aspose.Slides for .NET 的应用程序。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

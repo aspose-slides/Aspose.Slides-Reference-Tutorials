@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแปลงสไลด์การนำเสนอแต่ละรายการ
-
 
 ## การแนะนำ Aspose.Slides สำหรับ .NET
 
@@ -149,11 +142,3 @@ Aspose.Slides สำหรับ .NET นำเสนอฟังก์ชัน
 ### ฉันสามารถปรับแต่งเค้าโครงสไลด์โดยใช้ Aspose.Slides ได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งเค้าโครงสไลด์ เพิ่มรูปร่าง รูปภาพ และใช้แอนิเมชันได้โดยใช้ Aspose.Slides สำหรับ .NET ทำให้คุณควบคุมการนำเสนอของคุณได้เต็มรูปแบบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

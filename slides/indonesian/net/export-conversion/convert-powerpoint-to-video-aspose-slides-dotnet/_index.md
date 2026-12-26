@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Presentasi PowerPoint menjadi Video Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Siap untuk melangkah lebih jauh? Terapkan konversi ini pada proyek Anda berikutn
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत चार्ट अनुकूलन
-
 
 ## परिचय
 
@@ -41,11 +34,3 @@ Aspose.Slides for .NET का उपयोग करके अपने डे�
 .NET के लिए Aspose.Slides का उपयोग करके चार्ट ट्रेंड लाइन बनाना सीखें। चरण-दर-चरण मार्गदर्शन और कोड उदाहरणों के साथ डेटा विज़ुअलाइज़ेशन को बेहतर बनाएँ।
 ### [चार्ट निकाय और स्वरूपण](./chart-entities/)
 .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में डायनामिक चार्ट बनाना और फ़ॉर्मेट करना सीखें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

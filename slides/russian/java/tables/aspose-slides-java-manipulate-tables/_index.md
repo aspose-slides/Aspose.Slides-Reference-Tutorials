@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление основными таблицами в презентациях Java с помощью Aspose.Slides
 
 ## Введение
@@ -208,11 +203,3 @@ pres.save(outputDir + "ModifiedTestTable_out.pptx", SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы будете хорошо подготовлены к тому, чтобы начать улучшать свои презентации с помощью Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

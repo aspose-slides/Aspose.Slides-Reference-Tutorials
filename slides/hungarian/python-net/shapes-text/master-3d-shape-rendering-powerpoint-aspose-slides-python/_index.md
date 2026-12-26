@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D alakzatrenderelés elsajátítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ következő lépések magukban foglalhatják az Aspose.Slides fejlettebb funkci�
 - [Ingyenes próbaverzió és licencelési információk](https://releases.aspose.com/slides/python-net/)
 
 Reméljük, hogy ez az útmutató segít kiaknázni a 3D alakzatok erejét a prezentációidban. Jó prezentálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

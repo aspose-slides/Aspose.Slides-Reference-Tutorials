@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild till slutet inom samma presentation
 
 ## Introduktion
@@ -72,11 +66,3 @@ Aspose.Slides för Java är ett betalt bibliotek, men du kan ladda ner ett [grat
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
 ### Kan jag använda Aspose.Slides för Java för att konvertera presentationer till PDF?
 Ja, Aspose.Slides för Java stöder konvertering av presentationer till olika format, inklusive PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania nagłówkami i stopkami w prezentacjach Python z Aspose.Slides
 
 ## Wstęp
@@ -180,11 +175,3 @@ Eksperymentuj z innymi funkcjami Aspose.Slides, aby jeszcze bardziej dostosować
 ## Sekcja FAQ (H2)
 1. **Jak ustawić niestandardowy tekst stopki?**
    - Użyj `set_footer_and_child_footers_text` metodę z żądanym tekstem jako parametrem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

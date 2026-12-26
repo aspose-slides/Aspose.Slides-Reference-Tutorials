@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Header dan Footer PowerPoint untuk Aspose.Slides Python
 
 Tutorial header dan footer kami menunjukkan kepada Anda cara menerapkan pencitraan merek dan informasi yang konsisten di seluruh slide menggunakan Aspose.Slides dalam Python. Panduan komprehensif ini menunjukkan cara menambahkan logo perusahaan, nomor halaman, informasi tanggal/waktu, dan metadata khusus ke presentasi secara terprogram. Setiap tutorial menyediakan contoh kode Python yang berfungsi untuk skenario header dan footer umum, membantu Anda membangun aplikasi yang menghasilkan presentasi bermerek profesional dengan informasi konsisten yang ditampilkan di seluruh slide.
@@ -38,11 +33,3 @@ Pelajari cara mengelola header dan footer secara efisien dalam presentasi PowerP
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

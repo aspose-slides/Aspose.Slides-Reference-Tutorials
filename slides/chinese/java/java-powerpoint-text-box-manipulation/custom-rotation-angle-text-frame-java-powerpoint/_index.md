@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中文本框的自定义旋转角度
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides for Java 的详细文档现已发布 [这里](https://reference。
 是的，Aspose.Slides 旨在满足创建和管理 PowerPoint 演示文稿的企业级需求。
 ### 如何获得 Aspose.Slides for Java 的支持？
 如需技术支持和社区互动，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการฝังรูปภาพลงในเซลล์ตาราง PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ A: ซื้อหรือรับใบอนุญาตชั่วคร�
 - **ทดลองใช้งานฟรี**- [รับสิทธิ์ทดลองใช้ Aspose Slides ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: หากมีคำถามหรือปัญหาใด ๆ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení prezentace v Javě Slides
-
 
 ## Úvod do nastavení prezentace v aplikaci Java Slides
 
@@ -154,11 +147,3 @@ Chcete-li uložit nakonfigurovanou prezentaci do souboru, použijte `pres.save()
 ### Jak mohu dále přizpůsobit nastavení prezentace?
 
 Můžete si prohlédnout další nastavení prezentace, která nabízí Aspose.Slides pro Javu, a přizpůsobit si prezentaci svým potřebám. Viz dokumentace na adrese [zde](https://reference.aspose.com/slides/java/) pro podrobné informace o dostupných možnostech a konfiguracích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

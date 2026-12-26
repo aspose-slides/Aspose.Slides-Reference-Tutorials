@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo actualizar las propiedades de una presentación con Aspose.Slides Java
 
 ## Introducción
@@ -209,11 +204,3 @@ Al trabajar con Aspose.Slides, tenga en cuenta los siguientes consejos para gara
 ## Conclusión
 
 Siguiendo esta guía, podrá actualizar eficientemente las propiedades de su presentación con Aspose.Slides Java. Tanto si gestiona varias presentaciones como grandes lotes, esta herramienta agiliza el proceso, ahorrando tiempo y garantizando la coherencia en todos sus documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

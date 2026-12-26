@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Padroneggiare Aspose.Slides .NET: recuperare e gestire dati efficaci in formato cornice di testo in PowerPoint\n\n## Introduzione\nCerchi di automatizzare l'estrazione e la gestione delle proprietà delle cornici di testo nelle diapositive di PowerPoint? **Aspose.Slides per .NET** rende questo compito semplice. In questo tutorial
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

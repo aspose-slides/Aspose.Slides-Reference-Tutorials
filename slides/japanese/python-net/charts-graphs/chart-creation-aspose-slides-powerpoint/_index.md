@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint で集合縦棒グラフを作成する
 
 ## 導入
@@ -159,11 +154,3 @@ Aspose.Slides で利用できるさまざまな種類のグラフを試したり
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

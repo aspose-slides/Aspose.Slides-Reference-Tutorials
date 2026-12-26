@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare una presentazione in formato HTML con caratteri personalizzati utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -154,11 +149,3 @@ Pronti a provarlo? Esplorate le risorse qui sotto e iniziate a implementare le v
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Slides per .NET e trasforma il modo in cui gestisci le conversioni delle presentazioni con sicurezza!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

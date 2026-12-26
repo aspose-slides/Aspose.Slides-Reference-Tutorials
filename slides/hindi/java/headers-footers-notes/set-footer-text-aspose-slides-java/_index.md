@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में फ़ुटर टेक्स्ट को कैसे लागू करें
 
 आज के प्रतिस्पर्धी कारोबारी माहौल में, पेशेवर प्रस्तुतियाँ तैयार करना महत्वपूर्ण है। एक ब्रांडेड फ़ुटर संपर्क जानकारी या सत्र नोट्स प्रदान करके आपकी प्रस्तुति को बेहतर बना सकता है। यदि आप Aspose.Slides के साथ इस प्रक्रिया को स्वचालित करने के लिए जावा का उपयोग कर रहे हैं, तो फ़ुटर सेट करना कभी भी इतना आसान नहीं रहा। यह ट्यूटोरियल आपको जावा के लिए Aspose.Slides में "फ़ुटर टेक्स्ट सेट करें" कार्यक्षमता को लागू करने के बारे में मार्गदर्शन करेगा।
@@ -184,11 +179,3 @@ A5: व्यापक अन्वेषण करें [Aspose.Slides दस�
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आज ही अपने प्रेजेंटेशन फूटर को सेट करना क्यों न शुरू करें? हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

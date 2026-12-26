@@ -67,10 +67,6 @@ url: /id/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat animasi teks mesin tik dan atur tingkat zoom di Java
 
 Jika Anda perlu secara programatis menambahkan efek teks gaya mesin tik yang menarik **and** mengontrol zoom tampilan file PowerPoint, Anda telah berada di tutorial yang tepat. Dalam panduan ini kami akan menjelaskan bagaimana Aspose.Slides for Java memungkinkan Anda menganimasikan teks per huruf, menyesuaikan zoom tingkat slide, dan menghubungkan tindakan tersebut dengan transisi slide yang mulus—semua tanpa harus membuka PowerPoint secara manual.
@@ -258,11 +254,3 @@ A: Anda dapat merender slide yang dianimasikan menjadi serangkaian gambar menggu
 - [Cara Menganimasikan Teks per Huruf di Java Menggunakan Aspose.Slides – Panduan Lengkap](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Atur Tingkat Zoom Powerpoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Animasi Slide Lanjutan Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

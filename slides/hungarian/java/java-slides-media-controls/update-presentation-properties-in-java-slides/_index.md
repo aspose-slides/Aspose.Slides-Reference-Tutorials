@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció tulajdonságainak frissítése Java diákban
-
 
 ## Bevezetés a Java diák prezentációs tulajdonságainak frissítésébe
 
@@ -120,11 +113,3 @@ Igen, az Aspose.Slides Java-hoz használható mind személyes, mind kereskedelmi
 ### Hogyan férhetek hozzá az Aspose.Slides Java-hoz készült dokumentációjához?
 
 Az Aspose.Slides Java-hoz készült dokumentációját a következő linken érheti el: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

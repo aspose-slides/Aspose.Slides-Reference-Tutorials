@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra animationsmål med Aspose.Slides för .NET
 
 ## Introduktion
@@ -70,11 +64,3 @@ Nej, Aspose.Slides låter dig animera ett praktiskt taget obegränsat antal form
 Ja, Aspose.Slides erbjuder alternativ för att anpassa längden och timingen för varje animation.
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides?
 Utforska [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/) för detaljerad information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

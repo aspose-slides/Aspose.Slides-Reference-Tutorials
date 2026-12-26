@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Morph Transitions trong bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ A5: Lưu bài thuyết trình thường xuyên, quản lý bộ nhớ hiệu qu�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để khám phá toàn bộ khả năng của Aspose.Slides for Python và đưa bài thuyết trình PowerPoint của mình lên một tầm cao mới. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

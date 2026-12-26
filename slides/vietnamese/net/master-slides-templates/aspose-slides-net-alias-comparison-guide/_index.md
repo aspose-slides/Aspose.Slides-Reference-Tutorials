@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ so sánh bí danh trong Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Hãy thử áp dụng giải pháp này vào bài thuyết trình của bạn ng
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình với Aspose.Slides cho .NET ngay hôm nay và nâng cao kỹ năng hoạt hình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

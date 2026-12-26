@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości zaawansowanego akapitu i czcionki w programie Java PowerPoint
 
 ## Wstęp
@@ -43,11 +37,3 @@ Dowiedz się, jak dodawać niestandardowe punkty obrazkowe do slajdów programu 
 Dowiedz się, jak uzyskać prostokąt porcji w programie PowerPoint za pomocą Aspose.Slides dla Java dzięki temu szczegółowemu samouczkowi krok po kroku. Idealne dla programistów Java.
 ### [Renderowanie z czcionką zapasową w programie Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Dowiedz się, jak renderować tekst za pomocą czcionek zapasowych w prezentacjach PowerPoint w języku Java przy użyciu Aspose.Slides. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać bezproblemową implementację.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

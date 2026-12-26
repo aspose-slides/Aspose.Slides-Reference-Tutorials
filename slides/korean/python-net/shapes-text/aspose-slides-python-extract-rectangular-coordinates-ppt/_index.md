@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트에서 직사각형 좌표를 추출하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/python-net/).
 - **구매 및 무료 체험**: 더 많은 리소스에 접근하세요 [Aspose 구매](https://purchase.aspose.com/buy) 또는 무료 체험판을 시작하세요 [Aspose 다운로드](https://releases.aspose.com/slides/python-net/).
 - **지원하다**: 지원을 위해 커뮤니티에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

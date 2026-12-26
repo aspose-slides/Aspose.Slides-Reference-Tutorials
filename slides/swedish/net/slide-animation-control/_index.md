@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroll för bildanimering
-
 
 ## Introduktion:
 
@@ -44,11 +37,3 @@ Lär dig hur du styr animationstyper i PowerPoint-bilder med Aspose.Slides för 
 Lär dig hur du upprepar animationer på en bild med Aspose.Slides för .NET. Den här steg-för-steg-guiden innehåller källkod och tydliga instruktioner för att lägga till fängslande animationer i PowerPoint-presentationer programmatiskt.
 ### [Spola tillbaka animationen på bilden](./rewind-animation-on-slide/)
 Lär dig hur du spolar tillbaka animationer på PowerPoint-bilder med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden med kompletta källkodsexempel för att förbättra dina presentationer dynamiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

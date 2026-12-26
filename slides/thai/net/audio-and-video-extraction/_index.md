@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสกัดเสียงและวิดีโอ
-
 
 ## การแนะนำ:
 
@@ -39,11 +32,3 @@
 เรียนรู้วิธีแยกเสียงจากไทม์ไลน์ของ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด
 ### [ดึงวิดีโอจากสไลด์](./extract-video/)
 เรียนรู้การแยกวิดีโอจากสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ทำตามคำแนะนำของเราพร้อมตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác định và quản lý các ô đã hợp nhất trong bảng PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -143,11 +138,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 - **Mua:** https://purchase.aspose.com/mua
 - **Dùng thử miễn phí:** https://releases.aspose.com/slides/python-net/
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

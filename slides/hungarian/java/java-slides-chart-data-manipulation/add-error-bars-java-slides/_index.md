@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hibasávok hozzáadása Java diákban
-
 
 ## Bevezetés a hibasávok hozzáadásához Java diákban az Aspose.Slides használatával
 
@@ -136,11 +129,3 @@ A diagram pozícióját és méreteit a paraméterek módosításával szabályo
 ### Hol találok további információt az Aspose.Slides for Java-ról?
 
 Hivatkozhat a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) részletes információkat a könyvtár használatáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

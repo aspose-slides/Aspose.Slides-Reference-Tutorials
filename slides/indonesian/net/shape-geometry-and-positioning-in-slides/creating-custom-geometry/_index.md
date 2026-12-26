@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Geometri Kustom di C# dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -102,11 +96,3 @@ Ya, Anda dapat menjelajahi [uji coba gratis](https://releases.aspose.com/) untuk
 Cari bantuan dan terlibat dengan komunitas di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Di mana saya dapat membeli Aspose.Slides untuk .NET?
 Anda dapat membeli Aspose.Slides untuk .NET [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

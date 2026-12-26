@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides Hyperlinks zu Text in .NET-Folien hinzu, um die Interaktivität zu verbessern
 
 ## Einführung
@@ -153,11 +148,3 @@ A: Überprüfen Sie die URL und stellen Sie sicher, dass sie korrekt formatiert 
 - **Unterstützung:** [Treten Sie dem Aspose-Forum bei](https://forum.aspose.com/c/slides/11)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um effektiv Hyperlinks hinzuzufügen und Ihre Präsentationen dynamischer und einfallsreicher zu gestalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Liniendiagramm-Anpassung in Java mit Aspose.Slides meistern
 
 ## Einführung
@@ -291,11 +286,3 @@ Dieser Code speichert Ihre angepasste Präsentation als PPTX-Datei.
 ## Abschluss
 
 Mit dieser Anleitung können Sie Aspose.Slides für Java effektiv nutzen, um Liniendiagramme in Ihren Präsentationen zu erstellen und anzupassen. Experimentieren Sie mit verschiedenen Diagrammelementen und -stilen, um die visuelle Attraktivität Ihrer Daten zu steigern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

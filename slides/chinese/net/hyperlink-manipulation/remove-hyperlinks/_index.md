@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides .NET 从幻灯片中删除超链接
-
 
 在专业演示领域，确保幻灯片看起来整洁有序至关重要。超链接是使幻灯片显得杂乱无章的一个常见元素。无论您处理的是指向网站、文档还是演示文稿中其他幻灯片的超链接，您都可能需要删除它们，以获得更简洁、更清晰的外观。使用 Aspose.Slides for .NET，您可以轻松完成此任务。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 从幻灯片中删除超链接的过程。
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET 是否提供技术支持？
 是的，您可以寻求技术支持并与 Aspose 社区互动 [Aspose 论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

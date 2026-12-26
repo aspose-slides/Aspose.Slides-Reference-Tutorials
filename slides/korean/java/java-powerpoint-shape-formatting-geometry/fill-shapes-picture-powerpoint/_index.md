@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 그림으로 도형 채우기
 
 ## 소개
@@ -88,11 +82,3 @@ Java용 Aspose.Slides는 PowerPoint 97 이상과 호환되는 프레젠테이션
 Aspose.Slides for Java는 JPEG, PNG, GIF, BMP, TIFF 등 다양한 이미지 형식을 지원합니다.
 ### 채워진 모양에 효과를 적용할 수 있나요?
 네, Java용 Aspose.Slides는 채워진 모양에 그림자, 반사, 3D 회전 등 다양한 효과를 적용하는 포괄적인 API를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

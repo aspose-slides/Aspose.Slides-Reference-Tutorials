@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione dei font personalizzati con Aspose.Slides Java
 
 ## Introduzione
@@ -157,11 +152,3 @@ In questo tutorial, hai imparato come caricare, visualizzare e gestire font pers
 - [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Padroneggiando queste tecniche, sarai pronto a creare presentazioni straordinarie con font personalizzati utilizzando Aspose.Slides per Java. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

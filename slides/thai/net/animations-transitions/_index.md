@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับแอนิเมชันและการเปลี่ยนผ่านของ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนแอนิเมชันของเราสาธิตวิธีการสร้างการนำเสนอแบบไดนามิกโดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำโดยละเอียดเหล่านี้ครอบคลุมถึงการนำการเปลี่ยนภาพสไลด์ไปใช้ การใช้เอฟเฟกต์ตอนเข้าและออก การสร้างลำดับแอนิเมชันแบบกำหนดเอง และการควบคุมเวลาและการทริกเกอร์ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริงสำหรับสถานการณ์แอนิเมชันทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สร้างการนำเสนอ PowerPoint ที่น่าสนใจและโต้ตอบได้พร้อมเอฟเฟกต์การเคลื่อนไหวระดับมืออาชีพ
@@ -71,11 +66,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

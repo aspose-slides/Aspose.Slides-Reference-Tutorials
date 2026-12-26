@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: продвинутые методы презентации и управления текстом
 
 ## Введение
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **Параметры и назначение метода:** The `SaveFormat` перечисление указывает формат сохранения презентации, например PPTX или PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

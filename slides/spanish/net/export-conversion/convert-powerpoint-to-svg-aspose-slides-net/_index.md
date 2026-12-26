@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint a SVG usando Aspose.Slides .NET
 
 ## Introducción
@@ -99,11 +94,3 @@ Cree un flujo de archivos para escribir el contenido de la diapositiva en un arc
 ```csharp
 using (FileStream svgStream = new FileStream(dataDir + "/pptxFileName.svg\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

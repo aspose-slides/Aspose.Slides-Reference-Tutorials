@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh phông chữ biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -90,11 +85,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào vị trí mong muốn:
 pres.save(
     "YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_chart_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

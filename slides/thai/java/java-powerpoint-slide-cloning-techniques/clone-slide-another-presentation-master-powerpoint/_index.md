@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ไปยังงานนำเสนออื่นด้วย Master
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ Aspose.Slides สำหรับ Java นำเสนอเวอร์ชัน
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน  
 เยี่ยมชม [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) สำหรับตัวอย่างเพิ่มเติมและข้อมูลโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

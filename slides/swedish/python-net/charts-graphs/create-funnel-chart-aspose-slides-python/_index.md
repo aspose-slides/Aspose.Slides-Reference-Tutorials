@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa trattdiagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -179,11 +174,3 @@ Grattis till att du skapat ett trattdiagram med Aspose.Slides för Python! Du ha
 - **Köplicens**: [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Kom igång med en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Ansök om tillfällig åtkomst](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

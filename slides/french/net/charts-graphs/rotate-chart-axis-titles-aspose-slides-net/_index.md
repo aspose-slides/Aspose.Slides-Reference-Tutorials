@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter les titres des axes de graphiques dans PowerPoint avec Aspose.Slides pour .NET : guide étape par étape
 ## Introduction
 Créer des présentations visuellement attrayantes implique souvent de personnaliser les graphiques pour mieux transmettre l'histoire de vos données. L'un des défis courants consiste à ajuster l'orientation des titres des axes des graphiques, notamment lorsque l'espace est limité ou que vous souhaitez une esthétique particulière. Ce tutoriel explique comment définir facilement l'angle de rotation d'un titre d'axe de graphique avec Aspose.Slides pour .NET.
@@ -117,11 +112,3 @@ En définissant l'angle de rotation du titre d'un axe de graphique avec Aspose.S
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

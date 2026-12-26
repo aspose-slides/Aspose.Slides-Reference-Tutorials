@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용한 슬라이드 주석 조작
-
 
 효과적인 소통을 위해서는 프레젠테이션 최적화가 필수적입니다. 슬라이드 주석은 프레젠테이션 내에서 맥락, 설명, 그리고 피드백을 제공하는 데 중요한 역할을 합니다. .NET 기반 PowerPoint 프레젠테이션 작업을 위한 강력한 API인 Aspose.Slides는 슬라이드 주석을 효율적으로 조작할 수 있는 다양한 도구와 기능을 제공합니다. 이 포괄적인 가이드에서는 Aspose.Slides를 사용한 슬라이드 주석 조작 과정을 자세히 살펴보고, 기본 개념부터 고급 기술까지 모든 것을 다룹니다. 개발자든 PowerPoint 프레젠테이션을 개선하려는 발표자든, 이 가이드는 Aspose.Slides를 사용하여 슬라이드 주석을 최대한 활용하는 데 필요한 지식과 기술을 제공합니다.
 
@@ -130,11 +123,3 @@ presentation.Save("cleaned.pptx", SaveFormat.Pptx);
 ## 결론
 
 Aspose.Slides를 사용한 슬라이드 주석 관리 기능을 통해 프레젠테이션 주석을 더욱 효율적으로 관리할 수 있습니다. Aspose.Slides는 주석 추가 및 편집부터 서식 지정 및 삭제까지 프레젠테이션 워크플로우를 최적화하는 포괄적인 도구 세트를 제공합니다. 이러한 작업을 자동화하여 협업을 간소화하고 프레젠테이션의 명확성을 향상시킬 수 있습니다. Aspose.Slides의 기능을 살펴보면서 프레젠테이션을 더욱 강렬하고 매력적으로 만드는 새로운 방법을 발견하게 될 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

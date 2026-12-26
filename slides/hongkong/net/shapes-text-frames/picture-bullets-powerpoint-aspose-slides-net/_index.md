@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中使用圖片項目符號
 
 ## 介紹
@@ -176,11 +171,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 開始實作這些技術，並使用 Aspose.Slides for .NET 將您的簡報技巧提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

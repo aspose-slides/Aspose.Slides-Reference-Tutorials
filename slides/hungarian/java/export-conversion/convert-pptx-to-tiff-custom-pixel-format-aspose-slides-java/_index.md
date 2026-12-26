@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX konvertálása TIFF-be Java-ban: Egyéni pixelformátum az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Készen állsz a megoldások bevezetésére? Próbáld ki még ma néhány preze
    - Módosítsa a pixelformátum vagy a felbontás beállításait a `TiffOptions` kisebb fájlméretek esetén.
 4. **Hogyan kezeljem a kivételeket az átalakítás során?**
    - Implementáljon try-catch blokkokat a kivételek hatékony kezelése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

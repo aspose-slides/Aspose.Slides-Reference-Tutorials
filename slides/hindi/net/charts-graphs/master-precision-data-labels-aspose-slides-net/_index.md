@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint चार्ट में डेटा लेबल परिशुद्धता में महारत हासिल करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose क्लाउड स्टोरेज समाधानों के 
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण के साथ आरंभ करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [एक के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** प्रश्नों के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

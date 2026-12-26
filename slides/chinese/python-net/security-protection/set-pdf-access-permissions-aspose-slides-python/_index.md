@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 设置 PDF 访问权限
 
 在当今的数字时代，保护文档安全比以往任何时候都更加重要。无论您是商务人士还是自由职业者，确保敏感信息在获得必要访问权限的同时保持机密性都可能是一项挑战。本指南将指导您使用 Python 中的 Aspose.Slides 设置 PowerPoint 演示文稿创建的 PDF 文档的访问权限。
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **下载**：访问最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
 - **购买和许可**：探索购买选项或申请临时许可证 [Aspose 购买](https://purchase.aspose.com/buy) 和 [临时执照](https://purchase.aspose.com/temporary-license/)， 分别。
 - **支持**：如需更多帮助，请查阅 Aspose 支持论坛。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

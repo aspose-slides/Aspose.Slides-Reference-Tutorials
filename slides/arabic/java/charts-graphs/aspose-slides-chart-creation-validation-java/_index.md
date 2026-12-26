@@ -59,11 +59,6 @@ url: /ar/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط باستخدام Aspose.Slides for Java
 
 إنشاء عروض تقديمية احترافية مع مخططات ديناميكية أمر أساسي لأي شخص يحتاج إلى تصور بيانات سريع وفعّال — سواء كنت مطورًا يقوم بأتمتة توليد التقارير أو محللًا يقدم مجموعات بيانات معقدة. في هذا البرنامج التعليمي ستتعلم **كيفية إنشاء كائنات مخطط**، وإضافة مخطط عمودي مجمع إلى شريحة PowerPoint، والتحقق من التخطيط باستخدام Aspose.Slides for Java.
@@ -277,12 +272,3 @@ class GetChartDimensions {
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Create Animated PowerPoint Java – Animate PowerPoint Charts with Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [How to create clustered column chart in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

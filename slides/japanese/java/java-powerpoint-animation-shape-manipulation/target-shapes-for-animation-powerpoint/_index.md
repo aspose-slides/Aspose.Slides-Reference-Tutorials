@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint のアニメーションのターゲット図形
 
 ## 導入
@@ -70,11 +64,3 @@ Aspose.Slidesコミュニティフォーラムからサポートや援助を求�
 一時ライセンスは以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java はどこで購入できますか?
 Aspose.Slides for Javaはウェブサイトから購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

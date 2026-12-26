@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí animací v PowerPointu s Aspose.Slides .NET
 
 ## Zavedení
@@ -74,11 +68,3 @@ Prozkoumejte [dokumentace](https://reference.aspose.com/slides/net/) pro komplex
 Návštěva [zde](https://purchase.aspose.com/temporary-license/) informace o získání dočasné licence.
 ### Potřebujete pomoc nebo máte další otázky?
 Zapojte se do komunity Aspose.Slides na [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

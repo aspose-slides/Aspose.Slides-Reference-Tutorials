@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides의 기존 차트
-
 
 ## Aspose.Slides for Java를 사용하여 Java 슬라이드의 기존 차트 소개
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### 차트에서 시리즈를 제거하는 방법이 있나요?
 
 예, 다음을 사용하여 차트에서 시리즈를 제거할 수 있습니다. `chart.getChartData().getSeries().removeAt(index)` 방법, 여기서 `index` 제거하려는 시리즈의 인덱스입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

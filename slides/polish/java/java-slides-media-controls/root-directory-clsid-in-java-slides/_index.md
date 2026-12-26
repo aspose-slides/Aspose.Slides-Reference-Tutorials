@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Katalog główny ClsId w slajdach Java
-
 
 ## Wprowadzenie do ustawiania ClsId katalogu głównego w Aspose.Slides dla Java
 
@@ -115,11 +108,3 @@ Nie, Root Directory ClsId jest zazwyczaj ustawiany na poziomie prezentacji i dot
 ### Czy istnieją jakieś ograniczenia co do identyfikatorów CLSID, których mogę używać?
 
 Identyfikatory CLSID, których możesz użyć, są zazwyczaj określane przez aplikacje zainstalowane w systemie. Powinieneś używać identyfikatorów CLSID odpowiadających prawidłowym aplikacjom, które mogą obsługiwać hiperłącza. Pamiętaj, że użycie nieprawidłowego identyfikatora CLSID może skutkować nieoczekiwanym zachowaniem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

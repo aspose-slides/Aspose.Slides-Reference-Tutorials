@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में डोनट चार्ट कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 डेटा विज़ुअलाइज़ेशन के क्षेत्र में, जानकारी को प्रभावी ढंग से प्रस्तुत करना समझ और निर्णय लेने को महत्वपूर्ण रूप से प्रभावित कर सकता है। चाहे आप कोई व्यावसायिक प्रस्तुति तैयार कर रहे हों या जटिल डेटासेट का विश्लेषण कर रहे हों, चार्ट आवश्यक उपकरण हैं। विभिन्न चार्ट प्रकारों में, डोनट चार्ट एक सहज केंद्र छेद के साथ आनुपातिक डेटा को दर्शाने का एक आकर्षक तरीका प्रदान करते हैं। यह चरण-दर-चरण मार्गदर्शिका आपको Aspose.Slides का उपयोग करके पायथन में डोनट चार्ट बनाने के बारे में बताएगी - प्रस्तुतियों में हेरफेर करने के लिए एक शक्तिशाली लाइब्रेरी।
@@ -179,11 +174,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 - [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

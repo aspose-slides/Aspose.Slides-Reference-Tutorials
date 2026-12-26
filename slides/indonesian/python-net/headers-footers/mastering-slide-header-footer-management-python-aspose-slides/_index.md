@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Header dan Footer dalam Presentasi Python dengan Aspose.Slides
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Bereksperimenlah dengan fitur-fitur Aspose.Slides lainnya untuk menyesuaikan pre
 ## Bagian FAQ (H2)
 1. **Bagaimana cara mengatur teks footer khusus?**
    - Gunakan `set_footer_and_child_footers_text` metode dengan teks yang Anda inginkan sebagai parameter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

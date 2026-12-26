@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oszlopok hozzáadása szövegkeretekhez PowerPointban az Aspose.Slides for .NET használatával
 ## Bevezetés
 A tartalom oszlopokba rendezése egy alakzaton belül a PowerPointban jelentősen javíthatja a prezentációidat. Ez az oktatóanyag végigvezet azon, hogyan adhatsz oszlopokat szövegkeretekhez az Aspose.Slides for .NET használatával, javítva mind az esztétikát, mind a munkafolyamat hatékonyságát.
@@ -130,11 +125,3 @@ Próbáld meg megvalósítani ezeket a lépéseket, és kísérletezz különbö
 - [Licencek vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/net/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

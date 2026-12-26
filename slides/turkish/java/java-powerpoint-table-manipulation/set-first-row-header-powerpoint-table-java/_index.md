@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint Tablosunda İlk Satırı Başlık Olarak Ayarlama
 
 ## giriiş
@@ -84,11 +78,3 @@ Evet, ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/).
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slides/java/).
 ### Java için Aspose.Slides desteğini nasıl alabilirim?
 Topluluk desteği alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

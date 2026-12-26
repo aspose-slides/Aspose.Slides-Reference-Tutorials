@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides Java 中的類別軸上設定自訂日期格式 |資料視覺化指南
 
 在當今數據驅動的世界中，清晰地呈現資訊對於做出有影響力的決策至關重要。使用 Aspose.Slides for Java 建立圖表時，自訂類別軸上的日期格式可以大大提高理解力和簡報品質。本指南將引導您在 Aspose.Slides 中設定自訂日期格式，以增強投影片的視覺吸引力和資料清晰度。
@@ -187,11 +182,3 @@ public class OADateConversionFeature {
 - **專案時間表：** 反白顯示特定的時間範圍或里程碑。
 
 透過遵循本指南，您將能夠使用 Aspose.Slides for Java 透過精確且視覺上吸引人的日期格式增強您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

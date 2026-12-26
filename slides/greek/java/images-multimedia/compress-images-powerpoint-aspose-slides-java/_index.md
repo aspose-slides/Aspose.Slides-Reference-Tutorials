@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Συμπίεση εικόνων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ public class FeatureSavePresentation {
 - "Συμπίεση εικόνων στο PowerPoint"
 - "Aspose.Slides για Java"
 - "Εργαλεία βελτιστοποίησης PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

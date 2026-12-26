@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PowerPoint-presentatie opslaan zonder JavaScript-hyperlinks met Aspose.Slides voor .NET
 
 ## Invoering
@@ -146,11 +141,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Slides voor .NET ku
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze oplossing verbetert u de beveiliging van uw PowerPoint-presentaties en profiteert u tegelijkertijd van de krachtige functies van Aspose.Slides voor .NET. Probeer het vandaag nog uit en ontdek wat Aspose.Slides te bieden heeft!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

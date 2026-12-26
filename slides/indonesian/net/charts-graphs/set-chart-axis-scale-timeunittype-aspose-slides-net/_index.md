@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Skala Sumbu Bagan Menggunakan TimeUnitType di Aspose.Slides .NET untuk Visualisasi Data Berbasis Waktu
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Bereksperimen dengan berbeda `TimeUnitType` nilai dan jelajahi fitur tambahan As
 - **Uji Coba Gratis:** [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) 
 
 Sekarang setelah Anda memiliki pemahaman mendalam tentang pengaturan skala sumbu bagan menggunakan TimeUnitType di Aspose.Slides untuk .NET, lanjutkan dan terapkan pengetahuan ini dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

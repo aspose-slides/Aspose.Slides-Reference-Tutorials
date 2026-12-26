@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizzazione del testo e dei caratteri di Java PowerPoint
 
 ## Introduzione
@@ -110,11 +104,3 @@ Scopri come aggiungere una casella di testo alle diapositive di PowerPoint trami
 Scopri come integrare font personalizzati nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Migliora l'aspetto visivo senza sforzo.
 ### [Crea WordArt in PowerPoint usando Java](./create-wordart-powerpoint-java/)
 Scopri come creare accattivanti WordArt nelle presentazioni PowerPoint usando Java con Aspose.Slides. Tutorial passo passo per sviluppatori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Testo segnaposto personalizzato in PowerPoint tramite Aspose.Slides per Python
 
 ## Introduzione
@@ -157,11 +152,3 @@ Prova ad implementare queste soluzioni nel tuo prossimo progetto di presentazion
 - [Versione di prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

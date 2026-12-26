@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Porovnání hlavních snímků v Pythonu pomocí Aspose.Slides
 
 ## Zavedení
@@ -157,11 +152,3 @@ Jste připraveni implementovat toto řešení do svých projektů? Vyzkoušejte 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí porovnávání snímků ještě dnes a zefektivnite své úkoly správy PowerPointu jako nikdy předtím!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

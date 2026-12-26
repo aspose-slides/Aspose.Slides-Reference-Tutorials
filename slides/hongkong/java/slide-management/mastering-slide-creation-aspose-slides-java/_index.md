@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for Java 建立投影片
 
 **使用 Aspose.Slides for Java 自動建立簡報**
@@ -231,11 +226,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - “Aspose.Slides for Java”
 - “自動建立幻燈片”
 - “Java 中的演示管理”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

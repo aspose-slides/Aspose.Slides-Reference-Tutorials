@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và thao tác các nút con SmartArt trong Aspose.Slides .NET | Hướng dẫn & Bài hướng dẫn
 
 ## Cách truy cập theo chương trình vào một nút con SmartArt cụ thể bằng Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Đảm bảo rằng chỉ mục nằm trong giới hạn bằng cách kiểm
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể truy cập và thao tác hiệu quả các nút con SmartArt trong bài thuyết trình của mình bằng Aspose.Slides .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

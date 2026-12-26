@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skutecznie klonować slajdy programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ### Wstęp
@@ -169,11 +164,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w narzędzia do efektywnego klonowania slajdów za pomocą Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

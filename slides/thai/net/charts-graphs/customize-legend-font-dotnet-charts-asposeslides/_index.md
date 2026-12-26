@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีปรับแต่งแบบอักษรคำอธิบายในแผนภูมิ .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ Aspose.Slides รองรับแผนภูมิต่างๆ มาก�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อสร้างการนำเสนอที่น่าสนใจยิ่งขึ้นโดยปรับแต่งคำอธิบายแผนภูมิวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

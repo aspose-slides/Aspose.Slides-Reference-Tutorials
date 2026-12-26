@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides ile Şekil Küçük Resimleri Nasıl Oluşturulur: Adım Adım Kılavuz
 
 PowerPoint slaytlarınızın görsel temsillerini oluşturmak, özellikle küçük resimlere veya önizlemelere ihtiyaç duyduğunuzda, sunumunuzun erişilebilirliğini ve kullanılabilirliğini artırabilir. Bu eğitim, güçlü Aspose.Slides for Java kitaplığını kullanarak bir PowerPoint slaydında bir şeklin görünümünün küçük resim görüntüsünün nasıl oluşturulacağını inceler.
@@ -164,11 +159,3 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Bugün deneyin!
 - [Ücretsiz Deneme Bilgileri](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Ayrıntıları](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

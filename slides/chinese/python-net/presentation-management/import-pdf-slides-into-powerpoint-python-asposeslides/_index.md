@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 将 PDF 幻灯片导入 PowerPoint
 
 ## 介绍
@@ -151,11 +146,3 @@ with slides.Presentation() as pres:
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 我们希望本指南对您有所帮助。如果您还有其他问题，欢迎浏览相关资源或访问 Aspose 社区的支持论坛进行交流。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

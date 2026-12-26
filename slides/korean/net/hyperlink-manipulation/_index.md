@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 하이퍼링크 조작
-
 
 ## 소개:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 하이퍼링�
 Aspose.Slides for .NET을 사용하여 프레젠테이션의 하이퍼링크를 효과적으로 관리하는 방법을 알아보세요. 작업을 자동화하고, 대화형 메뉴를 만들고, 사용자 참여를 향상시켜 보세요.
 ### [변경 가능한 하이퍼링크 생성](./mutable-hyperlink/)
 Aspose.Slides for .NET을 사용하여 변경 가능한 하이퍼링크를 만드는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드를 통해 동적 프레젠테이션을 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

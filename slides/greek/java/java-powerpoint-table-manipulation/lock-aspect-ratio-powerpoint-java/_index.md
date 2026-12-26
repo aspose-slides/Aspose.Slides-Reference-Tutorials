@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλείδωμα αναλογίας διαστάσεων στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 Μπορείτε να ζητήσετε υποστήριξη από την κοινότητα Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
 ### Πώς μπορώ να δοκιμάσω το Aspose.Slides για Java πριν το αγοράσω;
 Μπορείτε να λάβετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

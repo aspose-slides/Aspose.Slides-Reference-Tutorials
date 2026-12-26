@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 表格中的文字格式
 
 ## 介紹
@@ -167,11 +162,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY\result.pptx", SaveFormat.Pptx);
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Slides 邁出專業簡報設計的第一步，將您的 PowerPoint 投影片提升到新的高度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

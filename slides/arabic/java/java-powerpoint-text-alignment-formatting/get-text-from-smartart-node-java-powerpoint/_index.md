@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على نص من عقدة SmartArt في Java PowerPoint
 
 ## مقدمة
@@ -74,11 +68,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Slides لـ Java [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides لـ Java؟
 للحصول على المساعدة الفنية ودعم المجتمع، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

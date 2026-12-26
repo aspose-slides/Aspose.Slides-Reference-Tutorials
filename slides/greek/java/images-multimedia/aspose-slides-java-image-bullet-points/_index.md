@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κουκκίδων εικόνας στο Aspose.Slides για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -221,11 +216,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - **Απόδειξη με έγγραφα:** [Aspose.Slides για αναφορά σε Java](https://reference.aspose.com/slides/java/)
 - **Λήψη:** [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
 - **Αγορά:** Αγοράστε μια πλήρη άδεια χρήσης [εδώ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

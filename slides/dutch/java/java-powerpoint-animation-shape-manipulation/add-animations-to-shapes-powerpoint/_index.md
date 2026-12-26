@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animaties toevoegen aan vormen in PowerPoint
 
 ## Invoering
@@ -116,11 +110,3 @@ Aspose.Slides ondersteunt Java SE 6 en hoger.
 kunt verschillende animaties aan meerdere vormen toevoegen door de stappen voor elke vorm te herhalen en indien nodig verschillende effecten op te geven.
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bekijk de [documentatie](https://reference.aspose.com/slides/java/) En [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor meer voorbeelden en hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sao chép các slide PowerPoint và bố cục chính bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -32,7 +27,6 @@ Trước khi bắt đầu, hãy đảm bảo rằng môi trường phát triển
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Slides cho Java** phiên bản 25.4 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 - Đảm bảo bạn đã cấu hình Maven hoặc Gradle hoặc chuẩn bị tải xuống JAR trực tiếp.
 
@@ -180,12 +174,3 @@ Sẵn sàng thử triển khai giải pháp này chưa? Hãy bắt đầu bằng
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của các ứng dụng Java của bạn bằng Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

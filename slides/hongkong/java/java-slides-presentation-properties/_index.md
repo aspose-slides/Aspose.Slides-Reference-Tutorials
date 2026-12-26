@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 探索示範屬性
-
 
 在不斷發展的數位通訊世界中，引人入勝的演示是必需的。無論您是經驗豐富的專業人士還是剛開始接觸 Java 幻燈片演示，掌握演示屬性的技巧都至關重要。幸運的是，Aspose.Slides for Java 提供了一套強大的工具和功能，讓您的簡報大放異彩。
 
@@ -65,11 +58,3 @@
 使用 Aspose.Slides 優化您的 Java 投影片。使用自訂設定建立引人入勝的簡報。探索逐步指南和常見問題。
 ### [Java 投影片中的唯讀推薦屬性](./read-only-recommended-properties-in-java-slides/)
 了解如何使用 Aspose.Slides for Java 在 Java PowerPoint 簡報中啟用唯讀推薦屬性。請依照我們的逐步指南和原始程式碼範例來增強演示安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

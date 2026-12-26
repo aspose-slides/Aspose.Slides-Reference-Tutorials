@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció megnyitása Java diákban
-
 
 ## Bevezetés a prezentáció megnyitásába az Aspose.Slides Java-ban
 
@@ -120,11 +113,3 @@ Technikai támogatásért, hibajelentésekért és az Aspose.Slides Java-alapú 
 ### Átalakíthatok PowerPoint prezentációkat más formátumokba az Aspose.Slides for Java segítségével?
 
 Igen, az Aspose.Slides Java-hoz lehetővé teszi PowerPoint-bemutatók konvertálását különféle formátumokba, például PDF-be, képekbe, HTML-be és egyebekbe. A könyvtár dokumentációjában és példáiban megtudhatja, hogyan végezheti el ezeket a konverziókat programozottan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

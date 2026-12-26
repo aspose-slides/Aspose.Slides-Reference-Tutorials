@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico esistente in Java Slides
-
 
 ## Introduzione ai grafici esistenti in Java Slides utilizzando Aspose.Slides per Java
 
@@ -192,11 +185,3 @@ Per modificare i nomi delle serie, utilizzare `fact.getCell(worksheetIndex, colu
 ### C'è un modo per rimuovere una serie dal grafico?
 
 Sì, puoi rimuovere una serie dal grafico utilizzando `chart.getChartData().getSeries().removeAt(index)` metodo, dove `index` è l'indice della serie che vuoi rimuovere.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

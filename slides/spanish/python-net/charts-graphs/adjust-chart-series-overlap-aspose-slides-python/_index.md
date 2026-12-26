@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la superposición de series de gráficos en PowerPoint con Aspose.Slides para Python
 
 **Introducción**
@@ -145,11 +140,3 @@ Aprendió a ajustar la superposición de series de gráficos con Aspose.Slides e
 - Prueba gratuita: [Descargas de lanzamiento de diapositivas de Aspose](https://releases.aspose.com/slides/python-net/)
 - Licencia temporal: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

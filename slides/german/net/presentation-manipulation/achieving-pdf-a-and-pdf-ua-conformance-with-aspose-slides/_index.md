@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erreichen der PDF/A- und PDF/UA-Konformität mit Aspose.Slides
-
 
 ## Einführung
 
@@ -135,11 +128,3 @@ Um die Barrierefreiheit in PDF/UA-Dokumenten zu gewährleisten, können Sie die 
 ### Ist PDF/UA-Konformität für alle Dokumente erforderlich?
 
 PDF/UA-Konformität ist besonders wichtig für Dokumente, die für Benutzer mit Behinderungen zugänglich sein sollen. Die Notwendigkeit der PDF/UA-Konformität hängt jedoch von den spezifischen Anforderungen Ihrer Zielgruppe ab.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

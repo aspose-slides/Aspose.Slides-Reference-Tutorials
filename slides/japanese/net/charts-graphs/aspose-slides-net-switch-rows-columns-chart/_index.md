@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してグラフの行と列を切り替える
 
 ## 導入
@@ -183,11 +178,3 @@ A5: 以下の方法で支援を求めることができます。 [Aspose サポ�
 - **購入および試用ライセンス:** 情報は以下から入手可能 [Aspose 購入](https://purchase.aspose.com/buy) そして [無料トライアル](https://releases。aspose.com/slides/net/).
 
 この包括的なガイドは、Aspose.Slides for .NET を使用してグラフ内の行と列を効果的に切り替え、データのプレゼンテーション機能を強化するのに役立ちます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

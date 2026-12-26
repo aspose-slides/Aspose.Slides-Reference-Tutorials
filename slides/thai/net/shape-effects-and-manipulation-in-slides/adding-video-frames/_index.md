@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการเพิ่มเฟรมวิดีโอด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Aspose.Slides สำหรับ .NET รองรับรูปแบบวิ
 ใช่ คุณสามารถสำรวจความสามารถของ Aspose.Slides สำหรับ .NET ได้โดยดาวน์โหลดเวอร์ชันทดลองใช้ [ที่นี่](https://releases-aspose.com/).
 ### คำถามที่ 5: ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 หากมีข้อสงสัยหรือต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

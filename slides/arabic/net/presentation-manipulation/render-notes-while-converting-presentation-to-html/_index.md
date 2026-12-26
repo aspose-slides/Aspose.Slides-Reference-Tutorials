@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الملاحظات أثناء تحويل العرض التقديمي إلى HTML
-
 
 في عصرنا الرقمي، أصبح تحويل العروض التقديمية إلى صيغة HTML مطلبًا شائعًا. يتيح لك هذا مشاركة عروضك التقديمية بسهولة على الويب، مما يجعلها متاحة لجمهور أوسع. تُعد Aspose.Slides for .NET أداة فعّالة تُبسّط هذه العملية. في هذا البرنامج التعليمي المُفصّل، سنرشدك خلال عملية تحويل عرض تقديمي إلى صيغة HTML باستخدام Aspose.Slides for .NET.
 
@@ -87,12 +80,3 @@ pres.Save(dataDir + "Output.html", SaveFormat.Html, opt);
 إذا واجهت أي مشاكل أو كان لديك أسئلة، يمكنك طلب المساعدة على [منتدى Aspose.Slides](https://forum.aspose.com/).
 
 باتباع هذه الخطوات، يمكنك بسهولة تحويل عروض PowerPoint التقديمية إلى HTML باستخدام Aspose.Slides لـ .NET. استمتع بمشاركة عروضك التقديمية عبر الإنترنت مع جمهور أوسع!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

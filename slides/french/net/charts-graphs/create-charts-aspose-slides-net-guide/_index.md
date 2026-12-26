@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et personnaliser des graphiques dans des présentations PowerPoint à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -165,11 +160,3 @@ A5 : Bien qu’il s’agisse d’une bibliothèque complète, soyez attentif au
 - **Essai gratuit**: [Essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

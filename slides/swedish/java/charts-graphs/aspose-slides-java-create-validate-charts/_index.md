@@ -63,11 +63,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till ett stapeldiagram med klustrade kolumner i Java med Aspose.Slides
 
 I dagens datadrivna värld är det viktigt att visualisera information med diagram för att omvandla råa siffror till tydliga insikter. Om du behöver **add clustered column chart** till en PowerPoint‑presentation programatiskt, erbjuder Aspose.Slides for Java ett rent, fullt hanterat API som låter dig skapa, konfigurera och validera diagram utan att någonsin öppna PowerPoint. Oavsett om du bygger en rapporteringsmotor, en utbildningsapp eller en realtids‑instrumentpanel, guidar den här handledningen dig genom varje steg – från bibliotekskonfiguration till att spara den färdiga presentationen.
@@ -251,17 +246,8 @@ A: Java‑versionen är plattformsoberoende och körs på Windows, Linux och mac
 **Testat med:** Aspose.Slides for Java 25.4  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Skapa och validera diagramlayouter i PowerPoint med Aspose.Slides för Java | SEO‑optimerad guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Hur man lägger till och konfigurerar diagram i presentationer med Aspose.Slides för Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

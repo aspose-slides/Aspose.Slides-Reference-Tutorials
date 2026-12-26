@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA-macro's uit PowerPoint verwijderen met Aspose.Slides voor Python (stap-voor-staphandleiding)
 
 ## Invoering
@@ -143,11 +138,3 @@ Je hebt succesvol geleerd hoe je VBA-macro's uit PowerPoint-presentaties verwijd
 - **Gratis proefperiode**: [Begin hier](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

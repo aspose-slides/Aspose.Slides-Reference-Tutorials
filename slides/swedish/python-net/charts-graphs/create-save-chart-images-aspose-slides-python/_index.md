@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar diagrambilder med Aspose.Slides i Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -174,11 +169,3 @@ A5: Aspose.Slides stöder export av presentationer i olika format som PDF, XPS e
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Python](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Sida med utgåvor](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

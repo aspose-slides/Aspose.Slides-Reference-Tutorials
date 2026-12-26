@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok hozzáadása és validálása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -197,11 +192,3 @@ Készen állsz, hogy magasabb szintre emeld a prezentációs készségeidet? Mer
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Szerezd meg az ideiglenes jogosítványodat](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose.Slides támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

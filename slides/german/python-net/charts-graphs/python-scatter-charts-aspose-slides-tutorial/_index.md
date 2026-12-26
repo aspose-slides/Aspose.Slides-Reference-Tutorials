@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Streudiagramme in PowerPoint mit Python und Aspose.Slides an
 
 Visuell ansprechende Präsentationen sind entscheidend für die effektive Vermittlung datenbasierter Erkenntnisse. Mit dem Aufkommen der Datenvisualisierung ist die Integration dynamischer Diagramme wie Streudiagramme in Ihre Präsentationen dank Tools wie Aspose.Slides für Python so einfach wie nie zuvor. Dieses Tutorial führt Sie durch die Erstellung und Anpassung von Streudiagrammen in PowerPoint-Präsentationen mit Python.
@@ -203,11 +198,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python Stre
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Tutorial sind Sie auf dem besten Weg, dynamische und optisch ansprechende Präsentationen mit Python und Aspose.Slides zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

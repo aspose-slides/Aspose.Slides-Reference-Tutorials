@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Mastering Aspose.Slides .NET: Hämta och hantera effektiva textramformatdata i PowerPoint\n\n## Introduktion\nVill du automatisera extraheringen och hanteringen av textramegenskaper i dina PowerPoint-bilder? **Aspose.Slides för .NET** gör den här uppgiften enkel. I den här handledningen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

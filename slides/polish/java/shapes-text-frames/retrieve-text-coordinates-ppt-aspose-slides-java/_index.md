@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie współrzędnych części tekstu w slajdach programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -146,11 +141,3 @@ Pobieranie współrzędnych części tekstu za pomocą Aspose.Slides dla Java um
 - **Pobierać:** Pobierz bibliotekę z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Zakup i licencjonowanie:** Dowiedz się więcej o zakupie i licencjonowaniu na stronie [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** Rozpocznij bezpłatny okres próbny z [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

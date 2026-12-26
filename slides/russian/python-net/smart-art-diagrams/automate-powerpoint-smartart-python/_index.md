@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте создание и изменение PowerPoint SmartArt с помощью Python с помощью Aspose.Slides
 ## Введение
 Хотите улучшить презентации PowerPoint, автоматизировав графику SmartArt? Это руководство проведет вас через использование Aspose.Slides для Python, мощной библиотеки, которая упрощает автоматизацию Microsoft Office. К концу этого руководства вы будете знать, как с легкостью добавлять и изменять узлы в диаграммах SmartArt.
@@ -135,11 +130,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

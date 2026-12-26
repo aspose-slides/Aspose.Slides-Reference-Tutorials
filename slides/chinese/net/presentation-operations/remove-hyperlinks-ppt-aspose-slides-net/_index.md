@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中删除超链接
 
 ## 介绍
@@ -165,11 +160,3 @@ Aspose.Slides 还可以与其他系统（例如文档管理平台）无缝集成
 - **免费试用：** 从免费试用开始 [下载页面](https://releases.aspose.com/slides/net/)
 - **临时执照：** 获取临时执照 [Aspose 许可](https://purchase.aspose.com/temporary-license/)
 - **支持：** 提出问题并获得支持 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션에 디렉토리를 효율적으로 관리하고 이미지 모양을 추가하세요
 
 ## 소개
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **지원하다:** 커뮤니티 지원에 액세스하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼은 Aspose.Slides for .NET을 사용하여 디렉터리를 관리하고 프레젠테이션을 개선하는 데 필요한 실질적인 기술을 익히는 것을 목표로 합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

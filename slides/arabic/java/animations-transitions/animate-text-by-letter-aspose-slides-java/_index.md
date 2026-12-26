@@ -55,10 +55,6 @@ url: /ar/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك النص حرفًا بحرف في Java باستخدام Aspose.Slides
 
 إنشاء عروض تقديمية جذابة أمر أساسي في بيئة الأعمال سريعة الخطى اليوم، و**كيفية تحريك النص** بفعالية يمكن أن تجعل شرائحك تبرز. في هذا البرنامج التعليمي ستكتشف كيفية تحريك النص حرفًا بحرف بحيث يظهر كل حرف بعد الآخر، مما يمنح عروضك مظهرًا مصقولًا واحترافيًا.
@@ -272,10 +268,3 @@ presentation.save(outFilePath, SaveFormat.Pptx);
 - [Aspose Slides Maven Dependency – Animate PowerPoint with Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Save PowerPoint with Animation Using Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

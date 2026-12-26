@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create and Customize Presentations Using Aspose.Slides for Java: A Beginner's Guide
 
 ## Introduction
@@ -212,12 +207,3 @@ A5: Use the `setTransitionType` method on slides to apply different transition e
 - **Documentation**: [Aspose.Slides for Java Reference](https://reference.aspose.com/slides/java/)
 - **Download**: [Latest Version](https://releases.aspose.com/slides/java/)
 - **License Information**: [Acquire a License](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

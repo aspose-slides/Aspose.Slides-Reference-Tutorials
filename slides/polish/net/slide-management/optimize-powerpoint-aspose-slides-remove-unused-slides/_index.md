@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć nieużywane slajdy wzorcowe i układowe w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -177,11 +172,3 @@ Rozważ zapoznanie się z innymi funkcjami biblioteki Aspose.Slides, aby jeszcze
 - **Forum wsparcia:** [Dołącz do społeczności](https://forum.aspose.com/c/slides/11)
 
 Gotowy na optymalizację prezentacji PowerPoint? Zacznij od wdrożenia tych rozwiązań z Aspose.Slides dla .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

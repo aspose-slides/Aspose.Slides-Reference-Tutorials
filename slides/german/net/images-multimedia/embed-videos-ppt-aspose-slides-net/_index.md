@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Videos in PowerPoint-Präsentationen mit Aspose.Slides für .NET ein
 
 ## Einführung
@@ -184,11 +179,3 @@ A5: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/
 - **Unterstützung**: Nehmen Sie an Diskussionen teil oder stellen Sie Fragen auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Begeben Sie sich noch heute auf die Reise zur Automatisierung und Verbesserung von PowerPoint-Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

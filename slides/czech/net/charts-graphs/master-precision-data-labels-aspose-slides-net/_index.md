@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí přesnosti popisků dat v grafech PowerPointu s Aspose.Slides .NET
 
 ## Zavedení
@@ -162,11 +157,3 @@ Aspose nabízí integrace pro cloudová úložiště, které si můžete prohlé
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost o jednu](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

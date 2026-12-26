@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich rechteckige Koordinaten des Absatzes in Java-Folien
-
 
 ## Einführung in das Abrufen rechteckiger Koordinaten eines Absatzes in Aspose.Slides für Java
 
@@ -120,11 +113,3 @@ Weitere Codebeispiele und eine ausführliche Dokumentation zu Aspose.Slides für
 ### Benötige ich eine Lizenz, um Aspose.Slides für Java zu verwenden?
 
 Ja, Sie benötigen in der Regel eine gültige Lizenz, um Aspose.Slides für Java in einer Produktionsumgebung zu verwenden. Sie erhalten eine Lizenz auf der Aspose-Website. Möglicherweise wird jedoch eine Testversion zu Test- und Evaluierungszwecken angeboten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

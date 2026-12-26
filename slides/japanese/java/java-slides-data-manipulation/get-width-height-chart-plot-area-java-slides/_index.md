@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートプロットエリアから幅と高さを取得する
-
 
 ## 導入
 
@@ -117,12 +110,3 @@ finally
 ### Aspose.Slides for Java について詳しく知るにはどうすればよいですか?
 
 Aspose.Slides for Javaのドキュメントページでは、詳細なドキュメントとサンプルをご覧いただけます。 [ここ](https://reference。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

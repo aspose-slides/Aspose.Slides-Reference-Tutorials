@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 掌握有效的灯光设备数据
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides 主要支持 C# 等 .NET 语言。不过，我们也提供 Java �
 访问支持论坛 [这里](https://forum。aspose.com/c/slides/11).
 ### 我可以购买 Aspose.Slides for .NET 的临时许可证吗？
 是的，您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

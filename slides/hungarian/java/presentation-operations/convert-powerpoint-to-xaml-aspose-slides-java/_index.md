@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PowerPoint prezentációkat XAML-be Aspose.Slides Java használatával modern felhasználói felület fejlesztéséhez
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Részletesebb információkért és támogatásért:
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval az Aspose.Slides képességeinek teszteléséhez.
 - **Ideiglenes engedély**Szerezzen be ideiglenes engedélyt hosszabb távú használatra.
 - **Támogatás**Látogassa meg a [Aspose fórumok](https://forum.aspose.com/c/slides/11) közösségi és szakmai segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

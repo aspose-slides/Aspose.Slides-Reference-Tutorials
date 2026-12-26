@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Membuat Presentasi PowerPoint yang Dinamis
 
 ## Perkenalan
@@ -217,11 +212,3 @@ A: Ya, Aspose.Slides adalah pustaka mandiri yang tidak memerlukan instalasi Micr
 
 **T: Bagaimana cara menangani presentasi besar secara efisien?**
 A: Memanfaatkan teknik manajemen memori dan mengoptimalkan konten slide untuk meningkatkan kinerja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

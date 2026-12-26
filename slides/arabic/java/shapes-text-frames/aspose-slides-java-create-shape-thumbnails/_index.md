@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور مصغرة للأشكال في جافا باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 يُمكن أن يُحسّن إنشاء تمثيلات مرئية لشرائح PowerPoint من سهولة الوصول إلى عرضك التقديمي واستخدامه، خاصةً عند الحاجة إلى صور مصغّرة أو معاينات. يستكشف هذا البرنامج التعليمي كيفية إنشاء صورة مصغّرة لشكل داخل شريحة PowerPoint باستخدام مكتبة Aspose.Slides القوية لـ Java.
@@ -164,11 +159,3 @@ try {
 - [معلومات عن النسخة التجريبية المجانية](https://releases.aspose.com/slides/java/)
 - [تفاصيل الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

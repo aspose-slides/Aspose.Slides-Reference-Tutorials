@@ -50,10 +50,6 @@ url: /zh/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven：掌握 Java 中的高级幻灯片动画
 
 在当今快速发展的演示世界中，学习 **how to add animation** 使用 Aspose Slides Maven 能让您无需与底层 API 斗争，就能打造引人注目的幻灯片效果。无论您是在制作教育讲座、产品演示，还是高风险的投资者路演，恰当的动画都能让观众保持专注并提升信息记忆。本指南将带您使用 **Aspose.Slides** for Java 与 **Maven**，快速可靠地创建、定制和保存高级幻灯片动画。
@@ -337,10 +333,3 @@ A: 示例针对 Aspose.Slides 25.4（jdk16），但早期的 24.x 版本也支
 - [使用 Aspose.Slides for Java 为 PowerPoint 图表添加动画 – 步骤指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [添加飞入动画 PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [创建动态 PowerPoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

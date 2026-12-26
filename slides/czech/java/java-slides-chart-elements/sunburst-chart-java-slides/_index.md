@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunburst graf v Javě Slides
-
 
 ## Úvod do Sunburst Chart v Javě - Slides s Aspose.Slides
 
@@ -176,11 +169,3 @@ Chcete-li do grafu Sunburst přidat popisky, můžete nastavit formát popisků 
 ### Je možné vytvářet interaktivní Sunburst grafy s hypertextovými odkazy?
 
 Ano, interaktivní grafy Sunburst s hypertextovými odkazy můžete vytvářet přidáním hypertextových odkazů na konkrétní prvky nebo segmenty grafu. Podrobnosti o přidávání hypertextových odkazů naleznete v dokumentaci k Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

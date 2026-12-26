@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató rajzsegédvonalak hozzáadásához PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -158,11 +153,3 @@ V: Igen, támogatja a különféle formátumokat, például a PDF-et és a képe
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével jó úton haladsz afelé, hogy elsajátítsd a rajzsegédvonalak PowerPointban való hozzáadásának művészetét az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

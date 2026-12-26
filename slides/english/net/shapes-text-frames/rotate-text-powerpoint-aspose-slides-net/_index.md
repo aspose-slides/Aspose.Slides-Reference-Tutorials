@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Rotate Text in PowerPoint Using Aspose.Slides for .NET
 
 ## Introduction
@@ -204,11 +199,3 @@ A5: Explore the comprehensive documentation and community forums for in-depth gu
 - **Support**: [Community Support Forum](https://forum.aspose.com/c/slides/11)
 
 Explore these resources to deepen your understanding and enhance your presentations using Aspose.Slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

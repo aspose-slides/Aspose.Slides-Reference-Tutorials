@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте цвет к точкам данных в слайдах Java
-
 
 ## Введение в добавление цвета к точкам данных в слайдах Java
 
@@ -125,11 +118,3 @@ finally
 ### Где я могу найти больше примеров и документации?
 
 Больше примеров и подробную документацию по использованию Aspose.Slides для Java можно найти на сайте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) веб-сайт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

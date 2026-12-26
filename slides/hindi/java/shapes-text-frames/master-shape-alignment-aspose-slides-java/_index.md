@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों में आकार संरेखण में महारत हासिल करें
 प्रभावी संचार के लिए आकर्षक प्रस्तुतिकरण बनाना महत्वपूर्ण है। एक आम चुनौती स्लाइड्स को पेशेवर और व्यवस्थित दिखाने के लिए आकृतियों को सटीक रूप से संरेखित करना है। यह ट्यूटोरियल आपको PowerPoint प्रस्तुतियों में आकृतियों को कुशलतापूर्वक बनाने और संरेखित करने के लिए जावा के लिए Aspose.Slides का उपयोग करने के बारे में बताता है।
 
@@ -195,11 +190,3 @@ Aspose.Slides for Java के साथ शेप अलाइनमेंट �
 - "आकार संरेखण पावरपॉइंट"
 - "Aspose.Slides जावा ट्यूटोरियल"
 - "जावा प्रेजेंटेशन लाइब्रेरी"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

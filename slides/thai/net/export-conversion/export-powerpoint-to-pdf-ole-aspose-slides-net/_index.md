@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งออกการนำเสนอ PowerPoint ไปยัง PDF ด้วยข้อมูล OLE ที่ฝังไว้โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // รับประกันว่าแบ�
 // บันทึกการนำเสนอเป็น PDF ที่มีข้อมูล OLE
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

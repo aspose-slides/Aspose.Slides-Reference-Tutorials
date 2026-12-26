@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Sunumlarında Ana Tablo Manipülasyonu
 
 ## giriiş
@@ -208,11 +203,3 @@ Başlamaya hazır mısınız? Bu çözümleri bir sonraki projenizde uygulamaya 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, sunumlarınızı Aspose.Slides for Java ile geliştirmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh định dạng ngày tháng trên trục danh mục trong biểu đồ bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -254,11 +249,3 @@ A3: Có, bạn có thể tích hợp nó với các hệ thống như Excel ho�
 - "Tùy chỉnh định dạng ngày tháng trong biểu đồ"
 - "Aspose.Slides cho .NET"
 - "Hướng dẫn tùy chỉnh biểu đồ"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

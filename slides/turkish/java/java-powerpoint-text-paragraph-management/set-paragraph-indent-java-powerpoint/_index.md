@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Paragraf Girintisini Ayarlama
 
 ## giriiş
@@ -93,11 +87,3 @@ Buradan indirebilirsiniz [Burada](https://releases.aspose.com/slides/java/).
 Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https://releases.aspose.com/).
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Topluluk forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

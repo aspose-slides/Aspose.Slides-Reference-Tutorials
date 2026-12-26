@@ -11,11 +11,6 @@ url: /vi/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Biểu Đồ Vào Bản Trình Chiếu Sử Dụng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -273,11 +268,3 @@ Bạn đã học **cách thêm biểu đồ** vào bản trình chiếu Java, c�
 **Cập nhật lần cuối:** 2026-03-20  
 **Kiểm tra với:** Aspose.Slides cho Java 25.4 (JDK 16)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

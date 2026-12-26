@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kolumner i textram med Aspose.Slides för Java
 
 ## Introduktion
@@ -89,11 +83,3 @@ Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/slides/java/).
 ### Hur kan jag få teknisk support för Aspose.Slides för Java?
 Du kan söka stöd från samhället [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

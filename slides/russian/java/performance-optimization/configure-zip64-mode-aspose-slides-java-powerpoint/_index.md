@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка режима Zip64 для больших презентаций PowerPoint с помощью Aspose.Slides Java
 
 Управление большими презентациями PowerPoint может быть сложным из-за ограничений по размеру файла. Это руководство проведет вас через настройку режима Zip64 в ваших файлах PowerPoint с помощью Aspose.Slides для Java, гарантируя бесперебойную обработку даже самых больших презентаций.
@@ -140,11 +135,3 @@ A: Эффективно используйте блоки try-catch. Регис�
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Поэкспериментируйте с Aspose.Slides и раскройте весь потенциал своих презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

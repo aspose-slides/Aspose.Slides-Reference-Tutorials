@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animera serier i Java-presentationer
-
 
 ## Introduktion till animering av serier i Aspose.Slides för Java
 
@@ -133,11 +126,3 @@ Du kan förlänga loopen i steg 3 för att lägga till animationer för alla ser
 ### Hur kan jag anpassa animationens längd och fördröjning?
 
 Du kan anpassa animationens längd och fördröjning genom att ställa in egenskaper för animationseffekterna. Se dokumentationen för Aspose.Slides för Java för mer information om tillgängliga anpassningsalternativ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

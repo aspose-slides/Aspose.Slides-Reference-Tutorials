@@ -77,11 +77,6 @@ url: /el/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε διαγράμματα πίτας σε παρουσιάσεις Java χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -261,12 +256,3 @@ A: Ενσωματώστε το Aspose.Slides με μια πηγή δεδομέν
 - [Πώς να Προσθέσετε και να Διαμορφώσετε Διαγράμματα σε Παρουσιάσεις Χρησιμοποιώντας Aspose.Slides για Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Δημιουργία και Προσαρμογή Διαγραμμάτων σε Παρουσιάσεις Java Χρησιμοποιώντας Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Πώς να Δημιουργήσετε και να Διαμορφώσετε Παρουσιάσεις με Aspose.Slides Java: Οδηγός Βήμα‑Βήμα](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

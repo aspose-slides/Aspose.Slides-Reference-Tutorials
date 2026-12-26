@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα Λήψη εύρους σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Διάγραμμα Λήψη Εύρους σε Διαφάνειες Java
 
@@ -106,12 +99,3 @@ finally
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.Slides για Java στον ιστότοπο: [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le clonage et la personnalisation de diapositives avec Aspose.Slides Python
 
 Bienvenue dans le guide ultime pour définir la taille et le clonage des diapositives avec Aspose.Slides pour Python ! Si vous avez déjà eu du mal à conserver des dimensions cohérentes lors de la duplication de diapositives de présentation, ce tutoriel vous expliquera comment. Grâce à Aspose.Slides, vous pouvez garantir que vos diapositives clonées correspondent parfaitement à la taille de la source, offrant ainsi une expérience fluide pour toutes les tâches d'automatisation PowerPoint.
@@ -185,11 +180,3 @@ A5 : De nombreuses bibliothèques fonctionnent bien en tandem. Par exemple, uti
 - **Essai gratuit :** [Commencez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

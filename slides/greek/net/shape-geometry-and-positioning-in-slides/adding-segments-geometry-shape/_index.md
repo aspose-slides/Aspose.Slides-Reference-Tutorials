@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξειδίκευση στα Οπτικά - Προσθήκη Τμημάτων με το Aspose.Slides σε .NET
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Εξερευνήστε το [απόδειξη με έγγραφα](https://reference.aspose.com/slides/net/) για αναλυτικούς οδηγούς και παραδείγματα.
 ### Μπορώ να δοκιμάσω το Aspose.Slides δωρεάν πριν το αγοράσω;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

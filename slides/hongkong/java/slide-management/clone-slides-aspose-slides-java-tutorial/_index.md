@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在同一簡報中複製投影片
 
 在同一簡報中複製投影片可以節省您的時間和精力，尤其是在處理大型或複雜的簡報時。在本教程中，我們將指導您使用 Aspose.Slides for Java 複製投影片，這是一種以程式設計方式管理 PowerPoint 檔案的有效方法。
@@ -182,11 +177,3 @@ A：採用記憶體管理技術，大量處理，盡量減少冗餘操作。
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

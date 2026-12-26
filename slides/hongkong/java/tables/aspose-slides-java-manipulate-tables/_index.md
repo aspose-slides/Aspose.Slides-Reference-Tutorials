@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 簡報中的表格操作
 
 ## 介紹
@@ -208,11 +203,3 @@ pres.save(outputDir + "ModifiedTestTable_out.pptx", SaveFormat.Pptx);
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您可以開始使用 Aspose.Slides for Java 增強您的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

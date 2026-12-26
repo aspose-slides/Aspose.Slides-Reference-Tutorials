@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการตรวจสอบเค้าโครงแผนภูมิใน Java Slides
-
 
 ## การแนะนำการตรวจสอบเค้าโครงแผนภูมิใน Aspose.Slides สำหรับ Java
 
@@ -105,12 +98,3 @@ finally
 ### หากฉันต้องการแก้ไขคุณสมบัติแผนภูมิอื่น ๆ จะทำอย่างไร
 
 คุณสามารถเข้าถึงคุณสมบัติแผนภูมิต่างๆ และปรับแต่งตามความต้องการของคุณได้ สำรวจเอกสาร Aspose.Slides เพื่อดูข้อมูลที่ครอบคลุมเกี่ยวกับการจัดการแผนภูมิ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

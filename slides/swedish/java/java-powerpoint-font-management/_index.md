@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av Java PowerPoint-teckensnitt
 
 ## Introduktion
@@ -80,11 +74,3 @@ Lär dig hur du utför teckensnittsersättning i Java PowerPoint-presentationer 
 Lär dig formatera textramar i PowerPoint-presentationer i Java med Aspose.Slides för Java. Förbättra dina bilders visuella attraktionskraft utan ansträngning.
 ### [Effektiva textformatdata i Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Bemästra textstilmanipulation i Java PowerPoint-presentationer med Aspose.Slides för Java. Anpassa formateringen dynamiskt för effektfullt innehållsskapande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

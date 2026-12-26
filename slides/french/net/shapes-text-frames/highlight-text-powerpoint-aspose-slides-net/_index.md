@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment surligner du texte dans PowerPoint avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -139,11 +134,3 @@ A : Parcourez les formes de chaque diapositive et appliquez les `HighlightText` 
 - **Essai gratuit**: Essayez les fonctionnalités en téléchargeant depuis [le site des sorties](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**: Obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions sur [Forums Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

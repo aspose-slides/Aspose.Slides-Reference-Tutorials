@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti la visualizzazione delle diapositive delle note in PDF in Java Slides
-
 
 ## Introduzione alla conversione della visualizzazione diapositiva delle note in PDF in Java Slides
 
@@ -114,11 +107,3 @@ Sì, Aspose.Slides richiede una licenza valida per uso commerciale. È possibile
 ### Dove posso trovare ulteriore documentazione ed esempi?
 
 Puoi trovare documentazione completa ed esempi per Aspose.Slides per Java su [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

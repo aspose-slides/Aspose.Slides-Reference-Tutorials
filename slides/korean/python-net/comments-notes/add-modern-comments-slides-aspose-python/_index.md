@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드에 최신 주석을 추가하는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Slides의 멀티미디어 요소 추가나 슬라이드 생성 자동화 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 이러한 기술을 적용하여 현대적인 코멘터리 기능으로 프레젠테이션을 더욱 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń ochronę przed zapisem w slajdach Java
-
 
 ## Wprowadzenie do usuwania ochrony przed zapisem w slajdach Java
 
@@ -116,11 +109,3 @@ Tak, programowe usuwanie ochrony przed zapisem powinno być wykonywane ostrożni
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Slides dla Java?
 
 Dokumentację Aspose.Slides dla języka Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

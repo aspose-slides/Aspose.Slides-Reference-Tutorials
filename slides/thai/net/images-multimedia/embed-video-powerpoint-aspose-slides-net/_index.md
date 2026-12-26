@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการฝังวิดีโอในสไลด์ PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ using (Presentation pres = new Presentation())
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เมื่อคุณทำตามขั้นตอนเหล่านี้จนชำนาญแล้ว คุณก็พร้อมที่จะสร้างงานนำเสนอแบบไดนามิกและมัลติมีเดียโดยใช้ Aspose.Slides สำหรับ .NET เริ่มทดลองใช้ตั้งแต่วันนี้ และสัมผัสถึงความแตกต่างที่จะเกิดขึ้นกับการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

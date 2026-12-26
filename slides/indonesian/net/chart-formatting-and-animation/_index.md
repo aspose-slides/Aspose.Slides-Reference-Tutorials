@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan dan Animasi Bagan
-
 
 ## Perkenalan
 
@@ -43,11 +36,3 @@ Pelajari cara menambahkan animasi yang menarik ke elemen kategori bagan mengguna
 Pelajari cara menganimasikan rangkaian bagan menggunakan Aspose.Slides for .NET. Buat presentasi dinamis dengan visualisasi data yang menarik.
 ### [Menganimasikan Elemen Seri dalam Bagan](./animating-series-elements/)
 Pelajari cara menganimasikan rangkaian bagan menggunakan Aspose.Slides untuk .NET. Buat presentasi yang menarik dengan visual yang dinamis. Panduan ahli dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

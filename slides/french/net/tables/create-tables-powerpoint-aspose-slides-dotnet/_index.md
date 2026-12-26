@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des tableaux dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ Félicitations ! Vous savez maintenant comment créer et personnaliser des tabl
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage vers la maîtrise d'Aspose.Slides pour .NET et faites passer vos présentations au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

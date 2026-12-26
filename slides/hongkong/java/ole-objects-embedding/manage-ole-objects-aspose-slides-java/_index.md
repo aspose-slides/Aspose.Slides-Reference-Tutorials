@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 高效管理 PowerPoint 簡報中的 OLE 對象
 ## 介紹
 您是否為 PowerPoint 簡報中嵌入的二進位物件而苦惱？處理物件連結和嵌入 (OLE) 物件可能很複雜，但本教程簡化了該過程。我們將指導您利用 Aspose.Slides for Java 載入簡報、刪除嵌入的二進位檔案以及有效地計算 OLE 物件框架。
@@ -155,11 +150,3 @@ public static int GetOleObjectFrameCount(ISlideCollection slides) {
 - **免費試用**：https://releases.aspose.com/slides/java/
 - **臨時執照**：https://purchase.aspose.com/temporary-license/
 - **支援**：https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

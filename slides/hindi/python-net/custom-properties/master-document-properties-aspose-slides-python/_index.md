@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ दस्तावेज़ संपत्ति प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -161,11 +156,3 @@ A5: पर जाएँ [Aspose फ़ोरम](https://forum.aspose.com/c/slid
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 आज ही Python के लिए Aspose.Slides में महारत हासिल करने की अपनी यात्रा शुरू करें और PowerPoint प्रस्तुतियों को संभालने के तरीके में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

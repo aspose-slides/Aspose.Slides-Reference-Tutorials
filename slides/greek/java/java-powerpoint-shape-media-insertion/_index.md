@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή σχημάτων και μέσων σε Java PowerPoint
-
 
 ## Εισαγωγή
 
@@ -61,11 +54,3 @@
 Μάθετε πώς να ενσωματώνετε απρόσκοπτα περιεχόμενο βίντεο σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Δημιουργήστε τις διαφάνειές σας με στοιχεία πολυμέσων για να προσελκύσετε το κοινό σας.
 ### [Προσθήκη καρέ βίντεο από πηγή ιστού στο PowerPoint](./add-video-frame-web-source-powerpoint/)
 Μάθετε πώς να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint προσθέτοντας καρέ βίντεο από διαδικτυακές πηγές χρησιμοποιώντας το Aspose.Slides για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

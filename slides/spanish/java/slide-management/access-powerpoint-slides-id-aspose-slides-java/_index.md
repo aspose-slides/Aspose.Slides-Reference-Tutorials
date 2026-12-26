@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder a diapositivas de PowerPoint por ID con Aspose.Slides Java: una guía completa
 
 ### Introducción
@@ -144,11 +139,3 @@ Para más información y recursos:
 - **Foro de soporte**: [Soporte de diapositivas de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Adopte el poder de Aspose.Slides para Java y agilice sus tareas de gestión de presentaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí rozvržení snímků s Aspose.Slides .NET: Kompletní průvodce pro vývojáře
 
 ## Zavedení
@@ -232,11 +227,3 @@ A2: Mezi běžné problémy patří chybějící typy rozvržení ve vašich hla
 
 **Otázka 3: Jak mám zpracovat různá rozvržení snímků pro různé části prezentace?**
 A3: Použijte Aspose.Slides k programovému výběru a použití vhodných typů rozvržení na základě požadavků sekcí, čímž zajistíte konzistentní formátování v celé prezentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

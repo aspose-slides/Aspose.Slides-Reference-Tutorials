@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm và xóa phụ đề video trong Aspose.Slides .NET: Hướng dẫn toàn diện
 
 Trong kỷ nguyên số ngày nay, việc thu hút sự chú ý của khán giả trong các bài thuyết trình quan trọng hơn bao giờ hết. Thêm phụ đề vào video trong slide có thể tăng cường đáng kể sự tương tác và khả năng truy cập. Cho dù bạn là nhà phát triển hay nhà thiết kế bài thuyết trình, việc thành thạo quản lý phụ đề video với Aspose.Slides cho .NET là điều cần thiết.
@@ -192,11 +187,3 @@ A5: Mặc dù Aspose.Slides xử lý các tệp lớn một cách hiệu quả, 
 - **Mua giấy phép**: [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

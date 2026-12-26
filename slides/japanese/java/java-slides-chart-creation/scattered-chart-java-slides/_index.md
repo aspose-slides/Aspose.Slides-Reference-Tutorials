@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの散布図
-
 
 ## Aspose.Slides for Java の散布図入門
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Aspose.Slides for Java のドキュメントで、さらに多くのカスタマイズ オプションを自由に調べてください。
 
 交換を忘れずに `"Your Document Directory"` プレゼンテーションを保存する実際のパスを入力します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

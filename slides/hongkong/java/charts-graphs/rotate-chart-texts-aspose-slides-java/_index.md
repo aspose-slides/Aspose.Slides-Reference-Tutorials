@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中旋轉圖表文字：綜合指南
 
 ## 介紹
@@ -172,11 +167,3 @@ A5：處理 `Presentation` 物件並以較小的區塊處理資料以優化記�
 - **支援**： [Aspose 幻燈片論壇](https://forum.aspose.com/c/slides/11)
 
 準備好開始改變您的簡報了嗎？深入了解 Aspose.Slides 並解鎖資料視覺化的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

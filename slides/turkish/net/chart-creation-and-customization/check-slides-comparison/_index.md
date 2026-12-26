@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumdaki Slaytları Karşılaştır
-
 
 ## Sunum İçinde Slaytları Karşılaştırmaya Giriş
 
@@ -151,11 +144,3 @@ Kolay paylaşım ve dokümantasyon için karşılaştırma raporlarını PDF, DO
 ### Sunum karşılaştırmasının performansını optimize etmek için herhangi bir en iyi uygulama var mı?
 
 Evet, verimli algoritmalar uygulamak ve bellek kullanımını yönetmek, sunum karşılaştırmasının performansını optimize etmenin anahtarıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

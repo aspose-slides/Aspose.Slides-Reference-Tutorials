@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammengesetzte geometrische Formen in Präsentationen beherrschen
 
 ## Einführung
@@ -92,11 +86,3 @@ Ja, Sie können Aspose.Slides für .NET mit dem [kostenlose Testversion](https:/
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung und Hilfe der Gemeinschaft.
 ### F: Kann ich eine temporäre Lizenz erwerben?
 Ja, Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

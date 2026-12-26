@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunum Korumasını Kontrol Etme
-
 
 ## Java Slaytlarında Sunum Korumasını Kontrol Etmeye Giriş
 
@@ -121,11 +114,3 @@ Bir sunumun koruma parolasını unutursanız, onu kurtarmanın yerleşik bir yol
 ### Aspose.Slides for Java en son PowerPoint dosya formatlarıyla uyumlu mudur?
 
 Evet, Aspose.Slides for Java, .pptx dosyaları da dahil olmak üzere en son PowerPoint dosya formatlarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını Duyarlı HTML'ye Dönüştürün
 
 ## giriiş
@@ -162,11 +157,3 @@ A: Kesinlikle! Duyarlı HTML içeriğinizi ihtiyaç duyduğunuz şekilde biçiml
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Dinamik, duyarlı web sunumları oluşturma yolculuğunuza bugün Aspose.Slides for Java ile başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

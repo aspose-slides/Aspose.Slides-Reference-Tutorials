@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Teks Footer dalam Presentasi Menggunakan Aspose.Slides untuk Java
 
 Dalam lingkungan bisnis yang kompetitif saat ini, menyusun presentasi profesional sangatlah penting. Footer bermerek dapat menyempurnakan presentasi Anda dengan menyediakan informasi kontak atau catatan sesi. Jika Anda menggunakan Java untuk mengotomatiskan proses ini dengan Aspose.Slides, menyiapkan footer tidak pernah semudah ini. Tutorial ini akan memandu Anda dalam menerapkan fungsionalitas "Set Footer Text" di Aspose.Slides untuk Java.
@@ -184,11 +179,3 @@ A5: Jelajahi yang komprehensif [Dokumentasi Aspose.Slides](https://reference.asp
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang setelah Anda dibekali dengan pengetahuan ini, mengapa tidak mulai menyiapkan footer presentasi Anda hari ini? Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

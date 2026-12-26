@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do węzłów podrzędnych w SmartArt za pomocą Java
 
 ## Wstęp
@@ -89,11 +83,3 @@ Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/te
 Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/slides/java/).
 ### Jakie jest najlepsze środowisko IDE do tworzenia aplikacji z użyciem Aspose.Slides dla języka Java?
 IntelliJ IDEA i Eclipse to popularne środowiska IDE, które dobrze współpracują z Aspose.Slides dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

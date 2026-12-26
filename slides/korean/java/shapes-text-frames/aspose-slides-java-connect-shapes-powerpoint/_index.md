@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: PowerPoint에서 도형 연결하기
 
 **소개**
@@ -156,11 +151,3 @@ A5: 파일 경로가 올바른지 확인하고 저장 작업 중에 권한 문�
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 다운로드](https://releases.aspose.com/slides/java/).
 - **임시 면허**: 다음을 통해 신청하세요. [이 링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에서 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

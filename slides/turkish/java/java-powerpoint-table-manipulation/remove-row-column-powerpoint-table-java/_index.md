@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint Tablosunda Satır veya Sütunu Kaldırma
 
 ## giriiş
@@ -82,11 +76,3 @@ Ayrıntılı dokümantasyon ve örnekler şu adreste bulunabilir: [Java belgeler
 Evet, Aspose.Slides güçlü özellikleri ve performansı nedeniyle PowerPoint görevlerini otomatikleştirmek için kurumsal ortamlarda yaygın olarak kullanılır.
 ### Satın almadan önce Aspose.Slides'ı deneyebilir miyim?
 Evet, Aspose.Slides'ın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

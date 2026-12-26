@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-properties-management/access-built-in-properties-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Built-in Properties in PowerPoint
 
 ## Introduction
@@ -109,11 +103,3 @@ Yes, besides built-in properties, you can also retrieve and modify custom proper
 Yes, you can find comprehensive documentation and access support forums on the [Aspose website](https://reference.aspose.com/slides/java/).
 ### Is there a trial version available for Aspose.Slides for Java?
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

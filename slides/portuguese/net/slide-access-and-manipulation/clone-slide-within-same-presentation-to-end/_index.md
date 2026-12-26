@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplicar slide até o final da apresentação existente
-
 
 ## Introdução ao Aspose.Slides para .NET
 
@@ -104,11 +97,3 @@ Sim, o Aspose.Slides suporta vários formatos do PowerPoint, incluindo PPT, PPTX
 ### Posso modificar o conteúdo do slide usando o Aspose.Slides?
 
 Com certeza! O Aspose.Slides permite não apenas duplicar slides, mas também manipular seu conteúdo, como texto, imagens, formas e animações, programaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

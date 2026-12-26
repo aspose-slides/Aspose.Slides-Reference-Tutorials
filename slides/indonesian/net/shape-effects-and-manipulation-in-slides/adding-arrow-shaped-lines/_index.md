@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Garis Berbentuk Panah ke Slide Presentasi menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -87,11 +81,3 @@ Jelajahi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/) untuk i
 Ya, Anda dapat mencoba Aspose.Slides dengan uji coba gratis. Unduh [Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Kunjungi komunitas [forum](https://forum.aspose.com/c/slides/11) untuk bantuan atau pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

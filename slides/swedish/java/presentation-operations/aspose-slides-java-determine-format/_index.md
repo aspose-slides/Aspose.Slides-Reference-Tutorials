@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bestäm presentationsfilformat med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -162,11 +157,3 @@ Du har nu kunskapen för att bestämma presentationsfilformat med hjälp av Aspo
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad att utforska Aspose.Slides vidare och utnyttja dess fulla potential i dina Java-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

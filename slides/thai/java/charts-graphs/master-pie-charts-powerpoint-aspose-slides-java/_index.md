@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งแผนภูมิวงกลมใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -189,11 +184,3 @@ A3: เพิ่มประสิทธิภาพการจัดการ�
 
 **คำถามที่ 4: สามารถส่งออกแผนภูมิวงกลมไปยังรูปแบบอื่นได้หรือไม่**
 A4: ใช่ Aspose.Slides รองรับการส่งออกแผนภูมิเป็นรูปแบบรูปภาพและเอกสารต่างๆ เพื่อความเข้ากันได้ที่กว้างขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

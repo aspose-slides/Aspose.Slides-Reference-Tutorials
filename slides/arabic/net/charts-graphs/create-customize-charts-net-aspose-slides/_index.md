@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء المخططات وتخصيصها في عروض .NET التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -190,11 +185,3 @@ pres.Save(dataDir + "SetPresetNumberFormat_out.pptx", SaveFormat.Pptx);
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، أنت جاهز تمامًا للبدء باستخدام Aspose.Slides لإنشاء عروض تقديمية احترافية بمخططات ديناميكية في .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

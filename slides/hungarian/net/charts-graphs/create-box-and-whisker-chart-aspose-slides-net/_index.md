@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk doboz-és-száldiagramot PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Biztosítsa a `dataDir` A path pontos és elérhető az alkalmazás végrehajtá
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Szerezzen ingyenes ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

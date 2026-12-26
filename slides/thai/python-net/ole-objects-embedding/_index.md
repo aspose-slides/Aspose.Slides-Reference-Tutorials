@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับวัตถุ PowerPoint OLE และเนื้อหาที่ฝังตัวสำหรับ Aspose.Slides Python
 
 บทช่วยสอนเกี่ยวกับอ็อบเจกต์ OLE ของเราสาธิตวิธีการทำงานกับเนื้อหาที่ฝังไว้ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python คำแนะนำที่ครอบคลุมเหล่านี้ครอบคลุมถึงการแทรกสเปรดชีต Excel เอกสาร Word และประเภทไฟล์อื่นๆ เป็นอ็อบเจกต์ที่ฝังไว้ การจัดการไฟล์ที่เชื่อมโยง และการควบคุมพฤติกรรมของอ็อบเจกต์ด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ในทางปฏิบัติสำหรับสถานการณ์การฝังทั่วไป ช่วยให้คุณสร้างงานนำเสนอที่มีเนื้อหาสมบูรณ์ซึ่งผสานรวมเนื้อหาจากหลายแหล่งได้อย่างราบรื่น
@@ -47,11 +42,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

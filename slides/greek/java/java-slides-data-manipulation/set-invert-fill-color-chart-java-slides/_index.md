@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γραφήματος χρωμάτων αντιστροφής γεμίσματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στο γράφημα χρωμάτων ορισμού αντιστροφής γεμίσματος σε διαφάνειες Java
 
@@ -161,11 +154,3 @@ if (pres != null) pres.dispose();
 ### Μπορώ να αποθηκεύσω το γράφημα σε διαφορετικές μορφές;
 
 Ναι, μπορείτε να αποθηκεύσετε το γράφημα σε διαφορετικές μορφές χρησιμοποιώντας το Aspose.Slides για Java. Στο παράδειγμα κώδικα που παρέχεται, αποθηκεύσαμε την παρουσίαση ως αρχείο PPTX. Μπορείτε να χρησιμοποιήσετε διαφορετικές μορφές `SaveFormat` επιλογές για να το αποθηκεύσετε σε άλλες μορφές όπως PDF, PNG ή SVG, ανάλογα με τις απαιτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

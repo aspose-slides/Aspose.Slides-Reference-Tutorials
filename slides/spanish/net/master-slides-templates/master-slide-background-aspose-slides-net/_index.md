@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar el fondo de una diapositiva maestra en PowerPoint con Aspose.Slides para .NET: una guía completa
 
 ## Introducción
@@ -136,11 +131,3 @@ Ya domina la configuración del fondo de la diapositiva maestra con Aspose.Slide
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Ahora que cuenta con este conocimiento, siga adelante y aplique estas técnicas a su próximo proyecto de presentación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

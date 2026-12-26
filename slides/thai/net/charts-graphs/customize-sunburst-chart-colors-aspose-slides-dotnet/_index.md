@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งสีของแผนภูมิ Sunburst ใน .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ A: ใช่ Aspose.Slides เป็นแบบข้ามแพลตฟอ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จาก Aspose.Slides สำหรับ .NET จะช่วยให้คุณปลดล็อกศักยภาพใหม่ๆ ในการนำเสนอและแสดงภาพข้อมูล ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

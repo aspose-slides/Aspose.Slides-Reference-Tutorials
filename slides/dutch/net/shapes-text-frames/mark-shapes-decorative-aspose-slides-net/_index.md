@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen als decoratief markeren in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -154,11 +149,3 @@ Waarom probeert u deze oplossing niet eens te implementeren in uw volgende prese
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip te verdiepen en je vaardigheden met Aspose.Slides voor .NET te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

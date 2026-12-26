@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Huni Grafiği
-
 
 ## Java Slaytlarında Huni Grafiğine Giriş
 
@@ -152,11 +145,3 @@ Standart Java istisna işleme mekanizmalarını kullanarak hataları ve istisnal
 ### Aspose.Slides for Java için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Java için Aspose.Slides'ı kullanma hakkında daha fazla örnek ve ayrıntılı belgeler bulabilirsiniz [belgeleme](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

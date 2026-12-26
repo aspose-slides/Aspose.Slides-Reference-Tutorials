@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e personalize gráficos em apresentações Java usando Aspose.Slides
 
 ## Introdução
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Gerenciamento de memória**: Descarte de `Presentation` objetos prontamente para liberar recursos.
 - **Otimizar o carregamento do gráfico**: Carregue somente elementos essenciais do gráfico na memória, se possível.
 - **Processamento em lote**: Ao processar várias apresentações, considere processá-las em lotes para gerenciar o consumo de recursos de forma eficaz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

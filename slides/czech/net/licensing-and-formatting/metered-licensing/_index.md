@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Využití měřených licencí
-
 
 ## Zavedení
 
@@ -122,11 +115,3 @@ Chcete-li zakoupit licenci, navštivte obchod Aspose na adrese [tento odkaz](htt
 
 ### Existuje fórum pro podporu a diskuzi k Aspose.Slides?
 Ano, podporu a diskuze můžete najít na fóru Aspose.Slides na adrese [tento odkaz](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

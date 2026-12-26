@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa di presentazioni con la stampante predefinita in Aspose.Slides
 
 ## Introduzione
@@ -59,11 +53,3 @@ Esplora la documentazione [Qui](https://reference.aspose.com/slides/net/) per es
 Sì, puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/) per test e valutazione.
 ### Come posso ottenere assistenza o entrare in contatto con la community di Aspose.Slides?
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per porre domande, condividere opinioni e mettersi in contatto con altri sviluppatori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

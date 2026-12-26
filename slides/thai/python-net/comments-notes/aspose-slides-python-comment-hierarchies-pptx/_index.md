@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ลำดับชั้นความคิดเห็นใน PPTX ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราวของคุณ](https://purchase.aspose.com/temporary-license/)
 
 ด้วยคู่มือนี้ คุณก็พร้อมที่จะเรียนรู้การจัดการความคิดเห็นใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

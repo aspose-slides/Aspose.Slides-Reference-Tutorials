@@ -63,10 +63,6 @@ url: /ru/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение создания ворончатой диаграммы в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -372,11 +368,3 @@ A: Временная лицензия достаточна для оценки;
 - [Как добавить диаграмму в PowerPoint с помощью Aspose.Slides for Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: полное руководство](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Добавление анимации к диаграмме PowerPoint с помощью Aspose.Slides for Java — пошаговое руководство](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

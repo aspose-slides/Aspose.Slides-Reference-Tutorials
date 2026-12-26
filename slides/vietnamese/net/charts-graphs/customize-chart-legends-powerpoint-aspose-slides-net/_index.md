@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tùy chọn chú giải tùy chỉnh trong biểu đồ PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Tùy chỉnh chú giải biểu đồ bằng Aspose.Slides cho .NET có thể c�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng các tính năng của Aspose.Slides for .NET, bạn có thể biến các bài thuyết trình PowerPoint của mình thành các màn hình động và nhiều thông tin. Hãy bắt đầu thử nghiệm ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

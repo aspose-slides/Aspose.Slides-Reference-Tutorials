@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Anpassung von Bilderrahmen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -184,11 +179,3 @@ Bereit, dieses Wissen in die Praxis umzusetzen? Setzen Sie diese Techniken in Ih
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट अक्ष शीर्षक घुमाएँ: एक चरण-दर-चरण मार्गदर्शिका
 ## परिचय
 दृश्य रूप से आकर्षक प्रस्तुतियाँ बनाने में अक्सर आपके डेटा की कहानी को बेहतर ढंग से व्यक्त करने के लिए चार्ट को अनुकूलित करना शामिल होता है। एक आम चुनौती चार्ट अक्ष शीर्षकों के अभिविन्यास को समायोजित करना है, खासकर जब सीमित स्थान से निपटना हो या किसी विशिष्ट डिज़ाइन सौंदर्य के लिए लक्ष्य बनाना हो। यह ट्यूटोरियल इस बात पर केंद्रित है कि आप .NET के लिए Aspose.Slides का उपयोग करके चार्ट अक्ष शीर्षक के रोटेशन कोण को आसानी से कैसे सेट कर सकते हैं।
@@ -117,11 +112,3 @@ Aspose.Slides for .NET का उपयोग करके चार्ट अ�
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

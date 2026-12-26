@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képkeretek hozzáadása relatív skálázással az Aspose.Slides .NET-ben: lépésről lépésre útmutató
 
 ## Bevezetés

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés és testreszabás elsajátítása PowerPointban Aspose.Slides Java segítségével
 ## Bevezetés
 vizuálisan vonzó diagramok készítése elengedhetetlen a hatásos adatprezentációkhoz. A manuális létrehozás azonban időigényes és hibalehetőségekkel teli lehet. Az Aspose.Slides Java verziójával hatékonyan automatizálhatja a diagramok testreszabását a PowerPoint diáin belül. Ez az útmutató végigvezeti Önt a csoportos oszlopdiagramok létrehozásán, testreszabásán és javításán az Aspose.Slides segítségével.
@@ -175,11 +170,3 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projekt
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

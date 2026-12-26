@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ и идентификация макетов SmartArt в PowerPoint с использованием Java с Aspose.Slides
 
 ## Введение
@@ -166,11 +161,3 @@ A: Оптимизируйте работу, тщательно управляя 
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

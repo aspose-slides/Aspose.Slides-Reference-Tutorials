@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить линии стрелок в PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -178,11 +173,3 @@ Aspose.Slides Java предлагает многочисленные возмо�
 1. **Управление проектом:** Автоматически создавайте временные шкалы и зависимости задач с помощью направляющих стрелок для визуализации прогресса.
 2. **Образовательные инструменты:** Создавайте интерактивные диаграммы, которые помогут объяснить сложные концепции с помощью понятных, обозначенных стрелками путей.
 3. **Бизнес-отчеты:** Улучшайте блок-схемы и карты процессов в отчетах, используя настраиваемые линии стрелок для наглядности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

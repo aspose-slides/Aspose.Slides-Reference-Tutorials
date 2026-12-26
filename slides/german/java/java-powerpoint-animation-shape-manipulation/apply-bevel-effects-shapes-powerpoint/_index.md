@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie Abschrägungseffekte auf Formen in PowerPoint an
 
 ## Einführung
@@ -100,11 +94,3 @@ Mit Aspose.Slides für Java können Sie verschiedene Formen wie Rechtecke, Ellip
 Ja, mit Aspose.Slides für Java können Sie verschiedene 3D-Effekte anwenden, darunter Tiefen-, Licht- und Kameraeffekte.
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Sie können Unterstützung von der Aspose-Community und dem Support-Team erhalten, [Support-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

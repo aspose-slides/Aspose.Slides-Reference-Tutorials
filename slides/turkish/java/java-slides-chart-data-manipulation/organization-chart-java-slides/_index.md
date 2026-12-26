@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Organizasyon Şeması
-
 
 ## Aspose.Slides kullanarak Java Slaytlarında Organizasyon Şeması Oluşturmaya Giriş
 
@@ -111,11 +104,3 @@ Organizasyon şemasını içeren sunumu Aspose.Slides kullanarak çeşitli biçi
 ### Birden fazla seviyeden oluşan karmaşık organizasyon yapıları oluşturmak mümkün müdür?
 
 Evet, Aspose.Slides, organizasyon şemasına şekiller ekleyerek ve düzenleyerek birden fazla seviyeye sahip karmaşık organizasyon yapıları oluşturmanıza olanak tanır. İstenilen yapıyı temsil etmek için şekiller arasında hiyerarşik ilişkiler tanımlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

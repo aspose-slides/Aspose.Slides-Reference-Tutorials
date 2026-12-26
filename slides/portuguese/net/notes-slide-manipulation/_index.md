@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de Slides de Notas
 
 ## Introdução
@@ -47,11 +41,3 @@ Aprenda a personalizar cabeçalhos e rodapés em slides de notas usando o Aspose
 Aprenda a remover notas de um slide específico em apresentações do PowerPoint usando o Aspose.Slides para .NET. Siga nosso guia passo a passo com o código-fonte completo para manipular seus slides programaticamente.
 ### [Remover notas de todos os slides](./remove-notes-from-all-slides/)
 Aprenda a remover notas de todos os slides das suas apresentações do PowerPoint usando o Aspose.Slides para .NET. Siga este guia passo a passo com exemplos completos de código-fonte para atingir seu objetivo facilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

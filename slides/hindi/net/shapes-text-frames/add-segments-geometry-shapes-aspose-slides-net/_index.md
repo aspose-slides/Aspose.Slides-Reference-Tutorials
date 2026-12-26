@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides में ज्यामिति आकृतियों में सेगमेंट कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -153,11 +148,3 @@ A5: विजिट करें [एस्पोज का रिलीज़ �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ अन्वेषण शुरू करें [एस्पोज का रिलीज़ पृष्ठ](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: इसका अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों और मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

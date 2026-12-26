@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando Miniatura com Fator de Escala para Forma no Aspose.Slides
 
 ## Introdução
@@ -63,11 +57,3 @@ Você pode adquirir uma licença temporária para Aspose.Slides visitando [este 
 Para qualquer dúvida ou assistência, sinta-se à vontade para visitar o fórum de suporte do Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
 ### P5: Posso comprar o Aspose.Slides para .NET?
 Com certeza! Para adquirir o Aspose.Slides para .NET, visite a página de compra. [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

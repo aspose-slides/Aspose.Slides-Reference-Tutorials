@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Latar Belakang Slide Master di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -136,11 +131,3 @@ Anda kini telah menguasai pengaturan latar belakang slide utama menggunakan Aspo
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang Anda telah dibekali dengan pengetahuan ini, lanjutkan dan terapkan teknik ini pada proyek presentasi Anda berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso alle diapositive in Aspose.Slides
-
 
 ## Introduzione ad Aspose.Slides per .NET
 
@@ -142,11 +135,3 @@ Sì, Aspose.Slides supporta vari formati PowerPoint, tra cui PPT, PPTX, PPS e al
 ### Aspose.Slides è adatto per creare presentazioni da zero?
 
 Assolutamente sì! Aspose.Slides ti permette di creare nuove presentazioni da zero, aggiungere diapositive, impostare layout e popolarle con contenuti, offrendoti il pieno controllo sul processo di creazione della presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

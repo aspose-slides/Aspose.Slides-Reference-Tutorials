@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses dan Memodifikasi Properti Dokumen Presentasi dengan Aspose.Slides untuk Java
 
 Selamat datang di panduan terperinci tentang penggunaan Aspose.Slides untuk Java guna mengelola properti dokumen dalam presentasi secara efektif. Tutorial ini dirancang untuk pengembang berpengalaman dan pemula, menyediakan keterampilan yang diperlukan untuk memanfaatkan Aspose.Slides dalam proyek Anda.
@@ -179,11 +174,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih canggih atau meng
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk menangani properti dokumen dalam presentasi menggunakan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

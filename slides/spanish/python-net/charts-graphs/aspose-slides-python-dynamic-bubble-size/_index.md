@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el tamaño dinámico de las burbujas en gráficos de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -168,12 +163,3 @@ Para explorar más, sumérjase en el [Documentación de Aspose.Slides](https://r
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje con Aspose.Slides para Python y comienza a crear presentaciones dinámicas hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

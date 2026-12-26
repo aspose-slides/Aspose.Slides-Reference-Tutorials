@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان محاذاة الأشكال في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -190,11 +185,3 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتاحة على [موقع الإصدار](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت من خلال [صفحة الترخيص](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

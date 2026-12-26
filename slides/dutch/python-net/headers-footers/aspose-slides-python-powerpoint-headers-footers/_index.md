@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer PowerPoint-kopteksten en -voetteksten met Aspose.Slides in Python
 
 ## Invoering
@@ -181,11 +176,3 @@ A5: Gebruik Python-scripts om presentaties programmatisch aan te passen en indie
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, kunt u presentatie-elementen efficiënt beheren met Aspose.Slides voor Python en eenvoudig professionele dia's maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

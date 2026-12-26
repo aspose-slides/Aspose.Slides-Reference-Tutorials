@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animasikan Bentuk dalam Presentasi Menggunakan Aspose.Slides & Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides untuk Python, pertimbangkan u
    Aplikasi ini menawarkan fitur ekstensif untuk membuat dan menganimasikan slide secara terprogram.
 5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides untuk Python?**  
    Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/) untuk panduan dan contoh yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

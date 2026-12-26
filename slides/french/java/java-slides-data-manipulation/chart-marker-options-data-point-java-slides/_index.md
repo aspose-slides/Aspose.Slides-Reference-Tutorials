@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Options de marqueur de graphique sur les points de données dans les diapositives Java
-
 
 ## Introduction aux options de marqueur de graphique sur les points de données dans les diapositives Java
 
@@ -162,11 +155,3 @@ Oui, vous pouvez personnaliser divers aspects du graphique, notamment les titres
 ### Où puis-je accéder à la documentation et aux téléchargements d'Aspose.Slides pour Java ?
 
 Vous pouvez trouver la documentation sur [ici](https://reference.aspose.com/slides/java/) et téléchargez la bibliothèque sur [ici](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

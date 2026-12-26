@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 將父註解新增至投影片
-
 
 您是否希望透過互動功能來增強您的 PowerPoint 簡報？ Aspose.Slides for .NET 讓您可以合併評論和回复，為您的觀眾創造動態且引人入勝的體驗。在本逐步教學中，我們將向您展示如何使用 Aspose.Slides for .NET 在投影片中新增父註解。讓我們深入探索這個令人興奮的功能。
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET 設計用於與各種 PowerPoint 版本相容，確保與
 
 ### Aspose.Slides for .NET 是否有可用的授權選項？
 是的，您可以在 Aspose 網站上探索許可證選項，包括臨時許可證 [這裡](https://purchase.aspose.com/buy) 或嘗試免費試用 [這裡](https://releases。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

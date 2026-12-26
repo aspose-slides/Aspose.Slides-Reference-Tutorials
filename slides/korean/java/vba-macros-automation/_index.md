@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java용 PowerPoint VBA 매크로 및 자동화 튜토리얼
 
 Aspose.Slides의 VBA 및 Java 매크로 처리 튜토리얼을 통해 프레젠테이션 자동화를 완벽하게 익혀 보세요. 이 포괄적인 가이드는 기존 매크로를 활용하고, 프레젠테이션 자동화를 구현하고, 스크립트 시퀀스를 생성하고, PowerPoint 동작을 프로그래밍 방식으로 제어하는 방법을 보여줍니다. 각 튜토리얼에는 일반적인 자동화 시나리오에 대한 자세한 Java 코드 예제가 포함되어 있어 기존 PowerPoint 자동화를 활용하면서 PowerPoint의 기본 한계를 넘어 기능을 확장하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -50,11 +45,3 @@ Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션을 자동화하
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

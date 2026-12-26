@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielopoziomowych punktów w programie PowerPoint Java
 
 ## Wstęp
@@ -117,11 +111,3 @@ Aspose.Slides generuje prezentacje zgodne z programem Microsoft PowerPoint 2007 
 Tak, Aspose.Slides udostępnia interfejsy API umożliwiające automatyzację tworzenia, modyfikowania i modyfikowania prezentacji PowerPoint.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla Java?
 Możesz uzyskać pomoc od społeczności i ekspertów Aspose.Slides pod adresem [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

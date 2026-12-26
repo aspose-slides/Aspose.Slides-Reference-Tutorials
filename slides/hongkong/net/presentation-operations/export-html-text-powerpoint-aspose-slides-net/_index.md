@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 從 PowerPoint 投影片匯出 HTML 文字
 
 ## 介紹
@@ -168,11 +163,3 @@ using (StreamWriter sw = new StreamWriter(dataDir + "/output_out.html", false, E
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以增強您對 Aspose.Slides 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

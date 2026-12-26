@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل تنسيق ODP إلى تنسيق PPTX
-
 
 في عصرنا الرقمي، أصبح تحويل صيغ المستندات ضرورةً شائعة. ومع سعي الشركات والأفراد لتحقيق التوافق والمرونة، تُعدّ إمكانية التحويل بين صيغ الملفات المختلفة بالغة الأهمية. إذا كنت ترغب في تحويل ملفات من صيغة ODP (عرض تقديمي مفتوح المصدر) إلى صيغة PPTX (عرض تقديمي باوربوينت) باستخدام .NET، فأنت في المكان المناسب. في هذا البرنامج التعليمي المُفصّل، سنستكشف كيفية إنجاز هذه المهمة باستخدام Aspose.Slides لـ .NET.
 
@@ -91,11 +84,3 @@ using (Presentation pres = new Presentation("OpenOfficePresentation.odp"))
 ### 5. هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 
 نعم، يمكنك الحصول على رخصة مؤقتة لأغراض الاختبار والتقييم. للمزيد من المعلومات. [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

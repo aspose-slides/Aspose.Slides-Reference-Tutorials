@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notizen-Folienmanipulation
 
 ## Einführung
@@ -47,11 +41,3 @@ Erfahren Sie, wie Sie Kopf- und Fußzeilen in Notizfolien mit Aspose.Slides für
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Notizen von einer bestimmten Folie in PowerPoint-Präsentationen entfernen. Folgen Sie unserer Schritt-für-Schritt-Anleitung mit vollständigem Quellcode, um Ihre Folien nahtlos programmgesteuert zu bearbeiten.
 ### [Notizen aus allen Folien entfernen](./remove-notes-from-all-slides/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Notizen aus allen Folien Ihrer PowerPoint-Präsentationen entfernen. Folgen Sie dieser Schritt-für-Schritt-Anleitung mit vollständigen Quellcodebeispielen, um Ihr Ziel ganz einfach zu erreichen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

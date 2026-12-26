@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te SmartArt Düğümlerini Ustalaştırma
 
 ## giriiş
@@ -151,11 +146,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'te SmartArt'ı düzenleme 
 - **Lisans Satın Al**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: [Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

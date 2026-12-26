@@ -48,10 +48,6 @@ url: /nl/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg gegroepeerde kolomgrafiek toe aan PPT met Aspose.Slides Java
 
 ## Inleiding
@@ -270,11 +266,3 @@ Je hebt nu een volledige, end‑to‑end handleiding voor het **toevoegen van ee
 - [Hoe een grafiek toevoegen aan PowerPoint met Aspose.Slides voor Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint‑grafiek maken Java – Presentaties opslaan met grafieken met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Animatie toevoegen aan PowerPoint‑grafiek met Aspose.Slides voor Java – Een stapsgewijze gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

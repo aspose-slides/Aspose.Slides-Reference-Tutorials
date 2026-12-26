@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java PowerPoint: Applicera inre skugga på text med Aspose.Slides
 
 ## Introduktion
@@ -192,11 +187,3 @@ A: Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java
 - **Dokumentation**Utforska detaljerad vägledning på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).
 - **Ladda ner**Hämta den senaste versionen från [Utgåvor](https://releases.aspose.com/slides/java/).
 - **Köpa**Skaffa en licens direkt via [Aspose köpsida](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

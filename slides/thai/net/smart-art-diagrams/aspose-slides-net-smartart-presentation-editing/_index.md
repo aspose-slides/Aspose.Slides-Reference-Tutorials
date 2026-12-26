@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides .NET: การจัดการ SmartArt ในงานนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ pres.Save(outputDir + "/RemoveSmartArtNodeByPosition_out.pptx", Aspose.Slides.Ex
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มใช้คุณลักษณะที่มีประสิทธิภาพเหล่านี้ตั้งแต่วันนี้เพื่อเปลี่ยนแปลงวิธีการจัดการการนำเสนอ PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

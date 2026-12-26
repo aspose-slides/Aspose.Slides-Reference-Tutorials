@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Kommentaren und Überprüfungsfunktionen für Aspose.Slides Java
 
 Unsere Tutorials zu Kommentaren und Überprüfungen zeigen Ihnen, wie Sie mit Aspose.Slides für Java kollaborative Funktionen in PowerPoint-Dokumenten implementieren. Diese Schritt-für-Schritt-Anleitungen behandeln das Erstellen und Verwalten von Kommentaren, die Implementierung von Überprüfungs-Workflows, die Steuerung der Kommentarsichtbarkeit und die programmgesteuerte Arbeit mit Markup-Funktionen. Jedes Tutorial enthält praktische Java-Codebeispiele, die zeigen, wie Sie Ihre Präsentationen mit kollaborativen Anmerkungsfunktionen verbessern und so die Überprüfungsprozesse im Team unterstützen.
@@ -32,11 +27,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java effektiv Kommentare und Antwor
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

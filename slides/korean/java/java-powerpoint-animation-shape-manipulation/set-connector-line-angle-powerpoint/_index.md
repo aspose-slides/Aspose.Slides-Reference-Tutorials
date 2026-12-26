@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 연결선 각도 설정
 
 ## 소개
@@ -88,11 +82,3 @@ Aspose.Slides는 대부분의 PowerPoint 기능을 지원하기 위해 최선을
 물론입니다! Aspose.Slides는 스타일, 두께, 끝점 등 연결선을 사용자 지정할 수 있는 다양한 옵션을 제공하여 시각적으로 매력적인 프레젠테이션을 만들 수 있습니다.
 ### Aspose.Slides 관련 질의에 대한 지원은 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 개발 과정에서 발생하는 질문이나 문제에 대한 도움을 받으려면 저희에게 연락하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

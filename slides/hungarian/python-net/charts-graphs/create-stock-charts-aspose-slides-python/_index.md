@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tőzsdei diagramok létrehozása az Aspose.Slides segítségével Pythonban
 
 A mai adatvezérelt világban a pénzügyi információk vizualizációja kulcsfontosságú a megalapozott döntések meghozatalához. Akár befektetési lehetőségeket mutat be, akár piaci trendeket elemez, a részvénydiagramok világos és tömör módot kínálnak az összetett adathalmazok ábrázolására. Ez a lépésről lépésre szóló útmutató segít részvénydiagramot létrehozni a hatékony Python Aspose.Slides könyvtár segítségével.
@@ -162,11 +157,3 @@ Az Aspose.Slides Pythonhoz készült változatával részvénydiagramok készít
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

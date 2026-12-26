@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering och textersättning av Java PowerPoint-teckensnitt
 
 ## Introduktion
@@ -43,11 +37,3 @@ Hantera enkelt inbäddade teckensnitt i Java PowerPoint-presentationer med Aspos
 Byt enkelt ut teckensnitt i PowerPoint-presentationer med Java med Aspose.Slides. Följ vår detaljerade guide för en sömlös teckensnittsövergångsprocess.
 ### [Ersätt text i PowerPoint med Java](./replace-text-powerpoint-java/)
 Lär dig hur du ersätter text i PowerPoint-presentationer med Aspose.Slides för Java. Följ den här steg-för-steg-guiden för att automatisera dina presentationsuppdateringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

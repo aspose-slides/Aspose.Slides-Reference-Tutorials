@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les coordonnées d'une portion de texte avec Aspose.Slides .NET : guide complet
 
 ## Introduction
@@ -170,11 +165,3 @@ A5 : Bien qu'Aspose.Slides soit robuste, les fichiers très volumineux peuvent 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Commencez à implémenter ces solutions dans vos projets et explorez tout le potentiel d'Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

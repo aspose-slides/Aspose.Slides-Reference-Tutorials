@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 슬라이드에 최신 주석을 추가하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ pres.Save(Path.Combine(outputDir, "UpdatedPresentation.pptx"), SaveFormat.Pptx);
 - [지원 및 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 기술을 익히면 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 크게 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

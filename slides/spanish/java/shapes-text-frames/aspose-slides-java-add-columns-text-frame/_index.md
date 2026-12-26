@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir columnas en marcos de texto con Aspose.Slides para Java: guía paso a paso
 
 En el dinámico mundo de las presentaciones, mejorar la eficiencia y la personalización es crucial. Ajustar el diseño del texto en PowerPoint puede mejorar significativamente la efectividad de su presentación. Esta guía le guiará en el uso de... **Aspose.Slides para Java** para agregar columnas a un marco de texto dentro de una diapositiva de presentación y al mismo tiempo garantizar la gestión adecuada de los recursos al desechar el objeto de presentación.
@@ -176,11 +171,3 @@ Dominando estas técnicas con **Aspose.Slides para Java**Puedes crear presentaci
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Con esta guía estás listo para mejorar tus presentaciones de PowerPoint usando Aspose.Slides para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

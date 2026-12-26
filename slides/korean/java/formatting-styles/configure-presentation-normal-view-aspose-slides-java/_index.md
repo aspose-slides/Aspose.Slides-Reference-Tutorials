@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 프레젠테이션 일반 뷰 상태를 구성하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Slides for Java 프레젠테이션에서 일반 뷰 상태 구성 방법�
 - **구입**: 라이센스 구매는 여기를 방문하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험**: 시험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/java/).
 - **지원하다**: 가입하세요 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

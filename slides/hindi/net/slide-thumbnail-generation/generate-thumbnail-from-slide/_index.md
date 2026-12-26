@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ स्लाइड थंबनेल उत्पन्न करें
-
 
 डिजिटल प्रस्तुतियों की दुनिया में, आकर्षक और जानकारीपूर्ण स्लाइड थंबनेल बनाना आपके दर्शकों का ध्यान खींचने का एक अनिवार्य हिस्सा है। Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको अपने .NET अनुप्रयोगों में स्लाइड से थंबनेल बनाने में सक्षम बनाती है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Slides for .NET के साथ इसे कैसे प्राप्त किया जाए।
 
@@ -114,12 +107,3 @@ Aspose.Slides for .NET आपके .NET अनुप्रयोगों म�
 
 ### यदि मुझे कोई समस्या आती है या कोई प्रश्न है तो मैं Aspose.Slides for .NET के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप सहायता मांग सकते हैं और Aspose समुदाय सहायता मंच पर चर्चा में शामिल हो सकते हैं [यहाँ](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

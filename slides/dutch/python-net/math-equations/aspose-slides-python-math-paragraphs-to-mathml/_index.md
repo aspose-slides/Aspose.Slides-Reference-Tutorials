@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wiskundige alinea's exporteren naar MathML met Aspose.Slides in Python: een uitgebreide handleiding
 
 ## Invoering
@@ -40,7 +35,6 @@ Zorg ervoor dat u het volgende bij de hand hebt:
 - Een compatibele IDE of teksteditor (bijv. VSCode, PyCharm).
 - Basiskennis van Python-programmering.
   
-
 ## Aspose.Slides instellen voor Python
 
 Volg deze eenvoudige stappen om aan de slag te gaan met Aspose.Slides voor Python.
@@ -138,11 +132,3 @@ Schrijf ten slotte de wiskundige paragraaf naar een MathML-bestand:
 # Schrijf de uitvoer naar een MathML-bestand
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

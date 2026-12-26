@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 수식 계산
-
 
 ## Aspose.Slides를 사용하여 Java Slides에서 수식 계산 소개
 
@@ -122,12 +115,3 @@ try {
 ### 통합 문서에서 수식을 계산하려면 어떻게 해야 하나요?
 
 통합 문서에서 수식을 계산하려면 다음을 사용하십시오. `calculateFormulas` 방법 `IChartDataWorkbook` Aspose.Slides에서.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة داخل نفس العرض التقديمي
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -113,11 +106,3 @@ presentation.Save("ModifiedPresentation.pptx", SaveFormat.Pptx);
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ .NET؟
 
 لمزيد من التفاصيل والوثائق والأمثلة، يمكنك زيارة [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

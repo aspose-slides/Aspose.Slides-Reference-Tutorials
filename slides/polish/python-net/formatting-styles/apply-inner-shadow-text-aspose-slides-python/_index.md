@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastosować efekt cienia wewnętrznego do tekstu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -143,11 +138,3 @@ Aby lepiej poznać możliwości Aspose.Slides, warto poeksperymentować z innymi
 - **Bezpłatna wersja próbna**:Wypróbuj bezpłatną wersję próbną, pobierając ją ze strony [Wydania Aspose](https://releases.aspose.com/slides/python-net/)
 
 Teraz, gdy posiadasz już tę wiedzę, możesz zacząć eksperymentować z Aspose.Slides dla języka Python, aby tworzyć zachwycające prezentacje w programie PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

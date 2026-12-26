@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में डिफ़ॉल्ट प्रिंटर से प्रस्तुतियाँ प्रिंट करना
 
 ## परिचय
@@ -59,11 +53,3 @@ Aspose.Slides for .NET का उपयोग करके डिफ़ॉल्
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/) परीक्षण और मूल्यांकन के लिए।
 ### मैं सहायता कैसे प्राप्त कर सकता हूं या Aspose.Slides समुदाय से कैसे जुड़ सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) प्रश्न पूछने, अंतर्दृष्टि साझा करने और साथी डेवलपर्स के साथ जुड़ने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

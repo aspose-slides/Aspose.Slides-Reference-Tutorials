@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn: Chuyển đổi PowerPoint sang PDF với Cập nhật tiến trình bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Bước tiếp theo là khám phá thêm nhiều tính năng của Aspose.Slides
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để tìm hiểu sâu hơn về Aspose.Slides for Java và khám phá hết tiềm năng của nó!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

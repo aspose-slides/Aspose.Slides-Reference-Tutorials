@@ -7,18 +7,10 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer la présentation en mode d'affichage normal
-
 
 Que vous rédigiez un argumentaire de vente dynamique, une conférence pédagogique ou un webinaire captivant, les présentations sont essentielles à une communication efficace. Microsoft PowerPoint est depuis longtemps le logiciel de référence pour créer de superbes diaporamas. Cependant, pour gérer vos présentations par programmation, la bibliothèque Aspose.Slides pour .NET s'avère un outil précieux. Dans ce guide, nous découvrirons comment utiliser Aspose.Slides pour .NET pour gérer vos présentations en mode d'affichage normal, vous permettant ainsi de créer, de modifier et d'améliorer vos présentations en toute simplicité.
 
-   
 ## Configuration de l'environnement de développement
 
 Avant de vous plonger dans les subtilités de la gestion des présentations avec Aspose.Slides pour .NET, vous devez configurer votre environnement de développement. Voici la procédure à suivre :
@@ -129,11 +121,3 @@ Vous pouvez accéder à la documentation complète d'Aspose.Slides pour .NET à 
 
 ## Conclusion
 Dans ce guide, nous avons exploré comment gérer des présentations en mode d'affichage normal avec Aspose.Slides pour .NET. Grâce à ses fonctionnalités performantes, vous pouvez créer, modifier et améliorer vos présentations par programmation, garantissant ainsi que votre contenu captive efficacement votre public. Que vous soyez présentateur professionnel ou développeur travaillant sur des applications de présentation, Aspose.Slides pour .NET vous offre une gestion fluide de vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

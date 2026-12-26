@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Προσθήκη γραμμών σε σχήμα βέλους σε διαφάνειες PowerPoint
 
 ## Εισαγωγή
@@ -175,12 +170,3 @@ A5: Κατεβάστε την τελευταία έκδοση από [Aspose.Sli
 - **Λήψη:** [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
 - **Αγορά:** [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

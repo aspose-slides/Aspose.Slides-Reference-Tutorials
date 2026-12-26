@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí extrakce zvuku a videa pomocí Aspose.Slides pro .NET
-
 
 ## Zavedení
 
@@ -143,12 +136,3 @@ Technickou podporu a diskuze s komunitou naleznete na webu Aspose.Slides. [forum
 
 ### Jaké další úkoly mohu provádět s Aspose.Slides pro .NET?
 Aspose.Slides pro .NET nabízí širokou škálu funkcí, včetně vytváření, úprav a převodu prezentací v PowerPointu. Další podrobnosti naleznete v dokumentaci: [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

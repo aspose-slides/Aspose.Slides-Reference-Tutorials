@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera miniatyrbilder i bilder med anpassade dimensioner
-
 
 Att skapa anpassade miniatyrbilder av dina PowerPoint-presentationer kan vara en värdefull tillgång, oavsett om du bygger en interaktiv applikation, förbättrar användarupplevelsen eller optimerar innehåll för olika plattformar. I den här handledningen guidar vi dig genom processen att generera anpassade miniatyrbilder från PowerPoint-presentationer med hjälp av biblioteket Aspose.Slides för .NET. Detta kraftfulla bibliotek låter dig manipulera, konvertera och förbättra PowerPoint-filer programmatiskt i .NET-applikationer.
 
@@ -123,11 +116,3 @@ Aspose.Slides för .NET är ett kommersiellt bibliotek. Du hittar information om
 
 ### Finns teknisk support tillgänglig för Aspose.Slides för .NET?
 Ja, du har tillgång till teknisk support och communityforum [här](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

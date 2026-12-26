@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 访问组形状中的替代文本
-
 
 在管理和操作演示文稿方面，Aspose.Slides for .NET 提供了一套强大的工具。本文将深入探讨此 API 的一个特定方面——访问组形状中的替代文本。无论您是经验丰富的开发人员，还是 Aspose.Slides 新手，本指南都将引导您完成整个过程，并提供分步说明和代码示例。最终，您将深入了解如何使用 Aspose.Slides 有效地处理组形状中的替代文本。
 
@@ -126,11 +119,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### Aspose.Slides 是否适合初学者和有经验的开发人员？
 
 是的，Aspose.Slides 旨在满足所有技能水平的开发人员的需求。初学者可以按照文档中提供的分步指南进行操作，而经验丰富的开发人员可以利用其高级功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

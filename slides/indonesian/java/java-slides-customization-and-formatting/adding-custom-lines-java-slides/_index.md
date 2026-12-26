@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Baris Kustom di Java Slides
-
 
 ## Pengantar Menambahkan Baris Kustom di Slide Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Atur ketebalan garis menjadi 2 titik
 ### Apakah mungkin untuk menambahkan beberapa baris ke satu slide?
 
 Ya, Anda dapat menambahkan beberapa baris ke slide dengan mengulangi langkah-langkah yang disebutkan dalam tutorial ini. Setiap baris dapat disesuaikan secara independen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

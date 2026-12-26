@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで読み込まずにプレゼンテーションを検証する
-
 
 ## Javaスライドで読み込みなしでプレゼンテーションを検証する方法の紹介
 
@@ -88,11 +81,3 @@ Aspose.Slides for Javaはウェブサイトからダウンロードできます�
 ### Aspose.Slides for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaの包括的なドキュメントとリソースは、以下からアクセスできます。 [ここ](https://reference.aspose.com/slides/java/)このドキュメントは、API とその機能を習得するのに役立ちます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

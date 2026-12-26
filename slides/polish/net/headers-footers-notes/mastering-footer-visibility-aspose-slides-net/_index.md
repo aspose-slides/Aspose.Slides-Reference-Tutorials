@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Widoczność stopki głównej w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -186,11 +181,3 @@ Zachęcamy do wypróbowania tych rozwiązań we własnych projektach. Odkryj wi�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby zacząć ulepszać swoje prezentacje PowerPoint za pomocą Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

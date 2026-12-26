@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ângulo de rotação personalizado para quadro de texto no PowerPoint Java
 
 ## Introdução
@@ -72,11 +66,3 @@ Documentação detalhada para Aspose.Slides para Java está disponível [aqui](h
 Sim, o Aspose.Slides foi projetado para atender aos requisitos de nível empresarial para criar e gerenciar apresentações do PowerPoint.
 ### Como obtenho suporte para o Aspose.Slides para Java?
 Para suporte técnico e interação com a comunidade, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट डेटा रेंज कैसे सेट करें
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint मे�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides में महारत हासिल करने की अपनी यात्रा शुरू करें, और गतिशील डेटा एकीकरण के साथ अपने पावरपॉइंट प्रस्तुतियों को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de pizza no PowerPoint usando Aspose.Slides para Python
 
 Criar gráficos visualmente atraentes, como o gráfico de pizza, pode aprimorar significativamente suas apresentações em PowerPoint, tornando informações complexas mais fáceis de entender. Este tutorial orienta você na criação de um gráfico de pizza usando o Aspose.Slides para Python.
@@ -152,11 +147,3 @@ R: Sim, faça um loop pelos seus conjuntos de dados e use o `add_chart` método 
 - **Download**: Obtenha a versão mais recente em [Lançamentos](https://releases.aspose.com/slides/python-net/).
 - **Compra e teste gratuito**: Opções de licença de acesso em [Aspose Compra](https://purchase.aspose.com/buy) ou tente um [Teste grátis](https://releases.aspose.com/slides/python-net/).
 - **Apoiar**: Junte-se à discussão em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

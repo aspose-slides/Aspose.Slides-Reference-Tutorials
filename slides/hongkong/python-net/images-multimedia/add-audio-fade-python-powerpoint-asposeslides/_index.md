@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增強 PowerPoint 簡報：使用 Aspose.Slides for Python 新增音訊淡入/淡出效果
 
 ## 介紹
@@ -208,11 +203,3 @@ A5：在嵌入之前，使用 Aspose.Slides 以及 PyDub 或 moviepy 等函式�
 - **下載：** [取得 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **購買：** [購買許可證](https://purchase.aspose.com/buy)
 - **免費試用：** [從這裡開始](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Automatically Set Series Fill Colors in Charts with Aspose.Slides for Python
 
 ## Introduction
@@ -167,11 +162,3 @@ Try implementing these techniques to see how much time and effort you can save!
 - **Free Trial**: [Try Aspose.Slides for Free](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Apply for Temporary Access](https://purchase.aspose.com/temporary-license/)
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

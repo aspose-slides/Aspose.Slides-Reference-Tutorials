@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide ở vị trí đã chỉ định trong PowerPoint
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Bạn có thể xin giấy phép tạm thời từ [Trang web Aspose](https://pu
 Aspose.Slides cung cấp các tính năng mạnh mẽ, tài liệu hướng dẫn chi tiết và hỗ trợ tuyệt vời, khiến nó trở thành lựa chọn ưu tiên cho các thao tác trên PowerPoint.
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Slides ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/slides/java/) để có hướng dẫn và ví dụ toàn diện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

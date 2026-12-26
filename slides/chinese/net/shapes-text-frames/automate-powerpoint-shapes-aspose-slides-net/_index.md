@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自动化 PowerPoint 形状：综合指南
 
 ## 介绍
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // 例如：Console.WriteLine("\ 点 {0} 的类型为 \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить размеры слайдов с помощью Aspose.Slides для Python
 
 Хотите ли вы программно настроить размеры слайдов в презентациях PowerPoint с помощью Python? Это подробное руководство проведет вас через настройку размеров слайдов в файлах PowerPoint с помощью Aspose.Slides для Python. Следуя этому руководству, вы сможете точно настроить макеты презентаций в соответствии с вашими потребностями.
@@ -141,11 +136,3 @@ output_path = 'ВАШ_ВЫХОДНОЙ_КАТАЛОГ/layout_slide_size_scale_ou
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 
 Изучите эти ресурсы, чтобы еще больше улучшить свои навыки автоматизации презентаций с помощью Aspose.Slides для Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

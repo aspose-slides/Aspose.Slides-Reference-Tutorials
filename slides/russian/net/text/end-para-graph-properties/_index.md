@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание презентаций PowerPoint с форматированным текстом
 
 Aspose.Slides для .NET — это мощный API, который позволяет разработчикам создавать, изменять и конвертировать презентации PowerPoint без необходимости использования Microsoft PowerPoint. В этом примере показано, как создать простую презентацию, содержащую прямоугольную форму с отформатированными текстовыми абзацами.
@@ -19,11 +13,6 @@ Aspose.Slides для .NET — это мощный API, который позво
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -53,11 +42,3 @@ Aspose.Slides для .NET — это мощный API, который позво
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
 - [Загрузить бесплатную пробную версию](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

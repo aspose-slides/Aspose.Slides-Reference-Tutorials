@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Thumbnail Bentuk di PowerPoint dengan Aspose.Slides untuk Java: Tutorial Langkah demi Langkah
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Siap membawa pemrosesan PowerPoint Anda ke tingkat berikutnya? Cobalah menerapka
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/java/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

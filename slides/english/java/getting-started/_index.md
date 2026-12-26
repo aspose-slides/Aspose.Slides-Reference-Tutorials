@@ -5,11 +5,6 @@ weight: 1
 url: "/java/getting-started/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Getting Started Tutorials for Java Developers
 
 Begin your journey with these essential Aspose.Slides tutorials that walk you through installation, licensing configuration, and creating your first PowerPoint presentations in Java. Our beginner-friendly guides demonstrate how to set up your development environment, initialize the Aspose.Slides library, and perform fundamental presentation operations. Follow these tutorials to quickly master the basics and prepare for more advanced presentation automation tasks in your Java applications.
@@ -71,11 +66,3 @@ Learn how to automate opening and manipulating PowerPoint presentations in Java 
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,11 +49,6 @@ url: /fr/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un diagramme en anneau en Java avec Aspose.Slides
 
 ## Introduction
@@ -349,11 +344,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [Comment ajouter un graphique à PowerPoint avec Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Comment personnaliser les couleurs d’un diagramme circulaire en Java avec Aspose.Slides – guide complet](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Animer les catégories de graphiques PowerPoint avec Aspose.Slides pour Java | guide pas à pas](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

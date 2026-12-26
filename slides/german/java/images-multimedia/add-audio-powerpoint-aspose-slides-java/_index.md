@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio zu PowerPoint hinzufügen mit Aspose.Slides für Java
 
 ## Einführung
@@ -158,11 +153,3 @@ Optimieren Sie die Leistung Ihrer Java-Umgebung, insbesondere hinsichtlich der S
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Jetzt können Sie Ihren Präsentationen eine akustische Dimension verleihen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

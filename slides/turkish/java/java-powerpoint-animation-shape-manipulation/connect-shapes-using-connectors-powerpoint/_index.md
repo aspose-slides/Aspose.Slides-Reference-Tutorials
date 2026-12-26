@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Bağlayıcıları Kullanarak Şekilleri Bağlayın
 
 ## giriiş
@@ -90,11 +84,3 @@ Evet, Aspose.Slides for Java tarafından sağlanan karmaşık bağlayıcıları 
 Kesinlikle, Aspose.Slides for Java'yı kullanarak şekillere ve bağlayıcılara programlı olarak kolayca metin ekleyebilirsiniz.
 ### Aspose.Slides for Java kullanıcıları için bir topluluk forumu veya destek kanalı var mı?
 Evet, Aspose.Slides forumunda yararlı kaynaklar bulabilir, sorular sorabilir ve diğer kullanıcılarla etkileşim kurabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

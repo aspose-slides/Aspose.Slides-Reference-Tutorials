@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ PowerPoint với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -276,11 +271,3 @@ class Program
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn có thể thành thạo việc tạo và tùy chỉnh biểu đồ PowerPoint bằng cách sử dụng **Aspose.Slides cho .NET**. Hướng dẫn này đã đề cập đến mọi thứ từ thiết lập môi trường cho đến cải thiện hình ảnh biểu đồ và lưu bản trình bày của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

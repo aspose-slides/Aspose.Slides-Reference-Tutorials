@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 建立包含外部 Excel 圖表的 PowerPoint
 
 ## 如何使用 Aspose.Slides for Python 將 Excel 圖表整合到 PowerPoint 簡報中
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [Aspose.Slides文檔](https://reference.aspose.com/slides/python-net/)
 - [下載 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)
 - [購買許可證](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

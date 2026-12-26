@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint Tablosundaki Birleştirilmiş Hücreleri Tanımlama
 
 ## giriiş
@@ -75,11 +69,3 @@ Evet, ücretsiz denemeyi şu adresten alabilirsiniz: [Burada](https://releases.a
 Belgeler bulunabilir [Burada](https://reference.aspose.com/slides/java/).
 ### Java için Aspose.Slides desteğini nasıl alabilirim?
 Destek için Aspose.Slides forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie geometria personalizada no PowerPoint
 
 ## Introdução
@@ -114,11 +108,3 @@ O Aspose.Slides para Java oferece um teste gratuito. Para uso prolongado, é nec
 Nenhuma configuração especial é necessária além de ter o JDK instalado e incluir a biblioteca Aspose.Slides no seu projeto.
 ### Onde posso obter suporte para o Aspose.Slides?
 Você pode obter suporte do [Fórum de suporte do Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie das Klonen von Formen in PowerPoint mit Aspose.Slides Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -158,11 +153,3 @@ Bereit, dies in die Tat umzusetzen? Versuchen Sie, die Lösung in Ihrem nächste
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java でマクロ ハイパーリンクを実装および取得する方法
 
 デジタルプレゼンテーションが主流の現代では、マクロハイパーリンクなどの動的な要素を追加することで、スライドをインタラクティブなツールへと変貌させることができます。この包括的なガイドでは、プレゼンテーション機能を強化する強力なライブラリであるAspose.Slides for Javaを使用して、マクロハイパーリンク機能を実装および取得する方法を詳しく説明します。
@@ -170,11 +165,3 @@ Aspose.Slides for Java を使用する場合は、パフォーマンスを最適
 - **購入オプション**購入オプションについてはこちらをご覧ください: [Aspose 購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**無料トライアルを開始するか、一時ライセンスを取得するには、次のサイトをご覧ください。 [無料トライアル](https://releases.aspose.com/slides/java/) | [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポート**サポートを受けるにはコミュニティフォーラムに参加してください: [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

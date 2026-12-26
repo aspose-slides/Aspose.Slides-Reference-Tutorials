@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين وضع التخطيط في شرائح Java
-
 
 ## مقدمة لتعيين وضع التخطيط في شرائح Java
 
@@ -103,11 +96,3 @@ finally
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ Java؟
 
 يمكنك العثور على مزيد من المعلومات حول Aspose.Slides لـ Java في [التوثيق](https://reference.aspose.com/slides/java/)إنه يتضمن مراجع API مفصلة وأمثلة لمساعدتك على العمل مع الشرائح والمخططات بشكل فعال في Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

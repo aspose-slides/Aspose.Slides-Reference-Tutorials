@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera inställningar för textspråk i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -170,11 +165,3 @@ Nu har du lärt dig hur du ställer in ett standardtextspråk i PowerPoint-prese
 - **Gratis provperiod**: [Aspose Gratis Provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

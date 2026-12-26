@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa vlastních vlastností dokumentů v PowerPointu pomocí Aspose.Slides pro Javu
 ## Zavedení
 Vylepšete své prezentace v PowerPointu přidáváním, zpřístupňováním a odebíráním vlastních vlastností dokumentu pomocí Aspose.Slides pro Javu. Tento tutoriál vás provede bezproblémovým procesem správy metadat prezentací a přizpůsobení obsahu specifickým obchodním potřebám.
@@ -144,11 +139,3 @@ Další kroky? Experimentujte s integrací těchto technik do svých projektů n
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

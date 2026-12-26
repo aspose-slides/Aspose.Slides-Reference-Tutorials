@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Offset Peregangan untuk Isi Gambar di PowerPoint
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Aspose.Slides untuk Java dapat menangani gambar dengan berbagai ukuran, tetapi d
 Ya, Anda dapat menerapkan berbagai macam efek dan transformasi ke gambar menggunakan Aspose.Slides untuk API Java yang ekstensif.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides untuk Java?
 Anda dapat mengunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk panduan terperinci dan jelajahi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

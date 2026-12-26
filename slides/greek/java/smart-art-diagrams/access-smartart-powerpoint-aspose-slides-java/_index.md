@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση και χειρισμός του SmartArt στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ try (com.aspose.slides.Presentation pres = new com.aspose.slides.Presentation(da
 - Απόδειξη με έγγραφα: [Αναφορά API Java για το Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Λήψη: [Λήψεις Τελευταίας Έκδοσης](https://releases.aspose.com/slides/java/)
 - Αγορά: [Αποκτήστε μια άδεια](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

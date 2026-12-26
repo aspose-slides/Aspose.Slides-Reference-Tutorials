@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u het grafiekgegevensbereik in Aspose.Slides voor .NET kunt verkrijgen
-
 
 Wilt u het gegevensbereik uit een grafiek in uw PowerPoint-presentatie extraheren met Aspose.Slides voor .NET? Dan bent u hier aan het juiste adres. In deze stapsgewijze handleiding leiden we u door het proces om het gegevensbereik van een grafiek uit uw presentatie te halen. Aspose.Slides voor .NET is een krachtige bibliotheek waarmee u programmatisch met PowerPoint-documenten kunt werken. Het ophalen van het gegevensbereik van een grafiek is slechts één van de vele taken die u hiermee kunt uitvoeren.
 
@@ -101,11 +94,3 @@ U kunt een tijdelijke vergunning aanvragen bij [hier](https://purchase.aspose.co
 
 ### Welke ondersteuningsopties zijn beschikbaar voor Aspose.Slides voor .NET-gebruikers?
 U kunt ondersteuning en hulp krijgen van de Aspose-community op hun [ondersteuningsforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize cabeçalhos e rodapés do PowerPoint com Aspose.Slides para .NET
 ## Gerenciando cabeçalhos, rodapés, números de slides e marcadores de posição de data e hora em slides do PowerPoint com Aspose.Slides para .NET
 ### Introdução
@@ -129,11 +124,3 @@ Sinta-se à vontade para implementar essas técnicas em seu próximo projeto!
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/net/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

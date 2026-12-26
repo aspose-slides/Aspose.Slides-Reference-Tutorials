@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でシンプルなスライドトランジションを実装する方法
 
 ## 導入
@@ -140,11 +135,3 @@ Aspose.Slides は、Microsoft PowerPoint の最新バージョンのほとんど
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドには、Aspose.Slides for Pythonを使い始めて、目を引くプレゼンテーションを作成するために必要なものがすべて揃っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

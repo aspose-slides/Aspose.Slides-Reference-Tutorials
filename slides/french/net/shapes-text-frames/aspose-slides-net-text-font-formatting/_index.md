@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le formatage du texte et des polices dans les présentations avec Aspose.Slides pour .NET
 
 À l'ère du numérique, créer des présentations visuellement attrayantes est crucial, que ce soit pour des réunions professionnelles, des conférences ou des projets personnels. Une présentation efficace repose souvent sur la capacité à formater du texte dans des formes telles que des rectangles ou des cercles. Ce tutoriel vous guidera dans l'utilisation de ces outils. **Aspose.Slides pour .NET** pour rehausser vos diapositives avec des styles de texte et de police personnalisés.
@@ -204,11 +199,3 @@ Explorez davantage en expérimentant des fonctionnalités supplémentaires telle
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Version d'essai gratuite](https://releases.aspose.com/slides/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

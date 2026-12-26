@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Data Objek OLE dalam Presentasi dengan Aspose.Slides
 
 ## Perkenalan
@@ -96,11 +90,3 @@ Anda dapat mengunduh perpustakaan dari halaman rilis [Di Sini](https://releases.
 Ya, Anda dapat mengakses uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk .NET?
 Untuk dukungan dan diskusi, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

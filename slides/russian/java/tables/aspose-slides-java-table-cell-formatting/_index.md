@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: форматирование ячеек основной таблицы в PowerPoint
 
 ## Как установить высоту шрифта ячеек таблицы, выравнивание текста и вертикальный тип с помощью Aspose.Slides для Java
@@ -213,11 +208,3 @@ someTable.setTextFormat(textFrameFormat); // Применить этот фор�
 
 1. **Как изменить размер шрифта всего текста в ячейке таблицы?**
    - Использовать `PortionFormat.setFontHeight()` чтобы установить желаемую высоту шрифта во всех ячейках.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

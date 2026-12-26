@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu benutzerdefinierten PowerPoint-Eigenschaften und Metadaten für Aspose.Slides .NET
 
 Unsere Tutorials zu benutzerdefinierten Eigenschaften zeigen Ihnen, wie Sie Dokumentmetadaten mit Aspose.Slides in .NET verwalten. Diese praktischen Anleitungen zeigen Ihnen, wie Sie integrierte Dokumenteigenschaften lesen und schreiben, benutzerdefinierte Metadatenfelder erstellen, Kategorisierungssysteme implementieren und Metadaten für das Dokumentenmanagement nutzen. Jedes Tutorial enthält funktionierende C#-Codebeispiele für gängige Metadatenszenarien und unterstützt Sie beim Erstellen von Anwendungen, die umfassende Präsentationsinformationen für eine bessere Organisation und Durchsuchbarkeit bereitstellen.
@@ -59,11 +54,3 @@ Erfahren Sie, wie Sie PowerPoint-Präsentationseigenschaften wie Autor und Titel
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

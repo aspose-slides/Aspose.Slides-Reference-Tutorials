@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 원본 글꼴 보존 - 프레젠테이션을 HTML로 변환
-
 
 이 종합 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션을 HTML로 변환할 때 원본 글꼴을 유지하는 과정을 안내합니다. 필요한 C# 소스 코드를 제공하고 각 단계를 자세히 설명합니다. 이 튜토리얼을 마치면 변환된 HTML 문서의 글꼴이 원본 프레젠테이션과 동일하게 유지되도록 할 수 있을 것입니다.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET은 주로 PowerPoint 프레젠테이션에 중점을 둡�
 ### 질문 5: 추가 리소스와 지원은 어디에서 받을 수 있나요?
 
 Aspose 웹사이트에서 더 많은 문서, 튜토리얼 및 지원을 확인하실 수 있습니다. 방문하세요. [.NET용 Aspose.Slides 문서](https://reference.aspose.com/slides/net/) 자세한 내용은.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

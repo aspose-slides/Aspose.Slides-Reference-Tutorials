@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で楕円を簡単に作成する
 
 ## 導入
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 フォロー [一時ライセンスリンク](https://purchase.aspose.com/temporary-license/) テスト目的で一時ライセンスを申請します。
 ### サポートが必要ですか、または具体的な質問がありますか?
 訪問 [Aspose.Slides サポートフォーラム](https://forum.aspose.com/c/slides/11) コミュニティや専門家から支援を受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

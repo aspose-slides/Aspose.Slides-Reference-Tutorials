@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir un classeur externe avec des données de graphique de mise à jour dans les diapositives Java
-
 
 ## Introduction à la définition d'un classeur externe avec mise à jour des données de graphique en Java (diapositives)
 
@@ -107,11 +100,3 @@ Oui, vous pouvez personnaliser l'apparence du graphique, y compris son titre, se
 ### Où puis-je trouver plus de documentation et de ressources pour Aspose.Slides pour Java ?
 
 Pour une documentation détaillée et des ressources supplémentaires, visitez la documentation Aspose.Slides pour Java à l'adresse [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

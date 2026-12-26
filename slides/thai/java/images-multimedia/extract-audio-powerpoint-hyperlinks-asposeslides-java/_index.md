@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกเสียงจากไฮเปอร์ลิงก์ PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ finally {
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Java และปลดล็อกศักยภาพเต็มรูปแบบของการจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

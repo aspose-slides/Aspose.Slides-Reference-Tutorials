@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o espaçamento entre linhas em slides do PowerPoint com Aspose.Slides para .NET
 ## Introdução
 Melhore a legibilidade das suas apresentações do PowerPoint dominando os ajustes de espaçamento entre linhas. Seja para criar uma apresentação de slides profissional ou uma apresentação educacional, a formatação adequada do texto é fundamental para melhorar a clareza e o engajamento do público. Este tutorial orienta você no uso do Aspose.Slides para .NET para ajustar o espaçamento entre linhas perfeitamente.
@@ -137,11 +132,3 @@ Visite o site oficial [Documentação Aspose](https://reference.aspose.com/slide
 ## Recursos
 - **Documentação**: Explore a documentação detalhada da API em [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Download**: Acesse a versão mais recente do Aspose.Slides para .NET do NuGet ou [Lançamentos Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

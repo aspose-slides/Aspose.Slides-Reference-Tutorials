@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Büyük Sunumlar ZIP64 Formatında Nasıl Kaydedilir
 
 ## giriiş
@@ -169,11 +164,3 @@ Daha gelişmiş özellikleri keşfedin veya daha fazla yetenek için Aspose.Slid
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

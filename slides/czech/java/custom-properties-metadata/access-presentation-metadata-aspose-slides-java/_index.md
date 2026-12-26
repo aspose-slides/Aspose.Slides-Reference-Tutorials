@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k metadatům prezentace bez hesla pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -104,11 +99,3 @@ Tato funkce umožňuje načíst metadata z prezentací bez nutnosti hesla. Je to
    // Otevření souboru prezentace se zadanými možnostmi načtení
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عقد SmartArt الفرعية المخصصة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 في بيئات الأعمال والتعليم سريعة التطور اليوم، يُعدّ إنشاء رسومات جذابة بصريًا ومنظمة جيدًا أمرًا أساسيًا للتواصل الفعال. سواء كنتَ موظفًا في شركة أو مُعلّمًا، فإن إتقان أدوات مثل PowerPoint يُحسّن مهاراتك في العروض التقديمية بشكل ملحوظ. قد يكون التعامل مع العقد الفرعية داخل رسومات SmartArt أمرًا صعبًا ويستغرق وقتًا طويلاً. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Python لتبسيط هذه العملية، مما يُتيح لك تخصيص SmartArt بسلاسة.
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، أنت على الطريق الصحيح لإتقان التعامل مع SmartArt في PowerPoint باستخدام Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

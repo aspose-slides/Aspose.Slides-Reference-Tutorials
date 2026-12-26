@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства шрифта для индивидуальной легенды в слайдах Java
-
 
 ## Введение в свойства шрифта для индивидуальной легенды в слайдах Java
 
@@ -121,11 +114,3 @@ finally
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

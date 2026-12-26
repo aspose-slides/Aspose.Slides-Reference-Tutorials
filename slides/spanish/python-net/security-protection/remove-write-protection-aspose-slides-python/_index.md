@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eliminar la protección contra escritura de PowerPoint con Aspose.Slides en Python
 
 ## Introducción
@@ -147,11 +142,3 @@ Ya tiene las habilidades para gestionar la protección contra escritura en archi
 - **Prueba gratuita**:Empiece con una prueba gratuita en [Prueba gratuita de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Licencia temporal**:Obtener una licencia temporal de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**: Obtenga ayuda sobre el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

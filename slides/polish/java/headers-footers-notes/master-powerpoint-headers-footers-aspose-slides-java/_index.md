@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania nagłówkami i stopkami w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java
 
 ## Wstęp
@@ -192,11 +187,3 @@ Eksperymentuj z różnymi tekstami zastępczymi i poznaj dodatkowe funkcje Aspos
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

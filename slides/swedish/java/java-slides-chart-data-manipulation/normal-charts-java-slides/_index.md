@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vanliga diagram i Java-presentationer
-
 
 ## Introduktion till normala diagram i Java-presentationer
 
@@ -248,11 +241,3 @@ Du kan anpassa diagrammets titel ytterligare genom att ändra egenskaperna för 
 ### Hur sparar jag diagrammet i ett annat filformat?
 
 För att spara diagrammet i ett annat filformat, ändra `SaveFormat` parametern i `pres.save()` metod till önskat format (t.ex. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

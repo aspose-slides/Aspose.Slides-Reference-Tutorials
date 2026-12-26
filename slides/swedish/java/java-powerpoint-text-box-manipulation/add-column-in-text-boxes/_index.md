@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kolumn i textrutor med Aspose.Slides för Java
 
 ## Introduktion
@@ -90,11 +84,3 @@ Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-li
 Nej, Aspose.Slides kräver inte att Microsoft Office är installerat på maskinen.
 ### Var kan jag hitta mer dokumentation om Aspose.Slides för Java?
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

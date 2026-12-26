@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Sudut Rotasi pada Java Slides
-
 
 ## Pengenalan Pengaturan Sudut Rotasi di Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides untuk Java menyediakan berbagai opsi pemformatan untuk judul bagan
 ### Dapatkah kita menganimasikan rotasi teks pada judul sumbu bagan?
 
 Ya, Anda dapat menambahkan efek animasi ke elemen teks, termasuk judul sumbu bagan, menggunakan Aspose.Slides untuk Java. Lihat dokumentasi untuk informasi tentang cara menambahkan animasi ke presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

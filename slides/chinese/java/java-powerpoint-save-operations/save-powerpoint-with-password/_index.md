@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用密码保存 PowerPoint
 
 ## 介绍
@@ -75,11 +69,3 @@ Aspose.Slides 支持多种 PowerPoint 格式，包括 PPTX、PPT 等。有关兼
 是的，您可以从 Aspose 下载免费试用版 [网站](https://releases。aspose.com/).
 ### 如何获得 Aspose.Slides 的技术支持？
 您可以访问 Aspose.Slides 论坛以获得社区和 Aspose 支持人员的技术帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

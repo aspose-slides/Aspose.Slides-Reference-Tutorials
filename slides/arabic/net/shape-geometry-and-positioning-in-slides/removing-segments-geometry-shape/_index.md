@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة أجزاء الشكل - برنامج تعليمي Aspose.Slides .NET
 
 ## مقدمة
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 لا، التغييرات غير قابلة للإلغاء بعد الحفظ. يُنصح بحفظ نسخ احتياطية قبل التعديل.
 ### أين يمكنني الحصول على الدعم أو المساعدة الإضافية؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لدعم المجتمع والمناقشات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

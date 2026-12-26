@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Bentuk Matematika dalam Presentasi Java Menggunakan Aspose.Slides untuk Java
 
 **Tingkatkan Presentasi Java Anda dengan Menambahkan Ekspresi Matematika dengan Aspose.Slides untuk Java**
@@ -197,11 +192,3 @@ Siap membuat slide berbasis matematika yang memukau? Mulailah menerapkan teknik 
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/java/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

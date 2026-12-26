@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中旋转图表标题和标签
 
 Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建和操作 PowerPoint 演示文稿。本示例演示了如何创建包含簇状柱形图的演示文稿，该图具有旋转文本元素的功能 - 具体来说，旋转图表标题和数据标签以提高可读性和视觉吸引力。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/custom-rotation-angle-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装：
@@ -44,11 +33,3 @@ Aspose.Slides for .NET 提供了强大的功能，可以通过编程方式创建
 
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

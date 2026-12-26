@@ -66,11 +66,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中使用 Aspose.Slides for Java 建立圖表
 
 ## 介紹
@@ -361,17 +356,8 @@ A: 不需要，Aspose.Slides for Java 的 .NET 包裝器會自動處理型別轉
 **測試環境：** Aspose.Slides for Java 25.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 .NET 簡報中嵌入圖表以提升資料視覺化](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [如何使用 Aspose.Slides for .NET 取得圖表資料來源類型](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [使用 Aspose.Slides .NET 精通圖表系列的建立與操作](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

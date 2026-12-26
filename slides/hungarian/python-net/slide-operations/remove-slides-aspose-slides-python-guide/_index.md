@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diák eltávolítása az Aspose.Slides for Python használatával: Átfogó útmutató
 
 Üdvözöljük részletes útmutatónkban, **Aspose.Slides használata Pythonban** diákat lehet programozottan, hivatkozás alapján eltávolítani egy prezentációból. Akár automatizálja a PowerPoint diakezelést, akár más rendszerekkel integrálja, ez a funkció nélkülözhetetlen.
@@ -152,11 +147,3 @@ Ebben az oktatóanyagban megtanultad, hogyan távolíthatsz el egy diát egy Pow
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató segített elsajátítani a diák eltávolítását az Aspose.Slides for Python segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

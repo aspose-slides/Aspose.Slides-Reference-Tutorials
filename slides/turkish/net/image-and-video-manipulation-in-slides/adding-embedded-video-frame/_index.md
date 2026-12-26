@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET Sunumlarına Gömülü Videolar Ekleme
 
 ## giriiş
@@ -83,11 +77,3 @@ Kesinlikle! Parametreleri ayarlayın `AddVideoFrame(x, y, width, height, video)`
 Gömülü videoların sayısı genellikle sunum yazılımınızın kapasitesiyle sınırlıdır.
 ### Daha fazla yardıma nasıl ulaşabilirim veya deneyimlerimi nasıl paylaşabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği ve tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

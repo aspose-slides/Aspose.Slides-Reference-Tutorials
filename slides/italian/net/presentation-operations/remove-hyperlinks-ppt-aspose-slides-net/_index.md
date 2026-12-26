@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere i collegamenti ipertestuali dalle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -165,11 +160,3 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti e scoprite quan
 - **Prova gratuita:** Inizia con una prova gratuita disponibile su [Pagina dei download](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** Ottieni una licenza temporanea da [Licenza Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** Fai domande e ricevi supporto su [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

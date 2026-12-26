@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ hiện có trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ hiện có trong Java Slides sử dụng Aspose.Slides cho Java
 
@@ -192,11 +185,3 @@ Bạn có thể cập nhật tên danh mục bằng cách sử dụng `fact.getC
 ### Có cách nào để xóa một chuỗi khỏi biểu đồ không?
 
 Có, bạn có thể xóa một chuỗi khỏi biểu đồ bằng cách sử dụng `chart.getChartData().getSeries().removeAt(index)` phương pháp, nơi `index` là chỉ số của chuỗi bạn muốn xóa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

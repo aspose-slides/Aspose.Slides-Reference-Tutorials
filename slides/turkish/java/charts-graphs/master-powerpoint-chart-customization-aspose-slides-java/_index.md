@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile PowerPoint'te Grafik Oluşturma ve Özelleştirmede Ustalaşma
 ## giriiş
 Etkili veri sunumları için görsel olarak çekici grafikler oluşturmak esastır. Ancak, manuel oluşturma zaman alıcı ve hataya açık olabilir. Aspose.Slides for Java ile PowerPoint slaytlarınızda grafik özelleştirmesini verimli bir şekilde otomatikleştirin. Bu kılavuz, Aspose.Slides kullanarak kümelenmiş sütun grafikleri oluşturma, özelleştirme ve geliştirme konusunda size yol gösterecektir.
@@ -175,11 +170,3 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya ba�
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

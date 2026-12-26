@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: PowerPoint'te Şekilleri Bağlama
 
 **giriiş**
@@ -156,11 +151,3 @@ C5: Dosya yolunun doğru olduğundan emin olun ve kaydetme işlemi sırasında h
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose İndirmeleri](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans**: Başvurunuzu şu şekilde yapın: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluktan yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε διαφάνειες ανά ευρετήριο σε Java: Ένας πλήρης οδηγός χρήσης του Aspose.Slides
 
 ## Πώς να αποκτήσετε πρόσβαση σε μια διαφάνεια με βάση τον δείκτη σε Java χρησιμοποιώντας το Aspose.Slides
@@ -153,11 +148,3 @@ try {
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για Java σήμερα και αξιοποιήστε τη δύναμη της προγραμματιστικής διαχείρισης παρουσιάσεων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε διαφάνειες PowerPoint σε SVG χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ A4: Συνηθισμένα προβλήματα περιλαμβάνουν λα�
 
 **Ε5: Πώς μπορώ να διασφαλίσω υψηλή απόδοση με το Aspose.Slides;**
 A5: Χρησιμοποιήστε αποτελεσματικές πρακτικές διαχείρισης μνήμης, όπως η απόρριψη αντικειμένων μετά την ολοκλήρωση και η χρήση ροών σε προσωρινή αποθήκευση για λειτουργίες αρχείων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

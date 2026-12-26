@@ -15,11 +15,6 @@ url: /hi/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint में Aspose.Slides for Java का उपयोग करके स्लाइड मास्टर व्यू को प्रोग्रामेटिकली कैसे बदलें
 
 ## परिचय
@@ -208,11 +203,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 **अंतिम अपडेट:** 2026-04-12  
 **परीक्षण किया गया:** Aspose.Slides 25.4 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

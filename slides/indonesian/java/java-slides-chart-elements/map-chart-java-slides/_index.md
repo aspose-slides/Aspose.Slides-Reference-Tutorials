@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Peta dalam Slide Java
-
 
 ## Pengenalan Bagan Peta di Slide Java menggunakan Aspose.Slides untuk Java
 
@@ -139,11 +132,3 @@ Ya, Anda dapat menambahkan titik data dan kategori sebanyak yang diperlukan. Cuk
 ### Bagaimana cara mengintegrasikan Aspose.Slides untuk Java ke dalam proyek saya?
 
 Unduh perpustakaan dari [Di Sini](https://releases.aspose.com/slides/java/) dan menambahkannya ke classpath proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

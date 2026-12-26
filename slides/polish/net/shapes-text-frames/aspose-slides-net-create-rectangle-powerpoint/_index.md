@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie prostokąta w programie PowerPoint za pomocą Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -199,11 +194,3 @@ Wypróbuj te techniki w swoim kolejnym projekcie i zobacz, jaką różnicę moż
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

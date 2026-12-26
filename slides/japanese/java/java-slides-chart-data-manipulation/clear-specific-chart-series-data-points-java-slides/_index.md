@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで特定のチャートシリーズデータポイントデータをクリアする
-
 
 ## Javaスライドで特定のチャートシリーズデータポイントをクリアする方法の紹介
 
@@ -129,11 +122,3 @@ Aspose.Slides for Java のグラフ シリーズから特定のデータ ポイ�
 ### Aspose.Slides for Java の詳細情報はどこで入手できますか?
 
 包括的なドキュメントと例については、 [Aspose.Slides for Java ドキュメント](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

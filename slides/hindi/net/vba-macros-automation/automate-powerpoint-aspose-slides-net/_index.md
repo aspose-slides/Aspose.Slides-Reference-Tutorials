@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint को स्वचालित करें
 
 .NET में शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके कुशल PowerPoint स्लाइड प्रबंधन में महारत हासिल करें। यह ट्यूटोरियल आपको स्लाइड काउंट प्राप्त करने के लिए मौजूदा प्रेजेंटेशन खोलने और स्क्रैच से नए प्रेजेंटेशन बनाने जैसे कार्यों को स्वचालित करने में मार्गदर्शन करेगा।
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ पावरपॉइंट स्वचालन में महारत हासिल करने की अपनी यात्रा शुरू करें, और आज ही अपनी उत्पादकता बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

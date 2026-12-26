@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عروض تقديمية جذابة باستخدام Aspose.Slides لـ Java
 
 في عالمنا الرقمي اليوم، يُعدّ تصميم عروض تقديمية جذابة بصريًا وتفاعلية أمرًا بالغ الأهمية لجذب الجمهور بفعالية. سيرشدك هذا الدليل الشامل خلال استخدام **Aspose.Slides لـ Java** لإضافة الرسوم المتحركة والأشكال إلى مشاريع العرض التقديمي الخاصة بك، مما يجعلها أكثر ديناميكية وجاذبية.
@@ -229,11 +224,3 @@ try {
 - "Aspose.Slides لـ Java"
 - "عروض جافا"
 - "الشرائح الديناميكية"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

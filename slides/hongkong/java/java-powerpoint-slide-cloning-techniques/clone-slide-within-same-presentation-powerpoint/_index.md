@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在同一簡報中克隆投影片
 
 ## 介紹
@@ -75,11 +69,3 @@ Aspose.Slides for Java 是一個功能強大的 API，用於在 Java 應用程�
 Aspose.Slides for Java 的文檔可在 [Aspose 網站](https://reference。aspose.com/slides/java/).
 ### 如何購買 Aspose.Slides for Java？
 您可以透過造訪以下網址購買 Aspose.Slides for Java [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

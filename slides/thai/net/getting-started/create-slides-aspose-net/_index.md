@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและกำหนดค่าสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ Aspose.Slides สำหรับ .NET สามารถใช้ได้ใน
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากคุณมีคำถามเพิ่มเติมหรือประสบปัญหาเฉพาะใดๆ โปรดอย่าลังเลที่จะติดต่อเราทางฟอรัม Aspose ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

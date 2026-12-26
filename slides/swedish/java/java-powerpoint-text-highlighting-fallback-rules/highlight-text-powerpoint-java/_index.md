@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markera text i PowerPoint med Java
 
 ## Introduktion
@@ -70,11 +64,3 @@ Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-li
 Aspose.Slides för Java stöder att spara presentationer i olika format, inklusive PPTX, PPT, PDF och mer.
 ### Är Aspose.Slides för Java kompatibelt med Java SE Development Kit?
 Ja, Aspose.Slides för Java är kompatibelt med Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

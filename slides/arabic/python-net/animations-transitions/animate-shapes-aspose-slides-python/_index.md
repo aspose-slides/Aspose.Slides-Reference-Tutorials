@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحريك الأشكال في العروض التقديمية باستخدام Aspose.Slides وPython: دليل خطوة بخطوة
 
 ## مقدمة
@@ -184,11 +179,3 @@ def save_presentation():
    إنه يوفر ميزات واسعة النطاق لإنشاء الشرائح وتحريكها برمجيًا.
 5. **أين يمكنني العثور على المزيد من الموارد حول Aspose.Slides لـ Python؟**  
    قم بزيارة [وثائق Aspose](https://reference.aspose.com/slides/python-net/) للحصول على أدلة وأمثلة شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

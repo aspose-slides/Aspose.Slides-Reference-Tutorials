@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Sunumlar Oluşturun ve Özelleştirin: Başlangıç Rehberi
 
 ## giriiş
@@ -207,12 +202,3 @@ A5: Şunu kullanın: `setTransitionType` Slaytlarda farklı geçiş efektleri uy
 - **Belgeleme**: [Java Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [Son Sürüm](https://releases.aspose.com/slides/java/)
 - **Lisans Bilgileri**: [Lisans Alın](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الترخيص في Aspose.Slides
-
 
 في عالم تطوير .NET، تُعد Aspose.Slides مكتبة قوية ومتعددة الاستخدامات تُتيح لك العمل مع ملفات Microsoft PowerPoint برمجيًا. سواءً كنت بحاجة إلى إنشاء عروض PowerPoint التقديمية أو تعديلها أو تحويلها، فإن Aspose.Slides تُلبي جميع احتياجاتك. للاستفادة الكاملة من إمكانياتها، عليك فهم أهمية الترخيص. في هذا الدليل المُفصّل، سنستكشف كيفية ترخيص Aspose.Slides لـ .NET وضمان جاهزية تطبيقك للعمل بسلاسة.
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة للعمل مع ملفات M
 
 ### ما نوع الدعم المتوفر لمستخدمي Aspose.Slides لـ .NET؟
 يوفر Aspose منتدى مجتمعيًا حيث يمكنك طلب الدعم والتفاعل مع مستخدمي Aspose الآخرين. يمكنك الوصول إلى المنتدى عبر [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

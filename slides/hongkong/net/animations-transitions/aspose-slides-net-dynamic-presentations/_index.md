@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 進行動態簡報：在 .NET 中新增投影片和縮放
 
 ## 介紹
@@ -166,11 +161,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - **免費試用**：免費試用測試功能，請訪問 [Aspose 試驗](https://releases.aspose.com/slides/net/)
 - **臨時執照**：申請臨時駕照 [Aspose 許可](https://purchase.aspose.com/temporary-license/)
 - **支援**：參與社區活動或尋求協助 [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

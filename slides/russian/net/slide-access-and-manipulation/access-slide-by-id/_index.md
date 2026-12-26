@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к слайду по уникальному идентификатору
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -120,11 +113,3 @@ Aspose.Slides поддерживает как индексы слайдов, т�
 ### Где я могу найти более подробную документацию и ресурсы?
 
 Вы можете найти подробную документацию, примеры кода, учебные пособия и многое другое на Aspose.Slides для .NET в [документация](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

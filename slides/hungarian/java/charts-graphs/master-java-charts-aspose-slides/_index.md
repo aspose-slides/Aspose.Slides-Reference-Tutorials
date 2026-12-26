@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés és -kezelés elsajátítása Java prezentációkban az Aspose.Slides segítségével
 
 **Bevezetés**
@@ -200,11 +195,3 @@ A4: Hatékony adatszerkezetek használata, a felesleges objektumlétrehozás min
 
 **5. kérdés: Hol találok további példákat az Aspose.Slides használatára Java-ban?**
 A5: A [Aspose dokumentáció](https://reference.aspose.com/slides/java) átfogó útmutatókat és példákat kínál.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

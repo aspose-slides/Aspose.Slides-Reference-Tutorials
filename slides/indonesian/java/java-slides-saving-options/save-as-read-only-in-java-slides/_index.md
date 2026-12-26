@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan sebagai Hanya-Baca di Java Slides
-
 
 ## Pengantar Menyimpan sebagai Hanya-Baca di Slide Java Menggunakan Aspose.Slides untuk Java
 
@@ -135,11 +128,3 @@ Jika Anda lupa kata sandi proteksi penulisan, tidak ada cara bawaan untuk memuli
 ### Bisakah saya mengubah kata sandi hanya-baca setelah mengaturnya?
 
 Ya, Anda dapat mengubah kata sandi hanya-baca setelah mengaturnya. Gunakan `setReadProtection(String newPassword)` metode dengan kata sandi baru untuk memperbarui kata sandi perlindungan baca-saja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

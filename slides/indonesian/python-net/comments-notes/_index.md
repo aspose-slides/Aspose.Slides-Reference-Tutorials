@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Komentar dan Catatan PowerPoint untuk Aspose.Slides Python
 
 Tutorial komentar dan catatan kami menunjukkan kepada Anda cara mengimplementasikan fitur kolaboratif dalam dokumen PowerPoint menggunakan Aspose.Slides untuk Python. Panduan langkah demi langkah ini mencakup pembuatan dan pemformatan catatan pembicara, pengelolaan komentar tinjauan, pengendalian visibilitas catatan dan komentar, dan penggunaan alat kolaborasi secara terprogram. Setiap tutorial mencakup contoh kode Python praktis yang menunjukkan cara menyempurnakan presentasi Anda dengan catatan penjelasan dan mekanisme umpan balik untuk mendukung kolaborasi tim.
@@ -44,11 +39,3 @@ Pelajari cara mengelola hierarki komentar secara efisien dalam presentasi PowerP
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

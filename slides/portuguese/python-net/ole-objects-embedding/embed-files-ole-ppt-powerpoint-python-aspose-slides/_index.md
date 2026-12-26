@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar arquivos como objetos OLE no PowerPoint usando Python e Aspose.Slides
 
 ## Introdução
@@ -84,11 +79,3 @@ Leia o conteúdo binário do arquivo que você deseja incorporar. Isso envolve a
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

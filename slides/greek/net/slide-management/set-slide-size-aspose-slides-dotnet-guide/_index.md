@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε το μέγεθος της διαφάνειας με το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ auxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/Set_Size&Type_out.pptx", SaveForma
 - **Λήψη**: [Τελευταίες εκδόσεις του Aspose.Slides για .NET](https://releases.aspose.com/slides/net/)
 - **Αγορά και Άδεια Χρήσης**: [Αγοράστε ή λάβετε μια προσωρινή άδεια](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με μια δωρεάν αξιολόγηση](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

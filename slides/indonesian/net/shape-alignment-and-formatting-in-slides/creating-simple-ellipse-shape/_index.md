@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bentuk Elips dengan Mudah dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -73,11 +67,3 @@ Kunjungi [dokumentasi](https://reference.aspose.com/slides/net/) untuk panduan d
 Ikuti [tautan lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk meminta lisensi sementara untuk tujuan pengujian.
 ### Butuh bantuan atau punya pertanyaan spesifik?
 Kunjungi [Forum dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mendapatkan bantuan dari masyarakat dan para ahli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить как предопределенный тип представления в Java Slides
-
 
 ## Введение в сохранение как предопределенного типа представления в Java Slides
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java поддерживает различные формат�
 ### Где я могу найти дополнительную информацию и документацию по Aspose.Slides для Java?
 
 Подробную документацию и ссылки по Aspose.Slides для Java можно найти на веб-сайте документации: [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخطط رئيسي في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -219,11 +214,3 @@ presentation.Save(dataDir + "/ConfigureRotationAndDataPoints_out.pptx", SaveForm
 
 **س: كيف يمكنني تخصيص مظهر الرسم البياني الخاص بي بشكل أكبر؟**
 أ: استكشف وثائق Aspose.Slides للحصول على خيارات التخصيص المتقدمة مثل أنظمة الألوان وتنسيق تسميات البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

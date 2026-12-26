@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és menthetünk egyéni csillagalakzatokat .NET prezentációkban az Aspose.Slides használatával
 
 Az olyan egyedi formák, mint a csillagok beépítése a prezentáció diáit a hétköznapiból rendkívülivé varázsolhatja. Ez az oktatóanyag végigvezet az egyéni csillag alakú geometriák létrehozásán és mentésén az Aspose.Slides for .NET használatával, így prezentációi lebilincselőbbek és vizuálisan vonzóbbak lesznek.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

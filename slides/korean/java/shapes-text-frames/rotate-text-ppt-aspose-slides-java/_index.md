@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트 회전: 포괄적인 가이드
 ## 소개
 PowerPoint 프레젠테이션에 창의적인 변화를 주고 싶으신가요? 텍스트를 회전하면 슬라이드를 더욱 매력적이고 시각적으로 돋보이게 만들 수 있습니다. 특히 제한된 공간에 더 많은 정보를 담거나 특정 섹션을 강조해야 할 때 유용합니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint에서 텍스트를 회전하는 방법을 안내합니다.
@@ -171,11 +166,3 @@ A5: Windows, macOS, Linux 등 Java를 지원하는 모든 플랫폼에서 애플
 - **무료 체험:** [지금 시도해보세요](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

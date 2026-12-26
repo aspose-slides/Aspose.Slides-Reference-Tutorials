@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中新增現代註釋
 
 ## 介紹
@@ -172,11 +167,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/comments_add_modern_comment_out.pptx", slides.e
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 現在，繼續應用這些技術，透過現代評論功能增強您的簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

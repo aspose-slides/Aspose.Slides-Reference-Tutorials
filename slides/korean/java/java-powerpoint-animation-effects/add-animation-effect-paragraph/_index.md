@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Slides를 사용하여 문단에 애니메이션 효과 추가
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides는 등장, 퇴장, 강조, 동작 경로 효과 등 다양한 애�
 네, Aspose.Slides는 다양한 버전의 PowerPoint에서 만든 프레젠테이션을 사용하도록 설계되었습니다.
 ### 문제가 생기면 어디에서 도움을 받을 수 있나요?
 방문할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/slides/11) Aspose.Slides 커뮤니티와 지원팀에 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

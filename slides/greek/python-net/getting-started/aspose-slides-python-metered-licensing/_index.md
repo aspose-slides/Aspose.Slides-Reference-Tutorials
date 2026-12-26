@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση Ογκομετρικής Άδειας Χρήσης στο Aspose.Slides για Python: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ A5: Επαληθεύστε τα κλειδιά και βεβαιωθείτε ό�
 - **Δωρεάν δοκιμή:** Δοκιμάστε το από το [Σελίδα κυκλοφοριών](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια:** Κάντε αίτηση στο [Σελίδα Προσωρινής Άδειας Χρήσης της Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** Συμμετέχετε σε συζητήσεις στο [Φόρουμ υποστήριξης του Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

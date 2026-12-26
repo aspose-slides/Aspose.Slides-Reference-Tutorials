@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beeldverhouding in PowerPoint-tabellen vergrendelen met Aspose.Slides voor .NET: een uitgebreide handleiding
 ## Invoering
 In de huidige dynamische presentatiewereld is het handhaven van een consistent ontwerp cruciaal voor het leveren van professioneel ogende dia's. Een veelvoorkomende uitdaging voor ontwikkelaars bij het werken met PowerPoint in C# is het aanpassen van tabelvormen met behoud van de beeldverhouding. Deze handleiding laat zien hoe u de beeldverhouding van een tabelvorm in een PowerPoint-presentatie kunt vergrendelen of ontgrendelen met Aspose.Slides .NET, zodat uw tabellen er altijd perfect uitzien.
@@ -108,11 +103,3 @@ A5: Optimaliseer door alleen de noodzakelijke elementen te verwerken en zorg voo
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 Ga aan de slag met het maken van professionele presentaties met Aspose.Slides en ontdek alle krachtige functies!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

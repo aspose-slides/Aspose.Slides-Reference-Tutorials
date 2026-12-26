@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor .NET gebruiken: Excel-celwaarden als PPT-diagramlabels
 
 ## Invoering
@@ -150,11 +145,3 @@ Als volgende stap kunt u overwegen om andere grafiektypen en functionaliteiten b
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/net/)
 
 Klaar om je presentaties naar een hoger niveau te tillen? Duik vandaag nog in Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

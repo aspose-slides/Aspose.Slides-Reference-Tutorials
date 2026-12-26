@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a mappa interattiva in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -158,11 +153,3 @@ Pronti a portare le vostre presentazioni a un livello superiore? Iniziate a impl
 - **Supporto**: https://forum.aspose.com/c/slides/11
 
 Inizia oggi stesso il tuo percorso nella creazione di grafici cartografici dinamici e informativi con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

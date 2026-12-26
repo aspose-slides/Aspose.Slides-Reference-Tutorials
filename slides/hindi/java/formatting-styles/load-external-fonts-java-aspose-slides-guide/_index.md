@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में बाहरी फ़ॉन्ट कैसे लोड करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## निष्कर्ष
 अब आप सीख चुके हैं कि Aspose.Slides for Java में बाहरी फ़ॉन्ट कैसे लोड करें, जिससे आपकी प्रस्तुतियों की दृश्य अपील बढ़ जाती है। इन चरणों का पालन करके, आप कस्टम टाइपफेस को सहजता से एकीकृत कर सकते हैं, जिससे आपके दस्तावेज़ों में एक पेशेवर स्पर्श जुड़ जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

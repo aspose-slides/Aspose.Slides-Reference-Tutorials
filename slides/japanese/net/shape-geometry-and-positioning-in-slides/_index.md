@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用したスライド内の図形の形状と配置
-
 
 ## 導入
 
@@ -59,11 +52,3 @@ Aspose.Slides を使って、ライティングリグデータをプレゼンテ
 Aspose.Slides を使って、効果的なベベルデータでプレゼンテーションスライドを強化する方法を学びましょう。ステップバイステップの説明とサンプルコードを含む包括的なガイドです。
 ### [Aspose.Slides を使用してプレゼンテーション スライド内の図形を非表示にする](./hiding-shapes/)
 Aspose.Slides for .NET を使用して、プレゼンテーションスライド内の図形を非表示にする方法を学びます。ソースコード、FAQ、そして動的なプレゼンテーションのためのベストプラクティスを含むステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

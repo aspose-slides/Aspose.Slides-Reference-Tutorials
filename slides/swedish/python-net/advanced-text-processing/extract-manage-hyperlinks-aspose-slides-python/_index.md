@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera och hantera hyperlänkar i PowerPoint med Aspose.Slides för Python: En omfattande guide
 
 ## Introduktion
@@ -168,11 +163,3 @@ Vi uppmuntrar dig att experimentera med dessa tekniker i dina projekt!
 - **Gratis provperiod:** [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

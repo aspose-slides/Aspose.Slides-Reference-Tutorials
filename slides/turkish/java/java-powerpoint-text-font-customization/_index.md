@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Metin ve Yazı Tipi Özelleştirme
 
 ## giriiş
@@ -110,11 +104,3 @@ Aspose.Slides for Java kullanarak PowerPoint slaytlarına programatik olarak met
 Aspose.Slides for Java kullanarak PowerPoint sunumlarınıza özel yazı tiplerini nasıl entegre edeceğinizi öğrenin. Görsel çekiciliği zahmetsizce artırın.
 ### [Java kullanarak PowerPoint'te WordArt Oluşturun](./create-wordart-powerpoint-java/)
 Java ile Aspose.Slides kullanarak PowerPoint sunumlarında ilgi çekici WordArt'ların nasıl oluşturulacağını öğrenin. Geliştiriciler için adım adım eğitim.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

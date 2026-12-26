@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình chữ nhật có hình ảnh trong PowerPoint bằng Aspose.Slides cho .NET
 Tạo các bài thuyết trình PowerPoint hấp dẫn về mặt hình ảnh là điều cần thiết trong bối cảnh kỹ thuật số ngày nay, nơi thu hút sự chú ý của khán giả có thể tác động đáng kể đến hiệu quả của thông điệp của bạn. Cho dù bạn đang chuẩn bị cho các cuộc họp kinh doanh hay bài giảng giáo dục, việc thêm đồ họa như hình dạng có hình ảnh vào slide có thể khiến chúng hấp dẫn và đáng nhớ hơn. Hướng dẫn này sẽ hướng dẫn bạn cách thêm hình chữ nhật có hình ảnh bằng Aspose.Slides cho .NET.
 
@@ -136,11 +131,3 @@ Có, bằng cách thiết lập `TileOffsetX`, `TileOffsetY`và các đặc tín
 - [Bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/slides/net/)
 
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

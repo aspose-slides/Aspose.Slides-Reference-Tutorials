@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen benutzerdefinierter untergeordneter Knoten in SmartArt mit Java
 
 ## Einführung
@@ -87,11 +81,3 @@ Absolut! Mit Aspose.Slides für Java können Sie das Aussehen, die Größe, die 
 Ja, auf der Aspose-Website finden Sie umfassende Dokumentation und Zugriff auf Community-Supportforen.
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java von der Website herunterladen, um die Funktionen und Möglichkeiten vor dem Kauf zu erkunden. [Hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Teks dari Presentasi Menggunakan Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -197,11 +192,3 @@ A5: Mode ini menentukan apakah teks yang diekstraksi mempertahankan tata letakny
 - **Unduh**: [Aspose.Slides untuk Rilis Java](https://releases.aspose.com/slides/java/)
 - **Beli Lisensi**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

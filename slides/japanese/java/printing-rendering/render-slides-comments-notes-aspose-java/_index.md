@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java でコメントとメモ付きのスライドをレンダリングする方法
 ## 導入
 コメントやメモ付きのスライドのレンダリングは、プレゼンテーションの質を高める上で不可欠です。Aspose.Slides for Java を使用すると、プレゼンテーションのあらゆる側面を視覚化できるため、重要なフィードバックや情報の見落としを防止できます。レポートの作成やチームからのフィードバックの確認など、コメントやメモをスライドのレンダリングに直接組み込むことで、プロセスを効率化できます。
@@ -132,11 +127,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、さまざまなレ
 - **ダウンロード：** 最新バージョンを入手するには [Aspose.Slides のダウンロード](https://releases。aspose.com/slides/java/).
 - **購入および試用ライセンス:** 訪問 [Aspose 購入ページ](https://purchase.aspose.com/buy) または無料トライアルから始めてください [Aspose 無料トライアル](https://releases。aspose.com/slides/java/).
 - **サポートフォーラム:** ご質問は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

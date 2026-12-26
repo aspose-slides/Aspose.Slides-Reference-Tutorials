@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vložení Excelu do PowerPointu pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -177,11 +172,3 @@ Díky tomuto tutoriálu jste se naučili, jak vkládat rámce objektů OLE do pr
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dokončením tohoto tutoriálu jste na dobré cestě k zvládnutí automatizace prezentací pomocí Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

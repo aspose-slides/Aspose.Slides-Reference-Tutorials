@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt 和图表教程（适用于 Aspose.Slides Java）
 
 通过我们面向 Java 开发人员的 Aspose.Slides 综合教程，掌握 SmartArt 和图表创建技巧。这些分步指南演示了如何创建各种 SmartArt 类型、自定义节点和连接、实现组织结构图以及编写复杂的可视化层次结构。每个教程都提供了实用的 Java 代码示例，用于处理不同的图表布局，帮助您构建具有清晰、专业的视觉关系和流程的演示文稿，从而增强信息的清晰度。
@@ -83,11 +78,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

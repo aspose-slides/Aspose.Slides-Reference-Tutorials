@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint 하이퍼링크에서 오디오 추출
-
 
 멀티미디어 프레젠테이션에서 오디오는 슬라이드의 전반적인 효과를 높이는 데 중요한 역할을 합니다. 오디오 하이퍼링크가 포함된 파워포인트 프레젠테이션을 접하고 다른 용도로 오디오를 추출하는 방법을 궁금해하신 적이 있으신가요? Aspose.Slides for .NET을 사용하면 손쉽게 이 작업을 수행할 수 있습니다. 이 단계별 가이드에서는 파워포인트 프레젠테이션의 하이퍼링크에서 오디오를 추출하는 과정을 안내해 드립니다.
 
@@ -113,12 +106,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션의 하이퍼링크에서
 
 ### MPG 외에 추출이 지원되는 다른 오디오 포맷이 있나요?
 Aspose.Slides for .NET을 사용하면 MPG뿐만 아니라 다양한 포맷으로 오디오를 추출할 수 있습니다. 추출 후 원하는 포맷으로 변환할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

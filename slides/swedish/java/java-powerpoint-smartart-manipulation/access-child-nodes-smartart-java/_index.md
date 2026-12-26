@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till underordnade noder i SmartArt med hjälp av Java
 
 ## Introduktion
@@ -89,11 +83,3 @@ Du kan få en tillfällig licens från [här](https://purchase.aspose.com/tempor
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/java/).
 ### Vilken är den bästa IDE:n för utveckling med Aspose.Slides för Java?
 IntelliJ IDEA och Eclipse är populära IDE:er som fungerar bra med Aspose.Slides för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

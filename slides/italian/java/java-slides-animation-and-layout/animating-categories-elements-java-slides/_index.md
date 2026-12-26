@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animazione degli elementi delle categorie nelle diapositive Java
-
 
 ## Introduzione all'animazione degli elementi di categoria in Java Slides
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Infine, salva la presentazione modificata con il grafico animato in un nuovo file. Sostituisci `"AnimatingCategoriesElements_out.pptx"` con il nome del file di output desiderato.
 
-
 ## Codice sorgente completo per animare gli elementi delle categorie nelle diapositive Java
 ```java
 // Percorso verso la directory dei documenti.
@@ -125,12 +117,3 @@ Sì, puoi applicare animazioni simili ad altri tipi di grafici modificando il co
 ### Come posso saperne di più su Aspose.Slides per Java?
 
 Per una documentazione completa e risorse aggiuntive, visitare il sito [Riferimento API Aspose.Slides per Java](https://reference.aspose.com/slides/java/)Puoi anche scaricare la libreria da [Qui](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

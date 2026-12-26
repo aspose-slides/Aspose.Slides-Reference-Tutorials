@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Diák háttereinek hozzáadása és formázása kéttónusú effektusokkal
 
 ## Bevezetés
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Következtetés
 Az útmutató követésével megtanultad, hogyan teheted még vonzóbbá prezentációidat az Aspose.Slides for Java segítségével. Mostantól egyéni képeket adhatsz hozzá diák háttereként, és stílusos kéttónusú effektusokat alkalmazhatsz vizuálisan lenyűgöző diák létrehozásához. Kísérletezz különböző színekkel és képekkel, hogy megtaláld a tökéletes kombinációt prezentációidhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

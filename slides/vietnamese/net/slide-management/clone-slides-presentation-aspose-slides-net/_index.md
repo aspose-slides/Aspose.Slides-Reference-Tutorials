@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sao chép Slide trong Bài thuyết trình bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ A: Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý tài ngu
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng hoặc tìm kiếm sự hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ và tận dụng Aspose.Slides cho các bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

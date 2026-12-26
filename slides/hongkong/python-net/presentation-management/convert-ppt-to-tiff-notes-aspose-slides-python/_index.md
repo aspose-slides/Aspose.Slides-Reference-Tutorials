@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 將 PPT 轉換為 TIFF（包括投影片註解）
 
 ## 介紹
@@ -145,11 +140,3 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/presentation_with_notes.pptx')
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

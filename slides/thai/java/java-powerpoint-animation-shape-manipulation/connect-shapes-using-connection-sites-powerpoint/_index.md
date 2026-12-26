@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชื่อมต่อรูปทรงโดยใช้ไซต์การเชื่อมต่อใน PowerPoint
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีเชิ
 ใช่ ใบอนุญาตชั่วคราวมีไว้สำหรับการทดสอบและประเมินผล คุณสามารถขอรับได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถซื้อใบอนุญาตจากเว็บไซต์ Aspose ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

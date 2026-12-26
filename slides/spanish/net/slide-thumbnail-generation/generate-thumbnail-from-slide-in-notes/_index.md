@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar miniatura a partir de una diapositiva en Notas
-
 
 En el mundo de las presentaciones modernas, el contenido visual es fundamental. Crear diapositivas atractivas es esencial para una comunicación eficaz. Una forma de mejorar tus presentaciones es generar miniaturas a partir de ellas, especialmente si quieres destacar detalles específicos o compartir una descripción general. Aspose.Slides para .NET es una potente herramienta que te ayuda a lograrlo sin problemas. En esta guía paso a paso, te guiaremos en el proceso de generar miniaturas a partir de diapositivas en la sección de notas de una presentación con Aspose.Slides para .NET.
 
@@ -122,11 +115,3 @@ Sí, Aspose.Slides para .NET es compatible con varios marcos .NET, incluidos .NE
 
 ### ¿Dónde puedo obtener soporte o asistencia adicional con Aspose.Slides para .NET?
 Puede encontrar ayuda e interactuar con la comunidad Aspose en [Foro de soporte de Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

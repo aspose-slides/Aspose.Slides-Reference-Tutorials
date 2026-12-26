@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar linha em forma de seta no PowerPoint
 
 ## Introdução
@@ -84,11 +78,3 @@ Você pode explorar a documentação, baixar a biblioteca e acessar os fóruns d
 Documentação: [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
 Download: [Aspose.Slides para Java Baixar](https://releases.aspose.com/slides/java/)
 Apoiar: [Fórum de Suporte Aspose.Slides para Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

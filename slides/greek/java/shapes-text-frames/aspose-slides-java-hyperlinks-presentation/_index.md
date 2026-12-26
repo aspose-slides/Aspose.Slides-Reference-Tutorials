@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Java: Προσθήκη υπερσυνδέσμων σε παρουσιάσεις
 
 Καλώς ορίσατε στον ολοκληρωμένο οδηγό σας σχετικά με την αξιοποίηση της δύναμης του Aspose.Slides για Java για τη δημιουργία και τη μορφοποίηση υπερσυνδέσμων σε παρουσιάσεις PowerPoint. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε, αυτό το σεμινάριο θα σας εξοπλίσει με όλα όσα χρειάζεστε για να βελτιώσετε τις διαφάνειές σας μέσω προγραμματισμού.
@@ -210,11 +205,3 @@ try {
 
 **Ε: Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Slides για Java;**
 Α: Επισκεφθείτε την επίσημη [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/java/) για ολοκληρωμένους οδηγούς και δείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

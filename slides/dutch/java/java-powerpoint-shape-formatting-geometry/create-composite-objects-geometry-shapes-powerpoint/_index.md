@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samengestelde objecten maken in geometrische vormen
 
 ## Invoering
@@ -103,11 +97,3 @@ Ja, maar je moet wel een licentie aanschaffen. Meer informatie vind je op de [aa
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
 ### Waar kan ik meer documentatie en ondersteuning vinden?
 Bekijk de [documentatie](https://reference.aspose.com/slides/java/) En [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

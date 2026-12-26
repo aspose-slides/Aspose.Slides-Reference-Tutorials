@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tô hình dạng với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Bây giờ bạn đã thành thạo việc tô màu cho các hình dạng bằng
 - **Ủng hộ**: [Diễn đàn Slides Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để nâng cao bài thuyết trình của mình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

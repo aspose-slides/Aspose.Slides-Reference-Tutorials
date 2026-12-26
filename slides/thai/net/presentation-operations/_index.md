@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการใช้งานไฟล์ PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 บทช่วยสอนเกี่ยวกับการดำเนินการนำเสนอของเรามีคำแนะนำที่ครอบคลุมสำหรับการจัดการไฟล์ PowerPoint ด้วยโปรแกรมใน .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนเหล่านี้เพื่อเรียนรู้วิธีสร้างการนำเสนอใหม่ เปิดไฟล์ที่มีอยู่จากแหล่งต่างๆ บันทึกในรูปแบบต่างๆ และแปลงระหว่างประเภทการนำเสนอยอดนิยม บทช่วยสอนเชิงปฏิบัติเหล่านี้ประกอบด้วยตัวอย่างโค้ดที่สมบูรณ์สำหรับการแปลงไฟล์ การจัดการคุณสมบัติการนำเสนอ และเทคนิคการปรับให้เหมาะสมเพื่อสร้างแอปพลิเคชันการประมวลผล PowerPoint ที่มีประสิทธิภาพใน .NET
@@ -92,11 +87,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

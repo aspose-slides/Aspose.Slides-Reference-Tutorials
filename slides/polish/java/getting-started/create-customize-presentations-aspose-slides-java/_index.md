@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie prezentacji przy użyciu Aspose.Slides dla Java: przewodnik dla początkujących
 
 ## Wstęp
@@ -207,12 +202,3 @@ A5: Użyj `setTransitionType` metoda na slajdach umożliwiająca zastosowanie r�
 - **Dokumentacja**: [Aspose.Slides dla Java Reference](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Najnowsza wersja](https://releases.aspose.com/slides/java/)
 - **Informacje o licencji**: [Uzyskaj licencję](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

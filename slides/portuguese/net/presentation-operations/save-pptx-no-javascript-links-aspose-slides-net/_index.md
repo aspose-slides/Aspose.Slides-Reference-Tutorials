@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como salvar uma apresentação do PowerPoint sem hiperlinks JavaScript usando Aspose.Slides para .NET
 
 ## Introdução
@@ -146,11 +141,3 @@ Seguindo este guia, você aprendeu a usar o Aspose.Slides para .NET para salvar 
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Ao implementar esta solução, você aumenta a segurança das suas apresentações do PowerPoint e aproveita os poderosos recursos do Aspose.Slides para .NET. Experimente hoje mesmo e descubra mais sobre o que o Aspose.Slides pode oferecer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

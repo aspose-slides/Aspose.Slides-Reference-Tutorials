@@ -9,11 +9,6 @@ url: /ru/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководства по диаграммам и графикам PowerPoint для Aspose.Slides Java
 
 В этом руководстве вы **create dynamic chart java** презентации с Aspose.Slides. Независимо от того, нужно ли вам добавить простую круговую диаграмму или построить сложные визуализации, основанные на данных, эти учебники проведут вас через каждый шаг. К концу серии вы сможете уверенно **add pie chart java** примеры, настраивать стиль и подключать диаграммы к живым источникам данных — всё из кода Java.
@@ -152,11 +147,3 @@ A: Aspose.Slides поддерживает PPTX, PDF, XPS, HTML и форматы
 **Последнее обновление:** 2026-02-09  
 **Тестировано с:** Aspose.Slides for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

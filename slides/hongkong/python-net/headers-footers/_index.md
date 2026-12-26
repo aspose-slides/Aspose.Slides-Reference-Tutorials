@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 頁首和頁尾教學（Aspose.Slides Python）
 
 我們的頁首和頁尾教學向您展示如何使用 Python 中的 Aspose.Slides 在幻燈片中實現一致的品牌和資訊。這些全面的指南示範如何以程式設計方式為簡報新增公司商標、頁碼、日期/時間資訊和自訂元資料。每個教學都提供了常見頁首和頁尾場景的 Python 程式碼範例，幫助您建立可製作專業品牌簡報的應用程序，並在所有投影片上顯示一致的訊息。
@@ -38,11 +33,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

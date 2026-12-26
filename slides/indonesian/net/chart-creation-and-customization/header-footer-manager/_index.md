@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Header dan Footer di Slide
-
 
 # Membuat Header dan Footer Dinamis di Aspose.Slides untuk .NET
 
@@ -139,11 +132,3 @@ A4: Lisensi sementara dapat diperoleh [Di Sini](https://purchase.aspose.com/temp
 
 ### Q5: Apakah ada komunitas atau forum dukungan untuk Aspose.Slides for .NET?
 A5: Ya, Anda dapat mengunjungi forum dukungan Aspose.Slides untuk .NET [Di Sini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

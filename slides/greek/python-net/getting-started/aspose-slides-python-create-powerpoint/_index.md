@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε μια παρουσίαση PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Στο σημερινό γρήγορο επιχειρηματικό περιβάλλον, η γρήγορη δημιουργία επαγγελματικών παρουσιάσεων είναι ζωτικής σημασίας. Είτε προετοιμάζετε μια παρουσίαση είτε συντάσσετε μια αναφορά, η αυτοματοποίηση αυτής της διαδικασίας εξοικονομεί χρόνο και διασφαλίζει τη συνέπεια. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του "Aspose.Slides for Python" για να δημιουργήσετε μια παρουσίαση PowerPoint με σχήμα έλλειψης και να την αποθηκεύσετε χωρίς κόπο.
@@ -147,11 +142,3 @@ total_pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_ellipse_out.pptx", slide
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

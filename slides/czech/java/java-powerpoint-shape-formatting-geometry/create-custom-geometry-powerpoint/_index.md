@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte si vlastní geometrii v PowerPointu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Aspose.Slides pro Javu nabízí bezplatnou zkušební verzi. Pro delší použí
 Není vyžadováno žádné speciální nastavení kromě instalace JDK a zahrnutí knihovny Aspose.Slides do projektu.
 ### Kde mohu získat podporu pro Aspose.Slides?
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

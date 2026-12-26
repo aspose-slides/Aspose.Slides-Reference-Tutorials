@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta forme in formato SVG dalla presentazione
-
 
 Nel mondo digitale odierno, le presentazioni svolgono un ruolo cruciale nel trasmettere informazioni in modo efficace. Tuttavia, a volte è necessario esportare forme specifiche dalle nostre presentazioni in formati diversi per vari scopi. Uno di questi formati è SVG (Scalable Vector Graphics), noto per la sua scalabilità e adattabilità. In questo tutorial, vi guideremo attraverso il processo di esportazione di forme in formato SVG da una presentazione utilizzando Aspose.Slides per .NET.
 
@@ -91,11 +84,3 @@ Puoi visitare il [Forum di Aspose.Slides](https://forum.aspose.com/) per support
 Ora che hai imparato come esportare le forme in formato SVG, puoi migliorare le tue presentazioni e renderle più versatili per diversi scopi. Buona programmazione!
 
 Per maggiori dettagli e funzionalità avanzate, fare riferimento a [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

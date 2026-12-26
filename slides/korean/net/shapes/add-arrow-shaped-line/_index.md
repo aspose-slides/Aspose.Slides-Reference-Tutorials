@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 사용자 지정 선 모양 만들기
 
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 조작할 수 있는 강력한 기능을 제공합니다. 이 예제에서는 선 스타일, 두께, 점선 패턴, 화살표, 색상 등 다양한 서식 옵션을 사용하여 사용자 지정 선 모양을 만드는 방법을 보여줍니다.
@@ -19,11 +13,6 @@ Aspose.Slides를 사용하면 Microsoft PowerPoint를 컴퓨터에 설치하지 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1. NuGet 패키지 관리자를 통해 설치:
@@ -44,11 +33,3 @@ Aspose.Slides를 사용하면 Microsoft PowerPoint를 컴퓨터에 설치하지 
 
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

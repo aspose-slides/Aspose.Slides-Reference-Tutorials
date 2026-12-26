@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-Präsentationsautomatisierung mit Aspose.Slides: Hinzufügen und Formatieren von Formen
 
 Im heutigen schnelllebigen Geschäftsumfeld ist die Erstellung ansprechender Präsentationen entscheidend für die effektive Vermittlung von Ideen. Das manuelle Hinzufügen von Formen und Formatierungsdetails in PowerPoint kann mühsam und fehleranfällig sein. Dieses Tutorial nutzt die Leistungsfähigkeit von Aspose.Slides für Java, um diese Aufgaben effizient zu automatisieren. Folgen Sie dieser Anleitung, um zu lernen, wie Sie mühelos Verzeichnisse erstellen, Präsentationen initialisieren, Auto-Formen hinzufügen, Füllfarben festlegen, Linien formatieren und Ihre Präsentation speichern.
@@ -215,11 +210,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 
 4. **Gibt es eine Begrenzung für die Anzahl der Folien, die ich mit dieser Bibliothek erstellen kann?**
    - Während die praktischen Grenzen von Ihren Systemressourcen abhängen, ist Aspose.Slides für die effiziente Verarbeitung großer Präsentationen konzipiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

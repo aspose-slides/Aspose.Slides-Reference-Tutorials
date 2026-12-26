@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak PowerPoint Tablolarına Resim Ekleme
 ## giriiş
 Aspose.Slides for Python kullanarak tablo hücrelerine görseller entegre ederek PowerPoint sunumlarınızı geliştirin. Bu eğitim, bir PowerPoint slaydındaki tablo hücresine bir görsel eklemenize rehberlik ederek dinamik ve görsel olarak çekici slaytlar oluşturmanıza olanak tanır.
@@ -132,11 +127,3 @@ Aspose.Slides ve Python kullanarak PowerPoint'te tablo hücrelerine resim ekleme
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

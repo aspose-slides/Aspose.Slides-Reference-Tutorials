@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड संक्रमण प्रभाव
-
 
 ## परिचय:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET का उपयोग करके अपनी प्�
 Aspose.Slides for .NET का उपयोग करके स्लाइड पर ट्रांज़िशन मॉर्फ प्रकार सेट करना सीखें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका। अपनी प्रस्तुतियों को अभी बेहतर बनाएँ! 
 ### [सरल स्लाइड संक्रमण](./simple-slide-transitions/)
 जानें कि Aspose.Slides for .NET का उपयोग करके सरल स्लाइड ट्रांज़िशन के साथ अपने PowerPoint प्रेजेंटेशन को कैसे बेहतर बनाया जाए। सोर्स कोड के साथ चरण-दर-चरण मार्गदर्शिका। आकर्षक दृश्यों के साथ अपने दर्शकों को आकर्षित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

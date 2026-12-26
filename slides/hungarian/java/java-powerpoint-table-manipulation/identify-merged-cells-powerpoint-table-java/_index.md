@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Azonosítsa az egyesített cellákat PowerPoint táblázatban Java használatával
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Igen, ingyenes próbaverziót kérhetsz a következő címen: [itt](https://rele
 A dokumentáció megtalálható [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatásért látogassa meg az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

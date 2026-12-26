@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان النقاط الرئيسية في PowerPoint: استخدام Aspose.Slides .NET
 
 مرحبًا بكم في الدليل الشامل لإنشاء وتخصيص النقاط في PowerPoint باستخدام Aspose.Slides لـ .NET. سواء كنت مطورًا تُؤتمت إنشاء العروض التقديمية أو تتقن ميزات PowerPoint المتقدمة، فهذا البرنامج التعليمي مُصمم خصيصًا لك. اكتشف كيف يُمكن لـ Aspose.Slides أن يُحدث نقلة نوعية في أسلوبك في التعامل مع النقاط في الشرائح.
@@ -193,12 +188,3 @@ if (!isExists)
    - يستخدم `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` أين `yourCharacterCode` هو رمز Unicode الخاص بالرمز المطلوب.
 3. **ماذا لو كان مسار الدليل الخاص بي يحتوي على مسافات أو أحرف خاصة؟**
    - ضع مسارك بين علامتي اقتباس، على سبيل المثال، `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

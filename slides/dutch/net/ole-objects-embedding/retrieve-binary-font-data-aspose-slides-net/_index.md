@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Binaire lettertypegegevens uit PowerPoint extraheren met Aspose.Slides voor .NET
 ## Invoering
 Heb je ooit lettertypegegevens rechtstreeks uit je PowerPoint-presentaties moeten halen? Of het nu gaat om het maken van aangepaste ontwerpen of het garanderen van consistentie tussen documenten, het ophalen van binaire lettertypegegevens kan van onschatbare waarde zijn. Deze tutorial maakt gebruik van de kracht van **Aspose.Slides voor .NET** om deze taak gemakkelijk te volbrengen.
@@ -115,11 +110,3 @@ Volgende stappen kunnen zijn het verkennen van meer functies van Aspose.Slides, 
 - **Steun**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
 
 Ga op reis om het volledige potentieel van presentaties te benutten met Aspose.Slides voor .NET. Probeer deze technieken vandaag nog uit en ontgrendel nieuwe mogelijkheden in uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

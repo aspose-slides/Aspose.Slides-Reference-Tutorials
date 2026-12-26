@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować obrazy w Aspose.Slides za pomocą C#: przewodnik krok po kroku dla programistów .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ Wypróbuj to rozwiązanie i zobacz, jak odmieni ono Twój proces tworzenia preze
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

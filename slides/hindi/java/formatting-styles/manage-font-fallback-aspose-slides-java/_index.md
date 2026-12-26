@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में फ़ॉन्ट फ़ॉल-बैक प्रबंधित करें: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -186,11 +181,3 @@ Java के साथ Aspose.Slides का उपयोग करते सम�
 
 **प्रश्न: मैं Aspose.Slides के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?**
 उत्तर: अन्वेषण करें [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) व्यापक गाइड, कोड नमूने और ट्यूटोरियल के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

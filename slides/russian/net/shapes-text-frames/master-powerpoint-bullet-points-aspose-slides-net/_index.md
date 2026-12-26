@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение маркированных списков PowerPoint: использование Aspose.Slides .NET
 
 Добро пожаловать в полное руководство по созданию и настройке маркеров в PowerPoint с помощью Aspose.Slides для .NET. Независимо от того, являетесь ли вы разработчиком, автоматизирующим создание презентаций, или осваиваете расширенные функции PowerPoint, это руководство создано специально для вас. Узнайте, как Aspose.Slides может преобразовать ваш подход к обработке маркеров в слайдах.
@@ -193,12 +188,3 @@ if (!isExists)
    - Использовать `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` где `yourCharacterCode` — это код Unicode нужного вам символа.
 3. **Что делать, если путь к каталогу содержит пробелы или специальные символы?**
    - Заключите ваш путь в кавычки, например, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

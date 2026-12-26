@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić dźwięk z osi czasu slajdu programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Szukasz wydajnego **wyodrębnij dźwięk** z osi czasu slajdów programu PowerPoint? Niezależnie od tego, czy chodzi o ponowne wykorzystanie treści multimedialnych, czy integrację prezentacji slajdów z innymi aplikacjami, wyodrębnianie dźwięku może być niezwykle przydatne. Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Slides dla .NET** aby zrealizować to zadanie.
@@ -128,11 +123,3 @@ A: Ten [Forum Aspose](https://forum.aspose.com/c/slides/11) jest doskonałym źr
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego dostępnego pod adresem [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Poproś o to [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**Aby uzyskać dalszą pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

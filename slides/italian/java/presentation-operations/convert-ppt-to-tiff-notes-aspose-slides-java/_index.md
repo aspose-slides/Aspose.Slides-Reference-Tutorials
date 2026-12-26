@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire PPT in TIFF includendo le note con Aspose.Slides per Java
 
 ## Introduzione
@@ -100,11 +95,3 @@ Presentation presentation = new Presentation(dataDir + "/NotesFile.pptx");
 try {
     presentation.save(outputDir + "/Notes_In_Tiff_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

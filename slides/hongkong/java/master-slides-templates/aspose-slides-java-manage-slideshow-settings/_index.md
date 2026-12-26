@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：高效率管理投影片設定與模板
 
 ## 介紹
@@ -193,11 +188,3 @@ Aspose.Slides for Java 可以整合到各種實際場景：
 
 ## 結論
 在本教學中，您學習如何使用 Aspose.Slides for Java 有效地管理投影片設定。從配置時間和筆顏色到複製投影片和設定特定的顯示範圍，這些技術使開發人員能夠提高簡報品質和自動化程度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पूर्वनिर्धारित दृश्य प्रकार के रूप में सहेजें
-
 
 ## जावा स्लाइड्स में पूर्वनिर्धारित दृश्य प्रकार के रूप में सहेजें का परिचय
 
@@ -117,11 +110,3 @@ Aspose.Slides for Java विभिन्न आउटपुट फ़ॉर्�
 ### मैं Aspose.Slides for Java के लिए अधिक जानकारी और दस्तावेज़ कहां पा सकता हूं?
 
 Aspose.Slides for Java से संबंधित विस्तृत दस्तावेज़ीकरण और संदर्भों के लिए, कृपया दस्तावेज़ीकरण वेबसाइट पर जाएँ: [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

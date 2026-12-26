@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e anima forme di PowerPoint con Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -34,7 +29,6 @@ Prima di iniziare, assicurati di disporre dei seguenti requisiti:
 ### Requisiti di configurazione dell'ambiente
 - Un ambiente di sviluppo con .NET installato (ad esempio, Visual Studio).
   
-
 ### Prerequisiti di conoscenza
 - Conoscenza di base del linguaggio C# e familiarità con la programmazione orientata agli oggetti.
 - Potrebbe essere utile avere qualche nozione su come lavorare con le presentazioni in PowerPoint.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Salva la presentazione in un percorso specificato in formato PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

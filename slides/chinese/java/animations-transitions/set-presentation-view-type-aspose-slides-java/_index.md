@@ -12,11 +12,6 @@ url: /zh/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 编程更改 PowerPoint 幻灯片母版视图
 
 ## 介绍
@@ -205,11 +200,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 **最后更新：** 2026-04-12  
 **测试环境：** Aspose.Slides 25.4 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

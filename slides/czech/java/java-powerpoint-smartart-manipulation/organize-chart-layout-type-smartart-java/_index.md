@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uspořádání typu rozvržení grafu v SmartArt pomocí Javy
 
 ## Zavedení
@@ -63,11 +57,3 @@ Ano, vývojáři se mohou podívat na podrobnou dokumentaci k Aspose.Slides pro 
 Ano, před rozhodnutím o koupi si můžete stáhnout bezplatnou zkušební verzi Aspose.Slides a prozkoumat její funkce.
 ### Kde mohu hledat podporu s dotazy týkajícími se Aspose.Slides?
 Pro jakoukoli pomoc nebo dotazy týkající se Aspose.Slides můžete navštívit fórum podpory. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

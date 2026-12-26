@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania prezentacjami za pomocą Aspose.Slides dla .NET: zapisywanie i wyodrębnianie obrazów z plików programu PowerPoint
 
 ## Wstęp
@@ -168,11 +163,3 @@ Gotowy, aby wykorzystać swoją nową wiedzę w praktyce? Zacznij eksperymentowa
 - **Wsparcie**Aby uzyskać dodatkową pomoc, skontaktuj się z nami za pośrednictwem [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides już dziś i zrewolucjonizuj sposób zarządzania prezentacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

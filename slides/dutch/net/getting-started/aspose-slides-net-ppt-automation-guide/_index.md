@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-automatisering onder de knie krijgen met Aspose.Slides .NET: presentaties maken en opslaan
 
 ## Invoering
@@ -156,11 +151,3 @@ A5: Ja, u kunt via de communityforums en officiële ondersteuningskanalen toegan
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag met het beheersen van PowerPoint-automatisering met Aspose.Slides voor .NET en verbeter uw presentatievaardigheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

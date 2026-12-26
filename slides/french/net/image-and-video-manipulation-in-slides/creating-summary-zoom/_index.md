@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Résumé de la maîtrise de Zooms dans .NET
 
 ## Introduction
@@ -87,11 +81,3 @@ Absolument ! Vous pouvez inclure des hyperliens dans vos diapositives et ils s'
 Depuis la dernière version, il n'y a pas de limitations strictes quant au nombre de sections que vous pouvez ajouter à une présentation.
 ### Existe-t-il une version d'essai disponible pour Aspose.Slides ?
 Oui, vous pouvez explorer les fonctionnalités d'Aspose.Slides en téléchargeant le [version d'essai gratuite](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

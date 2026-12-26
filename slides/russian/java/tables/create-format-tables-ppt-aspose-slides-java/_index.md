@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и отформатировать таблицу в PowerPoint с помощью Aspose.Slides для Java
 Создание таблиц в презентациях PowerPoint — это важный навык для четкой и эффективной организации данных. Благодаря возможностям Aspose.Slides для Java вы можете автоматизировать этот процесс программно, экономя время и обеспечивая единообразие в своих презентациях. Это пошаговое руководство проведет вас через создание таблицы, настройку ее границ и сохранение ее в виде файла PPTX с помощью Aspose.Slides.
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка слайдов Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

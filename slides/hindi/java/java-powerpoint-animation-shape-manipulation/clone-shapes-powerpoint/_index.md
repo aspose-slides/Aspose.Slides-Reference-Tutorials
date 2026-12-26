@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में आकृतियाँ क्लोन करें
 
 ## परिचय
@@ -65,11 +59,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 हां, आप Java के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुति के भीतर स्लाइड, पाठ, चित्र और अन्य तत्वों को क्लोन कर सकते हैं।
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप जावा के लिए Aspose.Slides का एक निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [वेबसाइट](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

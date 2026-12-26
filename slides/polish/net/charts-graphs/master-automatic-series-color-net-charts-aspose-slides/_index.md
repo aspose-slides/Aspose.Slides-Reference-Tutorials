@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatycznego wypełniania serii kolorami na wykresach .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -108,11 +103,3 @@ Zapisz prezentację z nową konfiguracją wykresu:
 ```csharp
 // Zapisz w formacie PPTX\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

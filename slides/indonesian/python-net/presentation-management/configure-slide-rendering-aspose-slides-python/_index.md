@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonfigurasi Opsi Rendering Slide di Python dengan Aspose.Slides
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Slides lainnya, seperti trans
 - **Beli Lisensi**: [Beli Produk Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

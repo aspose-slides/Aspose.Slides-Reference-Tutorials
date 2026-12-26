@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bài thuyết trình mới theo chương trình
-
 
 Nếu bạn đang muốn tạo bài thuyết trình theo chương trình trong .NET, Aspose.Slides for .NET là một công cụ mạnh mẽ giúp bạn thực hiện nhiệm vụ này một cách hiệu quả. Hướng dẫn từng bước này sẽ hướng dẫn bạn quy trình tạo bài thuyết trình mới bằng mã nguồn được cung cấp.
 
@@ -95,11 +88,3 @@ Bây giờ, bạn có thể bắt đầu đưa mã này vào các dự án .NET 
 
 4. ### Tôi có thể dùng thử Aspose.Slides cho .NET trước khi mua không?
    Có, bạn có thể tải xuống bản dùng thử miễn phí Aspose.Slides cho .NET [đây](https://releases.aspose.com/)Phiên bản dùng thử có một số hạn chế, vì vậy hãy chắc chắn kiểm tra xem nó có đáp ứng được yêu cầu của bạn không.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

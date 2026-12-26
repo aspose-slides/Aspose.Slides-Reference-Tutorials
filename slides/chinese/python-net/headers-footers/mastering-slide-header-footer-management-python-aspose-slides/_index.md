@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Python 演示文稿中的页眉和页脚管理
 
 ## 介绍
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## 常见问题解答部分（H2）
 1. **如何设置自定义页脚文本？**
    - 使用 `set_footer_and_child_footers_text` 方法，以您想要的文本作为参数。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

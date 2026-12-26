@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Tablolarında Metin Dikey Hizalamada Ustalaşma
 
 ## giriiş
@@ -162,11 +157,3 @@ Daha detaylı bilgi için şu bağlantılara bakabilirsiniz:
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bugün Aspose.Slides for Python ile ilgi çekici sunumlar oluşturma yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

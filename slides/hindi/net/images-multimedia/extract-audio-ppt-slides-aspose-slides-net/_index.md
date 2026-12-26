@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड से ऑडियो कैसे निकालें
 
 ## परिचय
@@ -192,11 +187,3 @@ A5: .NET के लिए Aspose.Slides प्लेटफ़ॉर्म-स्
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 .NET के लिए Aspose.Slides के साथ आज ही अपनी ऑडियो निष्कर्षण यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

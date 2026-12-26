@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τα προσαρμοσμένα αριθμημένα σημεία κουκκίδων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Η δημιουργία ελκυστικών και καλά οργανωμένων παρουσιάσεων PowerPoint είναι απαραίτητη, ειδικά όταν πρόκειται για σύνθετα δεδομένα ή λεπτομερείς οδηγίες. Ένα ισχυρό χαρακτηριστικό που μπορεί να βελτιώσει τη σαφήνεια και τον επαγγελματισμό των διαφανειών σας είναι οι προσαρμοσμένες αριθμημένες κουκκίδες. Αυτό το σεμινάριο θα σας καθοδηγήσει στην εφαρμογή αυτής της λειτουργικότητας χρησιμοποιώντας το Aspose.Slides για Java.
@@ -199,11 +194,3 @@ presentation.save(outputDir + "/CustomNumberedBullets-slides.pptx", SaveFormat.P
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

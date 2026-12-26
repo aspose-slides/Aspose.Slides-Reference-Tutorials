@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الشرائح والتلاعب بالتخطيط في Aspose.Slides
 
-
 في عالم تطوير البرمجيات، يُعد إنشاء عروض PowerPoint التقديمية ومعالجتها برمجيًا متطلبًا شائعًا. يوفر Aspose.Slides for .NET مجموعة أدوات فعّالة تُمكّن المطورين من العمل مع ملفات PowerPoint بسلاسة. ومن الجوانب الأساسية للعمل مع العروض التقديمية عرض الشرائح ومعالجتها. في هذا الدليل، سنتعمق في عملية استخدام Aspose.Slides for .NET لإدارة عروض الشرائح وتخطيطاتها، مع تقديم تعليمات برمجية خطوة بخطوة وأمثلة توضيحية.
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -140,12 +132,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ## خاتمة
 
 يُبسّط Aspose.Slides for .NET عملية العمل مع عروض PowerPoint التقديمية برمجيًا. في هذا الدليل، استكشفنا الخطوات الأساسية لعرض الشرائح وتعديل تخطيطها. بدءًا من تحميل العروض التقديمية ووصولًا إلى تخصيص محتواها، يُوفر Aspose.Slides مجموعة أدوات فعّالة للمطورين لإنشاء عروض تقديمية ديناميكية وجذابة بسهولة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

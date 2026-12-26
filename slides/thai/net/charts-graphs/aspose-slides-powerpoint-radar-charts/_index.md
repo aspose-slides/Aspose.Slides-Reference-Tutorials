@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างแผนภูมิเรดาร์ PowerPoint แบบไดนามิกด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -222,11 +217,3 @@ A5: เดอะ [ฟอรั่มสนับสนุน Aspose](https://for
 - **สนับสนุน**- [รับความช่วยเหลือบนฟอรั่ม](https://forum.aspose.com/c/slides/11)
 
 สำรวจ Aspose.Slides สำหรับ .NET เพื่อยกระดับการนำเสนอของคุณด้วยแผนภูมิเรดาร์อันน่าทึ่งและอื่น ๆ อีกมากมาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

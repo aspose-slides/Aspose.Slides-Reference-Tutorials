@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη ήχου στο PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/AudioVolume_out.pptx", SaveFormat.Pptx);
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Τώρα, είστε έτοιμοι να προσθέσετε μια ακουστική διάσταση στις παρουσιάσεις σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

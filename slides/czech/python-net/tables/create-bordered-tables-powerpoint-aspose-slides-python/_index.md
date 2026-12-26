@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a formátovat ohraničené tabulky v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -167,11 +162,3 @@ A5: Ano, můžete nastavit individuální šířky pomocí `border_top.width`, `
 - **Nákup**Zajistěte si licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Otestujte funkce s [Bezplatná zkušební licence](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**Získejte dočasné
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

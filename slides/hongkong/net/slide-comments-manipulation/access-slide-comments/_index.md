@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 存取投影片註釋
-
 
 在動態和互動式簡報的世界中，管理幻燈片中的評論可能是協作過程的關鍵部分。 Aspose.Slides for .NET 提供了一個強大且多功能的解決方案來存取和操作幻燈片註釋，增強了您的簡報工作流程。在本逐步指南中，我們將深入研究使用 Aspose.Slides for .NET 存取投影片註解的過程。
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET 是一個功能強大的函式庫，可讓開發人員以
 
 ### 我可以購買 Aspose.Slides for .NET 的授權嗎？
 是的，您可以從以下位置購買 Aspose.Slides for .NET 許可證 [此連結](https://purchase.aspose.com/buy) 在您的專案中充分發揮庫的潛力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

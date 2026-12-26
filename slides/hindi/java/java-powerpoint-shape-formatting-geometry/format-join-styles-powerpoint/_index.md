@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में जॉइन स्टाइल्स को फॉर्मेट करें
 
 ## परिचय
@@ -120,11 +114,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 लाइन जॉइन स्टाइल उन कोनों के आकार को संदर्भित करते हैं जहाँ दो रेखाएँ मिलती हैं। आम शैलियों में मिटर, बेवल और राउंड शामिल हैं।
 ### मैं Aspose.Slides for Java पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使って株価チャートを作成する
 
 今日のデータドリブンな世界では、金融情報を視覚化することが、情報に基づいた意思決定を行う上で不可欠です。投資機会の提示や市場トレンドの分析など、株価チャートは複雑なデータセットを明確かつ簡潔に表現する手段となります。このステップバイステップガイドでは、Pythonの強力なAspose.Slidesライブラリを使用して株価チャートを作成する方法を説明します。
@@ -162,11 +157,3 @@ Aspose.Slides for Python を使って株価チャートを作成するのは、�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

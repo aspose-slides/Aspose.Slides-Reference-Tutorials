@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pas de diapositie binnen de presentatie aan met Aspose.Slides
-
 
 Wilt u uw presentatieslides reorganiseren en vraagt u zich af hoe u de posities ervan kunt aanpassen met Aspose.Slides voor .NET? Deze stapsgewijze handleiding leidt u door het proces en zorgt ervoor dat u elke stap duidelijk begrijpt. Voordat we in de tutorial duiken, bespreken we de vereisten en importnaamruimten die u nodig hebt om aan de slag te gaan.
 
@@ -119,11 +112,3 @@ Ja, Aspose.Slides voor .NET biedt een breed scala aan functies voor het werken m
 ### 5. Kan ik Aspose.Slides voor .NET uitproberen voordat ik het koop?
 
 Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET uitproberen op [Aspose.Slides voor .NET gratis proefversie](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

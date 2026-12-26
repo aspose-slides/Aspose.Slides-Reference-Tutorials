@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中有效地將文字分割成列
 
 ## 介紹
@@ -194,11 +189,3 @@ String[] columnsText = textFrame.splitTextByColumns();
 - **支援論壇：** [參與討論](https://forum.aspose.com/c/slides/11)
 
 歡迎隨意嘗試並進一步探索 Aspose.Slides for Java，以您從未想過的方式增強您的簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengklonan Slide dalam Presentasi PowerPoint dengan Aspose.Slides untuk Java
 
 Apakah Anda ingin menyederhanakan duplikasi slide dalam presentasi PowerPoint Anda? Panduan ini memperkenalkan solusi hebat menggunakan Aspose.Slides untuk Java, yang memungkinkan Anda mengkloning slide secara terprogram dan menghemat waktu. Temukan cara mengotomatiskan proses ini secara efisien.
@@ -128,11 +123,3 @@ Dalam tutorial ini, Anda telah mempelajari cara mengkloning slide dalam presenta
 - Uji Coba Gratis: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - Lisensi Sementara: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

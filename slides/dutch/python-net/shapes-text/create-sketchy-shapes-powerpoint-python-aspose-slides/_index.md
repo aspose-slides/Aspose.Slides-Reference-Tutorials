@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe je schetsmatige vormen in PowerPoint maakt met Python en Aspose.Slides
 
 ## Invoering
@@ -156,11 +151,3 @@ Overweeg vervolgens om andere functionaliteiten, zoals animaties of interactieve
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om uw begrip en vaardigheden met Aspose.Slides voor Python te vergroten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un PPT en PPTX
-
 
 Si vous avez déjà eu besoin de convertir des fichiers PowerPoint de l'ancien format PPT au nouveau format PPTX avec .NET, vous êtes au bon endroit. Dans ce tutoriel, nous vous guiderons pas à pas à travers le processus grâce à l'API Aspose.Slides pour .NET. Grâce à cette puissante bibliothèque, vous pourrez facilement gérer ces conversions. C'est parti !
 
@@ -86,13 +79,3 @@ Oui, Aspose.Slides pour .NET prend également en charge le travail avec des docu
 
 ### 5. Où puis-je obtenir de l'aide ou poser des questions sur Aspose.Slides pour .NET ?
 Vous pouvez trouver des réponses à vos questions et demander de l'aide dans le [Forums Aspose.Slides](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

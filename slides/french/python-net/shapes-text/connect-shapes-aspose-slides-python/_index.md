@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Relier des formes avec des connecteurs en Python avec Aspose.Slides
 
 ## Introduction
@@ -161,11 +156,3 @@ Consultez la documentation Aspose.Slides pour des guides complets et des cas d'u
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ces connaissances, vous êtes prêt à créer des présentations sophistiquées avec Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

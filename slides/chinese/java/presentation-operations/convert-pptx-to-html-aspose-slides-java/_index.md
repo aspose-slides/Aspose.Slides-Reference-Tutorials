@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 将 PPTX 转换为 HTML
 
 在当今的数字时代，将 PowerPoint 演示文稿转换为 HTML 格式对于基于 Web 的可访问性和集成至关重要。本指南将指导您使用 Aspose.Slides for Java 将 PPTX 文件的每张幻灯片转换为 HTML，并应用自定义格式选项。让我们探索这个强大的库如何简化您的演示文稿转换。
@@ -204,11 +199,3 @@ Aspose.Slides 还可以与其他系统无缝集成，例如文档管理平台和
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 我们希望本教程能帮助您掌握使用 Aspose.Slides for Java 将 PPTX 演示文稿高效转换为 HTML 所需的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

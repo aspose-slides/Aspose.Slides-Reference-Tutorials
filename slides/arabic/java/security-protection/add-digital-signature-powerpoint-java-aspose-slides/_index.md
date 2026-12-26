@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة توقيع رقمي إلى عروض PowerPoint التقديمية باستخدام Java و Aspose.Slides
 
 في عصرنا الرقمي، يُعدّ ضمان صحة وسلامة مستنداتك أمرًا بالغ الأهمية. سواءً كنت تعرض معلومات حساسة أو تتعاون مع فرق عمل، فإن إضافة توقيع رقمي إلى عروض PowerPoint التقديمية يوفر لك طبقة أمان إضافية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Java لإضافة التوقيعات الرقمية إلى ملفات PowerPoint.
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/SomePresentationSigned.pptx", SaveFormat.Pptx);
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
 
 استمتع بالتعامل الآمن مع المستندات باستخدام Aspose.Slides وارتقِ بمستوى العرض التقديمي الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

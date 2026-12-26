@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके PowerPoint में VBA मैक्रोज़ कैसे जोड़ें
 
 ## परिचय
@@ -200,11 +195,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint प्�
 - **खरीदना**: लाइसेंसिंग विकल्पों का अन्वेषण करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: यहां पर निःशुल्क सुविधाएं आज़माएं [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस**: Aspose वेबसाइट पर अस्थायी लाइसेंस के लिए आवेदन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

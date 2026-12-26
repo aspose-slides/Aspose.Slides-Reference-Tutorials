@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länka video via ActiveX-kontroll i PowerPoint
 
 Länka en video via ActiveX-kontroll i en presentation med Aspose.Slides för .NET
@@ -88,11 +82,3 @@ Storleken på den länkade videon kan påverka den totala storleken och prestand
 Genom att följa stegen som beskrivs i den här guiden kan du enkelt länka en video via ActiveX-kontroll i en presentation med Aspose.Slides för .NET. Den här funktionen gör att du kan skapa engagerande och interaktiva presentationer som integrerar multimediainnehåll sömlöst.
 
 För mer information och avancerade alternativ kan du se [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

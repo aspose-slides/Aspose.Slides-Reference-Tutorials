@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Media Menggunakan Aspose.Slides Untuk Java
-
 
 Di era digital saat ini, presentasi bukan hanya sekadar slide statis berisi teks dan gambar. Presentasi telah berkembang menjadi pengalaman dinamis dan interaktif yang melibatkan dan memikat audiens. Jika Anda seorang pengembang Java yang ingin menambahkan dimensi baru ke presentasi Anda, Anda berada di tempat yang tepat. Dalam artikel ini, kita akan membahas cara mengimplementasikan kontrol media di slide Java menggunakan tutorial Aspose.Slides untuk Java.
 
@@ -59,11 +52,3 @@ Kuasai penanganan interupsi Java Slides dengan Aspose.Slides untuk Java. Panduan
 Pelajari cara memperbarui properti presentasi di slide Java menggunakan Aspose.Slides untuk Java. Sesuaikan penulis, judul, dan lainnya untuk presentasi yang berdampak.
 ### [Memperbarui Properti Presentasi Menggunakan Presentasi Lain sebagai Template di Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Tingkatkan presentasi PowerPoint dengan metadata yang diperbarui menggunakan Aspose.Slides untuk Java. Pelajari cara memperbarui properti seperti penulis, judul, dan kata kunci menggunakan templat di Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk prezentačních snímků pomocí Aspose.Slides v .NET
 
 ## Zavedení
@@ -67,11 +61,3 @@ A: Navštivte Aspose.Slides [fórum podpory](https://forum.aspose.com/c/slides/1
 A: Rozhodně! Můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Otázka: Jak si mohu zakoupit Aspose.Slides pro .NET?
 A: Knihovnu si můžete koupit [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

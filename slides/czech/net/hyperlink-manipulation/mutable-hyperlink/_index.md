@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření proměnných hypertextových odkazů v Aspose.Slides pro .NET
-
 
 Ve světě moderního vývoje softwaru je vytváření dynamických prezentací s interaktivními hypertextovými odkazy klíčové pro zaujmutí publika. Aspose.Slides pro .NET je výkonný nástroj, který umožňuje manipulovat s prezentacemi v PowerPointu a upravovat je, včetně vytváření proměnlivých hypertextových odkazů. V tomto podrobném návodu vás provedeme procesem vytváření proměnlivých hypertextových odkazů pomocí Aspose.Slides pro .NET. 
 
@@ -104,11 +97,3 @@ Rozhodně. Aspose.Slides pro .NET nabízí rozsáhlé možnosti pro přizpůsobe
 
 ### 5. Je Aspose.Slides pro .NET vhodný pro tvorbu interaktivního e-learningového obsahu?
 Ano, Aspose.Slides pro .NET je všestranný nástroj, který lze použít k vytváření interaktivního e-learningového obsahu, včetně hypertextových odkazů, kvízů a multimediálních prvků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

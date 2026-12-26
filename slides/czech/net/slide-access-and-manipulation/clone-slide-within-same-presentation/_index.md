@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat snímek v rámci stejné prezentace
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -113,11 +106,3 @@ Ano, snímky mezi různými prezentacemi můžete klonovat pomocí podobných te
 ### Kde najdu více informací o Aspose.Slides pro .NET?
 
 Podrobnější dokumentaci a příklady naleznete na [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

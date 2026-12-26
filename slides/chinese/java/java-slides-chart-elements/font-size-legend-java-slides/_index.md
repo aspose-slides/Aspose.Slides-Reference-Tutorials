@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的字体大小图例
-
 
 ## Java 幻灯片中的字体大小图例介绍
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### 在哪里可以找到有关 Aspose.Slides 的更多信息和文档？
 
 您可以在 Aspose 文档网站上找到 Aspose.Slides for Java 的详尽文档和 API 参考。访问 [这里](https://reference.aspose.com/slides/java/) 有关使用该库的详细信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

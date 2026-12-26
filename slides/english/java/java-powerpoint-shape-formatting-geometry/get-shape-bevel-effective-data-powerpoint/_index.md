@@ -7,12 +7,6 @@ weight: 26
 url: /java/java-powerpoint-shape-formatting-geometry/get-shape-bevel-effective-data-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Shape Bevel Effective Data in PowerPoint
 
 ## Introduction
@@ -66,11 +60,3 @@ Aspose.Slides ensures compatibility with various versions of PowerPoint, allowin
 Absolutely, you have full control over the bevel effect properties and can customize them according to your requirements.
 ### Where can I find more resources and support for Aspose.Slides?
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for any questions, support, or additional resources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

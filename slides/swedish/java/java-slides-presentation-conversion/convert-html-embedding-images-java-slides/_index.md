@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera HTML-inbäddade bilder i Java-presentationer
-
 
 ## Introduktion till att konvertera HTML-bädda in bilder i Java-presentationer
 
@@ -133,12 +126,3 @@ Ja, du kan anpassa HTML-mallen genom att modifiera HTML- och CSS-filerna som gen
 ### Hur hanterar jag fel under konvertering?
 
 Du kan linda in konverteringskoden i ett try-catch-block för att hantera undantag som kan uppstå under konverteringsprocessen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

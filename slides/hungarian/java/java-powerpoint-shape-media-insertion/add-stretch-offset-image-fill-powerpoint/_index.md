@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyújtott eltolás hozzáadása a képkitöltéshez PowerPointban
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Az Aspose.Slides Java-ban különböző méretű képeket képes kezelni, de a p
 Igen, a Java kiterjedt API-jához tartozó Aspose.Slides segítségével számos effektust és transzformációt alkalmazhatsz a képekre.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides for Java-hoz?
 Meglátogathatod a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) részletes útmutatókért és a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

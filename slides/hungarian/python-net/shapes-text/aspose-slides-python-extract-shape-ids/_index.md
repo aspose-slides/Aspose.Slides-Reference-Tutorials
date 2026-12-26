@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatazonosító-kinyerés automatizálása Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a megoldásokat a saját
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

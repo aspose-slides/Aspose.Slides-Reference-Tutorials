@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 클러스터형 막대형 차트 만들기 및 검증
 
 역동적인 데이터 표현 세계에서 차트는 복잡한 정보를 효율적으로 전달하는 데 필수적인 도구입니다. 이 튜토리얼에서는 클러스터형 세로 막대형 차트를 만들고 검증하는 방법을 안내합니다. **.NET용 Aspose.Slides**.
@@ -143,11 +138,3 @@ A5: Aspose.Slides 문서를 살펴보고 추가 구성에 대해 알아보세요
 - **지원 포럼**: [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
 
 이러한 기법을 숙달하면 시각적으로 아름답고 기능적인 차트를 만들어 프레젠테이션을 더욱 돋보이게 할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

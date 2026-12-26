@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bản trình bày PowerPoint sang TIFF bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sau đây là một số câu hỏi thường gặp để hướng dẫn bạn t
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Các tài nguyên này sẽ hướng dẫn bạn qua bất kỳ tính năng bổ sung hoặc các bước khắc phục sự cố cần thiết cho dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

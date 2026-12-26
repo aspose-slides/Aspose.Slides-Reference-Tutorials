@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar una presentación sin generar una nueva miniatura usando Aspose.Slides para .NET
 
 ## Introducción
@@ -155,11 +150,3 @@ Para mayor información y soporte:
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al explorar estos recursos, podrá profundizar su comprensión y aprovechar al máximo Aspose.Slides. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

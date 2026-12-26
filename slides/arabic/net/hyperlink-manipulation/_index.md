@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بالارتباطات التشعبية
-
 
 ## مقدمة:
 
@@ -35,11 +28,3 @@
 تعلّم كيفية إدارة الروابط التشعبية بفعالية في العروض التقديمية باستخدام Aspose.Slides لـ .NET. أتمت المهام، وأنشئ قوائم تفاعلية، وعزز تفاعل المستخدمين.
 ### [إنشاء ارتباط تشعبي قابل للتغيير](./mutable-hyperlink/)
 تعلم كيفية إنشاء روابط تشعبية قابلة للتغيير باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري للعروض التقديمية الديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

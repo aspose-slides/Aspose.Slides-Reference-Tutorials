@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 在 PowerPoint 中嵌入 ZIP 文件
 
 在當今數據驅動的世界中，將文件無縫整合到簡報中可以簡化工作流程並增強協作。本綜合指南將引導您完成使用 Aspose.Slides for Java 將 ZIP 檔案作為 OLE 物件嵌入到 PowerPoint 投影片中的過程 - Aspose.Slides for Java 是一個功能強大的程式庫，它為在 Java 應用程式中處理 PowerPoint 檔案提供了廣泛的功能。
@@ -205,12 +200,3 @@ OLE（物件連結和嵌入）物件允許在簡報中嵌入或連結來自不�
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license)
 - [探索功能](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

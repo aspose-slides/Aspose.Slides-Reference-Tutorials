@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyczyść punkty danych serii wykresów w programie PowerPoint za pomocą Aspose.Slides Python
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy na kolejny krok? Wdróż to rozwiązanie i zacznij optymalizować swoje p
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/slides/python-net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Metni Dikey Olarak Hizala
 
 ## giriiş
@@ -99,11 +93,3 @@ Aspose.Slides, Microsoft PowerPoint'in tüm önemli sürümleriyle uyumlu sunuml
 Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar, API referansları ve kod örnekleri için.
 ### Aspose.Slides için nasıl destek alabilirim?
 Teknik yardım ve toplum desteği için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

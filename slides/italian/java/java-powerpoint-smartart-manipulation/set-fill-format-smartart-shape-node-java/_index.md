@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato di riempimento per il nodo forma SmartArt in Java
 
 ## Introduzione
@@ -73,11 +67,3 @@ Sul sito web di Aspose è possibile trovare ampie risorse di supporto, tra cui f
 Assolutamente sì! Aspose.Slides per Java offre un'ampia gamma di opzioni di personalizzazione per adattare l'aspetto delle forme SmartArt alle tue preferenze.
 ### Aspose.Slides per Java è adatto sia ai principianti che agli sviluppatori esperti?
 Sì, Aspose.Slides per Java si rivolge a sviluppatori di tutti i livelli di competenza, offrendo API intuitive e una documentazione completa per facilitarne l'integrazione e l'utilizzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

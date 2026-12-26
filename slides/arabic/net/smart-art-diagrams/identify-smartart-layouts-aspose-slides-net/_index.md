@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديد تخطيطات SmartArt والوصول إليها في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -176,11 +171,3 @@ if (smartArt.Layout == SmartArtLayoutType.BasicBlockList)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين استخدامك لـ Aspose.Slides لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

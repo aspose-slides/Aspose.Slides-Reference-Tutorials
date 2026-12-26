@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE objektumok és beágyazási oktatóanyagok Aspose.Slides Java-hoz
 
 Sajátítsd el az összetett prezentációs komponensek használatát Aspose.Slides oktatóanyagainkkal, amelyek OLE objektumokat és beágyazást tartalmaznak Java nyelven. Ezek a részletes útmutatók bemutatják, hogyan szúrhatsz be, vonhatsz ki és manipulálhatsz beágyazott objektumokat, hogyan kezelheted a csatolt fájlokat, és hogyan dolgozhatsz programozottan összetett prezentációkkal. Minden oktatóanyag működő Java kódpéldákat tartalmaz, amelyek bemutatják, hogyan valósíthatsz meg gazdag PowerPoint dokumentumokat, amelyek különböző forrásokból származó beágyazott tartalmat tartalmaznak, és hogyan bővítheted a diákat interaktív elemekkel és külső alkalmazásfunkciókkal.
@@ -44,11 +39,3 @@ Ismerje meg, hogyan szabhatja testre a PowerPoint-bemutatókat egyéni CLSID be�
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

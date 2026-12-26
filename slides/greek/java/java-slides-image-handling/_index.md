@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός εικόνων Java Slides χρησιμοποιώντας Aspose.Slides για Java
-
 
 Είστε έτοιμοι να βελτιώσετε τις διαφάνειες Java σας με εκπληκτικές εικόνες; Σε αυτό το άρθρο, θα εμβαθύνουμε στον κόσμο της διαχείρισης εικόνων χρησιμοποιώντας τα σεμινάρια Aspose.Slides για Java. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε το ταξίδι σας, αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη διαδικασία, βήμα προς βήμα.
 
@@ -50,11 +43,3 @@
 Μάθετε πώς να προσθέτετε εικόνες SVG με βάση το διανυσματικό πρότυπο από εξωτερικούς πόρους σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides. Δημιουργήστε εκπληκτικές παρουσιάσεις με γραφικά υψηλής ποιότητας.
 ### [Μετατροπή αντικειμένου εικόνας SVG σε ομάδα σχημάτων σε διαφάνειες Java](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Μάθετε πώς να μετατρέπετε εικόνες SVG σε μια ομάδα σχημάτων σε Java Slides χρησιμοποιώντας το Aspose.Slides για Java. Οδηγός βήμα προς βήμα με παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

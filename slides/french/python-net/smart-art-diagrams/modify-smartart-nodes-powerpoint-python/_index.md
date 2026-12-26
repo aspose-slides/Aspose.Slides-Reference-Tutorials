@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier les nœuds SmartArt dans PowerPoint avec Aspose.Slides et Python
 
 ## Introduction
@@ -157,11 +152,3 @@ Essayez d’implémenter cette solution dans votre prochain projet et découvrez
 - [Version d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

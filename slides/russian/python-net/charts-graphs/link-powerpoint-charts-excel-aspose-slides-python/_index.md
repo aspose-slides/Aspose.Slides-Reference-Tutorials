@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Связывание диаграмм PowerPoint с Excel с помощью Aspose.Slides для Python
 
 ## Введение
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя возможности Aspose.Slides для Python, вы можете оптимизировать свой рабочий процесс и создавать презентации на основе данных, которые выделяются. Попробуйте внедрить это решение в свой следующий проект, чтобы увидеть, как оно преобразует ваши возможности презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

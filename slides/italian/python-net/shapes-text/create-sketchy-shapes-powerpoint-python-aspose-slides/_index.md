@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare forme abbozzate in PowerPoint usando Python e Aspose.Slides
 
 ## Introduzione
@@ -156,11 +151,3 @@ Successivamente, valuta la possibilità di esplorare altre funzionalità, come a
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua comprensione e le tue capacità con Aspose.Slides per Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

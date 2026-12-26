@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-tartalék beállítása Java PowerPointban
 
 ## Bevezetés
@@ -61,11 +55,3 @@ Igen, az Aspose.Slides for Java kompatibilis a népszerű Java IDE-kkel, mint p�
 Igen, az Aspose termékekhez ideiglenes licencek szerezhetők be a következő címen: [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találok támogatást az Aspose.Slides Java-hoz?
 Az Aspose.Slides for Java programmal kapcsolatos támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

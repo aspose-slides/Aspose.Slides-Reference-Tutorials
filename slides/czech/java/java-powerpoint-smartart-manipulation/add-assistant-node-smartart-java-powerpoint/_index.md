@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání uzlu asistenta do grafiky SmartArt v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -78,11 +72,3 @@ Aspose.Slides podporuje verze PowerPointu od 97-2003 až po nejnovější verzi.
 Ano, vzhled si můžete přizpůsobit pomocí různých vlastností a metod poskytovaných Aspose.Slides.
 ### Existuje nějaké omezení počtu uzlů v prvku SmartArt?
 SmartArt v PowerPointu podporuje velký počet uzlů, ale pro lepší čitelnost se doporučuje zachovat jeho přiměřenou velikost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

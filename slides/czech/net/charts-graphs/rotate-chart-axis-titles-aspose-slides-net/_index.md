@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otočení názvů os grafu v PowerPointu pomocí Aspose.Slides pro .NET: Podrobný návod
 ## Zavedení
 Vytváření vizuálně poutavých prezentací často zahrnuje úpravu grafů tak, aby lépe vyjadřovaly příběh vašich dat. Jednou z běžných výzev je úprava orientace názvů os grafu, zejména při práci s omezeným prostorem nebo při snaze o specifický estetický design. Tento tutoriál se zaměřuje na to, jak snadno nastavit úhel natočení názvu osy grafu pomocí Aspose.Slides pro .NET.
@@ -117,11 +112,3 @@ Nastavením úhlu natočení názvu osy grafu pomocí Aspose.Slides pro .NET mů
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

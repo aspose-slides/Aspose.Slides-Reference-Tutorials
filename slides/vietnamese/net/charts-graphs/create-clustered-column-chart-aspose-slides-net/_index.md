@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và thêm biểu đồ cột nhóm trong bài thuyết trình bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Sẵn sàng dùng thử chưa? Hãy bắt đầu với các đoạn mã được
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Slides cho .NET](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

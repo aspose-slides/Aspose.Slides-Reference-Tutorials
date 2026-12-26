@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Xây dựng bài thuyết trình với chức năng thư mục và siêu liên kết
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Chúng tôi khuyến khích bạn tìm hiểu sâu hơn về tài liệu của A
 ## Phần Câu hỏi thường gặp
 **1. Làm thế nào để cài đặt Aspose.Slides cho .NET?**
    - Bạn có thể cài đặt nó thông qua .NET CLI, Package Manager Console hoặc NuGet Package Manager UI.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

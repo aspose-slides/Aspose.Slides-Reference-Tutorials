@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Vorlagen und Berichtstutorials für Aspose.Slides Python
 
 Lernen Sie mit unseren Aspose.Slides-Vorlagen-Tutorials für Python, leistungsstarke Berichtslösungen zu erstellen. Diese ausführlichen Anleitungen zeigen Ihnen, wie Sie PowerPoint-Vorlagen erstellen und verwenden, Datenbindung implementieren, dynamische Präsentationen generieren und automatisierte Berichtssysteme programmatisch erstellen. Jedes Tutorial enthält funktionierende Python-Codebeispiele für gängige Berichtsszenarien und unterstützt Sie beim Aufbau flexibler Dokumentgenerierungssysteme, die aus Ihren Anwendungsdaten konsistente, professionell gestaltete PowerPoint-Berichte erstellen.
@@ -26,11 +21,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Python die Folienerstellung automat
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

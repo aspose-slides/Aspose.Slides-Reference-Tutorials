@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de histograma no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -177,11 +172,3 @@ Pronto para aprimorar suas habilidades de apresentação? Experimente implementa
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Este tutorial fornece uma abordagem estruturada para criar gráficos de histograma no PowerPoint usando o Aspose.Slides para Python, capacitando você com as ferramentas necessárias para criar apresentações atraentes baseadas em dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointにOLEオブジェクトフレームを追加する
 
 ## 導入
@@ -88,11 +82,3 @@ Aspose.Slides は、さまざまなバージョンの PowerPoint との互換性
 はい、無料試用版は以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 Aspose.Slidesフォーラムからサポートや援助を求めることができます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

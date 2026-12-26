@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างวงรีที่มีรูปแบบใน PowerPoint
 
 ## การแนะนำ
@@ -103,11 +97,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 คุณสามารถค้นหาเอกสารรายละเอียดเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ [หน้าเอกสาร](https://reference-aspose.com/slides/java/).
 ### มีการรองรับ Aspose.Slides หรือไม่
 ใช่ Aspose เสนอการสนับสนุนผ่าน [ฟอรั่ม](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

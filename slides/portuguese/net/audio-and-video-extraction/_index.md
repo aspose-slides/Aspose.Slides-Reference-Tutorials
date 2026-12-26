@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extração de Áudio e Vídeo
-
 
 ## Introdução:
 
@@ -39,11 +32,3 @@ Aprenda a extrair áudio de hiperlinks usando o Aspose.Slides para .NET. Guia pa
 Aprenda a extrair áudio de linhas do tempo do PowerPoint usando o Aspose.Slides para .NET. Um guia passo a passo com exemplos de código.
 ### [Extrair vídeo do slide](./extract-video/)
 Domine a extração de vídeos de slides do PowerPoint usando o Aspose.Slides para .NET. Siga nosso guia com exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

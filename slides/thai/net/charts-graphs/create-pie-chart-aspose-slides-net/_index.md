@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและเพิ่มแผนภูมิวงกลมลงในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การสร้างงานนำเสนอที่น่าสนใจมักเกี่ยวข้องกับมากกว่าข้อความเพียงอย่างเดียว องค์ประกอบภาพ เช่น แผนภูมิ สามารถเพิ่มผลกระทบของการเล่าเรื่องข้อมูลของคุณได้อย่างมาก หากคุณต้องการเพิ่มแผนภูมิวงกลมแบบไดนามิกลงในงานนำเสนอ PowerPoint ของคุณด้วยโปรแกรม **Aspose.Slides สำหรับ .NET** เป็นเครื่องมืออันทรงพลังที่ทำให้การทำงานนี้ราบรื่นและมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มแผนภูมิวงกลมลงในสไลด์การนำเสนอและการกำหนดค่าด้วยแหล่งข้อมูลภายนอก
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 เริ่มบูรณาการ Aspose.Slides เข้ากับโปรเจ็กต์ของคุณวันนี้เพื่อเพิ่มประสิทธิภาพและทำให้การนำเสนอ PowerPoint ของคุณเป็นอัตโนมัติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

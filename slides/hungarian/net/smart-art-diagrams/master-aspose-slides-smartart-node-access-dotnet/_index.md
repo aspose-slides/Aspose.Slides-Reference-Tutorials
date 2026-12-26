@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása: SmartArt Node Access .NET-ben
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Megtanultad, hogyan tölthetsz be és haladhatsz át prezentációkon, hogyan é
 - **Támogatás**: [Aspose fórum diákhoz](https://forum.aspose.com/c/slides/11)
 
 Használja ki az Aspose.Slides for .NET erejét, hogy még ma magasabb szintre emelje prezentációautomatizálási képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

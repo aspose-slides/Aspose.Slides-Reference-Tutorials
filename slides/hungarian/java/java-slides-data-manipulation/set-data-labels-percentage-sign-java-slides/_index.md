@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatcímkék százalékos bejelentkezésének beállítása Java diákban
-
 
 ## Bevezetés az adatcímkék százalékos jelének beállításába az Aspose.Slides for Java programban
 
@@ -184,12 +177,3 @@ Igen, testreszabhatja az adatcímkék betűméretét a következő beállításs
 ### Hogyan adhatok hozzá több sorozatot a diagramhoz?
 
 További sorozatokat adhatsz a diagramhoz a segítségével. `add` módszer a `IChartSeriesCollection` objektum.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

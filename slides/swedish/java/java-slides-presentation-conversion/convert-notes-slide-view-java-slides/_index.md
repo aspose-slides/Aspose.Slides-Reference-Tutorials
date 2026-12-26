@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera anteckningsbildvy i Java-bilder
-
 
 ## Introduktion till att konvertera anteckningsbildvyer i Java-bilder med hjälp av Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides är utformat för att fungera med olika PowerPoint-format, inklusi
 ### Var kan jag hitta fler kodexempel och handledningar för Aspose.Slides för Java?
 
 Du hittar en mängd kodexempel och handledningar i [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)Utforska dokumentationen för att lära dig mer om funktionerna i detta kraftfulla bibliotek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,11 +13,6 @@ url: /el/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Δημιουργήσετε Χάρτες Χαρτών σε PowerPoint με το Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -226,11 +221,3 @@ presentation.save(resultPath, SaveFormat.Pptx);
 **Συγγραφέας:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

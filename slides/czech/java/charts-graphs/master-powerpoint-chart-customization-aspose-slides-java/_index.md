@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy grafů v PowerPointu s Aspose.Slides v Javě
 ## Zavedení
 Vytváření vizuálně poutavých grafů je nezbytné pro působivé prezentace dat. Ruční vytváření však může být časově náročné a náchylné k chybám. S Aspose.Slides pro Javu můžete efektivně automatizovat přizpůsobení grafů ve vašich snímcích PowerPointu. Tato příručka vás provede vytvářením, přizpůsobením a vylepšováním seskupených sloupcových grafů pomocí Aspose.Slides.
@@ -175,11 +170,3 @@ Jste připraveni to vyzkoušet? Začněte tato řešení implementovat do svých
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

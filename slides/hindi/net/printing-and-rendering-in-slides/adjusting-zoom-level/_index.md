@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ ज़ूम स्तर को आसानी से समायोजित करें
 
 ## परिचय
@@ -68,11 +62,3 @@ presentation.Save(dataDir + "Zoom_out.pptx", SaveFormat.Pptx);
 किसी भी प्रश्न या समस्या के लिए, Aspose.Slides फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/slides/11) समुदाय और समर्थन प्राप्त करने के लिए।
 ### 5. मैं .NET के लिए Aspose.Slides कैसे खरीदूं?
 .NET के लिए Aspose.Slides खरीदने के लिए, क्लिक करें [यहाँ](https://purchase.aspose.com/buy) लाइसेंसिंग विकल्पों का पता लगाने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

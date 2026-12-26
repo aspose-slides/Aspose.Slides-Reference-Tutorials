@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een presentatie opslaan als HTML met aangepaste lettertypen met Aspose.Slides .NET
 
 ## Invoering
@@ -154,11 +149,3 @@ Klaar om het uit te proberen? Duik in de onderstaande bronnen en begin vandaag n
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met Aspose.Slides voor .NET en verander vol vertrouwen de manier waarop u presentatieconversies beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

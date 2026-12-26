@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 超連結操作
-
 
 ## 介紹：
 
@@ -35,11 +28,3 @@
 了解如何使用 Aspose.Slides for .NET 有效管理簡報中的超連結。自動執行任務、建立互動式選單並增強使用者參與度。
 ### [可變超連結創建](./mutable-hyperlink/)
 學習使用 Aspose.Slides for .NET 建立可變超連結。帶有動態演示原始程式碼的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

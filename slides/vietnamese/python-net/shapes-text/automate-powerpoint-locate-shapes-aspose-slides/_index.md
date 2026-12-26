@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa PowerPoint: Xác định vị trí và thao tác hình dạng trong Slide bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -174,12 +169,3 @@ Trong hướng dẫn này, bạn đã học cách định vị hình dạng tron
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này được thiết kế để giúp bạn bắt đầu tự động hóa các bài thuyết trình PowerPoint bằng Python. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

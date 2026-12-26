@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके नोट्स स्लाइड में हेडर और फ़ुटर कैसे सेट करें
 ## परिचय
 क्या आपको प्रेजेंटेशन में सभी स्लाइड्स में हेडर, फ़ुटर, स्लाइड नंबर या दिनांक और समय को लगातार सेट करने की ज़रूरत है? Aspose.Slides for .NET के साथ, यह कार्य सहज हो जाता है। यह ट्यूटोरियल आपको C# का उपयोग करके अपने मास्टर नोट्स स्लाइड हेडर और फ़ुटर को कॉन्फ़िगर करने के बारे में मार्गदर्शन करता है। चाहे व्यावसायिक रिपोर्ट या शैक्षिक सामग्री तैयार करना हो, इन सुविधाओं में महारत हासिल करने से महत्वपूर्ण समय की बचत होती है।
@@ -140,11 +135,3 @@ Aspose.Slides for .NET का उपयोग करके हेडर और �
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप .NET के लिए Aspose.Slides में गहराई से गोता लगाने और अपनी परियोजनाओं में इसकी पूरी क्षमता को उजागर करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

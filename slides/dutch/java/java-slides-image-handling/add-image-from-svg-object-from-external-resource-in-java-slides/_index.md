@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen van SVG-object van externe bron in Java-dia's
-
 
 ## Inleiding tot het toevoegen van een afbeelding van een SVG-object vanuit een externe bron in Java-dia's
 
@@ -126,11 +119,3 @@ Ja, Aspose.Slides voor Java is compatibel met de nieuwste Java-versies. Zorg erv
 ### Kan ik animaties toepassen op SVG-afbeeldingen die ik aan dia's heb toegevoegd?
 
 Ja, u kunt animaties toepassen op SVG-afbeeldingen in uw dia's met behulp van Aspose.Slides om dynamische presentaties te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

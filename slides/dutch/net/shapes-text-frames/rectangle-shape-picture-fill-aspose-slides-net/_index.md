@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rechthoekige vorm toevoegen die is gevuld met een afbeelding in PowerPoint met behulp van Aspose.Slides voor .NET
 Het maken van visueel aantrekkelijke PowerPoint-presentaties is essentieel in het huidige digitale landschap, waar het trekken van de aandacht van uw publiek de effectiviteit van uw boodschap aanzienlijk kan beïnvloeden. Of u nu zakelijke vergaderingen of educatieve lezingen voorbereidt, het toevoegen van afbeeldingen zoals vormen gevuld met afbeeldingen aan dia's kan ze aantrekkelijker en memorabeler maken. Deze tutorial begeleidt u bij het toevoegen van een rechthoekige vorm gevuld met een afbeelding met behulp van Aspose.Slides voor .NET.
 
@@ -136,11 +131,3 @@ Ja, door de `TileOffsetX`, `TileOffsetY`, en andere tegeleigenschappen van de `I
 - [Gratis proefversie en tijdelijke licenties](https://releases.aspose.com/slides/net/)
 
 Voor verdere ondersteuning, bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

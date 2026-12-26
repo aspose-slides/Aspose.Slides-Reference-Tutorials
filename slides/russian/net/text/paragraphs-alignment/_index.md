@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Центрирование текста в слайдах PowerPoint с помощью Aspose.Slides для .NET
 
 В этом руководстве показано, как программно выровнять текст по центру на слайдах презентации PowerPoint с помощью Aspose.Slides для .NET. В примере показано, как загрузить существующую презентацию, получить доступ к текстовым рамкам внутри фигур, изменить текстовое содержимое и применить выравнивание по центру к абзацам. Это полезно для создания последовательно отформатированных презентаций или для автоматизации процесса выравнивания текста на нескольких слайдах.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -48,11 +37,3 @@
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

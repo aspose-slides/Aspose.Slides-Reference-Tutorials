@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une présentation au format Markdown
-
 
 À l'ère du numérique, convertir des présentations en différents formats est devenu de plus en plus important. Que vous soyez étudiant, professionnel ou créateur de contenu, savoir convertir vos présentations PowerPoint au format Markdown peut s'avérer précieux. Markdown est un langage de balisage léger, largement utilisé pour la mise en forme de documents texte et de contenus web. Dans ce tutoriel, nous vous guiderons pas à pas dans la conversion de présentations au format Markdown avec Aspose.Slides pour .NET.
 
@@ -106,12 +99,3 @@ Oui, Aspose.Slides pour .NET prend en charge la conversion vers différents form
 ### Q5 : Où puis-je accéder à une licence temporaire pour Aspose.Slides pour .NET ?
 
 Vous pouvez obtenir une licence temporaire pour Aspose.Slides pour .NET à l'adresse [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang HTML với phông chữ nhúng
-
 
 Trong thời đại kỹ thuật số ngày nay, việc chia sẻ các bài thuyết trình và tài liệu trực tuyến đã trở thành một thông lệ phổ biến. Tuy nhiên, một thách thức thường nảy sinh là đảm bảo phông chữ của bạn được hiển thị chính xác khi chuyển đổi các bài thuyết trình sang HTML. Hướng dẫn từng bước này sẽ hướng dẫn bạn quy trình sử dụng Aspose.Slides cho .NET để chuyển đổi các bài thuyết trình sang HTML với các phông chữ nhúng, đảm bảo rằng các tài liệu của bạn trông giống như bạn mong muốn.
 
@@ -128,12 +121,3 @@ Có, Aspose.Slides for .NET hỗ trợ nhiều định dạng đầu ra, bao g�
 ### 5. Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 
 Bạn có thể truy cập vào nhiều nguồn tài nguyên, bao gồm cả tài liệu, trên [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

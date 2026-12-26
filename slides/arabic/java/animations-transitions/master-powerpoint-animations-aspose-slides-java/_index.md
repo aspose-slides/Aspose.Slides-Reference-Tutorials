@@ -76,10 +76,6 @@ url: /ar/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان الرسوم المتحركة في PowerPoint باستخدام Java و Aspose.Slides
 
 ## المقدمة
@@ -321,12 +317,3 @@ Aspose.Slides يدعم **150+ نوعًا من تأثيرات الرسوم الم
 - [كيفية تعيين الانتقالات في شرائح PowerPoint باستخدام Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [إضافة حركة طيران Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [إنشاء Powerpoint ديناميكي Java – دليل أنواع الرسوم المتحركة في Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

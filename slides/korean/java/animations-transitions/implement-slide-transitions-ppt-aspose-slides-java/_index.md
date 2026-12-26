@@ -54,11 +54,6 @@ url: /ko/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 전환이 포함된 PowerPoint 저장
 
 Creating a polished deck often means more than just great content – you also want smooth slide changes that keep your audience engaged. **Aspose Slides Maven 의존성을 사용하여** 전환이 포함된 PowerPoint를 프로그래밍 방식으로 저장하고, 슬라이드 전환을 자동화하며, 대규모로 동적 PowerPoint 프레젠테이션을 생성할 수 있습니다. 이 튜토리얼에서는 라이브러리 설정 방법, 다양한 전환 효과 적용 방법, 그리고 프레젠테이션을 최종 저장하는 방법을 배웁니다.
@@ -230,12 +225,3 @@ A7: 물론입니다 – Aspose.Slides는 레거시 `.ppt`와 최신 `.pptx` 파�
 - [Java에서 프로그래밍 방식으로 프레젠테이션 만들기 - Aspose.Slides로 PowerPoint 전환 자동화](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Java에서 Aspose.Slides로 PowerPoint 도형 마스터하기: 동적 프레젠테이션을 위한 도형 생성 및 연결](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Java에서 고급 슬라이드 애니메이션 마스터](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

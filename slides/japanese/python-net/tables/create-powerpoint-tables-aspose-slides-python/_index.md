@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.SlidesとPythonでPowerPointの表を作成する
 
 PowerPointプレゼンテーションでプログラム的に表を作成すると、時間を節約し、ドキュメント間の一貫性を保つことができます。レポートの作成、トレーニング資料の作成、自動プレゼンテーションツールの開発など、どのような場合でも、Aspose.Slides for Pythonを使用すると、表作成機能をコードベースにシームレスに統合できるため、これらのプロセスが簡素化されます。このステップバイステップガイドでは、Aspose.SlidesとPythonを使用して、最初のスライドにPowerPointの表を作成する手順を詳しく説明します。
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

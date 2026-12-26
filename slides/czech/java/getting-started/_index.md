@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides – návody pro začátečníky pro vývojáře v Javě
 
 Začněte svou cestu s těmito základními tutoriály o Aspose.Slides, které vás provedou instalací, konfigurací licencování a vytvořením vašich prvních prezentací v PowerPointu v Javě. Naše průvodce pro začátečníky ukazují, jak nastavit vývojové prostředí, inicializovat knihovnu Aspose.Slides a provádět základní operace s prezentacemi. Postupujte podle těchto tutoriálů, abyste si rychle osvojili základy a připravili se na pokročilejší úlohy automatizace prezentací ve vašich aplikacích Java.
@@ -71,11 +66,3 @@ Naučte se, jak automatizovat otevírání a manipulaci s prezentacemi PowerPoin
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.Slides .NET لاستعادة المصنف من الرسم البياني
-
 
 إذا كنت ترغب في العمل مع عروض PowerPoint التقديمية باستخدام .NET، فإن Aspose.Slides for .NET مكتبة فعّالة تساعدك على تحقيق أهدافك. في هذا البرنامج التعليمي، سنرشدك خلال عملية استرداد مصنف من مخطط في عرض تقديمي باستخدام Aspose.Slides for .NET. يمكن أن تكون هذه الميزة الفعّالة مفيدة عند الحاجة إلى استخراج البيانات من المخططات في عروضك التقديمية. سنُقسّم العملية إلى خطوات سهلة، لضمان فهمك الواضح لكيفية إنجاز هذه المهمة.
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET هي مكتبة .NET قوية للعمل مع ملفات 
 ### 5. ما هو الحد الأقصى لطول العنوان لتحسين محركات البحث؟
 
 لتحسين محركات البحث، يوصى بأن يكون عنوانك أقل من 60 حرفًا لضمان عرضه بشكل صحيح في نتائج محرك البحث.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alapértelmezett betűtípusok beállítása HTML és PDF exportokban az Aspose.Slides Python használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ A: Az Aspose.Slides számos formátumot támogat, beleértve a PPT-t, a PPS-t é
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

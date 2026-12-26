@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh biểu đồ PowerPoint với Aspose.Slides cho Python: Tailor Legend và Axes
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ Với Aspose.Slides for Python, việc tùy chỉnh chú giải biểu đồ và
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

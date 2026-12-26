@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint से हाइपरलिंक्स हटाएँ
 ## परिचय
 अव्यवस्थित पावरपॉइंट प्रेजेंटेशन में नेविगेट करना निराशाजनक हो सकता है, खासकर जब अनावश्यक हाइपरलिंक्स को हटाने की आवश्यकता हो। यह ट्यूटोरियल आपको अपने प्रेजेंटेशन से सभी हाइपरलिंक्स को कुशलतापूर्वक हटाने के लिए "Aspose.Slides for Python" का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -105,11 +100,3 @@ A5: द [Aspose सामुदायिक मंच](https://forum.aspose.com/
 - **मुफ्त परीक्षण**: परीक्षण संस्करण तक पहुंचें [Aspose का निःशुल्क परीक्षण लिंक](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: इसके लिए यहां आवेदन करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: के माध्यम से पहुंचें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

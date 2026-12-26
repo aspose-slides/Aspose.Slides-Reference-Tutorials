@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ SVG निर्यात में महारत हासिल करें: आकार और पाठ स्वरूपण गाइड
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides के साथ SVG आकार और टेक्स्ट फ
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides के साथ अपनी SVG यात्रा शुरू करें, और अपनी प्रस्तुति परियोजनाओं की गुणवत्ता को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

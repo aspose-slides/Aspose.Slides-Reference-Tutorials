@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generování miniatur tvarů snímků PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -148,11 +143,3 @@ Prozkoumejte další funkce Aspose.Slides a zvažte jeho integraci do větších
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementace Aspose.Slides pro .NET do vašeho projektu otevírá řadu možností. Vyzkoušejte to a začněte vylepšovat své aplikace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

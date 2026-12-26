@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPTX do HTML s médii pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni to vyzkoušet? Začněte tím, že tyto techniky použijete v p
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Přeji vám příjemné převody a neváhejte prozkoumat rozsáhlé možnosti Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

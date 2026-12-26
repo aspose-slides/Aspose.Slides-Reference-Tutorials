@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение встроенных свойств в PowerPoint
 
 ## Введение
@@ -73,11 +67,3 @@ Aspose.Slides поддерживает различные форматы PowerPo
 Хотя Aspose.Slides предоставляет обширные функциональные возможности, некоторые расширенные функции могут иметь ограничения в зависимости от формата и версии PowerPoint.
 ### Доступна ли техническая поддержка для Aspose.Slides?
 Да, вы можете обратиться за помощью и принять участие в обсуждениях по теме [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

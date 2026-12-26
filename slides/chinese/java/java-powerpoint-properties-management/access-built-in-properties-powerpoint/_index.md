@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 访问 PowerPoint 中的内置属性
 
 ## 介绍
@@ -109,11 +103,3 @@ Aspose.Slides 支持多种 PowerPoint 版本，确保跨各种平台的兼容性
 是的，您可以在 [Aspose 网站](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java 有试用版吗？
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

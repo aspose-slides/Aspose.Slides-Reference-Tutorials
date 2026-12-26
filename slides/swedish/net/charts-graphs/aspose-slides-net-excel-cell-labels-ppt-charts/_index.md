@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder Aspose.Slides för .NET: Cellvärden i Excel som etiketter i ett PowerPoint-diagram
 
 ## Introduktion
@@ -150,11 +145,3 @@ Som nästa steg, överväg att utforska andra diagramtyper och funktioner i Aspo
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/net/)
 
 Redo att ta dina presentationer till nästa nivå? Kasta dig in i Aspose.Slides för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

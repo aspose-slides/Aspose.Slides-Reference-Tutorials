@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les diapositives principales et de mise en page inutilisées dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -177,11 +172,3 @@ Envisagez d’explorer d’autres fonctionnalités de la bibliothèque Aspose.Sl
 - **Forum d'assistance :** [Rejoignez la communauté](https://forum.aspose.com/c/slides/11)
 
 Prêt à optimiser vos présentations PowerPoint ? Commencez dès aujourd'hui à implémenter ces solutions avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert PowerPoint to TIFF Using Aspose.Slides for Java: A Comprehensive Guide
 ## Introduction
 Have you ever needed to convert a PowerPoint presentation into a high-quality image format like TIFF? Whether it's for archiving, sharing across platforms that don't support PPTX files, or ensuring consistency in print formats, converting presentations can be essential. This guide will walk you through using Aspose.Slides for Java to transform your PowerPoint slides into TIFF images effortlessly.
@@ -146,11 +141,3 @@ A5: Utilize [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for t
 ## Resources
 - **Documentation**: [Aspose.Slides Java Documentation](https://docs.aspose.com/slides/java/)
 - **Support Forum**: [Aspose Support Forum for Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

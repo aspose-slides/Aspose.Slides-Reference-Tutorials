@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET प्रस्तुतियों में एम्बेडेड वीडियो जोड़ना
 
 ## परिचय
@@ -83,11 +77,3 @@ Aspose.Slides विभिन्न प्रकार के वीडियो
 एम्बेड किए गए वीडियो की संख्या आमतौर पर आपके प्रेजेंटेशन सॉफ्टवेयर की क्षमता द्वारा सीमित होती है।
 ### मैं आगे की सहायता कैसे प्राप्त कर सकता हूं या अपना अनुभव कैसे साझा कर सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

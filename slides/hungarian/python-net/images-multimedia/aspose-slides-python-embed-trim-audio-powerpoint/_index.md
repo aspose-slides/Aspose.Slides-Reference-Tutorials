@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hang beágyazása és vágása PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -149,11 +144,3 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
   - Ideiglenes engedély: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Kezdje el útját, hogy dinamikus, multimédiában gazdag prezentációkat készíthessen még ma az Aspose.Slides Python segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

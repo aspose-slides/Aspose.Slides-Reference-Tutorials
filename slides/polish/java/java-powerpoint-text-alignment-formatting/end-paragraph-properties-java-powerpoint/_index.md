@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości końcowego akapitu w programie Java PowerPoint
 
 ## Wstęp
@@ -93,11 +87,3 @@ Oczywiście, Aspose.Slides udostępnia interfejsy API umożliwiające dodawanie 
 Tak, możesz dodawać animacje i przejścia do slajdów poprzez API Aspose.Slides.
 ### Gdzie mogę znaleźć pomoc, jeśli napotkam problemy lub będę miał pytania?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i udziału w dyskusjach społecznościowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment identifier les cellules fusionnées dans les tableaux PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -168,11 +163,3 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez désormais équipé pour fusionner des cellules dans des tableaux PowerPoint en toute confiance. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

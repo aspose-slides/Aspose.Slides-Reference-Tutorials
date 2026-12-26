@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 調整 PowerPoint 中的文字陰影透明度
 
 ## 介紹
@@ -150,11 +145,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 - **臨時執照**：在這裡獲取一個： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 本指南可協助您使用 Aspose.Slides for Python 有效增強您的 PowerPoint 簡報。輕鬆享受創造令人驚嘆的視覺效果的樂趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

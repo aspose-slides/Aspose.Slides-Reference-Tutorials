@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Расчет углов соединительной линии в PowerPoint с помощью Aspose.Slides для Python
 ## Введение
 Вы когда-нибудь сталкивались с проблемой определения точных углов соединительных линий в презентации PowerPoint? Независимо от того, автоматизируете ли вы дизайн слайдов или создаете динамические презентации, точное вычисление этих углов может быть сложной задачей без правильных инструментов. Войти **Aspose.Slides для Python**— надежная библиотека, которая с легкостью упрощает этот процесс.
@@ -155,11 +150,3 @@ def connector_line_angle():
    - В этом уроке основное внимание уделяется линиям и соединителям; для других форм могут потребоваться иные подходы.
 4. **Как интегрировать это с другими системами?**
    - Используйте библиотеки Python, такие как `requests` или `smtplib` для обмена расчетными данными с внешними приложениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

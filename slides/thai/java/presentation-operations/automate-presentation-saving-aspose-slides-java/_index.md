@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การบันทึกการนำเสนออัตโนมัติด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -120,11 +115,3 @@ try {
     // บันทึกการนำเสนอไปยังไดเร็กทอรีที่ระบุด้วยรูปแบบที่ต้องการ
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

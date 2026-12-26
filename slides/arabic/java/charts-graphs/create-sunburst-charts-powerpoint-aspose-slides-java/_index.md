@@ -75,11 +75,6 @@ url: /ar/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مخططات Sunburst في PowerPoint باستخدام Aspose (Java)
 
 ## المقدمة
@@ -287,17 +282,8 @@ pres.save(dataDir + "/AddColorToDataPoints.pptx", SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides for Java 24.12  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إضافة مخططات إلى PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [تحريك المخططات في PowerPoint باستخدام Aspose.Slides for Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [إنشاء مخطط في Java باستخدام Aspose.Slides – إضافة وتحقق من المخططات](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

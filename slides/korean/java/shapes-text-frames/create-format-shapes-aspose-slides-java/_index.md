@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 모양을 만들고 서식을 지정하는 방법
 
 **Java용 Aspose.Slides를 사용한 마스터 프레젠테이션 자동화: 효율적으로 디렉토리 생성, 프레젠테이션 인스턴스화, 전문적으로 포맷된 타원 모양 추가**
@@ -213,11 +208,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음 팁을 �
 - "자바용 Aspose.Slides"
 - "Java에서 디렉토리 생성"
 - "Aspose.Slides를 사용하여 도형 서식 지정"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

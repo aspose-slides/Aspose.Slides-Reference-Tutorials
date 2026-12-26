@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 從簡報中匯出 MathML：逐步指南
 
 ## 介紹
@@ -173,11 +168,3 @@ MathML 可讓您在網頁上顯示複雜的數學方程式，而無需依賴圖�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 本指南旨在幫助您掌握使用 Aspose.Slides for .NET 無縫匯出數學運算式所需的技能，從而增強專案的功能和影響力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

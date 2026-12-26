@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint で楕円形を作成する
 
 Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPointプレゼンテーションを作成、読み込み、書き込み、変更、変換できる強力なAPIです。この例では、プレゼンテーションに楕円形を作成し、塗りつぶしの色や線のプロパティなどの書式設定を適用し、結果をPPTXファイルとして保存する方法を紹介します。このコードは、Aspose.Slidesが図形の外観と位置を正確に制御して操作できることを示しています。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/formatted-ellipse" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -53,11 +42,3 @@ Aspose.Slides for .NETは、Microsoft PowerPointを必要とせずにPowerPoint�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

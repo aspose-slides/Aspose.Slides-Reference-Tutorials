@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertir si es negativo para series individuales en diapositivas de Java
-
 
 ## Introducción a la función "Invertir si es negativo" para series individuales en Java (diapositivas)
 
@@ -139,11 +132,3 @@ Sí, puede personalizar la apariencia de los puntos de datos invertidos. Aspose.
 ### ¿Dónde puedo acceder a la documentación de Aspose.Slides para Java?
 
 Puede acceder a la documentación de Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

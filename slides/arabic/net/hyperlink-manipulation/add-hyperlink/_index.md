@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ارتباطات تشعبية إلى الشرائح في .NET باستخدام Aspose.Slides
-
 
 في عالم العروض التقديمية الرقمية، يُعد التفاعل أمرًا بالغ الأهمية. إضافة روابط تشعبية إلى شرائحك تجعل عرضك التقديمي أكثر جاذبية وإثراءً بالمعلومات. Aspose.Slides for .NET هي مكتبة فعّالة تتيح لك إنشاء عروض PowerPoint التقديمية وتعديلها ومعالجتها برمجيًا. في هذا البرنامج التعليمي، سنوضح لك كيفية إضافة روابط تشعبية إلى شرائحك باستخدام Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ presentation.Save("presentation-out.pptx", SaveFormat.Pptx);
 ### 5. هل Aspose.Slides متاح للغات برمجة أخرى؟
 
 نعم، Aspose.Slides متاح للعديد من لغات البرمجة، بما في ذلك Java وPython.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

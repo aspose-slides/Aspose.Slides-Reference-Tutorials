@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s tabulkami v PowerPointu pomocí Aspose.Slides a Pythonu
 
 ## Zavedení
@@ -140,11 +135,3 @@ Nakonec uložte upravenou prezentaci do určeného adresáře.
 # Uložit prezentaci
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

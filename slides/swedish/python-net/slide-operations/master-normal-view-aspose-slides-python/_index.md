@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra normal vy i presentationer med Aspose.Slides för Python
 ## Introduktion
 Att hantera presentationsvyer effektivt är avgörande för att förbättra användarengagemang och effektivisera arbetsflöden. Den här handledningen visar hur man anpassar de normala vyinställningarna med Aspose.Slides för Python, vilket gör det enklare att justera horisontella och vertikala stapellägen, konfigurera egenskaper för återställning av översta vyer och hantera synligheten av konturikoner.
@@ -119,11 +114,3 @@ Som nästa steg, överväg att experimentera med andra Aspose.Slides-funktioner 
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Migliora le tue presentazioni PowerPoint con Aspose.Slides .NET: applicazione di effetti smussati alle forme
 
 ## Introduzione
@@ -185,12 +180,3 @@ In questo tutorial abbiamo esplorato come applicare effetti smussati alle forme 
 - **Prova gratuita:** Inizia con una prova gratuita su [Prove di Aspose](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea:** Ottieni una licenza temporanea da [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto:** Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

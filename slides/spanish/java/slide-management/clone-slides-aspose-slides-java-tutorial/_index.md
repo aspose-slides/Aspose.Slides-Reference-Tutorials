@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar una diapositiva dentro de la misma presentación usando Aspose.Slides para Java
 
 Clonar diapositivas dentro de la misma presentación puede ahorrarle tiempo y esfuerzo, especialmente al trabajar con presentaciones grandes o complejas. En este tutorial, le guiaremos en la clonación de una diapositiva con Aspose.Slides para Java, una forma eficiente de gestionar sus archivos de PowerPoint mediante programación.
@@ -182,11 +177,3 @@ R: La clonación generalmente es sencilla, pero asegúrese de que su entorno Jav
 - [Prueba gratuita](https://releases.aspose.com/slides/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

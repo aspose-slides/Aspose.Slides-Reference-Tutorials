@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Diagramme in .NET-Präsentationen mit Aspose.Slides für .NET an
 
 ## Einführung
@@ -190,11 +185,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides Diagramme in .NET-Präsentation
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um mit Aspose.Slides professionelle Präsentationen mit dynamischen Diagrammen in .NET zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

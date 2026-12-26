@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como acessar e exibir propriedades de apresentação integradas com Aspose.Slides Python
 
 ## Introdução
@@ -152,11 +147,3 @@ Sinta-se à vontade para experimentar o código fornecido e integrá-lo aos seus
 - [Download de teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

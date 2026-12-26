@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek betöltése az Aspose.Slides-ba C#-val: Lépésről lépésre útmutató .NET fejlesztőknek
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Próbáld ki ezt a megoldást, és nézd meg, hogyan alakítja át a prezentáci
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

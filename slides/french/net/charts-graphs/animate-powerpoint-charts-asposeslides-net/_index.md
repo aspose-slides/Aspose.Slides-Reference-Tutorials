@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'animation de graphiques PowerPoint avec Aspose.Slides pour .NET : Guide du développeur
 ## Introduction
 Créer des présentations dynamiques et visuellement attrayantes est crucial, notamment pour animer des graphiques dans des fichiers PowerPoint par programmation. **Aspose.Slides pour .NET**Vous pouvez intégrer facilement des animations aux catégories de graphiques directement depuis vos applications .NET. Ce tutoriel vous guide dans l'utilisation d'Aspose.Slides pour charger, manipuler, animer et enregistrer des présentations PowerPoint, en mettant l'accent sur l'animation de graphiques.
@@ -161,11 +156,3 @@ Prêt à donner une nouvelle dimension à vos présentations PowerPoint ? Mette
 - **Télécharger Aspose.Slides**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/net/).
 - **Acheter une licence**: Pour une utilisation commerciale, visitez [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ήχο από μεταβάσεις διαφανειών PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ def extract_audio(input_file):
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11) 
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides σήμερα και ξεκλειδώστε όλες τις δυνατότητες των παρουσιάσεων PowerPoint σε Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

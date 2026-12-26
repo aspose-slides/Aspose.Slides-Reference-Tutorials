@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Cột Văn Bản trong PowerPoint với Aspose.Slides cho .NET
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách làm việc với các cột văn bản trong bài thuyết trình của bạn, cho phép bạn tạo các slide trông chuyên nghiệp với văn bản chạy qua nhiều cột. Các cột văn bản đặc biệt hữu ích để tạo bố cục theo kiểu bản tin, slide so sánh hoặc bất kỳ nội dung nào được hưởng lợi từ cách sắp xếp theo cột.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/add-columns-in-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và t
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 그룹 모양 마스터하기: 포괄적인 튜토리얼
 
 ## 소개
@@ -137,11 +132,3 @@ A: 다음과 같은 방법을 사용하세요. `FillFormat`, `LineFormat`, 그�
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

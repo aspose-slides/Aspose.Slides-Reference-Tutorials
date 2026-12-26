@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη οδηγών κάθετης και οριζόντιας σχεδίασης στο PowerPoint χρησιμοποιώντας Aspose.Slides & Python
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων συχνά απαιτεί ακριβή ευθυγράμμιση και προσαρμογές διάταξης. Με το Aspose.Slides για Python, μπορείτε να προσθέσετε μέσω προγραμματισμού κάθετους και οριζόντιους οδηγούς σχεδίασης στις διαφάνειές σας, απλοποιώντας τη διαδικασία σχεδιασμού. Αυτό το σεμινάριο θα σας καθοδηγήσει στη ρύθμιση και τη χρήση αυτής της λειτουργίας.
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/slides/python-net/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar una presentación de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -92,11 +87,3 @@ slide.shapes.add_auto_shape(slides.ShapeType.LINE, 50, 150, 300, 0)
     # Guardar la presentación en formato PPTX
 presentation.save("YOUR_OUTPUT_DIRECTORY/create_new_presentation_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

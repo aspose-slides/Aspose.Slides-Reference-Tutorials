@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj położenie slajdu w prezentacji za pomocą Aspose.Slides
-
 
 Czy chcesz zreorganizować slajdy prezentacji i zastanawiasz się, jak dostosować ich pozycje za pomocą Aspose.Slides dla .NET? Ten przewodnik krok po kroku przeprowadzi Cię przez proces, zapewniając, że zrozumiesz każdy krok. Zanim przejdziemy do samouczka, omówmy wymagania wstępne i importujmy przestrzenie nazw, których potrzebujesz, aby zacząć.
 
@@ -119,11 +112,3 @@ Tak, Aspose.Slides for .NET oferuje szeroką gamę funkcji do pracy z prezentacj
 ### 5. Czy mogę wypróbować Aspose.Slides dla platformy .NET przed zakupem?
 
 Tak, możesz zapoznać się z bezpłatną wersją próbną Aspose.Slides dla .NET pod adresem [Aspose.Slides dla .NET Bezpłatna wersja próbna](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

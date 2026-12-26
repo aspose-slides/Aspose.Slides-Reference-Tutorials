@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте определенные слайды PowerPoint в PDF с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение

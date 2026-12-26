@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение замены шрифтов в презентациях с помощью Aspose.Slides .NET
 
 ## Введение
@@ -155,11 +150,3 @@ foreach (var fontSubstitution in pres.FontsManager.GetSubstitutions())
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к освоению Aspose.Slides уже сегодня и измените подход к созданию презентаций на различных платформах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

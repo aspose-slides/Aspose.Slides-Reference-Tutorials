@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng Java Aspose.Slides: Thiết lập, Định dạng Slide & Quản lý Tài liệu
 ## Bắt đầu với Aspose.Slides cho Java
 **Tự động tạo bản trình bày PowerPoint trong Java bằng Aspose.Slides**
@@ -214,11 +209,3 @@ Việc tích hợp Aspose.Slides với các hệ thống khác, như cơ sở d�
 ## Cân nhắc về hiệu suất
 Khi làm việc với các bài thuyết trình lớn:
 - **Tối ưu hóa việc sử dụng bộ nhớ:** Sử dụng các kỹ thuật và cấu trúc dữ liệu tiết kiệm bộ nhớ để xử lý các tập dữ liệu lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

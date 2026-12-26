@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie wykresów w prezentacjach Java przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Zarządzanie pamięcią**:Pozbądź się `Presentation` obiektów w celu szybkiego zwolnienia zasobów.
 - **Zoptymalizuj ładowanie wykresu**: Jeśli to możliwe, ładuj do pamięci tylko niezbędne elementy wykresu.
 - **Przetwarzanie wsadowe**:Podczas przetwarzania wielu prezentacji, rozważ przetwarzanie ich w partiach, aby efektywnie zarządzać zużyciem zasobów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

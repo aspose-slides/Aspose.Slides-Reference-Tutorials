@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники PowerPoint SmartArt и диаграмм для Aspose.Slides Java
 
 Освойте SmartArt и создание диаграмм с помощью наших всеобъемлющих учебных пособий Aspose.Slides для разработчиков Java. Эти пошаговые руководства показывают, как создавать различные типы SmartArt, настраивать узлы и соединения, внедрять организационные диаграммы и программировать сложные визуальные иерархии. Каждое учебное пособие содержит практические примеры кода Java для работы с различными макетами диаграмм, помогая вам создавать презентации с четкими, профессиональными визуальными связями и процессами, которые повышают ясность информации.
@@ -83,11 +78,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

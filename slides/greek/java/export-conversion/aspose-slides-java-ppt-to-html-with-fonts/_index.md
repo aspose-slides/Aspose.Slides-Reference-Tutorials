@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε PPT σε HTML με ενσωματωμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/java/).
 - **Αγορά και δοκιμή**: Αποκτήστε πρόσβαση στις επιλογές αγοράς και ξεκινήστε μια δωρεάν δοκιμή στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/).
 - **Φόρουμ Υποστήριξης**Γίνετε μέλος της κοινότητας Aspose για ερωτήσεις και υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

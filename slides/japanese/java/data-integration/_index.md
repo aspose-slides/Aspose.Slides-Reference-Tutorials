@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 向け PowerPoint データ統合チュートリアル
 
 データ統合チュートリアルでは、JavaでAspose.Slidesを用いてデータドリブンなプレゼンテーションを作成する方法を解説します。これらの詳細なガイドでは、様々なデータソースへの接続、動的なチャート生成の実装、データにバインドされたテーブルの作成、プレゼンテーションコンテンツの自動入力といった手法を解説します。各チュートリアルには、一般的なデータ統合シナリオに対応した実用的なJavaコード例が含まれており、最小限の手作業でビジネスデータを魅力的なビジュアルプレゼンテーションに変換できるアプリケーションを構築できます。
@@ -32,11 +27,3 @@ Aspose.Slides for Javaを使ってダイナミックなプレゼンテーショ�
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

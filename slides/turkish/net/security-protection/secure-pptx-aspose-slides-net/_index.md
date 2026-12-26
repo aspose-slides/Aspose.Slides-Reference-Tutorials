@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PPTX Dosyalarını Güvenli Şekilde Nasıl Kaydedebilir ve Koruyabilirsiniz
 
 ## giriiş
@@ -165,11 +160,3 @@ Bir sonraki adım olarak, sunumlarınızı daha da zenginleştirmek için Aspose
 - **Ücretsiz Deneme**: [Aspose.Slides Ücretsiz Denemeler](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

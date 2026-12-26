@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt aanpassen met Aspose.Slides en Python: een uitgebreide handleiding
 
 ## Invoering
@@ -161,11 +156,3 @@ Volgende stappen:
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze handleiding biedt je de nodige tools en kennis om SmartArt in je presentaties aan te passen met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

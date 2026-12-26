@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python Sunumlarına Harici Yazı Tiplerini Yükleme
 
 Yazı tiplerini özelleştirmek sunumlarınızın görsel etkisini önemli ölçüde artırabilir. Bu kapsamlı kılavuz, Python için Aspose.Slides'ı kullanarak harici yazı tiplerini nasıl yükleyeceğinizi öğretecek ve slaytlarınızın hem profesyonel hem de benzersiz olmasını sağlayacaktır.
@@ -141,11 +136,3 @@ Bir sonraki adım olarak Aspose.Slides'ın diğer gelişmiş özelliklerini keş
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for Python'ın tüm potansiyelinden yararlanarak sunumlarınızı özel yazı tipleriyle zenginleştirmek için donanımlı hale gelirsiniz. Deneyin ve projelerinizi nasıl dönüştürdüğünü görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

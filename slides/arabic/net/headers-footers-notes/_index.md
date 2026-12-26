@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول رؤوس وتذييلات وملاحظات PowerPoint لـ Aspose.Slides .NET
 
 أتقن بيانات العرض التقديمي باستخدام دروسنا التعليمية المفصلة على Aspose.Slides للرؤوس والتذييلات والملاحظات في .NET. توضح هذه الأدلة العملية كيفية إنشاء عروض تقديمية احترافية من خلال تهيئة الرؤوس والتذييلات، وإدارة أرقام الشرائح، وتنفيذ ملاحظات المحاضر الشاملة برمجيًا. يتضمن كل درس أمثلة عملية لأكواد C# توضح كيفية تنفيذ محتوى إضافي متسق عبر شرائح متعددة، مما يضمن تضمين عروضك التقديمية جميع المعلومات السياقية اللازمة لكل من الجمهور والمقدمين.
@@ -47,11 +42,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

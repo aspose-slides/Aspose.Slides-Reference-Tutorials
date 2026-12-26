@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง SVG ด้วย ID รูปร่างที่กำหนดเองในงานนำเสนอ
-
 
 คุณกำลังมองหาวิธีใช้ประโยชน์จากความสามารถของ Aspose.Slides สำหรับ .NET เพื่อสร้างไฟล์ SVG ที่มี ID รูปร่างที่กำหนดเองหรือไม่ คุณมาถูกที่แล้ว! ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการโดยใช้สไนปเป็ตโค้ดต้นฉบับต่อไปนี้ เมื่อสิ้นสุด คุณจะพร้อมที่จะสร้างไฟล์ SVG ที่มี ID รูปร่างที่กำหนดเองในงานนำเสนอของคุณ
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    สำหรับเอกสารเพิ่มเติม โปรดไปที่ [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference-aspose.com/slides/net/).
 
 ตอนนี้ มาสำรวจความเป็นไปได้ที่ไม่มีที่สิ้นสุดของการสร้าง SVG ด้วย Aspose.Slides สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

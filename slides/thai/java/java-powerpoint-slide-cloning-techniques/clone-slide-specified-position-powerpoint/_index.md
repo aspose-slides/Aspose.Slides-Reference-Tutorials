@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ที่ตำแหน่งที่ระบุใน PowerPoint
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides นำเสนอคุณลักษณะที่แข็งแกร่ง เอกสารประกอบที่ครอบคลุม และการสนับสนุนที่ยอดเยี่ยม ทำให้เป็นตัวเลือกที่ต้องการสำหรับการจัดการ PowerPoint
 ### ฉันสามารถหาบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Slides ได้จากที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/slides/java/) สำหรับบทช่วยสอนและตัวอย่างที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

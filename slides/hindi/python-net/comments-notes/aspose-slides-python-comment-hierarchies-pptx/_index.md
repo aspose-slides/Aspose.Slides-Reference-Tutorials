@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PPTX में टिप्पणी पदानुक्रम में महारत हासिल करें
 
 ## परिचय
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **अस्थायी लाइसेंस:** [अपना अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड के साथ, आप Aspose.Slides for Python का उपयोग करके PowerPoint में टिप्पणी प्रबंधन में महारत हासिल करने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

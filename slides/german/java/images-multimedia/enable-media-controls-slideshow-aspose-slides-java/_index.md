@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So aktivieren Sie Mediensteuerelemente im Diashow-Modus mit Aspose.Slides für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -161,11 +156,3 @@ Entdecken Sie als Nächstes die zusätzlichen Funktionen von Aspose.Slides, um I
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

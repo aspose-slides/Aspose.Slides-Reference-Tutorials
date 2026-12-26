@@ -7,14 +7,7 @@ weight: 13
 url: /java/image-handling/convert-svg-image-object-into-group-of-shapes-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert SVG Image Object into Group of Shapes in Java Slides
-
 
 ## Introduction to Convert SVG Image Object into Group of Shapes in Java Slides
 
@@ -137,11 +130,3 @@ Yes, Aspose.Slides requires a valid license for commercial use. You can obtain a
 ### Can I customize the appearance of the converted shapes?
 
 Certainly! You can customize the appearance, size, and positioning of the converted shapes as per your requirements. Aspose.Slides provides extensive APIs for shape manipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

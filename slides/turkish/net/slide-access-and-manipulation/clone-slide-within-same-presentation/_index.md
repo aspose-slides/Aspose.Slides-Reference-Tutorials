@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aynı Sunum İçinde Klon Slayt
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -113,11 +106,3 @@ Evet, benzer teknikleri kullanarak farklı sunumlar arasında slaytları klonlay
 ### Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha detaylı dokümantasyon ve örnekler için şu adresi ziyaret edebilirsiniz: [Aspose.Slides for .NET belgeleri](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

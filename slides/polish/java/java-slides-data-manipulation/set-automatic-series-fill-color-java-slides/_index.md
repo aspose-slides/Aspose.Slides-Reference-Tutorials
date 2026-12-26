@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw automatyczne wypełnienie kolorem serii w slajdach Java
-
 
 ## Wprowadzenie do ustawiania automatycznego koloru wypełnienia serii w slajdach Java
 
@@ -134,11 +127,3 @@ Tak, Aspose.Slides for Java oferuje szeroką gamę funkcji, w tym manipulację s
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji?
 
 Pełną dokumentację Aspose.Slides dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

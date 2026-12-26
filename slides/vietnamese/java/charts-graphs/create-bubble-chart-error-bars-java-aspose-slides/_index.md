@@ -50,11 +50,6 @@ url: /vi/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Khởi Tạo Presentation Aspose Slides và Tạo Biểu Đồ Bọt Nước với Các Thanh Lỗi Tùy Chỉnh trong Java
 
 ## Giới thiệu
@@ -322,12 +317,3 @@ Trong hướng dẫn này, bạn đã học cách **khởi tạo presentation as
 - [Cách Tạo Biểu Đồ Bọt Nước trong PowerPoint Sử Dụng Aspose.Slides cho Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Tạo biểu đồ trong Java với Aspose.Slides – Thêm & Kiểm Tra Biểu Đồ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Cách Tạo Biểu Đồ trong Java với Aspose.Slides: Hướng Dẫn Toàn Diện](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

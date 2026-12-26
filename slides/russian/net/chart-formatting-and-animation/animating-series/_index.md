@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация серии диаграмм с помощью Aspose.Slides для .NET
-
 
 Хотите добавить немного шика в свои презентации с помощью анимированных диаграмм? Aspose.Slides для .NET здесь, чтобы оживить ваши диаграммы. В этом пошаговом руководстве мы покажем вам, как анимировать ряды в диаграмме с помощью Aspose.Slides для .NET. Но прежде чем мы погрузимся в действие, давайте рассмотрим предварительные условия.
 
@@ -31,7 +24,6 @@
 Подготовьте презентацию PowerPoint (PPTX) с существующей диаграммой, которую вы хотите анимировать.
 
 Теперь, когда у нас есть все необходимые условия, давайте разобьем процесс на ряд шагов, чтобы анимировать ряд диаграмм.
-
 
 ## Шаг 1: Импорт необходимых пространств имен
 
@@ -117,11 +109,3 @@ Aspose.Slides для .NET поддерживает различные верси
 
 ### Где я могу приобрести лицензию на Aspose.Slides для .NET?
 Вы можете приобрести лицензию на Aspose.Slides для .NET на странице покупки [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

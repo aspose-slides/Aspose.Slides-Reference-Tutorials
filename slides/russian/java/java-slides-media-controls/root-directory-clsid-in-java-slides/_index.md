@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Корневой каталог ClsId в слайдах Java
-
 
 ## Введение в настройку ClsId корневого каталога в Aspose.Slides для Java
 
@@ -115,11 +108,3 @@ try {
 ### Существуют ли какие-либо ограничения на используемые CLSID?
 
 CLSID, которые вы можете использовать, обычно определяются приложениями, установленными в системе. Вам следует использовать CLSID, которые соответствуют допустимым приложениям, способным обрабатывать гиперссылки. Помните, что использование недопустимого CLSID может привести к неожиданному поведению.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

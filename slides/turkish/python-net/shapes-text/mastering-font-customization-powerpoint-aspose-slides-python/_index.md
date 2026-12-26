@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Slaytlarında Ana Yazı Tipi Özelleştirmesi
 Python için Aspose.Slides kütüphanesini kullanarak sunumunuzun metin stillerini zahmetsizce geliştirmenin gücünü keşfedin. Bu kapsamlı kılavuz, slaytlarınızı görsel olarak çekici hale getirmek için şekiller içinde yazı tipi özelliklerini ayarlama konusunda size yol gösterecektir.
 
@@ -171,11 +166,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerin
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/python-net/)
 - [Python için Aspose.Slides'ı indirin](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

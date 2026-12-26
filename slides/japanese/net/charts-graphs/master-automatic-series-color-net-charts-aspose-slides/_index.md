@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した .NET チャートの自動シリーズ塗りつぶし色の制御の習得
 
 ## 導入
@@ -108,11 +103,3 @@ for (int i = 0; i < chart.ChartData.Series.Count; i++) {
 ```csharp
 // PPTX形式で保存\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

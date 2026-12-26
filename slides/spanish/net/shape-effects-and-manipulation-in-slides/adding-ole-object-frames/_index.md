@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar marcos de objetos OLE a una presentación con Aspose.Slides
 
 ## Introducción
@@ -92,11 +86,3 @@ R: Sí, Aspose.Slides admite los últimos formatos de archivos de PowerPoint, in
 R: Por supuesto, puede ajustar el tamaño, la posición y otras propiedades del marco del objeto OLE según sus preferencias.
 ### P: ¿Dónde puedo buscar ayuda si encuentro desafíos durante la implementación?
 A: Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoyo y orientación de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

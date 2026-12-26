@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les coordonnées de position d'une portion dans les diapositives Java
-
 
 ## Introduction à l'obtention des coordonnées de position d'une portion dans les diapositives Java
 
@@ -128,11 +121,3 @@ Oui, Aspose.Slides pour Java prend en charge divers formats de fichiers PowerPoi
 ### Comment puis-je obtenir une assistance ou un support supplémentaire avec Aspose.Slides pour Java ?
 
 Vous pouvez accéder à une assistance et à des ressources supplémentaires sur le site web d'Aspose. Ce dernier propose des forums, de la documentation et des options d'assistance premium pour les utilisateurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

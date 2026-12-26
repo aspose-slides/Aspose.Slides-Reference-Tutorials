@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını GIF'lere Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -145,11 +140,3 @@ Sunum yönetiminde daha fazla potansiyelin kilidini açmak için Aspose.Slides k
 - **Ücretsiz Deneme:** [Değerlendirme Sürümü](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

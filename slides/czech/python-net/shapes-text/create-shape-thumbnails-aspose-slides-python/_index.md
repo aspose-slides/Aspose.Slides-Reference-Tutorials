@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření miniatur tvarů pomocí Aspose.Slides pro Python
 
 ## Jak vytvořit miniaturu tvaru pomocí Aspose.Slides pro Python
@@ -163,11 +158,3 @@ Jste připraveni si vytvořit vlastní miniatury tvarů? Vyzkoušejte toto řeš
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro Python ještě dnes a odemkněte nové možnosti efektivní správy prezentací v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

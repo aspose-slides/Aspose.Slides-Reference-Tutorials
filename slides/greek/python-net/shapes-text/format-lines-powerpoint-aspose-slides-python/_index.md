@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη μορφοποίηση γραμμών στο PowerPoint με το Aspose.Slides για Python: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ class PresentationDemo:
 - **Αγοράστε μια άδεια χρήσης**Για πλήρεις δυνατότητες, σκεφτείτε να αγοράσετε μια άδεια χρήσης μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Αξιολογήστε με μια προσωρινή άδεια χρήσης που διατίθεται στη διεύθυνση [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Αποκτήστε πρόσβαση σε βοήθεια και υποστήριξη από την κοινότητα μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

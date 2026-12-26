@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Biểu đồ màu tô đảo ngược trong Java Slides
-
 
 ## Giới thiệu về Set Invert Fill Color Chart trong Java Slides
 
@@ -161,11 +154,3 @@ Có, bạn có thể tùy chỉnh nhiều khía cạnh khác nhau của giao di�
 ### Tôi có thể lưu biểu đồ ở nhiều định dạng khác nhau không?
 
 Có, bạn có thể lưu biểu đồ ở nhiều định dạng khác nhau bằng Aspose.Slides for Java. Trong ví dụ mã được cung cấp, chúng tôi đã lưu bản trình bày dưới dạng tệp PPTX. Bạn có thể sử dụng các định dạng khác nhau `SaveFormat` tùy chọn lưu ở các định dạng khác như PDF, PNG hoặc SVG, tùy theo yêu cầu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

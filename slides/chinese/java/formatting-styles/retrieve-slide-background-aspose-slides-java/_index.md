@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中检索幻灯片背景
 
 欢迎阅读本指南，了解如何使用 Aspose.Slides for Java 从 PowerPoint 演示文稿中检索幻灯片背景值。无论您是想自动化报表、创建动态演示文稿，还是仅仅想了解如何以编程方式管理 PowerPoint 文件，本教程都将帮助您掌握提取重要幻灯片信息的方法。
@@ -162,11 +157,3 @@ if (effBackground.getFillFormat().getFillType() == FillType.Solid) {
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for Java 自动化和增强 PowerPoint 演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

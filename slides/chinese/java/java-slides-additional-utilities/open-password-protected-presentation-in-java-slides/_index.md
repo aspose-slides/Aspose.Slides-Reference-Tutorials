@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中打开受密码保护的演示文稿
-
 
 ## Java 幻灯片中打开受密码保护的演示文稿的简介
 
@@ -121,11 +114,3 @@ Aspose.Slides 提供了设置和更改演示文稿密码的功能，但不提供
 ### 在哪里可以找到更多 Aspose.Slides for Java 的示例和文档？
 
 您可以在以下位置找到全面的文档和其他示例 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 并在 [Aspose.Slides论坛](https://forum。aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

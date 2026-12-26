@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να ρυθμίσετε διαφάνειες χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ pres.Save(dataDir + "/IndentedTextSlide.pptx", SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να επικοινωνήσετε μαζί μας στο φόρουμ του Aspose εάν έχετε περαιτέρω ερωτήσεις ή αντιμετωπίζετε συγκεκριμένες δυσκολίες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

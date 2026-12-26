@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PPTX a XAML con Aspose.Slides para .NET: guía paso a paso
 
 Bienvenido a nuestro tutorial completo sobre cómo convertir presentaciones de PowerPoint (PPTX) a archivos XAML con Aspose.Slides para .NET. Esta guía está diseñada para desarrolladores que buscan automatizar la conversión de presentaciones y organizaciones que desean integrar funciones de exportación de diapositivas en sus aplicaciones.
@@ -210,11 +205,3 @@ A5: Sí, Aspose.Slides permite una amplia personalización a través de sus opci
 - **Compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Presentasi di Java: Tutorial Aspose.Slides untuk Menambahkan dan Menyesuaikan Slide
 
 Membuat presentasi profesional bisa jadi menantang, tetapi dengan alat yang tepat seperti Aspose.Slides untuk Java, semuanya akan menjadi mudah. Panduan ini mencakup penambahan slide, penyesuaian latar belakang, penyisipan kotak teks, penerapan bingkai zoom, dan penyimpanan pekerjaan Anda secara efisien.
@@ -235,11 +230,3 @@ Aspose.Slides untuk Java bersifat serbaguna dan dapat digunakan dalam berbagai s
 
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Slides for Java secara efektif untuk menyederhanakan pembuatan presentasi. Baik menambahkan slide, menyesuaikan tata letak, atau mengintegrasikan ke dalam sistem yang lebih besar, teknik ini meningkatkan produktivitas dan memastikan hasil yang profesional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

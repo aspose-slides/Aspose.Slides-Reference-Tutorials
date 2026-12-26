@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare l'evidenziazione del testo in PowerPoint utilizzando Aspose.Slides e Regex con Python
 
 ## Introduzione
@@ -156,11 +151,3 @@ Prendi in considerazione l'idea di esplorare ulteriori funzionalità offerte da 
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio per automatizzare le presentazioni PowerPoint e sfruttare al meglio il tuo tempo con Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

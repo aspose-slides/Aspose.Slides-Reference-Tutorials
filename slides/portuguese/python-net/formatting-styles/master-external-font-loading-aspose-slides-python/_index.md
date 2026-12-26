@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregando fontes externas em apresentações Python com Aspose.Slides
 
 Personalizar fontes pode aumentar significativamente o impacto visual das suas apresentações. Este guia completo ensinará como carregar fontes externas usando o Aspose.Slides para Python, garantindo que seus slides sejam profissionais e únicos.
@@ -141,11 +136,3 @@ Como próximos passos, considere explorar outros recursos avançados do Aspose.S
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará preparado para aprimorar suas apresentações com fontes personalizadas, aproveitando todo o potencial do Aspose.Slides para Python. Experimente e veja como ele transforma seus projetos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

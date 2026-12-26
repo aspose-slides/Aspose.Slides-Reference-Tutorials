@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تحديثات جدول PowerPoint باستخدام Aspose.Slides وPython
 
 ## مقدمة
@@ -134,11 +129,3 @@ import aspose.slides as slides
 - **نسخة تجريبية مجانية**: [حزمة تجريبية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

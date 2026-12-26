@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة انتقالات شرائح PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ### مقدمة
@@ -196,11 +191,3 @@ using (Presentation presentation = new Presentation(dataDir + "/AccessSlides.ppt
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [انضم إلى منتدى Aspose للحصول على الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

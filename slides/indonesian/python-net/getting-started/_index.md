@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Tutorial Memulai untuk Pengembang Python
 
 Mulailah perjalanan Anda dengan tutorial Aspose.Slides penting ini yang memandu Anda melalui penginstalan, konfigurasi lisensi, dan pembuatan dokumen PowerPoint pertama Anda dalam Python. Panduan yang mudah dipahami bagi pemula kami menunjukkan cara menyiapkan lingkungan pengembangan Anda, menginisialisasi pustaka Aspose.Slides, dan melakukan operasi presentasi mendasar. Ikuti tutorial ini untuk menguasai dasar-dasar dengan cepat dan mempersiapkan diri untuk tugas otomatisasi PowerPoint yang lebih canggih dalam aplikasi Python Anda.
@@ -38,11 +33,3 @@ Pelajari cara membuat dan menyesuaikan presentasi menggunakan Aspose.Slides untu
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

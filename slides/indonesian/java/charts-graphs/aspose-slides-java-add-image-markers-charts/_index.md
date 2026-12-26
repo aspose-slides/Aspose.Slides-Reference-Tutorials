@@ -58,11 +58,6 @@ url: /id/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Dependensi Aspose Slides Maven untuk Java: Menambahkan Penanda Gambar ke Diagram
 
 ## Pendahuluan
@@ -320,17 +315,8 @@ Dengan mengikuti panduan ini Anda kini tahu **cara menggunakan Aspose Slides Mav
 **Diuji Dengan:** Aspose.Slides for Java 25.4 (jdk16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat diagram di Java dengan Aspose.Slides – Tambah & Validasi Diagram](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Buat Diagram Garis dengan Penanda Default Menggunakan Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Tingkatkan Diagram PowerPoint dengan Garis Kustom Menggunakan Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

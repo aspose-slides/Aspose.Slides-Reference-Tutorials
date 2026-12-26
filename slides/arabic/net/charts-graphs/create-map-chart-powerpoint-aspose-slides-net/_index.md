@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط خريطة تفاعلي في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -158,11 +153,3 @@ using (Presentation presentation = new Presentation())
 - **يدعم**: https://forum.aspose.com/c/slides/11
 
 ابدأ رحلتك في إنشاء مخططات خرائط ديناميكية وغنية بالمعلومات باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

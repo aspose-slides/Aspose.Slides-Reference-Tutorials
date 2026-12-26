@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és adhatunk hozzá alakzatot egy diához az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -30,7 +25,6 @@ A bemutató követéséhez a következőkre lesz szükséged:
 ### Szükséges könyvtárak és függőségek
 - **Aspose.Slides Java-hoz** 25.4-es vagy újabb verziójú könyvtár.
   
-
 ### Környezeti beállítási követelmények
 - JDK 16 telepítve a gépedre.
 
@@ -162,11 +156,3 @@ A5: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Most, hogy megvannak az eszközök és a tudás, itt az ideje, hogy dinamikus prezentációkat készíts az Aspose.Slides for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

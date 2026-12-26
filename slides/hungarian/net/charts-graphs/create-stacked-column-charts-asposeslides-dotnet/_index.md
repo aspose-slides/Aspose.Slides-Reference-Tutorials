@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Százalékalapú halmozott oszlopdiagram létrehozása az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ A2: Különféle diagramokat támogat, például kör-, sáv-, oszlop-, vonal- �
 
 **3. kérdés: Hogyan kezdhetem el az Aspose.Slides for .NET használatát?**
 3. válasz: Telepítse a függvénykönyvtárat NuGet vagy .NET CLI használatával a fent leírtak szerint. Az első diagram létrehozásához kövesse a dokumentációnkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить автоматический цвет заливки серии в слайдах Java
-
 
 ## Введение в установку цвета автоматической заливки серий в слайдах Java
 
@@ -134,11 +127,3 @@ finally
 ### Где я могу найти больше ресурсов и документации?
 
 Вы можете получить доступ к полной документации по Aspose.Slides для Java по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

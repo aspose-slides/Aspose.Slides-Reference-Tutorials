@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片儲存選項
-
-
 
 在動態簡報領域，Java 已成為多功能語言，提供大量工具和程式庫來增強您的投影片。在管理和自訂幻燈片方面，Aspose.Slides for Java 是一個出色的強大解決方案。在本文中，我們將深入研究使用 Aspose.Slides for Java 的 Java Slides 保存選項的令人興奮的領域。
 
@@ -54,11 +46,3 @@ Aspose.Slides for Java 支援一系列其他格式，如 PPTX、PPT、ODP 和 HT
 了解如何使用 Aspose.Slides 在 Java 中將 PowerPoint 簡報儲存為唯讀。透過逐步說明和程式碼範例保護您的內容。
 ### [在 Java 投影片中儲存屬性](./save-properties-in-java-slides/)
 使用 Aspose.Slides for Java 優化您的 PowerPoint 簡報。學習設定屬性、停用加密、新增密碼保護並輕鬆儲存。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

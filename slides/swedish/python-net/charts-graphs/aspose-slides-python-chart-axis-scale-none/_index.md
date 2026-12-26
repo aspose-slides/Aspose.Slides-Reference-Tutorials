@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ställer in diagramaxelns skala till INGEN med Aspose.Slides Python
 ## Introduktion
 Att skapa visuellt tilltalande diagram kräver ofta finjustering av deras axelskalor. Den här handledningen visar hur man ställer in den horisontella axelns huvudenhetsskala till `NONE` för ett diagram med Aspose.Slides i Python, perfekt för att anpassa datavisualisering i dina presentationer.
@@ -117,11 +112,3 @@ Implementera denna lösning i ett projekt för att förbättra datapresentatione
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

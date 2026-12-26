@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Aspose.Slides를 사용하여 PowerPoint에서 트리맵 차트 만들기
   
 Aspose.Slides for .NET을 사용하면 PowerPoint에서 트리맵 차트를 손쉽게 만들 수 있습니다. 이 강력한 API를 사용하면 코드를 사용하여 멋진 시각적 프레젠테이션을 디자인할 수 있습니다. 이 튜토리얼에서는 계층적 가지, 줄기, 잎을 사용하여 데이터를 효과적으로 표현하는 트리맵 차트를 만드는 방법을 알아봅니다. 동적 보고서를 생성하든 복잡한 데이터 세트를 시각화하든 Aspose.Slides를 사용하면 간편하고 효율적으로 작업할 수 있습니다. 아래 단계별 가이드에 따라 .NET 애플리케이션에 이 솔루션을 구현해 보세요.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 설치 지침:  
 Aspose.Slides for .NET을 시작하려면 다음 단계를 따르세요.  
@@ -46,11 +34,3 @@ Aspose.Slides for .NET을 시작하려면 다음 단계를 따르세요.
 [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
 
 지원 및 문의 사항은 다음을 방문하세요. [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

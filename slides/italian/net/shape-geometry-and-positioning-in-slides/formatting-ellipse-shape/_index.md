@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sulla formattazione delle forme ellittiche con Aspose.Slides per .NET
 
 ## Introduzione
@@ -89,11 +83,3 @@ Visita [questo collegamento](https://purchase.aspose.com/temporary-license/) per
 Cercare assistenza dalla comunità presso l' [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Esiste un'opzione di acquisto diretto per Aspose.Slides per .NET?
 Sì, puoi acquistare la biblioteca direttamente [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

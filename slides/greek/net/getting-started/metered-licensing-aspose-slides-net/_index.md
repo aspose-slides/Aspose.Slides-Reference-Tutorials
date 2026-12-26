@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση αδειοδότησης με μετρητή στο Aspose.Slides για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ Console.WriteLine($"Is metered license accepted: {Metered.IsMeteredLicensed()}")
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να εφαρμόσετε άδειες χρήσης με ογκώδη άδεια στο Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e aggiungere un grafico a torta a una presentazione utilizzando Aspose.Slides per .NET
 ## Introduzione
 Creare presentazioni accattivanti spesso non richiede solo testo; elementi visivi come i grafici possono migliorare significativamente l'impatto della narrazione dei dati. Se desideri aggiungere grafici a torta dinamici alle tue presentazioni PowerPoint tramite programmazione, **Aspose.Slides per .NET** è uno strumento potente che rende questo compito semplice ed efficiente. Questo tutorial ti guiderà nell'aggiunta di un grafico a torta a una diapositiva di una presentazione e nella sua configurazione con fonti dati esterne.
@@ -130,11 +125,3 @@ Esplora ulteriormente personalizzando gli stili dei grafici, aggiungendo altri t
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 Inizia subito a integrare Aspose.Slides nei tuoi progetti per migliorare e automatizzare le tue presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

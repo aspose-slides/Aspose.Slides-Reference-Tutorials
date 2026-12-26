@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir automaticamente cores de preenchimento de séries em gráficos com Aspose.Slides para Python
 
 ## Introdução
@@ -162,11 +157,3 @@ Experimente implementar essas técnicas para ver quanto tempo e esforço você p
 - **Teste grátis**: [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar acesso temporário](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

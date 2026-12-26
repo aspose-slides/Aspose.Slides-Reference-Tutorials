@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение форматов текста и частей в PowerPoint с помощью Aspose.Slides для .NET
 ## Формы и текстовые рамки
 **Текущий URL-адрес:** мастеринг-текст-порция-форматы-aspose-слайды-net
@@ -146,11 +141,3 @@ Aspose.Slides поддерживает различные форматы, так
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides для .NET и получите полный контроль над презентациями PowerPoint с помощью программного обеспечения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

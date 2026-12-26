@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a exportovat prezentace v PowerPointu jako XML pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -102,11 +97,3 @@ using (Presentation pres = new Presentation())
     // Uložit prezentaci do souboru
     pres.Save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

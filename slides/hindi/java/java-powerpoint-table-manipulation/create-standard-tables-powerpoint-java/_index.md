@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में मानक तालिकाएँ बनाएँ
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Slides for Java एक शक्तिशाली API है जो ड�
 आप यहां से लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### क्या Aspose.Slides for Java सभी PowerPoint प्रारूपों का समर्थन करता है?
 हां, Aspose.Slides for Java सभी प्रमुख PowerPoint प्रारूपों का समर्थन करता है जिसमें PPT, PPTX, PPS, आदि शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

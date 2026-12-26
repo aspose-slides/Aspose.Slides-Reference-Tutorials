@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a criação e personalização de gráficos no PowerPoint com Aspose.Slides para Python
 
 ## Introdução
@@ -207,11 +202,3 @@ Seguindo este tutorial, você terá uma base sólida para criar e personalizar g
 - "Personalização de gráficos do PowerPoint"
 - "criar gráficos no PowerPoint usando Python"
 - "Aprimoramento de apresentação em Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

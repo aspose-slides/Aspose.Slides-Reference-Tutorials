@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء أشكال مركبة في .NET باستخدام Aspose.Slides
 ## مقدمة
 غالبًا ما يتطلب تصميم العروض التقديمية المعقدة دمج أشكال هندسية متعددة في تصاميم مترابطة. مع Aspose.Slides لـ .NET، أصبح إنشاء أشكال مخصصة مركبة أمرًا سهلاً. تتيح لك هذه المكتبة الغنية بالميزات دمج مسارات هندسية مختلفة بسلاسة، مما يجعلها مثالية لإنشاء شرائح جذابة للعروض التقديمية التجارية أو الأكاديمية.
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 استمتع بالبرمجة، ونتمنى أن تكون عروضك التقديمية ديناميكية وجذابة مثل أفكارك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

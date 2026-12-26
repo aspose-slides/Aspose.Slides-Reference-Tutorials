@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить первую строку как заголовок в таблице PowerPoint с помощью Java
 
 ## Введение
@@ -84,11 +78,3 @@ Aspose.Slides для Java — это надежная библиотека дл�
 Подробная документация доступна [здесь](https://reference.aspose.com/slides/java/).
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку сообщества [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドのタイムラインからオーディオを抽出する方法
 ## 導入
 効率的に **音声を抽出する** PowerPointスライドのタイムラインから音声を抽出する方法はありますか？マルチメディアコンテンツの再利用や、スライドプレゼンテーションを他のアプリケーションに統合するなど、音声抽出は非常に便利です。このチュートリアルでは、音声抽出の使い方を説明します。 **Aspose.Slides .NET 版** このタスクを達成するために。
@@ -128,11 +123,3 @@ A: [Asposeフォーラム](https://forum.aspose.com/c/slides/11) トラブルシ
 - **無料トライアル**まずは無料トライアルをご利用ください [Aspose 無料トライアル](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**リクエスト [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**さらに詳しいサポートについては、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد الرؤوس والتذييلات لشرائح الملاحظات في Java باستخدام Aspose.Slides
 
 مرحبًا بكم في هذا الدليل الشامل لإعداد رؤوس وتذييلات شرائح الملاحظات باستخدام Aspose.Slides لجافا. سواء كنت تُعدّ عروضًا تقديمية لفريقك أو لعملائك، فإنّ وجود معلومات رؤوس وتذييلات متسقة في جميع الشرائح يُحسّن بشكل كبير من احترافية مستنداتك.
@@ -177,11 +172,3 @@ if (notesSlide != null) {
 - **تحميل**: [Aspose.Slides لإصدارات Java](https://releases.aspose.com/slides/java/)
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

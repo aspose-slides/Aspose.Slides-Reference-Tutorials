@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 投影片佈局
 在當今的專業領域中，建立動態且具有視覺吸引力的 PowerPoint 簡報至關重要，因為有效的溝通可以成就或破壞您的訊息。透過策略性地利用不同的幻燈片佈局，您可以顯著增強幻燈片的效果。如果您一直希望使用 Aspose.Slides for Python 為您的 PowerPoint 簡報新增自訂版面投影片，那麼本教學就是為您量身打造的。讓我們深入了解如何輕鬆且靈活地簡化投影片建立流程。
 
@@ -144,11 +139,3 @@ presentation.save(out_dir, slides.export.SaveFormat.PPTX)
 - **免費試用**： [開始免費試用](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 請隨意探索這些資源並將您的演示技巧提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

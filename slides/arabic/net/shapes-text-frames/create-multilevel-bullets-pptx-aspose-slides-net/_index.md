@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء نقاط متعددة المستويات في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -197,11 +192,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/MultilevelBullet.pptx", SaveFormat.Pptx); // ح
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد للارتقاء بعروضك التقديمية إلى مستوى أعلى؟ انضم إلى Aspose.Slides لـ .NET وابدأ بالإبداع اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

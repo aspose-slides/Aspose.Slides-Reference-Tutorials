@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将自定义字体嵌入 HTML
 
 ## 介绍
@@ -119,11 +114,3 @@ A5：Aspose.Slides 目前已为整个演示文稿嵌入字体。自定义每张�
 - **免费试用**：从免费试用开始 [Aspose 发布页面](https://releases。aspose.com/slides/net/).
 - **临时执照**：获取临时许可证以进行扩展评估 [Aspose 许可](https://purchase。aspose.com/temporary-license/).
 - **支持**：参与讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

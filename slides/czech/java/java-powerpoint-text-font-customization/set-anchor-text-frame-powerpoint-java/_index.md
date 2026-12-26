@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení kotvy textového rámečku v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -79,11 +73,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Můžete navštívit fórum podpory [zde](https://forum.aspose.com/c/slides/11) pro jakékoli dotazy nebo pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

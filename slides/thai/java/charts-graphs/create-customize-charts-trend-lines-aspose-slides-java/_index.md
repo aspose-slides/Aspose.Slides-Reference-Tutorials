@@ -92,10 +92,6 @@ url: /th/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิคอลัมน์แบบกลุ่มและเพิ่มเส้นแนวโน้มโดยใช้ Aspose.Slides for Java
 
 การสร้างงานนำเสนอที่น่าสนใจมักเริ่มจากการแสดงภาพข้อมูลที่ชัดเจน ในคู่มือนี้คุณจะ **สร้างแผนภูมิคอลัมน์แบบกลุ่ม** แล้วเสริมด้วยเส้นแนวโน้มหลากหลายประเภท—เอ็กซ์โพเนนเชียล, เส้นตรง, ลอการิทึม, ค่าเฉลี่ยเคลื่อนที่, พหุนาม, และพาวเวอร์—โดยใช้ Aspose.Slides for Java API ที่มีประสิทธิภาพ
@@ -272,11 +268,3 @@ A: ใช่ ไลเซนส์ Aspose.Slides ที่ซื้อจะล�
 - [การพึ่งพา Maven ของ Aspose Slides: เพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [เพิ่มแอนิเมชันให้แผนภูมิ PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอนต่อขั้นตอน](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [สร้างแผนภูมิ PowerPoint ด้วย Java – บันทึกงานนำเสนอพร้อมแผนภูมิด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

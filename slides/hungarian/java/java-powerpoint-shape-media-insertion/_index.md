@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint alakzat- és médiabeszúrás
-
 
 ## Bevezetés
 
@@ -61,11 +54,3 @@ Tanuld meg, hogyan adhatsz hozzá nyújtási eltolást a képkitöltéshez Power
 Tanuld meg, hogyan integrálhatsz zökkenőmentesen videótartalmakat PowerPoint-bemutatókba az Aspose.Slides for Java segítségével. A diák multimédiás elemekkel rendelkeznek a közönséged bevonásához.
 ### [Videókeret hozzáadása webes forrásból PowerPointban](./add-video-frame-web-source-powerpoint/)
 Ismerd meg, hogyan teheted jobbá PowerPoint-bemutatóidat webes forrásokból származó videokeretek hozzáadásával az Aspose.Slides for Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

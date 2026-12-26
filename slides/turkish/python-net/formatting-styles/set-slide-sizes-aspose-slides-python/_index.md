@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanılarak Slayt Boyutları Nasıl Ayarlanır
 
 Python kullanarak PowerPoint sunumlarınızın slayt boyutlarını programatik olarak özelleştirmek mi istiyorsunuz? Bu kapsamlı kılavuz, Python için Aspose.Slides kullanarak PowerPoint dosyalarındaki slayt boyutlarını ayarlama konusunda size yol gösterecektir. Bu öğreticiyi takip ederek sunum düzenlerinizi ihtiyaçlarınıza göre tam olarak uyarlayabileceksiniz.
@@ -141,11 +136,3 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint'te slayt boyutları
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/python-net/)
 
 Aspose.Slides for Python ile sunum otomasyon becerilerinizi daha da geliştirmek için bu kaynakları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

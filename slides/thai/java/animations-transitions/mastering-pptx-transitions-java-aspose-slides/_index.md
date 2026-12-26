@@ -47,10 +47,6 @@ url: /th/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการปรับเปลี่ยนการเปลี่ยนสไลด์ PPTX ใน Java ด้วย Aspose.Slides
 
 ## คำตอบสั้น
@@ -251,11 +247,3 @@ effect.getTiming().setRepeatUntilNextClick(true);
 - [aspose slides maven dependency: เพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [การเคลื่อนไหวสไลด์ขั้นสูง Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [แปลง PPTX เป็น HTML5 พร้อมแอนิเมชันโดยใช้ Aspose.Slides ใน Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie podpisów cyfrowych do programu PowerPoint za pomocą Aspose.Slides
 
 ## Wstęp
@@ -70,11 +64,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/slides/net/).
 ### Potrzebujesz wsparcia lub masz dodatkowe pytania?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

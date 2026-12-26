@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấp phép trong Aspose.Slides
-
 
 Trong thế giới phát triển .NET, Aspose.Slides là một thư viện mạnh mẽ và đa năng cho phép bạn làm việc với các tệp Microsoft PowerPoint theo chương trình. Cho dù bạn cần tạo, thao tác hay chuyển đổi các bài thuyết trình PowerPoint, Aspose.Slides đều có thể đáp ứng nhu cầu của bạn. Để tận dụng tối đa các khả năng của nó, bạn cần hiểu tầm quan trọng của việc cấp phép. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách cấp phép cho Aspose.Slides cho .NET và đảm bảo rằng ứng dụng của bạn đã sẵn sàng để hoạt động trơn tru.
 
@@ -100,11 +93,3 @@ Có, bạn có thể truy cập tài liệu và tài nguyên cho Aspose.Slides c
 
 ### Người dùng .NET có thể sử dụng loại hỗ trợ nào cho Aspose.Slides?
 Aspose cung cấp một diễn đàn cộng đồng nơi bạn có thể tìm kiếm sự hỗ trợ và tương tác với những người dùng Aspose khác. Bạn có thể truy cập diễn đàn tại [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

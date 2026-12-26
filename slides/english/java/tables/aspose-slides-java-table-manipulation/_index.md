@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Table Manipulation in Java Presentations with Aspose.Slides for Java
 ## How to Create and Manipulate Tables in Presentations Using Aspose.Slides for Java
 In today's fast-paced digital world, creating dynamic presentations is more crucial than ever. With Aspose.Slides for Java, you can seamlessly create and manipulate tables within your PowerPoint slides using just a few lines of code. This tutorial will guide you through the process of setting up Aspose.Slides for Java and implementing various features to enhance your presentations.
@@ -219,11 +214,3 @@ try {
 
 ### Conclusion
 You've now learned how to set up Aspose.Slides for Java, create and manipulate tables within a PowerPoint slide, customize cell text, align text vertically, and save your presentation. By mastering these skills, you can enhance your presentations with dynamic, data-rich tables effortlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

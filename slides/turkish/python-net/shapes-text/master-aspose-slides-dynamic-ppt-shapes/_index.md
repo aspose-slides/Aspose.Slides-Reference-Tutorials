@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamik PowerPoint Şekilleri için Master Aspose.Slides
 ## Python'da Slayt Oluşturma ve Stil Verme: Kapsamlı Bir Kılavuz
 ### giriiş
@@ -152,11 +147,3 @@ Aspose.Slides for Python kullanarak şekillerin oluşturulması ve şekillendiri
    - Evet, kullan `FillType.GRADIENT` yerine `FILL_TYPE.SOLID`.
 3. **Şekillerim üst üste gelirse ne olur?**
    - Şekil konumlarını veya katman sırasını z-order özelliğini kullanarak ayarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar hiperlinks e formatar texto no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -216,11 +211,3 @@ Pronto para levar suas apresentações para o próximo nível? Experimente imple
    - Sim, você pode aplicar hiperlinks a vários elementos de texto no PowerPoint usando o Aspose.Slides.
 3. **Quais são alguns problemas comuns ao configurar o Aspose.Slides para Python?**
    - Certifique-se de ter a versão correta do Python e que todas as dependências estejam instaladas corretamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření poutavých prezentací s Aspose.Slides.NET: Kompletní průvodce
 
 ## Zavedení
@@ -211,11 +206,3 @@ Jste připraveni vytvářet poutavé prezentace? Začněte s těmito technikami 
 - **Podpora:** Zapojte se do diskusí a získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Vydejte se na cestu k tvorbě dynamických prezentací s Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

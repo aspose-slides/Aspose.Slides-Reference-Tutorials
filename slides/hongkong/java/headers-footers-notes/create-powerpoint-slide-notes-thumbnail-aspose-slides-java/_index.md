@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立 PowerPoint 投影片註解縮圖
 
 在當今快節奏的數位世界中，創建具有視覺吸引力和資訊量的簡報至關重要。增強簡報投影片的一個經常被忽視但至關重要的方面是有效地使用幻燈片註釋作為縮圖。本教學課程探討如何利用 Aspose.Slides for Java 從與 PowerPoint 投影片相關的註解中建立縮圖。
@@ -158,11 +153,3 @@ if (pres != null) pres.dispose();
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以順利使用 Aspose.Slides for Java 增強您的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

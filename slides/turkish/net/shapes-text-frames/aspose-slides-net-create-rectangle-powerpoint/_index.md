@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Dikdörtgen Oluşturma: Adım Adım Kılavuz
 
 ## giriiş
@@ -199,11 +194,3 @@ Bir sonraki projenizde bu teknikleri deneyin ve otomasyonun nasıl fark yaratabi
 - **Ücretsiz Deneme**: [Aspose.Slides'ın Ücretsiz Deneme Sürümünü Edinin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

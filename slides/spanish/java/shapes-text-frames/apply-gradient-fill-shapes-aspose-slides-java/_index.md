@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo aplicar un relleno degradado a formas con Aspose.Slides Java
 Crear presentaciones visualmente atractivas es esencial, ya sea para presentar una idea o para mostrar tu trabajo. Una forma de mejorar tus diapositivas de PowerPoint es aplicar rellenos degradados a las formas. En este tutorial, te explicaremos cómo usar la biblioteca Aspose.Slides para Java para aplicar un impresionante relleno degradado a una elipse en una presentación de PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Extender la mano a través de [Foro de soporte de Aspose](https://forum.aspo
 - **Documentación:** Obtenga más información sobre las funciones de Aspose.Slides en [Documentación de Aspose](https://reference.aspose.com/slides/java/).
 - **Descargar:** Obtenga la última versión de [Lanzamientos](https://releases.aspose.com/slides/java/).
 - **Comprar una licencia:** Comprar una licencia para uso comercial en [Página de compras de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

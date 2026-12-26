@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับเปลี่ยนตาราง PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ A: ใช่ คุณสามารถใช้วิธีการเช่�
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีโดยดาวน์โหลดจาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว:** รับใบอนุญาตชั่วคราวเพื่อเข้าถึงคุณสมบัติต่างๆ ได้อย่างเต็มรูปแบบผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

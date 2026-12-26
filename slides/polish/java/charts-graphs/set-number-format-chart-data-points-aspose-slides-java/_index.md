@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić formaty liczbowe w punktach danych wykresu za pomocą Aspose.Slides dla Java
 
 Czy masz problemy z formatowaniem punktów danych na wykresach za pomocą Javy? Niezależnie od tego, czy przygotowujesz prezentacje, czy potrzebujesz precyzyjnych formatów liczb, ten samouczek przeprowadzi Cię przez proces konfigurowania i dostosowywania punktów danych wykresu za pomocą Aspose.Slides. 
@@ -215,11 +210,3 @@ Gotowy na głębsze zanurzenie? Sprawdź więcej zasobów:
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

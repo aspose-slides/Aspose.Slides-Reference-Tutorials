@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحديد تنسيقات ملفات العرض التقديمي باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -162,11 +157,3 @@ PresentationFactory.getInstance();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون جاهزًا لاستكشاف Aspose.Slides بشكل أعمق والاستفادة من إمكاناته الكاملة في مشاريع Java الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

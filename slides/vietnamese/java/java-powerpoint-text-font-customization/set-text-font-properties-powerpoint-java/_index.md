@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Thuộc tính Phông chữ Văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, bạn có thể sử dụng Aspose.Slides để làm việc với các mẫ
 Có, Aspose.Slides cho phép xuất bản trình bày sang nhiều định dạng khác nhau, bao gồm cả PDF.
 ### Tôi có thể tìm thêm trợ giúp và hỗ trợ cho Aspose.Slides ở đâu?
 Thăm nom [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

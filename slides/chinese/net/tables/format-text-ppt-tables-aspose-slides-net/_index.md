@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 表格中的文本格式
 
 ## 介绍
@@ -156,11 +151,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\result.pptx", SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够使用 Aspose.Slides for .NET 格式化表格列中的文本。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

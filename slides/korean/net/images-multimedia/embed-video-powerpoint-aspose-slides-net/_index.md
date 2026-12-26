@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 슬라이드에 비디오를 포함하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ Aspose.Slides 기능을 더욱 자세히 알아보려면 추가 미디어 유형
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
 
 이 단계들을 숙지하면 Aspose.Slides for .NET을 사용하여 역동적이고 멀티미디어가 풍부한 프레젠테이션을 제작할 수 있습니다. 지금 바로 체험해 보시고 프레젠테이션 전달 방식에 어떤 변화가 있는지 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

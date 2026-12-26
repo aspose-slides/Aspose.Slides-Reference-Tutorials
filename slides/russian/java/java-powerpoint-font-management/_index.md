@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление шрифтами Java PowerPoint
 
 ## Введение
@@ -80,11 +74,3 @@
 Научитесь форматировать текстовые фреймы в презентациях Java PowerPoint с помощью Aspose.Slides для Java. Улучшите визуальную привлекательность ваших слайдов без усилий.
 ### [Эффективные данные стиля текста в Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Мастерски манипулируйте стилем текста в презентациях Java PowerPoint с помощью Aspose.Slides для Java. Динамически настраивайте форматирование для создания впечатляющего контента.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

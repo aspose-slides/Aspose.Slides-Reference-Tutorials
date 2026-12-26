@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des colonnes aux cadres de texte dans PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Organiser le contenu en colonnes au sein d'une forme dans PowerPoint peut considérablement améliorer vos présentations. Ce tutoriel vous guidera dans l'ajout de colonnes à des blocs de texte avec Aspose.Slides pour .NET, améliorant ainsi l'esthétique et l'efficacité du flux de travail.
@@ -130,11 +125,3 @@ Essayez de mettre en œuvre ces étapes et testez différentes configurations. N
 - [Acheter des licences](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/net/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

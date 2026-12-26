@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Grafiklerdeki Kategori Eksenlerindeki Tarih Biçimleri Nasıl Özelleştirilir
 
 ## giriiş
@@ -254,11 +249,3 @@ C3: Evet, grafiklerinize veri besleme sürecini otomatikleştirmek için Excel v
 - "Grafiklerdeki tarih biçimlerini özelleştir"
 - ".NET için Aspose.Slides"
 - "Grafik özelleştirme eğitimi"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

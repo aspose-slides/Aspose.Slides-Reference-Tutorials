@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции со слайдами Notes с помощью Aspose.Slides
-
 
 В сегодняшнюю цифровую эпоху создание привлекательных презентаций является важным навыком. Aspose.Slides для .NET — это мощный инструмент, который позволяет вам с легкостью управлять слайдами презентации и настраивать их. В этом пошаговом руководстве мы проведем вас через некоторые важные задачи с использованием Aspose.Slides для .NET. Мы рассмотрим, как управлять верхним и нижним колонтитулами на слайдах заметок, удалять заметки на определенных слайдах и удалять заметки со всех слайдов.
 
@@ -173,12 +166,3 @@ Aspose.Slides for .NET позволяет вам полностью контро
 ### Могу ли я управлять другими аспектами презентаций PowerPoint с помощью Aspose.Slides для .NET?
 
 Да, Aspose.Slides для .NET предлагает широкий спектр функций для работы с презентациями PowerPoint, включая слайды, фигуры, текст и многое другое. Подробности смотрите в документации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的图表第二个绘图选项
-
 
 ## Java 幻灯片中图表的第二个绘图选项简介
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### 如何设置饼图中分割的位置？
 
 您可以使用 `setPieSplitPosition` 方法。调整该值以指定所需的位置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

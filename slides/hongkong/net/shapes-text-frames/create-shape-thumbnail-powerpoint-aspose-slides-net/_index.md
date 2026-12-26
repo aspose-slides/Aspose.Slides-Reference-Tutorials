@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中建立形狀縮圖
 
 ## 介紹
@@ -147,11 +142,3 @@ A：優化圖片尺寸，及時釋放資源，保持效能。
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您對 Aspose.Slides 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

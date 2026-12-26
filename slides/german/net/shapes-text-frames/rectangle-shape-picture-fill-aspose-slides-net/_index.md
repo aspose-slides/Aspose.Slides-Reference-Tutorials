@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für .NET eine mit einem Bild gefüllte Rechteckform in PowerPoint hinzu
 Visuell ansprechende PowerPoint-Präsentationen sind in der heutigen digitalen Welt unerlässlich. Die Aufmerksamkeit Ihres Publikums zu gewinnen, kann die Wirksamkeit Ihrer Botschaft maßgeblich beeinflussen. Ob Sie sich auf Geschäftstreffen oder Lehrveranstaltungen vorbereiten – das Hinzufügen von Grafiken wie bildgefüllten Formen zu Folien kann diese ansprechender und einprägsamer machen. Dieses Tutorial führt Sie durch das Hinzufügen einer mit einem Bild gefüllten Rechteckform mit Aspose.Slides für .NET.
 
@@ -136,11 +131,3 @@ Ja, durch die Einstellung der `TileOffsetX`, `TileOffsetY`und andere Kacheleigen
 - [Kostenlose Testversion und temporäre Lizenzen](https://releases.aspose.com/slides/net/)
 
 Weitere Unterstützung erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

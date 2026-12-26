@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中取得部分矩形
 
 ## 介紹
@@ -146,11 +140,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可讓開發人員以
 文件可用 [這裡](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides for Java 的支援？
 您可以從 Aspose 論壇獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

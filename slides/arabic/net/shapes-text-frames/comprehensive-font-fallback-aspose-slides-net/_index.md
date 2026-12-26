@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ خط بديل في Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -175,11 +170,3 @@ presentation.FontsManager.FontFallBackRulesCollection = userRulesList;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يُمكّنك هذا الدليل من التعامل بفعالية مع خيارات الخطوط البديلة في تطبيقات .NET باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer les formes dans PowerPoint
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Slides est disponible pour différents langages de programmation, dont .N
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
 ### Où puis-je obtenir de l'aide pour Aspose.Slides ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

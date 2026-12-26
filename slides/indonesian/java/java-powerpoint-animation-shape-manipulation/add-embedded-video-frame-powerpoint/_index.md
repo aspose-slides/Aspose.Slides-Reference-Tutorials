@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bingkai Video Tertanam di PowerPoint
 
 ## Perkenalan
@@ -101,11 +95,3 @@ Aspose.Slides mendukung berbagai format video termasuk MP4, AVI, dan WMV.
 Ya, Anda memerlukan lisensi yang valid untuk menggunakan Aspose.Slides. Anda dapat memperoleh lisensi sementara untuk evaluasi.
 ### Bisakah saya menyesuaikan ukuran dan posisi bingkai video?
 Ya, Anda dapat menyesuaikan ukuran dan posisi dengan mengatur parameter yang sesuai saat menambahkan bingkai video.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

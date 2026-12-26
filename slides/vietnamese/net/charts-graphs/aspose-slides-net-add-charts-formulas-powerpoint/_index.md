@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Thêm biểu đồ và công thức vào bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Bây giờ bạn đã khám phá cách tận dụng Aspose.Slides cho .NET để
   Có, Aspose cung cấp các thư viện tương tự cho Java, C++, Python, v.v.
 - **Tôi có thể tìm thêm tài nguyên về cách sử dụng Aspose.Slides ở đâu?**
   Ghé thăm [Tài liệu Aspose](https://docs.aspose.com/slides/net/) hoặc tham gia diễn đàn cộng đồng của họ để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

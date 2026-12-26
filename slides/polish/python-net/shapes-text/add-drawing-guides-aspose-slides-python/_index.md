@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie pionowych i poziomych prowadnic rysunkowych w programie PowerPoint za pomocą Aspose.Slides i Pythona
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji często wymaga precyzyjnego wyrównania i dostosowania układu. Dzięki Aspose.Slides for Python możesz programowo dodawać pionowe i poziome prowadnice rysunkowe do slajdów, upraszczając proces projektowania. Ten samouczek przeprowadzi Cię przez konfigurację i korzystanie z tej funkcji.
@@ -113,11 +108,3 @@ Teraz wiesz, jak dodawać pionowe i poziome prowadnice rysunkowe w programie Pow
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/slides/python-net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

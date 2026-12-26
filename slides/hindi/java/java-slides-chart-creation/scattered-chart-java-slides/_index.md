@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में बिखरे हुए चार्ट
-
 
 ## Aspose.Slides for Java में बिखरे हुए चार्ट का परिचय
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Aspose.Slides for Java दस्तावेज़ में अधिक अनुकूलन विकल्पों का पता लगाने के लिए स्वतंत्र महसूस करें।
 
 प्रतिस्थापित करना याद रखें `"Your Document Directory"` उस वास्तविक पथ के साथ जहां आप प्रस्तुति को सहेजना चाहते हैं.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

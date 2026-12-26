@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oblicz formuły w slajdach Java
-
 
 ## Wprowadzenie do obliczania formuł w Java Slajdy z użyciem Aspose.Slides
 
@@ -122,12 +115,3 @@ Możesz ustawić wartości dla komórek danych wykresu za pomocą `setValue` met
 ### Jak obliczać formuły w skoroszycie?
 
 Możesz obliczać formuły w skoroszycie, używając `calculateFormulas` metoda `IChartDataWorkbook` w Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

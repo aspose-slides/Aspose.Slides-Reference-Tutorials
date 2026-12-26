@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte tvorbu prezentací v Javě s Aspose.Slides
 ## Začínáme s Aspose.Slides pro Javu
 
@@ -197,11 +192,3 @@ A5: Ano, optimalizujte velikosti obrázků a efektivně spravujte zdroje.
 ## Zdroje
 - [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

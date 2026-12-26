@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में पावरपॉइंट ऑटोमेशन में महारत हासिल करें
 
 PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से स्वचालित करने से रिपोर्ट बनाने या गतिशील प्रस्तुतियाँ बनाने जैसे कार्य सरल हो सकते हैं। इस व्यापक गाइड में, हम यह पता लगाएंगे कि Aspose.Slides for Java का उपयोग करके SmartArt नोड्स को कैसे लोड, ट्रैवर्स, हेरफेर किया जाए और प्रस्तुतियों को कैसे सहेजा जाए - एक शक्तिशाली लाइब्रेरी जिसे विशेष रूप से PowerPoint फ़ाइलों को आसानी से संभालने के लिए डिज़ाइन किया गया है।
@@ -214,11 +209,3 @@ The `SaveFormat` क्लास विभिन्न विकल्प प्
 
 5. **क्या Aspose.Slides को मौजूदा अनुप्रयोगों में एकीकृत किया जा सकता है?**  
    हां, यह विभिन्न जावा अनुप्रयोगों के साथ आसानी से एकीकृत हो सकता है, जिससे पावरपॉइंट स्वचालन क्षमताओं में वृद्धि हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

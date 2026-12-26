@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中获取文件格式信息
-
 
 ## Java Slides 中获取文件格式信息简介
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java 是一个商业库，但它提供免费试用版。您可
 ### 我如何联系 Aspose 支持寻求帮助？
 
 您可以通过 Aspose 网站联系其支持团队。他们提供专门的支持渠道，帮助您解决使用产品过程中遇到的任何疑问或问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

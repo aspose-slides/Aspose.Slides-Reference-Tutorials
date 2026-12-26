@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hình dạng phác thảo trong PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Tiếp theo, hãy cân nhắc khám phá các chức năng khác như hoạt ả
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và khả năng của bạn với Aspose.Slides cho Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

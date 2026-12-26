@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen expliciet vervangen in Java PowerPoint
 
 ## Invoering
@@ -94,11 +88,3 @@ Aspose.Slides voor Java is een commerciële bibliotheek, maar u kunt een gratis 
 Nee, nadat u de Aspose.Slides-bibliotheek hebt gedownload en aan uw project hebt toegevoegd, kunt u deze offline gebruiken.
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind met Aspose.Slides?
 U kunt ondersteuning krijgen van de [Aspose.Slides Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

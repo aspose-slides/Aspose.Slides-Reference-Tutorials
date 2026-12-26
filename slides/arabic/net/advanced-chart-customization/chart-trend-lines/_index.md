@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف خطوط اتجاه الرسم البياني في Aspose.Slides لـ .NET
-
 
 في عالم عرض البيانات وتصورها، يُعدّ دمج المخططات البيانية وسيلة فعّالة لعرض المعلومات بفعالية. يوفر Aspose.Slides for .NET مجموعة أدوات غنية بالميزات للتعامل مع المخططات البيانية، بما في ذلك إمكانية إضافة خطوط اتجاه إليها. في هذا البرنامج التعليمي، سنتناول بالتفصيل عملية إضافة خطوط الاتجاه إلى مخطط بياني باستخدام Aspose.Slides for .NET. 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NET هي مكتبة متعددة الاستخدامات تُ�
 
 ### هل أحتاج إلى ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 يمكنك الحصول على ترخيص مؤقت لـ Aspose.Slides لـ .NET من [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

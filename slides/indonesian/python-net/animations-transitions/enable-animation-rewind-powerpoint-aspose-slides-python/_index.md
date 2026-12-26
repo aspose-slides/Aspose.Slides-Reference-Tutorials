@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengaktifkan Animasi Rewind di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Menguasai Aspose.Slides untuk Python: Mengaktifkan Animasi Rewind pada Slide PowerPoint
@@ -112,11 +107,3 @@ Simpan perubahan Anda ke berkas baru.
 ```python
 # Simpan presentasi yang dimodifikasi\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

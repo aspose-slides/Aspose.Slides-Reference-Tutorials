@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukový program: Převod PowerPointu do PDF s aktualizacemi průběhu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jako další kroky prozkoumejte další funkce Aspose.Slides nebo integrujte pro
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste se hlouběji ponořili do Aspose.Slides pro Javu a prozkoumali jeho plný potenciál!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

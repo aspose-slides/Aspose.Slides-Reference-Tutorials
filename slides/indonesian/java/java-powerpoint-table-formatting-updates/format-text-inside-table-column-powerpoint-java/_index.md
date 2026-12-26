@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Teks di Dalam Kolom Tabel di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -96,11 +90,3 @@ Tentu saja! Aspose.Slides menyediakan berbagai pilihan format, termasuk gaya fon
 Anda dapat mengunduh uji coba gratis dari [Halaman uji coba gratis Aspose](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Lihat di sini [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk contoh dan panduan terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

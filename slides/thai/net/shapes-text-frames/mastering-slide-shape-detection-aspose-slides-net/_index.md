@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การตรวจจับรูปร่างสไลด์: การค้นหารูปร่างโดยใช้ข้อความทางเลือกโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ public static IShape FindShape(ISlide slide, string altText) {
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/net/)
 
 การฝึกฝนทักษะเหล่านี้จะช่วยให้คุณปรับปรุงความสามารถในการจัดการเอกสารได้อย่างมีนัยสำคัญโดยใช้ Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη δεδομένων αποτελεσματικής διαμόρφωσης λοξοτομής στο PowerPoint
 
 ## Εισαγωγή
@@ -66,11 +60,3 @@ System.out.println("Height: " + threeDEffectiveData.getBevelTop().getHeight());
 Απολύτως, έχετε τον πλήρη έλεγχο των ιδιοτήτων του εφέ λοξοτομής και μπορείτε να τις προσαρμόσετε σύμφωνα με τις απαιτήσεις σας.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για οποιεσδήποτε ερωτήσεις, υποστήριξη ή πρόσθετους πόρους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

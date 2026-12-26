@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjelajahi Fitur Bagan Lanjutan dengan Aspose.Slides untuk .NET
-
 
 Dalam dunia visualisasi data dan desain presentasi, Aspose.Slides for .NET menonjol sebagai alat yang hebat untuk membuat bagan yang memukau dan menyempurnakan presentasi PowerPoint Anda. Panduan langkah demi langkah ini akan memandu Anda melalui berbagai fitur bagan tingkat lanjut yang ditawarkan Aspose.Slides for .NET. Baik Anda seorang pengembang atau penggemar presentasi, tutorial ini akan membantu Anda memanfaatkan potensi penuh pustaka ini.
 
@@ -156,11 +149,3 @@ Ya, Anda dapat menjelajahi perpustakaan dengan versi uji coba gratis yang tersed
 ### Bagaimana saya bisa mendapatkan dukungan atau bantuan dengan Aspose.Slides untuk .NET?
 
 Untuk pertanyaan teknis atau dukungan apa pun, Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/), tempat Anda dapat menemukan jawaban atas pertanyaan umum dan mendapatkan bantuan dari komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

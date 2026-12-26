@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Dikdörtgen Şekli Nasıl Oluşturulur ve Biçimlendirilir
 ## giriiş
 Görsel olarak çekici sunumlar oluşturmak, ister bir iş sunumu yapıyor olun ister karmaşık veriler sunuyor olun, mesajınızın etkisini önemli ölçüde artırabilir. Slaytlarınızın öne çıkmasını sağlamanın bir yolu, renkleri ve kenarlık stilleriyle göze çarpan dikdörtgenler gibi hassas biçimlendirmeyle özel şekiller eklemektir.
@@ -131,11 +126,3 @@ Sunumlarınızı nasıl zenginleştirebileceğinizi görmek için farklı renkle
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile PowerPoint oluşturma ve biçimlendirmeyi otomatikleştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

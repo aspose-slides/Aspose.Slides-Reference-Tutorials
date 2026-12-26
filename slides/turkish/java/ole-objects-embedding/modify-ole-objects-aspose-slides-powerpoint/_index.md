@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Java Kullanarak PowerPoint'te OLE Nesneleri Nasıl Değiştirilir
 
 ## giriiş
@@ -176,11 +171,3 @@ Bir sonraki adım olarak, farklı gömülü nesne türlerini denemeyi veya bu te
    - Tüm akışların düzgün bir şekilde kapatıldığını ve verilerin OLE nesnesine doğru şekilde yazıldığını doğrulayın.
 4. **Bu yöntemi kullanarak değiştirebileceğim dosyaların boyutunda herhangi bir sınırlama var mı?**
    - Kesin bir sınır olmamakla birlikte, sisteminizin büyük dosya işlemleri için yeterli belleğe sahip olduğundan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

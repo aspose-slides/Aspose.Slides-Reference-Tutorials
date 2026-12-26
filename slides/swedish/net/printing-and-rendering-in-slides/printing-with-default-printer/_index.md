@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriva ut presentationer med standardskrivare i Aspose.Slides
 
 ## Introduktion
@@ -59,11 +53,3 @@ Utforska dokumentationen [här](https://reference.aspose.com/slides/net/) för o
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/) för testning och utvärdering.
 ### Hur kan jag söka hjälp eller få kontakt med Aspose.Slides-communityn?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att ställa frågor, dela insikter och få kontakt med andra utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

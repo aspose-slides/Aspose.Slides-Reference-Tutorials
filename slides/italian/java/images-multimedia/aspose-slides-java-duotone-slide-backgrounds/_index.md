@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: aggiungere e personalizzare gli sfondi delle diapositive con effetti bicromia
 
 ## Introduzione
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Conclusione
 Seguendo questa guida, hai imparato a migliorare le tue presentazioni utilizzando Aspose.Slides per Java. Ora puoi aggiungere immagini personalizzate come sfondi delle diapositive e applicare eleganti effetti bicromatici per creare diapositive visivamente accattivanti. Sperimenta con colori e immagini diversi per trovare la combinazione perfetta per le tue presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

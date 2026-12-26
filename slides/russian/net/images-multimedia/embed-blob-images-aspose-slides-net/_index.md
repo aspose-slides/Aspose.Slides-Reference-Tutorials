@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивание изображений Blob в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **Документация**: [Документация Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Скачать**: [Aspose.Slides для релизов .NET](https://releases.aspose.com/slides/net/)
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

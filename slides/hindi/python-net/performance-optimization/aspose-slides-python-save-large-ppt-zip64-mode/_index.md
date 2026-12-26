@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ZIP64 मोड का उपयोग करके पायथन में बड़ी पावरपॉइंट प्रस्तुतियाँ कैसे सेव करें
 
 ## परिचय
@@ -160,11 +155,3 @@ class LargePresentationHandler:
 - **सहायता:** चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 आज ही अपने पायथन प्रोजेक्ट्स में Aspose.Slides की शक्ति को अपनाएं, और पावरपॉइंट प्रस्तुतियों को संभालने के तरीके में बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

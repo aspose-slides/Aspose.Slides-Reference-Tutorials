@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo Slide với Aspose.Slides cho Java
 
 **Tự động tạo bài thuyết trình bằng Aspose.Slides cho Java**
@@ -231,11 +226,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 - "Aspose.Slides cho Java"
 - "tự động tạo slide"
 - "quản lý trình bày trong Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

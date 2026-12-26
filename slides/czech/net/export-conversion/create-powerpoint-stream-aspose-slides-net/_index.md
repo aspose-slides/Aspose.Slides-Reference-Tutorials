@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit prezentaci v PowerPointu jako stream pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -188,11 +183,3 @@ Pro více informací a podporu si prohlédněte tyto zdroje:
 - **Bezplatná zkušební verze**: [Začínáme s Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment exporter des formes PowerPoint au format SVG avec Aspose.Slides en Python
 
 ## Introduction
@@ -164,11 +159,3 @@ Vous avez appris à exporter des formes PowerPoint au format SVG avec Aspose.Sli
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
 
 Pour obtenir de l'aide, rejoignez le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) pour échanger avec d'autres développeurs. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

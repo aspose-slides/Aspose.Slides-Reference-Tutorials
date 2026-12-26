@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 슬라이드 레이아웃 마스터링: 개발자를 위한 완벽한 가이드
 
 ## 소개
@@ -232,11 +227,3 @@ A2: 일반적인 문제로는 마스터 슬라이드에 레이아웃 유형이 �
 
 **질문 3: 프레젠테이션의 다양한 섹션에 대해 서로 다른 슬라이드 레이아웃을 어떻게 처리합니까?**
 A3: Aspose.Slides를 사용하면 섹션 요구 사항에 따라 적절한 레이아웃 유형을 프로그래밍 방식으로 선택하고 적용하여 프레젠테이션 전체에서 일관된 형식을 유지할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

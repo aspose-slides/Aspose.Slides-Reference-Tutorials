@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw szerokość przerwy w slajdach Java
-
 
 ## Wprowadzenie do ustawiania szerokości przerwy w Aspose.Slides dla Java
 
@@ -166,11 +159,3 @@ Tak, Aspose.Slides for Java oferuje rozbudowane możliwości dostosowywania wykr
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji?
 
 Pełną dokumentację i dodatkowe zasoby dotyczące Aspose.Slides dla języka Java można znaleźć na stronie [Strona internetowa Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

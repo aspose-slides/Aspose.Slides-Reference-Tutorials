@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Tumpang Tindih Seri Bagan di Slide Java
-
 
 ## Pengantar Set Chart Series Overlap di Java Slides
 
@@ -118,11 +111,3 @@ Tentu saja! Aspose.Slides untuk Java menyediakan API untuk membuat presentasi da
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan contoh untuk Aspose.Slides untuk Java?
 
 Untuk dokumentasi dan contoh yang lengkap, kunjungi halaman referensi Aspose.Slides untuk Java: [Referensi API Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

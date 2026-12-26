@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загружать, изменять и сохранять презентации PowerPoint с помощью Aspose.Slides Java
 
 В современном цифровом мире создание динамических презентаций имеет важное значение для бизнес-профессионалов, преподавателей и создателей контента. Программное редактирование файлов PowerPoint может быть сложным без правильных инструментов. Это всеобъемлющее руководство покажет вам, как использовать Aspose.Slides Java для беспрепятственной загрузки, управления и сохранения презентаций PowerPoint.
@@ -171,11 +166,3 @@ Aspose.Slides Java можно использовать в различных р�
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

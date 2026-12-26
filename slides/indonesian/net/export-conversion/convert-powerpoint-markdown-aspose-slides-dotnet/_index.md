@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengonversi Presentasi PowerPoint ke Markdown Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke Markdown m
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Schriftartanpassung in PowerPoint-Folien mit Aspose.Slides für Python
 Entdecken Sie, wie Sie die Textstile Ihrer Präsentation mühelos mit der Aspose.Slides-Bibliothek für Python optimieren können. Diese umfassende Anleitung führt Sie durch das Festlegen von Schrifteigenschaften in Formen, um Ihre Folien optisch ansprechend zu gestalten.
 
@@ -171,11 +166,3 @@ Versuchen Sie, das Gelernte in einer Präsentation umzusetzen, die an ein reales
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/python-net/)
 - [Laden Sie Aspose.Slides für Python herunter](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

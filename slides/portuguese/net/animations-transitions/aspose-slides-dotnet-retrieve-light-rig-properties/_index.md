@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar propriedades do PowerPoint Light Rig usando Aspose.Slides .NET
 
 ## Introdução
@@ -136,11 +131,3 @@ Pronto para aprimorar suas apresentações? Experimente implementar esses recurs
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Mergulhe fundo no Aspose.Slides e libere todo o potencial das suas apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

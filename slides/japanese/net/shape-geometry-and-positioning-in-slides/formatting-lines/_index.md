@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET チュートリアルでプレゼンテーションの行をフォーマットする
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Slides for .NET は、プレゼンテーション要素をプログラム
 臨時免許証は以下から取得できます。 [Aspose.Slides 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 ### Q5: Aspose.Slides for .NET はどこで購入できますか?
 この製品は以下から購入できます [Aspose.Slides 購入](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

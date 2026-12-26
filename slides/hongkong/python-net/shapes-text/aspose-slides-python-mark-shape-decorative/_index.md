@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Python 中將形狀標記為裝飾性：綜合指南
 
 在快節奏的演示世界中，控制每個細節至關重要。無論您是為會議還是團隊會議準備投影片，具有視覺吸引力的內容都會發揮重要作用。演示設計中一個經常被忽視但功能強大的功能是將某些形狀標記為裝飾性。本教學將指導您使用 Aspose.Slides for Python 無縫創建形狀並將其標記為裝飾性形狀，從而無需改變其核心功能即可增強幻燈片的美感。
@@ -138,11 +133,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/DecorativeDemo.pptx', slides.export.SaveFormat.
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本教學旨在讓您全面了解如何使用 Aspose.Slides for Python 將形狀標記為裝飾性。試試一下，看看它如何增強您的簡報設計！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον αυτοματισμό παρουσιάσεων με το Aspose.Slides για .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ A3: Απολύτως! Μπορείτε να δημιουργήσετε και ν
 
 **Ε4: Μπορώ να ενσωματώσω το Aspose.Slides σε μια διαδικτυακή εφαρμογή;**
 A4: Ναι, το Aspose.Slides είναι συμβατό με εφαρμογές ASP.NET, επιτρέποντας ισχυρή ενσωμάτωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

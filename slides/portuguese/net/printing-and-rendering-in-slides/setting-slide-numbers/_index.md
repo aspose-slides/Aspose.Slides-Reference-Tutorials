@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir números de slides para apresentações usando Aspose.Slides
 
 ## Introdução
@@ -71,11 +65,3 @@ Consulte o [Página de licenciamento do Aspose.Slides](https://purchase.aspose.c
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para suporte baseado na comunidade ou explore opções de suporte premium.
 ### Posso testar o Aspose.Slides antes de comprar?
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

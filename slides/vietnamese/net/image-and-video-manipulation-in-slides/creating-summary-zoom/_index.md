@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Làm chủ Tóm tắt Phóng to trong .NET
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Chắc chắn rồi! Bạn có thể đưa siêu liên kết vào slide của m�
 Ở phiên bản mới nhất, không có giới hạn nghiêm ngặt nào về số phần bạn có thể thêm vào bài thuyết trình.
 ### Có phiên bản dùng thử nào cho Aspose.Slides không?
 Có, bạn có thể khám phá các tính năng của Aspose.Slides bằng cách tải xuống [phiên bản dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

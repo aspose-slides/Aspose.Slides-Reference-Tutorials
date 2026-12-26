@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как повернуть текст в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -199,11 +194,3 @@ A5: Изучите подробную документацию и форумы �
 - **Поддерживать**: [Форум поддержки сообщества](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои презентации с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

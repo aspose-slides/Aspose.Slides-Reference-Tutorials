@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevřít prezentaci v aplikaci Java Slides
-
 
 ## Úvod do otevírání prezentací v Aspose.Slides pro Javu
 
@@ -120,11 +113,3 @@ Pro technickou podporu, hlášení chyb a pomoc s používáním Aspose.Slides p
 ### Mohu převést prezentace PowerPointu do jiných formátů pomocí Aspose.Slides pro Javu?
 
 Ano, Aspose.Slides pro Javu umožňuje převádět prezentace v PowerPointu do různých formátů, jako je PDF, obrázky, HTML a další. Můžete si prohlédnout dokumentaci a příklady knihovny a naučit se, jak tyto převody provádět programově.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

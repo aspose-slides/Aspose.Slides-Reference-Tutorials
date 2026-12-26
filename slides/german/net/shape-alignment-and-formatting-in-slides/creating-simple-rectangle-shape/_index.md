@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Rechteckformen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -69,11 +63,3 @@ Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) fü
 Ja, Sie können eine temporäre Lizenz erwerben [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich die Dokumentation für Aspose.Slides für .NET?
 Weitere Informationen finden Sie in der Dokumentation [Hier](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

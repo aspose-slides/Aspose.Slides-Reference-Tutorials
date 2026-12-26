@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint en HTML avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -201,11 +196,3 @@ Essayez d’implémenter cette solution dans votre prochain projet et voyez la d
 - Télécharger: [Page des communiqués](https://releases.aspose.com/slides/net/)
 - Achat: [Acheter maintenant](https://purchase.aspose.com/buy)
 - Essai gratuit : [Essayez gratuitement](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

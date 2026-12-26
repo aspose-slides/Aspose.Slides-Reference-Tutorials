@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer des images vidéo dans des diapositives PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -188,11 +183,3 @@ Prêt à essayer ? Essayez l'intégration de vidéos dans PowerPoint !
 - [Obtenez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

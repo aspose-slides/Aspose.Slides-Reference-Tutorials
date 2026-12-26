@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer van directory- en presentatiebeheer met Aspose.Slides Java
 
 Welkom bij een uitgebreide handleiding over het optimaal benutten van de kracht van Aspose.Slides voor Java om mappen efficiënt te beheren en dynamische presentaties te maken. Deze tutorial is ideaal als u geavanceerde presentatiemogelijkheden in uw Java-applicaties wilt integreren.
@@ -175,11 +170,3 @@ Je hebt nu geleerd hoe je efficiënt mappen kunt beheren en dynamische presentat
 - **Aspose.Slides downloaden:** [Nieuwste releases](https://releases.aspose.com/slides/java/)
 - **Licentie kopen:** [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Start een gratis proefperiode](https://releases.aspose.com/slides/java/) | [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

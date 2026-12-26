@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Grafik PowerPoint: Kustomisasi Font & Sumbu dengan Aspose.Slides untuk Java
 
 Membuat grafik yang menarik secara visual sangat penting saat menyajikan data, tetapi sama pentingnya bahwa grafik tersebut dapat dibaca dan menyampaikan pesan yang dimaksud secara akurat. Dengan **Aspose.Slides untuk Java**, Anda dapat dengan mudah menyesuaikan bagan dalam presentasi PowerPoint dengan menyesuaikan ukuran font legenda dan mengonfigurasi nilai sumbu. Tutorial ini akan memandu Anda dalam menyempurnakan estetika bagan menggunakan fitur-fitur ini.
@@ -184,11 +179,3 @@ Dengan menyesuaikan legenda bagan dan nilai sumbu, Anda dapat meningkatkan efekt
 - Forum Dukungan: [Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Kami mendorong Anda untuk mencoba fitur-fitur ini dan menjelajahi penyempurnaan lebih lanjut yang ditawarkan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

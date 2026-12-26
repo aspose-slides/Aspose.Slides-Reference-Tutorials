@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la plage de données dans les diapositives Java
-
 
 ## Introduction à la définition d'une plage de données en Java (diapositives)
 
@@ -105,11 +98,3 @@ Vous pouvez accéder à des diapositives et des formes spécifiques d'une prése
 ### Où puis-je trouver plus de documentation et d'exemples pour Aspose.Slides pour Java ?
 
 Vous pouvez trouver une documentation complète et des exemples pour Aspose.Slides pour Java sur le site Web de documentation Aspose : [Références de l'API Java pour Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

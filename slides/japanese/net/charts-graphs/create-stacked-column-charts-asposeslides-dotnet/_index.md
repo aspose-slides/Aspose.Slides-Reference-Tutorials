@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してパーセンテージベースの積み上げ縦棒グラフを作成する方法
 
 ## 導入
@@ -186,11 +181,3 @@ A2: 円グラフ、棒グラフ、縦棒グラフ、折れ線グラフなど、�
 
 **Q3: Aspose.Slides for .NET を使い始めるにはどうすればよいですか?**
 A3: 上記のように、NuGetまたは.NET CLIを使用してライブラリをインストールしてください。最初のチャートを作成するには、ドキュメントに従ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

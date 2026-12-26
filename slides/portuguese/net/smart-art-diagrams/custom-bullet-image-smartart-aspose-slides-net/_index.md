@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar uma imagem de marcador personalizada no SmartArt usando Aspose.Slides para .NET
 
 ## Introdução
@@ -167,11 +162,3 @@ Seguindo este guia, você personalizou com sucesso um nó SmartArt com uma image
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Aproveite o poder do Aspose.Slides para .NET para criar apresentações que se destacam e comunicam sua mensagem de forma eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

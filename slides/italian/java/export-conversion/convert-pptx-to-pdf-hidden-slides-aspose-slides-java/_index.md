@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converti PPTX in PDF, incluse le diapositive nascoste, con Aspose.Slides per Java
 
 ## Introduzione
@@ -162,11 +157,3 @@ Implementa questa soluzione nel tuo prossimo progetto. In caso di problemi, cont
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

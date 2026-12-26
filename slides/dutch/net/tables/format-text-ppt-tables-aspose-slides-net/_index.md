@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers tekstopmaak in PowerPoint-tabellen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -156,11 +151,3 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u zich verdiepen
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed toegerust om tekst in tabelkolommen op te maken met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

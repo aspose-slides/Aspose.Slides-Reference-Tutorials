@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine los niveles de incrustación de fuentes en PowerPoint con Java
 ## Introducción
 Garantizar que las fuentes se visualicen correctamente en diferentes dispositivos y plataformas al compartir presentaciones de PowerPoint puede ser un desafío. Esta guía muestra cómo recuperar los niveles de incrustación de fuentes de un archivo de PowerPoint usando Aspose.Slides para Java, una potente biblioteca diseñada para el procesamiento de documentos.
@@ -133,11 +128,3 @@ Al trabajar con Aspose.Slides para Java, tenga en cuenta estos consejos para opt
 ## Conclusión
 En este tutorial, aprendiste a recuperar el nivel de incrustación de fuentes en PowerPoint usando Aspose.Slides para Java, entre otras funciones de gestión de fuentes. Al comprender estas técnicas, puedes asegurar que tus presentaciones se vean uniformes en diferentes plataformas y cumplan con los requisitos de licencia.
 Para explorar más a fondo, considere profundizar en las funciones más avanzadas de Aspose.Slides o experimentar con la integración de esta funcionalidad en flujos de trabajo de procesamiento de documentos más grandes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

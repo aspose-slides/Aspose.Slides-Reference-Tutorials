@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PPTX Slayt Ana Sayfası Olarak Nasıl Kaydedilir
 
 Sunum dünyasında verimlilik ve kontrol en önemli unsurlardır. İster bir iş teklifi ister bir eğitim dersi hazırlıyor olun, slaytları programatik olarak düzenleyebilmek zamandan tasarruf sağlayabilir ve tutarlılığı garanti edebilir. Bu eğitim, PowerPoint sunumunu Slayt Ana Görünümü'nde kaydetmek için Python için Aspose.Slides'ı kullanma konusunda size rehberlik edecektir. Slayt yönetimi süreçlerini otomatikleştirmek isteyen geliştiriciler için mükemmeldir.
@@ -130,11 +125,3 @@ A: Toplulukla etkileşim kurun [Aspose Forum](https://forum.aspose.com/c/slides/
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 
 Python için Aspose.Slides ile otomatik sunum yönetimi dünyasına dalın ve slaytlarınızı yönetme şeklinizi dönüştürün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

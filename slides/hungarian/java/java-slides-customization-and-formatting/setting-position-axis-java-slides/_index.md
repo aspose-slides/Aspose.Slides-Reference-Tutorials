@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozíciótengely beállítása Java diákban
-
 
 ## Bevezetés a pozíciótengely beállításába az Aspose.Slides Java-ban
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Ennyi lenne ez az oktatóanyag. Megtanultad, hogyan állíthatod be a pozíciótengelyt egy diagramban az Aspose.Slides for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

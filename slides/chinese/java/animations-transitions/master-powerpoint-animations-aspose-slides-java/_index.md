@@ -76,10 +76,6 @@ url: /zh/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Slides 在 Java 中的 PowerPoint 动画
 
 ## 介绍
@@ -324,12 +320,3 @@ A: 没有固有限制；性能取决于演示文稿大小和可用内存。
 - [如何使用 Aspose.Slides for Java 设置 PowerPoint 幻灯片过渡](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [在 PowerPoint 中添加飞入动画 Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [创建动态 Powerpoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

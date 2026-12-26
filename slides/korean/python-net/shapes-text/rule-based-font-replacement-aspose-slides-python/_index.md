@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션에서 규칙 기반 글꼴 교체를 구현하는 방법
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 새로 배운 기술을 실제로 활용할 준비가 되셨나요? 지금 바로 Aspose.Slides for Python의 모든 잠재력을 경험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

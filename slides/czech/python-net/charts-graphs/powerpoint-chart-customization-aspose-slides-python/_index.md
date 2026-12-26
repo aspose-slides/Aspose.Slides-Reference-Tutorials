@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte úpravu grafů v PowerPointu s Aspose.Slides pro Python: Váš podrobný průvodce
 
 ## Zavedení
@@ -178,11 +173,3 @@ Nyní máte solidní základ pro vytváření, úpravy a ukládání grafů Powe
    - Použití `pip install aspose.slides` přidat ho do svého prostředí.
 2. **Mohu tuto knihovnu použít s jinými typy grafů?**
    - Ano, Aspose.Slides podporuje různé typy grafů; další podrobnosti naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

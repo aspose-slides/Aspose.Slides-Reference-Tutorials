@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสรุปการซูมใน PowerPoint
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมและการสนับสนุน Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและขอรับการสนับสนุนได้ที่ [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

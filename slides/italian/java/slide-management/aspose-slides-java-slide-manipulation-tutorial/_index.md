@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Java: implementazione della manipolazione delle diapositive
 
 ## Introduzione
@@ -33,7 +28,6 @@ Prima di immergerci nel codice, vediamo cosa ti serve per configurare il tuo amb
 ### Librerie e versioni richieste
 - **Aspose.Slides per Java**: Assicurati di avere la versione 25.4 o successiva, compatibile con JDK16.
   
-
 ### Requisiti di configurazione dell'ambiente
 - Sul computer dovresti avere installato un Java Development Kit (JDK) (preferibilmente JDK16 per soddisfare i requisiti della libreria).
 - Può essere utile un ambiente di sviluppo integrato (IDE) come IntelliJ IDEA o Eclipse.
@@ -193,12 +187,3 @@ In questo tutorial, abbiamo esplorato gli elementi essenziali della configurazio
 - [Scaricamento](https://releases.aspose.com/slides/java/)
 - [Acquista licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

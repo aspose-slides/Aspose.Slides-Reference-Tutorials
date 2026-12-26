@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi PowerPoint dan Manipulasi Bentuk di Java
-
 
 ## Perkenalan
 
@@ -98,11 +91,3 @@ Pelajari cara menerapkan efek Duotone pada gambar di PowerPoint menggunakan Aspo
 Pelajari cara menyematkan bingkai video di PowerPoint menggunakan Aspose.Slides untuk Java dengan tutorial langkah demi langkah ini. Sempurnakan presentasi Anda dengan mudah.
 ### [Ekstrak Data File Tertanam dari Objek OLE di PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Pelajari cara mengekstrak data file tertanam dari presentasi PowerPoint menggunakan Aspose.Slides untuk Java, yang meningkatkan kemampuan manajemen dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

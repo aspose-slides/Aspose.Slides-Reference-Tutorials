@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การฝังส่วนหัวและแบบอักษร HTML แบบกำหนดเองใน Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ public class CustomHeaderAndFontsController : EmbedAllFontsHtmlController
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเพิ่มประสิทธิภาพการนำเสนอเอกสารด้วย Aspose.Slides และควบคุมวิธีการแสดงเนื้อหาทางออนไลน์ของคุณอย่างเต็มที่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

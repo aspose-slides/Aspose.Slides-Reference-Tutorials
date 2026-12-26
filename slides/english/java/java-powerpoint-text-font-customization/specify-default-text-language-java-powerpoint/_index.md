@@ -7,12 +7,6 @@ weight: 21
 url: /java/java-powerpoint-text-font-customization/specify-default-text-language-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Default Text Language in Java PowerPoint
 
 ## Introduction
@@ -74,11 +68,3 @@ You can explore comprehensive documentation and additional examples on the [Aspo
 Yes, Aspose.Slides for Java provides APIs that support integration with popular cloud platforms.
 ### Can I evaluate Aspose.Slides for Java before purchasing?
 Yes, you can obtain a free trial of Aspose.Slides for Java from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

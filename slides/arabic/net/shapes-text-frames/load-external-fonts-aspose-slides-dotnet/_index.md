@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل الخطوط الخارجية في العروض التقديمية باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -125,12 +120,3 @@ using (Presentation pres = new Presentation())
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

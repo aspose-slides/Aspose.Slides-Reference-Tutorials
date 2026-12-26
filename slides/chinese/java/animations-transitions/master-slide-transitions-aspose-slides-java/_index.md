@@ -51,11 +51,6 @@ url: /zh/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Slides 的主幻灯片切换
 
 **Category**: 动画与切换  
@@ -183,12 +178,3 @@ A: Aspose.Slides for Java 支持 Java 8 到 Java 21。
 - [创建动态 PowerPoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - 掌握 Java 中的高级幻灯片动画](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [在 Java 中以编程方式创建演示文稿 - 使用 Aspose.Slides 自动化 PowerPoint 切换](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

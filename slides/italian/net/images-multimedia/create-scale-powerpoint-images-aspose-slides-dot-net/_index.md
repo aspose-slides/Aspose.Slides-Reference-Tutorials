@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e ridimensionare le immagini di PowerPoint utilizzando Aspose.Slides .NET
 
 **Introduzione**
@@ -31,7 +26,6 @@ Prima di iniziare, assicurati di aver impostato tutto correttamente:
 ### Librerie e versioni richieste
 - **Aspose.Slides per .NET**: La libreria principale per la manipolazione di file PowerPoint. Assicurarsi che sia installata la versione 22.10 o successiva.
   
-
 ### Requisiti di configurazione dell'ambiente
 - **Ambiente di sviluppo**: Utilizzare un ambiente di sviluppo .NET come Visual Studio (2019 o successivo).
 
@@ -167,11 +161,3 @@ Abbiamo illustrato come creare e ridimensionare le immagini delle diapositive co
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

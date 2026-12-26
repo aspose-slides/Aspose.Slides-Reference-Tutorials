@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين الصوت وتقليمه في عروض .NET التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -170,11 +165,3 @@ license.SetLicense("path_to_your_license_file");
 - **نسخة تجريبية مجانية**: [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 يُمكّنك هذا الدليل الشامل من دمج الصوت في تطبيقات .NET باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

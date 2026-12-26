@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج الخطوط من PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 في عصرنا الرقمي، تُعدّ إدارة أنماط العروض التقديمية بفعالية أمرًا بالغ الأهمية لتحقيق النجاح المهني. سواء كنت تُؤتمت إنشاء التقارير أو تضمن اتساق التصميم، فإن استخراج الخطوط من ملفات PowerPoint أمرٌ أساسي. يُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Slides لـ Java، وهي مكتبة قوية مُصممة للتعامل مع عروض PowerPoint التقديمية.
@@ -184,11 +179,3 @@ Files.write(Paths.get(outFilePath), bytes);
 - **منتدى الدعم:** احصل على المساعدة من المجتمع على [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستُحسّن مهاراتك في التعامل مع ملفات PowerPoint برمجيًا باستخدام Java وAspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

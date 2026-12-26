@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Bireysel Slaytları Dönüştürme
-
 
 ## Java Slaytlarında Bireysel Slaytları Dönüştürmeye Giriş
 
@@ -178,11 +171,3 @@ Evet, kodu birden fazla sunum dosyası arasında geçiş yapacak ve bunları tek
 ### Slaytlardaki şekiller ve metinler için ek biçimlendirmeyi nasıl hallederim?
 
 Uzatabilirsiniz `CustomFormattingController` şekil-özel biçimlendirmeyi uygulayarak işlemek için sınıf `writeShapeStart` Ve `writeShapeEnd` yöntemleri ve bunlar içinde özel biçimlendirme mantığının uygulanması.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

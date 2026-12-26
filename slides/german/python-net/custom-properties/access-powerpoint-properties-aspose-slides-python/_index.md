@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So greifen Sie mit Aspose.Slides Python auf integrierte Präsentationseigenschaften zu und zeigen diese an
 
 ## Einführung
@@ -152,11 +147,3 @@ Experimentieren Sie mit dem bereitgestellten Code und integrieren Sie ihn in Ihr
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

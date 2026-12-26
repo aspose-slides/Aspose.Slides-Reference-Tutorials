@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить внешнюю рабочую книгу с обновлением данных диаграммы в слайдах Java
-
 
 ## Введение в установку внешней рабочей книги с обновлением данных диаграммы в слайдах Java
 
@@ -107,11 +100,3 @@ finally
 ### Где я могу найти дополнительную документацию и ресурсы по Aspose.Slides для Java?
 
 Подробную документацию и дополнительные ресурсы можно найти в документации Aspose.Slides для Java по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

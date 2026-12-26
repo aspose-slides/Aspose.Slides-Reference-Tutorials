@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Komentar dan Penulis ke Slide PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -87,11 +82,3 @@ Buat objek penulis menggunakan `CommentAuthors.AddAuthor` metode. Ini memungkink
 // Tambahkan penulis untuk komentar
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu tabulek v PowerPointu s Aspose.Slides pro Python
 
 Objevte, jak efektivně manipulovat s tabulkami v PowerPointu, s našimi komplexními tutoriály Aspose.Slides v Pythonu. Tyto podrobné návody vás naučí, jak vytvářet tabulky, přidávat a formátovat řádky a sloupce, upravovat vzhled buněk, slučovat buňky a naplňovat tabulky daty. Každý tutoriál poskytuje praktické příklady kódu v Pythonu pro běžné úlohy manipulace s tabulkami a pomáhá vám vytvářet efektivnější aplikace, které dokáží efektivně zpracovávat a prezentovat tabulková data v prezentacích PowerPointu.
@@ -80,11 +75,3 @@ Naučte se, jak dynamicky vytvářet a spravovat tabulky v prezentacích PowerPo
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET kullanarak Excel'i PowerPoint'e yerleştirin: Adım Adım Kılavuz
 
 ## giriiş
@@ -177,11 +172,3 @@ Bu öğreticiyi takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunum
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimi tamamlayarak, Aspose.Slides for .NET kullanarak sunum otomasyonunda ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

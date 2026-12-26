@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで段落のインデントを設定する
 
 ## 導入
@@ -93,11 +87,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログ�
 はい、無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 コミュニティフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validar layout de gráfico adicionado em slides Java
-
 
 ## Introdução à validação de layout de gráfico no Aspose.Slides para Java
 
@@ -105,12 +98,3 @@ Sim, você pode personalizar os dados do gráfico adicionando e modificando sér
 ### E se eu quiser modificar outras propriedades do gráfico?
 
 Você pode acessar diversas propriedades de gráficos e personalizá-las de acordo com suas necessidades. Explore a documentação do Aspose.Slides para obter informações completas sobre manipulação de gráficos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

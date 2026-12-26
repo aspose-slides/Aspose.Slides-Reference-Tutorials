@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την εξαγωγή μορφής συμπλήρωσης κουκκίδων στο PowerPoint με το Aspose.Slides για προγραμματιστές Python
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ A4: Απολύτως. Το Aspose.Slides επιτρέπει τον ορισμό 
 
 **Ε5: Υπάρχει όριο στον αριθμό των διαφανειών που μπορώ να επεξεργαστώ με αυτήν τη μέθοδο;**
 A5: Το πρακτικό όριο εξαρτάται από τη μνήμη και την απόδοση του συστήματος, ειδικά για πολύ μεγάλες παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

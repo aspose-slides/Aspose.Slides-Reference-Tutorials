@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Presentasi: Memuat & Mengonversi Presentasi dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Untuk lebih meningkatkan pengetahuan Anda, jelajahi situs resmi [Dokumentasi Asp
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk Java dan buka kemungkinan baru dalam manajemen presentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

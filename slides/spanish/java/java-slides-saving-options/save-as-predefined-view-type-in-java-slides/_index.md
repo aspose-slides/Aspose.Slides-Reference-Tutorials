@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar como tipo de vista predefinido en diapositivas de Java
-
 
 ## Introducción a Guardar como tipo de vista predefinido en Java Diapositivas
 
@@ -117,11 +110,3 @@ Sí, Aspose.Slides para Java es ideal para tareas de procesamiento por lotes. Pu
 ### ¿Dónde puedo encontrar más información y documentación sobre Aspose.Slides para Java?
 
 Para obtener documentación completa y referencias relacionadas con Aspose.Slides para Java, visite el sitio web de documentación: [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

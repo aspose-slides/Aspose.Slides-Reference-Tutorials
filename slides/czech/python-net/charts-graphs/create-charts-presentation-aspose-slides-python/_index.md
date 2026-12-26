@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a formátování grafů v prezentacích PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -211,11 +206,3 @@ Použití Aspose.Slides k přidávání a formátování grafů v prezentacích 
 3. **Prezentace projektů:** Používejte grafy k efektivní ilustraci průběhu a výsledků projektu.
 
 Dodržováním tohoto průvodce můžete využít Aspose.Slides pro Python k vytváření působivých prezentací, které vyniknou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

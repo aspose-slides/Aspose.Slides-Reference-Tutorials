@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie czasu trwania zanikania dźwięku w programie PowerPoint przy użyciu Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -178,11 +173,3 @@ A: Aspose.Slides pozwala na ustawienie właściwości woluminu `IAudioFrame` obi
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla Java, możesz tworzyć dynamiczne i angażujące prezentacje z przejściami audio klasy profesjonalnej. Zanurz się głębiej w możliwościach biblioteki, aby odblokować jej pełny potencjał.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

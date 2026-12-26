@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: voorkeursculturen instellen en spreadsheetformules berekenen voor culturele nauwkeurigheid
 
 ## Invoering
@@ -184,11 +179,3 @@ A: Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor 
 - **Download**: Download de nieuwste versie van [Aspose.Slides-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop**: Koop een licentie via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Probeer Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation de tableaux dans PowerPoint avec Aspose.Slides et Python
 
 ## Introduction
@@ -140,11 +135,3 @@ Enfin, enregistrez votre présentation modifiée dans un répertoire spécifié.
 # Enregistrer la présentation
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

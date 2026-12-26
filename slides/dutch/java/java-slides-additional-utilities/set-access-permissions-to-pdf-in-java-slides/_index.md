@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegangsrechten instellen voor PDF in Java Slides
-
 
 ## Inleiding tot het instellen van toegangsrechten voor PDF in Java-dia's
 
@@ -112,11 +105,3 @@ Aspose.Slides voor Java biedt diverse beveiligingsfuncties, waaronder encryptie,
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Slides voor Java?
 
 U kunt uitgebreide documentatie voor Aspose.Slides voor Java vinden op [hier](https://reference.aspose.com/slides/java/)Daarnaast kunt u de bibliotheek downloaden van [hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κίνηση σε σειρά γραφημάτων PowerPoint χρησιμοποιώντας Python
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ A5: Επαληθεύστε τους δείκτες στοιχείων και τ�
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή στο [Λήψεις Aspose](https://releases.aspose.com/slides/python-net/).
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια κυκλοφορίας για το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Λάβετε βοήθεια από την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledning för att bädda in videoramar med Aspose.Slides för .NET
 
 ## Introduktion
@@ -83,11 +77,3 @@ Aspose.Slides uppdateras regelbundet för att bibehålla kompatibilitet med de s
 Ja, du kan bädda in flera videor genom att lägga till ytterligare videobildrutor i en bild.
 ### Var kan jag hitta support för Aspose.Slides-relaterade frågor?
 Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

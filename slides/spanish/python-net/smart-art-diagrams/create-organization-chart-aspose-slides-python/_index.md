@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un organigrama con Aspose.Slides para Python
 
 ## Introducción
@@ -142,11 +137,3 @@ Has aprendido a crear un organigrama con Aspose.Slides para Python. Esta potente
 - [Versión de prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

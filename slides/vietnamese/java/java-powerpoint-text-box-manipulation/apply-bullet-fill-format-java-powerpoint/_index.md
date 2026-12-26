@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng định dạng Bullet Fill hiệu quả trong Java PowerPoint
 
 ## Giới thiệu
@@ -98,11 +92,3 @@ Bạn có thể khám phá tài liệu chi tiết và ví dụ [đây](https://r
 Có, Aspose.Slides for Java cung cấp API để tích hợp trên nền tảng đám mây.
 ### Tôi có thể dùng thử Aspose.Slides cho Java trước khi mua không?
 Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/) để đánh giá các tính năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

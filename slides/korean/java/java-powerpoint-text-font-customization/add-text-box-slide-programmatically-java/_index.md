@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 슬라이드에 텍스트 상자 프로그래밍하기
 
 ## 소개
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 당신은 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose에서.
 ### Aspose.Slides는 프레젠테이션을 다른 형식으로 변환하는 것을 지원합니까?
 네, PDF와 이미지 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

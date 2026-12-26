@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Configure Presentation Normal View State Using Aspose.Slides for Java
 
 ## Introduction
@@ -183,11 +178,3 @@ You’ve mastered configuring the Normal View State in Aspose.Slides for Java pr
 - **Purchase**: For license purchase, visit [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial**: Start with a trial at [Aspose Free Trials](https://releases.aspose.com/slides/java/).
 - **Support**: Join the [Aspose Community Forums](https://forum.aspose.com/c/slides/11) for support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

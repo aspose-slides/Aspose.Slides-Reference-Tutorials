@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعطيل ربط الخطوط في صادرات PPTX باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -164,11 +159,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/DisableLigatures-out.html", slides.export.SaveF
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم الوصول](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

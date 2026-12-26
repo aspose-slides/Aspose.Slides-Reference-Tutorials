@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső betűtípus betöltése PowerPointban Java segítségével
 
 ## Bevezetés
@@ -71,11 +65,3 @@ Igen, több külső betűtípust is betölthet a folyamat megismétlésével min
 Amíg a betűtípusfájl TrueType (.ttf) formátumú és a méretkorlátokon belül van, akkor sikeresen be kell tudni tölteni.
 ### A külső betűtípusok betöltése befolyásolja a bemutató kompatibilitását a különböző PowerPoint verziókkal?
 Nem, a prezentáció kompatibilis marad a különböző PowerPoint verziók között, amennyiben a betűtípusok be vannak ágyazva vagy külsőleg betöltve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

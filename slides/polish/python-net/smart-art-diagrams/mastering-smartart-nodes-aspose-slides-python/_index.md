@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie węzłów SmartArt w programie PowerPoint z Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -151,11 +146,3 @@ Posiadasz teraz umiejętności manipulowania SmartArt w programie PowerPoint prz
 - **Kup licencję**: [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: [Rozpocznij](https://releases.aspose.com/slides/python-net/)
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

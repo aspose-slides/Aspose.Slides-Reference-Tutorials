@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des identifiants de forme uniques dans .NET avec Aspose.Slides : guide étape par étape
 
 ## Introduction
@@ -171,11 +166,3 @@ Pour plus d’informations et d’outils, visitez les ressources suivantes :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En appliquant ce guide, vous serez désormais équipé pour gérer l'identification des formes dans les applications .NET avec Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός συγχωνευμένων κελιών σε πίνακα PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ try {
 Η τεκμηρίωση μπορεί να βρεθεί [εδώ](https://reference.aspose.com/slides/java/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides για Java;
 Για υποστήριξη, επισκεφθείτε το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

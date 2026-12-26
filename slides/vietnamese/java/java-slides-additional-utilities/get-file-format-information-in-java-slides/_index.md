@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận thông tin định dạng tệp trong Java Slides
-
 
 ## Giới thiệu về Lấy thông tin định dạng tệp trong Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java là một thư viện thương mại, nhưng nó cung c�
 ### Tôi có thể liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp bằng cách nào?
 
 Bạn có thể liên hệ với bộ phận hỗ trợ của Aspose thông qua trang web của họ. Họ cung cấp các kênh hỗ trợ chuyên dụng để giúp bạn giải đáp mọi thắc mắc hoặc vấn đề bạn có thể gặp phải khi sử dụng sản phẩm của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

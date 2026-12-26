@@ -62,11 +62,6 @@ url: /hu/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A diák létrehozásának és animálásának elsajátítása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -213,12 +208,3 @@ A: Teljes funkcionalitású próbaverzió elérhető; a megvásárolt licenc elt
 - [Create Animated PowerPoint Java – Animate PowerPoint Charts with Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Master PowerPoint Creation with Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

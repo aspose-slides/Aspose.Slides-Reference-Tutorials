@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotkatalogens ClsId i Java Slides
-
 
 ## Introduktion till att ställa in rotkatalogens ClsId i Aspose.Slides för Java
 
@@ -115,11 +108,3 @@ Nej, rotkatalogens ClsId ställs vanligtvis in på presentationsnivå och gälle
 ### Finns det några begränsningar för de CLSID:er jag kan använda?
 
 Vilka CLSID:n du kan använda bestäms vanligtvis av de program som är installerade på systemet. Du bör använda CLSID:n som motsvarar giltiga program som kan hantera hyperlänkar. Var medveten om att ett ogiltigt CLSID kan leda till oväntat beteende.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

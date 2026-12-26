@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิกรวยใน Java Slides
-
 
 ## บทนำสู่ Funnel Chart ใน Java Slides
 
@@ -152,11 +145,3 @@ finally
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารโดยละเอียดเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java ได้ใน [เอกสารประกอบ](https://docs-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

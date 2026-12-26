@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति में अतिरिक्त स्लाइड डालें
-
 
 ## प्रस्तुति में अतिरिक्त स्लाइड सम्मिलित करने का परिचय
 
@@ -115,11 +108,3 @@ presentation.Save("path_to_modified_presentation.pptx", SaveFormat.Pptx);
 ### मैं Aspose.Slides for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, देखें [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

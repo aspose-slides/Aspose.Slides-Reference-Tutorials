@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć tekst w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -83,11 +77,3 @@ Bezpłatną wersję próbną Aspose.Slides można pobrać ze strony [Tutaj](http
 Aby uzyskać szczegółową dokumentację, odwiedź stronę [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/)Możesz również uzyskać wsparcie od społeczności na [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Jak uzyskać tymczasową licencję na Aspose.Slides?
 Możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/) aby ocenić Aspose.Slides bez ograniczeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

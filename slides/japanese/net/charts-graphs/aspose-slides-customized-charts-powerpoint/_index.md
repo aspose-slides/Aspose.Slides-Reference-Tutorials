@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET でカスタマイズされた PowerPoint グラフ
 
 ## 導入
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **商用プロジェクトで Aspose.Slides を使用する場合のライセンス オプションは何ですか?**
    - 無料トライアルまたは一時ライセンスから始めて、商用利用の場合はフルライセンスを購入することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

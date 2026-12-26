@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET でクラスター化された縦棒グラフを使用した動的なプレゼンテーションを作成する
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Slides を使用する際の最適なパフォーマンス:
    - インストール セクションで詳しく説明されているように、NuGet パッケージ マネージャーまたは .NET CLI を使用してパッケージをプロジェクトに追加します。
 3. **Aspose.Slides を商用アプリケーションに使用できますか?**
    - はい、商用利用のライセンスは以下からご購入いただけます。 [Aspose の購入ページ](https://purchase。aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

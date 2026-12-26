@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在演示文稿中格式化 SVG
-
 
 您是否希望使用引人注目的 SVG 形状来增强您的演示文稿？Aspose.Slides for .NET 是您实现这一目标的终极工具。在本教程中，我们将引导您使用 Aspose.Slides for .NET 在演示文稿中格式化 SVG 形状。跟随提供的源代码，将您的演示文稿转化为视觉上引人入胜的杰作。
 
@@ -123,12 +116,3 @@ Aspose.Slides for .NET 主要为 C# 设计，但它也可以与其他 .NET 语�
 要创建视觉上引人入胜的演示文稿，请注重设计一致性，使用高质量的图形，并保持内容简洁且引人入胜。您可以尝试不同的格式选项，如本教程中所示。
 
 现在，继续应用这些技术来创建吸引观众的精彩演示文稿！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

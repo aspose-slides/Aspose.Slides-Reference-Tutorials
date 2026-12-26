@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Synlighet för sidfot i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -186,11 +181,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina egna projek
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad för att börja förbättra dina PowerPoint-presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

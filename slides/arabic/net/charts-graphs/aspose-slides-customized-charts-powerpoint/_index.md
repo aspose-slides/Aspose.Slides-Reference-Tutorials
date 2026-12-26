@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # مخططات PowerPoint مخصصة في .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **ما هي خيارات الترخيص لاستخدام Aspose.Slides في مشروع تجاري؟**
    - يمكنك البدء بإصدار تجريبي مجاني أو ترخيص مؤقت وشراء ترخيص كامل للاستخدام التجاري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thành thạo Tùy chỉnh Biểu đồ trong Bài thuyết trình .NET bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -245,17 +240,8 @@ Bạn đã có một hướng dẫn toàn diện, từ đầu tới cuối, về
 **Đã kiểm tra với:** Aspose.Slides cho Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách Tạo Biểu đồ Cột Chồng Dựa trên Phần Trăm trong .NET bằng Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Tạo và Điều chỉnh Series Biểu đồ trong Aspose.Slides .NET để Trực quan hoá Dữ liệu Hiệu quả](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Xóa Các Điểm Dữ liệu Cụ thể trong Series Biểu đồ với Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

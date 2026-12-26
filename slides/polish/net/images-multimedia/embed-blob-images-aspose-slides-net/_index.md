@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie obrazów Blob w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -179,11 +174,3 @@ Wypróbuj to rozwiązanie w swoim kolejnym projekcie, aby osobiście przekonać 
 - **Dokumentacja**: [Dokumentacja Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Aspose.Slides dla wydań .NET](https://releases.aspose.com/slides/net/)
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

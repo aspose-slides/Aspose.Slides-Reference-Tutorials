@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक गाइड: पायथन में Aspose.Slides के साथ PowerPoint को HTML5 में परिवर्तित करना
 ## परिचय
 स्पीकर नोट्स और टिप्पणियों को संरक्षित करते हुए अपने पावरपॉइंट प्रेजेंटेशन को पूरी तरह से इंटरैक्टिव HTML5 दस्तावेज़ों में बदलें। यह रूपांतरण शिक्षकों, विपणक और उन सभी लोगों के लिए अमूल्य है जिन्हें विभिन्न उपकरणों पर सुलभ प्रेजेंटेशन की आवश्यकता होती है।
@@ -137,11 +132,3 @@ Aspose.Slides की मेमोरी प्रबंधन सुविधा
 - **मुफ्त परीक्षण**: [निःशुल्क सुविधाएँ आज़माएँ](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

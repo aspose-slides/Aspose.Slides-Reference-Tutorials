@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć dynamiczne wykresy PieOfPie w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -190,11 +185,3 @@ Gotowy na podniesienie swoich umiejętności prezentacyjnych? Wdróż te rozwią
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć swoje możliwości dzięki Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

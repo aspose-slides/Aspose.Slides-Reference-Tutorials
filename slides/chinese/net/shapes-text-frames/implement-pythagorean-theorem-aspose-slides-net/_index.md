@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 中实现勾股定理
 
 ## 介绍
@@ -180,11 +175,3 @@ A5：参观 [Aspose 的支持论坛](https://forum.aspose.com/c/slides/11) 寻�
 - **购买许可证**： 访问 [购买页面](https://purchase.aspose.com/buy) 有关许可的更多信息。
 - **免费试用**：开始探索 [Aspose 的免费试用版](https://releases。aspose.com/slides/net/).
 - **临时执照**：从 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

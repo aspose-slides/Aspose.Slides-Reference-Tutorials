@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ पिक्चर फ्रेम्स जोड़ना ट्यूटोरियल
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides मुख्य रूप से .NET भाषाओं का �
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समुदाय और Aspose विशेषज्ञों से सहायता प्राप्त करने के लिए।
 ### मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 आप .NET के लिए Aspose.Slides यहाँ से खरीद सकते हैं। [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

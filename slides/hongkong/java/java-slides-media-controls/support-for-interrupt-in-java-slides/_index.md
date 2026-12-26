@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的中斷支持
 
 # 使用 Aspose.Slides for Java 介紹 Java 投影片中的中斷支持
@@ -141,11 +135,3 @@ Java Slides 中的中斷處理是指在處理 PowerPoint 簡報期間正常終�
 ### 在哪裡可以取得更多有關 Aspose.Slides for Java 的資源和文件？
 
 您可以在以下位置找到 Aspose.Slides for Java 的全面文件、教學和範例 [Aspose 網站](https://reference.aspose.com/slides/java/)。此外，您還可以聯絡 Aspose 支援團隊以取得有關您的特定用例的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

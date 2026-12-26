@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Automate Ink Shape Customization in Java Using Aspose.Slides for PowerPoint Presentations
 
 ## Introduction
@@ -196,11 +191,3 @@ Batching modifications or optimizing your code logic can help mitigate potential
 - **Purchase License**: [Buy Now](https://purchase.aspose.com/buy)
 - **Free Trial**: [Start Your Free Trial](https://startasposetrial.com/)
 - **Temporary License**: [Apply for a Temporary License](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

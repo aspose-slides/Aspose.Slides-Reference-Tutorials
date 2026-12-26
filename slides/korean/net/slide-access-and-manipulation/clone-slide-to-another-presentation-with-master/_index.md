@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터 슬라이드를 사용하여 새 프레젠테이션에 슬라이드 복사
-
 
 프레젠테이션 디자인 및 관리 분야에서는 효율성이 핵심입니다. 콘텐츠 작성자로서, Aspose.Slides for .NET을 사용하여 마스터 슬라이드가 있는 새 프레젠테이션에 슬라이드를 복사하는 과정을 안내해 드리겠습니다. 숙련된 개발자든 이 분야를 처음 접하는 초보자든, 이 단계별 튜토리얼을 통해 이 필수 기술을 완벽하게 익힐 수 있습니다. 바로 시작해 볼까요?
 
@@ -109,7 +102,6 @@ destPres.Save(dataDir + "YourDestinationPresentation.pptx", SaveFormat.Pptx);
 
 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 마스터 슬라이드가 있는 새 프레젠테이션에 슬라이드를 복사하는 방법을 알아보았습니다. 이 기술은 프레젠테이션 작업을 하는 모든 사람에게 매우 중요하며, 슬라이드 콘텐츠를 효율적으로 재사용하고 일관된 디자인을 유지할 수 있도록 도와줍니다. 이제 역동적이고 매력적인 프레젠테이션을 더욱 쉽게 만들 수 있습니다.
 
-
 ## 자주 묻는 질문
 
 ### Aspose.Slides for .NET이란 무엇인가요?
@@ -126,11 +118,3 @@ Aspose 웹사이트에서 라이센스를 구매할 수 있습니다. [.NET용 A
 
 ### Aspose.Slides for .NET에 대한 커뮤니티 지원을 받고 논의할 수 있는 곳은 어디인가요?
 Aspose 커뮤니티에 가입하여 지원을 요청할 수 있습니다. [Aspose.Slides for .NET 지원 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

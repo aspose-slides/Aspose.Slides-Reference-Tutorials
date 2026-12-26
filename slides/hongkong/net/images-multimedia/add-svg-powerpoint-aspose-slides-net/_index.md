@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 將 SVG 圖像加入 PowerPoint
 
 ## 介紹
@@ -184,11 +179,3 @@ A3：當然，使用 `Presentation()` 帶有路徑參數的建構函數。
 
 **Q4：我可以將 Aspose.Slides 與其他系統或 API 整合嗎？**
 A4：是的，Aspose.Slides 可以作為後端邏輯的一部分整合到 Web 應用程式或服務中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

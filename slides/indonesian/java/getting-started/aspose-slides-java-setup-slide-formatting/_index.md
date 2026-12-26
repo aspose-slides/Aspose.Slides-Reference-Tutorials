@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Java Aspose.Slides: Pengaturan, Pemformatan Slide & Manajemen Dokumen
 ## Memulai dengan Aspose.Slides untuk Java
 **Otomatiskan Pembuatan Presentasi PowerPoint di Java Menggunakan Aspose.Slides**
@@ -214,11 +209,3 @@ Mengintegrasikan Aspose.Slides dengan sistem lain, seperti basis data atau penyi
 ## Pertimbangan Kinerja
 Saat bekerja dengan presentasi besar:
 - **Optimalkan Penggunaan Memori:** Gunakan struktur dan teknik data yang hemat memori untuk menangani kumpulan data besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

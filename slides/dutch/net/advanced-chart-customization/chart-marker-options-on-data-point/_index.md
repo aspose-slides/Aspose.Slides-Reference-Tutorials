@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekmarkeringsopties gebruiken op gegevenspunten in Aspose.Slides .NET
-
 
 Bij het werken met presentaties en datavisualisatie biedt Aspose.Slides voor .NET een breed scala aan krachtige functies om grafieken te maken, aan te passen en te bewerken. In deze tutorial onderzoeken we hoe u grafiekmarkeringsopties op datapunten kunt gebruiken om uw grafiekpresentaties te verbeteren. Deze stapsgewijze handleiding leidt u door het proces, beginnend bij de vereisten en het importeren van naamruimten, tot het opsplitsen van elk voorbeeld in meerdere stappen.
 
@@ -156,11 +149,3 @@ U kunt aanvullende tutorials en bronnen bekijken in de [Aspose.Slides-documentat
 
 ### Is er een proefversie van Aspose.Slides voor .NET beschikbaar?
 Ja, u kunt Aspose.Slides voor .NET uitproberen door een gratis proefversie te downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

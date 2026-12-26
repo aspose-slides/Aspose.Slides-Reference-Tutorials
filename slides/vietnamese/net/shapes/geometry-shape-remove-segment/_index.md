@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi Đường dẫn Hình học trong Hình dạng PowerPoint bằng Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để chỉnh sửa theo chương trình các bài thuyết trình PowerPoint, bao gồm thao tác hình dạng nâng cao. Ví dụ này minh họa cách tạo hình dạng tùy chỉnh bằng cách chỉnh sửa đường dẫn hình học của hình dạng hiện có - cụ thể là bằng cách xóa một đoạn khỏi hình trái tim để tạo ra một biến thể duy nhất.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để chỉnh s�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -52,11 +41,3 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để chỉnh s�
 ## Tài nguyên tài liệu
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

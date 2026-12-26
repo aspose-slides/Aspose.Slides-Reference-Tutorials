@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Bayangan Dalam di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -186,11 +181,3 @@ A5: Penggunaan `pres.save()` metode dengan jalur file dan format yang sesuai.
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

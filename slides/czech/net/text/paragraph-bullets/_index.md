@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření vlastních odrážek v prezentacích PowerPointu
 
 Aspose.Slides pro .NET poskytuje robustní funkce pro programovou tvorbu a manipulaci s prezentacemi v PowerPointu. Tento příklad se konkrétně zaměřuje na implementaci vlastních odrážek v textových rámech a ukazuje, jak ovládat typ odrážek, barvu, odsazení a velikost. Kód vytvoří prezentaci s obdélníkovým tvarem obsahujícím dva odstavce - jeden s odrážkou se symboly a druhý s číslovaným stylem odrážek.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Nainstalujte Aspose.Slides pro .NET pomocí Správce balíčků NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides pro .NET poskytuje robustní funkce pro programovou tvorbu a manip
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

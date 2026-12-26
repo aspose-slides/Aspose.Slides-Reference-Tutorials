@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 將 PowerPoint 儲存為預設常規字體
 
 ## 介紹
@@ -77,11 +71,3 @@ Aspose.Slides for Java 需要 JDK 1.8 或更高版本才能相容。
 是的，你可以獲得社區支持 [這裡](https://forum。aspose.com/c/slides/11).
 ### 我可以免費試用 Aspose.Slides for Java 嗎？
 是的，下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по пакетной обработке PowerPoint для Aspose.Slides Python
 
 Наши руководства по пакетной обработке покажут вам, как эффективно обрабатывать несколько файлов PowerPoint с помощью Aspose.Slides в Python. Эти практические руководства демонстрируют методы обработки коллекций презентаций, внедрения автоматизации рабочих процессов и создания масштабируемых систем обработки документов. Каждое руководство включает полные примеры кода Python для распространенных пакетных операций, помогая вам создавать надежные приложения, которые могут обрабатывать большие объемы презентаций с оптимальной производительностью и надежностью.
@@ -29,11 +24,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

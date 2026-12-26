@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Data Bagan dari PowerPoint Menggunakan Aspose.Slides dan Python
 
 ## Perkenalan
@@ -184,11 +179,3 @@ data += "FAQ diperbarui."
 Panduan lengkap ini akan membantu Anda memanfaatkan kekuatan Aspose.Slides untuk Python guna mengelola dan mengekstrak data grafik secara efisien. Selamat membuat kode!
 
 data += "Konten dioptimalkan."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animation des éléments de la série dans le graphique
-
 
 Vous souhaitez agrémenter vos présentations PowerPoint de graphiques et d'animations accrocheurs ? Aspose.Slides pour .NET est là pour vous aider. Dans ce tutoriel étape par étape, nous vous montrerons comment animer des éléments de série dans un graphique avec Aspose.Slides pour .NET. Cette puissante bibliothèque vous permet de créer, manipuler et personnaliser vos présentations PowerPoint par programmation, vous offrant ainsi un contrôle total sur vos diapositives et leur contenu.
 
@@ -111,12 +104,3 @@ Oui, Aspose.Slides pour .NET peut être utilisé avec différents langages .NET,
 ### 5. Comment puis-je obtenir le support ou l'aide de la communauté avec Aspose.Slides pour .NET ?
 
 Si vous avez des questions ou besoin d'aide, vous pouvez visiter le [Forum Aspose.Slides pour .NET](https://forum.aspose.com/) pour le soutien de la communauté.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về tính năng bình luận và đánh giá PowerPoint cho Aspose.Slides .NET
 
 Các hướng dẫn đánh giá và bình luận của chúng tôi sẽ chỉ cho bạn cách triển khai các tính năng cộng tác trong tài liệu PowerPoint bằng Aspose.Slides for .NET. Các hướng dẫn từng bước này bao gồm việc tạo và quản lý bình luận, triển khai quy trình đánh giá, kiểm soát khả năng hiển thị bình luận và làm việc với các tính năng đánh dấu theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã C# thực tế minh họa cách nâng cao bài thuyết trình của bạn bằng các khả năng chú thích cộng tác để hỗ trợ các quy trình đánh giá của nhóm.
@@ -41,11 +36,3 @@ Tìm hiểu cách kết xuất liền mạch các bình luận trình bày dư�
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

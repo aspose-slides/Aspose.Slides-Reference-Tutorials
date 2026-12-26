@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Borrar puntos de datos de series de gráficos específicos en diapositivas de Java
-
 
 ## Introducción a la visualización de series de gráficos específicas y puntos de datos en diapositivas de Java
 
@@ -129,11 +122,3 @@ Para agregar nuevos puntos de datos a una serie de gráficos, puede utilizar el 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?
 
 Puede encontrar documentación completa y ejemplos en el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

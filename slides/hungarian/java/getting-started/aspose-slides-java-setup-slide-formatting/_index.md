@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java oktatóanyag: Beállítás, diaformázás és dokumentumkezelés
 ## Első lépések az Aspose.Slides használatához Java-ban
 **PowerPoint prezentációk létrehozásának automatizálása Java nyelven az Aspose.Slides használatával**
@@ -214,11 +209,3 @@ Az Aspose.Slides más rendszerekkel, például adatbázisokkal vagy felhőalapú
 ## Teljesítménybeli szempontok
 Nagyméretű prezentációkkal való munka során:
 - **Memóriahasználat optimalizálása:** Használjon memóriahatékony adatszerkezeteket és technikákat nagy adathalmazok kezelésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

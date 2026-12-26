@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan azonosítsuk az egyesített cellákat PowerPoint-táblázatokban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével most már magabiztosan kezelheted a PowerPoint-táblázatok egyesített celláit. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

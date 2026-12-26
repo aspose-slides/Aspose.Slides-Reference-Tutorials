@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการสร้างสไลด์ PowerPoint ด้วยข้อความเงาภายในโดยใช้ Aspose.Slides .NET
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อคุณต้องการให้สไลด์ของคุณโดดเด่น การเพิ่มเอฟเฟกต์ข้อความที่ซับซ้อน เช่น เงาภายใน จะช่วยเพิ่มความน่าสนใจให้กับสไลด์ของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการสร้างสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET และการใช้เอฟเฟกต์เงาภายในที่น่าประทับใจกับข้อความของคุณ
@@ -152,11 +147,3 @@ A4: แน่นอน คุณสามารถเขียนสคริป
 
 **คำถามที่ 5: ฉันจะซื้อใบอนุญาตสำหรับฟีเจอร์ขยายได้อย่างไร**
 A5: เยี่ยมชม [หน้าการซื้อ](https://purchase.aspose.com/buy) เพื่อสำรวจตัวเลือกการออกใบอนุญาตที่เหมาะกับความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

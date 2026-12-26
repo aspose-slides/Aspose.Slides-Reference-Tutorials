@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pembuatan Grafik dan Bagan PowerPoint dengan Aspose.Slides Python
 
 Kuasai visualisasi data di PowerPoint dengan tutorial bagan Aspose.Slides kami yang komprehensif untuk Python. Panduan praktis ini menunjukkan kepada Anda cara membuat berbagai jenis bagan, menyesuaikan elemen bagan, memformat komponen visual, dan bekerja dengan sumber data dinamis. Setiap tutorial menyediakan contoh kode Python terperinci untuk menerapkan bagan yang tampak profesional yang memvisualisasikan data Anda secara efektif, meningkatkan kemampuan analitis aplikasi Python berbasis PowerPoint Anda.
@@ -251,11 +246,3 @@ Pelajari cara mengambil sumber data bagan dari presentasi PowerPoint secara efis
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

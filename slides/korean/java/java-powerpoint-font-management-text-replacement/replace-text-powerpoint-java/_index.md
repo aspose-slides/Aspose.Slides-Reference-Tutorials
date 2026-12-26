@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 바꾸기
 
 ## 소개
@@ -88,11 +82,3 @@ JAR 파일을 다운로드하세요 [다운로드 페이지](https://releases.as
 네, Aspose.Slides for Java는 대규모의 복잡한 프레젠테이션을 효율적으로 처리하도록 설계되었습니다.
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 자세한 문서와 예제는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

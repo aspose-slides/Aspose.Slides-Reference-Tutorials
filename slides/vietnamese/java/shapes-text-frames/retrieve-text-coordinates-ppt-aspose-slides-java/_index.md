@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lấy tọa độ phần văn bản trong slide PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Truy xuất tọa độ phần văn bản bằng Aspose.Slides for Java cho phé
 - **Tải xuống:** Nhận thư viện từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Mua và cấp phép:** Tìm hiểu thêm về việc mua và cấp phép tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** Bắt đầu dùng thử miễn phí với [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

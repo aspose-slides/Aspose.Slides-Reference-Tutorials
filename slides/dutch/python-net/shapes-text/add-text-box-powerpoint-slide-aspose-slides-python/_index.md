@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een tekstvak toevoegen aan PowerPoint-dia's met Aspose.Slides in Python
 
 ## Invoering
@@ -178,11 +173,3 @@ Klaar om het uit te proberen? Implementeer deze stappen in je volgende project e
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip te verdiepen en je vaardigheden met Aspose.Slides voor Python te verbeteren. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

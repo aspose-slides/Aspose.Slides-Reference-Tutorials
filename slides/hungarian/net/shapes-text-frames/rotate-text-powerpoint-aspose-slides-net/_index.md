@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan forgathatjuk el a szöveget PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -199,11 +194,3 @@ A4: Látogassa meg a [Ideiglenes engedély oldal](https://purchase.aspose.com/te
 - **Támogatás**: [Közösségi Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd a megértésedet és javítsd a prezentációidat az Aspose.Slides segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar cabeçalhos e rodapés para slides de notas em Java com Aspose.Slides
 
 Bem-vindo a este guia completo sobre como configurar cabeçalhos e rodapés para slides de notas usando o Aspose.Slides para Java. Seja para preparar apresentações para sua equipe ou clientes, ter informações de cabeçalho e rodapé consistentes em todos os slides pode aumentar significativamente o profissionalismo dos seus documentos.
@@ -177,11 +172,3 @@ R: Otimize o desempenho carregando apenas os slides necessários e garantindo qu
 - **Download**: [Aspose.Slides para versões Java](https://releases.aspose.com/slides/java/)
 - **Comprar**: [Compre Aspose.Slides](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

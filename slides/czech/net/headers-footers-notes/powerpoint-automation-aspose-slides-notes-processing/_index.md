@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte zpracování poznámek z prezentací v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ Vyzkoušejte implementovat tato řešení ve svých projektech a prozkoumejte ro
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu můžete bez problémů integrovat automatizaci PowerPointu do svých .NET aplikací pomocí Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

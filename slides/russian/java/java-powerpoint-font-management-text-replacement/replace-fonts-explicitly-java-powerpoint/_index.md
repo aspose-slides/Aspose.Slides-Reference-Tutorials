@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Явная замена шрифтов в Java PowerPoint
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Slides для Java — это коммерческая библиотек
 Нет, после загрузки и включения библиотеки Aspose.Slides в свой проект вы сможете использовать ее офлайн.
 ### Где я могу получить поддержку, если у меня возникнут проблемы с Aspose.Slides?
 Вы можете получить поддержку от [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

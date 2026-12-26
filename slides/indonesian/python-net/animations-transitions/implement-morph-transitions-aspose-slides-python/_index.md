@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Transisi Morph dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -166,11 +161,3 @@ A5: Simpan presentasi secara berkala, kelola memori secara efisien, dan hindari 
 - **Forum Dukungan**: [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk menjelajahi semua kemampuan Aspose.Slides untuk Python dan membawa presentasi PowerPoint Anda ke tingkat berikutnya. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

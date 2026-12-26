@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PPT in PPTX mit Aspose.Slides für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -154,11 +149,3 @@ A5: Ja, Aspose.Slides ist für mehrere Plattformen verfügbar, darunter Java, Py
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung können Sie PPT-Dateien mit Aspose.Slides für .NET effizient in PPTX konvertieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σύγκριση κύριων διαφανειών σε Python χρησιμοποιώντας Aspose.Slides
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τη σύγκριση διαφανειών σήμερα και βελτιστοποιήστε τις εργασίες διαχείρισης του PowerPoint όπως ποτέ άλλοτε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

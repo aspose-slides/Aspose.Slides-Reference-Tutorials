@@ -67,10 +67,6 @@ url: /hu/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint diavetítés nagyításának beállítása Aspose.Slides for Java segítségével – útmutató
 
 ## Bevezetés
@@ -256,11 +252,3 @@ Fedezze fel ezeket az erőforrásokat, hogy mélyítse tudását és fejlessze P
 - [Hogyan változtassuk meg a dia mester nézetet PowerPointban programozottan az Aspose.Slides for Java használatával](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [PowerPoint dia jegyzetek bélyegképeinek létrehozása az Aspose.Slides for Java használatával](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Hogyan konvertáljunk PowerPoint diát PDF-be jegyzetekkel az Aspose.Slides for Java használatával](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

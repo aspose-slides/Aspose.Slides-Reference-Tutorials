@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションにデジタル署名を追加する方法
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Slides for Python を使用して、PowerPoint プレゼンテーショ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python でデジタル署名を実装すれば、PowerPoint プレゼンテーションのセキュリティと整合性を簡単に強化できます。今すぐドキュメントを探索、統合、そして保護しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

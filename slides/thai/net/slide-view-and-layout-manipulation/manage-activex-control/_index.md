@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการ ActiveX Control ใน PowerPoint
 
 ตัวควบคุม ActiveX เป็นองค์ประกอบที่มีประสิทธิภาพที่สามารถเพิ่มฟังก์ชันการทำงานและการโต้ตอบของงานนำเสนอ PowerPoint ของคุณได้ ตัวควบคุมเหล่านี้ช่วยให้คุณฝังและจัดการวัตถุ เช่น เครื่องเล่นมัลติมีเดีย แบบฟอร์มป้อนข้อมูล และอื่นๆ โดยตรงภายในสไลด์ของคุณ ในบทความนี้ เราจะสำรวจวิธีการจัดการตัวควบคุม ActiveX ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ซึ่งเป็นไลบรารีที่มีความยืดหยุ่นซึ่งช่วยให้สามารถรวมและจัดการไฟล์ PowerPoint ในแอปพลิเคชัน .NET ของคุณได้อย่างราบรื่น
@@ -157,11 +151,3 @@ Aspose.Slides สำหรับ .NET ช่วยลดความยุ่ง
 ### ฉันสามารถลบตัวควบคุม ActiveX ออกจากสไลด์ได้หรือไม่
 
 ใช่ คุณสามารถลบตัวควบคุม ActiveX ออกจากสไลด์ได้โดยใช้ `Remove` วิธีการของ `Shapes` การรวบรวม ส่งการอ้างอิงไปที่ `IOleObjectFrame` แสดงถึงการควบคุมเป็นข้อโต้แย้งต่อ `Remove` วิธีการและการควบคุมจะถูกลบออกจากสไลด์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

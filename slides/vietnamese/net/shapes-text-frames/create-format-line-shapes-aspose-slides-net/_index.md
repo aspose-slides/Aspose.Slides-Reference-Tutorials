@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng hình dạng đường thẳng trong .NET với Aspose.Slides: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Các bước tiếp theo có thể bao gồm khám phá các loại hình dạng
    Cài đặt thông qua NuGet, Package Manager Console hoặc .NET CLI như mô tả trong phần thiết lập.
 3. **Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
    Có, Aspose cung cấp các thư viện tương tự cho Java, C++, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

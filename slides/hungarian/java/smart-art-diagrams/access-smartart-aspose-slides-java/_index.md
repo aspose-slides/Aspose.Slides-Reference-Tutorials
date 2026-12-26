@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt alakzatok elérése és kezelése egy bemutatóban az Aspose.Slides for Java használatával
 ## Bevezetés
 Szeretnéd programozott módon, Java nyelven manipulálni és elérni a SmartArt alakzatokat PowerPoint prezentációidban? A megfelelő eszközökkel könnyedén azonosíthatod és interakcióba léphetsz ezekkel a grafikus elemekkel, javítva ezzel a diák funkcionalitását és esztétikai megjelenését. Ez az útmutató bemutatja, hogyan használhatod hatékonyan az Aspose.Slides Java-alapú változatát ennek a feladatnak a megvalósításához.
@@ -140,11 +135,3 @@ A következő lépések magukban foglalhatják az Aspose.Slides által kínált 
 - **Ingyenes próbaverzió:** https://releases.aspose.com/slides/java/
 - **Ideiglenes engedély:** https://purchase.aspose.com/temporary-license/
 - **Támogatás:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

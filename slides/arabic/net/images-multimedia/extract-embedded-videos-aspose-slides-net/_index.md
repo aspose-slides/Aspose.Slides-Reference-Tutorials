@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج مقاطع الفيديو المضمنة من PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل سبق لك أن احتجت إلى استخراج مقاطع فيديو مُضمّنة في عرض تقديمي لبرنامج PowerPoint؟ سواءً كان ذلك لإعادة استخدام المحتوى أو أرشفته، فإن استخراج ملفات الوسائط هذه يُوفّر الوقت ويُحافظ على المعلومات القيّمة. في هذا الدليل الشامل، سنستكشف كيفية استخراج مقاطع الفيديو المُضمّنة بكفاءة من عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET.
@@ -133,11 +128,3 @@ if (shape is VideoFrame vf) {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

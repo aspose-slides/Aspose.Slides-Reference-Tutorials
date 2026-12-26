@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على معلومات تنسيق الملف في شرائح Java
-
 
 ## مقدمة للحصول على معلومات تنسيق الملف في شرائح Java
 
@@ -121,11 +114,3 @@ Aspose.Slides لجافا هي مكتبة تجارية، ولكنها تُقدم 
 ### كيف يمكنني الاتصال بدعم Aspose للحصول على المساعدة؟
 
 يمكنك التواصل مع دعم Aspose عبر موقعهم الإلكتروني. فهم يوفرون قنوات دعم مخصصة لمساعدتك في أي استفسارات أو مشاكل قد تواجهها أثناء استخدام منتجاتهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # رسوم متحركة قوية للمخططات باستخدام Aspose.Slides لـ .NET
-
 
 في عالم العروض التقديمية، تُضفي الرسوم المتحركة حيويةً على محتواك، خاصةً عند التعامل مع المخططات البيانية. يُقدم Aspose.Slides for .NET مجموعةً من الميزات الفعّالة التي تُمكّنك من إنشاء رسوم متحركة رائعة لمخططاتك البيانية. في هذا الدليل المُفصّل، سنشرح لك عملية تحريك عناصر الفئات في المخطط البياني باستخدام Aspose.Slides for .NET.
 
@@ -131,12 +124,3 @@ presentation.Save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 ### 5. هل يوجد منتدى مجتمعي لدعم Aspose.Slides لـ .NET؟
 نعم، يمكنك العثور على منتدى مجتمعي داعم لـ Aspose.Slides لـ .NET [هنا](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

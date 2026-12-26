@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでデフォルトのテキスト言語を指定する
 
 ## 導入
@@ -74,11 +68,3 @@ finally {
 はい、Aspose.Slides for Java は、一般的なクラウド プラットフォームとの統合をサポートする API を提供します。
 ### 購入前に Aspose.Slides for Java を評価することはできますか?
 はい、Aspose.Slides for Javaの無料トライアルは以下から入手できます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

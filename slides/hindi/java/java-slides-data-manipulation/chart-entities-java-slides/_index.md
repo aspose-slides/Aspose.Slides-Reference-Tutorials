@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट इकाइयाँ
-
 
 ## जावा स्लाइड्स में चार्ट एंटिटीज़ का परिचय
 
@@ -309,11 +302,3 @@ finally
 ### क्या Aspose.Slides for Java नवीनतम Java संस्करणों के साथ संगत है?
 
 हां, Aspose.Slides for Java को नवीनतम Java संस्करणों का समर्थन करने के लिए नियमित रूप से अपडेट किया जाता है और यह Java वातावरण की एक विस्तृत श्रृंखला में संगतता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

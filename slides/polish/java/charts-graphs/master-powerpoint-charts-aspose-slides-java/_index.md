@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów PowerPoint w Javie: Aspose.Slides dla ulepszeń dynamicznej prezentacji
 
 ## Wstęp
@@ -187,11 +182,3 @@ Aby uzyskać dalszą naukę i wsparcie:
 - **Zakup i licencjonowanie:** [Kup Aspose.Slides](https://purchase.aspose.com/buy) Lub [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Bezpłatna wersja próbna:** [Wypróbuj teraz](https://releases.aspose.com/slides/java/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

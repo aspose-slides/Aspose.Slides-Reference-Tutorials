@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج النص من العروض التقديمية باستخدام Aspose.Slides لـ Java: دليل شامل
 
 ## مقدمة
@@ -197,11 +192,3 @@ A5: يحدد هذا الوضع ما إذا كان النص المستخرج يح
 - **تحميل**: [Aspose.Slides لإصدارات Java](https://releases.aspose.com/slides/java/)
 - **شراء الترخيص**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

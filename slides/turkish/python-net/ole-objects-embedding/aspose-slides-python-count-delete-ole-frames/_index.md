@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides ile OLE Nesne Çerçevelerini Sayma ve Silme
 
 Modern dijital ortamda, etkili sunum yönetimi hayati önem taşır. Bu eğitim size nasıl kullanılacağını öğretecektir **Python için Aspose.Slides** PowerPoint sunumlarındaki OLE (Nesne Bağlama ve Gömme) çerçevelerini saymak ve silmek, hem içerik kalitesini hem de dosya performansını optimize etmek.
@@ -149,11 +144,3 @@ Sonraki adımlar? Bu özellikleri daha büyük bir otomatik boru hattına entegr
 - [Python için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

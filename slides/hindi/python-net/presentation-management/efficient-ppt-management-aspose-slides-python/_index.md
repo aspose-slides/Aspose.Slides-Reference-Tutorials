@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # बड़े पावरपॉइंट प्रेजेंटेशन में महारत हासिल करना: पायथन के लिए Aspose.Slides
 
 ## परिचय
@@ -160,11 +155,3 @@ A1: हां, उचित ब्लॉब प्रबंधन विकल�
 
 **प्रश्न 2: क्या मुझे इन सुविधाओं का उपयोग करने के लिए सशुल्क लाइसेंस की आवश्यकता है?**
 A2: निःशुल्क परीक्षण से पूर्ण कार्यक्षमता मिलती है। विस्तारित उपयोग के लिए, खरीदने पर विचार करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

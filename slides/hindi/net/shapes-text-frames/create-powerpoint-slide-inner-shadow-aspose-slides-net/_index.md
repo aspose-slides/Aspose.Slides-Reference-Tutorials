@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके आंतरिक छाया पाठ के साथ पावरपॉइंट स्लाइड बनाना सीखें
 ## परिचय
 दृश्य रूप से आकर्षक प्रस्तुतिकरण बनाना आवश्यक है, खासकर जब आप चाहते हैं कि आपकी स्लाइड्स अलग दिखें। आंतरिक छाया जैसे परिष्कृत टेक्स्ट प्रभाव जोड़ने से आपकी स्लाइड्स की दृश्य अपील में उल्लेखनीय वृद्धि हो सकती है। यह ट्यूटोरियल आपको .NET के लिए Aspose.Slides का उपयोग करके एक PowerPoint स्लाइड बनाने और अपने टेक्स्ट पर एक प्रभावशाली आंतरिक छाया प्रभाव लागू करने के बारे में मार्गदर्शन करेगा।
@@ -152,11 +147,3 @@ A4: बिल्कुल। आप स्लाइड निर्माण क
 
 **प्रश्न 5: मैं विस्तारित सुविधाओं के लिए लाइसेंस कैसे खरीद सकता हूँ?**
 A5: पर जाएँ [खरीद पृष्ठ](https://purchase.aspose.com/buy) अपनी आवश्यकताओं के अनुरूप लाइसेंसिंग विकल्पों का पता लगाने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내장된 글꼴을 사용하여 프레젠테이션을 HTML로 변환
-
 
 오늘날 디지털 시대에는 프레젠테이션과 문서를 온라인으로 공유하는 것이 일반적인 관행이 되었습니다. 하지만 프레젠테이션을 HTML로 변환할 때 글꼴이 제대로 표시되는지 확인하는 것은 종종 어려운 과제입니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션을 글꼴이 포함된 HTML로 변환하는 과정을 안내합니다. 이를 통해 문서가 의도한 대로 표시되도록 할 수 있습니다.
 
@@ -128,12 +121,3 @@ Aspose.Slides for .NET은 뛰어난 글꼴 임베딩 기능을 제공하지만, 
 ### 5. Aspose.Slides for .NET에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 
 문서를 포함한 다양한 리소스에 액세스할 수 있습니다. [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

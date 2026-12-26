@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diabélyegképek generálása az Aspose.Slides-ban
-
 
 Ha az Aspose.Slides segítségével szeretnél diák bélyegképeit létrehozni .NET alkalmazásaidban, jó helyen jársz. A diák bélyegképeinek létrehozása értékes funkció lehet különböző forgatókönyvekben, például egyéni PowerPoint-megjelenítők készítésekor vagy prezentációk képelőnézeteinek létrehozásakor. Ebben az átfogó útmutatóban lépésről lépésre végigvezetünk a folyamaton. Kitérünk az előfeltételekre, a névterek importálására, és az egyes példákat több lépésre bontjuk, így könnyedén és zökkenőmentesen megvalósíthatod a diák bélyegképeinek generálását.
 
@@ -119,11 +112,3 @@ V: Igen, a méreteket a paraméterek módosításával módosíthatja a `GetThum
 V: Igen, az Aspose.Slides egy robusztus megoldás mind személyes, mind kereskedelmi alkalmazásokhoz. A licencelési részleteket az Aspose weboldalán találja.
 
 További segítségért vagy kérdésekért látogasson el a [Aspose.Slides támogatói fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

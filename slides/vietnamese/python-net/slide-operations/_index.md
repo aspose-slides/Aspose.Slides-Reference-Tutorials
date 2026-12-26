@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn quản lý slide PowerPoint cho Aspose.Slides Python
 
 Làm chủ thao tác slide với hướng dẫn chi tiết Aspose.Slides Python của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo slide mới, sao chép slide hiện có, sắp xếp lại slide, quản lý bố cục slide và sắp xếp các bài thuyết trình PowerPoint của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ về mã Python đang hoạt động, ghi chú triển khai và các biện pháp thực hành tốt nhất để giúp bạn xây dựng các ứng dụng quản lý hiệu quả nội dung bài thuyết trình với mã sạch, dễ bảo trì.
@@ -65,11 +60,3 @@ Tự động sao chép slide trong bài thuyết trình PowerPoint của bạn v
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

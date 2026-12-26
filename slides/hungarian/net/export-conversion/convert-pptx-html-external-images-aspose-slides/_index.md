@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PPTX-et HTML-be külső képekkel az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A: Az Aspose.Slides hatékonyan dolgozza fel a nagy fájlokat, de ügyeljen arra
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Használd ezt a megoldást a projektjeidben, hogy javítsd a webes platformokon található prezentációk akadálymentességét és használhatóságát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestaande grafiek in Java-dia's
-
 
 ## Inleiding tot bestaande grafieken in Java-dia's met Aspose.Slides voor Java
 
@@ -192,11 +185,3 @@ Om serienamen te wijzigen, gebruikt u `fact.getCell(worksheetIndex, columnIndex,
 ### Is er een manier om een reeks uit de grafiek te verwijderen?
 
 Ja, u kunt een reeks uit de grafiek verwijderen met behulp van de `chart.getChartData().getSeries().removeAt(index)` methode, waarbij `index` is de index van de reeks die u wilt verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

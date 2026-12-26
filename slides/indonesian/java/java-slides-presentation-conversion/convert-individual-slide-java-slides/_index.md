@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Slide Individual di Java Slides
-
 
 ## Pengantar Konversi Slide Individual di Java Slides
 
@@ -178,11 +171,3 @@ Ya, Anda dapat mengubah kode untuk mengulang beberapa file presentasi dan mengon
 ### Bagaimana cara menangani pemformatan tambahan untuk bentuk dan teks dalam slide?
 
 Anda dapat memperpanjang `CustomFormattingController` kelas untuk menangani pemformatan khusus bentuk dengan menerapkan `writeShapeStart` Dan `writeShapeEnd` metode dan menerapkan logika pemformatan khusus di dalamnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

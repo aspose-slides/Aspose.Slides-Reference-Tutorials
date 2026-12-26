@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání odstavců v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -80,11 +74,3 @@ Prozkoumejte komplexní dokumentaci a ukázky kódu na [Dokumentace k Aspose.Sli
 Aspose.Slides podporuje širokou škálu formátů PowerPointu, což zajišťuje kompatibilitu mezi různými verzemi.
 ### Mohu si Aspose.Slides vyzkoušet před zakoupením?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

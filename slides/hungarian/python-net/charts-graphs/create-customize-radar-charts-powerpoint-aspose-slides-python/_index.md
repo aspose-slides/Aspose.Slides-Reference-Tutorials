@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Radardiagramok létrehozása és testreszabása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Következtetés
 
 Az útmutató követésével megtanultad, hogyan hozhatsz létre, konfigurálhatsz és testreszabhatsz sugárdiagramokat a PowerPointban az Aspose.Slides for Python használatával. Ezek a készségek segítenek majd a komplex adatok hatékonyabb bemutatásában, így prezentációid lebilincselőbbek és informatívabbak lesznek. További testreszabási lehetőségekért tekintsd meg a [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

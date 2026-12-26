@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggunaan Lisensi Terukur
-
 
 ## Perkenalan
 
@@ -122,11 +115,3 @@ Untuk membeli lisensi, kunjungi toko Aspose di [tautan ini](https://purchase.asp
 
 ### Apakah ada forum untuk dukungan dan diskusi Aspose.Slides?
 Ya, Anda dapat menemukan dukungan dan terlibat dalam diskusi di forum Aspose.Slides di [tautan ini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

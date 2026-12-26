@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint スライドのレイアウトをマスターする
 ダイナミックで視覚的に魅力的なPowerPointプレゼンテーションを作成することは、今日のビジネスシーンにおいて不可欠です。効果的なコミュニケーションがメッセージの成否を左右するからです。様々なスライドレイアウトを戦略的に活用することで、スライドの効果を大幅に高めることができます。Aspose.Slides for Pythonを使ってPowerPointプレゼンテーションにカスタマイズしたレイアウトのスライドを追加したいとお考えなら、このチュートリアルはまさにうってつけです。簡単かつ柔軟にスライド作成を効率化する方法について詳しく見ていきましょう。
 
@@ -144,11 +139,3 @@ Aspose.Slides の機能についてさらに詳しく知るには、次のリソ
 - **無料トライアル**： [無料トライアルを開始](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 ぜひこれらのリソースを活用して、プレゼンテーション スキルを次のレベルに引き上げてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

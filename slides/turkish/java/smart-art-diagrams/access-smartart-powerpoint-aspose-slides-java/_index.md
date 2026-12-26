@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java'yı Kullanarak PowerPoint'te SmartArt'a Erişim ve Düzenleme
 
 ## giriiş
@@ -180,11 +175,3 @@ Anlayışınızı derinleştirmek için Aspose.Slides'ın daha fazla özelliğin
 - Belgeler: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)
 - İndirmek: [Son Sürüm İndirmeleri](https://releases.aspose.com/slides/java/)
 - Satın almak: [Lisans Alın](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

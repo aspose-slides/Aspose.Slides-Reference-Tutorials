@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tự động thiết lập màu tô cho chuỗi trong biểu đồ với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Hãy thử áp dụng những kỹ thuật này để xem bạn có thể tiết
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin quyền truy cập tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเปรียบเทียบสไลด์หลักใน Python โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการเปรียบเทียบสไลด์วันนี้ และปรับปรุงงานจัดการ PowerPoint ของคุณอย่างที่ไม่เคยมีมาก่อน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

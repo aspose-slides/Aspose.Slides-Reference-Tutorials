@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in videor i PowerPoint-presentationer med Java och Aspose.Slides: En omfattande guide
 
 ## Introduktion
@@ -162,11 +157,3 @@ Utforska fler funktioner i Aspose.Slides genom att besöka [Aspose-dokumentation
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-animering och effekter
 
 ## Introduktion
@@ -43,11 +37,3 @@ Lär dig hur du enkelt applicerar yttre skuggeffekter i Java PowerPoint-presenta
 Lär dig hur du använder inre skuggeffekter på former i Java PowerPoint-presentationer med Aspose.Slides. Förbättra dina bilder med den här steg-för-steg-guiden.
 ### [Använd yttre skugga i PowerPoint med Java](./apply-outer-shadow-powerpoint-java/)
 Lär dig hur du använder en yttre skuggeffekt i PowerPoint med hjälp av Java och Aspose.Slides. Förbättra dina presentationer med djup och visuellt tilltalande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

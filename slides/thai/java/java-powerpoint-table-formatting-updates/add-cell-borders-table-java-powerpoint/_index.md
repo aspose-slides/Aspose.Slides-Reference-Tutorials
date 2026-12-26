@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเส้นขอบเซลล์ลงในตารางใน Java PowerPoint
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 ใช่ คุณสามารถทำให้กระบวนการเป็นอัตโนมัติได้โดยการวนซ้ำผ่านสไลด์และใช้ตรรกะการสร้างตารางกับแต่ละสไลด์
 ### Aspose.Slides รองรับรูปแบบไฟล์อะไรบ้าง?
 Aspose.Slides รองรับรูปแบบต่างๆ รวมถึง PPT, PPTX, PDF และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

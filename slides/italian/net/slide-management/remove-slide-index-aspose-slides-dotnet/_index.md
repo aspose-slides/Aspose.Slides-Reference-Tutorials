@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rimuovere una diapositiva tramite indice in PowerPoint utilizzando Aspose.Slides per .NET: una guida passo passo
 
 ## Introduzione
@@ -155,11 +150,3 @@ Ti invitiamo a mettere in pratica queste competenze e a scoprire di più su ciò
 - [Accesso di prova gratuito](https://releases.aspose.com/slides/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

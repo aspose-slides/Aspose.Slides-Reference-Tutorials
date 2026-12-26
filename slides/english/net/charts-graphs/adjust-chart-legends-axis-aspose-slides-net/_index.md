@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Adjust Chart Legends and Axis Values Using Aspose.Slides .NET
 
 Are you looking to enhance the visual appeal of your PowerPoint presentations by adjusting chart legends and axis values? Whether you're a developer aiming to create dynamic reports or someone tasked with improving presentation aesthetics, mastering these features in Aspose.Slides for .NET can be transformative. This tutorial will guide you through using Aspose.Slides .NET to adjust the legend font size and configure vertical axis min and max values in your charts.
@@ -178,11 +173,3 @@ Ready to take your presentation skills to the next level? Try implementing these
 - [Free Trial](https://releases.aspose.com/slides/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

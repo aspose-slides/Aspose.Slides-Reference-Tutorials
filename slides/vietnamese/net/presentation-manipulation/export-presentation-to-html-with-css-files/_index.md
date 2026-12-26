@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất bản trình bày sang HTML với các tệp CSS
-
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình năng động và tương tác là điều cần thiết để giao tiếp hiệu quả. Aspose.Slides for .NET cho phép các nhà phát triển xuất các bài thuyết trình sang HTML với các tệp CSS, cho phép bạn chia sẻ nội dung của mình một cách liền mạch trên nhiều nền tảng khác nhau. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình sử dụng Aspose.Slides for .NET để đạt được điều này.
 
@@ -81,12 +74,3 @@ Aspose.Slides cho .NET chủ yếu dành cho C#, nhưng Aspose cũng cung cấp 
 Với Aspose.Slides for .NET, bạn có thể dễ dàng chuyển đổi bài thuyết trình PowerPoint của mình sang HTML bằng các tệp CSS, đảm bảo trải nghiệm xem liền mạch cho khán giả.
 
 Bây giờ, hãy tiếp tục và tạo các bài thuyết trình HTML tuyệt đẹp với Aspose.Slides cho .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

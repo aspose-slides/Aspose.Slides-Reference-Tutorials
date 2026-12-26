@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τις γραμματοσειρές γραφημάτων στο PowerPoint με το Aspose.Slides για .NET
 ## Κύριος Σχεδιασμός Παρουσίασης
 
@@ -140,11 +135,3 @@ pres.Save(outputPath, SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις για να προσαρμόσετε τις γραμματοσειρές γραφημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET, ήρθε η ώρα να εφαρμόσετε αυτές τις δεξιότητες και να δημιουργήσετε συναρπαστικές παρουσιάσεις!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

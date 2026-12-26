@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استيراد HTML إلى PowerPoint باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -167,11 +162,3 @@ A3: يدعم Aspose.Slides مجموعة واسعة من علامات HTML، ول
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باستخدام قوة Aspose.Slides لـ .NET، يمكنك تحويل عروضك التقديمية بسهولة واحترافية. عرض تقديمي سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

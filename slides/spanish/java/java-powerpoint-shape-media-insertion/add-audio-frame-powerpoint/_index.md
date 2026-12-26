@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un marco de audio en PowerPoint
 
 ## Introducción
@@ -83,11 +77,3 @@ Sí, puedes crear presentaciones de PowerPoint con marcos de audio integrados qu
 Aspose.Slides para Java ofrece amplias opciones de personalización, lo que le permite adaptar la apariencia del reproductor de audio a sus preferencias.
 ### ¿Hay una versión de prueba disponible de Aspose.Slides para Java?
 Sí, puedes acceder a una prueba gratuita de Aspose.Slides para Java desde su [sitio web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

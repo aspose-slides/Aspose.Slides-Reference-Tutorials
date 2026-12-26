@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 이미지로 채워진 사각형 모양을 추가하는 방법
 오늘날의 디지털 환경에서 시각적으로 매력적인 파워포인트 프레젠테이션을 만드는 것은 필수적입니다. 청중의 관심을 사로잡는 것이 메시지의 효과에 큰 영향을 미칠 수 있기 때문입니다. 비즈니스 회의든 교육 강의든, 이미지로 채워진 도형과 같은 그래픽을 슬라이드에 추가하면 더욱 매력적이고 기억에 남는 프레젠테이션을 만들 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 이미지로 채워진 사각형 도형을 추가하는 방법을 안내합니다.
 
@@ -136,11 +131,3 @@ Aspose.Slides for .NET을 사용하여 이미지로 채워진 사각형 도형�
 - [무료 평가판 및 임시 라이센스](https://releases.aspose.com/slides/net/)
 
 추가 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

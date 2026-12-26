@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตรวจสอบรูปแบบ PowerPoint โดยไม่ต้องโหลดโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ else
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีที่มีให้ใน [ดาวน์โหลด Aspose](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลาจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีข้อสงสัยหรือปัญหาใดๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez la mise en surbrillance de texte dans PowerPoint avec Aspose.Slides et Regex avec Python
 
 ## Introduction
@@ -156,11 +151,3 @@ Envisagez d’explorer d’autres fonctionnalités offertes par Aspose.Slides po
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage pour automatiser les présentations PowerPoint et optimiser votre temps avec Aspose.Slides Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

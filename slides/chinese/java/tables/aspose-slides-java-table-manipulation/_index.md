@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 Java 演示文稿中的表格操作
 ## 如何使用 Aspose.Slides for Java 在演示文稿中创建和操作表格
 在当今快节奏的数字世界中，创建动态演示文稿比以往任何时候都更加重要。使用 Aspose.Slides for Java，您只需几行代码即可在 PowerPoint 幻灯片中无缝创建和操作表格。本教程将指导您完成 Aspose.Slides for Java 的设置过程，并实现各种功能以增强您的演示文稿。
@@ -214,11 +209,3 @@ try {
 
 ### 结论
 现在您已经学习了如何设置 Aspose.Slides for Java、在 PowerPoint 幻灯片中创建和操作表格、自定义单元格文本、垂直对齐文本以及保存演示文稿。掌握这些技能后，您可以轻松使用动态、数据丰富的表格来增强演示文稿的效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

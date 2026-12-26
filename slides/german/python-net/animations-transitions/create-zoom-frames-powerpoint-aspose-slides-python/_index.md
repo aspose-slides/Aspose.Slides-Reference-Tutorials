@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie interaktive Zoom-Frames in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -191,11 +186,3 @@ Sie sollten nun ein solides Verständnis für die Erstellung von Zoom-Frames mit
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides) - Holen Sie sich Hilfe und teilen Sie Ihre Erfahrungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

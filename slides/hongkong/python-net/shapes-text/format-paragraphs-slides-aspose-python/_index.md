@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 設定投影片段落格式
 
 ## 介紹
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for Python，您可以使用動態且視覺上吸引人的文字格式來增強您的簡報。立即嘗試實現這些功能，將您的投影片創作提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj widok slajdu notatek w slajdach Java
-
 
 ## Wprowadzenie do konwersji widoku slajdu notatek w slajdach Java przy użyciu Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides jest zaprojektowany do pracy z różnymi formatami PowerPoint, w t
 ### Gdzie mogę znaleźć więcej przykładów kodu i samouczków dotyczących Aspose.Slides dla Java?
 
 W serwisie znajdziesz mnóstwo przykładów kodu i samouczków. [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/). Przeglądaj dokumentację, aby dowiedzieć się więcej o możliwościach tej potężnej biblioteki.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

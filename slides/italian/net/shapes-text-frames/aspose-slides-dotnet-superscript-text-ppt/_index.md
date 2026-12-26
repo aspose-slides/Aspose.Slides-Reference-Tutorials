@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere testo in apice in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -170,11 +165,3 @@ Sì, puoi anche implementare testo in pedice, grassetto o corsivo e molto altro!
 - **Prova gratuita**: Prova gratuitamente le funzionalità utilizzando la versione di prova disponibile su [Comunicati stampa](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Richiedi l'accesso temporaneo se necessario a [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni e chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

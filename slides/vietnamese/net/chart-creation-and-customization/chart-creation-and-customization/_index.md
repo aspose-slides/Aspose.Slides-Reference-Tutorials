@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và tùy chỉnh biểu đồ trong Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -118,11 +111,3 @@ Truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/) đ�
 
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể xin giấy phép tạm thời từ trang web Aspose [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

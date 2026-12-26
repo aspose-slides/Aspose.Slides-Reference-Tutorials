@@ -70,11 +70,6 @@ url: /el/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη Διαγράμματος στο PowerPoint – Δημιουργία Διαγράμματος Πίτας Πίτας σε Java με Aspose.Slides
 
 ## Διαγράμματα & Γραφήματα
@@ -252,12 +247,3 @@ eString outputDir = "YOUR_OUTPUT_DIRECTORY";
 - [Δημιουργία Δυναμικού Διαγράμματος Java – Μαθήματα Διαγραμμάτων PowerPoint για Aspose.Slides](/slides/java/charts-graphs/)
 - [Πώς να προσθέσετε διάγραμμα πίτας στο PowerPoint με Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Πώς να Προσθέσετε Διαγράμματα στο PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

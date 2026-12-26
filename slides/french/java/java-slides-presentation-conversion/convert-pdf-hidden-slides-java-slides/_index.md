@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir en PDF avec des diapositives masquées dans Java Slides
-
 
 ## Introduction à la conversion d'une présentation PowerPoint en PDF avec diapositives masquées à l'aide d'Aspose.Slides pour Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Comment télécharger Aspose.Slides pour Java ?
 
 Vous pouvez télécharger Aspose.Slides pour Java depuis le site web d'Aspose. Visitez le [Page de téléchargement d'Aspose.Slides pour Java](https://releases.aspose.com/slides/java/) pour obtenir la dernière version.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

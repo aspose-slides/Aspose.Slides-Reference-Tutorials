@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบแผนภูมิและแอนิเมชั่น
-
 
 ## การแนะนำ
 
@@ -43,11 +36,3 @@
 เรียนรู้วิธีสร้างภาพเคลื่อนไหวให้กับแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET สร้างการนำเสนอแบบไดนามิกด้วยการแสดงภาพข้อมูลที่น่าสนใจ
 ### [การสร้างภาพเคลื่อนไหวขององค์ประกอบซีรีส์ในแผนภูมิ](./animating-series-elements/)
 เรียนรู้การสร้างภาพเคลื่อนไหวให้กับแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET สร้างการนำเสนอที่น่าสนใจด้วยภาพแบบไดนามิก คำแนะนำจากผู้เชี่ยวชาญพร้อมตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 차트 추세선
-
 
 ## Java 슬라이드의 차트 추세선 소개: 단계별 가이드
 
@@ -198,11 +191,3 @@ pres.save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 ### Java용 Aspose.Slides에 대한 더 많은 리소스와 예제는 어떻게 볼 수 있나요?
 
 Aspose.Slides for Java에 대한 추가 리소스, 문서 및 예제는 다음에서 확인할 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

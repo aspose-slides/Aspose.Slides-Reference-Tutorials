@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felsoroláskitöltés formátumának beállítása SmartArt-ban Java használatával
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Valóban, az Aspose.Slides lehetővé teszi a SmartArt alakzatok minden aspektus
 Igen, az Aspose.Slides funkcióit ingyenes próbaverzióval is felfedezheti. Egyszerűen töltse le innen: [weboldal](https://releases.aspose.com/slides/java/) és kezdje el a felfedezést.
 ### Hol találok támogatást az Aspose.Slides Java-hoz?
 Bármilyen kérdés vagy segítség esetén látogassa meg az Aspose.Slides fórumot a következő címen: [ez a link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

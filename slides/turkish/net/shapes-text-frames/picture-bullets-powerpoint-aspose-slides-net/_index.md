@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Resim Madde İşaretleri Nasıl Kullanılır
 
 ## giriiş
@@ -176,11 +171,3 @@ Aspose.Slides for .NET'i kullanarak resim madde işaretleri ekleyerek PowerPoint
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu teknikleri uygulamaya başlayın ve Aspose.Slides for .NET ile sunum becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

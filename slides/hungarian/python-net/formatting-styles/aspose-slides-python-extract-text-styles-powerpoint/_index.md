@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegstílusok kinyerése PowerPointból az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Részletesebb információkért és további forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a megértésedet és maximalizáld az Aspose.Slides for Pythonban rejlő lehetőségeket a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิคอลัมน์แบบเรียงซ้อนตามเปอร์เซ็นต์โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ A2: รองรับแผนภูมิต่างๆ เช่น แผ�
 
 **คำถามที่ 3: ฉันจะเริ่มต้นใช้งาน Aspose.Slides สำหรับ .NET ได้อย่างไร**
 A3: ติดตั้งไลบรารีโดยใช้ NuGet หรือ .NET CLI ตามที่อธิบายไว้ข้างต้น ปฏิบัติตามเอกสารของเราเพื่อสร้างแผนภูมิแรกของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

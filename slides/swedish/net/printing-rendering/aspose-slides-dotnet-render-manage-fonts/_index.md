@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder Aspose.Slides för .NET för att rendera och hantera PowerPoint-bilder
 
 ## Introduktion
@@ -175,11 +170,3 @@ Utforska mer om Aspose.Slides:
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Experimentera gärna och integrera dessa lösningar i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

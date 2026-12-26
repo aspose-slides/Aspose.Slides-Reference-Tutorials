@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: создание потрясающих градиентных фонов в слайдах PowerPoint
 
 ## Введение
@@ -176,11 +171,3 @@ if (pres != null) pres.dispose();
 - **Временная лицензия:** https://purchase.aspose.com/temporary-license/
 
 Мы надеемся, что этот урок поможет вам создавать более увлекательные и профессиональные презентации. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

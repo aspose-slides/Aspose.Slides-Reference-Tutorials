@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo acceder a los comentarios de diapositivas de PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -171,11 +166,3 @@ Para continuar explorando Aspose.Slides, considere experimentar con otras funcio
 - **Prueba gratuita**: [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

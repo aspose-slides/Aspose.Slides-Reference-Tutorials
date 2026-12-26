@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में प्रभावी कैमरा डेटा पुनर्प्राप्ति में महारत हासिल करना
 
 ## परिचय
@@ -159,11 +154,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और आज ही PowerPoint प्रस्तुतियों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

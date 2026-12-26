@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 識別 PowerPoint 表格中的合併儲存格
 
 ## 介紹
@@ -75,11 +69,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可使用 Java 以程
 文件可以找到 [這裡](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides for Java 的支援？
 如需支持，請造訪 Aspose.Slides 論壇 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

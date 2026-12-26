@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk fejlesztése: Matematikai alakzatok hozzáadása diákhoz az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Igen, az Aspose.Slides különféle formátumokat támogat, beleértve a PDF-et 
 - **Dokumentáció:** [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t Java-hoz](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

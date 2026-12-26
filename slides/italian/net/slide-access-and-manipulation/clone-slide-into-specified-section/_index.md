@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplica la diapositiva nella sezione designata all'interno della presentazione
-
 
 Nel mondo delle presentazioni dinamiche, Aspose.Slides per .NET rappresenta uno strumento affidabile per gli sviluppatori. Che tu stia creando presentazioni accattivanti o automatizzando la manipolazione delle diapositive, Aspose.Slides per .NET offre una piattaforma affidabile per semplificare i tuoi progetti di presentazione. In questo tutorial, approfondiremo il processo di duplicazione delle diapositive all'interno di una sezione designata di una presentazione. Questa guida passo passo ti aiuterà a comprendere i prerequisiti, a importare gli spazi dei nomi e a padroneggiare il processo.
 
@@ -117,11 +110,3 @@ Se hai bisogno di una licenza temporanea per un progetto specifico, visita [ques
 ### 5. Dove posso cercare aiuto e supporto per Aspose.Slides per .NET?
 
 Per qualsiasi domanda o problema, puoi visitare il [Forum di supporto di Aspose.Slides per .NET](https://forum.aspose.com/)La comunità e gli esperti presenti possono aiutarti con le tue domande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

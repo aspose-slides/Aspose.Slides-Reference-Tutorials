@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 3D 도형의 카메라 속성에 액세스하고 표시하는 방법
 
 ## 소개
@@ -143,11 +138,3 @@ print("Zoom: " + str(three_d_effective_data.camera.zoom))
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 자료들을 활용하면 Python에서 Aspose.Slides를 사용하여 고급 기능을 탐색하고 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

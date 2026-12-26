@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PowerPoint-anteckningar till PDF med Aspose.Slides för .NET
 
 ## Introduktion
@@ -160,11 +155,3 @@ Nästa steg kan vara att utforska andra funktioner i Aspose.Slides eller integre
 - **Gratis provperiod**: [Aspose.Slides Gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

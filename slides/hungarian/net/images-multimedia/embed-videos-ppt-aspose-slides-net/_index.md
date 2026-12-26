@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videók beágyazása PowerPoint prezentációkba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/slides
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 Kezdje el az útját a PowerPoint-prezentációk automatizálása és fejlesztése felé még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

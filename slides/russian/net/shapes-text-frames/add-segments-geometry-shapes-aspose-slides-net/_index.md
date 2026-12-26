@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять сегменты к геометрическим фигурам в Aspose.Slides для .NET: пошаговое руководство
 
 ## Введение
@@ -153,11 +148,3 @@ A4: Конечно! Интегрируйте Aspose.Slides с инструмен
 - **Бесплатная пробная версия**: Начните изучение с бесплатной пробной версии [Страница релизов Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Запросить это [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и обращайтесь за помощью по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

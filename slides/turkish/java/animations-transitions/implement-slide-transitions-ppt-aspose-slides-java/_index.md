@@ -55,11 +55,6 @@ url: /tr/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Geçişlerle PowerPoint Kaydetme
 
 Düzgün bir sunum oluşturmak genellikle sadece harika içerik anlamına gelmez – izleyicilerinizi meşgul tutan sorunsuz slayt geçişleri de istersiniz. **Aspose Slides Maven bağımlılığını kullanarak**, programlı olarak geçişlerle PowerPoint kaydedebilir, slayt değişikliklerini otomatikleştirebilir ve ölçekli dinamik PowerPoint sunumları oluşturabilirsiniz. Bu öğreticide kütüphaneyi nasıl kuracağınızı, çeşitli geçiş efektlerini nasıl uygulayacağınızı ve sonunda sunumu nasıl kalıcı hale getireceğinizi öğreneceksiniz.
@@ -230,12 +225,3 @@ Artık programlı olarak slayt geçişlerini eklediniz ve dosyayı dağıtıma h
 - [Java’da Programlı Olarak Sunum Oluşturma - Aspose.Slides ile PowerPoint Geçişlerini Otomatikleştirme](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Java’da Aspose.Slides ile PowerPoint Şekillerine Hakim Olma: Dinamik Sunumlar İçin Şekil Oluşturma ve Bağlama](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Java’da Gelişmiş Slayt Animasyonlarını Öğrenin](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

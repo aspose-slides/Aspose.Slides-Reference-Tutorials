@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट तालिका में मर्ज किए गए कक्षों की पहचान करें
 
 ## परिचय
@@ -75,11 +69,3 @@ Aspose.Slides for Java, जावा का उपयोग करके पा�
 दस्तावेज़ यहां पाया जा सकता है [यहाँ](https://reference.aspose.com/slides/java/).
 ### मैं Java के लिए Aspose.Slides के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 सहायता के लिए, Aspose.Slides फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

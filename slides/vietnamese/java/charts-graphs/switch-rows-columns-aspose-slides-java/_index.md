@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi hàng và cột trong biểu đồ bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides, chẳng hạn như th�
 - Dùng thử miễn phí: [Hãy thử Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

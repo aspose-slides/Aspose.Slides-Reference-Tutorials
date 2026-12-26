@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры визуализации Aspose.Slides — улучшите свои презентации
 
 Создание потрясающих презентаций часто требует тонкой настройки параметров рендеринга для достижения желаемого визуального эффекта. В этом уроке мы погрузимся в мир параметров рендеринга для слайдов презентации с помощью Aspose.Slides для .NET. Продолжайте, чтобы узнать, как оптимизировать презентации с помощью подробных шагов и примеров.
@@ -78,11 +72,3 @@ A: Да, изучите документацию Aspose.Slides для получ
 A: Да, укажите путь к файлу шрифта с помощью `AddFonts` Метод в `FontsLoader` сорт.
 ### В: Где я могу обратиться за помощью или связаться с сообществом?
 А: Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за поддержку и участие в жизни общества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

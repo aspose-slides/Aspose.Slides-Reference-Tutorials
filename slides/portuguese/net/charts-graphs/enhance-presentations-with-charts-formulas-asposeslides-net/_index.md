@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimore apresentações do PowerPoint com gráficos e fórmulas dinâmicos usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -175,11 +170,3 @@ Ao longo deste tutorial, você aprendeu a criar apresentações do PowerPoint co
 - [Teste grátis](https://releases.aspose.com/slides/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

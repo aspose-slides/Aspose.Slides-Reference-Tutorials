@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิฮิสโทแกรมในสไลด์ Java
-
 
 ## การแนะนำแผนภูมิฮิสโทแกรมใน Java Slides โดยใช้ Aspose.Slides
 
@@ -120,11 +113,3 @@ finally
 ### ฉันสามารถปรับแต่งลักษณะของแผนภูมิฮิสโทแกรมได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งลักษณะของแผนภูมิ รวมถึงสี ป้ายกำกับ และแกน โดยใช้ Aspose.Slides API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

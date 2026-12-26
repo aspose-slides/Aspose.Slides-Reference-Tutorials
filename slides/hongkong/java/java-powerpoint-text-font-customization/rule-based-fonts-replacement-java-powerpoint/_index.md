@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中基於規則的字型替換
 
 ## 介紹
@@ -85,11 +79,3 @@ Aspose.Slides 提供 API 來以程式設計方式管理 PowerPoint 簡報中的�
 是的，Aspose.Slides 為 Java 應用程式提供強大的支持，實現 PowerPoint 文件的無縫整合和操作。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 如需更多資源、文件和支持，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

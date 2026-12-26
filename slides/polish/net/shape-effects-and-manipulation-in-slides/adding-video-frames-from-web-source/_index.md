@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek osadzania klatek wideo za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -83,11 +77,3 @@ Aplikacja Aspose.Slides jest regularnie aktualizowana w celu zachowania zgodnoś
 Tak, możesz osadzić wiele filmów, dodając dodatkowe klatki wideo do slajdu.
 ### Gdzie mogę znaleźć pomoc dotyczącą zapytań związanych z Aspose.Slides?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia społeczności i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir un format de date personnalisé sur l'axe des catégories dans Aspose.Slides Java | Guide de visualisation des données
 
 Dans un monde où les données sont omniprésentes, présenter clairement les informations est crucial pour une prise de décision efficace. Lors de la création de graphiques avec Aspose.Slides pour Java, personnaliser le format de date sur l'axe des abscisses peut améliorer considérablement la compréhension et la qualité de la présentation. Ce guide vous explique comment configurer un format de date personnalisé dans Aspose.Slides pour améliorer l'attrait visuel de vos diapositives et la clarté des données.
@@ -187,11 +182,3 @@ La personnalisation des formats de date peut être particulièrement utile dans 
 - **Calendrier du projet :** Mettre en évidence des délais ou des étapes spécifiques.
 
 En suivant ce guide, vous pourrez améliorer vos présentations avec des formats de date précis et visuellement attrayants en utilisant Aspose.Slides pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

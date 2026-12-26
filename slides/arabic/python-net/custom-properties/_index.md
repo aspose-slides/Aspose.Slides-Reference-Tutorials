@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint حول خصائص مخصصة لـ Aspose.Slides Python
 
 توفر دروسنا التعليمية حول الخصائص المخصصة إرشادات شاملة لإدارة بيانات التعريف الخاصة بالعروض التقديمية باستخدام Aspose.Slides في بايثون. توضح هذه الأدلة العملية كيفية إضافة خصائص المستندات القياسية والمخصصة وتحريرها واسترجاعها، وتنفيذ أنظمة تتبع المستندات، ودمج البيانات التعريفية مع الأنظمة الخارجية. يتضمن كل درس أمثلة برمجية كاملة لبايثون لحالات إدارة البيانات التعريفية الشائعة، مما يساعدك على بناء تطبيقات قوية تحافظ على المعلومات المهمة حول ملفات PowerPoint طوال دورة حياتها.
@@ -50,11 +45,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

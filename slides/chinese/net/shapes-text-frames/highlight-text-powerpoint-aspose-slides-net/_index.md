@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中突出显示文本：分步指南
 
 ## 介绍
@@ -139,11 +134,3 @@ textFrame.HighlightText("title", new Color(173, 216, 230)); // 浅蓝色
 - **免费试用**：从下载试用这些功能 [发布网站](https://releases。aspose.com/slides/net/).
 - **临时执照**：获得临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：参与讨论 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

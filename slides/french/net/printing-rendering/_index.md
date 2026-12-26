@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'impression et de rendu PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels d'impression et de rendu proposent des conseils complets pour convertir du contenu PowerPoint vers différents formats de sortie avec Aspose.Slides dans .NET. Ces guides pratiques expliquent comment générer des diapositives sous forme d'images, générer des impressions de haute qualité, créer des vignettes et contrôler la résolution et la qualité du rendu. Chaque tutoriel inclut des exemples complets de code C# pour des scénarios de rendu courants, vous aidant à créer des applications robustes capables de reproduire fidèlement les visuels de vos présentations sur différents supports de sortie.
@@ -44,11 +39,3 @@ Apprenez à définir efficacement les niveaux de zoom des diapositives et des no
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

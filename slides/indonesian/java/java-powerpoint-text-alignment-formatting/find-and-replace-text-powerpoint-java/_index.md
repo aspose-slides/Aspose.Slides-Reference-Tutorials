@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menemukan dan Mengganti Teks di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Jelajahi dokumentasi dan contoh yang komprehensif di [Dokumentasi Java Aspose.Sl
 Ya, Aspose.Slides mendukung berbagai format file PowerPoint, termasuk PPT, PPTX, dan lainnya.
 ### Dapatkah saya mencoba Aspose.Slides untuk Java sebelum membeli?
 Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

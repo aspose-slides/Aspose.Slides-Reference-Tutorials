@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 将 PowerPoint 幻灯片调整为 A4 尺寸：综合指南
 
 ## 介绍
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## 资源
 - **文档**：查看详细指南 [Aspose 文档](https://reference.aspose.com/slides/python-net/)
 - **下载 Aspose.Slides**：从获取最新版本 [Aspose的网站](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

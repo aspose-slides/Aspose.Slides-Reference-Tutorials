@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательских миниатюр измерений в Java с помощью Aspose.Slides
 
 ## Введение
@@ -171,11 +166,3 @@ A: Да, сохраняя соотношение сторон и выбирая 
 - **Бесплатная пробная версия**: Тестовые функции с [бесплатная пробная версия](https://releases.aspose.com/slides/java/).
 - **Временная лицензия**: Подайте заявку на расширенный доступ через [временные лицензии](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки**: Присоединяйтесь к обсуждениям и получайте помощь по [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

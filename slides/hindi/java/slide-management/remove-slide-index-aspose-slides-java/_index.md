@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ इंडेक्स द्वारा पावरपॉइंट स्लाइड कैसे निकालें
 
 ## परिचय
@@ -137,11 +132,3 @@ pres.save(outputDir + "modified_out.pptx", SaveFormat.Pptx);
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

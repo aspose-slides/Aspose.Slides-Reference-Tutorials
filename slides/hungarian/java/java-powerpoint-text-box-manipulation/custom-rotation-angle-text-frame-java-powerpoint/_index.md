@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni elforgatási szög szövegkerethez Java PowerPointban
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Az Aspose.Slides Java-hoz készült részletes dokumentációja elérhető. [itt
 Igen, az Aspose.Slides úgy lett kialakítva, hogy megfeleljen a PowerPoint-bemutatók létrehozásának és kezelésének vállalati szintű követelményeinek.
 ### Hogyan kaphatok támogatást az Aspose.Slides-hoz Java-ban?
 Technikai támogatásért és közösségi interakcióért látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

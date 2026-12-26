@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání hypertextových odkazů do snímků v .NET pomocí Aspose.Slides
-
 
 Ve světě digitálních prezentací je interaktivita klíčová. Přidání hypertextových odkazů do snímků může vaši prezentaci učinit poutavější a informativnější. Aspose.Slides for .NET je výkonná knihovna, která umožňuje programově vytvářet, upravovat a manipulovat s prezentacemi v PowerPointu. V tomto tutoriálu vám ukážeme, jak přidávat hypertextové odkazy do snímků pomocí Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides nabízí širokou škálu interaktivních funkcí, včetně akčn�
 ### 5. Je Aspose.Slides dostupný i pro jiné programovací jazyky?
 
 Ano, Aspose.Slides je k dispozici pro různé programovací jazyky, včetně Javy a Pythonu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

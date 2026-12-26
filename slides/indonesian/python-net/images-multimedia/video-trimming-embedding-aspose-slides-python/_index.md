@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memangkas & Menyisipkan Video di PowerPoint Menggunakan Aspose.Slides Python: Panduan Lengkap
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Kini Anda memiliki pengetahuan untuk memangkas dan menyematkan video ke dalam sl
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Terjunlah, jelajahi berbagai kemungkinan, dan tingkatkan presentasi Anda dengan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

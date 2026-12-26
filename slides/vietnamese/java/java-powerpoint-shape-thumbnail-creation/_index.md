@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình dạng và hình thu nhỏ cho PowerPoint Java
 
 ## Giới thiệu
@@ -60,11 +54,3 @@ Tìm hiểu cách tạo hình thu nhỏ ghi chú con SmartArt trong Java bằng 
  Tìm hiểu cách tạo Tóm tắt Phóng to trong PowerPoint bằng Aspose.Slides cho Java với hướng dẫn từng bước toàn diện này.
 ### [Tạo khung thu phóng trong PowerPoint](./create-zoom-frame-powerpoint/)
 Tìm hiểu cách tạo Khung Zoom hấp dẫn trong PowerPoint bằng Aspose.Slides for Java. Làm theo hướng dẫn của chúng tôi để thêm các thành phần tương tác vào bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

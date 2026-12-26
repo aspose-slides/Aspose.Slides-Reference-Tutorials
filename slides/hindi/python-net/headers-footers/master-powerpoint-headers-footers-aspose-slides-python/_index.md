@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में हेडर और फ़ुटर प्रबंधन में महारत हासिल करें
 
 आज के डिजिटल युग में, पेशेवर प्रस्तुतियाँ तैयार करना महत्वपूर्ण है। चाहे आप कोई व्यावसायिक पिच तैयार कर रहे हों या कोई शैक्षणिक व्याख्यान दे रहे हों, उचित हेडर और फ़ुटर के साथ पॉलिश की गई स्लाइड्स आवश्यक हैं। यह ट्यूटोरियल आपको PowerPoint नोट्स स्लाइड्स में हेडर और फ़ुटर को कुशलतापूर्वक प्रबंधित करने के लिए Aspose.Slides for Python का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **दस्तावेज़ीकरण:** [Aspose.Slides पायथन API संदर्भ](https://reference.aspose.com/slides/python-net/)
 - **डाउनलोड लाइब्रेरी:** [Aspose.Slides डाउनलोड](https://releases.aspose.com/slides/python-net/)
 - **क्रय लाइसेंस:** [Aspose.Slides खरीदें](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

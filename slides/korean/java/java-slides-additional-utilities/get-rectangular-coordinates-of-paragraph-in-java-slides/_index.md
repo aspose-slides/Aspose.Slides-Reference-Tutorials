@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 문단의 직사각형 좌표 가져오기
-
 
 ## Java용 Aspose.Slides에서 문단의 직교 좌표 검색 소개
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java에 대한 더 많은 코드 예제와 자세한 설명서
 ### Aspose.Slides for Java를 사용하려면 라이선스가 필요합니까?
 
 네, 일반적으로 프로덕션 환경에서 Aspose.Slides for Java를 사용하려면 유효한 라이선스가 필요합니다. Aspose 웹사이트에서 라이선스를 받을 수 있습니다. 하지만 테스트 및 평가 목적으로 체험판을 제공하는 경우도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

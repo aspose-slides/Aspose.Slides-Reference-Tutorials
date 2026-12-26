@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Header và Footer trong Notes với Aspose.Slides .NET
-
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn và nhiều thông tin là một kỹ năng quan trọng. Là một phần của quy trình này, bạn thường cần đưa tiêu đề và chân trang vào các slide ghi chú của mình để cung cấp thêm ngữ cảnh và thông tin. Aspose.Slides for .NET là một công cụ mạnh mẽ cho phép bạn quản lý cài đặt tiêu đề và chân trang trong các slide ghi chú một cách dễ dàng. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thực hiện điều này bằng Aspose.Slides for .NET.
 
@@ -128,11 +121,3 @@ Có, Aspose.Slides for .NET cung cấp nhiều tính năng để tạo, chỉnh 
 
 ### Có hỗ trợ kỹ thuật nào cho Aspose.Slides dành cho người dùng .NET không?
 Có, bạn có thể tìm thấy sự hỗ trợ và trợ giúp từ cộng đồng Aspose và các chuyên gia trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

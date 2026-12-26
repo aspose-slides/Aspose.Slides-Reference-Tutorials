@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで線の書式を設定する
 
 ## 導入
@@ -95,11 +89,3 @@ Aspose.Slides for Java は、開発者がプログラムによって PowerPoint 
 はい、無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
 ### より詳細なドキュメントはどこで見つかりますか?
 詳細な資料は、 [ドキュメントページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

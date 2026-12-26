@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit plošný graf v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -153,11 +148,3 @@ A5: Zkušební verze umožňuje otestovat všechny funkce, ale může do výstup
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou verzí](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

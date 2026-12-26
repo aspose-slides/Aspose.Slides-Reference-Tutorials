@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair áudio de slides do PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ R5: O Aspose.Slides para .NET é independente de plataforma, mas sempre verifiqu
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada de extração de áudio com o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

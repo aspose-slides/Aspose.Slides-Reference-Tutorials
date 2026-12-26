@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Căn giữa văn bản trong PPTX bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Sẵn sàng cải thiện trò chơi thuyết trình của bạn? Hãy thử áp
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu hành trình làm chủ các bài thuyết trình dạng slide với Aspose.Slides cho .NET và chứng kiến năng suất làm việc của bạn tăng vọt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

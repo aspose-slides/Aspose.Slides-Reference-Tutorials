@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh đoạn văn trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Khám phá tài liệu toàn diện và mẫu mã tại [Tài liệu Aspose.Slid
 Aspose.Slides hỗ trợ nhiều định dạng PowerPoint, đảm bảo khả năng tương thích giữa các phiên bản khác nhau.
 ### Tôi có thể dùng thử Aspose.Slides trước khi mua không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

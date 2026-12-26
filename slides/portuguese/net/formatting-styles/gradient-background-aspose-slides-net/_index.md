@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um fundo gradiente no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -145,11 +140,3 @@ Pronto para ir mais longe? Explore recursos adicionais e opções de personaliza
 - **Compra e teste gratuito:** [Compre ou experimente o Aspose.Slides gratuitamente](https://purchase.aspose.com/buy)
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose para Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

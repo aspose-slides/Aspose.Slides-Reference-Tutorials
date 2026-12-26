@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Orijinal Yazı Tiplerini Koruyarak Sunumu HTML'ye Dönüştürme
-
 
 ## Java Slaytlarında Orijinal Yazı Tiplerini Koruyarak Sunumu HTML'ye Dönüştürmeye Giriş
 
@@ -119,11 +112,3 @@ Bu kod örneği PPTX dosyaları için tasarlanmıştır. Daha eski PPT dosyalar�
 ### HTML çıktısını nasıl daha fazla özelleştirebilirim?
 
 Keşfedebilirsiniz `HtmlOptions` Slayt boyutu, resim kalitesi ve daha fazlası gibi HTML çıktısının çeşitli yönlerini özelleştirmek için kullanılan sınıf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,11 +73,6 @@ url: /ko/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java 프레젠테이션에서 파이 차트 만들기
 
 ## 소개
@@ -255,12 +250,3 @@ A: Aspose.Slides를 데이터 소스(예: SQL 쿼리)와 통합하고 런타임�
 - [Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가 및 구성 방법](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides를 사용하여 Java 프레젠테이션에서 차트 만들기 및 사용자 정의](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Aspose.Slides Java로 프레젠테이션 만들기 및 구성 방법: 단계별 가이드](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

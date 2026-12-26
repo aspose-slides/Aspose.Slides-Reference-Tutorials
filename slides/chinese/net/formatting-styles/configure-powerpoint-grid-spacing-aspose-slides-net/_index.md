@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自动化 PowerPoint 网格间距配置
 
 ## 介绍
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **支持论坛：** 访问社区帮助和解决方案。
 
 本教程旨在帮助您尽可能流畅地配置 PowerPoint 演示文稿。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

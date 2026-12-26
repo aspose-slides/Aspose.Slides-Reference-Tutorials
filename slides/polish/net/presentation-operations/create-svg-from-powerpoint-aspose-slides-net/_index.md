@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj slajdy programu PowerPoint do formatu SVG za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -188,11 +183,3 @@ Gotowy, aby zacząć tworzyć SVG z prezentacji? Zanurz się i odkryj potężne 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do efektywnego wykorzystania Aspose.Slides dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

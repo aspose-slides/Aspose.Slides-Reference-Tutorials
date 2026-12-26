@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree miniaturas de diapositivas de PowerPoint fácilmente con Aspose.Slides para .NET
 
 ## Introducción
@@ -173,11 +168,3 @@ A5: Sí, es necesaria una licencia válida para acceder a todas las funciones m�
 - **Compra**:Para necesidades de licencias, visite [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Explore las opciones de prueba en [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/) y obtener una licencia temporal a través de [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para consultas, diríjase a la [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

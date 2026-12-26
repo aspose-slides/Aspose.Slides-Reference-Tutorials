@@ -49,10 +49,6 @@ url: /hi/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: Java के साथ PowerPoint में डायनामिक स्टॉक चार्ट बनाएं
 
 ## परिचय
@@ -405,11 +401,3 @@ A: नवीनतम संस्करण हमेशा Maven Central पर
 - [aspose slides maven डिपेंडेंसी: Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint चार्ट Java बनाएं – Aspose.Slides का उपयोग करके चार्ट के साथ प्रस्तुतियों को सहेजें](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose Slides Java के साथ PowerPoint चार्ट्स बनाएं और फॉर्मेट करें](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

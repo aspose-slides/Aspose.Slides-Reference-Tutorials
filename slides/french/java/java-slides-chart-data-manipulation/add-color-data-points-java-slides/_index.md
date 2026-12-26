@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter de la couleur aux points de données dans les diapositives Java
-
 
 ## Introduction à l'ajout de couleur aux points de données dans les diapositives Java
 
@@ -125,11 +118,3 @@ Oui, vous pouvez personnaliser divers aspects du graphique, notamment les police
 ### Où puis-je trouver plus d'exemples et de documentation ?
 
 Vous pouvez trouver plus d'exemples et une documentation détaillée sur l'utilisation d'Aspose.Slides pour Java sur le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) site web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

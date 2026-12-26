@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint में तालिकाएँ बनाएँ और फ़ॉर्मेट करें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Slides और बड़ी प्रस्तुतियों के �
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। कोडिंग का आनंद लें, और Aspose.Slides for Java के साथ अपने PowerPoint प्रेजेंटेशन को बेहतर बनाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /hu/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák automatizálás mestere az Aspose.Slides Java-val
 
 ## Bevezetés
@@ -308,12 +303,3 @@ A: Igen, használja a `Slide.getThumbnail()` metódust, amely minden diát PNG, 
 - [Batch Process PowerPoint Java - Tutorials for Aspose.Slides](/slides/java/batch-processing/)
 - [Create Presentation Programmatically in Java - Automate PowerPoint Transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

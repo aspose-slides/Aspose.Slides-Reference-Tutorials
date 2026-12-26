@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte víceúrovňové odrážky v PowerPointu v Javě
 
 ## Zavedení
@@ -117,11 +111,3 @@ Aspose.Slides generuje prezentace kompatibilní s aplikací Microsoft PowerPoint
 Ano, Aspose.Slides poskytuje API pro automatizaci vytváření, úprav a manipulace s prezentacemi v PowerPointu.
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu od komunity a odborníků Aspose.Slides můžete získat na adrese [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

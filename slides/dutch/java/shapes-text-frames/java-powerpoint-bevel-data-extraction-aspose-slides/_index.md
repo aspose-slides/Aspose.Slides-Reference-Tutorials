@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint-manipulatie onder de knie krijgen: gegevens over vormafschuiningen extraheren met Aspose.Slides
 
 ## Invoering
@@ -31,7 +26,6 @@ Laten we nu naar de vereisten gaan voordat we ingaan op de implementatiedetails.
 Om deze functie te implementeren, hebt u het volgende nodig:
 - **Aspose.Slides voor Java**: Een krachtige bibliotheek die speciaal is ontworpen voor het beheren van PowerPoint-bestanden. De versie die in deze tutorial wordt gebruikt is `25.4` met een `jdk16` classificator.
   
-
 ### Vereisten voor omgevingsinstellingen
 
 Zorg ervoor dat u de volgende instellingen op uw computer hebt:
@@ -190,11 +184,3 @@ A: Hoewel ze krachtig zijn, worden bepaalde complexe effecten of aangepaste anim
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

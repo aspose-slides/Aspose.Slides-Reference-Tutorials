@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création et la personnalisation de tableaux dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -204,11 +199,3 @@ Prêt à aller plus loin ? Testez ces fonctionnalités dans votre prochain proj
 ## Ressources
 - [Documentation officielle d'Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Page produit Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /fr/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels complets Aspose.Slides pour le développement PowerPoint
 
 Si vous cherchez à automatiser les fichiers PowerPoint sans la surcharge de Microsoft Office, vous êtes au bon endroit. Ce **tutoriel d'automatisation PowerPoint Aspose.Slides** vous guide à travers la création, la modification et la conversion de présentations sous .NET, Java et Python. Que vous construisiez un moteur de rapports, un générateur de diapositives basé sur le cloud ou une chaîne de traitement par lots, les exemples ci‑dessous vous montrent comment exploiter toute la puissance de l'API Aspose.Slides.
@@ -50,117 +44,21 @@ L'automatisation de la génération de présentations fait gagner des heures de 
 
 ## [Aspose.Slides pour .NET : API complète d'automatisation PowerPoint](./net/)
 
-{{% alert color="primary" %}}
-Plongez dans nos tutoriels complets Aspose.Slides pour .NET et maîtrisez le développement PowerPoint en C#. Ces guides détaillés vous accompagnent à travers des tâches essentielles telles que la création de présentations professionnelles, la manipulation de diapositives et de contenu, la mise en œuvre de graphiques complexes et la conversion entre plusieurs formats. Avec des exemples de code clairs et des explications pratiques, vous apprendrez rapidement à automatiser les flux de travail de présentation, générer des rapports et créer des applications PowerPoint dynamiques. Parfait pour les développeurs de tous niveaux, ces tutoriels vous aideront à exploiter tout le potentiel d'Aspose.Slides dans vos projets .NET.
-{{% /alert %}}
+> [!NOTE]
+> Plongez dans nos tutoriels complets Aspose.Slides pour .NET et maîtrisez le développement PowerPoint en C#. Ces guides détaillés vous accompagnent à travers des tâches essentielles telles que la création de présentations professionnelles, la manipulation de diapositives et de contenu, la mise en œuvre de graphiques complexes et la conversion entre plusieurs formats. Avec des exemples de code clairs et des explications pratiques, vous apprendrez rapidement à automatiser les flux de travail de présentation, générer des rapports et créer des applications PowerPoint dynamiques. Parfait pour les développeurs de tous niveaux, ces tutoriels vous aideront à exploiter tout le potentiel d'Aspose.Slides dans vos projets .NET.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Maîtriser les tableaux dans PowerPoint avec Aspose.Slides pour .NET](./net/tables/)
 Apprenez à créer, formater et gérer les tableaux dans PowerPoint avec notre guide détaillé. Améliorez vos présentations avec des données et des visuels organisés.
 
-{{< tutorial-card link="./net/tables/add-image-inside-table-cell/" title="Adding Images to Table Cells in PowerPoint with Aspose.Slides" imgSrc="./net/tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/merge-cell/" title="Create and Format Tables in PowerPoint with Aspose.Slides" imgSrc="./net/tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/standard-tables/" title="Create Standardized Tables in PowerPoint with Aspose.Slides" imgSrc="./net/tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/table-transparency/" title="Set Table Transparency in PowerPoint with Aspose.Slides" imgSrc="./net/tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/table-with-cell-borders/" title="Creating Tables with No Borders in PowerPoint Presentations" imgSrc="./net/tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/tables/vertically-align-text/" title="Creating Tables with Vertical Text in PowerPoint Presentations" imgSrc="./net/tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tutoriels professionnels de manipulation de formes PowerPoint](./net/shapes/)
 Apprenez à créer, personnaliser et animer des formes dans les présentations PowerPoint en utilisant Aspose.Slides pour .NET. Maîtrisez le formatage des formes, le groupement et les effets spéciaux.
 
-{{< tutorial-card link="./net/shapes/add-arrow-shaped-line/" title="Creating Custom Line Shapes in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/add-stretch-offset-for-image-fill/" title="Adding Images to PowerPoint Slides with Aspose.Slides" imgSrc="./net/shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/animations-on-shapes/" title="Creating Animated Text Effects in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/create-group-shape/" title="Create Group Shapes in PowerPoint with Aspose.Slides for .NET" imgSrc="./net/shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/create-zoom-frame/" title="Creating Zoom Frames in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/fill-shapes-gradient/" title="Creating Gradient Filled Ellipse Shapes in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/fill-shapes-picture/" title="Creating Shapes with Tiled Image Fill in PowerPoint using Aspose.Slides" imgSrc="./net/shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/format-lines/" title="Creating a Rectangle Shape with Custom Line Formatting in PowerPoint" imgSrc="./net/shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/formatted-ellipse/" title="Creating Elliptical Shapes in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/geometry-shape-add-segment/" title="Adding Segments to GeometryShape in PowerPoint Presentations" imgSrc="./net/shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/geometry-shape-remove-segment/" title="Modify Geometry Paths in PowerPoint Shapes with Aspose.Slides" imgSrc="./net/shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/rotating-shapes/" title="Creating and Rotating Rectangle Shapes in PowerPoint" imgSrc="./net/shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/shapes-alignment/" title="Aligning and Grouping Shapes in PowerPoint Presentations" imgSrc="./net/shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/shapes/tile-picture-fill-format/" title="Create Tiled Image Backgrounds in PowerPoint with Aspose.Slides" imgSrc="./net/shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tutoriels avancés de création de graphiques pour PowerPoint](./net/charts/)
 Apprenez à créer des visualisations de données professionnelles dans PowerPoint avec Aspose.Slides pour .NET. Guides étape par étape pour les graphiques circulaires, en colonnes, en lignes et personnalisés.
 
-{{< tutorial-card link="./net/charts/change-color-of-categories/" title="Customize Chart Data Point Colors in PowerPoint with Aspose.Slides" imgSrc="./net/charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/chart-marker-options-on-data-point/" title="Custom Image Markers in PowerPoint Line Charts with Aspose.Slides" imgSrc="./net/charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/chart-trend-lines/" title="Add Trend Lines to PowerPoint Charts Using Aspose.Slides" imgSrc="./net/charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/existing-chart/" title="Modifying Charts in PowerPoint with Aspose.Slides" imgSrc="./net/charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/multi-category-chart/" title="Creating Clustered Column Charts with Aspose.Slides" imgSrc="./net/charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/normal-charts/" title="Creating Custom Column Charts with Aspose.Slides for .NET" imgSrc="./net/charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/pie-chart/" title="Create a Pie Chart in PowerPoint Using Aspose.Slides" imgSrc="./net/charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/tree-map-chart/" title="Create a Treemap Chart in PowerPoint using Aspose.Slides" imgSrc="./net/charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Mise en forme professionnelle du texte dans les présentations PowerPoint](./net/text/)
 Maîtrisez la mise en forme du texte et la typographie dans PowerPoint grâce à des tutoriels complets sur les effets de texte, l'alignement, l'ombre, les colonnes et les puces en utilisant Aspose.Slides.
 
-{{< tutorial-card link="./net/text/add-columns-in-text-frame/" title="Creating Text Columns in PowerPoint with Aspose.Slides for .NET" imgSrc="./net/text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/animate-text-type/" title="Animate Text by Letter in PowerPoint with Aspose.Slides" imgSrc="./net/text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/apply-inner-shadow/" title="Create PowerPoint Presentations with TextBox in Aspose.Slides" imgSrc="./net/text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/apply-outer-shadow/" title="Create Text with Inner Shadow Effects in PowerPoint in Aspose.Slides" imgSrc="./net/text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/custom-rotation-angle-text-frame/" title="Rotating Chart Titles and Labels in PowerPoint with Aspose.Slides" imgSrc="./net/text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/end-para-graph-properties/" title="Creating PowerPoint Presentations with Formatted Text" imgSrc="./net/text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/font-family/" title="Creating Formatted Text Boxes in PowerPoint with Aspose.Slides" imgSrc="./net/text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/mutilevel-bullets/" title="Creating Multi-level Bullet Points in PowerPoint with Aspose.Slides" imgSrc="./net/text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/paragraph-bullets/" title="Creating Custom Bullet Points in PowerPoint Presentations" imgSrc="./net/text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/paragraphs-alignment/" title="Centering Text in PowerPoint Slides with Aspose.Slides" imgSrc="./net/text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/rotating-text/" title="Creating Vertical Text in PowerPoint Using Aspose.Slides" imgSrc="./net/text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/text/shadow-effects/" title="Adding Text with Shadow Effects in PowerPoint with Aspose.Slides" imgSrc="./net/text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Ressources de développement PowerPoint en vedette
 
 ### Fondamentaux .NET
@@ -222,9 +120,8 @@ Maîtrisez la mise en forme du texte et la typographie dans PowerPoint grâce à
 
 ## Aspose.Slides pour Java : API de présentation professionnelle pour les développeurs Java
 
-{{% alert color="primary" %}}
-Découvrez la puissance d'Aspose.Slides pour Java — une API d'automatisation PowerPoint complète conçue spécifiquement pour les développeurs Java. Nos tutoriels soigneusement élaborés offrent des instructions claires, étape par étape, pour créer, modifier et convertir des présentations dans les applications Java. De la manipulation de diapositives de base aux fonctionnalités avancées telles que les graphiques, les animations et l'intégration de données, ces tutoriels vous permettent de créer des solutions de présentation sophistiquées. Commencez dès aujourd'hui à implémenter des fonctionnalités PowerPoint professionnelles dans vos projets Java grâce à ces guides pratiques axés sur le code.
-{{% /alert %}}
+> [!NOTE]
+> Découvrez la puissance d'Aspose.Slides pour Java — une API d'automatisation PowerPoint complète conçue spécifiquement pour les développeurs Java. Nos tutoriels soigneusement élaborés offrent des instructions claires, étape par étape, pour créer, modifier et convertir des présentations dans les applications Java. De la manipulation de diapositives de base aux fonctionnalités avancées telles que les graphiques, les animations et l'intégration de données, ces tutoriels vous permettent de créer des solutions de présentation sophistiquées. Commencez dès aujourd'hui à implémenter des fonctionnalités PowerPoint professionnelles dans vos projets Java grâce à ces guides pratiques axés sur le code.
 
 ## Ressources essentielles pour le développement PowerPoint Java
 
@@ -280,9 +177,8 @@ Découvrez la puissance d'Aspose.Slides pour Java — une API d'automatisation P
 
 ## Aspose.Slides pour Python via .NET : bibliothèque PowerPoint professionnelle pour les développeurs Python
 
-{{% alert color="primary" %}}
-Explorez Aspose.Slides pour Python via .NET — une puissante bibliothèque d'automatisation PowerPoint qui apporte toutes les capacités d'Aspose.Slides aux développeurs Python. Nos tutoriels complets vous guident à travers la création, la modification et la conversion de présentations PowerPoint en utilisant la syntaxe Python familière. Apprenez à implémenter des diapositives professionnelles, des graphiques, des animations et du contenu multimédia avec des exemples faciles à suivre. Ces guides étape par étape vous aident à exploiter les fonctionnalités avancées de PowerPoint dans les applications Python sans nécessiter l'installation de Microsoft Office. Commencez dès aujourd'hui à créer des solutions de présentation sophistiquées en Python.
-{{% /alert %}}
+> [!NOTE]
+> Explorez Aspose.Slides pour Python via .NET — une puissante bibliothèque d'automatisation PowerPoint qui apporte toutes les capacités d'Aspose.Slides aux développeurs Python. Nos tutoriels complets vous guident à travers la création, la modification et la conversion de présentations PowerPoint en utilisant la syntaxe Python familière. Apprenez à implémenter des diapositives professionnelles, des graphiques, des animations et du contenu multimédia avec des exemples faciles à suivre. Ces guides étape par étape vous aident à exploiter les fonctionnalités avancées de PowerPoint dans les applications Python sans nécessiter l'installation de Microsoft Office. Commencez dès aujourd'hui à créer des solutions de présentation sophistiquées en Python.
 
 ## Ressources essentielles pour le développement PowerPoint Python
 
@@ -346,11 +242,3 @@ R : Utilisez les API de streaming et la classe `PresentationOptimizer` pour r�
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.Slides 24.12 pour .NET, Java et Python  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

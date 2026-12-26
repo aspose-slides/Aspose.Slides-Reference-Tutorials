@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kolumn tekstowych w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 Aspose.Slides for .NET oferuje potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak pracować z kolumnami tekstowymi w prezentacjach, umożliwiając tworzenie profesjonalnie wyglądających slajdów z tekstem, który przepływa przez wiele kolumn. Kolumny tekstowe są szczególnie przydatne do tworzenia układów w stylu newslettera, slajdów porównawczych lub dowolnej zawartości, która korzysta z układu kolumnowego.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/add-columns-in-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET oferuje potężne możliwości tworzenia i manipulowania 
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

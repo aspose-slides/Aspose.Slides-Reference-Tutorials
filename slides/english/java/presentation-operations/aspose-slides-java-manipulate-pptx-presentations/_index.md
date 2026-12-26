@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load, Manipulate, and Save PowerPoint Presentations Using Aspose.Slides Java
 
 In today's digital world, creating dynamic presentations is essential for business professionals, educators, and content creators alike. Editing PowerPoint files programmatically can be daunting without the right tools. This comprehensive guide will show you how to use Aspose.Slides Java to load, manipulate, and save PowerPoint presentations seamlessly.
@@ -176,11 +171,3 @@ Consider exploring more advanced features of Aspose.Slides such as animation eff
 - [Free Trial](https://releases.aspose.com/slides/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

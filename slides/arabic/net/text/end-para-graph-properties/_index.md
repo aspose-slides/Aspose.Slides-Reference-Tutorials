@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عروض PowerPoint بنص منسق
 
 Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة تُمكّن المطورين من إنشاء عروض PowerPoint التقديمية وتعديلها وتحويلها دون الحاجة إلى Microsoft PowerPoint. يوضح هذا المثال كيفية إنشاء عرض تقديمي بسيط يحتوي على شكل مستطيل مع فقرات نصية منسقة.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة ت
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. التثبيت عبر مدير حزمة NuGet:
@@ -53,11 +42,3 @@ Aspose.Slides for .NET هي واجهة برمجة تطبيقات فعّالة ت
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

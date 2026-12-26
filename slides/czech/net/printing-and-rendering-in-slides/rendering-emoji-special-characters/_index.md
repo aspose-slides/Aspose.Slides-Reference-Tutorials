@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování emoji a speciálních znaků v Aspose.Slides
 
 ## Zavedení
@@ -59,11 +53,3 @@ Ano, vyzkoušejte bezplatnou zkušební verzi [zde](https://releases.aspose.com/
 Připojte se ke komunitě Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) za pomoc a diskuzi.
 ### Mohu používat Aspose.Slides bez trvalé licence?
 Ano, získat dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/) pro krátkodobé užívání.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

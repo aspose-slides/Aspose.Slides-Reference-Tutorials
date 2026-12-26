@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание SVG с пользовательскими идентификаторами фигур в презентациях
-
 
 Хотите использовать мощь Aspose.Slides для .NET для создания файлов SVG с пользовательскими идентификаторами фигур? Вы в правильном месте! В этом пошаговом руководстве мы проведем вас через весь процесс, используя следующий фрагмент исходного кода. К концу вы будете хорошо подготовлены к созданию файлов SVG с пользовательскими идентификаторами фигур в своих презентациях.
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    Для получения дополнительной документации посетите [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
 
 Теперь идите вперед и исследуйте бесконечные возможности генерации SVG с Aspose.Slides для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

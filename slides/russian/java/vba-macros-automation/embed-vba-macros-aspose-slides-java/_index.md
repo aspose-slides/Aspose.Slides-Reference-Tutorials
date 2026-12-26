@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Внедрение макросов VBA в PowerPoint с помощью Aspose.Slides для Java
 
 В современной быстро меняющейся бизнес-среде автоматизация повторяющихся задач может значительно повысить производительность и сэкономить время. Один из эффективных способов добиться этого — встроить макросы Visual Basic for Applications (VBA) в слайды PowerPoint с помощью Aspose.Slides for Java. Это руководство проведет вас через процесс создания объекта презентации, добавления проектов VBA, их настройки с необходимыми ссылками и сохранения вашей окончательной презентации с поддержкой макросов в формате PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

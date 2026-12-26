@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie przejść slajdów w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -158,11 +153,3 @@ Eksperymentuj z różnymi typami przejść i poznaj dodatkowe funkcje Aspose.Sli
 - **Bezpłatna wersja próbna**:Testuj funkcje Aspose.Slides za pomocą [bezpłatny okres próbny](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy w [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Uzyskaj pomoc od społeczności na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

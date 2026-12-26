@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé přizpůsobení grafů v Aspose.Slides
-
 
 Vytváření vizuálně poutavých a informativních grafů je nezbytnou součástí prezentace dat v mnoha aplikacích. Aspose.Slides pro .NET poskytuje robustní nástroje pro přizpůsobení grafů, které vám umožňují doladit každý aspekt vašich grafů. V tomto tutoriálu prozkoumáme pokročilé techniky přizpůsobení grafů pomocí Aspose.Slides pro .NET.
 
@@ -312,11 +305,3 @@ Ano, Aspose.Slides pro .NET nabízí možnosti exportu prezentací s grafy do r�
 
 ### Kde najdu další návody a příklady pro Aspose.Slides pro .NET?
 Na Aspose.Slides najdete spoustu tutoriálů, příkladů kódu a dokumentace. [webové stránky](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

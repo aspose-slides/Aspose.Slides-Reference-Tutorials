@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Slayt Görünümü ve Düzen Düzenlemesi
 
-
 Yazılım geliştirme dünyasında, PowerPoint sunumlarını programatik olarak oluşturmak ve düzenlemek yaygın bir gerekliliktir. Aspose.Slides for .NET, geliştiricilerin PowerPoint dosyalarıyla sorunsuz bir şekilde çalışmasını sağlayan güçlü bir araç takımı sunar. Sunumlarla çalışmanın önemli bir yönü slayt görünümü ve düzen düzenlemesidir. Bu kılavuzda, adım adım talimatlar ve kod örnekleri sunarak slayt görünümlerini ve düzenlerini yönetmek için Aspose.Slides for .NET kullanma sürecini derinlemesine inceleyeceğiz.
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -140,12 +132,3 @@ Değiştirilen sunumu PPTX, PPT, PDF ve daha fazlası dahil olmak üzere çeşit
 ## Çözüm
 
 Aspose.Slides for .NET, PowerPoint sunumlarıyla programatik olarak çalışma sürecini basitleştirir. Bu kılavuzda, slayt görünümü ve düzen düzenlemesinin temel adımlarını inceledik. Sunumları yüklemekten slayt içeriğini özelleştirmeye kadar, Aspose.Slides geliştiricilerin dinamik ve ilgi çekici sunumları zahmetsizce oluşturmaları için sağlam bir araç takımı sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

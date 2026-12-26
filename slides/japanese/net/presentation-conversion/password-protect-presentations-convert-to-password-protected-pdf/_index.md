@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションをパスワード保護されたPDFに変換する
-
 
 今日のデジタル時代において、機密性の高いプレゼンテーションのセキュリティ確保は極めて重要です。PowerPointプレゼンテーションの機密性を確保する効果的な方法の一つは、パスワードで保護されたPDFに変換することです。Aspose.Slides for .NETを使えば、シームレスに実現できます。この包括的なガイドでは、Aspose.Slides for .NET APIを使用して、プレゼンテーションをパスワードで保護されたPDFに変換するプロセスを詳しく説明します。このチュートリアルを終える頃には、プレゼンテーションを簡単に保護するための知識とツールを習得できるでしょう。
 
@@ -85,11 +78,3 @@ Aspose.Slides for .NETは、以下の手順に従ってインストールでき�
 ### Aspose.Slides for .NET API ドキュメントにはどこでアクセスできますか?
 
 Aspose.Slides for .NETのドキュメントは以下からアクセスできます。 [ここ](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

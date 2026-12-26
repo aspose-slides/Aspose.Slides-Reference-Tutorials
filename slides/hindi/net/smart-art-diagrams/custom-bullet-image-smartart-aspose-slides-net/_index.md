@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके SmartArt में कस्टम बुलेट इमेज कैसे लागू करें
 
 ## परिचय
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET की शक्ति का लाभ उठाएँ और बेहतरीन प्रस्तुतियाँ बनाएँ तथा अपने संदेश को प्रभावी ढंग से संप्रेषित करें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση ενσωματωμένων ιδιοτήτων στο PowerPoint
 
 ## Εισαγωγή
@@ -73,11 +67,3 @@ presentation.save(dataDir + "DocumentProperties_out.pptx", SaveFormat.Pptx);
 Ενώ το Aspose.Slides παρέχει εκτεταμένες λειτουργίες, ορισμένες προηγμένες λειτουργίες ενδέχεται να έχουν περιορισμούς ανάλογα με τη μορφή και την έκδοση του PowerPoint.
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Slides;
 Ναι, μπορείτε να ζητήσετε βοήθεια και να συμμετάσχετε σε συζητήσεις σχετικά με το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

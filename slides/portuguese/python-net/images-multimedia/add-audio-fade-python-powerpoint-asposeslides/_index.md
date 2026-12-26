@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimore apresentações do PowerPoint: adicione fade in/out de áudio usando Aspose.Slides para Python
 
 ## Introdução
@@ -208,11 +203,3 @@ R5: Use o Aspose.Slides junto com bibliotecas como PyDub ou moviepy para manipul
 - **Download:** [Obtenha o Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Comprar:** [Compre uma licença](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece aqui](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

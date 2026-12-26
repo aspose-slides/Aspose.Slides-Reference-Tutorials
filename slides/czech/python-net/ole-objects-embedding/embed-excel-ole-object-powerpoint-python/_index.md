@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vložení Excelu jako objektu OLE v PowerPointu pomocí Pythonu
 
 ## Zavedení
@@ -162,11 +157,3 @@ A5: Aktualizujte zdrojový soubor aplikace Excel a znovu spusťte skript pro vkl
 - **Stáhnout**: [Aspose.Slides ke stažení](https://releases.aspose.com/slides/python-net/)
 - **Zakoupit licenci**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

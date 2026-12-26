@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentáció metaadatainak elérése jelszó nélkül az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -104,11 +99,3 @@ Ez a funkció lehetővé teszi a metaadatok jelszó nélküli lekérését a pre
    // Bemutatófájl megnyitása megadott betöltési beállításokkal
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

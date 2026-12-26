@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer notities diaweergave in Java Dia's
-
 
 ## Inleiding tot het converteren van notitiediaweergaven in Java-dia's met Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides is ontworpen om te werken met verschillende PowerPoint-formaten, i
 ### Waar kan ik meer codevoorbeelden en tutorials vinden voor Aspose.Slides voor Java?
 
 Je kunt een schat aan codevoorbeelden en tutorials vinden in de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)Lees de documentatie voor meer informatie over de mogelijkheden van deze krachtige bibliotheek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

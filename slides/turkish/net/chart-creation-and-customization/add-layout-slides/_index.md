@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunuma Düzen Slaytları Ekle
-
 
 Günümüzün dijital çağında, etkili bir sunum yapmak olmazsa olmaz bir beceridir. İyi yapılandırılmış ve görsel olarak çekici bir sunum, mesajınızı etkili bir şekilde iletebilir. Aspose.Slides for .NET, kısa sürede çarpıcı sunumlar oluşturmanıza yardımcı olabilecek güçlü bir araçtır. Bu adım adım kılavuzda, Aspose.Slides for .NET'i kullanarak sunumunuza düzen slaytları eklemeyi keşfedeceğiz. Süreci, takip etmesi kolay adımlara bölerek kavramları iyice kavramanızı sağlayacağız. Başlayalım!
 
@@ -112,11 +105,3 @@ Geçici lisans almak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](htt
 
 ### Aspose.Slides for .NET ile ilgili destek veya yardıma nereden ulaşabilirim?
 Herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa, Aspose.Slides for .NET forumunu ziyaret edebilirsiniz. [Aspose Topluluk Forumu](https://forum.aspose.com/)Topluluk, kullanıcı sorularını yanıtlamada aktif ve yardımseverdir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

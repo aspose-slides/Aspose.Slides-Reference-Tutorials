@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia passo a passo: Crie um gráfico de rosca com Aspose.Slides .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ Por fim, salve sua apresentação em um diretório especificado:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

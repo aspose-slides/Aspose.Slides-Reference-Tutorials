@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang PDF trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bản trình bày PowerPoint sang PDF trong Java Sử dụng Aspose.Slides cho Java
 
@@ -121,11 +114,3 @@ catch (Exception ex)
     ex.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

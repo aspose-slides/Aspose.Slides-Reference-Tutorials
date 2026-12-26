@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hiệu ứng động cho chuỗi biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Khám phá các tính năng khác của Aspose.Slides để tùy chỉnh thêm b
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu cải thiện bài thuyết trình của bạn ngay hôm nay với Aspose.Slides for Python và làm cho dữ liệu của bạn trở nên sống động!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betten Sie Schriftarten in PowerPoint-Präsentationen mit Aspose.Slides für Python ein
 
 ## Einführung
@@ -146,11 +141,3 @@ A5: Die Funktion zum Einbetten von Schriftarten ist spezifisch für Aspose.Slide
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen können Sie Ihre Fähigkeiten verbessern und das volle Potenzial von Aspose.Slides für Python ausschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

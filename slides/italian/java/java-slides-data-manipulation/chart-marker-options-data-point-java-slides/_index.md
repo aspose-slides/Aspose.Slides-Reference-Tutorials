@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opzioni dei marcatori del grafico sui punti dati nelle diapositive Java
-
 
 ## Introduzione alle opzioni dei marcatori dei grafici sui punti dati nelle diapositive Java
 
@@ -162,11 +155,3 @@ Sì, puoi personalizzare vari aspetti del grafico, tra cui titoli, assi, etichet
 ### Dove posso accedere alla documentazione e ai download di Aspose.Slides per Java?
 
 Puoi trovare la documentazione su [Qui](https://reference.aspose.com/slides/java/) e scarica la libreria su [Qui](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

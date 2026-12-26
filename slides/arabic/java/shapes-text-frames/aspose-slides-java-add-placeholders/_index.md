@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة عناصر نائبة إلى شرائح Java باستخدام Aspose.Slides: دليل شامل للمطورين
 
 ## مقدمة
@@ -187,11 +182,3 @@ A4: استكشف وثائق أو منتديات Aspose.Slides للحصول عل�
 ## موارد
 - **التوثيق**: [توثيق Aspose.Slides بلغة Java](https://reference.aspose.com/slides/java/)
 - **تحميل**: [احصل على Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

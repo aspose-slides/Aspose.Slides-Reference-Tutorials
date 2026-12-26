@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 주석 조작
-
 
 ## 소개
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET을 사용하여 부모 주석을 추가하여 인터랙�
 Aspose.Slides API를 사용하여 프레젠테이션에 깊이와 상호작용을 더하세요. .NET을 사용하여 슬라이드에 주석을 쉽게 추가하는 방법을 알아보세요. 참여도를 높이고 청중을 사로잡으세요.
 ### [현대적 댓글 관리](./modern-comments/)
 Aspose.Slides를 사용하여 현대적인 댓글 관리 기능으로 협업 및 피드백 프로세스를 개선하세요. 프레젠테이션에서 소통을 간소화하고 생산성을 극대화하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

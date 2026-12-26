@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين صورة كخلفية للشريحة باستخدام Aspose.Slides
-
 
 في عالم تصميم العروض التقديمية وأتمتتها، يُعد Aspose.Slides for .NET أداةً قويةً ومتعددة الاستخدامات تُمكّن المطورين من إدارة عروض PowerPoint التقديمية بسهولة. سواءً كنت تُنشئ تقارير مُخصصة، أو تُنشئ عروضًا تقديميةً رائعة، أو تُؤتمت إنشاء الشرائح، فإن Aspose.Slides for .NET أداةٌ قيّمة. في هذا الدليل المُفصّل، سنوضح لك كيفية تعيين صورة كخلفية للشرائح باستخدام هذه المكتبة الرائعة.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET مصمم أساسًا لبيئات Windows. بالنسب�
 ### 5. هل يوفر Aspose.Slides for .NET نسخة تجريبية؟
 
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Slides لـ .NET من موقع الويب على [هذا الرابط](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

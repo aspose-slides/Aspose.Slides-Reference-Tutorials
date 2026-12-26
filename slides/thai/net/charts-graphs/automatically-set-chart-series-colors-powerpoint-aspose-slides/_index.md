@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างชุดสีแผนภูมิอัตโนมัติใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ presentation.Save(outputDir + "AutomaticColor_out.pptx", SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะสามารถสร้างแผนภูมิที่มีสีสันและเป็นมืออาชีพในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

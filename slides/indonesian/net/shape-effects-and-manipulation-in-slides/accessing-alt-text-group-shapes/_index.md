@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Teks Alternatif dalam Bentuk Grup menggunakan Aspose.Slides
-
 
 Terkait pengelolaan dan manipulasi presentasi, Aspose.Slides for .NET menawarkan seperangkat alat yang hebat. Dalam artikel ini, kita akan membahas aspek khusus dari API ini - Mengakses Teks Alternatif dalam Bentuk Grup. Baik Anda pengembang berpengalaman atau baru mulai menggunakan Aspose.Slides, panduan komprehensif ini akan memandu Anda melalui prosesnya, dengan memberikan petunjuk langkah demi langkah dan contoh kode. Pada akhirnya, Anda akan memiliki pemahaman yang kuat tentang cara bekerja secara efektif dengan teks alternatif dalam bentuk grup menggunakan Aspose.Slides.
 
@@ -126,11 +119,3 @@ Anda dapat menggunakan pembaca layar atau alat pengujian aksesibilitas untuk men
 ### Apakah Aspose.Slides cocok untuk pemula dan pengembang berpengalaman?
 
 Ya, Aspose.Slides dirancang untuk memenuhi kebutuhan pengembang dari semua tingkat keterampilan. Pemula dapat mengikuti panduan langkah demi langkah yang disediakan dalam dokumentasi, sementara pengembang berpengalaman dapat memanfaatkan fitur-fiturnya yang canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

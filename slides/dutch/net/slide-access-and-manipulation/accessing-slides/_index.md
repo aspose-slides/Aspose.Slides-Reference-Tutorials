@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot dia's in Aspose.Slides
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -142,11 +135,3 @@ U kunt toegang krijgen tot sprekersnotities via de `NotesSlideManager` Klasse aa
 ### Is Aspose.Slides geschikt voor het maken van presentaties vanaf nul?
 
 Absoluut! Met Aspose.Slides kunt u nieuwe presentaties helemaal zelf maken, dia's toevoegen, lay-outs instellen en ze vullen met inhoud. Zo heeft u volledige controle over het presentatiecreatieproces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

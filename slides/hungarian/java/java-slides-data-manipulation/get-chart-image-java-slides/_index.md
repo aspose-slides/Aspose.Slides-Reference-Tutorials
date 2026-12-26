@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram képének beszerzése Java diákban
-
 
 ## Bevezetés a diagramkép lekéréséhez Java diákban
 
@@ -100,11 +93,3 @@ Igen, az Aspose.Slides Java-hoz használható kereskedelmi célokra. Olyan licen
 ### Elmenthetem a diagram képét más formátumban?
 
 Természetesen! A diagram képét különböző formátumokban, például JPEG vagy GIF formátumban mentheti el, ha megadja a megfelelő fájlkiterjesztést a `ImageIO.write` módszer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

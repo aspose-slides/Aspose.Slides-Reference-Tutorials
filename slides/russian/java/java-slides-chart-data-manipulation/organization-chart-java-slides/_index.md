@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Организационная диаграмма в слайдах Java
-
 
 ## Введение в создание организационной диаграммы в Java Slides с использованием Aspose.Slides
 
@@ -111,11 +104,3 @@ finally
 ### Возможно ли создать сложные организационные структуры с несколькими уровнями?
 
 Да, Aspose.Slides позволяет создавать сложные организационные структуры с несколькими уровнями, добавляя и упорядочивая фигуры в организационной схеме. Вы можете определить иерархические отношения между фигурами для представления желаемой структуры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

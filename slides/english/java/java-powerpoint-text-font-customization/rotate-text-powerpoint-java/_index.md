@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-text-font-customization/rotate-text-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotate Text in PowerPoint using Java
 
 ## Introduction
@@ -83,11 +77,3 @@ You can download a free trial of Aspose.Slides from [here](https://releases.aspo
 For detailed documentation, visit [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/). You can also get support from the community at [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
 ### How do I obtain a temporary license for Aspose.Slides?
 You can obtain a temporary license from [here](https://purchase.aspose.com/temporary-license/) to evaluate Aspose.Slides without limitations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

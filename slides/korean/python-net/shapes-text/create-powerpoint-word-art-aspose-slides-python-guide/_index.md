@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 멋진 PowerPoint 워드 아트 만들기: 단계별 가이드
 
 오늘날의 디지털 시대에 시각적으로 매력적인 프레젠테이션을 만드는 것은 눈에 띄기 위해 매우 중요합니다. 비즈니스 전문가, 교육자, 또는 창의적인 열정을 가진 사람이라면 프레젠테이션 디자인을 완벽하게 숙지하는 것이 메시지 전달력을 높이는 데 도움이 될 수 있습니다. 이 가이드에서는 Aspose.Slides for Python 라이브러리를 활용하여 역동적이고 세련된 파워포인트 워드 아트를 제작하는 방법을 소개합니다. 이 강력한 라이브러리를 활용하여 매력적인 텍스트 효과를 더해 보세요.
@@ -202,11 +197,3 @@ A: pip를 사용하여 설치하세요 `pip install aspose.slides`.
 
 **질문: 그림자 효과의 색상을 바꿀 수 있나요?**
 A: 물론입니다! 그림자의 색상을 사용자 정의하세요. `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

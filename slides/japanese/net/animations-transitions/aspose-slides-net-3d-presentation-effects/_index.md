@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で 3D プレゼンテーション効果をマスターする
 ## 導入
 魅力的な3D効果でプレゼンテーションのレベルアップを図りたいとお考えですか？Aspose.Slides for .NETを使えば、開発者はPowerPointファイル内の図形に複雑な3D回転を簡単に適用できます。この包括的なガイドは、Aspose.Slidesの3D機能を活用して、ダイナミックで視覚的に魅力的なプレゼンテーションを作成するのに役立ちます。
@@ -153,11 +148,3 @@ Aspose.Slides for .NET を使って、魅力的な 3D 回転効果を適用で�
 - **無料トライアル**トライアルを開始 [Asposeのリリースサイト](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license).
 - **サポートフォーラム**Asposeのディスカッションに参加したり、質問したりしてください [サポートフォーラム](https://forum。aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

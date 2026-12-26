@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать многоуровневые маркированные списки в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -197,11 +192,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/MultilevelBullet.pptx", SaveFormat.Pptx); // У
 - **Форум поддержки:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Готовы вывести свои презентации на новый уровень? Погрузитесь в Aspose.Slides для .NET и начните творить уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création de graphiques radar dans les diapositives Java
-
 
 ## Introduction à la création d'un graphique radar en Java (diapositives)
 
@@ -276,11 +269,3 @@ Reportez-vous à l’« Étape 5 » pour personnaliser les étiquettes et le 
 ### Comment enregistrer le graphique dans un format de fichier différent ?
 
 Vous pouvez modifier le format de sortie en modifiant l'extension du fichier dans le `outPath` variable et en utilisant le `SaveFormat`Par exemple, pour enregistrer au format PDF, utilisez `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

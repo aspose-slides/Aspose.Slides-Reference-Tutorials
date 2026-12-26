@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμμόρφωση με τη μετατροπή σε PDF σε διαφάνειες Java
-
 
 ## Εισαγωγή στη συμμόρφωση με τη μετατροπή σε PDF σε διαφάνειες Java
 
@@ -122,11 +115,3 @@ try {
 ## Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με τη συμμόρφωση με το Aspose.Slides για Java και PDF;
 
 Για πιο λεπτομερείς πληροφορίες σχετικά με το Aspose.Slides για Java και τις δυνατότητές του, συμπεριλαμβανομένων των ρυθμίσεων συμμόρφωσης με PDF, μπορείτε να ανατρέξετε στην τεκμηρίωση στο [Aspose.Slides για αναφορά API Java](https://reference.aspose.com/slides/java/)Επιπλέον, μπορείτε να εξερευνήσετε παραδείγματα κώδικα και εκπαιδευτικά βίντεο για να βελτιώσετε περαιτέρω τις γνώσεις σας σχετικά με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

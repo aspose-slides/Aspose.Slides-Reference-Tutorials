@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập màu lát biểu đồ tròn tự động trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Màu lát Biểu đồ hình tròn Tự động trong Java Slides
 
@@ -206,11 +199,3 @@ chart.getChartTitle().getTextFrameForOverriding().getParagraphs().get_Item(0).ge
 ```
 
 Bạn có thể điều chỉnh kích thước phông chữ, độ đậm và kiểu chữ nghiêng tùy theo nhu cầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

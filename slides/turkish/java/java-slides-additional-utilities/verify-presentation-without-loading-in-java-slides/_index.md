@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Yüklemeden Sunumu Doğrula
-
 
 ## Java Slaytlarında Yükleme Olmadan Sunumu Doğrulamaya Giriş
 
@@ -88,11 +81,3 @@ Kesinlikle! Aspose.Slides for Java, slaytları oluşturma, düzenleme, dönüşt
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgelere ve kaynaklara şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/slides/java/)Bu dokümantasyon API'yi ve işlevlerini anlamanıza yardımcı olacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

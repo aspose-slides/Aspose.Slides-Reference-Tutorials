@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videókeret hozzáadása a PowerPointban
 
 ## Bevezetés
@@ -68,11 +62,3 @@ A videoképkocka méreteit és koordinátáit testreszabhatja a paraméterek mó
 Igen, a lejátszási módot és a videoképkocka hangerejét a saját preferenciái szerint állíthatja be.
 ### Hol találok további támogatást és forrásokat az Aspose.Slides-hez?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítségért, dokumentációért és közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

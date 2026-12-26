@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa rektangel i PowerPoint med Aspose.Slides .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -199,11 +194,3 @@ Testa dessa tekniker i ditt nästa projekt och se hur automatisering kan göra s
 - **Gratis provperiod**: [Skaffa en gratis provperiod av Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

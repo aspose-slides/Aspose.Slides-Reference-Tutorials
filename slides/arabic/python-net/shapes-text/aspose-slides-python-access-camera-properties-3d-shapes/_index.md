@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الوصول إلى خصائص الكاميرا للأشكال ثلاثية الأبعاد وعرضها باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -143,11 +138,3 @@ print("Zoom: " + str(three_d_effective_data.camera.zoom))
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا لاستكشاف الميزات المتقدمة وتطبيقها باستخدام Aspose.Slides في بايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

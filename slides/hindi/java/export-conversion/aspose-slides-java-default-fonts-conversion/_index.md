@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: डिफ़ॉल्ट फ़ॉन्ट सेट करना और प्रस्तुतियाँ परिवर्तित करना
 
 ## परिचय
@@ -206,11 +201,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ अपनी यात्रा शुरू करें और आज ही अपनी प्रस्तुति क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

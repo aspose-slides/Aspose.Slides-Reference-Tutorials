@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中从轴获取值和单位比例
-
 
 ## Java 幻灯片中从轴获取值和单位比例的介绍
 
@@ -130,11 +123,3 @@ Aspose.Slides for Java 定期更新以支持最新的 Java 版本，确保与最
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多资源和文档？
 
 您可以在 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 网站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

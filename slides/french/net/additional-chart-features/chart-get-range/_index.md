@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment obtenir une plage de données de graphique dans Aspose.Slides pour .NET
-
 
 Vous souhaitez extraire la plage de données d'un graphique de votre présentation PowerPoint avec Aspose.Slides pour .NET ? Vous êtes au bon endroit. Ce guide étape par étape vous guidera pas à pas pour obtenir la plage de données de votre graphique. Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de travailler avec des documents PowerPoint par programmation. Obtenir la plage de données d'un graphique n'est qu'une des nombreuses tâches qu'elle peut vous aider à accomplir.
 
@@ -101,11 +94,3 @@ Vous pouvez demander une licence temporaire auprès de [ici](https://purchase.as
 
 ### Quels types d’options d’assistance sont disponibles pour les utilisateurs d’Aspose.Slides pour .NET ?
 Vous pouvez obtenir du soutien et de l'aide de la communauté Aspose sur leur [forum d'assistance](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

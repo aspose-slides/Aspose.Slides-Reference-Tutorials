@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint PPT เป็น TIFF ด้วย Notes โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -141,11 +136,3 @@ A: ใช่ คุณสามารถปรับตำแหน่งโน�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถจัดการและแจกจ่ายงานนำเสนอด้วย Aspose.Slides สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

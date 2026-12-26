@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิ Box และ Whisker ใน Python โดยใช้ Aspose.Slides
 
 ## วิธีการสร้างแผนภูมิกล่องและหนวดโดยใช้ Aspose.Slides สำหรับ Python
@@ -221,11 +216,3 @@ def setup_presentation():
 - **ปรับปรุงการป้อนข้อมูล:** ตรวจสอบให้แน่ใจว่าชุดข้อมูลของคุณสะอาดและมีโครงสร้างที่ดีก่อนที่จะสร้างแผนภูมิเพื่อหลีกเลี่ยงข้อผิดพลาดในระหว่างการแสดงภาพ
 - **ปรับแต่งแผนภูมิให้เหมาะสม:** ใช้ตัวเลือกการปรับแต่งของ Aspose.Slides อย่างชาญฉลาดเพื่อปรับปรุงการอ่านแผนภูมิโดยไม่ทำให้การนำเสนอมีองค์ประกอบมากเกินไป
 - **ทำให้งานซ้ำๆ เป็นแบบอัตโนมัติ:** ใช้ประโยชน์จากสคริปต์ Python เพื่อทำให้การทำงานซ้ำๆ เช่น การจัดรูปแบบข้อมูลและการสร้างแผนภูมิเป็นแบบอัตโนมัติ ช่วยประหยัดเวลาและลดข้อผิดพลาด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 간단한 슬라이드 전환을 구현하는 방법
 
 ## 소개
@@ -140,11 +135,3 @@ Aspose.Slides는 대부분의 최신 버전의 Microsoft PowerPoint에서 작동
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이 종합 가이드는 Aspose.Slides for Python을 시작하고 눈길을 사로잡는 프레젠테이션을 제작하는 데 필요한 모든 것을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

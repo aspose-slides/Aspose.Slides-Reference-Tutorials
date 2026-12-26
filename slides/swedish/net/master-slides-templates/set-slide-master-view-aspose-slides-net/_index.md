@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in bildmallsvyn i PPTX med Aspose.Slides .NET: En omfattande guide
 
 ## Introduktion
@@ -155,11 +150,3 @@ Slå in din kod i try-catch-block för att hantera potentiella fel på ett smidi
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du nu redo att utnyttja kraften i Aspose.Slides för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

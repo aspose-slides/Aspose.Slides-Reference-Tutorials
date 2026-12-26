@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera med XPS-alternativ i Java Slides
-
 
 ## Introduktion till konvertering med XPS-alternativ i Java-presentationer
 
@@ -122,12 +115,3 @@ Absolut! Aspose.Slides för Java stöder en mängd olika exportformat, inklusive
 ### Hur hanterar jag undantag när jag använder Aspose.Slides för Java?
 
 För att hantera undantag kan du använda try-catch-block runt din kod när du arbetar med Aspose.Slides. Se dokumentationen för specifika riktlinjer för undantagshantering.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

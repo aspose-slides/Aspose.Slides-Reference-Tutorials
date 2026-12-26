@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn từng bước để tạo và định dạng bài thuyết trình bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -228,11 +223,3 @@ Sau đây là một số tình huống thực tế mà Aspose.Slides for Java c�
 1. **Tạo báo cáo tự động**: Tự động tạo và phân phối báo cáo với dữ liệu động.
 2. **Công cụ giáo dục**: Phát triển các ứng dụng tạo ra các bài thuyết trình tùy chỉnh cho mục đích giáo dục.
 3. **Chiến dịch tiếp thị**: Thiết kế bài thuyết trình hấp dẫn về mặt thị giác để hỗ trợ các nỗ lực tiếp thị.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

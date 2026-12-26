@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заливка фигур сплошным цветом в PowerPoint
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Slides for Java — мощная библиотека для работы
 Да, вы можете загрузить бесплатную пробную версию с сайта [Сайт Aspose](https://releases.aspose.com/).
 ### Где я могу найти дополнительную документацию и поддержку?
 Подробная документация доступна на [Сайт Aspose](https://reference.aspose.com/slides/java/), и вы можете обратиться за поддержкой по адресу [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

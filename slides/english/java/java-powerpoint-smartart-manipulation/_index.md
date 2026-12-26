@@ -7,14 +7,7 @@ weight: 32
 url: /java/java-powerpoint-smartart-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt Manipulation
-
 
 ## Introduction
 
@@ -79,11 +72,3 @@ Master organizing chart layout types in SmartArt using Java with Aspose.Slides, 
 Learn how to remove nodes from SmartArt in PowerPoint presentations using Aspose.Slides for Java efficiently and programmatically.
 ### [Remove Node at Specific Position in SmartArt](./remove-node-specific-position-smartart-java/)
 Learn how to remove a node at a specific position within SmartArt using Aspose.Slides for Java. Enhance presentation customization effortlessly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

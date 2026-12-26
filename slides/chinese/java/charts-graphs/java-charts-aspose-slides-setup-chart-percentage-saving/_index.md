@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 演示文稿中创建和自定义图表
 
 ## 介绍
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **内存管理**：处理 `Presentation` 对象以释放资源。
 - **优化图表加载**：如果可能，仅将必要的图表元素加载到内存中。
 - **批处理**：处理多个演示文稿时，请考虑分批处理以有效管理资源消耗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

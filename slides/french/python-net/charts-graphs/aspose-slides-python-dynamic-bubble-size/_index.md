@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les tailles de bulles dynamiques dans les graphiques PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -168,12 +163,3 @@ Pour en savoir plus, plongez dans le [Documentation Aspose.Slides](https://refer
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage avec Aspose.Slides pour Python et commencez à créer des présentations dynamiques dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

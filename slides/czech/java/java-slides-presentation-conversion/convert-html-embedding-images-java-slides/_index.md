@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML a vkládání obrázků do Java Slides
-
 
 ## Úvod do převodu HTML a vkládání obrázků do Java Slides
 
@@ -133,12 +126,3 @@ Ano, šablonu HTML si můžete přizpůsobit úpravou souborů HTML a CSS vygene
 ### Jak mám řešit chyby během konverze?
 
 Kód převodu můžete zabalit do bloku try-catch pro zpracování výjimek, které mohou nastat během procesu převodu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

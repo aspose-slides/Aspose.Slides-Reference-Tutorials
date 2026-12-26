@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Achsenskala des Diagramms mit TimeUnitType in Aspose.Slides .NET für die zeitbasierte Datenvisualisierung fest
 
 ## Einführung
@@ -154,11 +149,3 @@ Experimentieren Sie mit verschiedenen `TimeUnitType` Werte und erkunden Sie zus�
 - **Kostenlose Testversion:** [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) 
 
 Nachdem Sie nun ein solides Verständnis für das Festlegen von Diagrammachsenskalen mit TimeUnitType in Aspose.Slides für .NET haben, können Sie dieses Wissen in Ihren Projekten umsetzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videófeliratok hozzáadása és eltávolítása PowerPointban Java és Aspose.Slides használatával
 
 ## Bevezetés
@@ -191,11 +186,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Alkalmazd ezeket a 
 
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-animation-shape-manipulation/add-animations-to-shapes-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Animations to Shapes in PowerPoint
 
 ## Introduction
@@ -116,11 +110,3 @@ Aspose.Slides supports Java SE 6 and above.
 You can add different animations to multiple shapes by repeating the steps for each shape and specifying different effects as needed.
 ### Where can I find more examples and documentation?
 Check out the [documentation](https://reference.aspose.com/slides/java/) and [support forum](https://forum.aspose.com/c/slides/11) for more examples and help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

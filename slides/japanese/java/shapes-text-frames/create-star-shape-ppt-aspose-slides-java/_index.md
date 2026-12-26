@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でカスタムの星型図形を作成する
 ## 導入
 視覚的に魅力的なPowerPointプレゼンテーションを作成するには、注目を集め、メッセージを効果的に伝えるカスタムシェイプが必要になることがよくあります。Javaを使用してスライドにユニークな星型のパスを組み込みたい場合は、このチュートリアルで強力なAspose.Slidesライブラリを使用して手順を説明します。
@@ -164,11 +159,3 @@ A3: スライドをループする `pres.getSlides()` 星型が必要なスラ�
 
 **Q4: 星形の色を変更するにはどうすればよいですか?**
 A4: 図形を作成した後、Aspose.Slides の塗りつぶし形式設定を使用して色とスタイルをカスタマイズします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

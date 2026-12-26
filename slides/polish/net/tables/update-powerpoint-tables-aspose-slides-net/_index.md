@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne aktualizowanie tabel programu PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -171,11 +166,3 @@ W tym samouczku dowiedziałeś się, jak wydajnie aktualizować tabele programu 
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 W tym samouczku znajdziesz kompleksowy przewodnik po aktualizacji tabel programu PowerPoint za pomocą modułu Aspose.Slides w środowisku .NET, dzięki któremu będziesz mógł efektywnie zarządzać zawartością swojej prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

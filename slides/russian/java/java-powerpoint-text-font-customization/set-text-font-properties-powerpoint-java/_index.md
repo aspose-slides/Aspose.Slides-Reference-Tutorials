@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка свойств шрифта текста в PowerPoint с помощью Java
 
 ## Введение
@@ -93,11 +87,3 @@ if (presentation != null) {
 Да, Aspose.Slides позволяет экспортировать презентации в различные форматы, включая PDF.
 ### Где я могу найти дополнительную помощь и поддержку по Aspose.Slides?
 Посещать [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за поддержку и руководство сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

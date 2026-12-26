@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till bildpunkter i Aspose.Slides för Java: En omfattande guide
 
 ## Introduktion
@@ -221,11 +216,3 @@ Använd regelbundet `System.gc()` efter bearbetning av stora presentationer för
 - **Dokumentation:** [Aspose.Slides för Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner:** [Senaste utgåvorna](https://releases.aspose.com/slides/java/)
 - **Köpa:** Köp en fullständig licens [här](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PowerPoint'te Köprü Renklerini Özelleştirme
 
 ## giriiş
@@ -193,11 +188,3 @@ PowerPoint slaytlarınızı daha da özelleştirmek ve otomatikleştirmek için 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek, artık Aspose.Slides for .NET'i kullanarak PowerPoint sunumlarınızı canlı köprülerle zenginleştirebileceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

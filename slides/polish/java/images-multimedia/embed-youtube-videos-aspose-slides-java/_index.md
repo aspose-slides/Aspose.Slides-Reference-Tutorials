@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadź filmy z YouTube w programie PowerPoint za pomocą Aspose.Slides dla Java
 
 W dzisiejszej erze cyfrowej włączanie elementów multimedialnych, takich jak filmy, do prezentacji może znacznie zwiększyć zaangażowanie i zrozumienie odbiorców. Jeśli chcesz płynnie zintegrować filmy z YouTube ze slajdami programu PowerPoint za pomocą Aspose.Slides for Java, ten kompleksowy samouczek jest przeznaczony specjalnie dla Ciebie.
@@ -158,11 +153,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak osadzać filmy z YouTube w slaj
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/java/)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby wzbogacić swoje prezentacje o dynamiczną zawartość wideo przy użyciu Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة فقرات نقطية في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -97,11 +91,3 @@ if (pres != null) {
 نعم، يدعم Aspose.Slides إصدار Java 11 والإصدارات الأحدث.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 يزور [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) للحصول على أدلة وأمثلة شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

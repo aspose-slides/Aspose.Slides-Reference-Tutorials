@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la détection de formes de diapositives : recherche de formes par texte alternatif avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -164,11 +159,3 @@ R : Envisagez d’utiliser des API ou des intergiciels capables d’interagir a
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/net/)
 
 En maîtrisant ces compétences, vous pouvez améliorer considérablement vos capacités de gestion documentaire grâce à Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

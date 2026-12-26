@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vezetővonal színe Java diákban
-
 
 ## Bevezetés a vezető vonal színébe az Aspose.Slides Java-ban
 
@@ -124,11 +117,3 @@ Az Aspose.Slides for Java technikai támogatását az Aspose támogatási fórum
 ### Használhatom az Aspose.Slides for Java-t más Java könyvtárakkal és keretrendszerekkel?
 
 Igen, az Aspose.Slides Java-hoz integrálható más Java könyvtárakkal és keretrendszerekkel a projekt igényei szerint. Az Aspose.Slides API-kat biztosít a különféle PowerPoint-funkciókkal való együttműködéshez, lehetővé téve más eszközökkel és technológiákkal való kombinálását hatékony alkalmazások létrehozása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

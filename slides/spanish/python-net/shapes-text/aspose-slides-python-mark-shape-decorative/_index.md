@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo marcar formas como decorativas en Aspose.Slides para Python: una guía completa
 
 En el dinámico mundo de las presentaciones, controlar cada detalle es crucial. Ya sea que estés preparando diapositivas para una conferencia o una reunión de equipo, un contenido visualmente atractivo puede marcar la diferencia. Una función a menudo pasada por alto, pero muy potente en el diseño de presentaciones, es marcar ciertas formas como decorativas. Este tutorial te guiará en el uso de Aspose.Slides para Python para crear y marcar formas como decorativas sin problemas, mejorando la estética de tus diapositivas sin alterar su funcionalidad principal.
@@ -138,11 +133,3 @@ Aprendió a usar Aspose.Slides para Python para agregar y marcar formas como dec
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial tiene como objetivo proporcionar una comprensión completa del marcado de formas como decorativas con Aspose.Slides para Python. ¡Pruébalo y descubre cómo puede mejorar tus diseños de presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

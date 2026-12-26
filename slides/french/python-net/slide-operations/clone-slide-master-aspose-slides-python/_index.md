@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment cloner une diapositive avec un masque de diapositive à l'aide d'Aspose.Slides pour Python
 
 ## Introduction
@@ -162,11 +157,3 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose
 - **Essai gratuit**: Commencez par un essai gratuit pour tester les fonctionnalités sur [Téléchargements d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Permis temporaire**: Demander un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez le forum communautaire pour des questions et des discussions à [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodaj linię strzałki do programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zo
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

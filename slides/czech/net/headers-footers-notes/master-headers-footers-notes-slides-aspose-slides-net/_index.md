@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit záhlaví a zápatí v poznámkách pomocí Aspose.Slides pro .NET
 ## Zavedení
 Potřebujete nastavit záhlaví, zápatí, čísla snímků nebo datum a čas konzistentně na všech snímcích v prezentaci? S Aspose.Slides pro .NET se tento úkol stane bezproblémovým. Tento tutoriál vás provede konfigurací záhlaví a zápatí hlavního snímku s poznámkami pomocí jazyka C#. Ať už připravujete obchodní zprávy nebo vzdělávací materiály, zvládnutí těchto funkcí ušetří značné množství času.
@@ -140,11 +135,3 @@ Pro další čtení a nástroje:
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste se hlouběji ponořili do Aspose.Slides pro .NET a uvolnili jeho plný potenciál ve svých projektech. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

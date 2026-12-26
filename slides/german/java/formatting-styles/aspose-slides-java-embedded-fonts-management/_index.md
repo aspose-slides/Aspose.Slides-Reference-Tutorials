@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die eingebettete Schriftartverwaltung in PowerPoint mit Aspose.Slides Java
 
 ## Einführung
@@ -191,11 +186,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie eingebettete Schriftarten verwalte
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

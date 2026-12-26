@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come regolare la trasparenza dell'ombreggiatura del testo in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -36,7 +31,6 @@ Prima di iniziare a programmare, assicurati di quanto segue:
 - Un ambiente di sviluppo che supporta C#, come Visual Studio.
 - .NET Core o .NET Framework, a seconda delle esigenze del progetto.
   
-
 ### Prerequisiti di conoscenza
 - Conoscenza di base della programmazione C# e dei principi orientati agli oggetti.
 - L'esperienza di lavoro con file PowerPoint a livello di programmazione è vantaggiosa ma non obbligatoria.
@@ -83,11 +77,3 @@ Carica il file PowerPoint utilizzando Aspose.Slides per .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

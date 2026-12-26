@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-рендеринг в PowerPoint
 
 ## Введение
@@ -80,11 +74,3 @@ try {
 Хотя Aspose.Slides предлагает расширенные функции 3D-рендеринга, важно учитывать влияние на производительность, особенно при работе со сложными сценами или большими презентациями.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за помощь, документацию и поддержку сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

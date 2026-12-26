@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PowerPoint-diaminiaturen te genereren met Aspose.Slides voor Python
 
 ## Invoering
@@ -145,11 +140,3 @@ Voor verdere verkenning en ondersteuning:
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides voor Python en ontgrendel nieuwe mogelijkheden in uw presentatieprojecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

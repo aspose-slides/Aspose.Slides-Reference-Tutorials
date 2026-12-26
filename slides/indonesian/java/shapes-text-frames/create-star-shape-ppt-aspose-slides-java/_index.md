@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bentuk Bintang Kustom di PowerPoint Menggunakan Aspose.Slides untuk Java
 ## Perkenalan
 Membuat presentasi PowerPoint yang menarik secara visual sering kali melibatkan bentuk khusus yang menarik perhatian dan menyampaikan pesan Anda secara efektif. Jika Anda ingin memasukkan jalur berbentuk bintang yang unik ke dalam slide Anda menggunakan Java, tutorial ini akan memandu Anda melalui proses tersebut dengan pustaka Aspose.Slides yang canggih.
@@ -164,11 +159,3 @@ A3: Ulangi slide menggunakan `pres.getSlides()` dan terapkan logika yang sama un
 
 **Q4: Bagaimana cara mengubah warna bentuk bintang?**
 A4: Gunakan pengaturan format isian Aspose.Slides untuk menyesuaikan warna dan gaya setelah membuat bentuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

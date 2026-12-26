@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samengevoegde cellen in een PowerPoint-tabel identificeren met behulp van Java
 
 ## Invoering
@@ -75,11 +69,3 @@ Ja, u kunt een gratis proefversie verkrijgen van [hier](https://releases.aspose.
 De documentatie is te vinden [hier](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 Voor ondersteuning kunt u terecht op het Aspose.Slides forum [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

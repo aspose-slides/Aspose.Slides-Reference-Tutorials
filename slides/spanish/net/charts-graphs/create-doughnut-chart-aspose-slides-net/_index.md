@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía paso a paso: Crear un gráfico de anillos con Aspose.Slides .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ Por último, guarde su presentación en un directorio específico:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

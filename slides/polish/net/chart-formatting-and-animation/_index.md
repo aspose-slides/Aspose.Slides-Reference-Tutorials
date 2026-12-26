@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie i animacja wykresów
-
 
 ## Wstęp
 
@@ -43,11 +36,3 @@ Dowiedz się, jak dodawać wciągające animacje do elementów kategorii wykres�
 Dowiedz się, jak animować serie wykresów za pomocą Aspose.Slides dla .NET. Twórz dynamiczne prezentacje z angażującymi wizualizacjami danych.
 ### [Animowanie elementów serii na wykresie](./animating-series-elements/)
 Naucz się animować serie wykresów za pomocą Aspose.Slides dla .NET. Twórz angażujące prezentacje z dynamicznymi wizualizacjami. Przewodnik eksperta z przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

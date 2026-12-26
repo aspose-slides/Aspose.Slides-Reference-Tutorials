@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add and Format Multiple Paragraphs in PowerPoint Using Aspose.Slides for Python
 
 Creating dynamic and visually appealing PowerPoint presentations can be significantly enhanced by programmatically adding and formatting text. This tutorial guides you through using Aspose.Slides for Python to add multiple paragraphs with custom formatting to your slides, streamlining presentation creation or application integration.
@@ -182,11 +177,3 @@ A5: Use resource management techniques such as disposing of objects when they're
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://docs.aspose.com/slides/python/)
 - **GitHub Examples**: Explore code examples on Aspose's GitHub repository.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

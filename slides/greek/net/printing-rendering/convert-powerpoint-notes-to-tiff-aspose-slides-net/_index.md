@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε σημειώσεις PowerPoint σε TIFF χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ presentation.Save(outputDir + "/Notes_In_Tiff_out.tiff", SaveFormat.Tiff);
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε τη μετατροπή σημειώσεων PowerPoint σε εικόνες TIFF χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

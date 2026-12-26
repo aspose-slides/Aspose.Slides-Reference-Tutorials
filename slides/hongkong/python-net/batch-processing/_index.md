@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 的 PowerPoint 批次教學
 
 我們的批次教學向您展示如何使用 Python 中的 Aspose.Slides 有效地處理多個 PowerPoint 檔案。這些實用指南展示了處理簡報集合、實現工作流程自動化和建立可擴展文件處理系統的技術。每個教學課程都包含常見批次作業的完整 Python 程式碼範例，可協助您建立能夠以最佳效能和可靠性處理大量示範處理的強大應用程式。
@@ -29,11 +24,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات الرسم البياني الثانية للمخططات في شرائح Java
-
 
 ## مقدمة لخيارات الرسم البياني الثاني للمخططات في شرائح Java
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### كيف أقوم بتعيين موضع التقسيم في مخطط فطيرة؟
 
 يمكنك تعيين موضع التقسيم في مخطط دائري باستخدام `setPieSplitPosition` الطريقة. اضبط القيمة لتحديد الموضع المطلوب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

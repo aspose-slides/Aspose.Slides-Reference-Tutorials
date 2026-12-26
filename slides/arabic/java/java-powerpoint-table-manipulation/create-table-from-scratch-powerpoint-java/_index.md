@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول من الصفر في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Slides for Java هي مكتبة فعّالة للعمل مع ملفات P
 يعد Aspose.Slides متوافقًا مع Java SE 6 والإصدارات الأحدث.
 ### أين يمكنني العثور على وثائق Aspose.Slides؟
 الوثائق متاحة [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

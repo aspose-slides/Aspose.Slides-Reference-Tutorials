@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้รูปทรงทางเรขาคณิตใน Java ด้วย Aspose.Slides
 ## การแนะนำ
 การสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรมสามารถเป็นทรัพยากรที่มีประสิทธิภาพ โดยเฉพาะอย่างยิ่งเมื่อต้องสร้างการนำเสนออัตโนมัติหรือปรับแต่งสไลด์ ด้วย Aspose.Slides สำหรับ Java การเพิ่มรูปทรงที่ซับซ้อนจะกลายเป็นเรื่องราบรื่นและมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการในการเพิ่มและปรับเปลี่ยนรูปทรงทางเรขาคณิตในแอปพลิเคชัน Java ของคุณ
@@ -130,11 +125,3 @@ core pres.save("YOUR_OUTPUT_DIRECTORY/GeometryShapeAddSegment.pptx", SaveFormat.
 **5. ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java ได้ที่ไหน**
 เยี่ยม [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำที่ครอบคลุมและโค้ดตัวอย่าง
 เราหวังว่าคุณจะพบว่าบทช่วยสอนนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός τιμών ύψους τοπικής γραμματοσειράς στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -73,11 +67,3 @@ pres.save("YourOutputDirectory/SetLocalFontHeightValues.pptx", SaveFormat.Pptx);
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Slides για Java;
 Μπορείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة النص عموديًا في Java PowerPoint
 
 ## مقدمة
@@ -99,11 +93,3 @@ if (presentation != null) presentation.dispose();
 قم بزيارة [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) للحصول على أدلة شاملة ومراجع API وعينات التعليمات البرمجية.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides؟
 للحصول على المساعدة الفنية ودعم المجتمع، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

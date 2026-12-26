@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj obrazy osadzone w HTML w slajdach Java
-
 
 ## Wprowadzenie do konwersji obrazów osadzonych w HTML w slajdach Java
 
@@ -133,12 +126,3 @@ Tak, możesz dostosować szablon HTML, modyfikując pliki HTML i CSS wygenerowan
 ### Jak radzić sobie z błędami podczas konwersji?
 
 Kod konwersji można umieścić w bloku try-catch, aby obsłużyć wyjątki, które mogą wystąpić w trakcie procesu konwersji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA-macro's toevoegen aan PowerPoint met Aspose.Slides en Python
 
 ## Invoering
@@ -200,11 +195,3 @@ Klaar om verder te gaan? Probeer deze technieken eens in je volgende project!
 - **Aankoop**: Verken licentieopties op de [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Probeer gratis functies uit op [Aspose gratis proefversies](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan op de website van Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

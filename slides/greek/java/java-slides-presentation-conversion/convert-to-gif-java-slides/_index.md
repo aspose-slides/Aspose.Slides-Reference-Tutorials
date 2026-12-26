@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε GIF σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή σε GIF σε διαφάνειες Java
 
@@ -119,11 +112,3 @@ try {
 ### Πού μπορώ να έχω πρόσβαση στη βιβλιοθήκη Aspose.Slides για Java;
 
 Μπορείτε να κατεβάσετε το Aspose.Slides για Java από την ιστοσελίδα της Aspose: [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

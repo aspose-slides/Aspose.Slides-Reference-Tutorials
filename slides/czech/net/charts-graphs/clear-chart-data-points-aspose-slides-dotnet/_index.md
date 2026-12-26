@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vymazání datových bodů řady grafů v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -153,11 +148,3 @@ Jste připraveni tyto znalosti uvést do praxe? Zkuste toto řešení implemento
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte základní funkce.
 - **Dočasná licence**Dočasně odemkněte všechny funkce tímto [odkaz](https://purchase.aspose.com/temporary-license/).
 - **Podpora**: Připojte se ke komunitě a získejte pomoc s jejich [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

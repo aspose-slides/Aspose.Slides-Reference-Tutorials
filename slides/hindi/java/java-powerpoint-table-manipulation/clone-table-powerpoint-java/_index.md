@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में क्लोन टेबल
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Slides for Java, जावा अनुप्रयोगों में
 हां, आपको उत्पादन उपयोग के लिए लाइसेंस की आवश्यकता है। आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मुझे Aspose.Slides के लिए समर्थन कहां मिल सकता है?
 आप Aspose.Slides से सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

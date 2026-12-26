@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Yazı Tiplerini Açıkça Değiştirme
 
 ## giriiş
@@ -94,11 +88,3 @@ Aspose.Slides for Java ticari bir kütüphanedir, ancak ücretsiz deneme sürüm
 Hayır, Aspose.Slides kütüphanesini indirip projenize dahil ettiğinizde çevrimdışı olarak kullanabilirsiniz.
 ### Aspose.Slides ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?
 Destek alabilirsiniz [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

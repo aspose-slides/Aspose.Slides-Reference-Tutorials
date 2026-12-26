@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Цвет выносной линии в слайдах Java
-
 
 ## Введение в цвет выносной линии в Aspose.Slides для Java
 
@@ -124,11 +117,3 @@ pres.save(outPath, SaveFormat.Pptx);
 ### Могу ли я использовать Aspose.Slides для Java с другими библиотеками и фреймворками Java?
 
 Да, вы можете интегрировать Aspose.Slides для Java с другими библиотеками и фреймворками Java по мере необходимости для вашего проекта. Aspose.Slides предоставляет API для работы с различными функциями PowerPoint, что позволяет объединять его с другими инструментами и технологиями для создания мощных приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

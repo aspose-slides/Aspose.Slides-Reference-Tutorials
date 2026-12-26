@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációs fájlformátumok meghatározása az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Most már rendelkezik a szükséges tudással ahhoz, hogy meghatározza a prezen
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy jobban felfedezd az Aspose.Slides-t, és kihasználd a benne rejlő összes lehetőséget Java-projekteidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

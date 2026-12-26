@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i confronti di alias in Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -140,11 +135,3 @@ Prova a implementare questa soluzione nelle tue presentazioni oggi stesso!
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Slides per .NET e porta le tue competenze di animazione a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

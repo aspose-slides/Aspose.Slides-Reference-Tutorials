@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 표에서 병합된 셀을 식별하는 방법
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 이제 PowerPoint 표에서 셀 병합을 자신 있게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

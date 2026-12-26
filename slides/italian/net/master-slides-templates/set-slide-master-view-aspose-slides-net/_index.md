@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare la visualizzazione dello schema di diapositiva in PPTX utilizzando Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -155,11 +150,3 @@ Inserisci il codice in blocchi try-catch per gestire con eleganza i potenziali e
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a sfruttare la potenza di Aspose.Slides per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

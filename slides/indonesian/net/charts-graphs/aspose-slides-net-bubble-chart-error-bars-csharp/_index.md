@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Visualisasi Data: Membuat Bagan Gelembung dengan Batang Kesalahan Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -216,11 +211,3 @@ Untuk kinerja optimal saat bekerja dengan Aspose.Slides:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan menyesuaikan bagan gelembung dengan bilah kesalahan di PowerPoint menggunakan Aspose.Slides dan C#. Keterampilan ini akan meningkatkan kemampuan Anda untuk menyajikan data secara efektif, membuat presentasi Anda lebih informatif dan menarik. Jelajahi lebih jauh dengan bereksperimen dengan berbagai jenis bagan dan opsi penyesuaian yang ditawarkan oleh pustaka Aspose.Slides.
 
 Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

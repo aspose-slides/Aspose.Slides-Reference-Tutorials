@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aktualizovat vlastnosti PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -199,11 +194,3 @@ Naučili jste se, jak efektivně aktualizovat vlastnosti PowerPointu pomocí Asp
 - **Bezplatná zkušební verze:** Vyzkoušejte to s [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** Požádejte o jeden na [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Zapojte se do diskusí na [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

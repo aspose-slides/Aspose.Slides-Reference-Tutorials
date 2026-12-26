@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить и проверить макет диаграммы в презентациях с помощью Aspose.Slides для Python
 
 ## Введение
@@ -175,11 +170,3 @@ class ChartSaver(ChartDimensions):
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Поддерживать](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

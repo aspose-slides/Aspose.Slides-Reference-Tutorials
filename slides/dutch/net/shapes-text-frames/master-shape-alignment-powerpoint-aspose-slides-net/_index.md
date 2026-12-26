@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormuitlijning in PowerPoint onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Implementee
 - **Gratis proefperiode**: Begin met een gratis proefperiode die beschikbaar is op hun [Vrijgavesite](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**Vraag een tijdelijke vergunning aan via de [Licentiepagina](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Neem deel aan discussies en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

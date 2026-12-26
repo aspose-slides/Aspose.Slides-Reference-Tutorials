@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyelarasan Vertikal Teks dalam Tabel PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Untuk eksplorasi lebih jauh, silakan merujuk ke tautan berikut:
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang menarik dengan Aspose.Slides untuk Python hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

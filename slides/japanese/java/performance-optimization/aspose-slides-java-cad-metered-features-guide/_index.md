@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 効果的なデータ管理のために Aspose.Slides Java で CAD メーター機能を実装する
 
 ## 導入
@@ -206,11 +201,3 @@ Aspose.Slides Java の CAD Metered 機能を実装することで、アプリケ
 - **サポート**ご質問は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、Aspose.Slides Javaとそのメータリング機能のパワーを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

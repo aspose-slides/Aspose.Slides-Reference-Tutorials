@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 簡報中的投影片克隆
 
 您是否希望簡化 PowerPoint 簡報中的投影片複製？本指南介紹了使用 Aspose.Slides for Java 的強大解決方案，讓您能夠以程式設計方式複製投影片並節省時間。了解如何有效地實現此過程的自動化。
@@ -128,11 +123,3 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 - 免費試用： [從免費試用開始](https://releases.aspose.com/slides/java/)
 - 臨時執照： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 社群論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

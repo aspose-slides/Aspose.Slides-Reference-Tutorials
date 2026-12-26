@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložená komprese písem v Javě PowerPoint
 
 ## Zavedení
@@ -72,11 +66,3 @@ Ano, můžete si zdarma vyzkoušet Aspose.Slides z poskytnutého [odkaz](https:/
 Jistě! Můžete vyhledat podporu od komunity Aspose.Slides prostřednictvím specializovaného [forum](https://forum.aspose.com/c/slides/11) nebo zvažte získání dočasné licence pro prioritní pomoc.
 ### Jak si mohu zakoupit licencovanou verzi Aspose.Slides pro Javu?
 Licencovanou verzi Aspose.Slides pro Javu si můžete zakoupit z webových stránek pomocí poskytnutého [koupit odkaz](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

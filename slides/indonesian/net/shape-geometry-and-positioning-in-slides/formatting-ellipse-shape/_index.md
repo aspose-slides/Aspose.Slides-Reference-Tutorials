@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Memformat Bentuk Elips dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Mengunjungi [tautan ini](https://purchase.aspose.com/temporary-license/) untuk m
 Mencari bantuan dari masyarakat di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Apakah ada opsi pembelian langsung untuk Aspose.Slides for .NET?
 Ya, Anda dapat membeli perpustakaan secara langsung [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트 시리즈 데이터 포인트 지우기
 
 ## 소개
@@ -153,11 +148,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 특정 차트 시리즈�
 - **무료 체험**: 무료 체험판을 통해 기본 기능을 살펴보세요.
 - **임시 면허**: 이를 통해 일시적으로 모든 기능을 잠금 해제합니다. [링크](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 도움을 받으세요. [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

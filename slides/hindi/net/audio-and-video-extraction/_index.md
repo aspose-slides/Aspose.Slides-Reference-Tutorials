@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑडियो और वीडियो निष्कर्षण
-
 
 ## परिचय:
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET का उपयोग करके स्लाइड �
 Aspose.Slides for .NET का उपयोग करके PowerPoint टाइमलाइन से ऑडियो निकालने का तरीका जानें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [स्लाइड से वीडियो निकालें](./extract-video/)
 .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड से वीडियो निष्कर्षण में महारत हासिल करें। कोड उदाहरणों के साथ हमारी मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

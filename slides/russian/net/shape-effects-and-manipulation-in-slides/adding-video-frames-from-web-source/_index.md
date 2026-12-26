@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по встраиванию видеокадров с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Slides регулярно обновляется для поддержа�
 Да, вы можете встроить несколько видео, добавив дополнительные видеокадры к слайду.
 ### Где я могу найти поддержку по вопросам, связанным с Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

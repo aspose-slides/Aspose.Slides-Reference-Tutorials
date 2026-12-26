@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία περιστρεφόμενου κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ drawing = slides.drawing
 - **Φόρουμ υποστήριξης:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Επωφεληθείτε από αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και την εξειδίκευσή σας στο Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

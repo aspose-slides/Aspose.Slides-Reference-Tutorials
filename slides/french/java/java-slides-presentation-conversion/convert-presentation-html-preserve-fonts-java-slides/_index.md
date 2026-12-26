@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'une présentation au format HTML avec conservation des polices d'origine dans les diapositives Java
-
 
 ## Introduction à la conversion d'une présentation au format HTML avec conservation des polices d'origine dans les diapositives Java
 
@@ -119,11 +112,3 @@ Cet exemple de code est conçu pour les fichiers PPTX. Si vous devez convertir d
 ### Comment puis-je personnaliser davantage la sortie HTML ?
 
 Vous pouvez explorer le `HtmlOptions` classe permettant de personnaliser divers aspects de la sortie HTML, tels que la taille des diapositives, la qualité de l'image, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

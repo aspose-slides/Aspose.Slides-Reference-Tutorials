@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Radar Grafiği Oluşturma
-
 
 ## Java Slaytlarında Radar Grafiği Oluşturmaya Giriş
 
@@ -276,11 +269,3 @@ Yazı tipi boyutu ve rengi dahil olmak üzere eksen etiketlerini ve biçimlendir
 ### Tabloyu farklı bir dosya biçiminde nasıl kaydedebilirim?
 
 Dosya uzantısını değiştirerek çıktı biçimini değiştirebilirsiniz. `outPath` değişken ve uygun olanı kullanarak `SaveFormat`Örneğin, PDF olarak kaydetmek için şunu kullanın: `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

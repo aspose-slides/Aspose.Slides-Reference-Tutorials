@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur genereren van dia in Notities
-
 
 In de wereld van moderne presentaties is visuele content essentieel. Het creëren van aantrekkelijke dia's is essentieel voor effectieve communicatie. Een manier om uw presentaties te verbeteren, is door miniaturen van dia's te genereren, vooral wanneer u specifieke details wilt benadrukken of een overzicht wilt delen. Aspose.Slides voor .NET is een krachtige tool die u hierbij naadloos kan helpen. In deze stapsgewijze handleiding leiden we u door het proces van het genereren van miniaturen van dia's in de notitiesectie van een presentatie met Aspose.Slides voor .NET.
 
@@ -122,11 +115,3 @@ Absoluut! Aspose.Slides voor .NET biedt opties voor het aanpassen van het uiterl
 
 ### Waar kan ik ondersteuning of verdere assistentie krijgen voor Aspose.Slides voor .NET?
 U kunt hulp vinden en contact opnemen met de Aspose-community op de [Aspose Ondersteuningsforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

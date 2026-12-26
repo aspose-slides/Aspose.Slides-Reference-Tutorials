@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok cseréje PowerPoint prezentációkban az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 - **Támogatás**https://forum.aspose.com/c/slides/11
 
 Bármilyen kérdéssel vagy segítséggel fordulj bátran az Aspose fórumhoz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

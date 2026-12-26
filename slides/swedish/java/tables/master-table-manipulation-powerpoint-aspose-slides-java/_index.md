@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra tabellmanipulation i PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -249,11 +244,3 @@ Att bemästra tabellmanipulation i PowerPoint kan vara fördelaktigt för:
 - **Presentationer om dataanalys**Visa komplexa datamängder effektivt.
 
 Genom att automatisera dessa uppgifter sparar du tid och säkerställer enhetlighet i dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق الخطوط في PowerPoint باستخدام Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -209,11 +204,3 @@ class PresentationDemo:
 - **شراء ترخيص**:للحصول على الميزات الكاملة، فكر في شراء ترخيص عبر [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:قم بالتقييم باستخدام ترخيص مؤقت متاح في [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:الوصول إلى مساعدة المجتمع ودعمه من خلال [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

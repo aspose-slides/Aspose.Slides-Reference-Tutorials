@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 SmartArt 도형 색상 스타일을 변경하는 방법
 
 ## 소개
@@ -170,11 +165,3 @@ A3: 사용하세요 `SmartArtColorType` 미리 정의된 테마에 대한 열거
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 지금 Aspose.Slides로 PowerPoint 프레젠테이션을 더욱 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

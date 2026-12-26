@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот текстов диаграмм в Java с помощью Aspose.Slides: подробное руководство
 
 ## Введение
@@ -172,11 +167,3 @@ A5: Утилизировать `Presentation` объекты должным об
 - **Поддерживать**: [Форум Aspose для слайдов](https://forum.aspose.com/c/slides/11)
 
 Готовы начать преобразовывать свои презентации? Погрузитесь в Aspose.Slides и откройте новые возможности визуализации данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

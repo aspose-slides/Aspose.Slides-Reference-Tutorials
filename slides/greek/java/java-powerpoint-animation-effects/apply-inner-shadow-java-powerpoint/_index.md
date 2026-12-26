@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή εσωτερικής σκιάς σε παρουσιάσεις PowerPoint Java
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ if (pres != null) pres.dispose();
 Ναι, μπορείτε να προσαρμόσετε διάφορες παραμέτρους του εφέ σκιάς, όπως την ακτίνα θολώματος, την κατεύθυνση, την απόσταση και το χρώμα, ώστε να ταιριάζουν στις ανάγκες σας.
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Μπορείτε να ανατρέξετε στο [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

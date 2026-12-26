@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-text-box-manipulation/apply-bullet-fill-format-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Bullet Fill Format Effectively in Java PowerPoint
 
 ## Introduction
@@ -98,11 +92,3 @@ You can explore detailed documentation and examples [here](https://reference.asp
 Yes, Aspose.Slides for Java offers APIs for cloud-based integrations.
 ### Can I try Aspose.Slides for Java before purchasing?
 Yes, you can start with a [free trial](https://releases.aspose.com/) to evaluate its features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

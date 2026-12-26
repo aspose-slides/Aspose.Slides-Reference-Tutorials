@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá szövegdobozt PowerPoint diákhoz az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a következő projek
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides Pythonhoz való megértésedet és fejleszd a vele kapcsolatos készségeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

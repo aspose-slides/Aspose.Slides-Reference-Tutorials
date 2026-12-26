@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخصيص تنسيقات التاريخ على محاور الفئات في المخططات البيانية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -254,11 +249,3 @@ class Program
 - "تخصيص تنسيقات التاريخ في الرسوم البيانية"
 - "Aspose.Slides لـ .NET"
 - "دليل تخصيص الرسم البياني"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

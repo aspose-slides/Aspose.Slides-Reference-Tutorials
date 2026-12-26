@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить видео в слайд PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -183,11 +178,3 @@ using (Presentation pres = new Presentation())
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Освоив эти шаги, вы будете хорошо подготовлены к созданию динамичных и мультимедийных презентаций с использованием Aspose.Slides для .NET. Начните экспериментировать сегодня и посмотрите, как это может повлиять на вашу презентацию!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET でスライドを複製する方法: ステップバイステップガイド
 
 ## 導入
@@ -172,11 +167,3 @@ A: クローン作成以外にも、Aspose.Slides を使用してプレゼンテ
 - **サポートフォーラム**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides for .NET の理解と活用方法を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

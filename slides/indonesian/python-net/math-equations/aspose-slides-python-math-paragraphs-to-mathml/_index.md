@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Paragraf Matematika ke MathML Menggunakan Aspose.Slides di Python: Panduan Lengkap
 
 ## Perkenalan
@@ -40,7 +35,6 @@ Pastikan Anda memiliki hal berikut ini:
 - IDE atau editor teks yang kompatibel (misalnya, VSCode, PyCharm).
 - Pengetahuan dasar tentang pemrograman Python.
   
-
 ## Menyiapkan Aspose.Slides untuk Python
 
 Untuk memulai Aspose.Slides untuk Python, ikuti langkah-langkah sederhana ini.
@@ -138,11 +132,3 @@ Terakhir, tulis paragraf matematika ke file MathML:
 # Tulis output ke file MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

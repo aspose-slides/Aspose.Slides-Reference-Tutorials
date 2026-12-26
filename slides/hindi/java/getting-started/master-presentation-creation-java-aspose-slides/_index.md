@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में प्रस्तुतिकरण निर्माण में महारत हासिल करें: एक व्यापक गाइड
 
 **Java के लिए Aspose.Slides का उपयोग करके सहजता से प्रस्तुतियाँ बनाएँ, अनुकूलित करें और सहेजें**
@@ -247,11 +242,3 @@ Aspose.Slides for Java का उपयोग कई परिदृश्यो
 - बड़ी प्रस्तुतियों के लिए आकार और पाठ रेंडरिंग को अनुकूलित करें।
 
 सुनिश्चित करें कि सभी कोड की संगतता के लिए विभिन्न वातावरणों में परीक्षण किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

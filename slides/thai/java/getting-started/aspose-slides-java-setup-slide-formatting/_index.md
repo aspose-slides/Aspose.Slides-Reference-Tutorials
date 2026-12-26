@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน Java ของ Aspose.Slides: การตั้งค่า การจัดรูปแบบสไลด์ และการจัดการเอกสาร
 ## เริ่มต้นใช้งาน Aspose.Slides สำหรับ Java
 **สร้างงานนำเสนอ PowerPoint อัตโนมัติใน Java โดยใช้ Aspose.Slides**
@@ -214,11 +209,3 @@ This is third line");
 ## การพิจารณาประสิทธิภาพ
 เมื่อทำงานกับการนำเสนอขนาดใหญ่:
 - **เพิ่มประสิทธิภาพการใช้หน่วยความจำ:** ใช้โครงสร้างข้อมูลและเทคนิคที่ใช้หน่วยความจำอย่างมีประสิทธิภาพเพื่อจัดการชุดข้อมูลขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

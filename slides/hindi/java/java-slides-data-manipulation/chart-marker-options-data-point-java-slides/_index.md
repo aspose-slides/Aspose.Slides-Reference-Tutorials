@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में डेटा पॉइंट पर चार्ट मार्कर विकल्प
-
 
 ## जावा स्लाइड्स में डेटा पॉइंट पर चार्ट मार्कर विकल्पों का परिचय
 
@@ -162,11 +155,3 @@ Aspose.Slides for Java के साथ, आप डेटा पॉइंट्�
 ### मैं Aspose.Slides for Java दस्तावेज़ और डाउनलोड कहां से प्राप्त कर सकता हूं?
 
 आप दस्तावेज़ यहां पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/) और लाइब्रेरी को यहां से डाउनलोड करें [यहाँ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

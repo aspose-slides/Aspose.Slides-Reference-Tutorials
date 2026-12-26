@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Parola Korumalı Sunumu Açma
-
 
 ## Java Slaytlarında Açık Parola Korumalı Sunuma Giriş
 
@@ -121,11 +114,3 @@ Aspose.Slides bir sunum için parola ayarlama ve değiştirme olanağı sağlar 
 ### Aspose.Slides for Java için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Kapsamlı dokümantasyonu ve ek örnekleri şurada bulabilirsiniz: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) ve üzerinde [Aspose.Slides forumu](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

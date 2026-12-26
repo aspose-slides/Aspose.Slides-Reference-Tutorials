@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε το PowerPoint με το Aspose.Slides .NET
 
 Κατακτήστε την αποτελεσματική διαχείριση διαφανειών PowerPoint χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides σε .NET. Αυτό το σεμινάριο θα σας καθοδηγήσει στην αυτοματοποίηση εργασιών όπως το άνοιγμα υπαρχουσών παρουσιάσεων για την ανάκτηση του αριθμού των διαφανειών και τη δημιουργία νέων από την αρχή.
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον αυτοματισμό του PowerPoint με το Aspose.Slides για .NET και βελτιώστε την παραγωγικότητά σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

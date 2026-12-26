@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد معرفات الأشكال الفريدة في .NET باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 ## مقدمة
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بتطبيق هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع تعريف الأشكال في تطبيقات .NET باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

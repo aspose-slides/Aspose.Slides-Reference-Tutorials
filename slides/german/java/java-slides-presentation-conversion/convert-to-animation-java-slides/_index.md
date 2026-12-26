@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Java-Folien in Animation konvertieren
-
 
 # Einführung in die Konvertierung in Animationen in Java-Folien mit Aspose.Slides für Java
 
@@ -138,12 +131,3 @@ Ja, Sie können das Dateiformat der exportierten Frames anpassen. In unserem Bei
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Umfangreiche Dokumentation und Ressourcen für Aspose.Slides für Java finden Sie auf der [Aspose.Slides für Java API-Referenz](https://reference.aspose.com/slides/java/) Seite.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

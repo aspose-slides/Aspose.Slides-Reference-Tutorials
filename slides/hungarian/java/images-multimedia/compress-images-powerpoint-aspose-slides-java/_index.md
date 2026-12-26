@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek tömörítése PowerPointban az Aspose.Slides for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -197,11 +192,3 @@ Ez az útmutató átfogó áttekintést nyújtott az Aspose.Slides Java-alapú h
 - "Képek tömörítése PowerPointban"
 - "Aspose.Slides Java-hoz"
 - "PowerPoint optimalizáló eszközök"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

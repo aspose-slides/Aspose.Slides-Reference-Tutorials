@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορατότητα κύριου υποσέλιδου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // Ενεργοπ�
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να ξεκινήσετε να βελτιώνετε τις παρουσιάσεις PowerPoint σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

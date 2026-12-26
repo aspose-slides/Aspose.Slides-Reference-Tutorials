@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでデータラベルのパーセンテージ記号を設定する
-
 
 ## Aspose.Slides for Java でデータラベルにパーセンテージ記号を設定する方法の紹介
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### チャートにさらにシリーズを追加するにはどうすればよいですか?
 
 チャートに系列を追加するには、 `add` 方法 `IChartSeriesCollection` 物体。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

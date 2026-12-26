@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Phông chữ vào Bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ A5: Tính năng nhúng phông chữ chỉ có ở Aspose.Slides; tuy nhiên, cá
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao kỹ năng của mình và tận dụng tối đa tiềm năng của Aspose.Slides for Python. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

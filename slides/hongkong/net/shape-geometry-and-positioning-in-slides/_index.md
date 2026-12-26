@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在投影片中實現形狀幾何和定位
-
 
 ## 介紹
 
@@ -59,11 +52,3 @@
 了解如何使用 Aspose.Slides 透過有效的斜面資料增強您的簡報投影片。包含逐步說明和範例程式碼的綜合指南。
 ### [使用 Aspose.Slides 隱藏簡報投影片中的形狀](./hiding-shapes/)
 了解如何使用 Aspose.Slides for .NET 隱藏簡報投影片中的形狀。包含原始碼、常見問題和動態演示的最佳實踐的逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: Szövegbetűtípus-tulajdonságok beállítása PowerPoint-bemutatókban
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Nyugodtan merülj el mélyebben is, próbálj ki összetettebb megvalósítások
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az utadba, hogy lenyűgöző prezentációkat készíthess az Aspose.Slides és a Python segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

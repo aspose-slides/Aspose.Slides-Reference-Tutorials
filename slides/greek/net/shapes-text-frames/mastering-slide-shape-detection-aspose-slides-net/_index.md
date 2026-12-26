@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την ανίχνευση σχήματος διαφάνειας: Εύρεση σχημάτων με εναλλακτικό κείμενο χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ public static IShape FindShape(ISlide slide, string altText) {
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/net/)
 
 Κατακτώντας αυτές τις δεξιότητες, μπορείτε να βελτιώσετε σημαντικά τις δυνατότητές σας στη διαχείριση εγγράφων χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

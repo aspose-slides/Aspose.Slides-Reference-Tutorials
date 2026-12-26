@@ -71,11 +71,6 @@ url: /tr/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java'da lejand yazı tipi rengini nasıl değiştirirsiniz
 
 ## Giriş
@@ -258,11 +253,3 @@ C: Bir grafik en fazla 256 lejand girişi içerebilir; bu yalnızca eklediğiniz
 - [PowerPoint Grafiklerini Geliştirme: Yazı Tipi ve Eksen Özelleştirme Aspose.Slides for Java ile](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: Dinamik Metin Çerçeveleri ve Yazı Tipi Özelleştirme Rehberi](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [PowerPoint'te Grafikleri Canlandırma Aspose.Slides for Java ile – Adım Adım Rehber](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

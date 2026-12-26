@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에 추가된 차트 레이아웃 검증
-
 
 ## Java용 Aspose.Slides에서 차트 레이아웃 검증 소개
 
@@ -105,12 +98,3 @@ finally
 ### 다른 차트 속성을 수정하려면 어떻게 해야 하나요?
 
 다양한 차트 속성에 접근하고 필요에 따라 사용자 지정할 수 있습니다. 차트 조작에 대한 자세한 내용은 Aspose.Slides 문서를 참조하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

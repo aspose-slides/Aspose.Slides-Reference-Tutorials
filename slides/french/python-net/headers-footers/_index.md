@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint sur les en-têtes et pieds de page pour Aspose.Slides Python
 
 Nos tutoriels sur les en-têtes et pieds de page vous expliquent comment intégrer une image de marque et des informations cohérentes sur toutes vos diapositives grâce à Aspose.Slides en Python. Ces guides complets expliquent comment ajouter des logos d'entreprise, des numéros de page, des informations de date/heure et des métadonnées personnalisées à vos présentations par programmation. Chaque tutoriel fournit des exemples de code Python fonctionnels pour des scénarios d'en-têtes et pieds de page courants, vous aidant ainsi à créer des applications produisant des présentations professionnelles avec des informations cohérentes sur toutes les diapositives.
@@ -38,11 +33,3 @@ Apprenez à gérer efficacement les en-têtes et pieds de page dans vos présent
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

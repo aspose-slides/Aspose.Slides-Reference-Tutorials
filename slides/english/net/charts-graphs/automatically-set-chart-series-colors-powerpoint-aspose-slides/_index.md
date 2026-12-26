@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Chart Series Colors in PowerPoint Using Aspose.Slides for .NET
 
 ## Introduction
@@ -196,11 +191,3 @@ Next, consider exploring more advanced features of Aspose.Slides or integrating 
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you're now equipped to create colorful and professional charts in PowerPoint presentations using Aspose.Slides for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

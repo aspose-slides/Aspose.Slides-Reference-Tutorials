@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy SmartArt v Javě s Aspose.Slides
 
 ## Zavedení
@@ -168,11 +163,3 @@ Nyní jste zvládli základy vytváření, úprav a ukládání objektů SmartAr
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte s implementací těchto kroků ještě dnes a vdechněte svým prezentacím život vizuálně poutavou grafikou SmartArt pomocí Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar och optimerar egenskaper för formfasning med Aspose.Slides för .NET
 
 ## Introduktion
@@ -150,11 +145,3 @@ Utforska ytterligare funktioner i Aspose.Slides för att ytterligare anpassa din
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen ger dig möjlighet att effektivt använda Aspose.Slides för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

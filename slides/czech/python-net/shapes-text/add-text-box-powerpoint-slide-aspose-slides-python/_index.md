@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat textové pole do slidů PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -178,11 +173,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto kroky ve svém dalším proje
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a zdokonalili své dovednosti s Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

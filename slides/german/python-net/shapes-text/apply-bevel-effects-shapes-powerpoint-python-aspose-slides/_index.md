@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Slides und Python Abschrägungseffekte auf Formen in PowerPoint an
 
 ## Einführung
@@ -175,11 +170,3 @@ Bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Versuch
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie noch heute die umfangreichen Funktionen von Aspose.Slides für Python und verbessern Sie Ihre Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

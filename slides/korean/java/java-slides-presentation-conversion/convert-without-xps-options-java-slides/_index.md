@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 XPS 옵션 없이 변환
-
 
 ## 소개 Aspose.Slides for Java에서 XPS 옵션 없이 PowerPoint를 XPS로 변환
 
@@ -101,11 +94,3 @@ PowerPoint 프레젠테이션을 변환하는 동안 XPS 옵션을 지정하려�
 ### 변환 과정 중에 예외가 발생하면 어떻게 처리할 수 있나요?
 
 변환 과정에서 발생할 수 있는 오류를 정상적으로 처리하기 위해 예외 처리를 구현할 수 있습니다. 코드에서 볼 수 있듯이, `try` 그리고 `finally` 블록은 예외가 발생하더라도 적절한 리소스 처리를 보장하는 데 사용됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

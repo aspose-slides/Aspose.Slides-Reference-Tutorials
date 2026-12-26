@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés a gyermekcsomóponthoz egy adott pozícióban a SmartArt-ban
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Az Aspose.Slides különféle SmartArt-elrendezéseket támogat, például Lista
 Támogatást kaphatsz a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) vagy tekintse meg a kiterjedt [dokumentáció](https://reference.aspose.com/slides/java/).
 ### Vásárolhatok teljes licencet az Aspose.Slides for Java-hoz?
 Igen, teljes licencet vásárolhat a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

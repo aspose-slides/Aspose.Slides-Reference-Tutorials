@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में कस्टम चार्ट बनाएं
 ## Aspose.Slides का उपयोग करके .NET में चार्ट कैसे बनाएं और अनुकूलित करें
 ### परिचय
@@ -160,11 +155,3 @@ Aspose.Slides की अन्य विशेषताओं के बार�
 ### संसाधन
 - [Aspose स्लाइड्स दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/)
 - [डाउनलोड Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

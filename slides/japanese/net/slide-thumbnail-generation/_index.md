@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドサムネイル生成
-
 
 ## 導入：
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドからサムネ�
 Aspose.Slides for .NET を使用して、メモを含むスライドからサムネイルを生成します。メモの抽出、サムネイルの作成、そしてPowerPointの操作性向上の方法をステップバイステップで学びます。 
 ### [カスタムディメンションでサムネイルを生成する](./generate-thumbnail-with-custom-dimensions/)
 Aspose.Slides for .NET を使用して、スライドにカスタムサイズのサムネイルを生成する方法を学びましょう。ソースコード付きのステップバイステップガイドです。魅力的なビジュアルでプレゼンテーションを魅力的に演出しましょう。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

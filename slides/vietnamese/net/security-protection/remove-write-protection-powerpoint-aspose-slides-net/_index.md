@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách mở khóa và chỉnh sửa bài thuyết trình PowerPoint bằng cách xóa chế độ bảo vệ ghi bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -117,11 +112,3 @@ Cuối cùng, lưu các sửa đổi của bạn vào một tệp mới:
 string outputDir = \@"YOUR_OUTPUT_DIRECTORY";
 presentation.Save(outputDir + "File_Without_WriteProtection_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

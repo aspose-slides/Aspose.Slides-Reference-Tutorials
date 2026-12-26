@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Elrendezési formátumok elérése .NET-ben az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -168,11 +163,3 @@ A5: A teljesítmény fenntartása érdekében érdemes megfontolni a diák szük
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le forme di PowerPoint in Java con Aspose.Slides: creare e collegare forme per presentazioni dinamiche
 
 **Sblocca la potenza delle presentazioni dinamiche: padroneggia la creazione di forme e le connessioni con Aspose.Slides per Java**
@@ -184,11 +179,3 @@ Ora hai acquisito le basi per creare e collegare forme in PowerPoint utilizzando
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo SmartArt và trích xuất hình thu nhỏ bằng Aspose.Slides trong Java
 
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là điều rất quan trọng, cho dù bạn đang chuẩn bị báo cáo kinh doanh hay trình chiếu giáo dục. Một cách để nâng cao bài thuyết trình của bạn là sử dụng đồ họa SmartArt để truyền tải thông tin hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách tạo hình dạng SmartArt trong bài thuyết trình và trích xuất hình thu nhỏ từ ghi chú con của nó bằng Aspose.Slides for Java.
@@ -166,11 +161,3 @@ Chúng tôi khuyến khích bạn thử nghiệm những khả năng này và kh
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thử nghiệm Aspose.Slides for Java và khai thác toàn bộ tiềm năng của bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumlarda SVG'leri Biçimlendirme
-
 
 Sunumlarınızı göz alıcı SVG şekilleriyle zenginleştirmek mi istiyorsunuz? Aspose.Slides for .NET bunu başarmanız için en iyi aracınız olabilir. Bu kapsamlı eğitimde, Aspose.Slides for .NET kullanarak sunumlarda SVG şekillerini biçimlendirme sürecini adım adım anlatacağız. Sağlanan kaynak kodunu takip edin ve sunumlarınızı görsel olarak çekici şaheserlere dönüştürün.
 
@@ -123,12 +116,3 @@ Teknik destek almak ve uzmanlar ve diğer geliştiricilerle tartışmalara katı
 Görsel olarak çekici sunumlar oluşturmak için tasarım tutarlılığına odaklanın, yüksek kaliteli grafikler kullanın ve içeriğinizi öz ve ilgi çekici tutun. Bu eğitimde gösterildiği gibi farklı biçimlendirme seçeneklerini deneyin.
 
 Haydi, bu teknikleri uygulayarak izleyicilerinizi büyüleyen çarpıcı sunumlar yaratın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

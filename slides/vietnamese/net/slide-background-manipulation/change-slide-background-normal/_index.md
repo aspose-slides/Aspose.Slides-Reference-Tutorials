@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi nền của Slide trong Aspose.Slides .NET
-
 
 Trong thế giới thiết kế bài thuyết trình, việc tạo ra các slide bắt mắt và hấp dẫn là điều cần thiết. Aspose.Slides for .NET là một công cụ mạnh mẽ cho phép bạn thao tác các bài thuyết trình PowerPoint theo chương trình. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách thay đổi nền của một slide bằng Aspose.Slides for .NET. Điều này có thể giúp bạn tăng cường sức hấp dẫn trực quan cho các bài thuyết trình của mình và khiến chúng có tác động hơn. 
 
@@ -107,11 +100,3 @@ Có, bạn có thể dùng thử Aspose.Slides cho .NET với bản dùng thử 
 ### 5. Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides dành cho .NET?
 
 Nếu bạn cần giấy phép tạm thời cho dự án của mình, bạn có thể xin giấy phép từ [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Achtergrondkleur van dia's instellen met Aspose.Slides Java: een uitgebreide handleiding
 
 ## Invoering
@@ -156,11 +151,3 @@ A5: Ja, herhaal over dia's met behulp van `pres.getSlides().get_Item(index)` en 
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Door deze technieken onder de knie te krijgen, bent u goed op weg om Aspose.Slides Java te gebruiken voor krachtige automatisering en aanpassing van presentaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

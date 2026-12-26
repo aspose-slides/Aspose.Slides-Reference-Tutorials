@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg egyszerű diaátmeneteket PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Használj try-except blokkokat a kódod körül, hogy a lehetséges hibákat sza
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató mindent tartalmaz, amire szükséged van az Aspose.Slides Pythonhoz való használatának megkezdéséhez és kiemelkedő prezentációk készítéséhez. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

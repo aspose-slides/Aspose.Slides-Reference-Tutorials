@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie nach sequenziellem Index löschen
-
 
 ## Einführung in das Löschen von Folien nach sequenziellem Index
 
@@ -94,11 +87,3 @@ Sie können Folien basierend auf Bedingungen wie Folieninhalt, Notizen oder best
 ### Wie erfahre ich mehr über Aspose.Slides für .NET?
 
 Sie können die ausführliche Dokumentation und API-Referenz für Aspose.Slides für .NET auf der [Dokumentationsseite](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

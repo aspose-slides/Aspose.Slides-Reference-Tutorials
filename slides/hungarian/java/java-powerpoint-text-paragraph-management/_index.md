@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint szöveg- és bekezdéskezelés
 
 ## Bevezetés
@@ -63,11 +57,3 @@ Tanuld meg, hogyan adhatsz hozzá bekezdésjeleket PowerPoint diákhoz az Aspose
 Tanuld meg, hogyan állíthatsz be bekezdés behúzásokat PowerPoint diákon programozottan az Aspose.Slides for Java segítségével. Könnyedén formázhatod a prezentációdat.
 ### [Bekezdések igazítása PowerPointban Java használatával](./align-paragraphs-powerpoint-java/)
 Tanuld meg, hogyan igazíthatod a bekezdéseket PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Kövesd lépésről lépésre szóló útmutatónkat a precíz formázáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

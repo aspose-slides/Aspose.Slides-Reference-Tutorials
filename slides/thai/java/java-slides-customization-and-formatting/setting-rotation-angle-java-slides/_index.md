@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ามุมการหมุนใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่ามุมการหมุนใน Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides สำหรับ Java มีตัวเลือกการจ
 ### เป็นไปได้ไหมที่จะสร้างภาพเคลื่อนไหวการหมุนของข้อความในชื่อแกนแผนภูมิ?
 
 ใช่ คุณสามารถเพิ่มเอฟเฟ็กต์แอนิเมชันให้กับองค์ประกอบข้อความ รวมถึงชื่อแกนของแผนภูมิได้โดยใช้ Aspose.Slides สำหรับ Java โปรดดูเอกสารประกอบสำหรับข้อมูลเกี่ยวกับการเพิ่มแอนิเมชันให้กับงานนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

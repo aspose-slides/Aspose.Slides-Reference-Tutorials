@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：使用目錄和超連結功能建立簡報
 
 ## 介紹
@@ -175,11 +170,3 @@ cpptxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/hLinkPPTX_out.pptx", Aspose.Slid
 ## 常見問題部分
 **1. 如何安裝 Aspose.Slides for .NET？**
    - 您可以透過 .NET CLI、套件管理器控制台或 NuGet 套件管理器 UI 安裝它。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

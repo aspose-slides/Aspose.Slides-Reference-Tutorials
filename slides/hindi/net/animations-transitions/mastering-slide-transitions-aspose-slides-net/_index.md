@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint में स्लाइड ट्रांज़िशन में महारत हासिल करें
 
 ## परिचय
@@ -158,11 +153,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 - **मुफ्त परीक्षण**: Aspose.Slides सुविधाओं का परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय से सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

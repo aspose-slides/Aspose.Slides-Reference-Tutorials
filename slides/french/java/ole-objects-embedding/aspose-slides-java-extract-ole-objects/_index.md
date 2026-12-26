@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : Extraction de données d'objets OLE à partir de présentations
 
 Dans le paysage numérique actuel, gérer efficacement les présentations est crucial, notamment lorsqu'il s'agit d'objets intégrés tels que des feuilles de calcul ou des documents dans des diapositives PowerPoint. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour Java pour charger un fichier de présentation, accéder à son contenu et extraire facilement des données d'objets OLE (Object Linking and Embedding) intégrés.
@@ -173,11 +168,3 @@ Dans une prochaine étape, envisagez d’explorer des fonctionnalités suppléme
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/java/)
 
 Ce didacticiel vous fournit les connaissances nécessaires pour gérer les objets OLE dans les présentations à l'aide d'Aspose.Slides pour Java, simplifiant ainsi votre flux de travail dans la gestion des types de fichiers complexes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

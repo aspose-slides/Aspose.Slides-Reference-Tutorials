@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Diagram Lingkaran di PowerPoint dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -189,11 +184,3 @@ A3: Optimalkan penanganan data dan pertimbangkan teknik manajemen memori untuk m
 
 **Q4: Apakah mungkin untuk mengekspor diagram lingkaran ke format lain?**
 A4: Ya, Aspose.Slides mendukung ekspor bagan ke berbagai format gambar dan dokumen untuk kompatibilitas yang lebih luas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان حجم الشريحة وخيارات تصدير PDF في Aspose.Slides .NET
 
 ## مقدمة
@@ -163,11 +158,3 @@ Presentation presentation = new Presentation();
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

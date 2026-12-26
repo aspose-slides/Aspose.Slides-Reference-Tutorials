@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwenden Sie Aspose.Slides .NET, um eine externe Arbeitsmappe als Diagrammdatenquelle festzulegen
 ## Einführung
 Die Erstellung optisch ansprechender Diagramme in Präsentationen ist entscheidend für die effektive Vermittlung datenbasierter Erkenntnisse. Die separate Verwaltung von Diagrammdaten und Präsentationsdateien kann mühsam sein. Mit Aspose.Slides für .NET können Sie eine externe Arbeitsmappe als Datenquelle für Ihre Diagramme verknüpfen, Ihren Workflow optimieren und Ihre Daten übersichtlich halten. Dieses Tutorial führt Sie durch die Implementierung der Funktion „Diagrammdaten aus externer Arbeitsmappe festlegen“ mit Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Wir empfehlen Ihnen, diese Techniken in Ihren Projekten zu implementieren. Für 
 - [Kostenlose Testversion zur Evaluierung](https://releases.aspose.com/slides/net/)
 - [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

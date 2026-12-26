@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnova grafů v sešitu Java Slides
-
 
 ## Úvod do sešitu pro obnovu grafů v Javě Slides
 
@@ -117,11 +110,3 @@ Rozhodně! Aspose.Slides pro Javu je výkonná knihovna pro automatizaci úloh v
 ### Jak mohu získat další dokumentaci k Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci a reference k Aspose.Slides pro Javu naleznete na stránce s dokumentací na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

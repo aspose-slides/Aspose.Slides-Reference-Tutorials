@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 頁首、頁尾和註解教學（適用於 Aspose.Slides .NET）
 
 透過我們關於 .NET 中的頁首、頁尾和註解的詳細 Aspose.Slides 教學掌握簡報元資料。這些實用指南示範如何透過設定頁首和頁尾、管理投影片編號以及以程式設計方式實現全面的演講者註釋來建立專業的簡報。每個教學都包含可用的 C# 程式碼範例，展示如何在多張投影片中實現一致的補充內容，確保您的簡報包含觀眾和簡報者所需的所有必要上下文資訊。
@@ -47,11 +42,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

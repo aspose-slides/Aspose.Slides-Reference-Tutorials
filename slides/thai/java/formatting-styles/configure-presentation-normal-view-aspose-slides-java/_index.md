@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดค่าสถานะมุมมองปกติของการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **ซื้อ**:สำหรับการซื้อใบอนุญาต กรุณาเยี่ยมชม [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/java/).
 - **สนับสนุน**:เข้าร่วม [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11) เพื่อรองรับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

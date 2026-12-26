@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan cseréljük le az OLE objektumkeret címét egy képre PowerPointban az Aspose.Slides for Python használatával
 
 Szeretnéd PowerPoint prezentációidat dinamikus tartalom integrálásával feldobni? Az Aspose.Slides Pythonhoz segítségével könnyedén lecserélheted egy OLE objektum keretének címét egy képre. Ez az oktatóanyag végigvezet ezen a funkción, és bemutatja, hogyan alakíthatja át prezentációs képességeidet.
@@ -157,11 +152,3 @@ V: Az ingyenes próbaverzióknak lehetnek felhasználási korlátozásai. Fontol
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

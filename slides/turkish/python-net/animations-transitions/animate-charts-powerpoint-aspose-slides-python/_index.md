@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'te Grafikler Nasıl Canlandırılır
 
 PowerPoint sunumlarındaki grafik öğelerine dinamik animasyonlar eklemeye ilişkin kapsamlı kılavuza hoş geldiniz. **Python için Aspose.Slides**İster veri analisti, ister iş profesyoneli veya eğitimci olun, bu teknikte ustalaşmak, statik slaytlarınızı ilgi çekici hikaye anlatma araçlarına dönüştürebilir.
@@ -192,11 +187,3 @@ C5: Ücretsiz deneme sürümü mevcut, ancak uzun süreli kullanım için lisans
 - **Destek Forumu**: Yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
 
 Bu kapsamlı kılavuzu takip ederek artık Aspose.Slides for Python ile çarpıcı animasyonlu PowerPoint sunumları oluşturmak için donanımlısınız. İyi animasyonlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

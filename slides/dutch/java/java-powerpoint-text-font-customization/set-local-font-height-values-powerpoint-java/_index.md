@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lokale letterhoogtewaarden instellen in PowerPoint met behulp van Java
 
 ## Invoering
@@ -73,11 +67,3 @@ Ja, u kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
 Voor ondersteuning, bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Waar kan ik een licentie voor Aspose.Slides voor Java kopen?
 U kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

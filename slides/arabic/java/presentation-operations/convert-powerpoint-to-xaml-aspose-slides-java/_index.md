@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل عروض PowerPoint التقديمية إلى XAML باستخدام Aspose.Slides Java لتطوير واجهة المستخدم الحديثة
 
 ## مقدمة
@@ -173,11 +168,3 @@ for (Map.Entry<String, String> pair : newXamlSaver.getResults().entrySet()) {
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي مجاني لاختبار قدرات Aspose.Slides.
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاستخدام الموسع.
 - **يدعم**: قم بزيارة [منتديات Aspose](https://forum.aspose.com/c/slides/11) للحصول على المساعدة المجتمعية والمهنية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

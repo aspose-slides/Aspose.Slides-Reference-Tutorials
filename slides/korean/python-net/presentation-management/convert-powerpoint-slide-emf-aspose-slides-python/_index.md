@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드를 EMF 형식으로 변환
 
 ## 소개
@@ -138,11 +133,3 @@ Aspose.Slides는 다양한 형식을 지원합니다. [선적 서류 비치](htt
 - **무료 평가판 및 라이센스**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 
 Python용 Aspose.Slides를 사용하여 여정을 시작하고 오늘부터 문서 변환의 새로운 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

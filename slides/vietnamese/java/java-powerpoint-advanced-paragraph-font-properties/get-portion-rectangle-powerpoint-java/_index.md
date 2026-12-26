@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy phần hình chữ nhật trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -146,11 +140,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](ht
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides cho Java như thế nào?
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn Aspose [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

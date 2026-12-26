@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Porsi Persegi Panjang di PowerPoint dengan Java
 
 ## Perkenalan
@@ -146,11 +140,3 @@ Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.
 Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/java/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan dari forum Aspose [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja siatek programu PowerPoint za pomocą Aspose.Slides Python: przewodnik krok po kroku
 ## Wstęp
 Czy chcesz uwolnić się od ograniczeń domyślnego odstępu w slajdach programu PowerPoint? Osiągnięcie optymalnych właściwości siatki może znacznie ulepszyć Twoje prezentacje, czyniąc je bardziej wyrazistymi i profesjonalnymi. Ten samouczek przeprowadzi Cię przez optymalizację właściwości siatki slajdów przy użyciu Aspose.Slides dla języka Python.
@@ -120,11 +115,3 @@ Gotowy, aby spróbować? Wdróż te techniki i zobacz transformację na swoich s
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 Skorzystaj z tych zasobów, aby lepiej opanować prezentacje PowerPoint z Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

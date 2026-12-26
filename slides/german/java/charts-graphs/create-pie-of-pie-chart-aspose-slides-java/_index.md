@@ -72,11 +72,6 @@ url: /de/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramm zu PowerPoint hinzufügen – Erstellen Sie ein Pie‑of‑Pie‑Diagramm in Java mit Aspose.Slides
 
 ## Diagramme & Grafiken
@@ -257,12 +252,3 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **das Hinzufüge
 - [Dynamisches Diagramm in Java erstellen – PowerPoint‑Diagramm‑Tutorials für Aspose.Slides](/slides/java/charts-graphs/)
 - [Wie man ein Kreisdiagramm zu PowerPoint mit Aspose.Slides für Java hinzufügt](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Wie man Diagramme zu PowerPoint mit Aspose.Slides für Java hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ गतिशील प्रस्तुतियाँ: .NET में स्लाइड और ज़ूम जोड़ना
 
 ## परिचय
@@ -166,11 +161,3 @@ Aspose.Slides की आगे की कार्यक्षमताओं �
 - **मुफ्त परीक्षण**: यहां उपलब्ध निःशुल्क परीक्षण के साथ कार्यक्षमताओं का परीक्षण करें [एस्पोज ट्रायल्स](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: अपना अस्थायी लाइसेंस यहां से मांगें [Aspose लाइसेंसिंग](https://purchase.aspose.com/temporary-license/)
 - **सहायता**समुदाय के साथ जुड़ें या मदद लें [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

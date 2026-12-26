@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficient Management of OLE Objects in PowerPoint Presentations using Aspose.Slides for Java
 ## Introduction
 Struggling with embedded binary objects within your PowerPoint presentations? Handling Object Linking and Embedding (OLE) objects can be complex, but this tutorial simplifies the process. We'll guide you through leveraging Aspose.Slides for Java to load presentations, delete embedded binaries, and count OLE object frames effectively.
@@ -160,11 +155,3 @@ You've learned how to load presentations with options to manage embedded binarie
 - **Free Trial**: https://releases.aspose.com/slides/java/
 - **Temporary License**: https://purchase.aspose.com/temporary-license/
 - **Support**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE-objecten in PowerPoint wijzigen met Aspose.Slides en Java
 
 ## Invoering
@@ -176,11 +171,3 @@ Overweeg als volgende stap om te experimenteren met verschillende typen ingebedd
    - Controleer of alle stromen correct zijn gesloten en of de gegevens correct naar het OLE-object zijn geschreven.
 4. **Zijn er beperkingen aan de bestandsgrootte die ik met deze methode kan wijzigen?**
    - Hoewel er geen strikte limiet is, moet u ervoor zorgen dat uw systeem voldoende geheugen heeft voor grote bestandsbewerkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อความจากโหนด SmartArt ใน Java PowerPoint
 
 ## การแนะนำ
@@ -74,11 +68,3 @@ Aspose.Slides สำหรับ Java เป็น API ที่แข็งแ�
 ใช่ คุณสามารถทดลองใช้ Aspose.Slides สำหรับ Java ได้ฟรี [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 สำหรับความช่วยเหลือด้านเทคนิคและการสนับสนุนชุมชน โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

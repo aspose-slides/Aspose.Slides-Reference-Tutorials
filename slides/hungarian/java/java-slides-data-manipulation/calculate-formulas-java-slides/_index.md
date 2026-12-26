@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletek kiszámítása Java diákban
-
 
 ## Bevezetés a Java diákban használt képletek kiszámításába az Aspose.Slides használatával
 
@@ -122,12 +115,3 @@ diagram adatcelláinak értékeit a következővel állíthatja be: `setValue` m
 ### Hogyan számolhatok ki képleteket egy munkafüzetben?
 
 A munkafüzetben képleteket számolhat ki a következővel: `calculateFormulas` módszer `IChartDataWorkbook` az Aspose.Slides-ban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

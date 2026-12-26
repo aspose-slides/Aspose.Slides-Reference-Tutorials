@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 透過 ID 存取 PowerPoint 投影片：綜合指南
 
 ### 介紹
@@ -144,11 +139,3 @@ IBaseSlide slide = presentation.getSlideById(id);
 - **支援論壇**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 立即擁抱 Aspose.Slides for Java 的強大功能並簡化您的簡報管理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

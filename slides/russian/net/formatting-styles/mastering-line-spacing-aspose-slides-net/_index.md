@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение межстрочного интервала в слайдах PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Улучшите читаемость презентаций PowerPoint, освоив настройку межстрочного интервала. Независимо от того, создаете ли вы профессиональное слайд-шоу или образовательную презентацию, правильное форматирование текста является ключом к улучшению ясности и вовлеченности аудитории. Это руководство проведет вас через использование Aspose.Slides для .NET для плавной настройки межстрочного интервала.
@@ -137,11 +132,3 @@ Aspose.Slides поддерживает различные форматы PowerPo
 ## Ресурсы
 - **Документация**: Изучите подробную документацию API по адресу [Справочник Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Скачать**: Получите доступ к последней версии Aspose.Slides для .NET из NuGet или [Релизы Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

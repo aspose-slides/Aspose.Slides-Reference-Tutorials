@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinks uit dia's verwijderen met Aspose.Slides .NET
-
 
 In de wereld van professionele presentaties is het essentieel dat je dia's er netjes en overzichtelijk uitzien. Een veelvoorkomend element dat dia's vaak rommelig maakt, zijn hyperlinks. Of het nu gaat om hyperlinks naar websites, documenten of andere dia's in je presentatie, je wilt ze misschien verwijderen voor een strakkere en meer gefocuste look. Met Aspose.Slides voor .NET kun je deze taak eenvoudig uitvoeren. In deze stapsgewijze handleiding leiden we je door het proces van het verwijderen van hyperlinks uit dia's met Aspose.Slides voor .NET.
 
@@ -92,11 +85,3 @@ Ja, Aspose.Slides voor .NET biedt een breed scala aan functies, waaronder het ma
 
 ### Is er technische ondersteuning beschikbaar voor Aspose.Slides voor .NET?
 Ja, u kunt technische ondersteuning krijgen en contact opnemen met de Aspose-community op de [Aspose-forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

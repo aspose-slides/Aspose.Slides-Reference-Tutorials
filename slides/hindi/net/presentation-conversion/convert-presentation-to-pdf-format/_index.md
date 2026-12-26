@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति को पीडीएफ प्रारूप में बदलें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -115,11 +108,3 @@ presentation.Save(outputPdf, SaveFormat.Pdf, pdfOptions);
 ### क्या इसका कोई परीक्षण संस्करण उपलब्ध है?
 
 हां, आप .NET के लिए Aspose.Slides का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

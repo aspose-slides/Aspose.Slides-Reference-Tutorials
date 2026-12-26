@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint に大きなビデオを埋め込む方法
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Slides for .NET を使用して、大容量のビデオファイルを BL
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使用して、魅力的でマルチメディアを豊富に使ったプレゼンテーションを作成する旅に今すぐ出発しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

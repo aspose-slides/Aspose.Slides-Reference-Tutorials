@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で絵文字と特殊文字をレンダリングする
 
 ## 導入
@@ -59,11 +53,3 @@ Aspose.Slides は、カスタム絵文字を含む幅広い絵文字をサポー
 Aspose.Slidesコミュニティに参加する [フォーラム](https://forum.aspose.com/c/slides/11) サポートとディスカッションのため。
 ### 永久ライセンスなしで Aspose.Slides を使用できますか?
 はい、臨時免許証を取得します [ここ](https://purchase.aspose.com/temporary-license/) 短期使用の場合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

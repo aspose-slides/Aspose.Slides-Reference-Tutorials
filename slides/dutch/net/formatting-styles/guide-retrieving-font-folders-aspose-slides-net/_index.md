@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe lettertypemappen in Aspose.Slides voor .NET op te halen: een complete handleiding
 
 ## Invoering
@@ -155,11 +150,3 @@ Waarom probeert u deze oplossingen niet eens toe te passen in uw volgende presen
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u nu in staat om lettertypemappen effectief te beheren met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

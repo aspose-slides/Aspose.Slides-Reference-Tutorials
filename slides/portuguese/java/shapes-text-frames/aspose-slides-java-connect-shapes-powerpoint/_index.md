@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides Java: Conectando Formas no PowerPoint
 
 **Introdução**
@@ -156,11 +151,3 @@ R5: Certifique-se de que o caminho do arquivo esteja correto e verifique se há 
 - **Teste grátis**: Comece com um teste gratuito em [Downloads do Aspose](https://releases.aspose.com/slides/java/).
 - **Licença Temporária**: Inscreva-se através de [este link](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Obtenha ajuda da comunidade em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

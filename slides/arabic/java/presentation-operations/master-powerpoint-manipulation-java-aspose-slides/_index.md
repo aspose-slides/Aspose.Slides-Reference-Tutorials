@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة PowerPoint في Java باستخدام Aspose.Slides
 
 يمكن لأتمتة عروض PowerPoint برمجيًا تبسيط مهام مثل إنشاء التقارير أو إنشاء عروض تقديمية ديناميكية بشكل فوري. في هذا الدليل الشامل، سنستكشف كيفية تحميل عُقد SmartArt، والتنقل بينها، والتعامل معها، وحفظ العروض التقديمية باستخدام Aspose.Slides for Java، وهي مكتبة قوية مصممة خصيصًا للتعامل مع ملفات PowerPoint بسهولة.
@@ -214,11 +209,3 @@ pres.save(outputDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 
 5. **هل يمكن دمج Aspose.Slides في التطبيقات الموجودة؟**  
    نعم، يمكنه التكامل بسهولة مع تطبيقات Java المختلفة، مما يعزز قدرات أتمتة PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

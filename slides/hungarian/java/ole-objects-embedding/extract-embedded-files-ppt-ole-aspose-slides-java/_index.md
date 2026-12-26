@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beágyazott fájlok kinyerése PowerPoint OLE objektumokból az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ V: Bár ingyenes próbaverzió áll rendelkezésre, a hosszú távú használath
 - **Támogatás és közösség**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11). 
 
 Kezdje el az útját még ma, hogy kiaknázza a prezentációkban rejlő összes lehetőséget az Aspose.Slides for Java segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

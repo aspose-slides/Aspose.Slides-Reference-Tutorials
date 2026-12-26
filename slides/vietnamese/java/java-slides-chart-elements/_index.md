@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thành phần biểu đồ Java Slides
-
 
 Bạn đã sẵn sàng đưa kỹ năng thuyết trình của mình lên một tầm cao mới chưa? Hãy khám phá thế giới biểu đồ động trong các slide Java bằng Aspose.Slides for Java. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn mọi thứ bạn cần biết để nắm vững các thành phần biểu đồ và làm cho bài thuyết trình của bạn thực sự nổi bật.
 
@@ -66,11 +59,3 @@ Khám phá Aspose.Slides for Java với hướng dẫn từng bước. Tạo bi�
 Tạo biểu đồ bản đồ tuyệt đẹp trong bài thuyết trình PowerPoint với Aspose.Slides cho Java. Hướng dẫn từng bước và mã nguồn dành cho nhà phát triển Java.
 ### [Biểu đồ Sunburst trong Java Slides](./sunburst-chart-java-slides/)
 Tạo biểu đồ Sunburst tuyệt đẹp trong Java Slides với Aspose.Slides. Tìm hiểu cách tạo biểu đồ và xử lý dữ liệu từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

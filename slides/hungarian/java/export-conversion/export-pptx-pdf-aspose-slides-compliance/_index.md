@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX fájlok PDF-be exportálása Aspose.Slides segítségével Java-ban: A1a, A1b és UA megfelelőség elérése
 
 ## Bevezetés
@@ -226,11 +221,3 @@ A5: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com
 - **Ingyenes próbaverzió**https://releases.aspose.com/slides/java/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
 - **Támogatás**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

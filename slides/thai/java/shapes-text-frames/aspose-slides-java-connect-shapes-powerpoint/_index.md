@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: การเชื่อมต่อรูปร่างใน PowerPoint
 
 **การแนะนำ**
@@ -156,11 +151,3 @@ A5: ตรวจสอบให้แน่ใจว่าเส้นทาง�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว**:สมัครได้ทาง [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

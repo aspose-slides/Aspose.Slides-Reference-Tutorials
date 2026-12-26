@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 듀오톤 효과를 사용하여 슬라이드 배경 추가 및 스타일 지정
 
 ## 소개
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## 결론
 이 가이드를 따라 Aspose.Slides for Java를 사용하여 프레젠테이션을 더욱 멋지게 만드는 방법을 알아보았습니다. 이제 사용자 지정 이미지를 슬라이드 배경으로 추가하고 세련된 듀오톤 효과를 적용하여 시각적으로 매력적인 슬라이드를 만들 수 있습니다. 다양한 색상과 이미지를 실험하여 프레젠테이션에 가장 잘 어울리는 조합을 찾아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

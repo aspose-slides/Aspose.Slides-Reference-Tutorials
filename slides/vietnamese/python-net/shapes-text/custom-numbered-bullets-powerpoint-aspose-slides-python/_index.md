@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Danh sách Bullet được đánh số tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -111,11 +106,3 @@ Cuối cùng, hãy lưu bản trình bày đã cấu hình của bạn:
 ```python
 # Lưu bản trình bày\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_custom_bullets_number_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

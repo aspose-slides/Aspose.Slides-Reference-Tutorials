@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 创建饼图并将其添加到演示文稿中
 ## 介绍
 创建引人入胜的演示文稿通常不仅仅涉及文本；图表等视觉元素可以显著增强数据叙事的影响力。如果您想以编程方式将动态饼图添加到 PowerPoint 演示文稿中， **Aspose.Slides for .NET** 是一款功能强大的工具，可让这项任务无缝高效地完成。本教程将指导您如何在演示文稿幻灯片中添加饼图，并使用外部数据源进行配置。
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 立即开始将 Aspose.Slides 集成到您的项目中，以增强和自动化您的 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

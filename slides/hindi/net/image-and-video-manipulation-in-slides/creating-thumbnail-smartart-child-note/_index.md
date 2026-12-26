@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्मार्टआर्ट चाइल्ड नोट के लिए थंबनेल बनाना
 
 ## परिचय
@@ -70,11 +64,3 @@ bmp.Save(dataDir + "SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 उत्तर: यहाँ जाएँ [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समुदाय के साथ जुड़ना, प्रश्न पूछना और समाधान ढूंढना।
 ### प्रश्न: क्या मैं .NET के लिए Aspose.Slides खरीद सकता हूँ?
 उत्तर: ज़रूर! खरीद के विकल्प तलाशें [यहाँ](https://purchase.aspose.com/buy) अपनी परियोजनाओं में Aspose.Slides की पूरी क्षमता को अनलॉक करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

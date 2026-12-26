@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generate Thumbnail Images from Slide Notes Using Aspose.Slides for .NET
 ## Introduction
 Creating visual content from presentations is essential when you need detailed information like slide notes in thumbnail form. This comprehensive guide will demonstrate how to generate thumbnail images of slide notes using Aspose.Slides for .NET, a powerful library that simplifies presentation management tasks.
@@ -123,11 +118,3 @@ To continue enhancing your skills, delve into the [Aspose documentation](https:/
 - [Free Trial Download](https://releases.aspose.com/slides/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

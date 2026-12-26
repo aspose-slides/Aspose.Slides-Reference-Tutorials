@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: Hiperhivatkozások színeinek testreszabása PowerPointban
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Fedezze fel az Aspose.Slides további funkcióit a PowerPoint-diák további tes
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval most már felkészült leszel arra, hogy az Aspose.Slides for .NET segítségével élénk hiperhivatkozásokkal gazdagítsd PowerPoint-bemutatóidat. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Not Slayt Görünümünü PDF'ye Dönüştür
-
 
 ## Java Slaytlarında Not Slayt Görünümünü PDF'ye Dönüştürmeye Giriş
 
@@ -114,11 +107,3 @@ Evet, Aspose.Slides ticari kullanım için geçerli bir lisans gerektirir. Lisan
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgeleri ve örnekleri şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

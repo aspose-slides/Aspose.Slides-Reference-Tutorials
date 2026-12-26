@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Schriftartenordner in Python mit Aspose.Slides ab: Eine umfassende Anleitung
 
 ## Einführung
@@ -144,11 +139,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie Schriftartenordner mit Aspose.Slid
 - **Unterstützung**: [Treten Sie dem Aspose-Forum bei](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Schriftartenverzeichnisse mit Aspose.Slides für Python effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

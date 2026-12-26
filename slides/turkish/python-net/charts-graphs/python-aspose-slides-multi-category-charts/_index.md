@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da Çok Kategorili Kümelenmiş Sütun Grafikleri Oluşturun
 
 ## giriiş
@@ -199,11 +194,3 @@ C5: Performans, sistem kaynaklarına bağlı olarak değişiklik gösterebilir; 
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ve Python ile ilgi çekici sunumlar oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

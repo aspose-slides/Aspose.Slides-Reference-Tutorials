@@ -36,11 +36,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java를 사용하여 Aspose.Slides로 파워포인트 차트 만들기
 
 ## 소개
@@ -229,11 +224,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Java에서 Aspose.Slides로 클러스터형 컬럼 차트 만들기](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가 및 구성하기](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Java에서 애니메이션 파워포인트 만들기 – Aspose.Slides로 파워포인트 차트 애니메이션](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

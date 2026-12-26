@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des effets d'ombre aux formes dans PowerPoint avec Aspose.Slides Python
 ## Introduction
 Améliorez vos présentations PowerPoint en ajoutant des effets d'ombre attrayants à vos formes grâce à Python et à la puissante bibliothèque Aspose.Slides. Ce tutoriel vous guidera dans l'application d'ombres dynamiques par programmation, améliorant ainsi l'esthétique et l'engagement.
@@ -109,11 +104,3 @@ Enregistrez votre présentation dans un fichier dans le répertoire de sortie sp
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

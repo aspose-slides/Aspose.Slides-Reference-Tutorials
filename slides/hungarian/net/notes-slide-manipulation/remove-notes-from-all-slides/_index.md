@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek eltávolítása az összes diáról
-
 
 Ha .NET fejlesztőként PowerPoint prezentációkkal dolgozol, előfordulhat, hogy el kell távolítanod a jegyzeteket a prezentációd összes diájáról. Ez akkor lehet hasznos, ha rendet szeretnél tenni a diákon, és el szeretnéd távolítani a közönségednek nem szánt további információkat. Ebben a lépésről lépésre bemutatjuk, hogyan használhatod az Aspose.Slides for .NET programot ennek a feladatnak a hatékony elvégzéséhez.
 
@@ -105,11 +98,3 @@ Ideiglenes licencet tesztelési és fejlesztési célokra kérhet a következő 
 ### 5. Az Aspose.Slides for .NET támogatja a legújabb PowerPoint formátumokat?
 
 Igen, az Aspose.Slides for .NET számos PowerPoint formátumot támogat, beleértve a legújabb verziókat is. A részletekért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

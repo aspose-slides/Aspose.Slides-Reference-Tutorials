@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 建立帶有表格的 PowerPoint 簡報
 
 ## 介紹
@@ -165,11 +160,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 - **支援和論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for .NET 簡化簡報建立之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

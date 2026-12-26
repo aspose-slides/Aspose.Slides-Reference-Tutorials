@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direktori Root ClsId di Java Slides
-
 
 ## Pengantar Pengaturan Direktori Root ClsId di Aspose.Slides untuk Java
 
@@ -115,11 +108,3 @@ Tidak, Root Directory ClsId biasanya ditetapkan pada tingkat presentasi dan berl
 ### Apakah ada batasan pada CLSID yang dapat saya gunakan?
 
 CLSID yang dapat Anda gunakan biasanya ditentukan oleh aplikasi yang terinstal pada sistem. Anda harus menggunakan CLSID yang sesuai dengan aplikasi valid yang mampu menangani hyperlink. Ketahuilah bahwa penggunaan CLSID yang tidak valid dapat mengakibatkan perilaku yang tidak diharapkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

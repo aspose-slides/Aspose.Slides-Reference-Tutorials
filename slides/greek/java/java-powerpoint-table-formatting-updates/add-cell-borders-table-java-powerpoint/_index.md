@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη περιγραμμάτων κελιών σε πίνακα στο Java PowerPoint
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 Ναι, μπορείτε να αυτοματοποιήσετε τη διαδικασία κάνοντας επανάληψη στις διαφάνειες και εφαρμόζοντας τη λογική δημιουργίας πίνακα σε κάθε διαφάνεια.
 ### Ποιες μορφές αρχείων υποστηρίζει το Aspose.Slides;
 Το Aspose.Slides υποστηρίζει διάφορες μορφές, όπως PPT, PPTX, PDF και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

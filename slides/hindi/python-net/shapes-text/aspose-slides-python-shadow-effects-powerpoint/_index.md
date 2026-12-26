@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint में आकृतियों में छाया प्रभाव जोड़ें
 ## परिचय
 पायथन और शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके आकृतियों में आकर्षक छाया प्रभाव जोड़कर अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएँ। यह ट्यूटोरियल आपको प्रोग्रामेटिक रूप से गतिशील छाया लागू करने के बारे में मार्गदर्शन करेगा, जिससे सौंदर्य और जुड़ाव दोनों में सुधार होगा।
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

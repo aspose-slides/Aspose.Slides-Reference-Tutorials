@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเรนเดอร์รูปทรงสามมิติใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ def render_3d_shape():
 - [ข้อมูลการทดลองใช้ฟรีและการอนุญาตสิทธิ์](https://releases.aspose.com/slides/python-net/)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณใช้ประโยชน์จากรูปทรง 3 มิติในงานนำเสนอของคุณได้ ขอให้สนุกกับการนำเสนอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

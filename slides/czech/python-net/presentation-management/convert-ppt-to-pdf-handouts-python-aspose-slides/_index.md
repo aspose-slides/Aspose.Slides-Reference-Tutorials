@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointových podkladů do PDF pomocí Pythonu a Aspose.Slides
 
 ## Zavedení
@@ -180,11 +175,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.Slides nebo in
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides a zajistěte bezproblémové a profesionální sdílení vašich prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

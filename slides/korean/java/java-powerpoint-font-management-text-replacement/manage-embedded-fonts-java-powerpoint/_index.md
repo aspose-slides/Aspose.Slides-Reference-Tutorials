@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 내장 글꼴 관리
 
 ## 소개
@@ -112,11 +106,3 @@ Java용 Aspose.Slides는 JDK 8 이상 버전과 호환됩니다.
 내장된 글꼴을 관리하면 다양한 장치와 플랫폼에서 프레젠테이션이 일관되게 표시되고, 불필요한 글꼴을 제거하여 파일 크기를 줄이는 데 도움이 됩니다.
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace se snímky s poznámkami
 
 ## Zavedení
@@ -47,11 +41,3 @@ Naučte se, jak přizpůsobit záhlaví a zápatí v poznámkových slidech pomo
 Naučte se, jak odstranit poznámky z konkrétního snímku v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle našeho podrobného návodu s kompletním zdrojovým kódem a bezproblémově programově upravujte své snímky.
 ### [Odebrat poznámky ze všech snímků](./remove-notes-from-all-slides/)
 Naučte se, jak odstranit poznámky ze všech snímků v prezentacích v PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu s kompletními příklady zdrojového kódu, abyste snadno dosáhli svého cíle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

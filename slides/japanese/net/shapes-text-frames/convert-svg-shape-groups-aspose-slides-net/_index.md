@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # プレゼンテーションを変革する: Aspose.Slides .NET を使用して SVG 画像を図形グループに変換する
 
 ## 導入
@@ -30,7 +25,6 @@
 ### 必要なライブラリと依存関係
 - **Aspose.Slides .NET 版**このライブラリは、PowerPoint ファイルをプログラムで操作するために不可欠です。バージョン 21.7 以降を使用していることを確認してください。
   
-
 ### 環境設定要件
 - C# をサポートする開発環境 (例: Visual Studio)。
 - .NET プログラミングの基礎知識。
@@ -150,11 +144,3 @@ Aspose.Slides for .NET を使用してSVG画像をシェイプグループに変
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/net/).
 - **購入と無料トライアル**： 訪問 [Aspose 購入ページ](https://purchase.aspose.com/buy) ライセンスの取得の詳細については、こちらをご覧ください。
 - **サポート**ディスカッションに参加したり、ヘルプを求めたりしてください [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

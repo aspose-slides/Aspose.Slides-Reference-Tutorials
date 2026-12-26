@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi Seri di Slide Java
-
 
 ## Pengantar Animasi Seri di Aspose.Slides untuk Java
 
@@ -133,11 +126,3 @@ Anda dapat memperpanjang loop pada Langkah 3 untuk menambahkan animasi untuk sem
 ### Bagaimana saya dapat menyesuaikan durasi dan penundaan animasi?
 
 Anda dapat menyesuaikan durasi dan penundaan animasi dengan mengatur properti pada efek animasi. Periksa dokumentasi Aspose.Slides untuk Java untuk detail tentang opsi penyesuaian yang tersedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

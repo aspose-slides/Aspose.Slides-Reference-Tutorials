@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 활용한 PPTX 차트 및 리더선 마스터하기
 
 ## 소개
@@ -201,11 +196,3 @@ Aspose.Slides for Java를 사용하여 프레젠테이션 설정, 차트 접근,
 - **선적 서류 비치:** [Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/slides/java/)
 - **구입:** [지금 구매하세요](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

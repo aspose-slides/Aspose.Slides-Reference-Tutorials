@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'te Metin Çerçevelerinin Bağlantı Konumu Nasıl Ayarlanır
 
 ## giriiş
@@ -148,11 +143,3 @@ Son olarak sununuzu istediğiniz bir yere kaydedin:
 ```python
 # Çıktı dizinini tanımlayın ve sunumu kaydedin\sunum.save("ÇIKTI_DİZİNİNİZ/metin_ayarla_bağlantı_metni_çıkışı.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafikler için İkinci Grafik Seçenekleri
-
 
 ## Java Slaytlarında Grafikler için İkinci Grafik Seçeneklerine Giriş
 
@@ -101,11 +94,3 @@ The `PieSplitBy` özellik, pasta grafiğinin nasıl bölüneceğini kontrol eder
 ### Pasta Pasta grafiğinde bölünmenin konumunu nasıl ayarlarım?
 
 Pasta grafiğindeki bölünmenin konumunu, `setPieSplitPosition` yöntem. İstenilen pozisyonu belirtmek için değeri ayarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

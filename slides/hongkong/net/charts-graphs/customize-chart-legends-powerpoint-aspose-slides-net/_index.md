@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 圖表中設定自訂圖例選項
 
 ## 介紹
@@ -178,11 +173,3 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for .NET 的功能，您可以將 PowerPoint 簡報轉換為動態且資訊豐富的顯示。今天就開始嘗試吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

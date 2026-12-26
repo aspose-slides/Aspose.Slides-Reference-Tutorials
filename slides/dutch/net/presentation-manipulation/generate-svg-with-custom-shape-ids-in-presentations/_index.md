@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer SVG met aangepaste vorm-ID's in presentaties
-
 
 Wilt u de kracht van Aspose.Slides voor .NET gebruiken om SVG-bestanden met aangepaste vorm-ID's te genereren? Dan bent u hier aan het juiste adres! In deze stapsgewijze tutorial leiden we u door het proces met behulp van het volgende broncodefragment. Aan het einde bent u goed toegerust om SVG-bestanden met aangepaste vorm-ID's te maken in uw presentaties.
 
@@ -86,12 +79,3 @@ En voilà! Je hebt met succes SVG-bestanden met aangepaste vorm-ID's gegenereerd
    Voor aanvullende documentatie, bezoek de [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/).
 
 Ga nu aan de slag en ontdek de eindeloze mogelijkheden van SVG-generatie met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 將 PPTX 匯出為 PDF：實作 A1a、A1b 和 UA 合規性
 
 ## 介紹
@@ -226,11 +221,3 @@ A5：訪問 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) �
 - **免費試用**：https://releases.aspose.com/slides/java/
 - **臨時執照**：https://purchase.aspose.com/temporary-license/
 - **支援**：https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

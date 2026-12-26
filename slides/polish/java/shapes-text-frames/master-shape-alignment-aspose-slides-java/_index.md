@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wyrównywania kształtów w prezentacjach PowerPoint z Aspose.Slides dla Java
 Tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe dla skutecznej komunikacji. Jednym z powszechnych wyzwań jest precyzyjne wyrównywanie kształtów, aby slajdy wyglądały profesjonalnie i były uporządkowane. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides for Java, aby skutecznie tworzyć i wyrównywać kształty w prezentacjach PowerPoint.
 
@@ -195,11 +190,3 @@ Opanowując wyrównanie kształtu za pomocą Aspose.Slides for Java, możesz two
 - „wyrównanie kształtu PowerPoint”
 - „Samouczek języka Java dla Aspose.Slides”
 - „Biblioteka prezentacji Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

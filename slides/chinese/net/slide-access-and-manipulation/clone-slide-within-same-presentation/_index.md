@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在同一演示文稿中克隆幻灯片
-
 
 ## Aspose.Slides for .NET简介
 
@@ -113,11 +106,3 @@ presentation.Save("ModifiedPresentation.pptx", SaveFormat.Pptx);
 ### 在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？
 
 如需更详细的文档和示例，您可以访问 [Aspose.Slides for .NET 文档](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

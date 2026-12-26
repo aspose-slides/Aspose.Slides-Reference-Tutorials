@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء أنماط رسم تخطيطي في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -200,11 +195,3 @@ slide.getImage(4/3f, 4/3f).save(outPngFile, ImageFormat.Png);
 - **التوثيق**:استكشف الأدلة التفصيلية في [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **شراء**:شراء ترخيص للاستخدام التجاري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でスライドにトランジション効果を設定する方法
-
 
 ダイナミックで魅力的なプレゼンテーションの世界では、視覚的なトランジションが重要な役割を果たします。Aspose.Slides for .NETは、魅力的なトランジション効果を備えたプレゼンテーションを作成するための強力で多用途なプラットフォームを提供します。このステップバイステップガイドでは、Aspose.Slides for .NETを使用してスライドにトランジション効果を設定し、プレゼンテーションを魅力的な傑作に仕上げる方法を説明します。
 
@@ -124,11 +117,3 @@ Aspose.Slides for .NET はさまざまなバージョンの PowerPoint との互
 ### 5. Aspose.Slides for .NET の無料試用版はありますか?
 
 はい、Aspose.Slides for .NET を以下のサイトから無料トライアルで試すことができます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

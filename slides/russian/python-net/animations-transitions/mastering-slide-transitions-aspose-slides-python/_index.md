@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение типов перехода слайдов с помощью Aspose.Slides для Python
 
 Добро пожаловать в это подробное руководство по улучшению презентаций PowerPoint с помощью Aspose.Slides для Python! Это руководство проведет вас через применение различных переходов слайдов, идеально подходящих для того, чтобы сделать ваши слайды более динамичными и интересными.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Сохранить презентацию
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

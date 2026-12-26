@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea-afbeeldingen met opsommingstekens beheren in Java PowerPoint
 
 ## Invoering
@@ -112,11 +106,3 @@ Voor volledige functionaliteit is voor Aspose.Slides voor Java een licentie vere
 Ja, u kunt meerdere alinea's met verschillende opsommingstekenstijlen toevoegen aan één AutoVorm door elke alinea afzonderlijk te maken en te configureren.
 ### Waar kan ik meer voorbeelden en ondersteuning vinden?
 Meer voorbeelden vindt u in de [documentatie](https://reference.aspose.com/slides/java/) en krijg ondersteuning van de Aspose-community op de [forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

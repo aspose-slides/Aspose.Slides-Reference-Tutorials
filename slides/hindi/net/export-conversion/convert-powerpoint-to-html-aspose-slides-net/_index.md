@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके एम्बेडेड फ़ॉन्ट्स के साथ PowerPoint को HTML में परिवर्तित करना सीखें
 
 ## परिचय
@@ -168,11 +163,3 @@ Install-Package Aspose.Slides
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET के साथ अपने प्रेजेंटेशन शेयरिंग अनुभव को बदलें और सभी प्लेटफ़ॉर्म पर सुसंगत, उच्च-गुणवत्ता वाली सामग्री वितरित करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

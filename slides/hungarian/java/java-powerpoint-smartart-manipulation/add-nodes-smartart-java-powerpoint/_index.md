@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópontok hozzáadása SmartArt-hoz Java PowerPointban
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Természetesen végiglépkedhetsz a diákon, és szükség szerint SmartArt-csom
 Igen, az Aspose.Slides for Java átfogó funkciócsomagot kínál a PowerPoint-szerkesztéshez, beleértve a diák létrehozását, az animációt és az alakzatkezelést.
 ### Hol kérhetek segítséget vagy támogatást az Aspose.Slides for Java-hoz?
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy tekintse meg a dokumentációt részletes útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

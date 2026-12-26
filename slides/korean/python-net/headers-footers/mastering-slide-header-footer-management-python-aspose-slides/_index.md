@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 활용한 Python 프레젠테이션의 헤더 및 푸터 관리 마스터하기
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Slides의 다른 기능들을 활용하여 프레젠테이션을 더욱 �
 ## FAQ 섹션(H2)
 1. **사용자 정의 바닥글 텍스트를 어떻게 설정합니까?**
    - 사용하세요 `set_footer_and_child_footers_text` 원하는 텍스트를 매개변수로 사용하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

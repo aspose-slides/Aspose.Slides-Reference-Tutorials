@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Zaawansowane techniki prezentacji i zarządzania tekstem
 
 ## Wstęp
@@ -233,11 +228,3 @@ Zapisanie prezentacji gwarantuje, że wszystkie zmiany zostaną zachowane do prz
    ```
 
 **Parametry i cel metody:** Ten `SaveFormat` wyliczenie określa format, w jakim ma zostać zapisana prezentacja, np. PPTX lub PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

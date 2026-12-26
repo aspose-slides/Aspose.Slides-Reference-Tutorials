@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عروض تقديمية ديناميكية باستخدام إطارات التكبير/التصغير Aspose.Slides
 
 ## مقدمة
@@ -97,11 +91,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 ### س: أين يمكنني شراء النسخة الكاملة من Aspose.Slides لـ .NET؟
 يمكنك شراء النسخة الكاملة [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać i skalować ramkę obrazu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -166,11 +161,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać ramki obrazów ze skal
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny tutaj [połączyć](https://releases.aspose.com/slides/python-net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia**:W przypadku pytań i pomocy sprawdź [Fora Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

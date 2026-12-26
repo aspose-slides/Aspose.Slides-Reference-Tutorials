@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中新增自訂錯誤
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中新增自訂誤差線的簡介
 
@@ -158,11 +151,3 @@ finally
 ### 是否可以隱藏特定資料點的誤差線？
 
 是的，您可以透過設定 `setVisible` 的財產 `IErrorBarsFormat` 目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

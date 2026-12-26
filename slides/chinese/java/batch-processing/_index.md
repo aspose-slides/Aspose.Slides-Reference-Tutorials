@@ -74,10 +74,6 @@ url: /zh/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 批处理将 PPTX 转换为 PDF
 
 如果您需要 **convert PPTX to PDF** 并在大规模上批量处理 PowerPoint Java 演示文稿，您来对地方了。此中心收集了动手教程，展示如何使用 Aspose.Slides for Java 自动化批量转换、以编程方式操作幻灯片以及安排重复任务。无论您是构建服务器端服务、桌面实用程序还是企业工作流，这些指南都提供了快速可靠入门所需的代码。
@@ -186,11 +182,3 @@ A: 支持。您可以通过 API 访问幻灯片备注和隐藏形状，并提取
 - [使用 Aspose.Slides Java 将 PPTX 转换为 PDF：综合指南](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 将特定 PowerPoint 幻灯片转换为 PDF | 导出与转换指南](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [使用 Aspose.Slides Java 将 PPT 转换为带讲义布局的 PDF | 导出与转换指南](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

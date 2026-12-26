@@ -63,11 +63,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un graphique à colonnes groupées en Java avec Aspose.Slides
 
 Dans le monde actuel axé sur les données, visualiser les informations à l'aide de graphiques est essentiel pour transformer des chiffres bruts en insights clairs. Si vous devez **add clustered column chart** à une présentation PowerPoint de manière programmatique, Aspose.Slides for Java offre une API propre et entièrement gérée qui vous permet de créer, configurer et valider des graphiques sans jamais ouvrir PowerPoint. Que vous construisiez un moteur de reporting, une application éducative ou un tableau de bord en temps réel, ce tutoriel vous guide à travers chaque étape — de la configuration de la bibliothèque à l'enregistrement de la présentation finale.
@@ -248,17 +243,8 @@ R : La version Java est multiplateforme et fonctionne sous Windows, Linux et m
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Create and Validate Chart Layouts in PowerPoint Using Aspose.Slides for Java | SEO-Optimized Guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

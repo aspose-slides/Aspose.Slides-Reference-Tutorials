@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: SVG képek hozzáadása PowerPoint prezentációkhoz
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Az Aspose.Slides képességeinek további felfedezéséhez vagy összetettebb ha
 - **Ingyenes próbaverzió és ideiglenes licenc:** Kezdje el egy ingyenes próbaverzióval vagy ideiglenes licenccel a következőtől: [Aspose letöltések](https://releases.aspose.com/slides/net/) 
 
 Ezzel a tudással és a rendelkezésedre álló erőforrásokkal minden készen állsz arra, hogy az Aspose.Slides for .NET segítségével SVG képekkel gazdagítsd PowerPoint prezentációidat. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

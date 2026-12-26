@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε την κλίμακα άξονα γραφήματος σε NONE χρησιμοποιώντας το Aspose.Slides Python
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών γραφημάτων συχνά απαιτεί βελτιστοποίηση των κλιμάκων των αξόνων τους. Αυτό το σεμινάριο δείχνει τη ρύθμιση της κλίμακας των κύριων μονάδων του οριζόντιου άξονα σε `NONE` για ένα γράφημα χρησιμοποιώντας το Aspose.Slides σε Python, ιδανικό για την προσαρμογή της οπτικοποίησης δεδομένων στις παρουσιάσεις σας.
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

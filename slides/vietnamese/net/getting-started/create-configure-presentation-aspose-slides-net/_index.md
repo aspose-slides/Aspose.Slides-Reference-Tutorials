@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và cấu hình bài thuyết trình với Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Aspose.Slides cho .NET cung cấp nhiều ứng dụng thực tế:
 - [Mua](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

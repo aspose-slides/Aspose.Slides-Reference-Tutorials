@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e remover legendas de vídeo no PowerPoint usando Java e Aspose.Slides
 
 ## Introdução
@@ -191,11 +186,3 @@ Pronto para aprimorar suas habilidades? Implemente essas técnicas em seus proje
 
 ## Recursos
 - [Documentação do Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

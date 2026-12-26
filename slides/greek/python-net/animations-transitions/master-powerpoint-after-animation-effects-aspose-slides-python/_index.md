@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των εφέ μετά την κίνηση στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ A1: Εγκατάσταση μέσω pip χρησιμοποιώντας `pip inst
 
 **Ε2: Μπορώ να αλλάξω τα εφέ κίνησης σε όλες τις διαφάνειες ταυτόχρονα;**
 A2: Ναι, μπορείτε να εφαρμόσετε αλλαγές σε πολλές διαφάνειες, επαναλαμβάνοντας κάθε διαφάνεια στην παρουσίαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

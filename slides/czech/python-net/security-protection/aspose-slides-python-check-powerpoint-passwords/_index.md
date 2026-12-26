@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zkontrolovat hesla v PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -202,11 +197,3 @@ Dalšími kroky je prozkoumání pokročilejších funkcí Aspose.Slides nebo in
 - [Informace o bezplatné zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

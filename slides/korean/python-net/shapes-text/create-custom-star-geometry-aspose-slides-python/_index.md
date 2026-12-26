@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 프레젠테이션용 사용자 지정 별 기하학 만들기
 
 ## 소개
@@ -203,11 +198,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 애니메이션이나 �
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 프레젠테이션에 사용자 지정 도형을 만들어 볼 준비가 되셨나요? 오늘 Aspose.Slides for Python으로 시작해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

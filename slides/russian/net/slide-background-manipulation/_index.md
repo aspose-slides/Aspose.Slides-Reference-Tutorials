@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с фоном слайда с помощью Aspose.Slides
-
 
 ## Введение
 
@@ -45,11 +38,3 @@
 Узнайте, как освоить настройку фонов слайдов с помощью Aspose.Slides в этом пошаговом руководстве. Поднимите свои презентации на новый уровень с помощью привлекательных визуальных эффектов.
 ### [Изменить обычный фон слайда](./change-slide-background-normal/)
 Узнайте, как изменить обычный фон слайда, чтобы захватить внимание аудитории. Следуйте этому всеобъемлющему руководству, используя Aspose.Slides для .NET, с пошаговыми инструкциями и примерами кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

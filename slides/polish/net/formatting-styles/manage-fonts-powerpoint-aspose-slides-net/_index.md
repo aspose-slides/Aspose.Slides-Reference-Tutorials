@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zarządzać czcionkami w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Przewodnik po formatowaniu i stylach
 
@@ -157,11 +152,3 @@ Gotowy na kolejny krok? Wdróż te techniki w swoich projektach i poznaj dalsze 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy dysponujesz już wszystkimi narzędziami i wiedzą, możesz rozpocząć wdrażanie Aspose.Slides w aplikacjach .NET, aby usprawnić zarządzanie czcionkami w prezentacjach PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

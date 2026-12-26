@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo vincular un libro externo de Excel a un gráfico de PowerPoint mediante Aspose.Slides .NET
 
 ## Introducción
@@ -173,11 +168,3 @@ A4: Los problemas comunes incluyen errores en la ruta de archivo o datos que no 
 
 **P5: ¿Cómo manejo archivos grandes de Excel con muchos conjuntos de datos vinculados a una presentación?**
 A5: Para optimizar el rendimiento, considere dividir conjuntos de datos extensos en varios libros de trabajo y vincular solo las hojas necesarias a cada gráfico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

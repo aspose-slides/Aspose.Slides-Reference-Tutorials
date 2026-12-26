@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí normálního zobrazení v prezentacích pomocí Aspose.Slides pro Python
 ## Zavedení
 Efektivní správa zobrazení prezentací je klíčová pro zvýšení zapojení uživatelů a zefektivnění pracovních postupů. Tento tutoriál ukáže, jak přizpůsobit nastavení normálního zobrazení pomocí Aspose.Slides pro Python, což usnadní úpravu stavů vodorovných a svislých pruhů, konfiguraci vlastností obnovení horní části a správu viditelnosti ikon obrysu.
@@ -119,11 +114,3 @@ Jako další kroky zvažte experimentování s dalšími funkcemi Aspose.Slides 
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

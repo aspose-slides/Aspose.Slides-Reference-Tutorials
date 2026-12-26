@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint'i Belirli Uyumlulukla PDF'ye Nasıl Dönüştürebilirsiniz
 
 Günümüzün dijital ortamında, PowerPoint sunumlarını (PPTX) evrensel olarak erişilebilir PDF biçimlerine dönüştürmek esastır. Platformlar arasında uyumluluğu veya uyumluluğu sağlıyor olun, bu kılavuz PPTX dosyalarını uyumlu PDF'lere dönüştürmek için Aspose.Slides for Java'yı nasıl kullanacağınızı gösterecektir.
@@ -171,11 +166,3 @@ Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarını belirli uyumlu
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/java/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

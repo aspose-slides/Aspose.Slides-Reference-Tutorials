@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint mit Aspose.Slides in Java in TIFF mit benutzerdefinierter Größe
 ## Präsentationsvorgänge
 ### Einführung
@@ -136,11 +131,3 @@ Sind Sie bereit, Ihre Fähigkeiten zur Präsentationskonvertierung auf die näch
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

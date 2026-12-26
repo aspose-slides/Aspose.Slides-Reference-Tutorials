@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk alapértelmezett szövegnyelvet Java prezentációkban az Aspose.Slides használatával?
 
 ## Bevezetés
@@ -186,12 +181,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Slides for 
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Bármilyen kérdéssel fordulj hozzánk bizalommal, vagy oszd meg az Aspose.Slides használatával kapcsolatos tapasztalataidat a lenti kommentekben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

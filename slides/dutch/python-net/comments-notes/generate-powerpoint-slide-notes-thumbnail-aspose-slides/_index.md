@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een miniatuur genereren uit dia-notities met Aspose.Slides in Python
 
 ## Invoering
@@ -148,11 +143,3 @@ Volgende stappen kunnen bestaan uit het verkennen van meer functies van Aspose.S
 - [Gratis proefversie van Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie voor Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

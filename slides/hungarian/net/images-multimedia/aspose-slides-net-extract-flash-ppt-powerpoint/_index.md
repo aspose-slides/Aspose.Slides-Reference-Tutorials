@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Flash objektumok kinyerése PowerPoint PPT-ből az Aspose.Slides .NET használatával (2023-as útmutató)
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Próbáld ki ezeket a technikákat a mai projektjeidben is!
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

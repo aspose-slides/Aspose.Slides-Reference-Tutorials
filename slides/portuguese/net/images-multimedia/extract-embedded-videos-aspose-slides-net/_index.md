@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair vídeos incorporados do PowerPoint usando Aspose.Slides para .NET
 ## Introdução
 Você já precisou extrair vídeos incorporados em uma apresentação do PowerPoint? Seja para reutilizar conteúdo ou arquivá-lo, extrair esses arquivos de mídia pode economizar tempo e preservar informações valiosas. Neste guia completo, exploraremos como extrair com eficiência vídeos incorporados de apresentações do PowerPoint usando o Aspose.Slides para .NET.
@@ -133,11 +128,3 @@ Neste tutorial, você aprendeu a extrair vídeos incorporados de apresentações
 - [Teste grátis](https://releases.aspose.com/slides/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

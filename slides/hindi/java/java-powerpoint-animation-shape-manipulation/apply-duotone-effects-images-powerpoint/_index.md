@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में छवियों पर डुओटोन प्रभाव लागू करें
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 हां, आप यहां से निःशुल्क परीक्षण प्राप्त कर सकते हैं [Aspose.Slides निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/).
 ### मैं Aspose.Slides for Java के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose.Slides दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

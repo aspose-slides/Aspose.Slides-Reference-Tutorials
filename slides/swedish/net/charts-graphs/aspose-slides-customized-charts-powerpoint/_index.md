@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassade PowerPoint-diagram i .NET med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -226,11 +221,3 @@ Genom att följa den här guiden har du lärt dig hur du förbättrar PowerPoint
 
 5. **Vilka licensalternativ finns det för att använda Aspose.Slides i ett kommersiellt projekt?**
    - Du kan börja med en gratis provperiod eller en tillfällig licens och köpa en fullständig licens för kommersiellt bruk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

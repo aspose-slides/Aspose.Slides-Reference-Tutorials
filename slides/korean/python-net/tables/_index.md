@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 PowerPoint 테이블 관리 튜토리얼
 
 포괄적인 Aspose.Slides Python 튜토리얼을 통해 PowerPoint에서 표를 효율적으로 조작하는 방법을 알아보세요. 이 단계별 가이드는 표를 만들고, 행과 열을 추가하고 서식을 지정하고, 셀 모양을 사용자 지정하고, 셀을 병합하고, 표에 데이터를 채우는 방법을 알려줍니다. 각 튜토리얼은 일반적인 표 조작 작업에 대한 실용적인 Python 코드 예제를 제공하여 PowerPoint 프레젠테이션에서 표 데이터를 효과적으로 처리하고 표현할 수 있는 더욱 효율적인 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -80,11 +75,3 @@ Python을 사용하여 Aspose.Slides를 사용하여 PowerPoint 프레젠테이�
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man matchar och klonar bildstorlekar med Aspose.Slides för Java
 
 ## Introduktion
@@ -183,11 +178,3 @@ A5: Ja, Aspose.Slides stöder flera format, inklusive PDF, ODP med flera. Se dok
 - **Gratis provperiod**: [Prova Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Få tillfällig åtkomst](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

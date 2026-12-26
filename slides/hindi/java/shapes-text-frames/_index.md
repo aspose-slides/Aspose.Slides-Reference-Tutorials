@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के लिए PowerPoint आकृतियाँ और पाठ हेरफेर ट्यूटोरियल
 
 हमारे आकार और टेक्स्ट हेरफेर ट्यूटोरियल जावा के साथ प्रस्तुति तत्वों को बनाने और संशोधित करने के लिए विस्तृत मार्गदर्शन प्रदान करते हैं। विभिन्न आकृतियों को जोड़ने, टेक्स्ट फ़्रेम बनाने और प्रारूपित करने, टेक्स्ट प्रभाव लागू करने और गतिशील टेक्स्ट सामग्री को लागू करने के तरीके जानने के लिए इन व्यावहारिक मार्गदर्शिकाओं का पालन करें। इन ट्यूटोरियल में सामान्य आकार और टेक्स्ट संचालन के लिए संपूर्ण जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो पेशेवर टाइपोग्राफी और डिज़ाइन तत्वों के साथ PowerPoint सामग्री को सटीक रूप से नियंत्रित कर सकते हैं।
@@ -269,11 +264,3 @@ Aspose.Slides for Java के साथ PowerPoint स्लाइड में 
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

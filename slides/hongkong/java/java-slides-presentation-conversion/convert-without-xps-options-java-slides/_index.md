@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 中不使用 XPS 選項進行轉換
-
 
 ## 簡介：在 Aspose.Slides for Java 中不使用 XPS 選項將 PowerPoint 轉換為 XPS
 
@@ -101,11 +94,3 @@ finally
 ### 如何處理轉換過程中的異常？
 
 您可以實現異常處理來優雅地處理轉換過程中可能發生的任何錯誤。如代碼所示， `try` 和 `finally` 即使發生異常，區塊也可以確保正確處置資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

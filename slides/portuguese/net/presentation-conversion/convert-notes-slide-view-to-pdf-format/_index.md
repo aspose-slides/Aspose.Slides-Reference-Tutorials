@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter visualização de slides de notas para formato PDF
-
 
 Neste guia completo, mostraremos o processo de conversão da Visualização de Slides do Notes para o formato PDF usando o Aspose.Slides para .NET. Você encontrará instruções detalhadas e trechos de código para realizar essa tarefa sem esforço.
 
@@ -86,11 +79,3 @@ Com certeza! O Aspose.Slides para .NET oferece várias opções para personaliza
 Você pode explorar tutoriais e exemplos adicionais no [Documentação da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
 
 Agora que você converteu com sucesso a Visualização de Slides do Notes para o formato PDF, pode explorar mais recursos e funcionalidades do Aspose.Slides para .NET para aprimorar suas tarefas de automação do PowerPoint. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

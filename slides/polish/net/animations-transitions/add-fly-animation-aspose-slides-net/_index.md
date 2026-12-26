@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać efekt animacji „Lot” do akapitów za pomocą Aspose.Slides .NET
 ## Wstęp
 Tworzenie angażujących prezentacji jest kluczowe, niezależnie od tego, czy przedstawiasz pomysł, czy wygłaszasz przemówienie motywacyjne. Jednym ze sposobów na oczarowanie odbiorców jest użycie dynamicznych animacji, takich jak efekt „Fly” w programie PowerPoint. Ten samouczek przeprowadzi Cię przez proces dodawania tej animacji do konkretnych akapitów w slajdach za pomocą Aspose.Slides dla .NET.
@@ -126,11 +121,3 @@ Aby dowiedzieć się więcej o funkcjach Aspose.Slides, zapoznaj się z poniższ
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i zmaksymalizować potencjał Aspose.Slides w swoich projektach. Miłego animowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

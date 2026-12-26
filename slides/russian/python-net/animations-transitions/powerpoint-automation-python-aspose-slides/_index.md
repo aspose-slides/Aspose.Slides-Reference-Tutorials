@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация презентаций PowerPoint с помощью Python: добавление фигур и анимации с помощью Aspose.Slides для Python
 
 ## Введение
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 В этом уроке вы узнали, как автоматизировать презентации PowerPoint с помощью Aspose.Slides для Python. Теперь вы можете добавлять фигуры с текстом, реализовывать эффекты анимации и создавать интерактивные элементы с пользовательской анимацией траектории. Чтобы глубже изучить эти функции, рассмотрите возможность экспериментов с различными типами фигур и эффектами анимации.
 
 **Следующие шаги**: Попробуйте применить эти методы в своих собственных проектах и поделитесь своим опытом в комментариях ниже!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

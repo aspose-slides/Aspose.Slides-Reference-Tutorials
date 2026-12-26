@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 VBA 매크로를 추출하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ A5: 네, Aspose.Slides는 다양한 형식을 지원하며 이전 PowerPoint 파
 - **무료 체험**: [Aspose.Slides를 무료로 사용해 보세요](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [Aspose.Slides에 대한 임시 라이선스 받기](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

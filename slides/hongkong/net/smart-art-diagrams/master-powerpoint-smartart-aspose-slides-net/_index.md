@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自動修改 PowerPoint SmartArt：綜合教學
 
 ## 介紹
@@ -194,11 +189,3 @@ Aspose.Slides .NET 提供了超越 SmartArt 修改的多種用例：
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您將能夠使用 Aspose.Slides .NET 來增強您的簡報管理能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

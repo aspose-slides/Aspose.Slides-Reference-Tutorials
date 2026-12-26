@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schrijfbeveiliging verwijderen in Java Slides
-
 
 ## Inleiding tot het verwijderen van schrijfbeveiliging in Java-dia's
 
@@ -116,11 +109,3 @@ Ja, het programmatisch verwijderen van schrijfbeveiliging moet met de nodige voo
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor Java?
 
 U kunt de documentatie voor Aspose.Slides voor Java raadplegen op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

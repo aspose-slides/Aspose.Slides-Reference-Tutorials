@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Tablo Nasıl Oluşturulur ve Biçimlendirilir
 PowerPoint sunumlarında tablo oluşturmak, verileri açık ve etkili bir şekilde düzenlemek için olmazsa olmaz bir beceridir. Java için Aspose.Slides'ın gücüyle, bu süreci programatik olarak otomatikleştirebilir, zamandan tasarruf edebilir ve sunumlarınız arasında tutarlılık sağlayabilirsiniz. Bu adım adım kılavuz, bir tablo oluşturma, kenarlıklarını özelleştirme ve Aspose.Slides kullanarak bir PPTX dosyası olarak kaydetme konusunda size yol gösterecektir.
 
@@ -167,11 +162,3 @@ Daha fazla bilgi için şu kaynaklara bakın:
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Deneme İndir](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

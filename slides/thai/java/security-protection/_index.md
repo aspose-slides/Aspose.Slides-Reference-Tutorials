@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับความปลอดภัยและการป้องกัน PowerPoint สำหรับ Aspose.Slides Java
 
 เรียนรู้การรักษาความปลอดภัยเอกสาร PowerPoint ด้วยบทช่วยสอนด้านความปลอดภัย Aspose.Slides ของเราสำหรับนักพัฒนา Java คำแนะนำโดยละเอียดเหล่านี้แสดงให้เห็นถึงวิธีการนำการป้องกันด้วยรหัสผ่านมาใช้ การใช้ลายเซ็นดิจิทัล การจัดการการเข้ารหัสเอกสาร และการควบคุมสิทธิ์การแก้ไขด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ที่ใช้งานได้สำหรับสถานการณ์ความปลอดภัยทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาความลับและความสมบูรณ์ของข้อมูลในขณะที่รองรับการทำงานร่วมกันอย่างเหมาะสมในเนื้อหาการนำเสนอ
@@ -50,11 +45,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

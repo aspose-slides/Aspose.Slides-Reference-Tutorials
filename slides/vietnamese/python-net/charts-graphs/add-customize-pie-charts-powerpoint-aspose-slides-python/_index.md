@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm và tùy chỉnh biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -207,11 +202,3 @@ Bây giờ bạn đã hiểu toàn diện về cách tạo và tùy chỉnh bi�
 - "Aspose.Slides cho Python"
 - "Biểu đồ hình tròn PowerPoint"
 - "tự động hóa biểu đồ PowerPoint bằng Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

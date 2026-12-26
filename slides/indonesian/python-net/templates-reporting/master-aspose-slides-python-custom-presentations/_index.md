@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Python: Membuat dan Menyesuaikan Slide Presentasi Anda
 
 ## Perkenalan
@@ -183,11 +178,3 @@ A: Tentu saja. Aspose.Slides dapat diintegrasikan dengan baik dengan pustaka ana
 - **Unduh**: [Rilisan Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Pembelian**: [Beli Lisensi Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis Anda](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

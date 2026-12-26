@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytları Notlarla PDF'ye Dönüştür
-
 
 # Aspose.Slides for .NET kullanarak Slaytları Notlarla PDF'ye Dönüştürmeyle İlgili Adım Adım Eğitim Kılavuzu Yazın
 
@@ -106,11 +99,3 @@ Destek ve topluluk tartışmalarını şu adreste bulabilirsiniz: [https://forum
 Evet, geçici bir lisans satın alabilirsiniz [https://purchase.aspose.com/geçici-lisans/](https://purchase.aspose.com/temporary-license/).
 
 Sonuç olarak, Aspose.Slides for .NET kullanarak PowerPoint slaytlarını notlar bozulmadan PDF formatına kolayca dönüştürebilirsiniz. Önemli bağlamın kaybolmamasını sağlarken sunumları meslektaşları ve müşterileriyle paylaşması gereken profesyoneller için değerli bir araçtır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

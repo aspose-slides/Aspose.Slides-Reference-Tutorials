@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir emojis en PowerPoint a PDF con Aspose.Slides .NET
 
 ## Introducción
@@ -154,11 +149,3 @@ Aprendiste a convertir presentaciones de PowerPoint con emojis a PDF con Aspose.
 - **Prueba gratuita**: [Empieza aquí](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar ahora](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

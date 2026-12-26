@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création de diapositives : ajouter et personnaliser du texte dans les diapositives .NET avec Aspose.Slides
 
 ## Introduction
@@ -159,11 +154,3 @@ Explorez davantage en expérimentant différents éléments de diapositives, tel
 - **Documentation:** Explorez des guides détaillés sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 - **Télécharger:** Accédez à la dernière version depuis [Page des communiqués](https://releases.aspose.com/slides/net/).
 - **Achat et essai :** Apprenez-en davantage sur les options de licence et les essais gratuits sur le [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

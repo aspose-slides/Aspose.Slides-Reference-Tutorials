@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Gizli Slaytlarla PDF'ye Dönüştürme
-
 
 ## Aspose.Slides for Java kullanarak PowerPoint Sunumunu Gizli Slaytlarla PDF'ye Dönüştürmeye Giriş
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Aspose.Slides for Java'yı nasıl indirebilirim?
 
 Aspose.Slides for Java'yı Aspose web sitesinden indirebilirsiniz. [Aspose.Slides for Java indirme sayfası](https://releases.aspose.com/slides/java/) En son sürümü edinmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

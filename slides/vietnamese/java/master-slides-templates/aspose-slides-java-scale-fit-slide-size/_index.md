@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kích thước slide và tỷ lệ phù hợp trong Aspose.Slides cho Java
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc điều chỉnh nội dung trình bày trong phạm vi kích thước slide cụ thể? Với Aspose.Slides for Java, bạn có thể dễ dàng thiết lập kích thước slide và sử dụng tính năng "Scale Fit" để đảm bảo nội dung của bạn vừa vặn hoàn hảo. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách triển khai các thiết lập này hiệu quả trong bài thuyết trình của mình.
@@ -128,11 +123,3 @@ A5: Có, miễn là bạn đã cấu hình đúng dự án của mình với Asp
 - **Tùy chọn mua hàng**: Hãy cân nhắc mua giấy phép để truy cập không bị gián đoạn tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử và cấp phép miễn phí**: Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời qua [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/java/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Cộng đồng hỗ trợ**: Tham gia thảo luận và tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

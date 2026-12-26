@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai chuyển tiếp slide đơn giản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Sử dụng các khối try-except xung quanh mã của bạn để phát hiện
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này cung cấp cho bạn mọi thứ bạn cần để bắt đầu sử dụng Aspose.Slides for Python và tạo các bài thuyết trình nổi bật. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

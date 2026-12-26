@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อของสไลด์ PowerPoint ได้อย่างง่ายดายด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ A5: ใช่ ต้องมีใบอนุญาตที่ถูกต้
 - **ซื้อ**:สำหรับความต้องการใบอนุญาต โปรดไปที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:สำรวจตัวเลือกการทดลองได้ที่ [การเปิดตัว Aspose](https://releases.aspose.com/slides/net/) และรับใบอนุญาตชั่วคราวผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีข้อสงสัย โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

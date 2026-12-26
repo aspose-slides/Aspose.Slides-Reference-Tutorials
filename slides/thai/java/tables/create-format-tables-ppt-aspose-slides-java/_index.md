@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดรูปแบบตารางใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 การสร้างตารางในงานนำเสนอ PowerPoint เป็นทักษะที่สำคัญสำหรับการจัดระเบียบข้อมูลอย่างชัดเจนและมีประสิทธิภาพ ด้วยความสามารถของ Aspose.Slides สำหรับ Java คุณสามารถทำให้กระบวนการนี้เป็นอัตโนมัติด้วยโปรแกรม ช่วยประหยัดเวลาและรับรองความสอดคล้องกันในงานนำเสนอของคุณ คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับการสร้างตาราง ปรับแต่งเส้นขอบ และบันทึกเป็นไฟล์ PPTX โดยใช้ Aspose.Slides
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี:** [ดาวน์โหลดทดลองใช้งาน Aspose ฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

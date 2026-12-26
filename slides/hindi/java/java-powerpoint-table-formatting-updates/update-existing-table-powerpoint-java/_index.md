@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में मौजूदा तालिका को अपडेट करें
 
 ## परिचय
@@ -100,11 +94,3 @@ if (pres != null) pres.dispose();
 हां, Aspose.Slides कई प्रोग्रामिंग भाषाओं का समर्थन करता है, जिनमें .NET, Python और C++ शामिल हैं।
 ### मैं Aspose.Slides के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar datos de gráficos en un libro de trabajo externo en diapositivas de Java
-
 
 ## Introducción a la edición de datos de gráficos en un libro de trabajo externo en diapositivas de Java
 
@@ -111,11 +104,3 @@ Puede adaptar el código para manejar diferentes formatos de libros de trabajo e
 ### ¿Cómo puedo automatizar este proceso para múltiples presentaciones?
 
 Puede crear un bucle para procesar múltiples presentaciones, cargar cada una, realizar los cambios deseados y guardar las presentaciones modificadas una por una.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

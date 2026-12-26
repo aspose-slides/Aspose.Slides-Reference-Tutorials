@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakítsa át prezentációit: SVG képek átalakítása alakzatcsoportokká az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -30,7 +25,6 @@ Kezdés előtt győződjön meg arról, hogy a következők a helyén vannak:
 ### Szükséges könyvtárak és függőségek
 - **Aspose.Slides .NET-hez**Ez a függvénykönyvtár elengedhetetlen a PowerPoint-fájlok programozott kezeléséhez. Győződjön meg róla, hogy a 21.7-es vagy újabb verzióval rendelkezik.
   
-
 ### Környezeti beállítási követelmények
 - C#-t támogató fejlesztői környezet (pl. Visual Studio).
 - Alapfokú .NET programozási ismeretek.
@@ -150,11 +144,3 @@ Az Aspose.Slides for .NET segítségével SVG képek alakzatcsoportokká konvert
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/net/).
 - **Vásárlás és ingyenes próbaverzió**Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) további információkért a licencek beszerzéséről.
 - **Támogatás**: Csatlakozzon a beszélgetésekhez, vagy kérjen segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

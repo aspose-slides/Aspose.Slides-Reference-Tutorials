@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderingsalternativ i PowerPoint
 
 ## Introduktion
@@ -83,11 +77,3 @@ Ja, du kan styra hur animationer hanteras under renderingsprocessen, inklusive o
 Visst! Med Aspose.Slides kan du ställa in egna bakgrunder för bilder innan du renderar dem.
 ### Finns det något sätt att rendera bilder direkt till ett PDF-dokument?
 Ja, Aspose.Slides erbjuder funktioner för att direkt konvertera PowerPoint-presentationer till PDF-filer med hög återgivning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

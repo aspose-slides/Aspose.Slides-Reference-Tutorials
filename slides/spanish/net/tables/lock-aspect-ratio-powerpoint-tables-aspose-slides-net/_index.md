@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bloquear la relación de aspecto en tablas de PowerPoint con Aspose.Slides para .NET: una guía completa
 ## Introducción
 En el dinámico mundo actual de las presentaciones, mantener un diseño consistente es crucial para obtener diapositivas con un aspecto profesional. Un desafío común para los desarrolladores al trabajar con PowerPoint en C# es ajustar las formas de las tablas conservando su relación de aspecto. Esta guía muestra cómo bloquear o desbloquear la relación de aspecto de una forma de tabla en una presentación de PowerPoint con Aspose.Slides .NET, garantizando así que sus tablas se vean perfectas en todo momento.
@@ -108,11 +103,3 @@ A5: Optimizar procesando únicamente los elementos necesarios y garantizar una g
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 ¡Embárcate en tu viaje hacia la creación de presentaciones profesionales con Aspose.Slides y explora todas sus potentes funciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

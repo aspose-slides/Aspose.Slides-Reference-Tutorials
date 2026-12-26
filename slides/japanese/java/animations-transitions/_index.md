@@ -65,10 +65,6 @@ url: /ja/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでタイプライターテキストアニメーションを作成し、ズームレベルを設定する
 
 プログラムで目を引くタイプライタースタイルのテキスト効果**と**PowerPointファイルのビューズームを制御したい場合、正しいチュートリアルにたどり着きました。このガイドでは、Aspose.Slides for Java がテキストを文字単位でアニメーションさせ、スライドレベルのズームを調整し、スムーズなスライド遷移と共にそれらの操作を連結する方法を解説します—PowerPointを手動で開くことは一切不要です。
@@ -255,11 +251,3 @@ A: `Presentation.save("output", SaveFormat.Png)` を使用してアニメーシ�
 - [Aspose.Slides を使用した Java の文字単位テキストアニメーション – 完全ガイド](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Aspose Slides for Java で PowerPoint のズームレベル設定](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Aspose Slides Java の高度なスライドアニメーション](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

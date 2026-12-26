@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animation et manipulation de formes avec Java PowerPoint
-
 
 ## Introduction
 
@@ -98,11 +91,3 @@ Découvrez comment appliquer des effets Duotone aux images dans PowerPoint avec 
 Apprenez à intégrer des images vidéo dans PowerPoint avec Aspose.Slides pour Java grâce à ce tutoriel étape par étape. Améliorez facilement vos présentations.
 ### [Extraire les données d'un fichier incorporé à partir d'un objet OLE dans PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Découvrez comment extraire des données de fichiers intégrés à partir de présentations PowerPoint à l’aide d’Aspose.Slides pour Java, améliorant ainsi les capacités de gestion de documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

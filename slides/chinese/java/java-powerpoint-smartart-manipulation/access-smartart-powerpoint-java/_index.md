@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 访问 PowerPoint 中的 SmartArt
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Slides for Java 是一个付费库，但你可以 [下载免费试用版]
 Aspose.Slides 支持 PowerPoint 中所有类型的 SmartArt 布局，包括组织结构图、列表、循环等。
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 如需支持，请访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11)，您可以在这里提问并获得社区和 Aspose 开发人员的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

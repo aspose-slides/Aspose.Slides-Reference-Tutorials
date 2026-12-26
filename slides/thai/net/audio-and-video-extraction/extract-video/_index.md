@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแยกวิดีโอจากสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
-
 
 Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับงานนำเสนอ PowerPoint ในสภาพแวดล้อม .NET ได้ คุณลักษณะที่มีประโยชน์อย่างหนึ่งที่ไลบรารีนี้มอบให้คือความสามารถในการแยกวิดีโอจากสไลด์ ในคู่มือทีละขั้นตอนนี้ เราจะแสดงวิธีการแยกวิดีโอจากสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -118,11 +111,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przewodnik krok po kroku: Tworzenie wykresu pierścieniowego za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -192,11 +187,3 @@ Na koniec zapisz prezentację w określonym katalogu:
 ```csharp
 pres.Save(dataDir + "chart.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

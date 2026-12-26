@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser les présentations PowerPoint avec Aspose.Slides Python : Guide de traitement par lots
 
 ## Introduction
@@ -158,11 +153,3 @@ A5 : Une licence valide est requise pour déverrouiller toutes les fonctionnali
 - **Essai gratuit**: Essayez gratuitement les fonctionnalités en utilisant la version d'essai sur [Page de sortie d'Aspose](https://releases.aspose.com/slides/python-net/).
 - **Permis temporaire**: Obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Obtenez de l'aide de la communauté dans le forum d'assistance d'Aspose à l'adresse [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les nœuds SmartArt dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -151,11 +146,3 @@ Vous maîtrisez désormais la manipulation de SmartArt dans PowerPoint grâce à
 - **Licence d'achat**: [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: [Commencer](https://releases.aspose.com/slides/python-net/)
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การโคลนสไลด์ใน PowerPoint PPTX ด้วย Aspose.Slides และ Python
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/crud_add_clone3_out.pptx', slides.export.SaveFo
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Python และเปลี่ยนแปลงวิธีการจัดการการนำเสนอ PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

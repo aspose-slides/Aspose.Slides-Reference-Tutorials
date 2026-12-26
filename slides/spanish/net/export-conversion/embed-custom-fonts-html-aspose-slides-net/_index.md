@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo incrustar fuentes personalizadas en HTML usando Aspose.Slides para .NET
 
 ## Introducción
@@ -119,11 +114,3 @@ A5: Aspose.Slides actualmente integra fuentes para toda la presentación. El con
 - **Prueba gratuita**:Comience con una prueba gratuita disponible en [Página de lanzamientos de Aspose](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Obtener una licencia temporal para evaluación extendida en [Licencias de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones y busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

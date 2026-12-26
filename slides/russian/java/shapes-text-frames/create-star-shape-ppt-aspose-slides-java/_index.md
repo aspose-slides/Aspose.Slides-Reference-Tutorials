@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательских фигур звезд в PowerPoint с помощью Aspose.Slides для Java
 ## Введение
 Создание визуально привлекательных презентаций PowerPoint часто включает в себя пользовательские формы, которые привлекают внимание и эффективно передают ваше сообщение. Если вы хотите включить уникальные звездообразные пути в свои слайды с помощью Java, это руководство проведет вас через процесс с помощью мощной библиотеки Aspose.Slides.
@@ -164,11 +159,3 @@ A3: Просмотрите слайды, используя `pres.getSlides()` �
 
 **В4: Как изменить цвет формы звезды?**
 A4: Используйте параметры формата заливки Aspose.Slides для настройки цветов и стилей после создания фигуры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulle diapositive e sui modelli di PowerPoint Master per Aspose.Slides .NET
 
 nostri tutorial su diapositive master e modelli offrono una guida approfondita per la creazione di presentazioni coerenti utilizzando Aspose.Slides in .NET. Queste guide passo passo illustrano come creare e modificare diapositive master, implementare layout personalizzati, progettare modelli riutilizzabili e mantenere la coerenza di formattazione tra le presentazioni. Ogni tutorial include esempi dettagliati di codice C# per la generazione di presentazioni basate su modelli, aiutandovi a creare applicazioni che producono diapositive dal design professionale con branding e layout coerenti.
@@ -68,11 +63,3 @@ Scopri come gestire a livello di codice i layout delle diapositive nelle present
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

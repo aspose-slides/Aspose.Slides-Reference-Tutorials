@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh và định dạng văn bản Java PowerPoint
 
 ## Giới thiệu
@@ -53,11 +47,3 @@ Tìm hiểu cách thay thế văn bản hiệu quả trong bài thuyết trình 
 Tìm hiểu cách trích xuất văn bản từ các nút SmartArt trong bản trình bày Java PowerPoint bằng Aspose.Slides. Hướng dẫn từng bước dễ dàng dành cho nhà phát triển.
 ### [Đánh dấu văn bản bằng Regex trong Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Tìm hiểu cách làm nổi bật văn bản trong PowerPoint bằng các mẫu biểu thức chính quy với Aspose.Slides for Java. Cải thiện bài thuyết trình của bạn một cách năng động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

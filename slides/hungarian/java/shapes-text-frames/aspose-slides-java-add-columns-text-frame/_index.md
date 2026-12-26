@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oszlopok hozzáadása szövegkeretekhez az Aspose.Slides használatával Java-ban: Lépésről lépésre útmutató
 
 prezentációk dinamikus világában a hatékonyság növelése és a testreszabás kulcsfontosságú. A szövegelrendezések módosítása a PowerPointban jelentősen javíthatja a prezentáció hatékonyságát. Ez az útmutató végigvezeti Önt a használatán. **Aspose.Slides Java-hoz** oszlopok hozzáadása egy szövegkerethez egy bemutató dián belül, miközben a bemutató objektum eltávolításával biztosítja a megfelelő erőforrás-kezelést.
@@ -176,11 +171,3 @@ Készen állsz a megvalósításra? Merülj el a játékban, kísérletezz, és 
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval minden készen állsz, hogy feldobd PowerPoint prezentációidat az Aspose.Slides for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

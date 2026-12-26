@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést poznámky z PowerPointu do formátu TIFF pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Naučili jste se, jak převádět poznámky z PowerPointu do formátu TIFF pomoc
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste dobře vybaveni k zahájení převodu poznámek z PowerPointu do obrázků TIFF pomocí Aspose.Slides pro .NET. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

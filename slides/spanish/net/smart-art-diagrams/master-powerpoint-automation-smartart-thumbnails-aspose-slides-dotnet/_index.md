@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatice la creación de miniaturas SmartArt de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -162,11 +157,3 @@ Aprendió a crear formas SmartArt y a extraer miniaturas con Aspose.Slides para 
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Comience a automatizar sus presentaciones de PowerPoint hoy mismo y libere todo el potencial de Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

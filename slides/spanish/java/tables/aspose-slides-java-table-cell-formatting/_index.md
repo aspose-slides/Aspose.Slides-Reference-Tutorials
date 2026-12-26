@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Domine el formato de celdas de tabla en PowerPoint
 
 ## Cómo configurar la altura de fuente, la alineación del texto y el tipo de letra vertical de las celdas de una tabla con Aspose.Slides para Java
@@ -213,11 +208,3 @@ Siguiendo este tutorial, aprendiste a configurar eficazmente las fuentes de las 
 
 1. **¿Cómo cambio el tamaño de fuente de todo el texto en una celda de una tabla?**
    - Usar `PortionFormat.setFontHeight()` para establecer la altura de fuente deseada en todas las celdas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

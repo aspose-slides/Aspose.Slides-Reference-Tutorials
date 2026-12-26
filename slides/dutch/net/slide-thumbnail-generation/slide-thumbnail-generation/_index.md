@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generatie van diaminiaturen in Aspose.Slides
-
 
 Als u diaminiaturen wilt genereren in uw .NET-applicaties met Aspose.Slides, bent u hier aan het juiste adres. Het maken van diaminiaturen kan een waardevolle functie zijn in verschillende scenario's, zoals het bouwen van aangepaste PowerPoint-viewers of het genereren van voorbeeldafbeeldingen van presentaties. In deze uitgebreide handleiding leiden we u stap voor stap door het proces. We behandelen de vereisten, het importeren van naamruimten en splitsen elk voorbeeld op in meerdere stappen, zodat u het genereren van diaminiaturen eenvoudig en naadloos kunt implementeren.
 
@@ -119,11 +112,3 @@ A: Ja, u kunt de afmetingen aanpassen door de parameters in de `GetThumbnail` me
 A: Ja, Aspose.Slides is een robuuste oplossing voor zowel persoonlijke als commerciële toepassingen. Licentiegegevens vindt u op de Aspose-website.
 
 Voor verdere hulp of vragen kunt u gerust een bezoek brengen aan de [Aspose.Slides Ondersteuningsforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PowerPoint avec un mot de passe
 
 ## Introduction
@@ -75,11 +69,3 @@ Oui, Aspose.Slides vous permet de définir des mots de passe distincts pour les 
 Oui, vous pouvez télécharger une version d'essai gratuite depuis Aspose [site web](https://releases.aspose.com/).
 ### Comment puis-je obtenir une assistance technique pour Aspose.Slides ?
 Vous pouvez visiter le forum Aspose.Slides pour obtenir une assistance technique de la communauté et du personnel d'assistance Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον αυτοματισμό PowerPoint με το Aspose.Slides για .NET: Κείμενο & Σχήματα
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις εφαρμογές σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

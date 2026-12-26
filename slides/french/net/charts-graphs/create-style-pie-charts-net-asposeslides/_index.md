@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et personnaliser des graphiques à secteurs dans des présentations .NET avec Aspose.Slides
 
 ## Introduction
@@ -241,11 +236,3 @@ Vous savez maintenant comment créer et personnaliser des graphiques à secteurs
 Pour explorer davantage les fonctionnalités d'Aspose.Slides pour .NET, envisagez de vous plonger dans des fonctionnalités supplémentaires telles que la création d'autres types de graphiques ou l'intégration d'éléments de conception plus complexes dans vos diapositives.
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

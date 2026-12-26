@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo ajustar la transparencia de una tabla en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -149,11 +144,3 @@ En este tutorial, aprendiste a ajustar la transparencia de las tablas en present
 - **Prueba gratuita**: [Empieza gratis](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Obtener licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

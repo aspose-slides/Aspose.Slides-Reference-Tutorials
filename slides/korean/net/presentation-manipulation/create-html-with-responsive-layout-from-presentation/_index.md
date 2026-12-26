@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 반응형 레이아웃으로 HTML 만들기
 
-
 오늘날의 디지털 시대에 반응형 웹 콘텐츠를 제작하는 것은 웹 개발자와 디자이너에게 필수적인 기술입니다. 다행히 Aspose.Slides for .NET과 같은 도구를 사용하면 프레젠테이션에서 반응형 레이아웃을 갖춘 HTML을 더 쉽게 생성할 수 있습니다. 이 단계별 튜토리얼에서는 제공된 소스 코드를 사용하여 이를 구현하는 과정을 안내합니다.
-
 
 ## 1. 서론
 멀티미디어가 풍부한 프레젠테이션 시대에는 온라인 공유를 위해 프레젠테이션을 반응형 HTML로 변환하는 것이 필수적입니다. Aspose.Slides for .NET은 개발자가 이 과정을 자동화하여 시간을 절약하고 다양한 기기에서 원활한 사용자 경험을 보장할 수 있도록 지원하는 강력한 도구입니다.
@@ -80,11 +72,3 @@ Aspose.Slides for .NET은 상용 제품이지만 무료 평가판을 탐색할 �
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 
 이제 프레젠테이션에서 반응형 HTML을 만드는 방법에 대한 포괄적인 가이드를 갖추었으니, 웹 콘텐츠의 접근성과 매력을 높이는 데 한 걸음 더 다가가게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

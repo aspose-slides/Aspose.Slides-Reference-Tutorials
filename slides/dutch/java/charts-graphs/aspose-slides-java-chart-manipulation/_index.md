@@ -36,11 +36,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint-diagram maken met Aspose.Slides
 
 ## Inleiding
@@ -229,11 +224,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Hoe een gegroepeerde kolomgrafiek te maken in Java met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Hoe grafieken toe te voegen en te configureren in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Geanimeerde PowerPoint Java – PowerPoint‑grafieken animeren met Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

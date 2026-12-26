@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar efeitos de chanfro em formas no PowerPoint
 
 ## Introdução
@@ -100,11 +94,3 @@ Você pode adicionar várias formas, como retângulos, elipses, linhas e formas 
 Sim, o Aspose.Slides para Java permite que você aplique vários efeitos 3D, incluindo profundidade, iluminação e efeitos de câmera.
 ### Onde posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte da comunidade e da equipe de suporte da Aspose em seu [fórum de suporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

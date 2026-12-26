@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke Animasi GIF
-
 
 Di era digital saat ini, konten visual memegang peranan penting dalam komunikasi. Terkadang, Anda mungkin perlu mengonversi presentasi menjadi animasi GIF agar lebih menarik dan mudah dibagikan. Untungnya, dengan bantuan Aspose.Slides for .NET, tugas ini menjadi mudah. Dalam tutorial ini, kami akan memandu Anda melalui proses mengonversi presentasi menjadi animasi GIF menggunakan kode sumber berikut.
 
@@ -88,11 +81,3 @@ Ya, Anda dapat menyesuaikan efek transisi dan parameter lainnya dalam kode untuk
 
 ### Q5: Di mana saya dapat mengakses kode sumber untuk tutorial ini?
 Anda dapat menemukan kode sumber dan tutorial lebih lanjut tentang Aspose.Slides dalam dokumentasi [Di Sini](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

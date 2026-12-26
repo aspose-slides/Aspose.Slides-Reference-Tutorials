@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में फॉर्मेटेड आयत बनाएं
 
 ## परिचय
@@ -99,11 +93,3 @@ Aspose.Slides for Java एक लाइब्रेरी है जो डे�
 हां, निपटान `Presentation` ऑब्जेक्ट संसाधनों को मुक्त करने और मेमोरी लीक से बचने में मदद करता है।
 ### मैं Aspose.Slides for Java के लिए दस्तावेज़ कहां पा सकता हूं?
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

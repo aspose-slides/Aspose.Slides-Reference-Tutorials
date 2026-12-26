@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот фигур в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -166,11 +161,3 @@ A4: Убедитесь, что пути к файлам верны и досту
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Погрузитесь в эти ресурсы, чтобы углубить свои знания и расширить навыки работы с Aspose.Slides для Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

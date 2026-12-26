@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Foutbalken toevoegen aan .NET-grafieken met Aspose.Slides
 
 ## Invoering
@@ -155,11 +150,3 @@ In deze tutorial hebben we onderzocht hoe je foutbalken kunt toevoegen aan grafi
 - **Downloaden:** Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/net/)
 - **Aankoop of gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Steun:** Hulp nodig? Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドでの印刷とレンダリング
-
 
 ## 導入：
 
@@ -49,11 +42,3 @@ Aspose.Slides for .NET を使ってプレゼンテーションスライドを効
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションから特定のスライドを印刷する方法を学びましょう。インストール、カスタマイズ、例外処理など、PowerPoint 関連のタスクをシームレスに自動化する手順をステップバイステップで解説します。
 ### [Aspose.Slides でのデジタル署名のサポート](./digital-signature-support/)
 Aspose.Slides for .NET のデジタル署名でプレゼンテーションのセキュリティを強化しましょう。PowerPoint で署名を追加および検証する方法をステップバイステップで学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

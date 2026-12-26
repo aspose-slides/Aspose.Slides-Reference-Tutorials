@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：在 PowerPoint 簡報中設定文字字型屬性
 
 ## 介紹
@@ -184,11 +179,3 @@ def save_presentation(presentation, output_directory):
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上使用 Aspose.Slides 和 Python 創建精彩簡報的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

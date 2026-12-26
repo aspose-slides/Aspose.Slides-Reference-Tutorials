@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando quadros de áudio a slides de apresentação usando Aspose.Slides
 
 ## Introdução
@@ -71,11 +65,3 @@ Sim, você pode explorar os recursos do Aspose.Slides para .NET com o [teste gra
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para buscar assistência e se envolver com a comunidade.
 ### Como faço para adquirir o Aspose.Slides para .NET?
 Você pode comprar a biblioteca no [Loja Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

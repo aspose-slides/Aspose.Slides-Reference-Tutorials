@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट तालिका में कोशिकाओं को विभाजित करें
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint ताल�
 आप Aspose.Slides फ़ोरम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
 ### क्या मैं Aspose.Slides for Java के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
 हां, आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

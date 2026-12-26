@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana kształtu slajdów prezentacji za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -78,11 +72,3 @@ A: Tak, możesz zapoznać się z funkcjami za pomocą [bezpłatny okres próbny]
 A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać wsparcie i zaangażować się w życie społeczności.
 ### P: W jaki sposób mogę uzyskać tymczasową licencję na Aspose.Slides dla platformy .NET?
 A: Możesz nabyć [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) w celach ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

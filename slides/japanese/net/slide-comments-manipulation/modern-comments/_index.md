@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用した最新のコメント管理
-
 
 Aspose.Slides for .NETは、開発者がPowerPointプレゼンテーションをプログラム的に操作できるようにする強力なライブラリです。その機能の一つである最新のコメント管理機能により、プレゼンテーション内のコメントをシームレスに追加、変更、操作できます。このステップバイステップガイドでは、Aspose.Slides for .NETを使用して最新のコメントを管理するプロセスを詳しく説明します。
 
@@ -117,11 +110,3 @@ PowerPoint プレゼンテーションの最新のコメントを使用すると
 ### 5. 購入前に Aspose.Slides for .NET を試用できますか?
 
 もちろんです！Aspose.Slides for .NETの無料トライアル版は、 [無料トライアルリンク](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

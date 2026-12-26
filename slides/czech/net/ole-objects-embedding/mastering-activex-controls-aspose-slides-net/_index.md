@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ovládacích prvků ActiveX v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -199,11 +194,3 @@ Jste připraveni posunout své dovednosti na další úroveň? Zkuste implemento
 
 1. **Co je Aspose.Slides pro .NET?**
    Aspose.Slides pro .NET je knihovna, která umožňuje vývojářům programově vytvářet, upravovat a manipulovat s prezentacemi v PowerPointu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

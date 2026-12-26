@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Hyperlink yang Dapat Diubah di Aspose.Slides untuk .NET
-
 
 Dalam dunia pengembangan perangkat lunak modern, membuat presentasi dinamis dengan hyperlink interaktif sangat penting untuk menarik perhatian audiens Anda. Aspose.Slides for .NET adalah alat canggih yang memungkinkan Anda memanipulasi dan menyesuaikan presentasi PowerPoint, termasuk pembuatan hyperlink yang dapat diubah. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pembuatan hyperlink yang dapat diubah menggunakan Aspose.Slides for .NET. 
 
@@ -104,11 +97,3 @@ Tentu saja. Aspose.Slides untuk .NET menyediakan opsi yang luas untuk menyesuaik
 
 ### 5. Apakah Aspose.Slides untuk .NET cocok untuk membuat konten e-learning interaktif?
 Ya, Aspose.Slides untuk .NET adalah alat serbaguna yang dapat digunakan untuk membuat konten e-learning interaktif, termasuk hyperlink, kuis, dan elemen multimedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

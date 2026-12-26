@@ -78,10 +78,6 @@ url: /hi/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPTX को PDF में Java बैच प्रोसेसिंग के साथ परिवर्तित करें
 
 यदि आपको **PPTX को PDF में परिवर्तित** करना है और बड़े पैमाने पर PowerPoint Java प्रस्तुतियों को बैच प्रोसेस करना है, तो आप सही जगह पर आए हैं। यह हब व्यावहारिक ट्यूटोरियल्स एकत्र करता है जो दिखाते हैं कि कैसे बल्क रूपांतरण को स्वचालित करें, स्लाइड्स को प्रोग्रामेटिक रूप से बदलें, और दोहराव वाले कार्यों को शेड्यूल करें—सभी Aspose.Slides for Java का उपयोग करके। चाहे आप सर्वर‑साइड सेवा, डेस्कटॉप यूटिलिटी, या एंटरप्राइज़ वर्कफ़्लो बना रहे हों, ये गाइड्स आपको वह कोड प्रदान करते हैं जिसकी आपको जल्दी और विश्वसनीय रूप से शुरू करने के लिए आवश्यकता है।
@@ -205,12 +201,3 @@ A: हाँ। आप API के माध्यम से स्लाइड �
 - [Aspose.Slides Java का उपयोग करके PPTX को PDF में परिवर्तित करें: एक व्यापक गाइड](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके विशिष्ट PowerPoint स्लाइड्स को PDF में कैसे परिवर्तित करें | निर्यात एवं रूपांतरण गाइड](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Aspose.Slides Java का उपयोग करके Handout लेआउट के साथ PPT को PDF में परिवर्तित करें | निर्यात एवं रूपांतरण गाइड](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les niveaux d'incorporation de polices dans PowerPoint avec Java
 ## Introduction
 S'assurer que vos polices s'affichent correctement sur différents appareils et plateformes lors du partage de présentations PowerPoint peut s'avérer complexe. Ce guide explique comment récupérer les niveaux d'incorporation des polices d'un fichier PowerPoint à l'aide d'Aspose.Slides pour Java, une puissante bibliothèque conçue pour le traitement de documents.
@@ -133,11 +128,3 @@ Lorsque vous travaillez avec Aspose.Slides pour Java, tenez compte de ces consei
 ## Conclusion
 Dans ce tutoriel, vous avez appris à récupérer le niveau d'incorporation des polices dans PowerPoint à l'aide d'Aspose.Slides pour Java, entre autres fonctionnalités de gestion des polices. En maîtrisant ces techniques, vous garantirez la cohérence de vos présentations sur différentes plateformes et leur conformité aux exigences de licence.
 Pour une exploration plus approfondie, envisagez de vous plonger dans des fonctionnalités plus avancées d'Aspose.Slides ou d'expérimenter l'intégration de cette fonctionnalité dans des flux de travail de traitement de documents plus volumineux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

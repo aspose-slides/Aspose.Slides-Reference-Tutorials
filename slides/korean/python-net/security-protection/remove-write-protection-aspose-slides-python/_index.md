@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint에서 쓰기 보호 해제
 
 ## 소개
@@ -147,11 +142,3 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/).
 - **임시 면허**: 임시 면허를 취득하다 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

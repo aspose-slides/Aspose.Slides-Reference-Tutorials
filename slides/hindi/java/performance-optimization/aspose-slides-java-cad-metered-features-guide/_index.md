@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रभावी डेटा प्रबंधन के लिए Aspose.Slides Java में CAD मीटर्ड सुविधाओं को लागू करना
 
 ## परिचय
@@ -206,11 +201,3 @@ Aspose.Slides Java की CAD मीटर्ड सुविधाओं को
 - **सहायता**किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप Aspose.Slides Java और इसकी मीटरिंग सुविधाओं की शक्ति का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

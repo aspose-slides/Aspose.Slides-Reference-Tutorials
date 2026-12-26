@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 從 PowerPoint 中的 SmartArt 移除節點
 
 在當今快節奏的數位世界中，創建有效的簡報對於清晰的溝通至關重要。維護這些簡報可能具有挑戰性，尤其是當需要進行精確調整（例如從 SmartArt 圖形中刪除特定節點）時。本教學將指導您使用 Aspose.Slides for Python 從 PowerPoint 投影片中的 SmartArt 物件中刪除特定的子節點。
@@ -138,11 +133,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_remove_node_pos_out.pptx", slides.exp
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過這份全面的指南，您可以使用 Aspose.Slides for Python 簡化您的 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

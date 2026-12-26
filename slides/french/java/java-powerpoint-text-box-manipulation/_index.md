@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de la zone de texte dans PowerPoint Java
 
 ## Introduction
@@ -60,11 +54,3 @@ Apprenez à personnaliser les angles de rotation des blocs de texte dans PowerPo
 Apprenez à appliquer des formats de remplissage de puces dans PowerPoint Java avec Aspose.Slides pour Java. Maîtrisez les styles de puces et améliorez vos présentations.
 ### [Effet de paragraphe de zone de texte dans PowerPoint Java](./effect-text-box-paragraph-java-powerpoint/)
 Découvrez comment améliorer les présentations PowerPoint en Java avec des effets de texte dynamiques à l’aide d’Aspose.Slides pour une intégration et une personnalisation transparentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

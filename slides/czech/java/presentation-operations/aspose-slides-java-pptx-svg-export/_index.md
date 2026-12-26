@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukový program Aspose.Slides v Javě: Převod PPTX do SVG pro webovou integraci
 ## Zavedení
 Potřebujete automatizovat manipulaci s prezentacemi v PowerPointu? Ať už jde o generování sestav nebo převod snímků do webových formátů, práce s prezentačními soubory může být náročná. V tomto tutoriálu se podíváme na to, jak efektivně načítat a převádět soubory PowerPointu (PPTX) pomocí Aspose.Slides pro Javu. Na konci budete vědět, jak číst existující prezentace a transformovat snímky do formátu SVG, ideálního pro webové použití.
@@ -163,11 +158,3 @@ Jste připraveni ponořit se hlouběji? Implementujte tato řešení ve svých p
    - Ano, můžete využít komunitní a profesionální podporu prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 ## Zdroje
 - **Dokumentace:** [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

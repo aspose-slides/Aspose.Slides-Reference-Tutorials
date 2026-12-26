@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した魅力的なプレゼンテーションの作成: 総合ガイド
 
 ## 導入
@@ -208,11 +203,3 @@ Aspose.Slides for Javaを使ったプレゼンテーションの作成とグラ�
 ## FAQセクション
 **Q1: Aspose.Slides for Java とは何ですか?**
 A1: これは、Microsoft PowerPoint を必要とせずに Java アプリケーションでプレゼンテーション ドキュメントを作成、操作、変換できるようにする強力なライブラリです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

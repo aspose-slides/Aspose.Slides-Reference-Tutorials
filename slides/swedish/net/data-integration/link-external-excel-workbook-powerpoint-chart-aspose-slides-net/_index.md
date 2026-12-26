@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man länkar en extern Excel-arbetsbok till ett PowerPoint-diagram med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -173,11 +168,3 @@ A4: Vanliga problem inkluderar fel på sökvägen eller att data inte uppdateras
 
 **F5: Hur hanterar jag stora Excel-filer med många datamängder länkade till en presentation?**
 A5: För prestandaoptimering, överväg att dela upp omfattande datamängder i flera arbetsböcker och länka endast nödvändiga ark till varje diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

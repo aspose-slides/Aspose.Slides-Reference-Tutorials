@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengisi Bentuk dengan Pola di PowerPoint
 
 ## Perkenalan
@@ -102,11 +96,3 @@ Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose
 Ya, Aspose.Slides untuk Java memungkinkan Anda membuka, mengedit, dan menyimpan presentasi PowerPoint yang ada.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

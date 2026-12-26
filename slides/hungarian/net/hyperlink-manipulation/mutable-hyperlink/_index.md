@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mutatható hiperhivatkozások létrehozása az Aspose.Slides for .NET programban
-
 
 A modern szoftverfejlesztés világában az interaktív hiperhivatkozásokkal rendelkező dinamikus prezentációk létrehozása kulcsfontosságú a közönség lekötéséhez. Az Aspose.Slides for .NET egy hatékony eszköz, amely lehetővé teszi a PowerPoint-prezentációk manipulálását és testreszabását, beleértve a módosítható hiperhivatkozások létrehozását is. Ebben a lépésről lépésre bemutató útmutatóban végigvezetjük a módosítható hiperhivatkozások létrehozásának folyamatán az Aspose.Slides for .NET segítségével. 
 
@@ -104,11 +97,3 @@ Abszolút. Az Aspose.Slides for .NET széleskörű lehetőségeket kínál a hip
 
 ### 5. Alkalmas-e az Aspose.Slides for .NET interaktív e-learning tartalmak létrehozására?
 Igen, az Aspose.Slides for .NET egy sokoldalú eszköz, amely interaktív e-learning tartalmak, például hiperhivatkozások, kvízek és multimédiás elemek létrehozására használható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

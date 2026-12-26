@@ -63,11 +63,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać wykres słupkowy grupowany w Javie z Aspose.Slides
 
 W dzisiejszym świecie napędzanym danymi wizualizacja informacji za pomocą wykresów jest niezbędna, aby przekształcić surowe liczby w przejrzyste wnioski. Jeśli potrzebujesz **dodać wykres słupkowy grupowany** do prezentacji PowerPoint programowo, Aspose.Slides for Java zapewnia czyste, w pełni zarządzane API, które pozwala tworzyć, konfigurować i weryfikować wykresy bez otwierania PowerPointa. Niezależnie od tego, czy budujesz silnik raportowy, aplikację edukacyjną, czy pulpit w czasie rzeczywistym, ten samouczek przeprowadzi Cię przez każdy krok — od konfiguracji biblioteki po zapisanie gotowej prezentacji.
@@ -249,17 +244,8 @@ A: Wersja Java jest wieloplatformowa i działa na Windows, Linux oraz macOS.
 **Testowano z:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak utworzyć wykres w Javie z Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Tworzenie i walidacja układów wykresów w PowerPoint przy użyciu Aspose.Slides for Java | Przewodnik SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Jak dodać i skonfigurować wykresy w prezentacjach przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

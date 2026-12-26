@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή από PowerPoint σε HTML με ενσωματωμένες γραμματοσειρές χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ Install-Package Aspose.Slides
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Μεταμορφώστε την εμπειρία κοινής χρήσης παρουσιάσεων με το Aspose.Slides .NET και προσφέρετε συνεπές, υψηλής ποιότητας περιεχόμενο σε όλες τις πλατφόρμες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

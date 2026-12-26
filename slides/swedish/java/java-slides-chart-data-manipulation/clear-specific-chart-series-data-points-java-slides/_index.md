@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa specifika diagramseriedatapunkter i Java-presentationer
-
 
 ## Introduktion till att rensa specifika diagramseriedatapunkter i Java-presentationer
 
@@ -129,11 +122,3 @@ För att lägga till nya datapunkter i en diagramserie kan du använda `addDataP
 ### Var kan jag hitta mer information om Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och exempel i [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

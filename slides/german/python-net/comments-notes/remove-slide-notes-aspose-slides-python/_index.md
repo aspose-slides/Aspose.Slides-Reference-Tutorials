@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Foliennotizen effizient aus PowerPoint entfernen mit Aspose.Slides Python
 
 ## Einführung
@@ -140,11 +135,3 @@ Erkunden Sie als nächste Schritte weitere Funktionen von Aspose.Slides oder int
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieses Tutorial hat Ihnen geholfen, die Verwendung von Aspose.Slides mit Python für Ihre Präsentationsanforderungen zu demonstrieren. Beginnen Sie noch heute mit der Implementierung und entdecken Sie die umfangreichen Möglichkeiten dieser leistungsstarken Bibliothek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

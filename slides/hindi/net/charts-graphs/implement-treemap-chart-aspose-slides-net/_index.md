@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके अपनी प्रस्तुति में ट्रीमैप चार्ट कैसे लागू करें
 ## परिचय
 अपने दर्शकों का ध्यान आकर्षित करने और जटिल डेटा को प्रभावी ढंग से व्यक्त करने के लिए विज़ुअली आकर्षक प्रेजेंटेशन बनाना महत्वपूर्ण है। इस उद्देश्य के लिए एक शक्तिशाली उपकरण ट्रीमैप चार्ट है, जो आपको आसानी से पचने योग्य प्रारूप में पदानुक्रमित डेटा प्रस्तुत करने में मदद कर सकता है। इस ट्यूटोरियल में, हम आपको Aspose.Slides .NET का उपयोग करके अपने पावरपॉइंट प्रेजेंटेशन में ट्रीमैप चार्ट जोड़ने के बारे में मार्गदर्शन करेंगे, जो एक बहुमुखी लाइब्रेरी है जिसे प्रोग्रामेटिक रूप से प्रेजेंटेशन के साथ काम करना आसान बनाने के लिए डिज़ाइन किया गया है।
@@ -166,11 +161,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/Treemap.pptx", SaveFormat.Pptx);
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides .NET का उपयोग करके प्रस्तुतियों में ट्रीमैप चार्ट बनाने में महारत हासिल कर लेंगे। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

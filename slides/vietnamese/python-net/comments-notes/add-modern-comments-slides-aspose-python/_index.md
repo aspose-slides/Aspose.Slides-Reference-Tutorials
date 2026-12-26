@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm bình luận hiện đại vào slide PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Khám phá các tính năng bổ sung của Aspose.Slides, chẳng hạn như th
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ, hãy áp dụng những kỹ thuật này để nâng cao bài thuyết trình của bạn bằng chức năng bình luận hiện đại!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

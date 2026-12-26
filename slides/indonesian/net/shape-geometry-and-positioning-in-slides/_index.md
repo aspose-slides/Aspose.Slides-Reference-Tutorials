@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometri Bentuk dan Posisi dalam Slide menggunakan Aspose.Slides
-
 
 ## Perkenalan
 
@@ -59,11 +52,3 @@ Pelajari cara mengintegrasikan data rig ringan ke dalam slide presentasi secara 
 Pelajari cara menyempurnakan slide presentasi Anda dengan data bevel yang efektif menggunakan Aspose.Slides. Panduan lengkap dengan petunjuk langkah demi langkah dan contoh kode.
 ### [Menyembunyikan Bentuk dalam Slide Presentasi dengan Aspose.Slides](./hiding-shapes/)
 Pelajari cara menyembunyikan bentuk dalam slide presentasi menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan kode sumber, Tanya Jawab Umum, dan praktik terbaik untuk presentasi dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

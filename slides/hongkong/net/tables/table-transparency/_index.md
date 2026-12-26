@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中設定表格透明度
 
 Aspose.Slides for .NET 允許開發人員以程式設計方式操作 PowerPoint 簡報。此範例顯示如何調整簡報中表格的透明度級別，這對於建立需要透過表格顯示文字或其他元素的視覺吸引力投影片很有用。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 安裝 Aspose.Slides for .NET：
@@ -47,11 +36,3 @@ Aspose.Slides for .NET 允許開發人員以程式設計方式操作 PowerPoint 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
 - [下載 Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 在 PowerPoint 中为形状添加阴影效果
 ## 介绍
 使用 Python 和强大的 Aspose.Slides 库，为形状添加视觉冲击力十足的阴影效果，提升您的 PowerPoint 演示文稿。本教程将指导您以编程方式应用动态阴影，提升美观度和吸引力。
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

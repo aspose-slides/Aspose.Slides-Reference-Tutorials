@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java でのカスタム HTML ヘッダーとフォントの埋め込み
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、包括的なドキ
    - はい、Aspose は .NET、C++、PHP、Python、Android、Node.js などのライブラリを提供します。
 4. **変換後にフォントが正しく表示されない場合はどうすればよいですか?**
    - フォント ファイルがアクセス可能であり、適切に参照されていることを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

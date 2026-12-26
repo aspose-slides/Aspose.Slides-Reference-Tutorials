@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط تداخل سلسلة المخططات في Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -175,11 +170,3 @@ presentation.Save(dataDir + "SetChartSeriesOverlap.pptx", SaveFormat.Pptx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 سيساعدك هذا الدليل الشامل على إدارة تداخل سلاسل المخططات بفعالية في عروضك التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

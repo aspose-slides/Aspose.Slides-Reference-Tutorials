@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追加のチャート機能
-
 
 ## 導入
 
@@ -40,11 +33,3 @@ Aspose.Slides for .NET を使用してグラフデータを効率的に抽出す
 Aspose.Slides for .NET を使用してグラフからブックを復元する方法を学びます。グラフデータを抽出し、プログラムで Excel ブックを作成します。
 ### [特定のチャートシリーズのデータポイントをクリアする](./clear-specific-chart-series-data-points-data/)
 Aspose.Slides for .NET で特定のグラフデータポイントをクリアする方法を学びましょう。ソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

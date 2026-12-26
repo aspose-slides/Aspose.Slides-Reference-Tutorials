@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ジオメトリシェイプで複合オブジェクトを作成する
 
 ## 導入
@@ -103,11 +97,3 @@ Mavenを使用してインストールするか、JARファイルを [Webサイ�
 はい、無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
 ### さらに詳しいドキュメントやサポートはどこで入手できますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/slides/java/) そして [サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

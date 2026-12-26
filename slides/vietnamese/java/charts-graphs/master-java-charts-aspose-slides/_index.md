@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và quản lý biểu đồ trong các bài thuyết trình Java với Aspose.Slides
 
 **Giới thiệu**
@@ -200,11 +195,3 @@ A4: Sử dụng cấu trúc dữ liệu hiệu quả, giảm thiểu việc tạ
 
 **Câu hỏi 5: Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**
 A5: Các [Tài liệu Aspose](https://reference.aspose.com/slides/java) cung cấp hướng dẫn và ví dụ toàn diện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

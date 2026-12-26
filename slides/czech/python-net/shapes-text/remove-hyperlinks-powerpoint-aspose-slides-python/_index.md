@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odstranění hypertextových odkazů z PowerPointu pomocí Aspose.Slides pro Python
 ## Zavedení
 Navigace v přeplněné prezentaci v PowerPointu může být frustrující, zvláště když je potřeba odstranit nepotřebné hypertextové odkazy. Tento tutoriál vás provede používáním nástroje „Aspose.Slides for Python“ k efektivnímu odstranění všech hypertextových odkazů z vašich prezentací.
@@ -105,11 +100,3 @@ A5: Ten/Ta/To [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11) je 
 - **Bezplatná zkušební verze**Získejte přístup k zkušební verzi prostřednictvím [Odkaz na bezplatnou zkušební verzi Aspose](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**Požádejte o to na [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Kontaktujte nás prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

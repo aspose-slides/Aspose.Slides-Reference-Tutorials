@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entity grafu v Javě Slides
-
 
 ## Úvod do entit grafů v Javě – Slidy
 
@@ -309,11 +302,3 @@ Ano, Aspose.Slides pro Javu podporuje vytváření 3D grafů. Můžete nastavit 
 ### Je Aspose.Slides pro Javu kompatibilní s nejnovějšími verzemi Javy?
 
 Ano, Aspose.Slides pro Javu je pravidelně aktualizován, aby podporoval nejnovější verze Javy a poskytuje kompatibilitu v široké škále prostředí Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

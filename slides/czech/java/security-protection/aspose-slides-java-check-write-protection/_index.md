@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce: Implementace kontrol ochrany proti zápisu v prezentacích pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -171,12 +166,3 @@ Nyní jste se naučili, jak zkontrolovat ochranu prezentace proti zápisu pomoc�
    Můžete jej přidat jako závislost Maven nebo Gradle, nebo si stáhnout soubory JAR přímo z jejich stránky s vydáními.
 3. **Mohu zkontrolovat ochranu heslem pro akce otevření a uložení zvlášť?**  
    Ano, použijte `IPresentationInfo` pro otevřená hesla a `IProtectionManager` pro správu ochrany proti zápisu související s ukládáním.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

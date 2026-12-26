@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Penyematan Bingkai Video dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Aspose.Slides diperbarui secara berkala untuk menjaga kompatibilitas dengan kera
 Ya, Anda dapat menyematkan beberapa video dengan menambahkan bingkai video tambahan ke sebuah slide.
 ### Di mana saya dapat menemukan dukungan untuk kueri terkait Aspose.Slides?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

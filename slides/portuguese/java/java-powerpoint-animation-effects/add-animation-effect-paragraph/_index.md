@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar efeito de animação em parágrafo com Aspose.Slides para Java
 
 ## Introdução
@@ -89,11 +83,3 @@ O Aspose.Slides suporta uma ampla variedade de animações, incluindo efeitos de
 Sim, o Aspose.Slides foi projetado para funcionar com apresentações criadas em várias versões do PowerPoint.
 ### Onde posso obter ajuda se tiver problemas?
 Você pode visitar o [fórum de suporte](https://forum.aspose.com/c/slides/11) para obter assistência da comunidade e da equipe de suporte do Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

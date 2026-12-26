@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod celé prezentace do HTML v Java Slides
-
 
 ## Úvod do převodu celé prezentace do HTML v aplikaci Java Slides
 
@@ -125,11 +118,3 @@ Ano, Aspose.Slides pro Javu podporuje různé výstupní formáty, včetně PDF,
 ### Mohu převést pouze konkrétní snímky místo celé prezentace?
 
 Ano, konkrétní snímky můžete převést jejich výběrem v kódu před uložením prezentace. To vám dává kontrolu nad tím, které snímky se převedou do HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

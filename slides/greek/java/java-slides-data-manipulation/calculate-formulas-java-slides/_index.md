@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός τύπων σε διαφάνειες Java
-
 
 ## Εισαγωγή στον υπολογισμό τύπων σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -122,12 +115,3 @@ try {
 ### Πώς μπορώ να υπολογίσω τύπους σε ένα βιβλίο εργασίας;
 
 Μπορείτε να υπολογίσετε τύπους σε ένα βιβλίο εργασίας χρησιμοποιώντας το `calculateFormulas` μέθοδος `IChartDataWorkbook` στο Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

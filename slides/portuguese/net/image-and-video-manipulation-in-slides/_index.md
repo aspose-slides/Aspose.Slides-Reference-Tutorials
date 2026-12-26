@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de Imagem e Vídeo em Slides
-
 
 ## Introdução à Manipulação de Imagem e Vídeo no Aspose.Slides
 
@@ -34,7 +27,6 @@ Ao longo deste tutorial, vamos nos aprofundar nas complexidades da manipulação
 - Animação e Transição: Mergulhe no mundo das animações e transições e veja como imagens e vídeos podem ser usados para criar sequências visuais cativantes.
 
 Ao final deste tutorial, você terá uma base sólida no uso do Aspose.Slides para manipular imagens e vídeos em suas apresentações, elevando o apelo visual e o engajamento do seu conteúdo. Seja você um desenvolvedor que busca aprimorar apresentações de negócios ou um educador que busca maneiras inovadoras de transmitir conceitos, este tutorial é a sua porta de entrada para desbloquear o potencial da multimídia em slides.
-
 
 ## Tutoriais de Manipulação de Imagem e Vídeo em Slides
 ### [Criando Miniatura com Limites para Forma no Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Aprenda a aprimorar seus slides de apresentação adicionando quadros de vídeo 
 Aprenda a extrair dados de arquivos incorporados de objetos OLE em apresentações do PowerPoint usando o Aspose.Slides para .NET. Siga este guia passo a passo com o código-fonte para recuperar e processar dados incorporados com facilidade.
 ### [Preenchendo formas com gradiente em slides de apresentação usando Aspose.Slides](./filling-shapes-gradient/)
 Aprenda a aprimorar seus slides de apresentação com gradientes cativantes usando o Aspose.Slides para .NET. Siga este guia passo a passo com o código-fonte completo para preencher formas com gradientes, de linear a radial, adicionando profundidade e dimensão.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

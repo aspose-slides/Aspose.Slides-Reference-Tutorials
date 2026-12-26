@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σύνδεση γραφημάτων PowerPoint με το Excel με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας τη δύναμη του Aspose.Slides για Python, μπορείτε να βελτιστοποιήσετε τη ροή εργασίας σας και να δημιουργήσετε παρουσιάσεις που βασίζονται σε δεδομένα και ξεχωρίζουν. Δοκιμάστε να εφαρμόσετε αυτήν τη λύση στο επόμενο έργο σας για να δείτε πώς μεταμορφώνει τις δυνατότητες παρουσίασής σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

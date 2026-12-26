@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โคลนสไลด์ PowerPoint และเลย์เอาต์หลักโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -32,7 +27,6 @@
 ### ไลบรารีและเวอร์ชันที่จำเป็น
 - **Aspose.Slides สำหรับ Java** เวอร์ชัน 25.4 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - ตรวจสอบให้แน่ใจว่าคุณได้กำหนดค่า Maven หรือ Gradle แล้ว หรือเตรียมดาวน์โหลด JAR โดยตรง
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายขีดความสามารถของแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Slides ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

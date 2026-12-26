@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 從簡報中擷取文字：綜合指南
 
 ## 介紹
@@ -197,11 +192,3 @@ A5：此模式決定擷取的文字是否保持其佈局（`Arranged`）或以�
 - **下載**： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)
 - **購買許可證**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用**： [開始免費試用](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Şekil Alternatif Metne Erişim
 
 ## giriiş
@@ -164,11 +159,3 @@ Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bu çözümü bir sonr
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı Aspose.Slides ile otomatikleştirme ve geliştirme yolculuğunuza çıkın ve destek almak veya başarı hikayelerinizi paylaşmak için topluluğa ulaşmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

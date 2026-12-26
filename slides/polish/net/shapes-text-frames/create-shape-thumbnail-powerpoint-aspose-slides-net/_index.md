@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie miniatur kształtów w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -147,11 +142,3 @@ A: Zoptymalizuj rozmiary obrazów i szybko zwalniaj zasoby, aby utrzymać wydajn
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i możliwości Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

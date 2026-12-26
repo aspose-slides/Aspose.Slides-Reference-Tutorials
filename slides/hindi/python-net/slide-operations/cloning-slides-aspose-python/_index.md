@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके अनुभागों में स्लाइड्स को क्लोन कैसे करें: एक व्यापक गाइड
 
 ## परिचय
@@ -156,11 +151,3 @@ A5: यह PPTX, PDF, और PNG या JPEG जैसे छवि प्रा
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 
 अधिक सहायता के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

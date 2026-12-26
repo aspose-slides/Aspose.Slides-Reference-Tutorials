@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 檢查 SmartArt 隱藏屬性
 
 ## 介紹
@@ -84,11 +78,3 @@ presentation.save(dataDir + "CheckSmartArtHiddenProperty_out.pptx", SaveFormat.P
 是的，Aspose.Slides for Java 支援多種 PowerPoint 文件格式，包括 PPT、PPTX、POT、POTX、PPS 等。
 ### 有沒有社群或論壇可以讓我獲得 Aspose.Slides for Java 的協助？
 是的，您可以造訪 Aspose.Slides 論壇（https://forum.aspose.com/c/slides/11）提出問題、分享想法並獲得社群支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट में टेक्स्ट ढूंढें और बदलें
 
 ## परिचय
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 हां, Aspose.Slides विभिन्न PowerPoint फ़ाइल स्वरूपों का समर्थन करता है, जिनमें PPT, PPTX और अन्य शामिल हैं।
 ### क्या मैं खरीदने से पहले Aspose.Slides for Java आज़मा सकता हूँ?
 हां, आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

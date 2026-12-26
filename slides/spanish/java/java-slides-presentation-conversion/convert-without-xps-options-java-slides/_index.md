@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir sin opciones XPS en diapositivas de Java
-
 
 ## Introducción Convertir PowerPoint a XPS sin opciones de XPS en Aspose.Slides para Java
 
@@ -101,11 +94,3 @@ Sí, Aspose.Slides para Java ofrece varios formatos de salida además de XPS, co
 ### ¿Cómo puedo gestionar las excepciones durante el proceso de conversión?
 
 Puede implementar el manejo de excepciones para gestionar con precisión cualquier error que pueda ocurrir durante el proceso de conversión. Como se muestra en el código, un `try` y `finally` Los bloques se utilizan para garantizar la correcta eliminación de los recursos incluso si se produce una excepción.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

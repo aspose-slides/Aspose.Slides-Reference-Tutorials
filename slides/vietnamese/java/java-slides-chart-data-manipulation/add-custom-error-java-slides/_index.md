@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm lỗi tùy chỉnh vào Java Slides
-
 
 ## Giới thiệu về cách thêm thanh lỗi tùy chỉnh vào Java Slides bằng Aspose.Slides
 
@@ -158,11 +151,3 @@ Bạn có thể lặp qua các điểm dữ liệu và đặt giá trị thanh l
 ### Có thể ẩn thanh lỗi cho các điểm dữ liệu cụ thể không?
 
 Có, bạn có thể kiểm soát khả năng hiển thị của các thanh lỗi cho từng điểm dữ liệu bằng cách thiết lập `setVisible` tài sản của `IErrorBarsFormat` sự vật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar diapositiva al final de otra presentación
 
 ## Introducción
@@ -89,11 +83,3 @@ Aspose.Slides para Java es un producto comercial, pero puedes descargar una vers
 No, una vez que hayas descargado la biblioteca, no necesitas una conexión a Internet para usarla.
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puede obtener ayuda en los foros de la comunidad de Aspose [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

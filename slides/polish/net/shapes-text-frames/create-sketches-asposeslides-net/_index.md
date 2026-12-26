@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie szkicowanych kształtów w .NET za pomocą Aspose.Slides: przewodnik krok po kroku
 
 ## Wstęp
@@ -195,11 +190,3 @@ Gotowy, aby zacząć tworzyć unikalne szkicowane kształty? Spróbuj wdrożyć 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując te zasoby, możesz jeszcze bardziej rozwinąć swoje umiejętności i odkryć pełen potencjał Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

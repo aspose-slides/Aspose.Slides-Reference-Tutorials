@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear HTML con diseño adaptable a partir de una presentación
 
-
 En la era digital actual, crear contenido web adaptable es una habilidad crucial para desarrolladores y diseñadores web. Afortunadamente, herramientas como Aspose.Slides para .NET facilitan la generación de HTML con diseños adaptables a partir de presentaciones. En este tutorial paso a paso, te guiaremos en el proceso para lograrlo utilizando el código fuente proporcionado.
-
 
 ## 1. Introducción
 En la era de las presentaciones multimedia, es fundamental convertirlas a HTML adaptable para compartirlas en línea. Aspose.Slides para .NET es una potente herramienta que permite a los desarrolladores automatizar este proceso, ahorrando tiempo y garantizando una experiencia de usuario fluida en todos los dispositivos.
@@ -80,11 +72,3 @@ Si bien es útil tener conocimientos básicos de programación, Aspose.Slides pa
 Sí, puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 
 Ahora que tienes una guía completa para crear HTML adaptable a partir de presentaciones, estás en el camino correcto para mejorar la accesibilidad y el atractivo de tu contenido web. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

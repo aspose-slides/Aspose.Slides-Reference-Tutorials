@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok hozzáadása szövegkerethez az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok technikai támogatást az Aspose.Slides for Java-hoz?
 Kérhetsz támogatást a közösségtől [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

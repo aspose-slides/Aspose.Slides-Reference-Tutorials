@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές απόδοσης στο PowerPoint
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 Σίγουρα! Το Aspose.Slides σάς επιτρέπει να ορίσετε προσαρμοσμένα φόντα για τις διαφάνειες πριν από την εμφάνισή τους.
 ### Υπάρχει τρόπος να αποδώσω διαφάνειες απευθείας σε έγγραφο PDF;
 Ναι, το Aspose.Slides παρέχει λειτουργικότητα για την άμεση μετατροπή παρουσιάσεων PowerPoint σε αρχεία PDF με υψηλή πιστότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

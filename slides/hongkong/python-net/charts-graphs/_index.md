@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 建立 PowerPoint 圖表和圖形教學課程
 
 透過我們全面的 Python Aspose.Slides 圖表教學掌握 PowerPoint 中的資料視覺化。這些實用指南向您展示如何建立各種圖表類型、自訂圖表元素、格式化視覺化元件以及使用動態資料來源。每個教學都提供了詳細的 Python 程式碼範例，用於實現具有專業外觀的圖表，有效地視覺化您的數據，增強基於 PowerPoint 的 Python 應用程式的分析能力。
@@ -251,11 +246,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

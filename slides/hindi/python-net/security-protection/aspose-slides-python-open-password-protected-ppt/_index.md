@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पासवर्ड-संरक्षित PPTs अनलॉक करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -145,11 +140,3 @@ Aspose.Slides के विस्तृत दस्तावेज़ीकर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक मार्गदर्शिका आपको पायथन के लिए Aspose.Slides का प्रभावी ढंग से लाभ उठाने के लिए आवश्यक सभी चीजें प्रदान करती है, जिससे पासवर्ड-संरक्षित प्रस्तुतियों को संभालना पहले से कहीं अधिक आसान हो जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

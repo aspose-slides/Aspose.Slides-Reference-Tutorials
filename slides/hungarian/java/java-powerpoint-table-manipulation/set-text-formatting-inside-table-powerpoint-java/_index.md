@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegformázás beállítása a táblázatban PowerPointban Java használatával
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Igen, dinamikusan létrehozhat és formázhat táblázatokat adatforrások vagy 
 Hibakezelési technikák, például try-catch blokkok alkalmazása a kivételek hatékony kezelésére a prezentáció manipulálása során.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides for Java-hoz?
 Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) és [támogató fórum](https://forum.aspose.com/c/slides/11) átfogó útmutatókért, példákért és közösségi segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

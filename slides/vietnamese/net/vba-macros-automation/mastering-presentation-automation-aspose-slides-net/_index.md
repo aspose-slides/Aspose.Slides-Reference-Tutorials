@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Tự động hóa Trình bày với Aspose.Slides cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ A3: Hoàn toàn được! Bạn có thể tạo và thiết lập hiệu ứng h
 
 **Câu hỏi 4: Tôi có thể tích hợp Aspose.Slides vào ứng dụng web không?**
 A4: Có, Aspose.Slides tương thích với các ứng dụng ASP.NET, cho phép tích hợp mạnh mẽ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

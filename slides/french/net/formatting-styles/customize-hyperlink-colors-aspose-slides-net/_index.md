@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides .NET : Personnaliser les couleurs des hyperliens dans PowerPoint
 
 ## Introduction
@@ -193,11 +188,3 @@ Découvrez les autres fonctionnalités d'Aspose.Slides pour personnaliser et aut
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide complet, vous serez désormais équipé pour enrichir vos présentations PowerPoint avec des liens hypertexte dynamiques grâce à Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar un rectángulo relleno con una imagen en PowerPoint usando Aspose.Slides para .NET
 Crear presentaciones de PowerPoint visualmente atractivas es esencial en el panorama digital actual, donde captar la atención de la audiencia puede influir significativamente en la efectividad de su mensaje. Ya sea que se prepare para reuniones de negocios o conferencias educativas, agregar gráficos como formas con imágenes a las diapositivas puede hacerlas más atractivas y memorables. Este tutorial le guiará para agregar una forma rectangular con una imagen usando Aspose.Slides para .NET.
 
@@ -136,11 +131,3 @@ Sí, configurando el `TileOffsetX`, `TileOffsetY`, y otras propiedades de mosaic
 - [Prueba gratuita y licencias temporales](https://releases.aspose.com/slides/net/)
 
 Para obtener más ayuda, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

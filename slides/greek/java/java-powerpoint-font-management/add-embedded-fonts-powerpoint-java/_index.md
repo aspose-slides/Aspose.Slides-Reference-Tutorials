@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ενσωματωμένων γραμματοσειρών στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 Το Aspose.Slides για Java υποστηρίζει την ενσωμάτωση γραμματοσειρών TrueType, οι οποίες καλύπτουν ένα ευρύ φάσμα γραμματοσειρών που χρησιμοποιούνται συνήθως σε παρουσιάσεις.
 ### Μπορώ να ενσωματώσω γραμματοσειρές μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για Java;
 Ναι, όπως φαίνεται σε αυτό το σεμινάριο, μπορείτε να ενσωματώσετε γραμματοσειρές μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

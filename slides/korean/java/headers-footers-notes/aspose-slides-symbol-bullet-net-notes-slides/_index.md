@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 .NET Notes 슬라이드에 기호 글머리 기호 스타일을 설정하는 방법
 
 ### 소개
@@ -164,11 +159,3 @@ Java용 Aspose.Slides를 사용하는 경우:
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: 커뮤니티에 참여하세요 [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

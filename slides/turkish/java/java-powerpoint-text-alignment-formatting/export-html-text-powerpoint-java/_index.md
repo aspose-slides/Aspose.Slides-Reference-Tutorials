@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te HTML Metnini Dışa Aktarma
 
 ## giriiş
@@ -86,11 +80,3 @@ Evet, dışa aktarma işlemleri için slaytları dizine veya aralığa göre bel
 Evet, Aspose.Slides'ı ticari uygulamalarda kullanmak için geçerli bir lisansa ihtiyacınız var.
 ### Aspose.Slides için daha fazla örnek ve dokümanı nerede bulabilirim?
 Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

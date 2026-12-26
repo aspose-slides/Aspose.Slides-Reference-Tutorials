@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize as grades do PowerPoint com Aspose.Slides Python: um guia passo a passo
 ## Introdução
 Quer se libertar das restrições de espaçamento padrão nos slides do PowerPoint? Alcançar as propriedades ideais da grade pode aprimorar significativamente suas apresentações, tornando-as mais impactantes e profissionais. Este tutorial guiará você na otimização das propriedades da grade dos slides usando o Aspose.Slides para Python.
@@ -120,11 +115,3 @@ Pronto para experimentar? Implemente estas técnicas e veja a transformação no
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 Aproveite esses recursos para aprimorar seu domínio de apresentações do PowerPoint com o Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

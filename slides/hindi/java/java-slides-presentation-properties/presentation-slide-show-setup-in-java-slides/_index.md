@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन स्लाइड शो सेटअप
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन स्लाइड शो सेटअप का परिचय
 
@@ -154,11 +147,3 @@ try {
 ### मैं स्लाइड शो सेटिंग को और अधिक अनुकूलित कैसे कर सकता हूं?
 
 आप अपनी ज़रूरतों के हिसाब से स्लाइड शो अनुभव को अनुकूलित करने के लिए Aspose.Slides for Java द्वारा प्रदान की गई अतिरिक्त स्लाइड शो सेटिंग्स का पता लगा सकते हैं। दस्तावेज़ देखें [यहाँ](https://reference.aspose.com/slides/java/) उपलब्ध विकल्पों और कॉन्फ़िगरेशन पर विस्तृत जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

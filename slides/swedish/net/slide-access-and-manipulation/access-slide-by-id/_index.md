@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till bild med unik identifierare
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -120,11 +113,3 @@ Absolut. Oavsett om du arbetar med en enkel presentation med några få bilder e
 ### Var kan jag hitta mer detaljerad dokumentation och resurser?
 
 Du hittar omfattande dokumentation, kodexempel, handledningar och mer om Aspose.Slides för .NET i [dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

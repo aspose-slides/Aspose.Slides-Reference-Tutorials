@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování SVG s vlastními ID tvarů v prezentacích
-
 
 Hledáte způsob, jak využít sílu Aspose.Slides pro .NET k generování SVG souborů s vlastními ID tvarů? Jste na správném místě! V tomto podrobném tutoriálu vás provedeme celým procesem pomocí následujícího úryvku zdrojového kódu. Nakonec budete dobře vybaveni k vytváření SVG souborů s vlastními ID tvarů ve vašich prezentacích.
 
@@ -86,12 +79,3 @@ A tady to máte! Úspěšně jste vygenerovali soubory SVG s vlastními ID tvar�
    Pro další dokumentaci navštivte [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/).
 
 A teď se pusťte do prozkoumání nekonečných možností generování SVG s Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

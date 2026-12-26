@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Správa a optimalizace prezentací v PowerPointu
 
 ## Zavedení
@@ -213,11 +208,3 @@ Prozkoumejte pokročilejší funkce ponořením se do [Dokumentace k Aspose.Slid
 
 1. **Otázka: Jak mám zpracovat výjimky při práci s Aspose.Slides?**
    - A: Používejte bloky try-catch-finally ke správě výjimek a zajištění správného odstranění zdrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

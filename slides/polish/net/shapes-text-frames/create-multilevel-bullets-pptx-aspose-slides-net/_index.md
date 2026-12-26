@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wielopoziomowe punkty wypunktowania w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -197,11 +192,3 @@ Udało Ci się nauczyć, jak tworzyć prezentację PowerPoint z wielopoziomowymi
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zanurz się w Aspose.Slides dla .NET i zacznij tworzyć już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

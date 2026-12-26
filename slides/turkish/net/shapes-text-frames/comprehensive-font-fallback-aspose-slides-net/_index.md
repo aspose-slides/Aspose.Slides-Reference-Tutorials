@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Font Fallback'i Uygulama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -175,11 +170,3 @@ Daha detaylı bilgi için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun, Aspose.Slides kullanarak .NET uygulamalarınızda font geri dönüşlerini etkili bir şekilde yönetmenizi sağlayacağını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

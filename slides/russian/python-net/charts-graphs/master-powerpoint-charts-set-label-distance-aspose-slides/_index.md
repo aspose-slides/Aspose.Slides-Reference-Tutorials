@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение диаграмм PowerPoint: настройка расстояния между метками осей категорий с помощью Aspose.Slides для Python
 
 ## Введение
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь мощью Aspose.Slides для улучшения своих презентаций и не стесняйтесь исследовать дополнительные возможности с помощью этого универсального инструмента. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

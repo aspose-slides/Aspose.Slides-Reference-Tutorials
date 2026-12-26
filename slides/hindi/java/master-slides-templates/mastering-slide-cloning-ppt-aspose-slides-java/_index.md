@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों में स्लाइड क्लोनिंग में महारत हासिल करें
 
 क्या आप अपने PowerPoint प्रस्तुतियों में स्लाइड डुप्लीकेशन को सरल बनाना चाहते हैं? यह गाइड Aspose.Slides for Java का उपयोग करके एक शक्तिशाली समाधान प्रस्तुत करता है, जिससे आप प्रोग्रामेटिक रूप से स्लाइड क्लोन कर सकते हैं और समय बचा सकते हैं। जानें कि इस प्रक्रिया को कुशलतापूर्वक कैसे स्वचालित किया जाए।
@@ -128,11 +123,3 @@ Aspose.Slides for Java के साथ काम करते समय, प्
 - मुफ्त परीक्षण: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/slides/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

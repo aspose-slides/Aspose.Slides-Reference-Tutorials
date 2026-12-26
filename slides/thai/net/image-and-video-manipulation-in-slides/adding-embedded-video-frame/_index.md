@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - การเพิ่มวิดีโอที่ฝังไว้ในงานนำเสนอ .NET
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides รองรับรูปแบบวิดีโอหลาก
 โดยทั่วไปจำนวนวิดีโอที่ฝังจะถูกจำกัดตามความจุของซอฟต์แวร์การนำเสนอของคุณ
 ### ฉันจะขอความช่วยเหลือเพิ่มเติมหรือแบ่งปันประสบการณ์ของฉันได้อย่างไร
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

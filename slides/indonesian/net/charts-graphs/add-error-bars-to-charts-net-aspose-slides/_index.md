@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Batang Kesalahan ke Bagan .NET Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Dalam tutorial ini, kami mempelajari cara menambahkan batang kesalahan ke grafik
 - **Unduh:** Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/net/)
 - **Pembelian atau Uji Coba Gratis:** Mulailah dengan uji coba gratis di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Mendukung:** Butuh bantuan? Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ الشرائح في .NET باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -169,11 +164,3 @@ using (Presentation srcPres = new Presentation(dataDir + "/CloneAtEndOfAnotherSp
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لـ .NET، يمكنك تحسين قدرات عروضك التقديمية بشكل ملحوظ وتبسيط سير العمل. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

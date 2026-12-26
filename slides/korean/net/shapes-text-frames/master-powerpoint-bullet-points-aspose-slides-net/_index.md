@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 요점 마스터하기: Aspose.Slides .NET 사용
 
 Aspose.Slides for .NET을 사용하여 PowerPoint에서 글머리 기호를 만들고 사용자 지정하는 방법에 대한 종합 가이드에 오신 것을 환영합니다. 프레젠테이션 제작을 자동화하는 개발자든 PowerPoint의 고급 기능을 마스터하는 개발자든, 이 튜토리얼은 모든 사용자에게 적합합니다. Aspose.Slides가 슬라이드에서 글머리 기호를 처리하는 방식을 어떻게 혁신할 수 있는지 알아보세요.
@@ -193,12 +188,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint에서 글머리 기호를 만�
    - 사용 `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` 어디 `yourCharacterCode` 원하는 기호의 유니코드 코드입니다.
 3. **디렉토리 경로에 공백이나 특수 문자가 포함되어 있으면 어떻게 되나요?**
    - 경로를 따옴표로 묶습니다. 예: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

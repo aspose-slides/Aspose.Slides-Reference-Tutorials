@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Yeni Bir Küçük Resim Oluşturmadan Bir Sunum Nasıl Kaydedilir
 
 ## giriiş
@@ -155,11 +150,3 @@ Daha fazla okuma ve destek için:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kaynakları keşfederek anlayışınızı derinleştirebilir ve Aspose.Slides'ı tüm potansiyeliyle kullanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

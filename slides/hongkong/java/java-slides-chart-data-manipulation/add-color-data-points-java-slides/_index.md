@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中為資料點新增顏色
-
 
 ## Java 投影片中為資料點新增色彩的介紹
 
@@ -125,11 +118,3 @@ finally
 ### 在哪裡可以找到更多範例和文件？
 
 您可以在以下位置找到有關使用 Aspose.Slides for Java 的更多範例和詳細文檔 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 網站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

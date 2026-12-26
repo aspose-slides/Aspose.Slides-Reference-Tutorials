@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文字反白與後備規則
-
 
 ## 介紹
 
@@ -34,11 +27,3 @@
 了解如何使用 Aspose.Slides for Java 在 PowerPoint 中反白顯示文字。按照我們的詳細指南，輕鬆實現簡報的自動化和增強。
 ### [Java PowerPoint 中的後備規則集合](./fallback-rules-collection-java-powerpoint/)
 了解如何使用 Aspose.Slides for Java 管理 PowerPoint 簡報中的字型回退規則。輕鬆增強跨裝置的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

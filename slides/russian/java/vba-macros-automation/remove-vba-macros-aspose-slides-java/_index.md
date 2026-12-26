@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить макросы VBA из презентаций PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -157,11 +152,3 @@ A5: Да, но вам нужна соответствующая лицензия
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/java/).
 - **Покупка и лицензирование**: Узнайте больше о вариантах покупки и получении лицензии на сайте [Покупка Aspose](https://purchase.aspose.com/buy) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддержка сообщества**: Присоединяйтесь к обсуждению [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

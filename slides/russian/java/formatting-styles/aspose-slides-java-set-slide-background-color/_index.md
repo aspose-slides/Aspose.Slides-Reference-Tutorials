@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установка цвета фона слайда с помощью Aspose.Slides Java: подробное руководство
 
 ## Введение
@@ -156,11 +151,3 @@ A5: Да, перебирайте слайды, используя `pres.getSlide
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Освоив эти методы, вы будете на пути к использованию Aspose.Slides Java для мощной автоматизации и настройки презентаций. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

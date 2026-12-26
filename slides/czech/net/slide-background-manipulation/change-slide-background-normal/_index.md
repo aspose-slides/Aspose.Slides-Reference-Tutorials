@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit pozadí snímku v Aspose.Slides .NET
-
 
 Ve světě návrhu prezentací je vytváření poutavých a zajímavých slajdů zásadní. Aspose.Slides pro .NET je výkonný nástroj, který umožňuje programově manipulovat s prezentacemi v PowerPointu. V tomto podrobném návodu vám ukážeme, jak změnit pozadí snímku pomocí Aspose.Slides pro .NET. To vám může pomoci vylepšit vizuální atraktivitu vašich prezentací a učinit je působivějšími. 
 
@@ -107,11 +100,3 @@ Ano, můžete si vyzkoušet Aspose.Slides pro .NET s bezplatnou zkušební verz�
 ### 5. Jak získám dočasnou licenci pro Aspose.Slides pro .NET?
 
 Pokud potřebujete pro svůj projekt dočasnou licenci, můžete ji získat od [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

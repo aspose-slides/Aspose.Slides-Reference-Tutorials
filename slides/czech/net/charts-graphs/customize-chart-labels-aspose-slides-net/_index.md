@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava popisků grafů v PowerPointu pomocí Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni jednat? Implementujte toto řešení ve svém dalším projektu
 - **Podpora**Pro další pomoc se zapojte do diskusí v [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Vydejte se na cestu tvorby dynamických a vizuálně poutavých prezentací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Présentations dynamiques avec Aspose.Slides : ajout de diapositives et zoom dans .NET
 
 ## Introduction
@@ -166,11 +161,3 @@ Explorez d'autres fonctionnalités d'Aspose.Slides en plongeant dans son [docume
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit disponible sur [Essais Aspose](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: Demandez votre permis temporaire auprès de [Licences Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**Engagez-vous auprès de la communauté ou demandez de l'aide sur [Forums Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

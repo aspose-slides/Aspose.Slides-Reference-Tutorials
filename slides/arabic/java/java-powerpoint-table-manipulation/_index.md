@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة جدول PowerPoint في Java
 
 ## مقدمة
@@ -68,11 +62,3 @@
 تعلّم كيفية تنسيق النصوص داخل جداول PowerPoint باستخدام Aspose.Slides لجافا. دليل خطوة بخطوة مع أمثلة برمجية للمطورين.
 ### [إنشاء جداول قياسية في PowerPoint باستخدام Java](./create-standard-tables-powerpoint-java/)
 تعلّم كيفية إنشاء جداول قياسية في PowerPoint باستخدام Java باستخدام Aspose.Slides. اتبع دليلنا المفصل خطوة بخطوة لتجربة سلسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

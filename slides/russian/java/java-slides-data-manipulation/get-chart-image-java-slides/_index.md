@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить изображение диаграммы в Java Slides
-
 
 ## Введение в получение изображения диаграммы в Java Slides
 
@@ -100,11 +93,3 @@ Aspose.Slides для Java предлагает широкий спектр фу�
 ### Могу ли я сохранить изображение диаграммы в другом формате?
 
 Конечно! Вы можете сохранить изображение диаграммы в различных форматах, таких как JPEG или GIF, указав соответствующее расширение файла в `ImageIO.write` метод.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

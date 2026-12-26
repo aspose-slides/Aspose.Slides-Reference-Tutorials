@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα πλαισίων σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Box Chart στο Aspose.Slides για Java
 
@@ -156,11 +149,3 @@ finally
 ### Τι σημαίνει το QuartileMethodType.Exclusive;
 
 Ο `QuartileMethodType.Exclusive` Η ρύθμιση καθορίζει ότι οι υπολογισμοί των τεταρτημορίων θα πρέπει να γίνονται χρησιμοποιώντας την αποκλειστική μέθοδο. Μπορείτε να επιλέξετε διαφορετικές μεθόδους υπολογισμού τεταρτημορίων ανάλογα με τα δεδομένα και τις απαιτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

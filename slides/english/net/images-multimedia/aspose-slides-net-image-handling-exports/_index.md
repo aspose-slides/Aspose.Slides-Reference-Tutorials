@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Image Handling and Exporting in PowerPoint Using Aspose.Slides .NET
 
 In today's digital age, crafting compelling presentations is more crucial than ever. Whether you're a developer creating automated report generation tools or an individual managing professional slideshows, efficient handling of images within PowerPoint files can significantly enhance your workflow. In this tutorial, we'll explore how to leverage Aspose.Slides for .NET to load presentations and manage image exports with ease and precision.
@@ -213,11 +208,3 @@ Ready to take your presentation skills to the next level? Implement this solutio
 
 4. **What are some common issues when working with images in PowerPoint using Aspose.Slides?**
    - Common issues include handling null image collections, optimizing resource usage, and ensuring compatibility across different .NET versions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

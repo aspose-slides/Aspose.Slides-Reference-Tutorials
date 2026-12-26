@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides บทช่วยสอนการเริ่มต้นใช้งานสำหรับนักพัฒนา Python
 
 เริ่มต้นการเดินทางของคุณด้วยบทช่วยสอน Aspose.Slides ที่จำเป็นเหล่านี้ ซึ่งจะแนะนำคุณเกี่ยวกับการติดตั้ง การกำหนดค่าใบอนุญาต และการสร้างเอกสาร PowerPoint ฉบับแรกของคุณใน Python คำแนะนำสำหรับผู้เริ่มต้นใช้งานของเราจะแสดงวิธีการตั้งค่าสภาพแวดล้อมการพัฒนาของคุณ การเริ่มต้นไลบรารี Aspose.Slides และการดำเนินการนำเสนอขั้นพื้นฐาน ทำตามบทช่วยสอนเหล่านี้เพื่อเรียนรู้พื้นฐานอย่างรวดเร็วและเตรียมพร้อมสำหรับงานอัตโนมัติ PowerPoint ขั้นสูงในแอปพลิเคชัน Python ของคุณ
@@ -38,11 +33,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

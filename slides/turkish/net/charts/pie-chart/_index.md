@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Kullanarak PowerPoint'te Pasta Grafiği Oluşturma
 
 Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını kusursuz bir şekilde oluşturmasını, düzenlemesini ve düzenlemesini sağlayan güçlü bir kütüphanedir. Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint'te özelleştirilmiş bir pasta grafiği oluşturmayı öğreneceksiniz. Kılavuz, sunumu başlatmaktan veri noktaları eklemeye, etiketleri biçimlendirmeye ve son sunumu kaydetmeye kadar her şeyi kapsar. Bu adım adım kılavuzu izleyerek, kısa sürede görsel olarak çekici PowerPoint grafikleri oluşturabileceksiniz. Ayrıntılı belgeler için,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 ## Kaynaklar
 [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API Referansı](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من حماية العرض التقديمي في Java Slides
-
 
 ## مقدمة للتحقق من حماية العرض التقديمي في Java Slides
 
@@ -121,11 +114,3 @@ if (presentationInfo.isPasswordProtected())
 ### هل Aspose.Slides for Java متوافق مع أحدث تنسيقات ملفات PowerPoint؟
 
 نعم، يدعم Aspose.Slides for Java أحدث تنسيقات ملفات PowerPoint، بما في ذلك ملفات .pptx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

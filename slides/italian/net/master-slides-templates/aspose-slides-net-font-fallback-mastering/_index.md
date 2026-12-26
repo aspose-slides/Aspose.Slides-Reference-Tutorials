@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il fallback dei font nelle presentazioni utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -204,11 +199,3 @@ Pronto a mettere in pratica ciò che hai imparato? Approfondisci sperimentando r
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Inizia a implementare queste tecniche oggi stesso e migliora le tue presentazioni con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování snímku do jiné prezentace pomocí předlohy
 
 ## Zavedení
@@ -91,11 +85,3 @@ Aspose.Slides pro Javu nabízí bezplatnou zkušební verzi. Pro plnou funkčnos
 Dočasné povolení můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu další příklady a dokumentaci?  
 Navštivte [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) pro více příkladů a podrobnější informace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

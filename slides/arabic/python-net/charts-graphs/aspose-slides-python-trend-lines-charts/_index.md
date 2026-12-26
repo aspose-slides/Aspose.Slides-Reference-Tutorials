@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides للغة بايثون: إضافة خطوط الاتجاه إلى المخططات البيانية في العروض التقديمية
 
 ## مقدمة
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية استخدام Aspose.Slides لـ Python لإنشاء وتخصيص خطوط الاتجاه في المخططات البيانية ضمن العروض التقديمية. تُحسّن هذه التقنيات بشكل كبير من الجاذبية البصرية والعمق التحليلي لشرائحك القائمة على البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

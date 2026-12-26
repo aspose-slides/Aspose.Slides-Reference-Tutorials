@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videófeliratok hozzáadása és eltávolítása az Aspose.Slides .NET-ben: Átfogó útmutató
 
 mai digitális korban a közönség figyelmének felkeltése a prezentációk során minden eddiginél fontosabb. A diákon lévő videókhoz feliratok hozzáadása jelentősen növelheti az elköteleződést és az akadálymentességet. Akár fejlesztő, akár prezentációtervező vagy, az Aspose.Slides for .NET segítségével történő videófelirat-kezelés elsajátítása elengedhetetlen.
@@ -192,11 +187,3 @@ V5: Bár az Aspose.Slides hatékonyan kezeli a nagy fájlokat, érdemes lehet a 
 - **Licenc vásárlása**: [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

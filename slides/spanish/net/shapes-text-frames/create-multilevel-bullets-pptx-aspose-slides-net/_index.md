@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear viñetas multinivel en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -197,11 +192,3 @@ Has aprendido a crear una presentación de PowerPoint con viñetas multinivel us
 - **Foro de soporte:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¿Listo para llevar tus presentaciones al siguiente nivel? ¡Sumérgete en Aspose.Slides para .NET y empieza a crear hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

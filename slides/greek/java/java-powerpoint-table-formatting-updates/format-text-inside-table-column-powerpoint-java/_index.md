@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση κειμένου μέσα σε στήλη πίνακα στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ pres.save(dataDir + "result.pptx", SaveFormat.Pptx);
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα δωρεάν δοκιμής Aspose](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Δείτε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) για λεπτομερή παραδείγματα και οδηγούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

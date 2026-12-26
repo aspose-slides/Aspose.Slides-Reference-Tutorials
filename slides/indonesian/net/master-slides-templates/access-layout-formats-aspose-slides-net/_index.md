@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Format Tata Letak di .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -168,11 +163,3 @@ A5: Pertimbangkan untuk memuat slide sesuai kebutuhan, menggunakan aliran, dan m
 - **Uji Coba Gratis**: [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

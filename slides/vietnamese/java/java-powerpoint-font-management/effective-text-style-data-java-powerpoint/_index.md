@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dữ liệu kiểu văn bản hiệu quả trong Java PowerPoint
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Có, cần có giấy phép hợp lệ để sử dụng Aspose.Slides cho Java 
 Có, Aspose.Slides for Java cung cấp các API toàn diện để thao tác theo chương trình các kiểu văn bản, cho phép tạo nội dung động.
 ### Tôi có thể tìm kiếm sự trợ giúp ở đâu nếu gặp sự cố khi sử dụng Aspose.Slides cho Java?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc liên hệ với nhóm kỹ thuật của Aspose để được hỗ trợ trực tiếp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

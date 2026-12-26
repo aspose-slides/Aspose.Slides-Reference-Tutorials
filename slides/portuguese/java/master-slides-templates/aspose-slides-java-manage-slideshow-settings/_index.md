@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Slides para Java: gerencie com eficiência as configurações e os modelos de apresentação de slides
 
 ## Introdução
@@ -193,11 +188,3 @@ Ao trabalhar com o Aspose.Slides, considere estas dicas para um desempenho ideal
 
 ## Conclusão
 Neste tutorial, você aprendeu a gerenciar com eficiência as configurações de apresentações de slides usando o Aspose.Slides para Java. Da configuração de tempos e cores de caneta à clonagem de slides e à definição de intervalos de exibição específicos, essas técnicas capacitam os desenvolvedores a aprimorar a qualidade e a automação das apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

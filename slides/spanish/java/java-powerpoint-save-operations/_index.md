@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones de guardado de PowerPoint en Java
-
 
 ## Introducción
 
@@ -40,11 +33,3 @@ Aprenda a guardar presentaciones de PowerPoint en archivos mediante programació
 Aprenda a guardar presentaciones de PowerPoint en una secuencia usando Aspose.Slides para Java. Siga nuestra guía paso a paso para una integración perfecta.
 ### [Guardar PowerPoint con contraseña](./save-powerpoint-with-password/)
 Aprende a proteger tus presentaciones de PowerPoint con contraseña usando Aspose.Slides para Java. Protege tus diapositivas fácilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

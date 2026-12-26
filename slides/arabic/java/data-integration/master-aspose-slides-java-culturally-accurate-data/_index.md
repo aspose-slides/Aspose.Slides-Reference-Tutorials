@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Slides بلغة جافا: تحديد الثقافات المفضلة وحساب صيغ جداول البيانات لتحقيق الدقة الثقافية
 
 ## مقدمة
@@ -184,11 +179,3 @@ public class Main {
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **شراء**: شراء ترخيص من خلال [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:جرب Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

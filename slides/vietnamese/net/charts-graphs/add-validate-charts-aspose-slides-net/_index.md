@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm và xác thực biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ Sẵn sàng nâng cao khả năng thuyết trình của bạn? Hãy khám phá A
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Nhận Giấy phép tạm thời của bạn](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

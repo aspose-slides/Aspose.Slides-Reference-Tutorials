@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenga datos efectivos de biselado de forma en PowerPoint
 
 ## Introducción
@@ -66,11 +60,3 @@ Aspose.Slides garantiza la compatibilidad con varias versiones de PowerPoint, lo
 Por supuesto, usted tiene control total sobre las propiedades del efecto bisel y puede personalizarlas según sus requisitos.
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides?
 Puedes visitar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Para cualquier pregunta, soporte o recursos adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

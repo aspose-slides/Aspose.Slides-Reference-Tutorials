@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить градиентную заливку к фигурам с помощью Aspose.Slides Java
 Создание визуально привлекательных презентаций имеет важное значение, независимо от того, представляете ли вы идею или демонстрируете свою работу. Один из способов улучшить слайды PowerPoint — применить градиентную заливку к фигурам. В этом уроке мы рассмотрим, как можно использовать библиотеку Aspose.Slides для Java, чтобы применить потрясающую градиентную заливку к эллипсу в презентации PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Обратитесь через [Форум поддержки Aspose](https
 - **Документация:** Узнайте больше о возможностях Aspose.Slides на сайте [Документация Aspose](https://reference.aspose.com/slides/java/).
 - **Скачать:** Получите последнюю версию с сайта [Релизы](https://releases.aspose.com/slides/java/).
 - **Приобрести лицензию:** Купить лицензию для коммерческого использования на [Страница покупок Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da PowerPoint Grafik Düzenlemesini Otomatikleştirme
 
 Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarınızda otomatik grafik yönetiminin gücünü açığa çıkarın. İster veri analisti ister geliştirici olun, bu kılavuz size PPTX dosyalarındaki grafiklere sorunsuz bir şekilde nasıl erişeceğinizi, bunları nasıl değiştireceğinizi ve geliştireceğinizi gösterecektir.
@@ -188,11 +183,3 @@ A: Yanlış şekil indeksleri veya uyumsuz veri türleri gibi yaygın hataları 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python'ın gücünü kucaklayın ve grafik düzenleme yeteneklerinizi bugünden devrim niteliğinde değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

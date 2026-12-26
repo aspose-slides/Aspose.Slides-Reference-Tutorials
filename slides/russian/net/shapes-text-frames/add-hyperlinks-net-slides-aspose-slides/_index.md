@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять гиперссылки в текст в слайдах .NET с помощью Aspose.Slides для улучшения интерактивности
 
 ## Введение
@@ -153,11 +148,3 @@ A: Проверьте URL и убедитесь, что он правильно 
 - **Поддерживать:** [Присоединяйтесь к форуму Aspose](https://forum.aspose.com/c/slides/11)
 
 Это всеобъемлющее руководство гарантирует, что вы будете хорошо подготовлены к эффективному добавлению гиперссылок, делая ваши презентации более динамичными и изобретательными. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

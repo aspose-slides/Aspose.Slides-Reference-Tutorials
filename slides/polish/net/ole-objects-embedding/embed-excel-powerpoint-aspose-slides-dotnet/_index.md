@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadź Excela w PowerPoint za pomocą Aspose.Slides dla .NET: Kompletny przewodnik po ramkach obiektów OLE
 
 ## Wstęp
@@ -22,7 +17,6 @@ Osadzanie złożonych dokumentów, takich jak arkusze kalkulacyjne programu Exce
 - Techniki zastępowania domyślnego obrazu ikony obrazem niestandardowym.
 - Metody ustawiania podpisów na ikonach obiektów OLE w celu poprawy przejrzystości i jakości prezentacji.
   
-
 Zanim zagłębimy się w kod, nakreślmy, co będzie potrzebne, żeby zacząć.
 
 ## Wymagania wstępne
@@ -211,11 +205,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak dodawać i dostoso
    - Choć możliwa jest interakcja z osadzonym dokumentem, jego edycja wymaga otwarcia oryginalnego formatu pliku.
 5. **Czy mogę używać Aspose.Slides dla .NET bez licencji?**
    - Można wypróbować aplikację z pewnymi ograniczeniami; nabycie licencji usuwa znaki wodne i odblokowuje pełną funkcjonalność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

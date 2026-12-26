@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 创建和动画 PowerPoint 形状：综合指南
 
 ## 介绍
@@ -34,7 +29,6 @@
 ### 环境设置要求
 - 安装了 .NET 的开发环境（例如 Visual Studio）。
   
-
 ### 知识前提
 - 对 C# 有基本的了解，并熟悉面向对象编程。
 - 掌握一些有关在 PowerPoint 中处理演示文稿的知识将会很有帮助。
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // 将演示文稿以PPTX格式保存到指定路径
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

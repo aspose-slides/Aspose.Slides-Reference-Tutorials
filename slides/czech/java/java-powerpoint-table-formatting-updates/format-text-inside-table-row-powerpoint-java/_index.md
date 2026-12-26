@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování textu uvnitř řádku tabulky v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -93,11 +87,3 @@ Podporu od komunity Aspose můžete získat na jejich webových stránkách. [f�
 Ano, licenci si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
 ### Jaké formáty souborů podporuje Aspose.Slides pro Javu?
 Aspose.Slides pro Javu podporuje řadu formátů včetně PPT, PPTX, ODP a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

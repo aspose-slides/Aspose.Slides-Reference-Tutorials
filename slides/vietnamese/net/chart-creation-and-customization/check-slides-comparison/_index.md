@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So sánh các Slide trong Bài thuyết trình
-
 
 ## Giới thiệu về So sánh các Slide trong Bài thuyết trình
 
@@ -151,11 +144,3 @@ Bạn có thể xuất báo cáo so sánh sang các định dạng như PDF, DOC
 ### Có biện pháp tốt nhất nào để tối ưu hóa hiệu suất so sánh trình bày không?
 
 Đúng vậy, việc triển khai các thuật toán hiệu quả và quản lý việc sử dụng bộ nhớ là chìa khóa để tối ưu hóa hiệu suất so sánh trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

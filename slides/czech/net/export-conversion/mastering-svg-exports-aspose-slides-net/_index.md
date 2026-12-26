@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte export SVG pomocí Aspose.Slides pro .NET: Průvodce formátováním tvarů a textu
 
 ## Zavedení
@@ -177,11 +172,3 @@ A: Dávejte pozor na chybějící fonty a ujistěte se, že jsou vloženy všech
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na svou cestu SVG s Aspose.Slides ještě dnes a pozvedněte kvalitu svých prezentačních projektů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

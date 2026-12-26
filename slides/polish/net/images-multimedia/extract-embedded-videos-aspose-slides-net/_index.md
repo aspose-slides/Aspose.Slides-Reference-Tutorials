@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić osadzone filmy z programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Czy kiedykolwiek musiałeś wyodrębnić filmy osadzone w prezentacji PowerPoint? Niezależnie od tego, czy chodzi o ponowne wykorzystanie treści, czy archiwizację, wyodrębnienie tych plików multimedialnych może zaoszczędzić czas i zachować cenne informacje. W tym kompleksowym przewodniku przyjrzymy się, jak skutecznie wyodrębniać osadzone filmy z prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET.
@@ -133,11 +128,3 @@ W tym samouczku dowiedziałeś się, jak wyodrębnić osadzone filmy z prezentac
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

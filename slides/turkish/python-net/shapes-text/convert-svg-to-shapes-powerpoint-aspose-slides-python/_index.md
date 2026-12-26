@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te SVG Görüntülerini Şekillere Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -188,11 +183,3 @@ C5: Slaytları seçici bir şekilde işleyerek ve Python'un çöp toplama özell
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Ücretsiz Deneme Sayfası](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans**: Daha fazla süre için başvurun [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

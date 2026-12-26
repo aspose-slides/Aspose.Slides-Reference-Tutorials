@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides .NET : chargement et exportation efficaces des présentations
 ## Introduction
 La gestion des fichiers de présentation peut s'avérer complexe, notamment en cas de styles de polices incohérents entre différents systèmes. Ce tutoriel explique comment l'utiliser. **Aspose.Slides pour .NET** Pour charger des présentations avec des polices par défaut spécifiques et les exporter facilement dans différents formats. Que vous prépariez des diapositives pour un public international ou que vous garantissiez la cohérence entre les plateformes, ces fonctionnalités optimiseront votre flux de travail.
@@ -154,11 +149,3 @@ En intégrant Aspose.Slides pour .NET à vos projets, vous pouvez gérer efficac
 - **Forum d'assistance**: [Assistance communautaire Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la gestion des présentations avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

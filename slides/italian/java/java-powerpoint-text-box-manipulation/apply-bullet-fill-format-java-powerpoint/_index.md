@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare efficacemente il formato di riempimento dei punti elenco in Java PowerPoint
 
 ## Introduzione
@@ -98,11 +92,3 @@ Puoi esplorare la documentazione dettagliata e gli esempi [Qui](https://referenc
 Sì, Aspose.Slides per Java offre API per integrazioni basate sul cloud.
 ### Posso provare Aspose.Slides per Java prima di acquistarlo?
 Sì, puoi iniziare con un [prova gratuita](https://releases.aspose.com/) per valutarne le caratteristiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać wykresy do slajdów za pomocą Aspose.Slides dla Pythona: przewodnik krok po kroku
 
 ## Wstęp
@@ -214,11 +209,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Dokumentacja**: [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Wydania Aspose](https://releases.aspose.com/slides/python-net/)
 - **Zakup**: [Zakup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

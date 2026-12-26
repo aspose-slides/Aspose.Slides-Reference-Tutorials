@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la recuperación eficaz de datos de cámara en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -159,11 +154,3 @@ Siguiendo esta guía, ha aprendido a recuperar y utilizar eficazmente los datos 
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese en su viaje con Aspose.Slides para .NET y transforme su forma de manejar presentaciones de PowerPoint hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint にオーディオを埋め込んだりトリミングしたりする
 
 ## 導入
@@ -149,11 +144,3 @@ Aspose.Slides と Python を使用する場合は、次のパフォーマンス�
   - 一時ライセンス: [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 今すぐ Aspose.Slides Python を使用して、ダイナミックでマルチメディアを豊富に使ったプレゼンテーションを作成する旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

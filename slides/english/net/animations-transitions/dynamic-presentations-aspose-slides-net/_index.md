@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Dynamic Presentations with Aspose.Slides .NET: Automating Slide Creation
 ## Introduction
 Struggling with creating multiple PowerPoint slides manually? **Aspose.Slides for .NET** offers a powerful solution to automate this task efficiently. This tutorial will guide you through setting up Aspose.Slides in your .NET environment and dynamically adding slides using C#. Whether you're an experienced developer or new to .NET, these skills can significantly enhance your productivity.
@@ -170,11 +165,3 @@ As next steps, consider exploring more advanced features of Aspose.Slides, like 
 - **Purchase**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Slides for Free](https://releases.aspose.com/slides/net/)
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

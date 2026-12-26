@@ -61,11 +61,6 @@ url: /id/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Pembuatan Direktori di Java Menggunakan Aspose.Slides: Panduan Lengkap
 
 ## Pendahuluan
@@ -251,12 +246,3 @@ A: Kunjungi [Aspose Documentation](https://reference.aspose.com/slides/java/) un
 - [Java: Buat Direktori & Tambahkan Bentuk Persegi Panjang Menggunakan Aspose.Slides | Panduan Komprehensif](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Otomatisasi Presentasi PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif tentang Pemrosesan Batch](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Otomatisasi Tugas PowerPoint dengan Aspose.Slides untuk Java: Panduan Lengkap tentang Pemrosesan Batch File PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

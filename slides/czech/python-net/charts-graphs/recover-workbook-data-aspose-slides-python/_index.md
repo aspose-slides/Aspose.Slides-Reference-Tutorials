@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak obnovit data sešitu z grafů pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -133,11 +128,3 @@ Nyní jste se naučili, jak obnovit data sešitu z mezipaměti grafu pomocí Asp
 - **Bezplatná zkušební verze:** [Zkušební verze ke stažení](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

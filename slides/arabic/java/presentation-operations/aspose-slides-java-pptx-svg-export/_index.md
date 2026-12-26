@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج تعليمي باستخدام Aspose.Slides Java: تحويل PPTX إلى SVG للتكامل مع الويب
 ## مقدمة
 هل تحتاج إلى أتمتة معالجة عروض PowerPoint التقديمية؟ سواءً كنت ترغب في إنشاء تقارير أو تحويل الشرائح إلى صيغ متوافقة مع الويب، قد يكون العمل مع ملفات العروض التقديمية أمرًا صعبًا. في هذا البرنامج التعليمي، سنستكشف كيفية تحميل ملفات PowerPoint (PPTX) وتحويلها بكفاءة باستخدام Aspose.Slides لـ Java. في النهاية، ستتعلم كيفية قراءة العروض التقديمية الحالية وتحويل الشرائح إلى صيغة SVG، المثالية للاستخدام على الويب.
@@ -163,11 +158,3 @@ import com.aspose.slides.Presentation;
    - نعم، يمكنك الوصول إلى الدعم المجتمعي والمهني من خلال [منتدى Aspose](https://forum.aspose.com/c/slides/11).
 ## موارد
 - **التوثيق:** [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

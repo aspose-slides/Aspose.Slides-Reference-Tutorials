@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Προσθέστε και προσαρμόστε εύκολα το SmartArt στο PowerPoint
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", Απο�
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τη Δωρεάν Δοκιμή του Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

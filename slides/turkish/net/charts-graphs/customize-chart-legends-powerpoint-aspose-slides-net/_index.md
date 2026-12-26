@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Grafiklerinde Özel Efsane Seçenekleri Nasıl Ayarlanır
 
 ## giriiş
@@ -178,11 +173,3 @@ Aspose.Slides for .NET kullanarak grafik açıklamalarını özelleştirmek, sun
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET'in özelliklerini kullanarak PowerPoint sunumlarınızı dinamik ve bilgilendirici gösterimlere dönüştürebilirsiniz. Bugün denemeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 글꼴 속성을 조작하는 방법
 
 ## 소개
@@ -163,11 +158,3 @@ Aspose.Slides를 사용할 때 다음 팁을 염두에 두세요.
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 .NET용 Aspose.Slides의 힘을 활용해 프레젠테이션 기술을 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

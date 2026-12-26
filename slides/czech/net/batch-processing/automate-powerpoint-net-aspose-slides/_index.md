@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace PowerPointu v .NET: Načítání a animace pomocí Aspose.Slides
 
 ## Zavedení
@@ -161,11 +156,3 @@ A5: Prozkoumejte oficiální [Dokumentace k Aspose.Slides](https://reference.asp
 - **Podpora**: [Fórum Aspose pro prezentace](https://forum.aspose.com/c/slides/11)
 
 Šťastnou automatizaci! Prozkoumejte možnosti s Aspose.Slides a vdechněte svým prezentacím život programově.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

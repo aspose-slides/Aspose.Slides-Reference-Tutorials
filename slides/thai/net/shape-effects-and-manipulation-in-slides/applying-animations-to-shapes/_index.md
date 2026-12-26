@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแอนิเมชั่นรูปทรงได้อย่างง่ายดายด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides รับประกันความเข้ากันได
 ใช่ คุณสามารถขอรับใบอนุญาตได้ [ที่นี่](https://purchase.aspose.com/buy) เพื่อปลดล็อคศักยภาพทั้งหมดของ Aspose.Slides
 ### ฉันสามารถทดลองใช้ Aspose.Slides ก่อนซื้อได้หรือไม่?
 แน่นอน! ใช้ประโยชน์จาก [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อสัมผัสความสามารถของ Aspose.Slides ก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

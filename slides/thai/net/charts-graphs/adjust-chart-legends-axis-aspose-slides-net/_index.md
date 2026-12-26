@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับคำอธิบายแผนภูมิและค่าแกนโดยใช้ Aspose.Slides .NET
 
 คุณกำลังมองหาวิธีเพิ่มความน่าสนใจให้กับงานนำเสนอ PowerPoint ของคุณโดยการปรับคำอธิบายแผนภูมิและค่าแกนหรือไม่ ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการสร้างรายงานแบบไดนามิกหรือเป็นผู้ที่ได้รับมอบหมายให้ปรับปรุงสุนทรียศาสตร์ของงานนำเสนอ การเชี่ยวชาญฟีเจอร์เหล่านี้ใน Aspose.Slides สำหรับ .NET จะช่วยเปลี่ยนแปลงชีวิตคุณได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides .NET เพื่อปรับขนาดแบบอักษรของคำอธิบายแผนภูมิและกำหนดค่าค่าต่ำสุดและสูงสุดของแกนแนวตั้งในแผนภูมิของคุณ
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

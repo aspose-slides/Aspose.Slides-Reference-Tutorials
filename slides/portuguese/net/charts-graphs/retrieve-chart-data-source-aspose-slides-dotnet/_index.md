@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar o tipo de fonte de dados do gráfico usando Aspose.Slides para .NET
 
 ## Introdução
@@ -111,11 +106,3 @@ Por fim, salve a apresentação após fazer quaisquer modificações:
 ```csharp
 pres.Save(dataDir + "/Result.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

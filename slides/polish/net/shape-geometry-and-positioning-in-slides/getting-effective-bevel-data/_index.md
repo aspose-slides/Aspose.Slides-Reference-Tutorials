@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odkrywanie magii efektywnego pobierania danych Bevel w slajdach
 
 ## Wstęp
@@ -77,11 +71,3 @@ Uzyskaj tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-l
 Tak, możesz zakupić Aspose.Slides dla .NET [Tutaj](https://purchase.aspose.com/buy) aby odblokować funkcje premium dla projektów komercyjnych.
 ### Co się stanie, jeśli napotkam problemy w trakcie wdrażania?
 Poproś o pomoc społeczność Aspose.Slides for .NET na [forum wsparcia](https://forum.aspose.com/c/slides/11) w celu uzyskania szybkich i pomocnych rozwiązań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Medya Dosyalarıyla Tüm Sunumu HTML'ye Dönüştürme
-
 
 ## Java Slaytlarında Medya Dosyalarıyla Tüm Sunumu HTML'ye Dönüştürmeye Giriş
 
@@ -133,11 +126,3 @@ Evet, Aspose.Slides for Java, Java uygulamalarında sunumla ilgili görevleri el
 ### Dönüştürülen HTML sunumuna nasıl ulaşabilirim?
 
 Dönüştürmeyi tamamladıktan sonra, belirtilen dosyayı bularak HTML sunumuna erişebilirsiniz. `htmlDocumentFileName` değişken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

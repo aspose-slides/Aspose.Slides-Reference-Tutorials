@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập bình luận trang chiếu PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Truy cập bình luận từ slide PowerPoint bằng Aspose.Slides for Java rấ
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

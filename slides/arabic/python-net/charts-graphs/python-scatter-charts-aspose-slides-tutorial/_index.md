@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات التشتت وتخصيصها في PowerPoint باستخدام Python و Aspose.Slides
 
 يُعد إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية لعرض الرؤى المستندة إلى البيانات بفعالية. مع ازدياد استخدام تصور البيانات، أصبح دمج المخططات الديناميكية، مثل مخططات التشتت، في عروضك التقديمية أسهل من أي وقت مضى باستخدام أدوات مثل Aspose.Slides لبايثون. سيرشدك هذا البرنامج التعليمي خلال عملية إنشاء مخططات التشتت وتخصيصها في عروض PowerPoint التقديمية باستخدام بايثون.
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا البرنامج التعليمي، ستكون على الطريق الصحيح لإنشاء عروض تقديمية ديناميكية وجذابة بصريًا باستخدام بايثون باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

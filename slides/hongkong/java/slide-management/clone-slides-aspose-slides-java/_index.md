@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 複製 Java 簡報中的投影片
 
 ## 介紹
@@ -167,11 +162,3 @@ destPres.save(dataDir + "/CloneSlideToEnd_out.pptx", com.aspose.slides.SaveForma
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for Java 之旅，增強您的簡報管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

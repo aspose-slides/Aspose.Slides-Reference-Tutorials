@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bingkai Video di PowerPoint
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Anda dapat menyesuaikan dimensi dan koordinat bingkai video dengan memodifikasi 
 Ya, Anda dapat mengatur mode pemutaran dan volume bingkai video sesuai dengan preferensi Anda.
 ### Di mana saya dapat menemukan lebih banyak dukungan dan sumber daya untuk Aspose.Slides?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk bantuan, dokumentasi, dan dukungan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

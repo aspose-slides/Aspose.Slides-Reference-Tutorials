@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare presentazioni PowerPoint di grandi dimensioni: Aspose.Slides per Python
 
 ## Introduzione
@@ -160,11 +155,3 @@ R1: Sì, configurando opportunamente le opzioni di gestione dei BLOB, Aspose.Sli
 
 **D2: Ho bisogno di una licenza a pagamento per utilizzare queste funzionalità?**
 A2: Una prova gratuita consente la piena funzionalità. Per un utilizzo prolungato, si consiglia l'acquisto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk tölcsérdiagramokat PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ A4: Ellenőrizze az adatok integritását, és győződjön meg arról, hogy min
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag olyan eszközöket és tudást biztosít, amelyekre szükséged van ahhoz, hogy hatásos tölcsérdiagramokat készíthess PowerPointban az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

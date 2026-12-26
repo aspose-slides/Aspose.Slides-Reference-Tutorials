@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट टेबल्स प्रबंधन ट्यूटोरियल
 
 हमारे व्यापक Aspose.Slides Python ट्यूटोरियल के साथ PowerPoint में तालिकाओं को कुशलतापूर्वक हेरफेर करने का तरीका जानें। ये चरण-दर-चरण मार्गदर्शिकाएँ आपको सिखाती हैं कि तालिकाएँ कैसे बनाएँ, पंक्तियों और स्तंभों को कैसे जोड़ें और फ़ॉर्मेट करें, सेल की उपस्थिति को कस्टमाइज़ करें, सेल को मर्ज करें और डेटा के साथ तालिकाओं को पॉप्युलेट करें। प्रत्येक ट्यूटोरियल सामान्य तालिका हेरफेर कार्यों के लिए व्यावहारिक पायथन कोड उदाहरण प्रदान करता है, जिससे आपको अधिक कुशल एप्लिकेशन बनाने में मदद मिलती है जो PowerPoint प्रस्तुतियों में सारणीबद्ध डेटा को प्रभावी ढंग से संसाधित और प्रस्तुत कर सकते हैं।
@@ -80,11 +75,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint ता�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

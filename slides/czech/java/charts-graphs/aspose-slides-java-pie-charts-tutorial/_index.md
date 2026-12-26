@@ -48,11 +48,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření koláčových grafů s Aspose.Slides pro Java: Kompletní návod
 
 ## Úvod
@@ -280,17 +275,8 @@ A: Ano—Aspose.Slides pro Java je platformově nezávislý a funguje na jakémk
 **Testováno s:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit koláčové grafy v Java prezentacích pomocí Aspose.Slides: Kompletní průvodce](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Mistrovství koláčových grafů v Javě pomocí Aspose.Slides: Kompletní průvodce](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Otočení textů grafu v Javě s Aspose.Slides: Kompletní průvodce](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

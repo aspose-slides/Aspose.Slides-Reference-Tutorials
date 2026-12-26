@@ -65,10 +65,6 @@ url: /zh-hant/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Slides for Java 中為圖表添加格線
 
 ## 介紹
@@ -306,11 +302,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven 依賴：使用 Aspose.Slides for Java 在簡報中新增與設定圖表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中新增圖表：一步步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [建立與自訂圖表趨勢線 Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

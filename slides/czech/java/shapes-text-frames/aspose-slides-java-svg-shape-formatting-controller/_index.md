@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat vlastní formátování tvarů SVG v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -160,11 +155,3 @@ Dalšími kroky jsou experimentování s různými formáty SVG nebo integrace t
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

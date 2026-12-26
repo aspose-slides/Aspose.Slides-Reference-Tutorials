@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضبط الأشكال في PowerPoint باستخدام Aspose.Slides لـ Java
 ## إتقان مهارات تخصيص PowerPoint!
 في ظلّ العصر الرقميّ الحالي، يُعدّ إنشاء عروض PowerPoint فعّالة أمرًا بالغ الأهمية للمحترفين والأكاديميين على حدّ سواء. يُمكن لتخصيص أشكال مثل المستطيلات والأسهم أن يُحسّن بشكل كبير من المظهر البصريّ لشرائحك. مع ذلك، قد يكون تعديل هذه العناصر يدويًا مُرهقًا. سيُعلّمك هذا الدليل كيفية تعديل أشكال المستطيلات والأسهم بسهولة في عروض PowerPoint التقديمية باستخدام Aspose.Slides for Java، مما يُبسّط عملية التخصيص للحصول على نتائج احترافية.
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### الخطوات التالية
 - تجربة أنواع أخرى من الأشكال والتعديلات.
 - دمج ميزات Aspose.Slides في المشاريع أو الأنظمة الأكبر حجمًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

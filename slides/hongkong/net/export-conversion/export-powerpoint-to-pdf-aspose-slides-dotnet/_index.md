@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PowerPoint 匯出為 PDF：全面的合規指南
 
 ## 介紹
@@ -168,11 +163,3 @@ Aspose.Slides 支援各種 PDF/A 合規級別，包括 PDF/A1b、PDF/A2a 等。
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 準備好將您的文件處理技能提升到一個新的水平嗎？立即嘗試實施此解決方案，看看它如何增強專案的合規能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

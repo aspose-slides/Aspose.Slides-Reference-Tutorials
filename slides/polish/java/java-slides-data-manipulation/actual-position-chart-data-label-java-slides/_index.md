@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz rzeczywistą pozycję etykiety danych wykresu w slajdach Java
-
 
 ## Wprowadzenie do pobierania rzeczywistej pozycji etykiety danych wykresu w slajdach Java
 
@@ -165,11 +158,3 @@ Możesz zapisać wygenerowaną prezentację za pomocą `save` metoda. Podaj żą
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

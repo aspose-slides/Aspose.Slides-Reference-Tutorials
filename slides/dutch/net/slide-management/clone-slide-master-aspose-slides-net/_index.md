@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een dia en de bijbehorende master in een andere presentatie klonen met Aspose.Slides .NET
 
 ## Invoering
@@ -189,11 +184,3 @@ U kunt deze oplossing gerust in uw projecten toepassen en zien hoe het uw presen
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

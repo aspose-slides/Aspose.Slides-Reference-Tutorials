@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إدارة شرائح PowerPoint لـ Aspose.Slides Java
 
 إتقان التعامل مع الشرائح باستخدام دروسنا التعليمية المفصلة في جافا باستخدام Aspose.Slides. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء شرائح جديدة، ونسخ الشرائح بين العروض التقديمية، وإدارة تخطيط الشرائح والشرائح الرئيسية، وتنظيم عروض PowerPoint التقديمية برمجيًا. يتضمن كل درس أمثلة عملية على أكواد جافا، وملاحظات تطبيقية، وأفضل الممارسات لمساعدتك في بناء تطبيقات تُدير عروضًا تقديمية متعددة الشرائح بكفاءة باستخدام أكواد واضحة وسهلة الصيانة.
@@ -86,11 +81,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

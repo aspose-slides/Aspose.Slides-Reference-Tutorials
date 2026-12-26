@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animieren von Serienelementen in Java-Folien
-
 
 ## Einführung in die Animation von Serienelementen in Java-Folien
 
@@ -134,11 +127,3 @@ Ja, nach dem Speichern können Sie die Präsentation in PowerPoint öffnen, um d
 ### Gibt es in Aspose.Slides für Java erweiterte Animationsoptionen?
 
 Ja, Aspose.Slides für Java bietet eine breite Palette an erweiterten Animationsoptionen, darunter Bewegungspfade, Timing und interaktive Animationen. Nutzen Sie die Dokumentation und Beispiele von Aspose.Slides, um erweiterte Animationen in Ihre Präsentationen zu integrieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

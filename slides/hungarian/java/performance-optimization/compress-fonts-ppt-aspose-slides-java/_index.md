@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint betűtípusok tömörítése Aspose.Slides Java használatával kisebb fájlméretekhez
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Az útmutató követésével megtanultad, hogyan tömörítheted a PowerPoint-be
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Készen állsz arra, hogy ezt a megoldást saját prezentációidban is megvalósítsd? Merülj el az Aspose.Slides Java-alapú verziójában, és fedezd fel az automatizált betűtípus-tömörítés teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

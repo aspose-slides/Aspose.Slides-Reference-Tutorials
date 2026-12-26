@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドにカスタム ノートを追加する: 包括的なガイド
 ## 導入
 シームレスにカスタムノートを追加して、PowerPointプレゼンテーションをより魅力的に演出しましょう。経験豊富な開発者の方でも、初心者の方でも、このガイドはAspose.Slides for .NETを使ってパーソナライズされたノートを埋め込む方法を学ぶのに役立ちます。
@@ -124,11 +119,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドにカスタム�
 - [無料トライアルダウンロード](https://releases.aspose.com/slides/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

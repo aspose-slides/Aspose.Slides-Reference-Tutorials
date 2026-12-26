@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان العناصر المرئية - إضافة المقاطع باستخدام Aspose.Slides في .NET
 
 ## مقدمة
@@ -80,11 +74,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 استكشف [التوثيق](https://reference.aspose.com/slides/net/) للحصول على أدلة وأمثلة شاملة.
 ### هل يمكنني تجربة Aspose.Slides مجانًا قبل الشراء؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

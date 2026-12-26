@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie skalowania wykresów bąbelkowych w Aspose.Slides dla .NET
 
 ## Wstęp
@@ -163,11 +158,3 @@ Dalsze informacje i zasoby:
 - **Kup licencję:** [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Rozpocznij](https://releases.aspose.com/slides/net/) & [Licencjonowanie tymczasowe](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

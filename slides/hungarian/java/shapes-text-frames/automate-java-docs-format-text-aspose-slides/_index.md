@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java dokumentáció automatizálása és szöveg formázása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -210,11 +205,3 @@ Fedezd fel az Aspose.Slides további funkcióit, vagy integráld nagyobb projekt
 
 ## Erőforrás
 - **Dokumentáció:** Részletes útmutató megtekintése
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

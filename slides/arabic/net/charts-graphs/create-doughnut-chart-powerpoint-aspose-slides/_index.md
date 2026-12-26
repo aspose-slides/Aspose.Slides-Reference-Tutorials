@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط دائري في PowerPoint باستخدام Aspose.Slides لـ .NET
 يُعد إنشاء مخططات بيانية جذابة بصريًا أمرًا أساسيًا لعرض البيانات بفعالية. تُعد المخططات الدائرية مثالية لتوضيح أجزاء من الكل، مما يجعلها مثالية لتصور البيانات القائمة على النسب المئوية. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء مخطط دائري ديناميكي في PowerPoint باستخدام مكتبة Aspose.Slides for .NET القوية.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## خاتمة
 باتباع هذا الدليل، ستتعلم كيفية إنشاء مخطط دائري ديناميكي في PowerPoint باستخدام Aspose.Slides لـ .NET. تتيح لك هذه المكتبة القوية تخصيصًا شاملاً، مما يتيح لك تصميم مخططاتك بدقة لتلبية احتياجات عرضك التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

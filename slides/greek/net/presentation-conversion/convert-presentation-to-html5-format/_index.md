@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε μορφή HTML5
 
 ## Μετατροπή παρουσίασης σε μορφή HTML5 χρησιμοποιώντας το Aspose.Slides για .NET
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Slides;
 
 Ναι, μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET από το [σελίδα λήψης](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

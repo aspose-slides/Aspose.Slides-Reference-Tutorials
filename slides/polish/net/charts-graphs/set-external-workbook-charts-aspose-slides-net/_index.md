@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak używać Aspose.Slides .NET do ustawiania skoroszytu zewnętrznego jako źródła danych wykresu
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie wykresów w prezentacjach jest kluczowe dla skutecznego przekazywania spostrzeżeń opartych na danych. Zarządzanie danymi wykresu oddzielnie od plików prezentacji może być uciążliwe. Dzięki Aspose.Slides dla .NET możesz połączyć zewnętrzny skoroszyt jako źródło danych dla swoich wykresów, usprawniając przepływ pracy i utrzymując porządek w danych. Ten samouczek przeprowadzi Cię przez implementację funkcji „Ustaw dane wykresu z zewnętrznego skoroszytu” przy użyciu Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Zachęcamy do wypróbowania tych technik w swoich projektach. Aby dowiedzieć si
 - [Bezpłatna wersja próbna w celu oceny](https://releases.aspose.com/slides/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

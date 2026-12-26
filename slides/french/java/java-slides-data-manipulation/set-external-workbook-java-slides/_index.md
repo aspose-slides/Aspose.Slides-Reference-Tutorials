@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir un classeur externe dans Java Slides
-
 
 ## Introduction à la définition d'un classeur externe en Java (diapositives)
 
@@ -127,11 +120,3 @@ Aspose.Slides pour Java est régulièrement mis à jour pour garantir sa compati
 ### Puis-je ajouter plusieurs graphiques référençant le même classeur externe ?
 
 Oui, vous pouvez ajouter plusieurs graphiques à votre présentation, tous référençant le même classeur externe. Répétez simplement les étapes décrites dans ce tutoriel pour chaque graphique que vous souhaitez créer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

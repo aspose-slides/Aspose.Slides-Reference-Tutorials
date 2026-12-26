@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 피타고라스 정리를 구현하는 방법
 
 ## 소개
@@ -180,11 +175,3 @@ A5: 방문 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 커뮤�
 - **라이센스 구매**방문하다 [구매 페이지](https://purchase.aspose.com/buy) 라이센싱에 대한 자세한 내용은.
 - **무료 체험**: 탐색을 시작하세요 [Aspose의 무료 체험판](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 임시 면허를 취득하다 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

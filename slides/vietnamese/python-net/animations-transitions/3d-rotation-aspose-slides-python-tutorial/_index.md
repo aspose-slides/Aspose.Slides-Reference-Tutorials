@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Xoay 3D trong PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Bạn đã sẵn sàng để bắt đầu sáng tạo chưa? Hãy áp dụng nh�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra các bài thuyết trình ấn tượng về mặt hình ảnh với Aspose.Slides Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

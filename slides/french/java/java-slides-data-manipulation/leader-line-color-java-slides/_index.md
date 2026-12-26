@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Couleur de la ligne de repère dans les diapositives Java
-
 
 ## Introduction à la couleur des lignes de repère dans Aspose.Slides pour Java
 
@@ -124,11 +117,3 @@ Vous pouvez obtenir une assistance technique pour Aspose.Slides pour Java en vis
 ### Puis-je utiliser Aspose.Slides pour Java avec d’autres bibliothèques et frameworks Java ?
 
 Oui, vous pouvez intégrer Aspose.Slides pour Java à d'autres bibliothèques et frameworks Java selon les besoins de votre projet. Aspose.Slides fournit des API pour exploiter diverses fonctionnalités de PowerPoint, permettant ainsi de le combiner avec d'autres outils et technologies pour créer des applications performantes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

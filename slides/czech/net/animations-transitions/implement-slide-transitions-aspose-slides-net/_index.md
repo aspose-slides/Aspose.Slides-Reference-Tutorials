@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat přechody mezi snímky v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -146,11 +141,3 @@ Nyní máte dovednosti implementovat přechody mezi snímky pomocí Aspose.Slide
 - **Dokumentace:** Přístup k průvodcům a referencím API na adrese [Dokumentace Aspose](https://reference.aspose.com/slides/net/).
 - **Ke stažení:** Najděte nejnovější vydání prostřednictvím [Soubory ke stažení Aspose](https://releases.aspose.com/slides/net/).
 - **Nákup a zkušební verze:** Prozkoumejte možnosti licencování na [Nákup Aspose](https://purchase.aspose.com/buy) nebo začněte bezplatnou zkušební verzi na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 将 PPTX 转换为 TIFF：分步指南
 
 ## 介绍
@@ -159,11 +154,3 @@ presentation.save(output_file, slides.export.SaveFormat.TIFF, tiff_options)
 - [免费试用版下载](https://releases.aspose.com/slides/python-net/)
 - [临时执照获取](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

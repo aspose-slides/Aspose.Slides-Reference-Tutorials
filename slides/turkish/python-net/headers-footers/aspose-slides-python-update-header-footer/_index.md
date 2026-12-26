@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ı kullanarak Sunumlarda Başlık ve Alt Bilgi Güncellemelerini Otomatikleştirin
 
 ## giriiş
@@ -157,11 +152,3 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides kullanarak başlıkları v
 - **Ücretsiz Deneme & Geçici Lisans:** [Ücretsiz Deneme veya Geçici Lisansınızı Alın](https://releases.aspose.com/slides/python-net/)
 
 Aspose.Slides for Python'ı daha iyi anlamak ve uygulamak için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

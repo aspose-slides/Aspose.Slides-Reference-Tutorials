@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь значения осей диаграммы с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение
@@ -162,11 +157,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_get_values_and_unit_scale_from_axis_out.
 - **Бесплатная пробная версия:** [Попробуйте Aspose бесплатно](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

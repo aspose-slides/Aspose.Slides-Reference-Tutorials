@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint スライドのタイムラインからオーディオを抽出する方法: ステップバイステップガイド
 
 ## 導入
@@ -167,11 +162,3 @@ A5: メモリ使用量をより適切に管理するには、タスクを分割�
 - **購入**ライセンスを直接取得するには [Aspose ストア](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**ウェブサイトで入手可能な一時ライセンスを試してみましょう。
 - **サポートフォーラム**コミュニティに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

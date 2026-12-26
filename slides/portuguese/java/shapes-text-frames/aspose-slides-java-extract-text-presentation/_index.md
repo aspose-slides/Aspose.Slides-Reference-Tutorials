@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraia texto de apresentações usando Aspose.Slides para Java: um guia completo
 
 ## Introdução
@@ -197,11 +192,3 @@ A5: Este modo determina se o texto extraído mantém seu layout (`Arranged`) ou 
 - **Download**: [Aspose.Slides para versões Java](https://releases.aspose.com/slides/java/)
 - **Licença de compra**: [Compre Aspose.Slides](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Comece um teste gratuito](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia- és jegyzetnézetek elsajátítása: Nagyítási szintek beállítása és testreszabása PowerPointban az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Most már megtanultad, hogyan szabhatod testre a nagyítási szinteket a PowerPo
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat a következővel: [ingyenes próbaverzió](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes engedélyt az értékeléshez a következőtől: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítségért látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

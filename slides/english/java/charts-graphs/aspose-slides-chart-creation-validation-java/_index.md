@@ -55,11 +55,6 @@ schemas:
       the chart object is correctly cast from `IShape`.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to create chart with Aspose.Slides for Java
 
 Creating professional presentations with dynamic charts is essential for anyone needing quick, effective data visualisation—whether you're a developer automating report generation or an analyst presenting complex datasets. In this tutorial you’ll learn **how to create chart** objects, add a clustered column chart to a PowerPoint slide, and validate the layout using Aspose.Slides for Java.
@@ -273,12 +268,3 @@ A: Ensure the slide index exists (`pres.getSlides().get_Item(0)`) and that the c
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Create Animated PowerPoint Java – Animate PowerPoint Charts with Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [How to create clustered column chart in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

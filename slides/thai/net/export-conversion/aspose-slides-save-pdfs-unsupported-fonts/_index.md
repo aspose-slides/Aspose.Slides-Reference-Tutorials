@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีจัดการกับแบบอักษรที่ไม่รองรับเมื่อบันทึกงานนำเสนอเป็น PDF ด้วย Aspose.Slides .NET
 ## การแนะนำ
 ในภูมิทัศน์ดิจิทัลของวันนี้ การนำเสนอเป็นสิ่งสำคัญสำหรับการสื่อสารแนวคิดอย่างมีประสิทธิภาพ อย่างไรก็ตาม ความท้าทายทั่วไปเกิดขึ้นเมื่อส่งออกการนำเสนอเป็นรูปแบบ PDF เนื่องจากรูปแบบฟอนต์ที่ไม่รองรับ ปัญหาเหล่านี้อาจนำไปสู่ความไม่สอดคล้องของการจัดรูปแบบซึ่งส่งผลต่อการอ่านเนื้อหา บทช่วยสอนนี้สาธิตวิธีแก้ไขปัญหานี้โดยใช้ Aspose.Slides .NET โดยใช้ `PdfOptions.RasterizeUnsupportedFontStyles` คุณสมบัติเพื่อให้แน่ใจว่าแบบอักษรที่ไม่ได้รับการรองรับจะถูกแรสเตอร์เป็นบิตแมปใน PDF ที่ได้
@@ -120,11 +115,3 @@ Aspose.Slides สำหรับ .NET มีความยืดหยุ่น
 - **ทดลองใช้งานฟรี**- [ทดลองใช้เวอร์ชันประเมินผลฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

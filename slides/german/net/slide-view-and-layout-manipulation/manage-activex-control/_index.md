@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwalten von ActiveX-Steuerelementen in PowerPoint
 
 ActiveX-Steuerelemente sind leistungsstarke Elemente, die die Funktionalität und Interaktivität Ihrer PowerPoint-Präsentationen verbessern. Mit diesen Steuerelementen können Sie Objekte wie Multimedia-Player, Dateneingabeformulare und mehr direkt in Ihre Folien einbetten und bearbeiten. In diesem Artikel erfahren Sie, wie Sie ActiveX-Steuerelemente in PowerPoint mit Aspose.Slides für .NET verwalten, einer vielseitigen Bibliothek, die die nahtlose Integration und Bearbeitung von PowerPoint-Dateien in Ihre .NET-Anwendungen ermöglicht.
@@ -157,11 +151,3 @@ Natürlich können Sie das Erscheinungsbild von ActiveX-Steuerelementen anpassen
 ### Kann ich ein ActiveX-Steuerelement aus einer Folie entfernen?
 
 Ja, Sie können ein ActiveX-Steuerelement von einer Folie entfernen, indem Sie `Remove` Methode der `Shapes` Sammlung. Übergeben Sie den Verweis an die `IOleObjectFrame` Darstellung des Steuerelements als Argument für das `Remove` -Methode, und das Steuerelement wird von der Folie entfernt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

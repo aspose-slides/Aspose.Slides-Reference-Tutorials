@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение оригинальных шрифтов — преобразование презентации в HTML
-
 
 В этом подробном руководстве мы проведем вас через процесс сохранения исходных шрифтов при конвертации презентации в HTML с помощью Aspose.Slides для .NET. Мы предоставим вам необходимый исходный код C# и подробно объясним каждый шаг. К концу этого руководства вы сможете гарантировать, что шрифты в вашем преобразованном HTML-документе останутся верными исходной презентации.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET в первую очередь фокусируется �
 ### В5: Где я могу получить доступ к дополнительным ресурсам и поддержке?
 
 Дополнительную документацию, руководства и поддержку можно найти на веб-сайте Aspose. Посетить [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/) для получения подробной информации.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

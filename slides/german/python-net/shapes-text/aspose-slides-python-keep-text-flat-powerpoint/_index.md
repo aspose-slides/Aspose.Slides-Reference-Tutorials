@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides in Python meistern: So ändern Sie die Eigenschaft „Text flach halten“ für PowerPoint-Formen und -Text
 
 ## Einführung
@@ -179,11 +174,3 @@ Bereit zum Start? Implementieren Sie diese Änderungen in Ihrem nächsten Präse
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Dieses Tutorial bietet eine umfassende Anleitung zur Implementierung von Aspose.Slides Python zur Verwaltung von Texteigenschaften in PowerPoint. Viel Spaß beim Programmieren und wünsche ich Ihnen, dass Ihre Präsentationen noch wirkungsvoller werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

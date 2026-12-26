@@ -7,12 +7,6 @@ weight: 18
 url: /net/shape-effects-and-manipulation-in-slides/adding-stretch-offset-image-fill/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Stretch Offset for Image Fill in PowerPoint Presentations
 
 ## Introduction
@@ -79,11 +73,3 @@ Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for commun
 Refer to the [documentation](https://reference.aspose.com/slides/net/) for detailed information.
 ### Can I purchase Aspose.Slides for .NET?
 Yes, you can buy the product [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

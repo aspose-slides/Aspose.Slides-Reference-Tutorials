@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания слайдов с помощью Aspose.Slides для Java
 
 **Автоматизируйте создание презентаций с помощью Aspose.Slides для Java**
@@ -231,11 +226,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - «Aspose.Slides для Java»
 - "автоматизировать создание слайдов"
 - "управление презентациями в Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

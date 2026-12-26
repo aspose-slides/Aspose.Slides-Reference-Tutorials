@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint-bemutatók létrehozása formázott szöveggel
 
 Az Aspose.Slides for .NET egy hatékony API, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, kezelését és konvertálását Microsoft PowerPoint nélkül. Ez a példa bemutatja, hogyan hozhat létre egy egyszerű, téglalap alakú, formázott szöveges bekezdéseket tartalmazó bemutatót.
@@ -19,11 +13,6 @@ A kód létrehoz egy új prezentációt, hozzáad egy téglalap alakú alakzatot
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -53,11 +42,3 @@ A kód létrehoz egy új prezentációt, hozzáad egy téglalap alakú alakzatot
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

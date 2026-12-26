@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo biểu đồ PowerPoint với Aspose.Slides cho Python - Hướng dẫn từng bước
 
 Tự động tạo biểu đồ trong PowerPoint có thể cải thiện đáng kể tác động trực quan của bài thuyết trình của bạn đồng thời tiết kiệm thời gian cho các tác vụ trực quan hóa dữ liệu thủ công. Hướng dẫn toàn diện này tập trung vào việc sử dụng Aspose.Slides for Python để tạo và tùy chỉnh biểu đồ trong bài thuyết trình PowerPoint, lý tưởng cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của họ.
@@ -185,11 +180,3 @@ Bạn đã học cách khởi tạo bản trình bày PowerPoint, thêm và đ�
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

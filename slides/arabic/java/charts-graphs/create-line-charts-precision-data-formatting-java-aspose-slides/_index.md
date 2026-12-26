@@ -60,11 +60,6 @@ url: /ar/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنسيق تسميات بيانات المخطط لرسوم بيانية خطية دقيقة في Java
 
 ## مقدمة
@@ -240,12 +235,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/PrecisionOfDatalabels_out.pptx", SaveFormat.Ppt
 - [إنشاء مخططات خطية مع علامات افتراضية باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [إنشاء وتنسيق المخططات في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [كيفية إضافة وتكوين المخططات في العروض التقديمية باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

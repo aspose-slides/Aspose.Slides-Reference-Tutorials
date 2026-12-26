@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทนที่แบบอักษรในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 - **สนับสนุน**: https://forum.aspose.com/c/slides/11
 
 อย่าลังเลที่จะติดต่อเราทางฟอรัม Aspose หากมีคำถามหรือต้องการความช่วยเหลือใดๆ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

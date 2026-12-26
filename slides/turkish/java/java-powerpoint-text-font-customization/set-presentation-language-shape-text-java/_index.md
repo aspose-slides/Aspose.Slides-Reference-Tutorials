@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Sunum Dilini ve Şekil Metnini Ayarlama
 
 ## giriiş
@@ -77,11 +71,3 @@ Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https:/
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java için hangi destek seçenekleri mevcuttur?
 Aspose.Slides forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11) Toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

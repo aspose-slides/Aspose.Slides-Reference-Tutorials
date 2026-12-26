@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した組織図の作成: 包括的なガイド
 組織図を手作業で作成するのは、特に大規模なチームや複雑な構造の場合、面倒な作業になることがあります。 **Aspose.Slides .NET 版**を使用すると、このプロセスを効率的かつ正確に自動化できます。このガイドでは、Aspose.Slides for .NET を使用して基本的な組織図を作成する手順を説明します。
 
@@ -135,11 +130,3 @@ Aspose.Slides for .NET を使って基本的な組織図を作成する方法を
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 試してみませんか? まず環境を設定し、Aspose.Slides を次のプロジェクトに統合して、シームレスな組織図作成を実現しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

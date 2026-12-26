@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile Sunum Otomasyonunda Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -189,11 +184,3 @@ A3: Kesinlikle! Kütüphanenin API'si aracılığıyla slaytlardaki şekiller ü
 
 **S4: Aspose.Slides'ı bir web uygulamasına entegre edebilir miyim?**
 C4: Evet, Aspose.Slides ASP.NET uygulamalarıyla uyumludur ve sağlam bir entegrasyona olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

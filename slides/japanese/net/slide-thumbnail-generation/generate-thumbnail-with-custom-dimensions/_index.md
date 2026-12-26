@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドにカスタムサイズのサムネイルを生成する
-
 
 PowerPointプレゼンテーションのカスタムサムネイル画像を作成することは、インタラクティブなアプリケーションの構築、ユーザーエクスペリエンスの向上、あるいは様々なプラットフォーム向けのコンテンツの最適化など、様々な場面で大きなメリットとなります。このチュートリアルでは、Aspose.Slides for .NETライブラリを用いて、PowerPointプレゼンテーションからカスタムサムネイル画像を生成する手順を説明します。この強力なライブラリを使えば、.NETアプリケーションからプログラム的にPowerPointファイルを操作、変換、そして強化することができます。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NETは商用ライブラリです。価格とライセンス�
 
 ### Aspose.Slides for .NET のテクニカル サポートは受けられますか?
 はい、テクニカルサポートとコミュニティフォーラムにアクセスできます [ここ](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 19
 url: /net/image-and-video-manipulation-in-slides/adding-embedded-video-frame/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Adding Embedded Videos in .NET Presentations
 
 ## Introduction
@@ -83,11 +77,3 @@ Absolutely! Adjust the parameters in `AddVideoFrame(x, y, width, height, video)`
 The number of embedded videos is typically limited by the capacity of your presentation software.
 ### How can I seek further assistance or share my experience?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

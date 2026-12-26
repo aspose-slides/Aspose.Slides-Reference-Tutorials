@@ -62,11 +62,6 @@ url: /hi/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint में Aspose.Slides के साथ Histogram चार्ट कैसे जोड़ें
 
 ## परिचय
@@ -296,17 +291,8 @@ A: Aspose.Slides `.ppt` और `.pptx` दोनों को पढ़ और �
 **परीक्षण किया गया:** Aspose.Slides for Java 25.4 (JDK 16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java के साथ PowerPoint में पाई चार्ट कैसे जोड़ें](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट एनीमेट करें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

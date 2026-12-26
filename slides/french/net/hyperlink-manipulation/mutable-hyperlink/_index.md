@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création d'hyperliens modifiables dans Aspose.Slides pour .NET
-
 
 Dans le monde du développement logiciel moderne, créer des présentations dynamiques avec des hyperliens interactifs est essentiel pour captiver votre public. Aspose.Slides pour .NET est un outil puissant qui vous permet de manipuler et de personnaliser vos présentations PowerPoint, notamment en créant des hyperliens modifiables. Dans ce guide étape par étape, nous vous expliquerons comment créer des hyperliens modifiables avec Aspose.Slides pour .NET. 
 
@@ -104,11 +97,3 @@ Absolument. Aspose.Slides pour .NET offre de nombreuses options de personnalisat
 
 ### 5. Aspose.Slides pour .NET est-il adapté à la création de contenu e-learning interactif ?
 Oui, Aspose.Slides pour .NET est un outil polyvalent qui peut être utilisé pour créer du contenu d’apprentissage en ligne interactif, notamment des hyperliens, des quiz et des éléments multimédias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

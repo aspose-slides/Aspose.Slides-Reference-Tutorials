@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kích thước bong bóng động trong biểu đồ PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -168,12 +163,3 @@ Bây giờ bạn đã học cách thiết lập hiệu quả kích thước bong
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình với Aspose.Slides for Python và tạo các bài thuyết trình năng động ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

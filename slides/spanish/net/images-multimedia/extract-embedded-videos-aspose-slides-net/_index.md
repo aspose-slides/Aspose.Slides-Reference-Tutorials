@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer vídeos incrustados de PowerPoint con Aspose.Slides para .NET
 ## Introducción
 ¿Alguna vez has necesitado extraer vídeos incrustados en una presentación de PowerPoint? Ya sea para reutilizar contenido o para archivarlo, extraer estos archivos multimedia puede ahorrar tiempo y preservar información valiosa. En esta guía completa, exploraremos cómo extraer vídeos incrustados de presentaciones de PowerPoint de forma eficiente con Aspose.Slides para .NET.
@@ -133,11 +128,3 @@ En este tutorial, aprendiste a extraer vídeos incrustados de presentaciones de 
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان بيانات Light Rig الفعالة باستخدام Aspose.Slides
 
 ## مقدمة
@@ -72,11 +66,3 @@ Console.WriteLine("Direction: " + threeDEffectiveData.LightRig.Direction);
 قم بزيارة منتدى الدعم [هنا](https://forum.aspose.com/c/slides/11).
 ### هل يمكنني شراء ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 نعم يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

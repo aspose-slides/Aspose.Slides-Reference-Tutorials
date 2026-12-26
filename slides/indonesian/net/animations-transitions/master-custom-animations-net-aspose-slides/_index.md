@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Efek Animasi Kustom dalam Presentasi dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menerapkan berbagai efek animasi
 - [Unduh](https://releases.aspose.com/slides/net/)
 - [Pembelian](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างตารางอัตโนมัติใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในสภาพแวดล้อมการทำงานที่เร่งรีบในปัจจุบัน การสร้างสไลด์ที่ดึงดูดสายตาและจัดวางอย่างดีถือเป็นสิ่งสำคัญ **Aspose.Slides สำหรับ Java**คุณสามารถทำให้การสร้างและการจัดรูปแบบตารางในงานนำเสนอ PowerPoint ของคุณเป็นแบบอัตโนมัติ ช่วยประหยัดเวลาและเพิ่มคุณภาพงานนำเสนอได้
@@ -176,11 +171,3 @@ A4: การนำเสนอขนาดใหญ่จะใช้หน่�
 
 **คำถามที่ 5: ฉันจะนำการจัดรูปแบบตามเงื่อนไขไปใช้กับเซลล์ตารางใน PowerPoint โดยใช้ Aspose.Slides ได้อย่างไร**
 A5: ในขณะที่ยังไม่มีการรองรับโดยตรงสำหรับการจัดรูปแบบตามเงื่อนไขเช่น Excel แต่คุณสามารถใช้ตรรกะในโค้ดของคุณเพื่อจัดรูปแบบเซลล์ตามเงื่อนไขโดยการเปลี่ยนรูปแบบหรือสีโดยโปรแกรม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีฝังเสียงในสไลด์ PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ audioFrame.Volume = AudioVolumeMode.Low;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณจะพร้อมแล้วที่จะใช้ประโยชน์จาก Aspose.Slides สำหรับ .NET ในโปรเจ็กต์ของคุณ และสร้างการนำเสนอ PowerPoint ที่น่าประทับใจ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellenmanipulation in PowerPoint mit Aspose.Slides und Python meistern
 
 ## Einführung
@@ -140,11 +135,3 @@ Speichern Sie abschließend Ihre geänderte Präsentation in einem angegebenen V
 # Speichern der Präsentation
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

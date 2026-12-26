@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Thumbnail Catatan Slide PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Dalam dunia digital yang serba cepat saat ini, membuat presentasi yang menarik secara visual dan informatif sangatlah penting. Salah satu aspek yang sering diabaikan namun penting dalam menyempurnakan slide presentasi adalah penggunaan catatan slide yang efektif sebagai gambar mini. Tutorial ini membahas cara memanfaatkan Aspose.Slides for Java untuk membuat gambar mini dari catatan yang terkait dengan slide PowerPoint.
@@ -158,11 +153,3 @@ A: Periksa kompatibilitas dalam dokumentasi Aspose.Slides untuk persyaratan vers
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk menyempurnakan presentasi Anda dengan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

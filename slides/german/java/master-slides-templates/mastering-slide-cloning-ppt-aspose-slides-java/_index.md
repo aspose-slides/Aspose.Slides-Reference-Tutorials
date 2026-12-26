@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Folienklonens in PowerPoint-Präsentationen mit Aspose.Slides für Java
 
 Möchten Sie die Folienduplizierung in Ihren PowerPoint-Präsentationen optimieren? Diese Anleitung stellt eine leistungsstarke Lösung mit Aspose.Slides für Java vor, mit der Sie Folien programmgesteuert klonen und Zeit sparen können. Erfahren Sie, wie Sie diesen Prozess effizient automatisieren.
@@ -128,11 +123,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Folien in einer PowerPoint-Präsen
 - Kostenlose Testversion: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/slides/java/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอัปเดตคุณสมบัติการนำเสนอโดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ public class InitializeAsposeSlides {
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถอัปเดตคุณสมบัติการนำเสนอได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides Java ไม่ว่าคุณจะจัดการการนำเสนอเพียงไม่กี่รายการหรือจัดการชุดข้อมูลขนาดใหญ่ เครื่องมือนี้จะช่วยปรับกระบวนการให้คล่องตัวขึ้น ประหยัดเวลา และรับรองความสอดคล้องกันในเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và truy cập SmartArt trong Java bằng Aspose.Slides
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Bước tiếp theo, hãy thử tích hợp các kỹ thuật này vào các d�
    - Đây là thư viện mạnh mẽ để quản lý các tệp trình bày trong Java.
 2. **Làm thế nào để cài đặt Aspose.Slides?**
    - Thực hiện theo các bước thiết lập bằng Maven, Gradle hoặc tải xuống trực tiếp như mô tả ở trên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

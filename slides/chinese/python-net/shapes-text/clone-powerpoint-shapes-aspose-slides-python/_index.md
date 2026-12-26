@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 克隆 PowerPoint 形状：开发人员指南
 
 ## 介绍
@@ -163,11 +158,3 @@ pres.save(dir + "shapes_clone_out.pptx", slides.export.SaveFormat.PPTX)
 - **购买**： [立即购买许可证](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证**：可在 Aspose 官方网站获取
 - **支持论坛**： 访问 [Aspose 支持](https://forum.aspose.com/c/slides/11) 寻求帮助
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

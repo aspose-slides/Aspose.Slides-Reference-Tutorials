@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Tablolarında Metin Biçimlendirmede Ustalaşma
 
 ## giriiş
@@ -167,11 +162,3 @@ Aspose.Slides'ın daha fazla özelliğini keşfetmek için kapsamlı dokümanlar
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides ile profesyonel sunum tasarımına doğru ilk adımı atın ve PowerPoint slaytlarınızı yeni zirvelere taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

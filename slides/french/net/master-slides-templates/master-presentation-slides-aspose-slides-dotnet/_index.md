@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diapositives de présentation principales avec Aspose.Slides pour .NET
 
 ## Création et configuration de diapositives de présentation avec Aspose.Slides pour .NET
@@ -185,11 +180,3 @@ Et ensuite ? Essayez d'étendre cette fonctionnalité en ajoutant des mises en 
 - **[Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)**
 
 Adoptez la puissance d'Aspose.Slides pour .NET et transformez votre façon de créer des présentations dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

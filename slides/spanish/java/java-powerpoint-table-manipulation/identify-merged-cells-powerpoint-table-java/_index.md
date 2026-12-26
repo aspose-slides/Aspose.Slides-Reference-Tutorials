@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar celdas fusionadas en una tabla de PowerPoint usando Java
 
 ## Introducción
@@ -75,11 +69,3 @@ Sí, puedes obtener una prueba gratuita desde [aquí](https://releases.aspose.co
 La documentación se puede encontrar [aquí](https://reference.aspose.com/slides/java/).
 ### ¿Cómo puedo obtener soporte para Aspose.Slides para Java?
 Para obtener ayuda, visite el foro de Aspose.Slides [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

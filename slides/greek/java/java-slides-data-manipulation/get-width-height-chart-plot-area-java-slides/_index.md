@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πλάτους και ύψους από την περιοχή σχεδίασης γραφήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή
 
@@ -117,12 +110,3 @@ finally
 ### Πώς μπορώ να μάθω περισσότερα για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και παραδείγματα στη σελίδα τεκμηρίωσης του Aspose.Slides για Java. [εδώ](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

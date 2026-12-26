@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint konvertálása PDF-be rejtett diákkal az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Fedezze fel a további lehetőségeket a PdfOptions testreszabásával és az As
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Próbálja ki ezt a megoldást még ma, és egyszerűsítse prezentációkezelési folyamatát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

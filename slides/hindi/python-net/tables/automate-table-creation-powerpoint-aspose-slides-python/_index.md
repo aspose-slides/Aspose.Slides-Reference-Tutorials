@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में तालिका निर्माण को स्वचालित करें
 
 PowerPoint में संरचित तालिकाएँ बनाना डेटा प्रस्तुति की स्पष्टता और प्रभाव को बढ़ा सकता है। "Aspose.Slides for Python" के साथ, आप Python का उपयोग करके इस प्रक्रिया को प्रोग्रामेटिक रूप से स्वचालित कर सकते हैं। यह मार्गदर्शिका आपको Aspose.Slides को सेट अप करने, स्क्रैच से टेबल बनाने और विशिष्ट फ़ॉर्मेटिंग विकल्पों के साथ इसे कस्टमाइज़ करने में मदद करेगी।
@@ -170,11 +165,3 @@ A4: सुनिश्चित करें कि सभी फ़ाइल �
 
 **प्रश्न 5: क्या Aspose.Slides अन्य पायथन लाइब्रेरीज़ के साथ एक साथ काम कर सकता है?**
 उत्तर 5: हां, इसे अन्य पुस्तकालयों के साथ एकीकृत किया जा सकता है, बशर्ते निर्भरताएं उचित रूप से प्रबंधित की जाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

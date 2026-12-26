@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kształt grupy w programie PowerPoint
 
 ## Wstęp
@@ -83,11 +77,3 @@ Oczywiście, możesz dodawać obrazy i inne kształty, aby grupować kształty, 
 Aspose.Slides for Java nie nakłada ścisłych ograniczeń na liczbę kształtów, jakie można dodać do grupy kształtów.
 ### Czy mogę stosować animacje do grup kształtów za pomocą Aspose.Slides dla Java?
 Tak, Aspose.Slides for Java zapewnia wszechstronną obsługę stosowania animacji do kształtów grupowych, umożliwiając tworzenie dynamicznych prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć kształty ze slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -190,11 +185,3 @@ Możesz swobodnie eksperymentować z dostarczonym kodem i zobaczyć, jak możesz
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny od [Pobieranie Aspose](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji na temat [Fora Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać dodatkową pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

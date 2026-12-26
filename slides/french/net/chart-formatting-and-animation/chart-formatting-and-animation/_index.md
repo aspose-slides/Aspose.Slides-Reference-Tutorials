@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage et animation de graphiques dans Aspose.Slides
-
 
 Créer des présentations percutantes avec des graphiques et des animations dynamiques peut considérablement renforcer l'impact de votre message. Aspose.Slides pour .NET vous permet d'y parvenir. Dans ce tutoriel, nous vous guiderons dans l'animation et la mise en forme de graphiques avec Aspose.Slides pour .NET. Nous décomposerons les étapes en sections faciles à comprendre pour vous permettre de bien comprendre le concept.
 
@@ -179,13 +172,3 @@ Oui, vous pouvez acheter une licence temporaire sur [https://purchase.aspose.com
 ### 5. Où puis-je obtenir de l'aide ou poser des questions sur Aspose.Slides pour .NET ?
 
 Pour obtenir de l'aide et poser des questions, visitez le forum Aspose.Slides à l'adresse [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

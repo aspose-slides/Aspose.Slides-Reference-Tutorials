@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 將圖片設定為 PowerPoint 的背景
 
 ## 介紹
@@ -161,11 +156,3 @@ pres.save(outputDir + "/ContentBG_Img_out.pptx", SaveFormat.Pptx);
 - **支持：** [加入社群論壇尋求協助](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您現在可以使用 Aspose.Slides for Java 增強您的 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

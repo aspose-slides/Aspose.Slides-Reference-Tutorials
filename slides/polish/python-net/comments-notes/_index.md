@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące komentarzy i notatek w programie PowerPoint dla języka Aspose.Slides Python
 
 Nasze samouczki dotyczące komentarzy i notatek pokazują, jak wdrażać funkcje współpracy w dokumentach PowerPoint przy użyciu Aspose.Slides dla Pythona. Te przewodniki krok po kroku obejmują tworzenie i formatowanie notatek mówcy, zarządzanie komentarzami do recenzji, kontrolowanie widoczności notatek i komentarzy oraz programową pracę z narzędziami do współpracy. Każdy samouczek zawiera praktyczne przykłady kodu Pythona, które pokazują, jak ulepszyć swoje prezentacje za pomocą notatek wyjaśniających i mechanizmów informacji zwrotnej, aby wspierać współpracę zespołową.
@@ -44,11 +39,3 @@ Dowiedz się, jak skutecznie zarządzać hierarchiami komentarzy w prezentacjach
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

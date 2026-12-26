@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить как «Только для чтения» в Java Slides
-
 
 ## Введение в сохранение только для чтения в Java Slides с помощью Aspose.Slides для Java
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### Могу ли я изменить пароль «только для чтения» после его установки?
 
 Да, вы можете изменить пароль только для чтения после его установки. Используйте `setReadProtection(String newPassword)` метод с новым паролем для обновления пароля защиты только для чтения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

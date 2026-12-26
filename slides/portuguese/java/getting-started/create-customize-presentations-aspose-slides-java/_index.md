@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e personalize apresentações usando Aspose.Slides para Java: um guia para iniciantes
 
 ## Introdução
@@ -207,12 +202,3 @@ A5: Use o `setTransitionType` método em slides para aplicar diferentes efeitos 
 - **Documentação**: [Aspose.Slides para Referência Java](https://reference.aspose.com/slides/java/)
 - **Download**: [Última versão](https://releases.aspose.com/slides/java/)
 - **Informações sobre a licença**: [Adquira uma licença](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

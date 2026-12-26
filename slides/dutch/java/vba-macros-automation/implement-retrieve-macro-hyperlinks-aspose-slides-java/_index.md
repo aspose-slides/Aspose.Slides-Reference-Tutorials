@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Macrohyperlinks implementeren en ophalen in Aspose.Slides voor Java
 
 In het moderne tijdperk van digitale presentaties kunt u uw dia's transformeren tot interactieve tools door dynamische elementen zoals macrohyperlinks toe te voegen. Deze uitgebreide handleiding begeleidt u bij het implementeren en ophalen van macrohyperlinkfunctionaliteit met Aspose.Slides voor Java, een krachtige bibliotheek die uw presentatiemogelijkheden verrijkt.
@@ -170,11 +165,3 @@ In deze tutorial hebben we onderzocht hoe je macrohyperlinks kunt toevoegen en o
 - **Aankoopopties**: Ontdek hier de aankoopopties: [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Start een gratis proefperiode of ontvang een tijdelijke licentie op: [Gratis proefperiodes](https://releases.aspose.com/slides/java/) | [Tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Sluit u aan bij het communityforum voor ondersteuning: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

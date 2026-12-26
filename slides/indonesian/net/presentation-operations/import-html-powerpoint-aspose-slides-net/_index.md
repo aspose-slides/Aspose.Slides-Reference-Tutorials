@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengimpor HTML ke PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Untuk bantuan lebih lanjut, lihat sumber daya berikut:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan kekuatan Aspose.Slides untuk .NET, Anda dapat mengubah presentasi Anda dengan mudah dan profesional. Selamat berpresentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

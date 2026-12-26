@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement the Pythagorean Theorem in PowerPoint Using Aspose.Slides .NET
 
 ## Introduction
@@ -185,11 +180,3 @@ A5: Visit [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) for ass
 - **Purchase a License**: Visit [Purchase Page](https://purchase.aspose.com/buy) for more information on licensing.
 - **Free Trial**: Start exploring with [Aspose's Free Trial](https://releases.aspose.com/slides/net/).
 - **Temporary License**: Obtain a temporary license from [Temporary License Page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

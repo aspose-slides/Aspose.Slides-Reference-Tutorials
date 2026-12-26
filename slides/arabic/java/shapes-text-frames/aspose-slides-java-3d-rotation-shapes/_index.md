@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التأثيرات ثلاثية الأبعاد: تطبيق التدوير ثلاثي الأبعاد على الأشكال باستخدام Aspose.Slides لـ Java
 
 في عالم العروض التقديمية المتغير اليوم، يُمكن لإضافة العمق والأبعاد أن تُبرز شرائحك. سواءً كنت مطورًا محترفًا أو جديدًا في البرمجة، فإن تطبيق تأثيرات الدوران ثلاثية الأبعاد على الأشكال في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java يُحسّن المظهر بشكل ملحوظ. سيرشدك هذا البرنامج التعليمي خلال عملية إنشاء تأثيرات ثلاثية الأبعاد آسرة على أشكال المستطيلات.
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

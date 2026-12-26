@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính đoạn văn và phông chữ nâng cao của Java PowerPoint
 
 ## Giới thiệu
@@ -43,11 +37,3 @@ Tìm hiểu cách thêm hình ảnh tùy chỉnh bullets vào slide PowerPoint b
 Tìm hiểu cách tạo phần hình chữ nhật trong PowerPoint bằng Aspose.Slides for Java với hướng dẫn chi tiết từng bước này. Hoàn hảo cho các nhà phát triển Java.
 ### [Kết xuất với Phông chữ Fallback trong Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Tìm hiểu cách hiển thị văn bản với phông chữ dự phòng trong bản trình bày Java PowerPoint bằng Aspose.Slides. Làm theo hướng dẫn từng bước này để triển khai liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

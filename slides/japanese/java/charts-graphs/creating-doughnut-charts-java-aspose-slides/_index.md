@@ -63,11 +63,6 @@ url: /ja/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java と Aspose.Slides for Presentations を使用したドーナツ グラフの作成方法
 
 ## はじめに
@@ -234,11 +229,3 @@ A: はい。データベースや REST API からデータを取得し、`ChartD
 
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップ ガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides を使用した Java でのチャート作成方法：包括的ガイド](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

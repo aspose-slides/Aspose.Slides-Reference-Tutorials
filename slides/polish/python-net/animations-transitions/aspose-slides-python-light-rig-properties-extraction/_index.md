@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrakcja i manipulowanie właściwościami platformy oświetleniowej w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -175,11 +170,3 @@ Gotowy do działania? Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projek
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym samouczkiem, jesteś dobrze wyposażony, aby wykorzystać moc Aspose.Slides dla Pythona w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

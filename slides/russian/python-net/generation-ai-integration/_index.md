@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по созданию PowerPoint с использованием искусственного интеллекта для Aspose.Slides Python
 
 Изучите передовую автоматизацию презентаций с нашими руководствами по интеграции ИИ для Aspose.Slides в Python. Эти расширенные руководства показывают, как реализовать генерацию контента на основе машинного обучения, интеллектуальную оптимизацию макета, автоматизированные предложения по дизайну и резюмирование контента. Каждое руководство содержит подробные примеры кода Python, показывающие, как соединить Aspose.Slides с современными службами и библиотеками ИИ, помогая вам создавать инструменты презентаций следующего поколения, которые используют искусственный интеллект для повышения качества контента и эффективности производства.
@@ -26,11 +21,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

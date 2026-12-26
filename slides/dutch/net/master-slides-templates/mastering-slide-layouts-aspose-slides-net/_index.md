@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-indelingen onder de knie krijgen met Aspose.Slides .NET: een complete gids voor ontwikkelaars
 
 ## Invoering
@@ -232,11 +227,3 @@ A2: Veelvoorkomende problemen zijn onder andere ontbrekende lay-outtypen in uw m
 
 **V3: Hoe ga ik om met verschillende dia-indelingen voor verschillende secties van een presentatie?**
 A3: Gebruik Aspose.Slides om programmatisch de juiste lay-outtypen te selecteren en toe te passen op basis van sectievereisten. Zo zorgt u voor een consistente opmaak in uw presentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

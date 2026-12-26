@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでフォントファミリーを管理する
 
 ## 導入
@@ -74,11 +68,3 @@ Aspose.Slides for Javaを使えば、Java PowerPointプレゼンテーション�
 はい、Aspose.Slides は、PowerPoint プレゼンテーションを完全にコードを通じて作成、変更、操作するための API を提供します。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、Aspose.Slides for Javaの無料試用版をこちらからダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

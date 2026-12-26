@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a přidat seskupený sloupcový graf v prezentacích pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -146,11 +141,3 @@ Jste připraveni to vyzkoušet? Začněte s poskytnutými úryvky kódu a upravt
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides pro .NET](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

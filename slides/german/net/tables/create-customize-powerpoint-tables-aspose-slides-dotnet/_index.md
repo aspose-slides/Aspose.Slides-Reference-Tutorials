@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von PowerPoint-Tabellen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -127,11 +122,3 @@ Speichern Sie Ihre Präsentation abschließend als Datei auf der Festplatte. Dad
 // Speichern Sie die Präsentation mit dem angegebenen Dateinamen und Format.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

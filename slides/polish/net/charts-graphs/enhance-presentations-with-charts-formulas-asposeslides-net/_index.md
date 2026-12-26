@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepsz prezentacje PowerPoint za pomocą dynamicznych wykresów i formuł przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -175,11 +170,3 @@ W tym samouczku nauczyłeś się, jak tworzyć prezentacje PowerPoint z wykresam
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

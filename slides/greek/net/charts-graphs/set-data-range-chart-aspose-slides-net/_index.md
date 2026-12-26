@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε ένα εύρος δεδομένων σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -141,11 +136,3 @@ presentation.Save(dataDir + "/SetDataRange_out.pptx", SaveFormat.Pptx);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides και φέρτε επανάσταση στον τρόπο που διαχειρίζεστε τις παρουσιάσεις PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

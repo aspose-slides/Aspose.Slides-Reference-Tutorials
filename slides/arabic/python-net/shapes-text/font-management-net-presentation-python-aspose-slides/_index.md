@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة الخطوط في عروض .NET التقديمية باستخدام Python و Aspose.Slides
 ## مقدمة
 هل تتطلع إلى إتقان إدارة الخطوط في عروض PowerPoint التقديمية بتنسيق .NET باستخدام بايثون؟ سواءً كنت تُنشئ عرضًا تقديميًا من الصفر أو تُحسّن عرضًا موجودًا، فإن إدارة الخطوط الفعّالة تُحسّن طريقة عرض محتواك. يُرشدك هذا البرنامج التعليمي إلى كيفية إدارة الخطوط في عروض PowerPoint التقديمية بتنسيق .NET باستخدام Aspose.Slides لبايثون، وهي مكتبة فعّالة تُبسّط التعامل مع ملفات PowerPoint.
@@ -142,11 +137,3 @@ def get_font_bytes_for_style():
 - **التوثيق**: [مرجع Aspose.Slides في بايثون](https://reference.aspose.com/slides/python-net/)
 - **تحميل**: [إصدارات Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

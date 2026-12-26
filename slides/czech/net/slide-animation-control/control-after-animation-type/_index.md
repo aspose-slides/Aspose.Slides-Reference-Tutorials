@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí efektů po animaci v PowerPointu s Aspose.Slides
 
 ## Zavedení
@@ -95,11 +89,3 @@ Viz dokumentace [zde](https://reference.aspose.com/slides/net/) pro podrobné in
 Aspose.Slides podporuje různé formáty, včetně PPTX, PPT, PDF a dalších. Úplný seznam naleznete v dokumentaci.
 ### Kde mohu získat podporu nebo se zeptat na otázky týkající se Aspose.Slides?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a interakci s komunitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

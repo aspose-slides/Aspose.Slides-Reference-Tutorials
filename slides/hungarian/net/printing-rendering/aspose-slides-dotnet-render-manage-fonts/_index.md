@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Slides használata .NET-hez PowerPoint diák rendereléséhez és kezeléséhez
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Tudj meg többet az Aspose.Slides-ről:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Nyugodtan kísérletezzetek, és integráljátok ezeket a megoldásokat a projektjeitekbe. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 통합 문서의 차트 데이터 설정
-
 
 ## Java 슬라이드에서 통합 문서의 차트 데이터 설정 소개
 
@@ -150,11 +143,3 @@ Aspose.Slides for Java는 막대형 차트, 선형 차트, 분산형 차트 등 
 ### Java용 Aspose.Slides를 사용하는 데 필요한 더 많은 예제와 리소스는 어디에서 찾을 수 있나요?
 
 추가 예제와 리소스를 탐색할 수 있습니다. [Aspose 웹사이트](https://www.aspose.com/)또한, Aspose.Slides for Java 설명서에서는 라이브러리 작업에 대한 포괄적인 지침을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

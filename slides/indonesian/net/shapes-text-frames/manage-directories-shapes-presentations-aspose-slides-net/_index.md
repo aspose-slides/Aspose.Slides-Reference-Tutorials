@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Direktori Secara Efisien & Tambahkan Bentuk Gambar dalam Presentasi Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Siap untuk menyempurnakan aplikasi Anda? Cobalah menerapkan solusi ini hari ini!
 - **Mendukung:** Akses dukungan komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini bertujuan untuk membekali Anda dengan keterampilan praktis dalam mengelola direktori dan menyempurnakan presentasi menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

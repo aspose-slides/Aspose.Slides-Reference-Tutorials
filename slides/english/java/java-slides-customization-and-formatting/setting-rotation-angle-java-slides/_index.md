@@ -7,14 +7,7 @@ weight: 17
 url: /java/customization-and-formatting/setting-rotation-angle-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Rotation Angle in Java Slides
-
 
 ## Introduction to Setting Rotation Angle in Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java provides various formatting options for chart titles, inc
 ### Is it possible to animate the rotation of text in a chart axis title?
 
 Yes, you can add animation effects to text elements, including chart axis titles, using Aspose.Slides for Java. Refer to the documentation for information on adding animations to your presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

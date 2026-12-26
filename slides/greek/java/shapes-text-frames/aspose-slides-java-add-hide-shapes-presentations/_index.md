@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Προσθήκη και απόκρυψη σχημάτων σε παρουσιάσεις
 
 Θέλετε να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint προσθέτοντας δυναμικά σχήματα ή ελέγχοντας την ορατότητά τους μέσω προγραμματισμού; Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για Java, μιας ισχυρής βιβλιοθήκης που έχει σχεδιαστεί για να δημιουργεί και να χειρίζεται αρχεία PowerPoint με ευκολία. Είτε αυτοματοποιείτε τη δημιουργία διαφανειών είτε προσαρμόζετε την ορατότητα περιεχομένου, η τελειοποίηση αυτών των δεξιοτήτων μπορεί να βελτιστοποιήσει σημαντικά τη ροή εργασίας σας.
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε σήμερα το ταξίδι σας για την τελειοποίηση του Aspose.Slides για Java και μεταμορφώστε τον τρόπο που χειρίζεστε το περιεχόμενο των παρουσιάσεων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

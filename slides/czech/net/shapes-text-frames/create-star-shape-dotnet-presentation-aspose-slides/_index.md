@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a ukládat vlastní tvary hvězd v prezentacích .NET pomocí Aspose.Slides
 
 Začlenění jedinečných tvarů, jako jsou hvězdy, může proměnit snímky vaší prezentace z obyčejných na nevšední. Tento tutoriál vás provede vytvářením a ukládáním vlastních geometrií ve tvaru hvězdy pomocí Aspose.Slides pro .NET, díky čemuž budou vaše prezentace poutavější a vizuálně přitažlivější.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

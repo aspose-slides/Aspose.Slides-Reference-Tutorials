@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 PowerPoint 演示文稿中自动定制 Java 中的墨水形状
 
 ## 介绍
@@ -191,11 +186,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **购买许可证**： [立即购买](https://purchase.aspose.com/buy)
 - **免费试用**： [开始免费试用](https://startasposetrial.com/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

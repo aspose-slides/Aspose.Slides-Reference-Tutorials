@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les transitions entre diapositives dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -140,11 +135,3 @@ Vous avez appris à appliquer des transitions de diapositives dynamiques avec As
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Améliorez vos présentations avec Aspose.Slides pour Python et améliorez votre jeu de présentation dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET kullanarak PowerPoint Slayt Zaman Çizelgesinden Ses Nasıl Çıkarılır
 ## giriiş
 Verimli bir şekilde mi arıyorsunuz? **ses çıkar** PowerPoint slaytlarınızın zaman çizelgesinden mi? İster multimedya içeriğini yeniden kullanmak, ister slayt sunumlarını diğer uygulamalara entegre etmek olsun, sesi çıkarmak inanılmaz derecede faydalı olabilir. Bu eğitim, **.NET için Aspose.Slides** Bu görevi başarmak için.
@@ -128,11 +123,3 @@ A: [Aspose Forum](https://forum.aspose.com/c/slides/11) sorun giderme ve toplulu
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: İsteyin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Daha fazla yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar OLE-objekt i PowerPoint med hjälp av Aspose.Slides och Java
 
 ## Introduktion
@@ -176,11 +171,3 @@ Som nästa steg kan du överväga att experimentera med olika typer av inbäddad
    - Kontrollera att alla strömmar är korrekt stängda och att data skrivs korrekt till OLE-objektet.
 4. **Finns det begränsningar för storleken på filer jag kan ändra med den här metoden?**
    - Även om det inte finns någon strikt gräns, se till att ditt system har tillräckligt med minne för stora filoperationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

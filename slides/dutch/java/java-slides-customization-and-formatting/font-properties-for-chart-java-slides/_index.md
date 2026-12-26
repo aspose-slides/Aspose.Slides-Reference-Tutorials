@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype-eigenschappen voor diagrammen in Java-dia's
-
 
 ## Inleiding tot lettertype-eigenschappen voor grafieken in Java-dia's
 
@@ -110,11 +103,3 @@ Ja, u kunt het lettertype wijzigen. Gebruik `chart.getTextFormat().getPortionFor
 ### Hoe pas ik de lettertype-eigenschappen aan voor specifieke grafiekelementen?
 
 Als u de lettertype-eigenschappen voor specifieke grafiekelementen, zoals aslabels of legendatekst, wilt aanpassen, kunt u de desbetreffende elementen openen en de lettertype-eigenschappen instellen met behulp van vergelijkbare methoden als hierboven weergegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

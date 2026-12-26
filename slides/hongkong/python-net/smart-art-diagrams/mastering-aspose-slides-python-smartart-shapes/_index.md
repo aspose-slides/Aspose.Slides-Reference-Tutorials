@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中存取和操作 SmartArt
 
 ## 介紹
@@ -171,11 +166,3 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/iterate_shapes.pptx') as pres:
 - **支援論壇：** [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 踏上掌握 Aspose.Slides for Python 的旅程，釋放示範自動化的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

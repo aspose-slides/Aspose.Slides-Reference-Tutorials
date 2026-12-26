@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドから音声を抽出する
-
 
 プレゼンテーションの世界では、スライドに音声を追加すると、全体的なインパクトとエンゲージメントを高めることができます。Aspose.Slides for .NET は、プレゼンテーション作成のための強力なツールセットを提供します。このチュートリアルでは、スライドから音声を抽出する方法をステップバイステップで解説します。このプロセスを自動化したい開発者の方にも、単にその仕組みを理解したい方にも、このチュートリアルは手順を丁寧に解説します。
 
@@ -95,11 +88,3 @@ Aspose.Slides for .NET は、MP3 や WAV など、様々なオーディオ形式
 
 ### 5. Aspose.Slides for .NET に関する追加サポートや質問はどこで受けられますか?
 訪問することができます [Aspose.Slides for .NET サポートフォーラム](https://forum.aspose.com/) Aspose コミュニティでサポートを求めたり、質問したり、経験を共有したりできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

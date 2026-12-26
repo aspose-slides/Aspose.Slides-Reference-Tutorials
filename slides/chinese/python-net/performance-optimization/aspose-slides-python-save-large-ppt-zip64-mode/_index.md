@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides ZIP64 模式在 Python 中保存大型 PowerPoint 演示文稿
 
 ## 介绍
@@ -160,11 +155,3 @@ class LargePresentationHandler:
 - **支持：** 加入讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 立即在您的 Python 项目中拥抱 Aspose.Slides 的强大功能，并改变您处理 PowerPoint 演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

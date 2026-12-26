@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบบันทึกจากสไลด์ทั้งหมด
-
 
 หากคุณเป็นนักพัฒนา .NET ที่ทำงานกับงานนำเสนอ PowerPoint คุณอาจพบว่าจำเป็นต้องลบบันทึกย่อออกจากสไลด์ทั้งหมดในงานนำเสนอของคุณ ซึ่งอาจมีประโยชน์เมื่อคุณต้องการทำความสะอาดสไลด์และลบข้อมูลเพิ่มเติมใดๆ ที่ไม่ได้มีไว้สำหรับผู้ชมของคุณ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการใช้ Aspose.Slides สำหรับ .NET เพื่อให้บรรลุภารกิจนี้ได้อย่างมีประสิทธิภาพ
 
@@ -105,11 +98,3 @@ Aspose.Slides สำหรับ .NET ไม่ใช่ไลบรารีฟ
 ### 5. Aspose.Slides สำหรับ .NET รองรับรูปแบบ PowerPoint ล่าสุดหรือไม่
 
 ใช่ Aspose.Slides สำหรับ .NET รองรับรูปแบบ PowerPoint มากมาย รวมถึงเวอร์ชันล่าสุดด้วย คุณสามารถดูรายละเอียดเพิ่มเติมได้ในเอกสารประกอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

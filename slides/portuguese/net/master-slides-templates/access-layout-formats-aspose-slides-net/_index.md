@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessando formatos de layout em .NET com Aspose.Slides
 
 ## Introdução
@@ -168,11 +163,3 @@ R5: Considere carregar slides conforme necessário, usar fluxos e garantir um ge
 - **Teste grátis**: [Começar](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Fazer perguntas](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

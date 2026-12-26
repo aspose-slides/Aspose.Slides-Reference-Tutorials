@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμών σφάλματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στην προσθήκη γραμμών σφάλματος σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -136,11 +129,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java;
 
 Μπορείτε να ανατρέξετε στο [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες σχετικά με τη χρήση της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

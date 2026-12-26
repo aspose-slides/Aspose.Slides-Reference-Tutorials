@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporte PowerPoint para PDF com Aspose.Slides para .NET: Um guia abrangente de conformidade
 
 ## Introdução
@@ -168,11 +163,3 @@ Garanta que os caminhos sejam absolutos durante o desenvolvimento e verifique se
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronto para levar suas habilidades de processamento de documentos para o próximo nível? Experimente implementar esta solução hoje mesmo e veja como ela pode aprimorar os recursos de conformidade do seu projeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

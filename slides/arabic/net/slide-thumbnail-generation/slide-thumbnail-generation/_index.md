@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة للشرائح في Aspose.Slides
-
 
 إذا كنت ترغب في إنشاء صور مصغرة للشرائح في تطبيقات .NET باستخدام Aspose.Slides، فأنت في المكان المناسب. يُعد إنشاء صور مصغرة للشرائح ميزة قيّمة في سيناريوهات مختلفة، مثل إنشاء عارضات PowerPoint مخصصة أو إنشاء معاينات صور للعروض التقديمية. في هذا الدليل الشامل، سنشرح لك العملية خطوة بخطوة. سنغطي المتطلبات الأساسية، واستيراد مساحات الأسماء، ونقسم كل مثال إلى خطوات متعددة، مما يُسهّل عليك إنشاء الصور المصغرة للشرائح بسلاسة.
 
@@ -119,11 +112,3 @@ bitmap.Save(dataDir + "Shape_thumbnail_Bound_Shape_out.png", ImageFormat.Png);
 ج: نعم، يُعد Aspose.Slides حلاً فعالاً للتطبيقات الشخصية والتجارية. يمكنك الاطلاع على تفاصيل الترخيص على موقع Aspose الإلكتروني.
 
 لمزيد من المساعدة أو الأسئلة، لا تتردد في زيارة [منتدى دعم Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

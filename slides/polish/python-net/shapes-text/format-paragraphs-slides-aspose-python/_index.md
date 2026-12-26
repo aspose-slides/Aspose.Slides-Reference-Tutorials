@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formatowanie akapitów w slajdach za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -163,11 +158,3 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami oferowanymi przez As
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla Pythona, możesz ulepszyć swoje prezentacje dynamicznym i wizualnie atrakcyjnym formatowaniem tekstu. Spróbuj wdrożyć te funkcje już dziś, aby przenieść swoje kreacje slajdów na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

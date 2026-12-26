@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh phông chữ và văn bản Java PowerPoint
 
 ## Giới thiệu
@@ -110,11 +104,3 @@ Tìm hiểu cách lập trình thêm hộp văn bản vào slide PowerPoint bằ
 Tìm hiểu cách tích hợp phông chữ tùy chỉnh vào bản trình bày PowerPoint bằng Aspose.Slides for Java. Tăng cường sức hấp dẫn trực quan một cách dễ dàng.
 ### [Tạo WordArt trong PowerPoint bằng Java](./create-wordart-powerpoint-java/)
 Tìm hiểu cách tạo WordArt hấp dẫn trong bài thuyết trình PowerPoint bằng Java với Aspose.Slides. Hướng dẫn từng bước dành cho nhà phát triển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

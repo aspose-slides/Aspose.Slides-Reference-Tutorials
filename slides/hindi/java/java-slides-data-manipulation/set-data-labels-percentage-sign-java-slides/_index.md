@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा लेबल प्रतिशत साइन इन जावा स्लाइड्स सेट करें
-
 
 ## Aspose.Slides for Java में डेटा लेबल प्रतिशत साइन इन सेट करने का परिचय
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### मैं चार्ट में और अधिक श्रृंखला कैसे जोड़ सकता हूँ?
 
 आप इसका उपयोग करके चार्ट में अतिरिक्त श्रृंखला जोड़ सकते हैं `add` विधि पर `IChartSeriesCollection` वस्तु।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

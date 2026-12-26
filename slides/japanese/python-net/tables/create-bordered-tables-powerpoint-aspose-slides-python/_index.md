@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint で罫線付きの表を作成し、書式設定する方法
 
 ## 導入
@@ -167,11 +162,3 @@ A5: はい、個別の幅を設定できます。 `border_top.width`、 `border_
 - **購入**ライセンスを取得する [Aspose 購入](https://purchase.aspose.com/buy)
 - **無料トライアル**機能をテストする [無料試用ライセンス](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**一時的な
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

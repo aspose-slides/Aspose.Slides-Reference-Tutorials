@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando layouts de slides com Aspose.Slides .NET: um guia completo para desenvolvedores
 
 ## Introdução
@@ -232,11 +227,3 @@ R2: Problemas comuns incluem tipos de layout ausentes nos slides mestres e inici
 
 **T3: Como lidar com diferentes layouts de slides para várias seções de uma apresentação?**
 A3: Use o Aspose.Slides para selecionar e aplicar programaticamente tipos de layout apropriados com base nos requisitos da seção, garantindo formatação consistente em toda a sua apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

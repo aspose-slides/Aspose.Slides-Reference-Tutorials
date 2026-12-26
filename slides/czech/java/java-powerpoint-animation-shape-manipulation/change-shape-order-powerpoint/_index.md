@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna pořadí tvarů v PowerPointu
 
 ## Zavedení
@@ -81,11 +75,3 @@ Ano, Aspose.Slides pro Javu podporuje PPT, PPTX a další formáty PowerPointu.
 Zkušební verzi zdarma si můžete stáhnout z [Stránka ke stažení Aspose.Slides pro Javu](https://releases.aspose.com/).
 ### Kde najdu další dokumentaci k Aspose.Slides pro Javu?
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

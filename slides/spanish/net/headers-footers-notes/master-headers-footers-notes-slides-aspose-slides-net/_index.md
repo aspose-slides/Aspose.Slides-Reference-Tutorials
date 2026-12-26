@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar encabezados y pies de página en diapositivas de Notes con Aspose.Slides para .NET
 ## Introducción
 ¿Necesita configurar encabezados, pies de página, números de diapositiva o fecha y hora de forma coherente en todas las diapositivas de una presentación? Con Aspose.Slides para .NET, esta tarea se simplifica. Este tutorial le guía en la configuración del encabezado y pie de página de sus notas maestras con C#. Ya sea que prepare informes empresariales o materiales educativos, dominar estas funciones le ahorrará mucho tiempo.
@@ -140,11 +135,3 @@ Para más información y herramientas:
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Con estos recursos, estarás bien preparado para profundizar en Aspose.Slides para .NET y aprovechar al máximo su potencial en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

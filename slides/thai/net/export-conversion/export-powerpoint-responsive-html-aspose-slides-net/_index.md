@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การส่งออก PowerPoint เป็น HTML แบบตอบสนองโดยใช้ Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -141,11 +136,3 @@ A: ตรวจสอบเอกสารหรือฟอรัมเช่�
 - **ซื้อ**:ตัวเลือกการอนุญาตสามารถพบได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีจาก [ดาวน์โหลด Aspose](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

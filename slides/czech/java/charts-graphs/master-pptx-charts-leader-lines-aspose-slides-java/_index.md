@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí grafů a odkazových čar PPTX s Aspose.Slides pro Javu
 
 ## Zavedení
@@ -201,11 +196,3 @@ Chcete-li to posunout ještě dále, prozkoumejte rozsáhlé [Dokumentace k Aspo
 - **Dokumentace:** [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Stáhnout:** [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Nákup:** [Koupit nyní](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

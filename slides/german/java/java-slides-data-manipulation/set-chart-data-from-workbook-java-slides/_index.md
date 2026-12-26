@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Diagrammdaten aus der Arbeitsmappe in Java-Folien
-
 
 ## Einführung in das Festlegen von Diagrammdaten aus einer Arbeitsmappe in Java-Folien
 
@@ -150,11 +143,3 @@ Ja, Sie können Diagrammdaten in einer Präsentation dynamisch aktualisieren, in
 ### Wo finde ich weitere Beispiele und Ressourcen zur Arbeit mit Aspose.Slides für Java?
 
 Weitere Beispiele und Ressourcen finden Sie auf der [Aspose-Website](https://www.aspose.com/)Darüber hinaus bietet die Dokumentation zu Aspose.Slides für Java umfassende Anleitungen zur Arbeit mit der Bibliothek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bài thuyết trình PowerPoint sang GIF bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Khám phá thêm các tính năng của thư viện Aspose.Slides để khai th�
 - **Dùng thử miễn phí:** [Phiên bản đánh giá](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

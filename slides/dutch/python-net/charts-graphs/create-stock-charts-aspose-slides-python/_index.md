@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak aandelengrafieken met Aspose.Slides in Python
 
 In de huidige datagedreven wereld is het visualiseren van financiële informatie cruciaal voor het nemen van weloverwogen beslissingen. Of u nu investeringskansen presenteert of markttrends analyseert, aandelengrafieken bieden een duidelijke en beknopte manier om complexe datasets weer te geven. Deze stapsgewijze handleiding helpt u bij het maken van een aandelengrafiek met behulp van de krachtige Aspose.Slides-bibliotheek in Python.
@@ -162,11 +157,3 @@ Het maken van aandelengrafieken met Aspose.Slides voor Python is een eenvoudige 
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/python-net/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Sunumlarından Video ve Sesleri Dışa Aktarma
 
 ## giriiş
@@ -192,11 +187,3 @@ PowerPoint sunumlarından medya çıkarmaya başlamaya hazır mısınız? Çöz�
    - Kapsamlı dokümantasyona sahip sağlam API.
 2. **Sunumlardan başka medya türlerini de çıkarabilir miyim?**
    - Şu anda bu eğitim videolara ve seslere odaklanıyor. Ancak, Aspose.Slides çeşitli medya türlerini çıkarmayı destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อมูลแผนภูมิสไลด์ Java
 
 คุณพร้อมที่จะยกระดับการนำเสนอแบบสไลด์บน Java ของคุณหรือยัง ด้วย Aspose.Slides สำหรับ Java คุณสามารถจัดการข้อมูลแผนภูมิได้อย่างง่ายดาย สร้างการนำเสนอที่สวยงามและมีประโยชน์ที่ดึงดูดผู้ฟัง ในบทความนี้ เราจะมาสำรวจว่า Aspose.Slides ช่วยให้นักพัฒนา Java สร้างแผนภูมิที่ขับเคลื่อนด้วยข้อมูลให้มีชีวิตขึ้นมาได้อย่างไร
@@ -62,11 +56,3 @@ Aspose.Slides สำหรับ Java ช่วยให้คุณสร้า
 เรียนรู้วิธีการสร้างแผนภูมิองค์กรที่สวยงามใน Java Slides ด้วยบทช่วยสอน Aspose.Slides ทีละขั้นตอน ปรับแต่งและแสดงโครงสร้างองค์กรของคุณได้อย่างง่ายดาย
 ### [แผนภูมิวงกลมใน Java Slides](./pie-chart-java-slides/)
 เรียนรู้วิธีการสร้างแผนภูมิวงกลมที่สวยงามในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับนักพัฒนา Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

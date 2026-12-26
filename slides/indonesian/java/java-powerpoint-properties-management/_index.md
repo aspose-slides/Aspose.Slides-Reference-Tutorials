@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Properti PowerPoint Java
-
 
 ## Perkenalan
 
@@ -46,11 +39,3 @@ Manfaatkan kekuatan Aspose.Slides untuk Java. Kuasai manajemen presentasi dengan
 Pelajari cara mengubah properti bawaan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Sempurnakan presentasi Anda secara terprogram.
 ### [Perbarui Properti Presentasi dengan Template Baru](./update-presentation-properties-new-template/)
 Pelajari cara memperbarui properti presentasi menggunakan Aspose.Slides untuk Java. Sempurnakan proyek Java Anda dengan modifikasi metadata yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

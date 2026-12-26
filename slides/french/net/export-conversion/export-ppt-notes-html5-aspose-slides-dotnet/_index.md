@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment exporter des présentations avec notes vers HTML5 avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -174,11 +169,3 @@ Expérimentez avec d’autres configurations et explorez des cas d’utilisation
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Bon codage et bonne présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

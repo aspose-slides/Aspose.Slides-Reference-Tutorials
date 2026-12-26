@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animation d'éléments de série dans des diapositives Java
-
 
 ## Introduction à l'animation d'éléments de série dans les diapositives Java
 
@@ -134,11 +127,3 @@ Oui, après avoir enregistré la présentation, vous pouvez l'ouvrir dans PowerP
 ### Existe-t-il des options d’animation plus avancées disponibles dans Aspose.Slides pour Java ?
 
 Oui, Aspose.Slides pour Java offre un large éventail d'options d'animation avancées, notamment des trajectoires de mouvement, du minutage et des animations interactives. Vous pouvez consulter la documentation et les exemples fournis par Aspose.Slides pour implémenter des animations avancées dans vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

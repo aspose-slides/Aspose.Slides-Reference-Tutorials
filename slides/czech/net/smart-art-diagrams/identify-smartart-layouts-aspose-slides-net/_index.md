@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak identifikovat a přistupovat k rozvržením SmartArt v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -176,11 +171,3 @@ Chcete-li se dále seznámit s funkcemi Aspose.Slides, zvažte ponoření se do 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a vylepšili implementaci Aspose.Slides pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

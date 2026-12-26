@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 표에서 행과 열을 제거하는 방법
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Slides를 사용하여 열을 제거할 수 있습니다. 이 섹션에�
 - **지원 포럼**: 문의사항은 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
 
 오늘부터 Python용 Aspose.Slides를 활용하여 PowerPoint 프레젠테이션 편집을 자동화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

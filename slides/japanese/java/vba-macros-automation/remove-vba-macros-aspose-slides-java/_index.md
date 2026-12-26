@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint プレゼンテーションから VBA マクロを削除する方法
 
 ## 導入
@@ -157,11 +152,3 @@ A5: はい、ただし適切なライセンスが必要です。 [購入オプ�
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/java/).
 - **購入とライセンス**購入オプションとライセンスの取得の詳細については、 [Aspose 購入](https://purchase.aspose.com/buy) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **コミュニティサポート**議論に参加する [Aspose フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

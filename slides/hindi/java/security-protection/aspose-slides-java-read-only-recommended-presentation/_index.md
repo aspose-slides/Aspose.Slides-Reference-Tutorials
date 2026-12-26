@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint को केवल पढ़ने के लिए अनुशंसित सेट करें: अपनी प्रस्तुतियों को आसानी से सुरक्षित करें
 
 ## परिचय
@@ -153,11 +148,3 @@ try {
 - **मुफ्त परीक्षण:** [Aspose.Slides निःशुल्क आज़माएँ](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

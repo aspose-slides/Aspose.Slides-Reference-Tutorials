@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de encabezados y pies de página en presentaciones de Python con Aspose.Slides
 
 ## Introducción
@@ -180,11 +175,3 @@ Experimente con otras funciones de Aspose.Slides para personalizar aún más sus
 ## Sección de preguntas frecuentes (H2)
 1. **¿Cómo configuro un texto de pie de página personalizado?**
    - Utilice el `set_footer_and_child_footers_text` método con el texto deseado como parámetro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

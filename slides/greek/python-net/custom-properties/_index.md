@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για προσαρμοσμένες ιδιότητες PowerPoint για το Aspose.Slides Python
 
 Τα εκπαιδευτικά μας σεμινάρια για τις προσαρμοσμένες ιδιότητες παρέχουν ολοκληρωμένες οδηγίες για τη διαχείριση μεταδεδομένων παρουσίασης χρησιμοποιώντας το Aspose.Slides σε Python. Αυτοί οι πρακτικοί οδηγοί δείχνουν πώς να προσθέτετε, να επεξεργάζεστε και να ανακτάτε τυπικές και προσαρμοσμένες ιδιότητες εγγράφων, να εφαρμόζετε συστήματα παρακολούθησης εγγράφων και να ενσωματώνετε μεταδεδομένα με εξωτερικά συστήματα. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει πλήρη παραδείγματα κώδικα Python για συνηθισμένα σενάρια διαχείρισης μεταδεδομένων, βοηθώντας σας να δημιουργήσετε ισχυρές εφαρμογές που διατηρούν κρίσιμες πληροφορίες σχετικά με τα αρχεία PowerPoint σας καθ' όλη τη διάρκεια του κύκλου ζωής τους.
@@ -50,11 +45,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

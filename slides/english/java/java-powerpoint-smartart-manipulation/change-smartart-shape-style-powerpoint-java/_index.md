@@ -7,12 +7,6 @@ weight: 23
 url: /java/java-powerpoint-smartart-manipulation/change-smartart-shape-style-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change SmartArt Shape Style in PowerPoint with Java
 
 ## Introduction
@@ -77,11 +71,3 @@ You can get support for Aspose.Slides for Java by visiting the [forum](https://f
 Yes, you can purchase a temporary license for Aspose.Slides for Java from [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I find detailed documentation for Aspose.Slides for Java?
 You can find detailed documentation for Aspose.Slides for Java [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

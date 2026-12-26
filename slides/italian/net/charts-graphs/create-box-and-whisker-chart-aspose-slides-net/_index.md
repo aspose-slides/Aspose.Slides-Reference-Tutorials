@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a scatola e baffi in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ Assicurati il tuo `dataDir` il percorso sia accurato e accessibile dal contesto 
 - **Acquistare:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Ottieni una licenza temporanea gratuita](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

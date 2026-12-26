@@ -7,12 +7,6 @@ keywords: [Aspose.Slides, .NET, PowerPoint, Line Shape, Formatting, Arrowheads, 
 url: /net/shapes/add-arrow-shaped-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Custom Line Shapes in PowerPoint with Aspose.Slides
 
 Aspose.Slides for .NET provides powerful capabilities for creating and manipulating PowerPoint presentations programmatically. This example demonstrates how to create a customized line shape with various formatting options including line style, width, dash pattern, arrowheads, and color.
@@ -21,11 +15,6 @@ With Aspose.Slides, you can easily add professional-looking line shapes to your 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 
 1. Install via NuGet Package Manager:
@@ -46,11 +35,3 @@ With Aspose.Slides, you can easily add professional-looking line shapes to your 
 
 - [Aspose.Slides for .NET Documentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir um formato de data personalizado no eixo de categorias no Aspose.Slides Java | Guia de Visualização de Dados
 
 No mundo atual, movido a dados, apresentar informações com clareza é crucial para uma tomada de decisão impactante. Ao criar gráficos usando o Aspose.Slides para Java, personalizar o formato de data no eixo das categorias pode melhorar significativamente a compreensão e a qualidade da apresentação. Este guia orientará você na configuração de um formato de data personalizado no Aspose.Slides para aprimorar o apelo visual e a clareza dos dados dos seus slides.
@@ -187,11 +182,3 @@ Personalizar formatos de data pode ser particularmente útil em cenários como:
 - **Cronograma do projeto:** Destacando prazos ou marcos específicos.
 
 Seguindo este guia, você poderá aprimorar suas apresentações com formatos de data precisos e visualmente atraentes usando o Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

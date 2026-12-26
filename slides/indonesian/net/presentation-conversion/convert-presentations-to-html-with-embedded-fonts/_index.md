@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke HTML dengan Font Tertanam
-
 
 Di era digital saat ini, berbagi presentasi dan dokumen secara daring telah menjadi praktik umum. Namun, satu tantangan yang sering muncul adalah memastikan font Anda ditampilkan dengan benar saat mengonversi presentasi ke HTML. Tutorial langkah demi langkah ini akan memandu Anda melalui proses penggunaan Aspose.Slides for .NET untuk mengonversi presentasi ke HTML dengan font tertanam, memastikan dokumen Anda terlihat seperti yang Anda inginkan.
 
@@ -128,12 +121,3 @@ Ya, Aspose.Slides untuk .NET mendukung berbagai format output, termasuk PDF, gam
 ### 5. Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Slides for .NET?
 
 Anda dapat mengakses banyak sumber daya, termasuk dokumentasi, di [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

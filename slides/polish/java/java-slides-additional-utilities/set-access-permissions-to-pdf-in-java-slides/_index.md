@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie uprawnień dostępu do pliku PDF w slajdach Java
-
 
 ## Wprowadzenie do ustawiania uprawnień dostępu do pliku PDF w slajdach Java
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java oferuje różnorodne funkcje bezpieczeństwa, w tym szyfr
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację Aspose.Slides dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/slides/java/)Dodatkowo możesz pobrać bibliotekę z [Tutaj](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

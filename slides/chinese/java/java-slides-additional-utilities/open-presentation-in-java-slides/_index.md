@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中打开演示文稿
-
 
 ## 如何在 Aspose.Slides for Java 中打开演示文稿
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java 旨在与一系列 Java 版本兼容。请务必查看文
 ### 我可以使用 Aspose.Slides for Java 将 PowerPoint 演示文稿转换为其他格式吗？
 
 是的，Aspose.Slides for Java 允许您将 PowerPoint 演示文稿转换为各种格式，例如 PDF、图像、HTML 等。您可以浏览该库的文档和示例，了解如何以编程方式执行这些转换。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorm vinden in dia
 
 ## Invoering
@@ -92,11 +86,3 @@ Ja, Aspose.Slides ondersteunt verschillende bestandsformaten, waaronder .ppt, .p
 Ja, u kunt een gratis proefperiode krijgen van [De gratis proefpagina van Aspose](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning vinden op de [Aspose Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

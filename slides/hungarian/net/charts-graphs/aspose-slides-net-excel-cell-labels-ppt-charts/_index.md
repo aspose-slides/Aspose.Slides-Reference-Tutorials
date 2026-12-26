@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Slides használata .NET-hez: Excel cellaértékek PPT diagramcímkékként
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Következő lépésként érdemes lehet más diagramtípusokat és funkciókat i
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/net/)
 
 Készen állsz, hogy prezentációidat a következő szintre emeld? Merülj el az Aspose.Slides .NET-hez készült verziójában még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

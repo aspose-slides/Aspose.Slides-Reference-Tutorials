@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte vytváření miniatur SmartArt v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -162,11 +157,3 @@ Jste připraveni posunout své dovednosti v automatizaci PowerPointu na další 
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte automatizovat své prezentace v PowerPointu ještě dnes a využijte plný potenciál Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

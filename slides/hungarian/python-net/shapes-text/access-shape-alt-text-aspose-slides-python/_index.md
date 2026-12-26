@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzathelyettesítő szöveg elérése PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Alkalm
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az Aspose.Slides segítségével prezentációid automatizálásának és fejlesztésének útjára, és fordulj bizalommal a közösséghez támogatásért, vagy oszd meg sikertörténeteidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

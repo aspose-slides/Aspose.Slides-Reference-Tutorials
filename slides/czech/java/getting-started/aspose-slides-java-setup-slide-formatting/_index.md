@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriál k Aspose.Slides v Javě: Nastavení, formátování snímků a správa dokumentů
 ## Začínáme s Aspose.Slides pro Javu
 **Automatizujte tvorbu prezentací v PowerPointu v Javě pomocí Aspose.Slides**
@@ -214,11 +209,3 @@ Integrace Aspose.Slides s dalšími systémy, jako jsou databáze nebo cloudové
 ## Úvahy o výkonu
 Při práci s rozsáhlými prezentacemi:
 - **Optimalizace využití paměti:** Pro zpracování velkých datových sad používejte datové struktury a techniky efektivně využívající paměť.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

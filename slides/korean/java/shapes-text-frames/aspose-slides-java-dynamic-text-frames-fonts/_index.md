@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides: 동적 텍스트 프레임 및 글꼴 스타일 마스터하기
 
 오늘날의 디지털 환경에서 효과적인 커뮤니케이션을 위해서는 매력적인 프레젠테이션을 만드는 것이 필수적입니다. 비즈니스 프레젠테이션이든 학술 강연이든 마찬가지입니다. Java를 사용하여 이러한 작업을 자동화하고 맞춤 설정하면 생산성을 높일 수 있습니다. **Java용 Aspose.Slides**— 개발자가 프레젠테이션을 쉽게 만들고, 수정하고, 저장할 수 있는 강력한 라이브러리입니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 프레젠테이션에서 동적 텍스트 프레임을 만들고 글꼴 스타일을 사용자 지정하는 방법을 안내합니다.
@@ -236,11 +231,3 @@ public class Feature6 {
 ### 결론
 
 Aspose.Slides for Java를 마스터하면 프레젠테이션 제작 프로세스를 크게 향상시킬 수 있습니다. 텍스트 프레임 사용자 지정을 자동화하면 시간을 절약할 수 있을 뿐만 아니라 다양한 슬라이드와 프로젝트에서 일관성을 유지할 수 있습니다. 이 튜토리얼에서 습득한 기술을 바탕으로 다양한 프레젠테이션 요구 사항을 쉽게 해결할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

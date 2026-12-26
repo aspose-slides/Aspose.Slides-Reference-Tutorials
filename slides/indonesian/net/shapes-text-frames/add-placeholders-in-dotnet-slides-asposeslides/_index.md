@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Placeholder di Slide .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -240,11 +235,3 @@ Simpan presentasi Anda:
 // Menyimpan presentasi dengan menambahkan tempat penampung tabel.
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

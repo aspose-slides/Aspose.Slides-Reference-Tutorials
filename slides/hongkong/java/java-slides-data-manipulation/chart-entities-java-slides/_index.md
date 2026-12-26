@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的圖表實體
-
 
 ## Java 投影片中的圖表實體簡介
 
@@ -309,11 +302,3 @@ finally
 ### Aspose.Slides for Java 是否與最新的 Java 版本相容？
 
 是的，Aspose.Slides for Java 會定期更新以支援最新的 Java 版本，並提供與各種 Java 環境的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

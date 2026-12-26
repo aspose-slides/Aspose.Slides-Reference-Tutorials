@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος κρυφής ιδιότητας SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ presentation.save(dataDir + "CheckSmartArtHiddenProperty_out.pptx", SaveFormat.P
 Ναι, το Aspose.Slides για Java υποστηρίζει ένα ευρύ φάσμα μορφών αρχείων PowerPoint, όπως PPT, PPTX, POT, POTX, PPS και άλλα.
 ### Υπάρχει κάποια κοινότητα ή φόρουμ όπου μπορώ να λάβω βοήθεια με το Aspose.Slides για Java;
 Ναι, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides (https://forum.aspose.com/c/slides/11) για να κάνετε ερωτήσεις, να μοιραστείτε ιδέες και να λάβετε υποστήριξη από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

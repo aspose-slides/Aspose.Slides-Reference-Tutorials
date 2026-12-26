@@ -113,10 +113,6 @@ url: /cs/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit seskupený sloupcový graf v PowerPointu pomocí Aspose.Slides pro Java
 
 Vytvoření seskupeného sloupcového grafu v souboru PowerPoint dříve vyžadovalo zdlouhavé manipulace s XML nebo plnou instalaci Office. S **Aspose.Slides for Java** můžete graf generovat programově, upravovat jeho data a exportovat vizuál během několika sekund. Tento tutoriál vás provede vytvořením prezentace, vložením seskupeného sloupcového grafu a načtením podkladového datového rozsahu, abyste jej mohli později ověřit nebo zaznamenat. Další informace najdete na [web Aspose](https://releases.aspose.com/slides/java/).
@@ -291,10 +287,3 @@ A: Navštivte [fórum podpory Aspose](https://forum.aspose.com/c/slides/11) pro 
 - [Mistrovství manipulace s PowerPointem pomocí Aspose.Slides Java: Komplexní průvodce operacemi s prezentacemi](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Mistrovství automatizace snímků PowerPoint pomocí Aspose.Slides Java: Komplexní průvodce dávkovým zpracováním](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Vytvoření slunečních paprsků grafů v Javě pomocí Aspose.Slides: Komplexní průvodce](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

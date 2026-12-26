@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembaruan Header & Footer dalam Presentasi menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan proses
 - **Uji Coba Gratis & Lisensi Sementara:** [Dapatkan Uji Coba Gratis atau Lisensi Sementara Anda](https://releases.aspose.com/slides/python-net/)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan penerapan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

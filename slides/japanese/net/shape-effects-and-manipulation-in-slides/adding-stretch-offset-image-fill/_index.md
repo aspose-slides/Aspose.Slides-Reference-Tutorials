@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint プレゼンテーションの画像塗りつぶしにストレッチ オフセットを追加する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Slides for .NET を使えば、PowerPoint プレゼンテーションの�
 参照 [ドキュメント](https://reference.aspose.com/slides/net/) 詳細情報については。
 ### Aspose.Slides for .NET を購入できますか?
 はい、商品を購入できます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

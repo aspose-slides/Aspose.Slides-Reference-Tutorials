@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji czcionkami i obrazami w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 W dzisiejszej erze cyfrowej tworzenie wizualnie atrakcyjnych prezentacji jest kluczowe dla skutecznej komunikacji. Jednym z powszechnych wyzwań jest obsługa niedostępnych czcionek lub efektywne wyodrębnianie obrazów ze slajdów. Ten samouczek przeprowadzi Cię przez zastępowanie czcionek i wyodrębnianie obrazów za pomocą **Aspose.Slides dla Java**, gwarantując profesjonalizm i dopracowanie Twoich prezentacji.
@@ -185,11 +180,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zastępować czcionk
 - [Pobierać](https://releases.aspose.com/slides/java/)
 - [Zakup](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

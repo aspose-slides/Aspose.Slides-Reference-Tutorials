@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diabélyegkép generálása
-
 
 ## Bevezetés:
 
@@ -45,11 +38,3 @@ Tanuld meg, hogyan generálhatsz miniatűr képeket PowerPoint diákból az Aspo
 Az Aspose.Slides for .NET segítségével jegyzeteket tartalmazó diákból bélyegképek létrehozása. Tanulja meg lépésről lépésre, hogyan kinyerhet jegyzeteket, hozhat létre bélyegképeket és javíthatja PowerPoint-műveleteit. 
 ### [Indexkép létrehozása egyéni méretekkel](./generate-thumbnail-with-custom-dimensions/)
 Tanuld meg, hogyan hozhatsz létre egyéni méretű miniatűröket a diákon az Aspose.Slides for .NET segítségével. Lépésről lépésre útmutató forráskóddal. Dobd fel prezentációidat lebilincselő vizuális elemekkel. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

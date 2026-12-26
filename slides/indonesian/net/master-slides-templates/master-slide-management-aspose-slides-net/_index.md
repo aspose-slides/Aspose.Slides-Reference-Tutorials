@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Slide dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -129,11 +124,3 @@ Fitur ini memandu Anda membuat slide kosong dan menambahkannya ke presentasi And
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

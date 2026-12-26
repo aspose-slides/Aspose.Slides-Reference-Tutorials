@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中使用正規表示式來反白顯示文本
 
 ## 介紹
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 當然，它提供了除突出顯示之外的廣泛的文字處理功能，包括字體樣式、對齊等。
 ### 我可以在購買之前試用 Aspose.Slides for Java 嗎？
 是的，你可以從 [免費試用](https://releases.aspose.com/) 來評估其能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

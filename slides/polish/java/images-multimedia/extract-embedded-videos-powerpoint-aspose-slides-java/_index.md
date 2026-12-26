@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij osadzone filmy z prezentacji PowerPoint za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -173,11 +168,3 @@ Poznaj inne funkcje dodatku Aspose.Slides, które umożliwiają automatyzację z
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik wyposaża Cię w wiedzę, aby skutecznie zarządzać osadzoną zawartością wideo w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

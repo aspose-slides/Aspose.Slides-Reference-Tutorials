@@ -7,12 +7,6 @@ weight: 17
 url: /net/printing-and-rendering-in-slides/adjusting-zoom-level/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjust Zoom Levels Effortlessly with Aspose.Slides .NET
 
 ## Introduction
@@ -68,11 +62,3 @@ Visit the documentation [here](https://reference.aspose.com/slides/net/) for det
 For any queries or issues, visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) to seek community and support.
 ### 5. How do I purchase Aspose.Slides for .NET?
 To purchase Aspose.Slides for .NET, click [here](https://purchase.aspose.com/buy) to explore licensing options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

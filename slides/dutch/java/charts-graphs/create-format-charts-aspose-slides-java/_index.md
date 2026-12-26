@@ -67,10 +67,6 @@ url: /nl/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rasterlijnen toe te voegen aan een grafiek met Aspose.Slides voor Java
 
 ## Introductie
@@ -307,11 +303,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven dependency: Voeg diagrammen toe en configureer ze in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Hoe diagram toe te voegen aan PowerPoint met Aspose.Slides voor Java: Een stap‑voor‑stap gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Maak en pas diagrammen aan: trendlijnen Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

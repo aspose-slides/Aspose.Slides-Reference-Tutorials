@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanılarak Sunumlar İçin PDF Sayfa Boyutu Nasıl Ayarlanır
 ## giriiş
 Java kullanarak sunumunuzdan dışa aktarılan bir PDF'nin sayfa boyutunu özelleştirmek mi istiyorsunuz? İster slaytları yazdırmak için hazırlıyor olun ister dijital olarak paylaşıyor olun, uygun bir sayfa boyutu ayarlamak çok önemlidir. Bu eğitim, bir sunumu PDF'ye dışa aktarırken sayfa boyutunu ayarlamak için Aspose.Slides for Java'yı kullanmanızda size rehberlik edecektir. Bu beceride ustalaşarak sunumlarınızın belirli biçimlendirme gereksinimlerini sorunsuz bir şekilde karşılamasını sağlayacaksınız.
@@ -107,11 +102,3 @@ C3: En son sürüme düzenli olarak güncelleyin, lisansları düzgün bir şeki
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/java/)
 Aspose.Slides for Java ile bilginizi ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

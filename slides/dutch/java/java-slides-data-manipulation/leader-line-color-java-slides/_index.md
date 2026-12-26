@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leiderlijnkleur in Java-dia's
-
 
 ## Inleiding tot de kleur van de leiderlijn in Aspose.Slides voor Java
 
@@ -124,11 +117,3 @@ kunt technische ondersteuning voor Aspose.Slides voor Java krijgen door het Aspo
 ### Kan ik Aspose.Slides voor Java gebruiken met andere Java-bibliotheken en -frameworks?
 
 Ja, u kunt Aspose.Slides voor Java integreren met andere Java-bibliotheken en -frameworks, indien nodig voor uw project. Aspose.Slides biedt API's voor het werken met diverse PowerPoint-functies, waardoor het mogelijk is om het te combineren met andere tools en technologieën om krachtige applicaties te creëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

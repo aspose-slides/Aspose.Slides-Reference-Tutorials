@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิกรวยใน Java Slides
-
 
 ## บทนำสู่การสร้างแผนภูมิกรวยใน Aspose.Slides สำหรับ Java
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### ฉันสามารถส่งออกแผนภูมิไปยังรูปแบบอื่น เช่น PDF หรือรูปภาพได้หรือไม่
 
 ใช่ Aspose.Slides สำหรับ Java ช่วยให้คุณสามารถส่งออกการนำเสนอด้วย Funnel Chart เป็นรูปแบบต่างๆ ได้ เช่น PDF รูปแบบรูปภาพ และอื่นๆ อีกมากมาย คุณสามารถใช้ `SaveFormat` ตัวเลือกในการระบุรูปแบบผลลัพธ์ที่ต้องการเมื่อบันทึกงานนำเสนอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

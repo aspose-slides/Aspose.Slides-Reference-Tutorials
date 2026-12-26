@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa färger för diagramdatapunkter i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa och manipulera PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man skapar en presentation med ett diagram, ändrar en datapunkts färg och sparar resultatet som en PowerPoint-fil. Genom att anpassa enskilda datapunkter kan du markera specifik information i dina diagram för att skapa mer effektfulla presentationer.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET med någon av följande metoder:
@@ -54,11 +43,3 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa och manipu
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать в PDF с обновлением хода выполнения в Java Slides
-
 
 ## Введение в преобразование PowerPoint в PDF с обновлениями хода выполнения в Java с использованием Aspose.Slides для Java
 
@@ -126,12 +119,3 @@ class ExportProgressHandler implements IProgressCallback
 ### Как настроить параметры конвертации PDF?
 
 Вы можете настроить параметры преобразования PDF, изменив `PdfOptions` объект перед вызовом `presentation.save` Метод. Сюда входит настройка таких свойств, как размер страницы, качество и т. д.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

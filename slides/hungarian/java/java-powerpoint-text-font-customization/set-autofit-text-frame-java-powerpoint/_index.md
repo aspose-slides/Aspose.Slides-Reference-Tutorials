@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegkeret automatikus illesztésének beállítása Java PowerPointban
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Igen, ingyenes próbaverziót kaphatsz az Aspose.Slides for Java alkalmazásból
 Az Aspose.Slides for Java részletes dokumentációját itt találod. [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Közösségi és szakmai támogatást kaphatsz az Aspose.Slides for Java-hoz a következő címen: [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

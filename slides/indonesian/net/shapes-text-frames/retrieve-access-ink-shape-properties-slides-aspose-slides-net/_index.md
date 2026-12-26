@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil dan Mengakses Properti Bentuk Tinta di Slide Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan solusi ini dalam proye
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

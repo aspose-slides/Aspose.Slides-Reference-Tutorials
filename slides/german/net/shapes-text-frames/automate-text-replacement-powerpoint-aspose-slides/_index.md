@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren des Textersetzens in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -188,11 +183,3 @@ Bereit zur Umsetzung? Probieren Sie es in Ihrem nächsten Projekt aus!
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/net/)
 - [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a škálovat obrázky v PowerPointu pomocí Aspose.Slides .NET
 
 **Zavedení**
@@ -31,7 +26,6 @@ Než začnete, ujistěte se, že máte vše správně nastavené:
 ### Požadované knihovny a verze
 - **Aspose.Slides pro .NET**Základní knihovna pro práci se soubory PowerPointu. Ujistěte se, že je nainstalována verze 22.10 nebo novější.
   
-
 ### Požadavky na nastavení prostředí
 - **Vývojové prostředí**Použijte vývojové prostředí .NET, jako je Visual Studio (2019 nebo novější).
 
@@ -167,11 +161,3 @@ Prošli jsme si vytváření a škálování obrázků snímků pomocí Aspose.S
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

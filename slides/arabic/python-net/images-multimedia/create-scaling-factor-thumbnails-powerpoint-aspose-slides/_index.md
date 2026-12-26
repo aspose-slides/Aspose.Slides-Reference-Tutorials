@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء صور مصغرة مخصصة لعوامل القياس في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -128,11 +123,3 @@ with shape.get_image(slides.ShapeThumbnailBounds.SHAPE, 2, 2) as image:
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

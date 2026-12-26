@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-aangepaste onderliggende knooppunten in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 In de huidige, snelle zakelijke en educatieve omgeving is het maken van visueel aantrekkelijke en goed gestructureerde afbeeldingen essentieel voor effectieve communicatie. Of u nu een professional in het bedrijfsleven of een docent bent, het beheersen van tools zoals PowerPoint kan uw presentatievaardigheden aanzienlijk verbeteren. Het manipuleren van onderliggende knooppunten in SmartArt-afbeeldingen kan een uitdaging zijn en veel tijd kosten. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor Python om dit proces te vereenvoudigen en SmartArt naadloos aan te passen.
@@ -173,11 +168,3 @@ Klaar om een stap verder te gaan? Probeer deze technieken eens in je volgende pr
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Met deze gids bent u goed op weg om SmartArt-manipulatie in PowerPoint onder de knie te krijgen met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

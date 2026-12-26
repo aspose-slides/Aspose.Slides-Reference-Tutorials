@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอทั้งหมดเป็น HTML ด้วยไฟล์สื่อใน Java Slides
-
 
 ## บทนำสู่การแปลงงานนำเสนอทั้งหมดเป็น HTML ด้วยไฟล์สื่อใน Java Slides
 
@@ -133,11 +126,3 @@ finally
 ### ฉันจะเข้าถึงการนำเสนอ HTML ที่แปลงแล้วได้อย่างไร
 
 เมื่อคุณทำการแปลงเสร็จแล้ว คุณสามารถเข้าถึงการนำเสนอ HTML ได้โดยค้นหาไฟล์ที่ระบุไว้ใน `htmlDocumentFileName` ตัวแปร.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

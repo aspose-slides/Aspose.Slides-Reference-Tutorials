@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wyrównywania tekstu w programie PowerPoint przy użyciu Aspose.Slides Python
 
 ## Wstęp
@@ -229,11 +224,3 @@ Kolejne kroki mogą obejmować eksplorację innych funkcji Aspose.Slides lub int
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania wyrównania tekstu PowerPoint z Aspose.Slides w Pythonie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

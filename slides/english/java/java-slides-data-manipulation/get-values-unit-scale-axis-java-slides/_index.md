@@ -7,14 +7,7 @@ weight: 20
 url: /java/data-manipulation/get-values-unit-scale-axis-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Values and Unit Scale from Axis in Java Slides
-
 
 ## Introduction to Get Values and Unit Scale from Axis in Java Slides
 
@@ -130,11 +123,3 @@ Yes, you can use Aspose.Slides for Java in commercial projects. It offers licens
 ### Where can I find more resources and documentation for Aspose.Slides for Java?
 
 You can find comprehensive documentation and additional resources on the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/) website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

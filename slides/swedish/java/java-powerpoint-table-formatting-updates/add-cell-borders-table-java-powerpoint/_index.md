@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till cellkanter till tabell i Java PowerPoint
 
 ## Introduktion
@@ -104,11 +98,3 @@ Absolut! Du kan infoga bilder i tabellceller med Aspose.Slides.
 Ja, du kan automatisera processen genom att loopa igenom bilderna och tillämpa logiken för att skapa tabeller på varje bild.
 ### Vilka filformat stöder Aspose.Slides?
 Aspose.Slides stöder olika format, inklusive PPT, PPTX, PDF och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

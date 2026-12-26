@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie wykresów PowerPoint z Excelem za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -169,11 +164,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak ustawić zewnętrz
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując moc Aspose.Slides dla Pythona, możesz usprawnić swój przepływ pracy i tworzyć wyróżniające się prezentacje oparte na danych. Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie, aby zobaczyć, jak przekształca ono Twoje możliwości prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

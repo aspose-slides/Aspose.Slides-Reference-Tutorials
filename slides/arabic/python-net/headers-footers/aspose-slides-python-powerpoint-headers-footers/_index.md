@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رؤوس وتذييلات PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -181,11 +176,3 @@ A5: استخدم نصوص Python لتعديل العروض التقديمية ب
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، يمكنك إدارة عناصر العرض التقديمي بكفاءة باستخدام Aspose.Slides لـ Python وإنشاء شرائح عرض احترافية بسهولة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

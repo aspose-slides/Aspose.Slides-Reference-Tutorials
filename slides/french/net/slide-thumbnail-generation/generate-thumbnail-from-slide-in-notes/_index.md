@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer une miniature à partir d'une diapositive dans les notes
-
 
 Dans le monde des présentations modernes, le contenu visuel est primordial. Créer des diapositives attrayantes est essentiel à une communication efficace. Pour optimiser vos présentations, générez des vignettes à partir des diapositives, notamment pour mettre en valeur des détails spécifiques ou partager un aperçu. Aspose.Slides pour .NET est un outil puissant qui vous permet d'y parvenir facilement. Dans ce guide étape par étape, nous vous expliquerons comment générer des vignettes à partir des diapositives de la section Notes d'une présentation avec Aspose.Slides pour .NET.
 
@@ -122,11 +115,3 @@ Absolument ! Aspose.Slides pour .NET offre des options de personnalisation de l
 
 ### Où puis-je obtenir de l'aide ou une assistance supplémentaire avec Aspose.Slides pour .NET ?
 Vous pouvez trouver de l'aide et interagir avec la communauté Aspose sur le [Forum d'assistance Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

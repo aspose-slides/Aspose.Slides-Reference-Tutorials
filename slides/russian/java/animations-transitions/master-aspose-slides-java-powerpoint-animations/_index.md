@@ -66,11 +66,6 @@ url: /ru/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как анимировать PowerPoint с помощью Aspose.Slides в Java – загружайте и анимируйте презентации без усилий
 
 ## Введение
@@ -325,17 +320,8 @@ A: Получите нужный `IEffect` и вызовите `effect.setDurati
 **Проверено с:** Aspose.Slides for Java 25.4 (jdk16)  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [aspose slides maven – продвинутые анимации слайдов в Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Создать динамический PowerPoint Java – руководство по типам анимаций Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Освойте Aspose.Slides Java для динамических презентаций PowerPoint: полное руководство](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงมุมมองสไลด์บันทึกใน Java Slides
-
 
 ## บทนำการแปลงมุมมองสไลด์โน้ตใน Java Slides โดยใช้ Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides ได้รับการออกแบบมาให้ทำ
 ### ฉันสามารถหาตัวอย่างโค้ดและบทช่วยสอนเพิ่มเติมได้ที่ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 
 คุณสามารถค้นหาตัวอย่างโค้ดและบทช่วยสอนมากมายได้ใน [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)สำรวจเอกสารเพื่อเรียนรู้เพิ่มเติมเกี่ยวกับความสามารถของไลบรารีอันทรงพลังนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

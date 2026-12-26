@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram adatpont-index Java diákban
-
 
 ## Bevezetés a Java diák diagramadat-indexébe
 
@@ -106,11 +99,3 @@ Az Aspose.Slides for Java segítségével diagramokkal ellátott PowerPoint-bemu
 ### Hol találok további példákat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides Java-hoz készült átfogó példáit és dokumentációját az Aspose dokumentációs weboldalán találja. [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงโฟลเดอร์ฟอนต์ใน Python โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -144,11 +139,3 @@ def get_fonts_folder():
 - **สนับสนุน**- [เข้าร่วมฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถจัดการไดเรกทอรีแบบอักษรได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

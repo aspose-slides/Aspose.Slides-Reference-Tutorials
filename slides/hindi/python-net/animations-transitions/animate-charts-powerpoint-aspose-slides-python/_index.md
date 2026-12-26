@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट को एनिमेट कैसे करें
 
 पावरपॉइंट प्रस्तुतियों में चार्ट तत्वों में गतिशील एनिमेशन जोड़ने के बारे में विस्तृत मार्गदर्शिका में आपका स्वागत है। **पायथन के लिए Aspose.Slides**चाहे आप डेटा विश्लेषक हों, व्यवसायिक पेशेवर हों या शिक्षक हों, इस तकनीक में निपुणता प्राप्त करने से आपकी स्थिर स्लाइड्स आकर्षक कहानी कहने के उपकरण में परिवर्तित हो सकती हैं।
@@ -192,11 +187,3 @@ A4: आकृतियों की गलत पहचान या गलत �
 - **सहयता मंच**सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
 
 इस व्यापक गाइड का पालन करके, अब आप Aspose.Slides for Python के साथ शानदार एनिमेटेड पावरपॉइंट प्रेजेंटेशन बनाने के लिए तैयार हैं। एनिमेशन का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatieslides afdrukken met Aspose.Slides in .NET
 
 ## Invoering
@@ -67,11 +61,3 @@ A: Bezoek de Aspose.Slides [ondersteuningsforum](https://forum.aspose.com/c/slid
 A: Absoluut! Je kunt een gratis proefversie downloaden. [hier](https://releases.aspose.com/).
 ### V: Hoe kan ik Aspose.Slides voor .NET kopen?
 A: Je kunt de bibliotheek kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

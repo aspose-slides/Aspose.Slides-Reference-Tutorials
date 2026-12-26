@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj zewnętrzną czcionkę w programie PowerPoint za pomocą Java
 
 ## Wstęp
@@ -71,11 +65,3 @@ Tak, możesz załadować wiele czcionek zewnętrznych, powtarzając ten proces d
 O ile plik czcionki jest w formacie TrueType (.ttf) i ma rozsądne rozmiary, powinieneś móc go pomyślnie załadować.
 ### Czy wczytywanie zewnętrznych czcionek ma wpływ na zgodność prezentacji z różnymi wersjami programu PowerPoint?
 Nie, prezentacja pozostaje kompatybilna z różnymi wersjami programu PowerPoint, pod warunkiem że czcionki są osadzone lub załadowane zewnętrznie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

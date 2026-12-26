@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Slide PowerPoint dengan BentukOtomatis Menggunakan Aspose.Slides untuk Java
 ## Perkenalan
 Membuat presentasi dinamis secara terprogram dapat menghemat waktu dan meningkatkan konsistensi di seluruh proyek. Baik mengotomatiskan laporan atau membuat slide deck secara langsung, menguasai pembuatan slide di Java sangatlah penting. Panduan ini memandu Anda membuat direktori, membuat presentasi PowerPoint, menambahkan AutoShape, memformat teks dengan poin-poin, dan menyimpan pekerjaan Anda menggunakan Aspose.Slides untuk Java.
@@ -147,11 +142,3 @@ Untuk informasi dan dukungan lebih rinci:
 - **Uji Coba Gratis dan Lisensi Sementara:** [Unduhan Aspose](https://releases.aspose.com/slides/java/) & [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Ajukan pertanyaan di Forum Aspose](https://forum.aspose.com/c/slides/11)
 Bereksperimenlah dengan teknik-teknik ini dan jelajahi bagaimana teknik-teknik ini dapat diterapkan dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

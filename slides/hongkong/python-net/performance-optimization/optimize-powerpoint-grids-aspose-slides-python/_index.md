@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 優化 PowerPoint 網格：逐步指南
 ## 介紹
 您是否希望擺脫 PowerPoint 投影片中預設間距的限制？實現最佳網格屬性可以顯著增強您的簡報，使其更具影響力和專業性。本教學將指導您使用 Aspose.Slides for Python 優化投影片網格屬性。
@@ -120,11 +115,3 @@ Aspose.Slides 可與 Pandas 等資料分析工具集成，用於動態投影片�
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 利用這些資源來增強您使用 Aspose.Slides Python 對 PowerPoint 簡報的掌握！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

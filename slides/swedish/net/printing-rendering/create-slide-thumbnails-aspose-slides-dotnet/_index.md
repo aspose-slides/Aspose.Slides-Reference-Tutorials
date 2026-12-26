@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PowerPoint-miniatyrer enkelt med Aspose.Slides för .NET
 
 ## Introduktion
@@ -173,11 +168,3 @@ A5: Ja, en giltig licens krävs för åtkomst till alla funktioner efter provper
 - **Köpa**För licensbehov, besök [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Utforska provperiodsalternativ på [Aspose-utgåvor](https://releases.aspose.com/slides/net/) och få en tillfällig licens via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För frågor, gå till [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

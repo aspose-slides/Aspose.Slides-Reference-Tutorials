@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint で動的なテキストフレームを作成する方法
 
 ## 導入
@@ -150,11 +145,3 @@ shape.getTextFrame().getParagraphs().get_Item(0).getPortions().get_Item(0).getFi
 // プレゼンテーションを保存する
 pres.save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

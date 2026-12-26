@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python 개발자를 위한 Aspose.Slides 시작 튜토리얼
 
 설치, 라이선스 구성, 그리고 Python으로 첫 PowerPoint 문서 작성까지 안내하는 필수 Aspose.Slides 튜토리얼로 여정을 시작하세요. 초보자를 위한 가이드는 개발 환경 설정, Aspose.Slides 라이브러리 초기화, 그리고 기본적인 프레젠테이션 작업 방법을 보여줍니다. 이 튜토리얼을 따라 기본 사항을 빠르게 익히고 Python 애플리케이션에서 고급 PowerPoint 자동화 작업을 준비하세요.
@@ -38,11 +33,3 @@ Python용 Aspose.Slides를 사용하여 프레젠테이션을 만들고 사용�
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

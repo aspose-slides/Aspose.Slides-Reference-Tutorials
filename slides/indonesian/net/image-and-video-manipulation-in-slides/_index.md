@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Gambar dan Video dalam Slide
-
 
 ## Pengantar Manipulasi Gambar dan Video di Aspose.Slides
 
@@ -34,7 +27,6 @@ Sepanjang tutorial ini, kita akan mempelajari seluk-beluk manipulasi gambar dan 
 - Animasi dan Transisi: Selami dunia animasi dan transisi, dan lihat bagaimana gambar dan video dapat digunakan untuk menciptakan rangkaian visual yang menawan.
 
 Di akhir tutorial ini, Anda akan memiliki dasar yang kuat dalam menggunakan Aspose.Slides untuk memanipulasi gambar dan video dalam presentasi Anda, meningkatkan daya tarik visual dan faktor keterlibatan konten Anda. Apakah Anda seorang pengembang yang ingin meningkatkan presentasi bisnis atau seorang pendidik yang mencari cara inovatif untuk menyampaikan konsep, tutorial ini adalah pintu gerbang Anda untuk membuka potensi multimedia dalam slide.
-
 
 ## Tutorial Manipulasi Gambar dan Video dalam Slide
 ### [Membuat Thumbnail dengan Batasan untuk Bentuk di Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Pelajari cara menyempurnakan slide presentasi Anda dengan menambahkan bingkai vi
 Pelajari cara mengekstrak data file tertanam dari objek OLE dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini dengan kode sumber untuk mengambil dan memproses data tertanam dengan lancar.
 ### [Mengisi Bentuk dengan Gradien di Slide Presentasi menggunakan Aspose.Slides](./filling-shapes-gradient/)
 Pelajari cara menyempurnakan slide presentasi Anda dengan gradien yang memikat menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini dengan kode sumber lengkap untuk mengisi bentuk dengan gradien, dari linear hingga radial, dengan menambahkan kedalaman dan dimensi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

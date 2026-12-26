@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorbeeld van afgedrukte uitvoer van presentaties in Aspose.Slides
 
 ## Invoering
@@ -79,11 +73,3 @@ De documentatie is beschikbaar op [Aspose.Slides .NET-documentatie](https://refe
 Bezoek [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om een tijdelijke licentie te verkrijgen voor testdoeleinden.
 ### Heeft u ondersteuning nodig of heeft u nog vragen?
 Bezoek de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) om hulp te krijgen en contact te leggen met de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Master Slide Background in PowerPoint Using Aspose.Slides for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -141,11 +136,3 @@ You've now mastered setting the master slide background using Aspose.Slides for 
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Now that you're equipped with this knowledge, go ahead and apply these techniques to your next presentation project!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

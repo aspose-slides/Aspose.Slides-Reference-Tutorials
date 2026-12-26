@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides meistern: SmartArt-Knotenzugriff in .NET
 
 ## Einführung
@@ -177,11 +172,3 @@ Sie haben gelernt, wie Sie Präsentationen laden und durchlaufen, auf SmartArt-K
 - **Unterstützung**: [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für .NET, um Ihre Möglichkeiten zur Präsentationsautomatisierung noch heute zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

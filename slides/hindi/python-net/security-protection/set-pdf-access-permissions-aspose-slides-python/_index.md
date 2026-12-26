@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PDF एक्सेस अनुमतियाँ कैसे सेट करें
 
 आज के डिजिटल युग में, अपने दस्तावेज़ों को सुरक्षित रखना पहले से कहीं ज़्यादा महत्वपूर्ण है। चाहे आप व्यावसायिक पेशेवर हों या फ्रीलांसर, यह सुनिश्चित करना कि संवेदनशील जानकारी गोपनीय रहे और साथ ही आवश्यक पहुँच की अनुमति देना चुनौतीपूर्ण हो सकता है। यह व्यापक मार्गदर्शिका आपको पायथन में Aspose.Slides का उपयोग करके PowerPoint प्रस्तुति से बनाए गए PDF दस्तावेज़ के लिए पहुँच अनुमतियाँ सेट करने के बारे में बताएगी।
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **डाउनलोड करना**: नवीनतम रिलीज तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/).
 - **खरीद और लाइसेंसिंग**: खरीद विकल्प तलाशें या अस्थायी लाइसेंस का अनुरोध करें [Aspose खरीद](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/), क्रमश।
 - **सहायता**अतिरिक्त सहायता के लिए, Aspose सहायता फ़ोरम से परामर्श लें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

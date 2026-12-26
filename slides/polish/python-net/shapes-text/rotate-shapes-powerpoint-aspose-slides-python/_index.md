@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obracanie kształtów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -166,11 +161,3 @@ A5: Zestaw `shape.rotation` do żądanej wartości stopnia, upewniając się, ż
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z tych zasobów, aby pogłębić swoją wiedzę i rozwinąć umiejętności korzystania z Aspose.Slides dla języka Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

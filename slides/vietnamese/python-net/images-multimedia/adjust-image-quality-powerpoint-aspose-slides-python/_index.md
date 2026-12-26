@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh chất lượng hình ảnh trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Hãy hành động ngay hôm nay bằng cách triển khai các giải pháp nà
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

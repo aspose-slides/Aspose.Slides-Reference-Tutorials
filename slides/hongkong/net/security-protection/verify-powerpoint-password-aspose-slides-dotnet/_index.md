@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 驗證 PowerPoint 簡報密碼
 
 ## 介紹
@@ -164,11 +159,3 @@ Aspose.Slides for .NET 的用途不只在於檢查密碼。以下是一些場景
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 嘗試執行這些步驟來在您的專案中釋放 Aspose.Slides for .NET 的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

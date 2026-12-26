@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Video Kareleri Gömme Eğitimi
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Slides, en son .NET framework'leriyle uyumluluğunu korumak için düzenl
 Evet, bir slayda ek video kareleri ekleyerek birden fazla video yerleştirebilirsiniz.
 ### Aspose.Slides ile ilgili sorgular için desteği nerede bulabilirim?
 Ziyaret edin [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği ve tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

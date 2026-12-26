@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عروض تقديمية جذابة باستخدام Aspose.Slides.NET: دليل شامل
 
 ## مقدمة
@@ -211,11 +206,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **يدعم:** انضم إلى المناقشات واحصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
 
 ابدأ رحلتك لإنشاء عروض تقديمية ديناميكية باستخدام Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में स्थानीय फ़ॉन्ट ऊंचाई मान सेट करें
 
 ## परिचय
@@ -73,11 +67,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 सहायता के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### मैं Aspose.Slides for Java के लिए लाइसेंस कहां से खरीद सकता हूं?
 आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

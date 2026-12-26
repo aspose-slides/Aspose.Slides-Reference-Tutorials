@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides: Truy cập nút SmartArt trong .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bạn đã học cách tải và duyệt các bài thuyết trình, truy cập c
 - **Ủng hộ**: [Diễn đàn Aspose cho Slides](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides cho .NET để nâng cao khả năng tự động hóa bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 프레젠테이션에 Blob 이미지 추가
-
 
 ## Java Slides에서 프레젠테이션에 Blob 이미지 추가 소개
 
@@ -141,11 +134,3 @@ Aspose.Slides for Java는 웹사이트에서 라이브러리를 다운로드하�
 ### Aspose.Slides는 고급 PowerPoint 자동화 작업에 적합합니까?
 
 물론입니다! Aspose.Slides는 슬라이드 생성, 수정, 데이터 추출 등 PowerPoint 자동화를 위한 고급 기능을 제공합니다. PowerPoint 관련 작업을 간소화하는 강력한 도구입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

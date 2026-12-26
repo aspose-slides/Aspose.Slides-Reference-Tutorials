@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 Java 프레젠테이션의 효율적인 하이퍼링크 관리
 
 ## 소개
@@ -130,11 +125,3 @@ A: 필요에 따라 모든 모양과 텍스트 부분을 반복하여 하이퍼�
 - **무료 체험:** https://releases.aspose.com/slides/java/
 - **임시 면허:** https://purchase.aspose.com/temporary-license/
 - **지원하다:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

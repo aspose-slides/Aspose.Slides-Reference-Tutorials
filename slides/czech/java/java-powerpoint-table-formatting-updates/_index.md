@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování a aktualizace tabulek v PowerPointu v Javě
-
 
 ## Zavedení
 
@@ -44,11 +37,3 @@ Naučte se v tomto tutoriálu, jak formátovat text uvnitř sloupců tabulky v P
 Naučte se, jak formátovat text uvnitř řádků tabulky v PowerPointu pomocí Aspose.Slides pro Javu. Vylepšete své prezentace pomocí našeho podrobného návodu.
 ### [Aktualizace existující tabulky v PowerPointu pomocí Javy](./update-existing-table-powerpoint-java/)
 Naučte se, jak aktualizovat existující tabulky v PowerPointu pomocí Javy s Aspose.Slides. Součástí je podrobný návod, podrobné pokyny a často kladené otázky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

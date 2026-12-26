@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PowerPoint do PDF, włączając ukryte slajdy za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -153,11 +148,3 @@ Poznaj je bliżej, dostosowując PdfOptions i eksperymentując z innymi funkcjam
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wypróbuj to rozwiązanie już dziś i usprawnij proces zarządzania prezentacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

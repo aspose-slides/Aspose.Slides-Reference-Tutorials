@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中添加绘图指南
 
 ## 介绍
@@ -158,11 +153,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够熟练掌握使用 Aspose.Slides for .NET 在 PowerPoint 中添加绘图参考线的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

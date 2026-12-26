@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come riempire le forme con le immagini in PowerPoint usando Aspose.Slides per Python
 
 ## Introduzione
@@ -140,11 +135,3 @@ Infine, salva la presentazione con le forme riempite:
 ```python
 pres.save(out_dir + "shapes_filltype_picture_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

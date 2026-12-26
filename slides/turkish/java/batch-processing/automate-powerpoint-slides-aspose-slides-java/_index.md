@@ -71,11 +71,6 @@ url: /tr/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile PowerPoint Slayt Otomasyonu
 
 ## Giriş
@@ -308,12 +303,3 @@ A: Evet, her slaytı PNG, JPEG veya BMP olarak render etmek için `Slide.getThum
 - [PowerPoint Java Toplu İşleme - Aspose.Slides Eğitimleri](/slides/java/batch-processing/)
 - [Java'da Programlı Sunum Oluşturma - Aspose.Slides ile PowerPoint Geçişlerini Otomatikleştir](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

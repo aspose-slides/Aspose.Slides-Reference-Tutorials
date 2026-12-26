@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat klónozása PowerPointban Java segítségével
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen: [letöltési oldal](https:
 Igen, gyártási célú felhasználáshoz engedély szükséges. Ideiglenes engedélyt is beszerezhet. [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást kaphatsz az Aspose.Slides-tól [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでカスタムサイズに変換する
-
 
 ## Javaスライドでカスタムサイズに変換する方法の紹介
 
@@ -145,11 +138,3 @@ TIFF画像内のノートの位置は、 `setNotesPosition` BottomFull、BottomT
 ### Aspose.Slides for Java の詳細情報はどこで入手できますか?
 
 Aspose.Slides for Java の詳細なドキュメントと追加情報については、次のドキュメントを参照してください。 [Aspose.Slides for Java API リファレンス](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

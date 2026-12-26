@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Bentuk Garis di Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 Di dunia digital saat ini, membuat presentasi yang menarik secara visual sangatlah penting. Baik Anda seorang profesional bisnis, pendidik, atau desainer, membuat slide dinamis dengan format khusus dapat meningkatkan pesan Anda secara signifikan. Dengan Aspose.Slides untuk .NET, menambahkan dan menata bentuk garis dalam presentasi Anda menjadi mudah. Panduan ini akan memandu Anda melalui setiap langkah untuk memastikan Anda memperoleh pengalaman langsung dengan pustaka yang hebat ini.
@@ -189,11 +184,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang l
 
 3. **Bagaimana cara mengelola presentasi besar secara efisien?**
    - Gunakan struktur data yang efisien, pemrosesan batch, dan buang objek setelah digunakan untuk mengoptimalkan kinerja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

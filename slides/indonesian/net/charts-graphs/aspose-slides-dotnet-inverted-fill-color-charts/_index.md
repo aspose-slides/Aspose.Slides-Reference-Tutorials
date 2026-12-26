@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membalikkan Warna Isian dalam Bagan .NET dengan Aspose.Slides: Panduan Pengembang
 ## Perkenalan
 Membuat presentasi yang menarik secara visual sering kali memerlukan penambahan bagan yang mengomunikasikan wawasan data secara efektif. Jika Anda mengembangkan presentasi menggunakan Aspose.Slides untuk .NET, panduan ini akan menunjukkan kepada Anda cara membuat bagan dasar dan menerapkan fitur warna isian terbalik—alat yang ampuh untuk menyorot nilai negatif dalam kumpulan data Anda. Tutorial ini dirancang untuk pengembang yang ingin menyempurnakan presentasi mereka dengan memanfaatkan fitur-fitur Aspose.Slides yang tangguh.
@@ -141,11 +136,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan bagan ke dal
 - **Pembelian**: Beli lisensi langsung melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis dan Lisensi Sementara**: Uji fitur melalui [halaman percobaan](https://releases.aspose.com/slides/net/) atau mendapatkan lisensi sementara di [halaman lisensi](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk bantuan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá egyéni tulajdonságokat PowerPoint fájlokhoz az Aspose.Slides használatával Pythonban
 ## Bevezetés
 A részletes, testreszabott metaadatokat – például szerzői adatokat vagy verziókövetést – igénylő PowerPoint-bemutatók kezelése kihívást jelenthet. **Aspose.Slides Pythonhoz** Leegyszerűsíti ezt azáltal, hogy lehetővé teszi az egyéni dokumentumtulajdonságok zökkenőmentes hozzáadását a PowerPoint-fájlokhoz. Ennek a hatékony könyvtárnak a kihasználásával könnyedén automatizálhatja és testreszabhatja a prezentációkezelési feladatokat.
@@ -122,11 +117,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a követk
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

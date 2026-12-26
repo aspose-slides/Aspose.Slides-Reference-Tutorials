@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint sang HTML bằng Aspose.Slides cho Java
 
 **Làm chủ chuyển đổi bản trình bày: Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho Java**
@@ -182,11 +177,3 @@ Sẵn sàng nâng cao khả năng truy cập bài thuyết trình của bạn? H
 - **Tài liệu:** Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Slides Aspose](https://reference.aspose.com/slides/java/).
 - **Tải xuống:** Nhận thư viện Aspose.Slides mới nhất từ [đây](https://releases.aspose.com/slides/java/).
 - **Mua:** Bạn có quan tâm đến giấy phép đầy đủ không? Truy cập [Mua Aspose](https://purchase.aspose.com/slides) để biết thêm thông tin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

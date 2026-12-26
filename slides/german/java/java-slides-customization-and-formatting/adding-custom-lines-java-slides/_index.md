@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen benutzerdefinierter Linien in Java-Folien
-
 
 ## Einführung in das Hinzufügen benutzerdefinierter Linien in Java-Folien
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Stellen Sie die Linienstärke auf 2 Punkte
 ### Ist es möglich, einer Folie mehrere Zeilen hinzuzufügen?
 
 Ja, Sie können einer Folie mehrere Zeilen hinzufügen, indem Sie die in diesem Tutorial beschriebenen Schritte wiederholen. Jede Zeile kann unabhängig angepasst werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تعديلات مخططات جافا: دليل شامل لاستخدام Aspose.Slides لجافا
 
 في عالم عرض البيانات المتغير باستمرار، تُعدّ المخططات البيانية أدوات أساسية لعرض المعلومات المعقدة بصيغة سهلة الفهم. ومع ذلك، قد يكون تعديل المخططات البيانية الموجودة ضمن العروض التقديمية مهمة شاقة بدون الأدوات المناسبة. وهنا يأتي دور... **Aspose.Slides لـ Java** يُقدم Aspose.Slides طريقة سلسة لتحميل وتعديل وحفظ المخططات في عروضك التقديمية. في هذا البرنامج التعليمي، سنرشدك إلى كيفية استخدام Aspose.Slides لإدارة بيانات المخططات في ملفات PowerPoint بسهولة.
@@ -158,11 +153,3 @@ chart.setType(ChartType.ClusteredCylinder);
 - **يدعم**:للحصول على المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
 
 استمتع بالترميز وتعديل المخططات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildmanipulation med Aspose.Slides för Java: Lägga till och ändra former
 
 ## Introduktion
@@ -193,11 +188,3 @@ Genom att behärska Aspose.Slides för Java kan du automatisera skapande av bild
    - Använd try-catch-block runt din kod för att hantera undantag på ett smidigt sätt och tillhandahålla reservmekanismer.
 2. **Kan jag lägga till anpassade former med Aspose.Slides för Java?**
    - Ja, du kan skapa anpassade former genom att definiera deras koordinater och egenskaper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grote PowerPoint-presentaties onder de knie krijgen: Aspose.Slides voor Python
 
 ## Invoering
@@ -160,11 +155,3 @@ A1: Ja, als de juiste Blob Management Options zijn geconfigureerd, kan Aspose.Sl
 
 **V2: Heb ik een betaalde licentie nodig om deze functies te gebruiken?**
 A2: Een gratis proefperiode biedt volledige functionaliteit. Voor langdurig gebruik kunt u overwegen om een aankoop te overwegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

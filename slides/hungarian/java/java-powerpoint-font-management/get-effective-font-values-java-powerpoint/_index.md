@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony betűtípus-értékek beszerzése Java PowerPointban
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Hibakezelési mechanizmusokat, például try-catch blokkokat valósíthat meg a 
 Igen, az Aspose.Slides lehetővé teszi a betűtípusértékek elérését jelszóval védett prezentációkból, feltéve, hogy megadja a megfelelő hitelesítő adatokat.
 ### Vannak-e korlátozások a lekérhető betűtípus-tulajdonságokra vonatkozóan?
 Az Aspose.Slides kiterjedt lehetőségeket kínál a betűtípus-tulajdonságok lekérésére, lefedve a leggyakoribb formázási szempontokat. Bizonyos speciális vagy speciális betűtípus-funkciók azonban nem feltétlenül érhetők el ezzel a módszerrel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

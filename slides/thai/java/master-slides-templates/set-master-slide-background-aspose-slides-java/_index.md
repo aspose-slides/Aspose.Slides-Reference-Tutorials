@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าพื้นหลังสไลด์หลักด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ pres.save(dataDir + "/SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบ Aspose.Slides [ที่นี่](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวจาก [การออกใบอนุญาต Aspose](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มการสนับสนุน:** เข้าร่วมชุมชนเพื่อรับการสนับสนุนได้ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

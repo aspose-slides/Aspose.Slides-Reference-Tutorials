@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA makrók kinyerése PowerPointból az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ További olvasmányokért és forrásokért:
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes licenc beszerzése az Aspose.Slides-hez](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

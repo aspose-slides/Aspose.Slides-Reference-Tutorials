@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cirkeldiagrammen maken en aanpassen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -192,11 +187,3 @@ Je beheerst nu de basisprincipes van het maken en configureren van cirkeldiagram
    - Gebruik `IsColorVaried` op de `ParentSeriesGroup` om verschillende kleuren voor de plakjes mogelijk te maken.
 3. **Wat moet ik doen als mijn presentatie traag is bij het verwerken van veel grafieken?**
    - Optimaliseer door de complexiteit van de gegevens te verminderen en waar mogelijk grafiekobjecten opnieuw te gebruiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

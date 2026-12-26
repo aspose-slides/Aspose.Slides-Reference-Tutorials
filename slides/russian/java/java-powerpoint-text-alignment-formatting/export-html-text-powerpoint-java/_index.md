@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт HTML-текста в PowerPoint с использованием Java
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Slides поддерживает презентации PowerPoint от Of
 Да, для использования Aspose.Slides в коммерческих приложениях вам необходима действующая лицензия.
 ### Где я могу найти больше примеров и документации по Aspose.Slides?
 Посетите [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) для получения подробных руководств и справок по API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

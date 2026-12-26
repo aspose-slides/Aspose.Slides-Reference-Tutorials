@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Gömülü Yazı Tiplerini Yönetme
 
 ## giriiş
@@ -112,11 +106,3 @@ Aspose.Slides for Java, JDK 8 ve sonraki sürümlerle uyumludur.
 Gömülü yazı tiplerini yönetmek, sunumlarınızın farklı cihazlarda ve platformlarda tutarlı görünmesini sağlar ve gereksiz yazı tiplerini kaldırarak dosya boyutunu küçültmenize yardımcı olur.
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Destek alabilirsiniz [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

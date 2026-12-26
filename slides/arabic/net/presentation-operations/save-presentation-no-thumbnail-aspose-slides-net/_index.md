@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ عرض تقديمي دون إنشاء صورة مصغرة جديدة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -155,11 +150,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions() {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 من خلال استكشاف هذه الموارد، يمكنك تعميق فهمك والاستفادة من Aspose.Slides إلى أقصى حد. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

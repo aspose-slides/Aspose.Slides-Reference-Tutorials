@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj prezentację do pliku PDF chronionego hasłem w Java Slides
-
 
 ## Wprowadzenie do konwersji prezentacji do pliku PDF chronionego hasłem w Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Gratulacje! Udało Ci się przekonwertować prezentację na plik PDF chroniony hasłem przy użyciu Aspose.Slides dla Java.
-
 
 ## Kompletny kod źródłowy do konwersji prezentacji do pliku PDF chronionego hasłem w Java Slides
 
@@ -154,11 +146,3 @@ Tak, możesz zautomatyzować proces konwersji wielu prezentacji do chronionych h
 ### Czy Aspose.Slides for Java nadaje się do użytku komercyjnego?
 
 Tak, Aspose.Slides for Java nadaje się do użytku komercyjnego. Oferuje szereg funkcji do pracy z prezentacjami PowerPoint w aplikacjach Java i jest szeroko stosowany w przemyśle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

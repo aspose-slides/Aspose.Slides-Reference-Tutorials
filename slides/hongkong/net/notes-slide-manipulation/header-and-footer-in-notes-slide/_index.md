@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 管理 Notes 中的頁首和頁尾
-
 
 在當今數位時代，創建引人入勝且資訊豐富的簡報是一項至關重要的技能。作為此過程的一部分，您可能經常需要在筆記幻燈片中添加頁首和頁腳以提供額外的背景和資訊。 Aspose.Slides for .NET 是一個功能強大的工具，可讓您輕鬆管理註解投影片中的頁首和頁尾設定。在本逐步指南中，我們將探討如何使用 Aspose.Slides for .NET 來實現這一點。
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Aspose.Slides for .NET 使用者可以獲得技術支援嗎？
 是的，您可以從 Aspose 社群和專家那裡獲得支持和幫助 [Aspose 支援論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

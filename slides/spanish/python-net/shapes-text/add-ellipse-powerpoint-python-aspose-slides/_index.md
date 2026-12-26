@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar una elipse a una diapositiva de PowerPoint con Aspose.Slides en Python
 
 ## Introducción
@@ -136,11 +131,3 @@ Para profundizar en Aspose.Slides para Python:
 - **Foro de soporte**: [Únete a la comunidad](https://forum.aspose.com/c/slides/11)
 
 Empieza hoy mismo a mejorar tus presentaciones incorporando Aspose.Slides a tu flujo de trabajo. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de tableaux PowerPoint Java
 
 ## Introduction
@@ -68,11 +62,3 @@ Apprenez à définir la première ligne comme en-tête dans les tableaux PowerPo
 Apprenez à mettre en forme du texte dans des tableaux PowerPoint avec Aspose.Slides pour Java. Guide étape par étape avec exemples de code pour les développeurs.
 ### [Créer des tableaux standard dans PowerPoint avec Java](./create-standard-tables-powerpoint-java/)
 Apprenez à créer des tableaux standards dans PowerPoint avec Java et Aspose.Slides. Suivez notre guide détaillé étape par étape pour une expérience fluide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

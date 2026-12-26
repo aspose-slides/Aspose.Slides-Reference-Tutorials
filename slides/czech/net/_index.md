@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uvolnění síly manipulace s prezentacemi a jejich konverze
 
 Vítejte v komplexní kolekci tutoriálů Aspose.Slides pro .NET, kde objevíte umění manipulace s prezentacemi, jejich konverze a zpracování v PowerPointu. Tyto tutoriály slouží jako váš průvodce zvládnutím možností Aspose.Slides a umožňují vám bezproblémově procházet různými aspekty tvorby, přizpůsobení a transformace prezentací. Ať už chcete automatizovat úlohy v PowerPointu, převádět prezentace do různých formátů nebo vylepšovat snímky multimédii, tyto tutoriály poskytují podrobné pokyny, které vám usnadní cestu vývoje.
@@ -22,113 +16,18 @@ Ponořte se do světa konverze prezentací s Aspose.Slides pro .NET. Naučte se,
 ## Manipulace s prezentacemi: Odhalení kouzla dynamických prezentací
 Popusťte uzdu své kreativitě a efektivitě při manipulaci s prezentacemi pomocí Aspose.Slides pro .NET. Prozkoumejte tutoriály, které vás provedou procesem dynamického vytváření, úprav a vylepšování prezentací v PowerPointu programově. Od správy rozvržení a obsahu snímků až po začleňování animací a multimédií vás tyto tutoriály vybaví dovednostmi pro tvorbu poutavých a interaktivních prezentací, které zaujmou vaše publikum.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Zvládnutí tabulek v PowerPointu s Aspose.Slides pro .NET](./tables/)
 Naučte se, jak vytvářet, formátovat a spravovat tabulky v PowerPointu s naším podrobným průvodcem. Vylepšete své prezentace uspořádanými daty a vizuály.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Přidávání obrázků do buněk tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Vytvářejte a formátujte tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Vytvořte standardizované tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Nastavení průhlednosti tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="Vytváření tabulek bez okrajů v prezentacích PowerPointu" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="Vytváření tabulek se svislým textem v prezentacích v PowerPointu" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Základní kategorie tvarů v PowerPointu](./shapes/)
 Naučte se, jak vytvářet a manipulovat s grafy v PowerPointových prezentacích pomocí Aspose.Slides pro .NET. Kompletní tutoriály pro vývojáře všech úrovní dovedností.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Vytváření vlastních tvarů čar v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Přidávání obrázků do slidů PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Vytváření animovaných textových efektů v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Vytvořte skupinové tvary v PowerPointu pomocí Aspose.Slides pro .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Vytváření rámců Zoom v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Vytváření eliptických tvarů s přechodovou výplní v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Vytváření tvarů s dlaždicovou výplní obrázků v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="Vytvoření obdélníkového tvaru s vlastním formátováním čar v PowerPointu" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Vytváření eliptických tvarů v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="Přidávání segmentů do GeometryShape v prezentacích PowerPointu" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Úprava geometrických cest v obrazcích PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="Vytváření a otáčení obdélníkových tvarů v PowerPointu" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="Zarovnání a seskupení tvarů v prezentacích PowerPointu" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Vytvořte dlaždicové pozadí obrázků v PowerPointu pomocí Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tvorba hlavních grafů s Aspose.Slides pro .NET](./charts/)
 Naučte se, jak vytvářet a manipulovat s grafy v PowerPointových prezentacích pomocí Aspose.Slides pro .NET. Kompletní tutoriály pro vývojáře všech úrovní dovedností.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Přizpůsobení barev datových bodů grafu v PowerPointu pomocí Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Vlastní značky obrázků v spojnicových grafech PowerPointu s Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Přidání trendových linií do grafů PowerPointu pomocí Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Úprava grafů v PowerPointu pomocí Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Vytváření seskupených sloupcových grafů pomocí Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Vytváření vlastních sloupcových grafů pomocí Aspose.Slides pro .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Vytvořte koláčový graf v PowerPointu pomocí Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Vytvořte stromovou mapu v PowerPointu pomocí Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Komplexní průvodce formátováním a stylizací](./text/)
 Naučte se, jak přidávat, formátovat a upravovat styl textu v prezentacích v PowerPointu. Osvojte si zarovnání textu, písma a efekty pro vytváření působivých snímků.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Vytváření textových sloupců v PowerPointu pomocí Aspose.Slides pro .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Animace textu po písmenech v PowerPointu s Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Vytvářejte prezentace v PowerPointu s textovým polem v Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Vytvořte text s efekty vnitřního stínu v PowerPointu v Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Otáčení názvů a popisků grafů v PowerPointu s Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="Vytváření prezentací v PowerPointu s formátovaným textem" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Vytváření formátovaných textových polí v PowerPointu pomocí Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Vytváření víceúrovňových odrážek v PowerPointu pomocí Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="Vytváření vlastních odrážek v prezentacích PowerPointu" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Centrování textu v PowerPointových slidech pomocí Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Vytváření svislého textu v PowerPointu pomocí Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Přidávání textu se stínovými efekty v PowerPointu pomocí Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Výukové programy Aspose.Slides pro .NET
 ### [Začínáme](./getting-started/)
 Začněte svou cestu s Aspose.Slides pro .NET s našimi komplexními návody pro začátečníky. Naučte se, jak nainstalovat, nastavit licencování a programově vytvářet své první prezentace. Ideální pro vývojáře, kteří s automatizací PowerPointu začínají!
@@ -216,11 +115,3 @@ Pracujte s makry VBA v PowerPointu a automatizujte prezentační úlohy pomocí 
 Spravujte vlastnosti a metadata dokumentů v PowerPointu pomocí Aspose.Slides pro .NET. Naučte se číst, psát a využívat metadata prezentací pro lepší správu dokumentů.
 ### [Dávkové zpracování](./batch-processing/)
 Zpracujte efektivně více souborů PowerPoint s Aspose.Slides pro .NET. Naše tutoriály demonstrují hromadnou konverzi, automatizované pracovní postupy a techniky zpracování velkoobjemových prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

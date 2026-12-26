@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Programové vytváření prezentací v PowerPointu s Aspose.Slides pro Javu
 
 ## Zavedení
@@ -182,11 +177,3 @@ Pro další zkoumání zvažte ponoření se do dalších funkcí, jako je přid
 - **Bezplatná zkušební verze:** Experimentujte s funkcemi pomocí [bezplatná zkušební verze](https://releases.aspose.com/slides/java/).
 - **Dočasná licence:** Požádejte o dočasnou licenci na [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Zapojte se do diskuse nebo vyhledejte pomoc [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

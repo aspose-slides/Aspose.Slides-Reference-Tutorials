@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder aux formats de mise en page dans les diapositives Java
-
 
 ## Introduction aux formats de mise en page Access dans les diapositives Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Accéder à la première 
 ```
 
 Vous pouvez ensuite utiliser le `IFillFormat` et `ILineFormat` méthodes comme indiqué dans les réponses précédentes pour modifier les formats de remplissage et de ligne de la forme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

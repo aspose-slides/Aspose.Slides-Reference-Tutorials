@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till videobildruta i PowerPoint
 
 ## Introduktion
@@ -68,11 +62,3 @@ Du kan anpassa videobildrutans dimensioner och koordinater genom att ändra para
 Ja, du kan ställa in uppspelningsläge och volym för videobildrutan enligt dina önskemål.
 ### Var kan jag hitta mer support och resurser för Aspose.Slides?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för hjälp, dokumentation och stöd från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

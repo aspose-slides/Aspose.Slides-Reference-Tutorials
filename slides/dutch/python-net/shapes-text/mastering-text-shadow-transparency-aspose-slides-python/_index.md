@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pas de transparantie van tekstschaduw aan in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -150,11 +145,3 @@ Experimenteer verder met andere effecten in Aspose.Slides of integreer deze func
 - **Tijdelijke licentie**: Koop er hier een: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 
 Deze handleiding helpt je om je PowerPoint-presentaties effectief te verbeteren met Aspose.Slides voor Python. Maak eenvoudig verbluffende beelden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

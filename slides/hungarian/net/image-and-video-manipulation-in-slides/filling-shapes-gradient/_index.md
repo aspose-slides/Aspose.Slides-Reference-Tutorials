@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lenyűgöző színátmenetek létrehozása PowerPointban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -81,11 +75,3 @@ V: Igen, hozzáférhet egy ingyenes próbaverzióhoz [itt](https://releases.aspo
 A: Kérjen segítséget és lépjen kapcsolatba a közösséggel a következő oldalon: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### K: Vásárolhatok ideiglenes licencet az Aspose.Slides for .NET-hez?
 V: Természetesen szerezhet ideiglenes jogosítványt. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

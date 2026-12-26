@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة في نهاية عرض تقديمي آخر في موضع محدد
 
 ## مقدمة
@@ -83,11 +77,3 @@ if (srcPres != null) srcPres.dispose();
 بالنسبة للعروض التقديمية الكبيرة، تأكد من إدارة الذاكرة بكفاءة من خلال التخلص من العروض التقديمية بشكل صحيح والتفكير في استخدام ميزات Aspose المتقدمة للتعامل مع الملفات الكبيرة.
 ### هل يمكنني تخصيص الشرائح المستنسخة؟
 بالتأكيد. بعد الاستنساخ، يمكنك تعديل الشرائح باستخدام Aspose.Slides لواجهة برمجة تطبيقات Java الشاملة لتناسب احتياجاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

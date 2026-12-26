@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte si vlastní tvary hvězd v PowerPointu pomocí Aspose.Slides pro Javu
 ## Zavedení
 Vytváření vizuálně poutavých prezentací v PowerPointu často zahrnuje vlastní tvary, které upoutají pozornost a efektivně sdělí vaše sdělení. Pokud chcete do svých snímků pomocí Javy začlenit unikátní cesty ve tvaru hvězdy, tento tutoriál vás provede tímto procesem s využitím výkonné knihovny Aspose.Slides.
@@ -164,11 +159,3 @@ A3: Procházejte snímky pomocí `pres.getSlides()` a stejnou logiku aplikujte p
 
 **Q4: Jak mohu změnit barvu tvaru hvězdy?**
 A4: Po vytvoření tvaru použijte nastavení formátu výplně v Aspose.Slides k přizpůsobení barev a stylů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

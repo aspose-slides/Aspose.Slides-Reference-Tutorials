@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить цифровую подпись в презентации PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -175,11 +170,3 @@ class SecurePPTWithSignature(SecurePPTWithSignature):
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Внедрение цифровых подписей с помощью Aspose.Slides для Python — это простой способ повысить безопасность и целостность ваших презентаций PowerPoint. Исследуйте, интегрируйте и защитите свои документы сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

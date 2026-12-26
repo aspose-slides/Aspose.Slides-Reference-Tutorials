@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق التعبئة المتدرجة على الأشكال باستخدام Aspose.Slides لـ .NET
 
 يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية في عالمنا الرقمي اليوم. سواء كنت تُحضّر شرائح لاجتماعات عمل أو لأغراض تعليمية، فإن إضافة تدرجات لونية تُحسّن من أشكال PowerPoint الخاصة بك من عادية إلى استثنائية. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Slides for .NET لتطبيق تدرجات لونية على شكل بيضاوي في عرض تقديمي على PowerPoint.
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية مذهلة اليوم من خلال الاستفادة من قوة Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

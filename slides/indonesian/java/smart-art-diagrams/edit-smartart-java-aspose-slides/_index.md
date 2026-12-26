@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengedit SmartArt di Java Menggunakan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -215,11 +210,3 @@ Anda kini telah menguasai cara memuat, melintasi, memodifikasi, dan menyimpan pr
 - **Unduh:** [Dapatkan Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - **Pembelian:** [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Akuisisi Lisensi:** [Opsi Lisensi Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

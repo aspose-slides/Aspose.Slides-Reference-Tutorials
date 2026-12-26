@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のグラフカスタマイズをマスターする: ステップバイステップガイド
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Slides for Python を使って PowerPoint のグラフを作成、カス�
    - 使用 `pip install aspose.slides` 環境に追加します。
 2. **このライブラリを他の種類のチャートでも使用できますか?**
    - はい、Aspose.Slides はさまざまなグラフ タイプをサポートしています。詳細については、ドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

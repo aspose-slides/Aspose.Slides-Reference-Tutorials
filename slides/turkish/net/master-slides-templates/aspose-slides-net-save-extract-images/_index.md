@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile Sunum Yönetiminde Ustalaşma: PowerPoint Dosyalarından Görüntüleri Kaydetme ve Çıkarma
 
 ## giriiş
@@ -168,11 +163,3 @@ Yeni edindiğiniz bilgileri eyleme geçirmeye hazır mısınız? Bugün Aspose.S
 - **Destek**: Ek yardım için şu adresten bize ulaşın: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile yolculuğunuza bugün başlayın ve sunumlarınızı yönetme biçiminizi kökten değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Embed Large Videos in PowerPoint Using Aspose.Slides for .NET
 
 ## Introduction
@@ -161,11 +156,3 @@ As next steps, explore other features like slide transitions or integrating clou
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to create engaging, multimedia-rich presentations today with Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

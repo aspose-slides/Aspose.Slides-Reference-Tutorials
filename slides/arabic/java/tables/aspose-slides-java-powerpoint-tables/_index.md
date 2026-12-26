@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء الجداول وتخصيصها في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في بيئة اليوم الرقمية سريعة التطور، يُعدّ إنشاء عروض تقديمية ديناميكية بسرعة أمرًا بالغ الأهمية للمحترفين في مختلف القطاعات. تُحسّن إضافة الجداول وضوح البيانات بشكل ملحوظ في كلٍّ من تقارير الأعمال والعروض التقديمية التعليمية. مع ذلك، قد يستغرق إدراج الجداول وتنسيقها يدويًا في PowerPoint وقتًا طويلاً. يستخدم هذا البرنامج التعليمي Aspose.Slides لجافا لأتمتة إنشاء الجداول وتخصيصها في عروض PowerPoint التقديمية، مما يوفر لك وقتًا وجهدًا كبيرين.
@@ -199,11 +194,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 - "Aspose.Slides لـ Java"
 - "إنشاء جداول PowerPoint"
 - "تخصيص عروض PowerPoint برمجيًا"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

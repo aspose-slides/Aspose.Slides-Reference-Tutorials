@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn quản lý bảng PowerPoint với Aspose.Slides cho Java
 
 Khám phá cách làm việc hiệu quả với các bảng trong bài thuyết trình PowerPoint với hướng dẫn Java Aspose.Slides toàn diện của chúng tôi. Các hướng dẫn từng bước này hướng dẫn bạn cách tạo bảng, định dạng ô và đường viền, hợp nhất ô, áp dụng kiểu và điền dữ liệu vào bảng theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho các tác vụ thao tác bảng phổ biến, giúp bạn xây dựng các ứng dụng hiệu quả hơn có thể trình bày dữ liệu dạng bảng rõ ràng và chuyên nghiệp trong bài thuyết trình của bạn.
@@ -74,11 +69,3 @@ Tìm hiểu cách cập nhật bảng PowerPoint theo chương trình bằng Asp
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

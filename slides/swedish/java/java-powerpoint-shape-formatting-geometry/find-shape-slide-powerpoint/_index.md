@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitta form i bilden
 
 ## Introduktion
@@ -92,11 +86,3 @@ Ja, Aspose.Slides stöder olika filformat inklusive .ppt, .pptx, .odp och fler.
 Ja, du kan få en gratis provperiod från [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides?
 Du kan hitta stöd på [Aspose Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

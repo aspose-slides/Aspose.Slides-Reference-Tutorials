@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy thư mục phông chữ trong Python bằng Aspose.Slides: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -144,11 +139,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách lấy thư 
 - **Ủng hộ**: [Tham gia Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để quản lý thư mục phông chữ hiệu quả bằng Aspose.Slides for Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

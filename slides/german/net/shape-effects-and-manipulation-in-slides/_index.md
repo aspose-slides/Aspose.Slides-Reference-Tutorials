@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeffekte und Manipulation in Folien
-
 
 ## Einführung
 
@@ -71,11 +64,3 @@ Erfahren Sie, wie Sie Ihre Präsentationsfolien durch Anpassen der Verbindungsli
 Verbessern Sie Ihre Präsentationsfähigkeiten, indem Sie lernen, wie Sie mit Aspose.Slides Formen mithilfe von Konnektoren in Präsentationsfolien verbinden. Verbessern Sie noch heute Ihr visuelles Storytelling!
 ### [Verbinden von Formen mithilfe der Verbindungsstelle in Präsentationsfolien mit Aspose.Slides](./connecting-shape-using-connection-site/)
 Verbessern Sie Ihre Präsentationsfähigkeiten, indem Sie lernen, wie Sie mit Aspose.Slides Formen mithilfe von Verbindungsstellen in Präsentationsfolien verbinden. Folgen Sie unserer ausführlichen Anleitung und den Codebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

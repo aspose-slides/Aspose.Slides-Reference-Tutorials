@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaméret és PDF exportálási beállítások elsajátítása az Aspose.Slides .NET-ben
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Most már elsajátítottad a prezentációs diák méretének beállítását é
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

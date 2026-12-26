@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementar o fallback de fonte Aspose.Slides em Python: um guia completo
 
 ## Introdução
@@ -151,11 +146,3 @@ Em seguida, explore outros recursos do Aspose.Slides para aprimorar ainda mais s
 - **Teste grátis**: [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

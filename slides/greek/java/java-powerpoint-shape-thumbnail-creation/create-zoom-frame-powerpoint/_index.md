@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πλαισίου ζουμ στο PowerPoint
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ try {
 Απολύτως! Μπορείτε να προσθέσετε προσαρμοσμένες εικόνες στα Zoom Frames διαβάζοντας αρχεία εικόνας και προσθέτοντάς τα στην παρουσίαση.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Μπορείτε να βρείτε αναλυτική τεκμηρίωση και παραδείγματα στο [Σελίδα τεκμηρίωσης Aspose.Slides για Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

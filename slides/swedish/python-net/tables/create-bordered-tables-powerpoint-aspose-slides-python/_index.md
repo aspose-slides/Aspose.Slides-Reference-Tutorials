@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och formaterar kantade tabeller i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -167,11 +162,3 @@ A5: Ja, du kan ställa in individuella bredder med hjälp av `border_top.width`,
 - **Köpa**Säkra en licens genom [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Testfunktioner med en [Gratis provlicens](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: Erhålla en tillfällig
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

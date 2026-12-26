@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken en aanpassen van grafieken in Java-dia's onder de knie krijgen met Aspose.Slides
 
 Ontgrendel de kracht van datavisualisatie door het maken en aanpassen van diagrammen onder de knie te krijgen met Aspose.Slides voor Java. Deze uitgebreide tutorial begeleidt je bij het maken, configureren en opslaan van diagrammen in PowerPoint-dia's om je data aantrekkelijk en inzichtelijk te maken.
@@ -219,11 +214,3 @@ Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossing
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

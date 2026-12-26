@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-advanced-paragraph-font-properties/render-with-fallback-font-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render with Fallback Font in Java PowerPoint
 
 ## Introduction
@@ -96,11 +90,3 @@ Fallback fonts are alternative fonts used when the specified font is not availab
 Yes, you can add multiple fallback rules to handle different Unicode ranges and fonts.
 ### Where can I get support for Aspose.Slides?
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

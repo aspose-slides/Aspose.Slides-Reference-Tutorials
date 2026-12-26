@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi trình bày Java Slides
-
 
 Bạn đã sẵn sàng để đắm mình vào thế giới chuyển đổi bản trình bày slide Java chưa? Với sức mạnh của Aspose.Slides for Java trong tầm tay, bạn sắp bắt đầu một hành trình giúp bạn chuyển đổi bản trình bày của mình một cách dễ dàng. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn các bước thiết yếu và cung cấp cho bạn những hiểu biết có giá trị để thành thạo nghệ thuật chuyển đổi bản trình bày slide Java.
 
@@ -95,11 +88,3 @@ Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang định dạ
 Chuyển đổi bản trình bày PowerPoint sang định dạng SWF trong Java bằng Aspose.Slides. Làm theo hướng dẫn từng bước của chúng tôi với mã nguồn để chuyển đổi liền mạch.
 ### [Chuyển đổi sang PDF với Cập nhật tiến trình trong Java Slides](./convert-pdf-progress-update-java-slides/)
 Chuyển đổi PowerPoint sang PDF với Progress Updates trong Java bằng Aspose.Slides for Java. Hướng dẫn từng bước với mã nguồn và theo dõi tiến trình để chuyển đổi liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบการเติมหัวข้อย่อยใน SmartArt โดยใช้ Java
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Slides ช่วยให้คุณสามารถปรับแต
 ใช่ คุณสามารถทดลองใช้งานฟีเจอร์ของ Aspose.Slides ได้ด้วยการทดลองใช้ฟรี เพียงดาวน์โหลดจาก [เว็บไซต์](https://releases.aspose.com/slides/java/) และเริ่มออกสำรวจ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 หากมีคำถามหรือต้องการความช่วยเหลือ สามารถเข้าไปที่ฟอรัม Aspose.Slides ได้ที่ [ลิงค์นี้](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le proprietà personalizzate dei documenti in Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -175,11 +170,3 @@ Per una produttività ancora maggiore, valuta la possibilità di esplorare funzi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida completa, sarai pronto a padroneggiare le proprietà personalizzate dei documenti in Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

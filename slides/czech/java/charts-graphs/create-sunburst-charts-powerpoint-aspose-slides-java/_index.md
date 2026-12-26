@@ -75,11 +75,6 @@ url: /cs/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat Sunburst chart do PowerPointu pomocí Aspose (Java)
 
 ## Úvod
@@ -287,17 +282,8 @@ A: Navštivte [Aspose fórum](https://forum.aspose.com/c/slides/11) nebo si pros
 **Testováno s:** Aspose.Slides pro Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak přidat grafy do PowerPointu pomocí Aspose.Slides pro Java: krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animace grafů v PowerPointu pomocí Aspose.Slides pro Java – průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Vytvoření grafu v Javě s Aspose.Slides – přidání a validace grafů](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

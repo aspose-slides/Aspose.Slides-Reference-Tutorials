@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Grid PowerPoint dengan Aspose.Slides Python: Panduan Langkah demi Langkah
 ## Perkenalan
 Apakah Anda ingin terbebas dari batasan spasi default di slide PowerPoint? Mencapai properti grid yang optimal dapat meningkatkan presentasi Anda secara signifikan, membuatnya lebih berdampak dan profesional. Tutorial ini akan memandu Anda mengoptimalkan properti grid slide menggunakan Aspose.Slides untuk Python.
@@ -120,11 +115,3 @@ Siap untuk mencobanya? Terapkan teknik-teknik ini dan lihat perubahannya pada sl
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 Manfaatkan sumber daya ini untuk meningkatkan penguasaan presentasi PowerPoint Anda dengan Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

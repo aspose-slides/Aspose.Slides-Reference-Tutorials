@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ข้อมูลสไตล์ข้อความที่มีประสิทธิภาพใน Java PowerPoint
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ try {
 ใช่ Aspose.Slides สำหรับ Java มี API ที่ครอบคลุมสำหรับการจัดการรูปแบบข้อความผ่านโปรแกรม ช่วยให้สามารถสร้างเนื้อหาแบบไดนามิกได้
 ### ฉันสามารถขอความช่วยเหลือจากที่ไหนหากพบปัญหาขณะใช้ Aspose.Slides สำหรับ Java?
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) หากต้องการการสนับสนุนจากชุมชน หรือติดต่อทีมงานด้านเทคนิคของ Aspose เพื่อรับความช่วยเหลือโดยตรง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

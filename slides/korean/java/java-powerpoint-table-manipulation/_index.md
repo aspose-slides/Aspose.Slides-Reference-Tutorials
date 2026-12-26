@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 테이블 조작
 
 ## 소개
@@ -68,11 +62,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 표의 첫 번째 행을 머�
 Aspose.Slides for Java를 사용하여 PowerPoint 표 안의 텍스트 서식을 지정하는 방법을 알아보세요. 개발자를 위한 코드 예제가 포함된 단계별 가이드입니다.
 ### [Java를 사용하여 PowerPoint에서 표준 표 만들기](./create-standard-tables-powerpoint-java/)
 Aspose.Slides를 사용하여 Java로 PowerPoint에서 표준 표를 만드는 방법을 알아보세요. 원활한 사용을 위해 자세하고 단계별 가이드를 따르세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

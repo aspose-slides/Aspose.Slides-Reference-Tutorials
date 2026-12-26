@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spreidingsdiagrammen maken en aanpassen in PowerPoint met behulp van Python en Aspose.Slides
 
 Het maken van visueel aantrekkelijke presentaties is cruciaal voor het effectief overbrengen van datagedreven inzichten. Met de opkomst van datavisualisatie is het integreren van dynamische grafieken, zoals spreidingsdiagrammen, in uw presentaties nog nooit zo eenvoudig geweest met tools zoals Aspose.Slides voor Python. Deze tutorial begeleidt u bij het maken en aanpassen van spreidingsdiagrammen in PowerPoint-presentaties met Python.
@@ -203,11 +198,3 @@ In deze tutorial heb je geleerd hoe je spreidingsdiagrammen in PowerPoint kunt m
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze tutorial te volgen, bent u goed op weg om dynamische en visueel aantrekkelijke presentaties te maken met Python en Aspose.Slides. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

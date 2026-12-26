@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportowanie PowerPoint PPTX do niestandardowego SVG przy użyciu Aspose.Slides dla Java: przewodnik krok po kroku
 
 W dzisiejszym cyfrowym krajobrazie prezentacje często wymagają formatów wykraczających poza tradycyjne. Niezależnie od tego, czy chodzi o rozwój sieci, czy wizualizację danych, niestandardowe eksporty SVG mogą znacznie poprawić atrakcyjność wizualną i funkcjonalność. Ten przewodnik pokaże Ci, jak eksportować slajdy programu PowerPoint jako pliki SVG z precyzyjną kontrolą nad formatowaniem przy użyciu Aspose.Slides for Java.
@@ -173,11 +168,3 @@ Niestandardowe eksporty SVG służą różnym praktycznym celom:
 Podczas pracy ze złożonymi prezentacjami PowerPoint:
 - **Optymalizacja zasobów**: Efektywnie zarządzaj zasobami, aby zapewnić płynną pracę i uniknąć problemów z pamięcią.
 - **Efektywne praktyki kodowania**: Napisz wydajny kod, aby zminimalizować czas przetwarzania i wykorzystanie zasobów podczas eksportowania plików SVG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

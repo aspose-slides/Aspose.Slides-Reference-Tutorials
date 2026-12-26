@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ένα ορθογώνιο σχήμα γεμάτο με μια εικόνα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων PowerPoint είναι απαραίτητη στο σημερινό ψηφιακό τοπίο, όπου η προσέλκυση της προσοχής του κοινού σας μπορεί να επηρεάσει σημαντικά την αποτελεσματικότητα του μηνύματός σας. Είτε προετοιμάζεστε για επαγγελματικές συναντήσεις είτε για εκπαιδευτικές διαλέξεις, η προσθήκη γραφικών όπως σχήματα γεμάτα εικόνα σε διαφάνειες μπορεί να τις κάνει πιο ελκυστικές και αξέχαστες. Αυτό το σεμινάριο θα σας καθοδηγήσει στην προσθήκη ενός ορθογωνίου σχήματος γεμισμένου με εικόνα χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [Δωρεάν δοκιμή και προσωρινές άδειες χρήσης](https://releases.aspose.com/slides/net/)
 
 Για περαιτέρω υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

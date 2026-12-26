@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afbeeldingen toevoegen aan PowerPoint-tabellen met Aspose.Slides en Python
 ## Invoering
 Verbeter je PowerPoint-presentaties door afbeeldingen in tabelcellen te integreren met Aspose.Slides voor Python. Deze tutorial begeleidt je bij het toevoegen van een afbeelding in een tabelcel in een PowerPoint-dia, zodat je dynamische en visueel aantrekkelijke dia's kunt maken.
@@ -132,11 +127,3 @@ Je hebt geleerd hoe je afbeeldingen in tabelcellen in PowerPoint kunt toevoegen 
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

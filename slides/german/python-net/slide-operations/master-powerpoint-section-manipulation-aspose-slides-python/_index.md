@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effiziente PowerPoint-Abschnittsverwaltung mit Aspose.Slides in Python
 
 Entdecken Sie, wie Sie Abschnitte in PowerPoint-Präsentationen mit Aspose.Slides für Python mühelos verwalten. Diese ausführliche Anleitung behandelt das Laden, Neuordnen, Entfernen, Hinzufügen, Umbenennen von Abschnitten und das effektive Speichern Ihrer Präsentation.
@@ -156,11 +151,3 @@ A5: Stellen Sie sicher, dass die Abschnittsindizes korrekt referenziert sind. De
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um PowerPoint-Abschnitte mit Aspose.Slides in Python zu bearbeiten. Setzen Sie diese Lösungen noch heute in Ihren Projekten ein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

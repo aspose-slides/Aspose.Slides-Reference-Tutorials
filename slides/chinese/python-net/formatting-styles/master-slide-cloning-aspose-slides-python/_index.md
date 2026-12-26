@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 掌握幻灯片克隆和自定义
 
 欢迎阅读使用 Aspose.Slides for Python 设置幻灯片大小和克隆幻灯片的权威指南！如果您在复制演示文稿幻灯片时难以保持一致的幻灯片尺寸，本教程将向您展示如何做到这一点。利用 Aspose.Slides，您可以确保克隆的幻灯片在尺寸上与源幻灯片完美匹配，从而在任何 PowerPoint 自动化任务中提供无缝的体验。
@@ -185,11 +180,3 @@ A5：很多库可以很好地协同工作。例如，在将数据插入幻灯片
 - **免费试用：** [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa diagram i Java Slides
-
 
 Är du redo att utnyttja kraften i dynamiska diagram i dina Java-bilder? Med Aspose.Slides för Java kan du enkelt skapa fängslande diagram. Den här omfattande guiden tar dig igenom de viktigaste stegen, från installation till perfektion av diagram.
 
@@ -43,11 +36,3 @@ Lär dig hur du skapar punktdiagram i Java med Aspose.Slides. Steg-för-steg-gui
 Lär dig hur du anpassar diagram i Java Slides med Aspose.Slides för Java. Utforska alternativ för andra plottar och förbättra dina presentationer.
 ### [Trädkarta i Java-presentationer](./tree-map-chart-java-slides/)
 Skapa träddiagram i Java Slides med Aspose.Slides för Java. Steg-för-steg-guide med källkod för att visualisera hierarkiska data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

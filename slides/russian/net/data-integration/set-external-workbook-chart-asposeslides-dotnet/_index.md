@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить внешнюю рабочую книгу для диаграммы в Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -183,11 +178,3 @@ Aspose.Slides для .NET — это мощная библиотека, кото
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этими ресурсами вы хорошо подготовлены к использованию всего потенциала Aspose.Slides в своих .NET проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

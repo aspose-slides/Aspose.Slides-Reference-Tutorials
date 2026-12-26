@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar el formato de texto de las tablas de PowerPoint con Python y Aspose.Slides
 ## Introducción
 ¿Cansado de ajustar manualmente el formato de texto en las tablas de tus presentaciones de PowerPoint? Cambiar el tamaño de fuente, alinear el texto o configurar la alineación vertical puede llevar mucho tiempo y generar errores. En este tutorial, exploraremos cómo automatizar el formato de texto en columnas específicas de una tabla con Aspose.Slides para Python, una potente biblioteca que simplifica estas tareas con precisión.
@@ -133,11 +128,3 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere sumergirs
    - Aspose.Slides está diseñado para presentaciones de PowerPoint; considere usar Aspose.Cells para tareas relacionadas con Excel.
 4. **¿Cómo puedo manejar tablas grandes de manera eficiente con Aspose.Slides?**
    - Procese datos en fragmentos y optimice el uso de recursos cerrando objetos rápidamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

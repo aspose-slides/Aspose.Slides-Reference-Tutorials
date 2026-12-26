@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握簡報管理：從 PowerPoint 檔案中儲存和擷取影像
 
 ## 介紹
@@ -168,11 +163,3 @@ foreach (IPPImage img in slide.Images)
 - **支援**：如需更多協助，請聯繫 [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides 之旅，徹底改變您管理簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

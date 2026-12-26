@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में बाहरी संसाधन से SVG ऑब्जेक्ट से छवि जोड़ें
-
 
 ## जावा स्लाइड्स में बाहरी संसाधन से SVG ऑब्जेक्ट से छवि जोड़ने का परिचय
 
@@ -126,11 +119,3 @@ Aspose.Slides for Java विभिन्न SVG प्रारूपों क
 ### क्या मैं स्लाइडों में जोड़े गए SVG चित्रों पर एनिमेशन लागू कर सकता हूँ?
 
 हां, आप गतिशील प्रस्तुतियाँ बनाने के लिए Aspose.Slides का उपयोग करके अपनी स्लाइडों में SVG छवियों पर एनिमेशन लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

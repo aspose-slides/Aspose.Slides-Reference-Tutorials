@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diákban hozzáadott diagramelrendezés validálása
-
 
 ## Bevezetés a diagram elrendezésének validálásába az Aspose.Slides Java-ban
 
@@ -105,12 +98,3 @@ Igen, testreszabhatja a diagram adatait adatsorok, kategóriák és értékek ho
 ### Mi van, ha más diagramtulajdonságokat is módosítani szeretnék?
 
 Különböző diagramtulajdonságokhoz férhetsz hozzá, és testreszabhatod azokat az igényeid szerint. Az Aspose.Slides dokumentációjában átfogó információkat találsz a diagramkezelésről.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

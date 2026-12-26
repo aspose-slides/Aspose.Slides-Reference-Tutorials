@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk az egyéni prompt szöveget PowerPoint diákban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Javasoljuk, hogy próbáld ki most a saját PowerPoint-diáid szerkesztését! H
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

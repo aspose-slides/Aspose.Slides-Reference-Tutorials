@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الخطوط وحفظها من عروض PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ with open("YOUR_OUTPUT_DIRECTORY/" + fonts[0].font_name + ".ttf", "wb") as f:
 - [احصل على الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون جاهزًا للتعمق أكثر في عالم معالجة PowerPoint باستخدام Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

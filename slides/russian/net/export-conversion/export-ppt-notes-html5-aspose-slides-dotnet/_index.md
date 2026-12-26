@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать презентации с примечаниями в HTML5 с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -174,11 +169,3 @@ pres.Save(resultPath, SaveFormat.Html5, options);
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Удачного кодирования и презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

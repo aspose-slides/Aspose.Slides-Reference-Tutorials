@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Dateiverwaltung und Formmanipulation in Java mit Aspose.Slides
 
 ## Einführung
@@ -212,11 +207,3 @@ Verwenden `File.exists()` um zu prüfen, ob ein Verzeichnis existiert, dann verw
 
 **F3: Was passiert, wenn ich vergesse, ein Präsentationsobjekt in Aspose.Slides zu entsorgen?**
 Das Vergessen der Entsorgung kann zu Speicherlecks und ineffizienter Ressourcennutzung führen und die Anwendungsleistung beeinträchtigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

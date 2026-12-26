@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションからメディアファイルをHTMLにエクスポート
-
 
 このチュートリアルでは、Aspose.Slides for .NET を使用して、プレゼンテーションからメディアファイルを HTML にエクスポートする手順を詳しく説明します。Aspose.Slides は、PowerPoint プレゼンテーションをプログラムで操作できる強力な API です。このガイドを読み終える頃には、プレゼンテーションを簡単に HTML 形式に変換できるようになります。さあ、始めましょう！
 
@@ -92,11 +85,3 @@ A4: Asposeフォーラムでサポートを見つけたり質問したりでき�
 A5: ライセンスは以下から購入できます。 [このリンク](https://purchase。aspose.com/buy).
 
 このチュートリアルを完了すると、Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションからメディアファイルを HTML にエクスポートできるようになります。マルチメディアを駆使したプレゼンテーションをオンラインで共有しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

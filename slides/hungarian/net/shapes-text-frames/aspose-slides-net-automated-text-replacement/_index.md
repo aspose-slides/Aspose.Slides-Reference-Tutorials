@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegcsere automatizálása PowerPoint diákban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ További felfedezésért és a speciális funkciókért:
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Használja ki az automatizálás erejét az Aspose.Slides for .NET segítségével, és alakítsa át prezentációi kezelését még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

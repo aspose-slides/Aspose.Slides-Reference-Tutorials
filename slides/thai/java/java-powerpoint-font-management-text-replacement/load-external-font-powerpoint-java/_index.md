@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดฟอนต์ภายนอกใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -71,11 +65,3 @@ finally
 ตราบใดที่ไฟล์ฟอนต์อยู่ในรูปแบบ TrueType (.ttf) และมีขนาดที่เหมาะสม คุณก็จะโหลดได้สำเร็จ
 ### การโหลดฟอนต์ภายนอกจะส่งผลต่อความเข้ากันได้ของงานนำเสนอกับ PowerPoint เวอร์ชันต่างๆ หรือไม่
 ไม่ การนำเสนอจะยังสามารถใช้งานร่วมกับ PowerPoint เวอร์ชันต่างๆ ได้ตราบเท่าที่มีการฝังหรือโหลดแบบอักษรไว้ภายนอก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

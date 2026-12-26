@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint でのグラフ操作の習得
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Slides を使用する場合:
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides .NET を使用して、PowerPoint でのグラフ操作をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

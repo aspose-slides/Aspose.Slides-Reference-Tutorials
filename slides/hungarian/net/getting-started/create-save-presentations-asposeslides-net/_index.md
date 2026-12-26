@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és menthet el egy prezentációt az Aspose.Slides .NET használatával?
 
 ## Bevezetés
@@ -148,11 +143,3 @@ A: Megoldásokért tekintse meg a dokumentációt és a közösségi fórumokat,
 - **Licenc vásárlása:** Vásároljon licencet éles használatra itt: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Próbáljon ki egy ingyenes próbaverziót:** Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Aspose próbák](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély:** Kérjen ideiglenes engedélyt a [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić efekty przejścia na slajdzie w Aspose.Slides dla .NET
-
 
 W świecie dynamicznych i angażujących prezentacji przejścia wizualne odgrywają kluczową rolę. Aspose.Slides for .NET zapewnia potężną i wszechstronną platformę do tworzenia prezentacji z oszałamiającymi efektami przejścia. W tym przewodniku krok po kroku pokażemy, jak ustawić efekty przejścia na slajdach za pomocą Aspose.Slides for .NET, zmieniając swoje prezentacje w urzekające arcydzieła.
 
@@ -124,11 +117,3 @@ Szczegółową dokumentację i dostęp do społeczności wsparcia można znaleź
 ### 5. Czy jest dostępna bezpłatna wersja próbna Aspose.Slides dla .NET?
 
 Tak, możesz wypróbować Aspose.Slides dla .NET, pobierając bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

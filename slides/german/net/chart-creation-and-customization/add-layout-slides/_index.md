@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layoutfolien zur Präsentation hinzufügen
-
 
 Im digitalen Zeitalter ist die Erstellung einer wirkungsvollen Präsentation unerlässlich. Eine gut strukturierte und optisch ansprechende Präsentation vermittelt Ihre Botschaft effektiv. Aspose.Slides für .NET ist ein leistungsstarkes Tool, mit dem Sie im Handumdrehen beeindruckende Präsentationen erstellen können. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET Layoutfolien zu Ihrer Präsentation hinzufügen. Wir unterteilen den Prozess in leicht verständliche Schritte, um sicherzustellen, dass Sie die Konzepte gründlich verstehen. Los geht's!
 
@@ -112,11 +105,3 @@ Sie können eine temporäre Lizenz erhalten, indem Sie [dieser Link](https://pur
 
 ### Wo kann ich Support oder Hilfe zu Aspose.Slides für .NET erhalten?
 Wenn Sie Fragen haben oder Hilfe benötigen, können Sie das Aspose.Slides für .NET-Forum unter besuchen. [Aspose Community Forum](https://forum.aspose.com/). Die Community ist aktiv und hilfsbereit bei der Beantwortung von Benutzeranfragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

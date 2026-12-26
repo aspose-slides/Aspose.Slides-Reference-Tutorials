@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό διαφανειών με το Aspose.Slides για Java: Προσθήκη και τροποποίηση σχημάτων
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ class ModifyShapeProperties {
    - Χρησιμοποιήστε μπλοκ try-catch γύρω από τον κώδικά σας για να διαχειριστείτε τις εξαιρέσεις με ομαλό τρόπο και να παρέχετε μηχανισμούς εφεδρείας.
 2. **Μπορώ να προσθέσω προσαρμοσμένα σχήματα χρησιμοποιώντας το Aspose.Slides για Java;**
    - Ναι, μπορείτε να δημιουργήσετε προσαρμοσμένα σχήματα ορίζοντας τις συντεταγμένες και τις ιδιότητές τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET での変更可能なハイパーリンクの作成
-
 
 現代のソフトウェア開発の世界では、インタラクティブなハイパーリンクを備えた動的なプレゼンテーションを作成することが、視聴者の関心を引き付ける上で不可欠です。Aspose.Slides for .NETは、変更可能なハイパーリンクの作成を含む、PowerPointプレゼンテーションの操作とカスタマイズを可能にする強力なツールです。このステップバイステップガイドでは、Aspose.Slides for .NETを使用して変更可能なハイパーリンクを作成する手順を詳しく説明します。 
 
@@ -104,11 +97,3 @@ Aspose.Slides for .NET は、2.0、3.5、4.x など、複数のバージョン�
 
 ### 5. Aspose.Slides for .NET は、インタラクティブな e ラーニング コンテンツの作成に適していますか?
 はい、Aspose.Slides for .NET は、ハイパーリンク、クイズ、マルチメディア要素などのインタラクティブな e ラーニング コンテンツの作成に使用できる多目的ツールです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

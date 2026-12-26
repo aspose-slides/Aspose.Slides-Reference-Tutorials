@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken maken en aanpassen in Java-presentaties met Aspose.Slides
 
 ## Invoering
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Geheugenbeheer**: Afvoeren `Presentation` objecten zo snel mogelijk verwijderen om bronnen vrij te maken.
 - **Optimaliseer het laden van grafieken**: Laad indien mogelijk alleen essentiële grafiekelementen in het geheugen.
 - **Batchverwerking**:Wanneer u meerdere presentaties verwerkt, kunt u overwegen deze in batches te verwerken. Zo beheert u het resourceverbruik effectief.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat videa ze slidů PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -153,11 +148,3 @@ Pro více informací a podporu:
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

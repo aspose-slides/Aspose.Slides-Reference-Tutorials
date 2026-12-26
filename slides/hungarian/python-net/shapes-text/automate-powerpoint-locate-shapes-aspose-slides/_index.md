@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatizálása: Alakzatok megkeresése és kezelése diákon az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -174,12 +169,3 @@ Az Aspose.Slides további funkcióinak megismeréséhez érdemes lehet elmélyü
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag segít elsajátítani a PowerPoint-bemutatók Pythonnal történő automatizálását. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

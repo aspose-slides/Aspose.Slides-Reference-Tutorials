@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java 프레젠테이션의 합자 관리
 
 Java 프레젠테이션에서 합자를 관리하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. **Aspose.Slides**숙련된 개발자든 초보자든, 이 튜토리얼을 통해 합자 설정을 사용하여 프레젠테이션을 초기화하고 사용자 지정하는 방법을 안내합니다. 이러한 기능을 활용하여 더욱 향상된 프레젠테이션 결과물을 얻는 방법을 알아보세요.
@@ -178,12 +173,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 프레젠테이션에서 합자 관리에 익숙해지셨으니, 이제 이 기술을 직접 시험해 보시는 건 어떠세요? Aspose.Slides의 다양한 기능을 살펴보고 프레젠테이션 실력을 한 단계 높여 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование презентации в защищенный паролем PDF-файл в Java Slides
-
 
 ## Введение в преобразование презентации в защищенный паролем PDF-файл в Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Поздравляем! Вы успешно преобразовали презентацию в защищенный паролем PDF-файл с помощью Aspose.Slides для Java.
-
 
 ## Полный исходный код для преобразования презентации в защищенный паролем PDF-файл в Java Slides
 
@@ -154,11 +146,3 @@ Aspose.Slides предоставляет надежные функции защ�
 ### Подходит ли Aspose.Slides для Java для коммерческого использования?
 
 Да, Aspose.Slides for Java подходит для коммерческого использования. Он предлагает ряд функций для работы с презентациями PowerPoint в приложениях Java и широко используется в отрасли.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

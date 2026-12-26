@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة وتخصيص المخططات الدائرية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -207,11 +202,3 @@ with slides.Presentation() as presentation:
 - "Aspose.Slides لـ Python"
 - "مخطط دائري في باوربوينت"
 - "أتمتة مخططات PowerPoint باستخدام Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

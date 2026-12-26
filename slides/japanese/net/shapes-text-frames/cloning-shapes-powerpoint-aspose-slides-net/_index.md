@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint でのマスター シェイプの複製: 開発者ガイド
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、より高度な機
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これで知識が身についたので、PowerPoint プレゼンテーションでプロのように図形を複製してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでシリーズ要素をアニメーション化する
-
 
 ## Javaスライドにおけるシリーズ要素のアニメーション化の概要
 
@@ -134,11 +127,3 @@ Aspose.Slides for Javaをプロジェクトに統合するには、ライブラ�
 ### Aspose.Slides for Java では、より高度なアニメーション オプションが利用できますか?
 
 はい、Aspose.Slides for Java は、モーションパス、タイミング、インタラクティブアニメーションなど、幅広い高度なアニメーションオプションを提供しています。Aspose.Slides に付属のドキュメントとサンプルを参考に、プレゼンテーションに高度なアニメーションを実装してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

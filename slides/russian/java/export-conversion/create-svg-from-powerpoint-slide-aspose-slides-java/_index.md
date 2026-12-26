@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как конвертировать слайды PowerPoint в SVG с помощью Aspose.Slides для Java
 
 ## Введение
@@ -191,11 +186,3 @@ A4: Распространенные проблемы включают непр�
 
 **В5: Как обеспечить высокую производительность Aspose.Slides?**
 A5: Используйте эффективные методы управления памятью, такие как удаление объектов по завершении работы и использование буферизованных потоков для файловых операций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

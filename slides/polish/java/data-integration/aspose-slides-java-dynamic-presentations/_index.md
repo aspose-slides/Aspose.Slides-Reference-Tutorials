@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Tworzenie dynamicznych prezentacji PowerPoint
 
 ## Wstęp
@@ -217,11 +212,3 @@ O: Tak, Aspose.Slides jest samodzielną biblioteką, która nie wymaga instalacj
 
 **P: Jak skutecznie prowadzić długie prezentacje?**
 A: Wykorzystaj techniki zarządzania pamięcią i zoptymalizuj zawartość slajdów, aby zwiększyć wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

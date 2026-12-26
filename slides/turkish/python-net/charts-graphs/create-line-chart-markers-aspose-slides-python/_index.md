@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te İşaretleyicilerle Çizgi Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -211,11 +206,3 @@ Bu çözümleri uygulamaya hazır mısınız? Bugün bir sunum oluşturmayı den
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides'ı kullanarak, kolayca ilgi çekici ve bilgilendirici sunumlar oluşturmak için donanımlı hale gelirsiniz. İyi grafik çizimleri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

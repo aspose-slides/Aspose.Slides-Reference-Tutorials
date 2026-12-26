@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer aangepaste documenteigenschappen in PowerPoint met Aspose.Slides voor Java
 ## Invoering
 Verbeter uw PowerPoint-presentaties door aangepaste documenteigenschappen toe te voegen, te openen en te verwijderen met Aspose.Slides voor Java. Deze tutorial begeleidt u door het naadloze beheer van presentatiemetadata om content af te stemmen op specifieke zakelijke behoeften.
@@ -144,11 +139,3 @@ Volgende stappen? Experimenteer met het integreren van deze technieken in je pro
 - **Gratis proefperiode:** [Aspose.Slides gratis proefversie](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

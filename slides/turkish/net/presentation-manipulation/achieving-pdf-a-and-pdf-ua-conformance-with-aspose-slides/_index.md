@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PDF/A ve PDF/UA Uyumluluğunun Sağlanması
-
 
 ## giriiş
 
@@ -135,11 +128,3 @@ PDF/UA belgelerinde erişilebilirliği sağlamak için, sunum öğelerinize eri�
 ### Tüm dokümanlar için PDF/UA uyumluluğu gerekli midir?
 
 PDF/UA uyumluluğu, özellikle engelli kullanıcıların erişebilmesi amaçlanan belgeler için önemlidir. Ancak, PDF/UA uyumluluğunun gerekliliği hedef kitlenizin özel gereksinimlerine bağlıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

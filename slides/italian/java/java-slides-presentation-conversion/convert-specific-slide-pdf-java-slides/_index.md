@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti una diapositiva specifica in PDF in Java Slides
-
 
 ## Introduzione alla conversione di diapositive specifiche in PDF in Java Slides
 
@@ -115,11 +108,3 @@ Sì, puoi richiedere una licenza di prova gratuita da Aspose per valutare le fun
 ### Dove posso trovare altri esempi e documentazione per Aspose.Slides per Java?
 
 Puoi trovare documentazione completa ed esempi di codice nella pagina di documentazione di Aspose.Slides per Java [Qui](https://reference.aspose.com/slides/java/)Esplora la documentazione per scoprire altre funzionalità e casi d'uso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

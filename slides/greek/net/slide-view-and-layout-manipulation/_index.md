@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προβολή διαφανειών και χειρισμός διάταξης
-
 
 ## Εισαγωγή
 
@@ -37,11 +30,3 @@
 Μάθετε πώς να συνδέετε βίντεο με διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο αναλυτικός οδηγός περιλαμβάνει πηγαίο κώδικα και συμβουλές για τη δημιουργία διαδραστικών και ελκυστικών παρουσιάσεων με συνδεδεμένα βίντεο.
 ### [Διαχείριση στοιχείων ελέγχου ActiveX σε παρουσίαση](./manage-activex-control/)
 Μάθετε πώς να βελτιώνετε παρουσιάσεις PowerPoint με στοιχεία ελέγχου ActiveX χρησιμοποιώντας το Aspose.Slides για .NET. Ο αναλυτικός οδηγός μας καλύπτει την εισαγωγή, τον χειρισμό, την προσαρμογή, τον χειρισμό συμβάντων και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

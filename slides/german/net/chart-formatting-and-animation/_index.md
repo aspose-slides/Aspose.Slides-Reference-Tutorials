@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammformatierung und -animation
-
 
 ## Einführung
 
@@ -43,11 +36,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET fesselnde Animationen zu Diagr
 Erfahren Sie, wie Sie Diagrammreihen mit Aspose.Slides für .NET animieren. Erstellen Sie dynamische Präsentationen mit ansprechenden Datenvisualisierungen.
 ### [Animieren von Serienelementen im Diagramm](./animating-series-elements/)
 Lernen Sie, Diagrammreihen mit Aspose.Slides für .NET zu animieren. Erstellen Sie ansprechende Präsentationen mit dynamischen Visualisierungen. Expertenhandbuch mit Codebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

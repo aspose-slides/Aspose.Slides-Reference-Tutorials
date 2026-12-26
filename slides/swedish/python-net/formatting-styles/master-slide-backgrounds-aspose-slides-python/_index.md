@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildbakgrunder med Aspose.Slides för Python
 Frigör potentialen i PowerPoint-presentationer genom att lära dig hur du kommer åt och manipulerar bakgrundsvärden för bilder med Aspose.Slides för Python. Den här omfattande handledningen guidar dig genom varje steg som krävs för att effektivt implementera den här funktionen och säkerställa att din presentation sticker ut.
 
@@ -150,11 +145,3 @@ Du har nu bemästrat hur man kommer åt och manipulerar bakgrundsvärden för bi
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

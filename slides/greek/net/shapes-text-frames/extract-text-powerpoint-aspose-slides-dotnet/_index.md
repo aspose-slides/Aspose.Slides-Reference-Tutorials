@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ακατέργαστο κείμενο από το PowerPoint χρησιμοποιώντας το Aspose.Slides .NET - Ένας πλήρης οδηγός
 
 ### Εισαγωγή
@@ -150,11 +145,3 @@ using Aspose.Slides;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας βοηθήσει να ενσωματώσετε απρόσκοπτα την εξαγωγή κειμένου στις εφαρμογές .NET χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

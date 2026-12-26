@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramjelölő opciók használata adatpontokon az Aspose.Slides .NET-ben
-
 
 Prezentációk és adatvizualizációk készítésekor az Aspose.Slides for .NET számos hatékony funkciót kínál diagramok létrehozásához, testreszabásához és kezeléséhez. Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan használhatjuk a diagramjelölő opciókat adatpontokon a diagramprezentációk javítása érdekében. Ez a lépésről lépésre szóló útmutató végigvezeti Önt a folyamaton, az előfeltételektől és a névterek importálásától kezdve az egyes példák több lépésre bontásáig.
 
@@ -156,11 +149,3 @@ További oktatóanyagokat és forrásokat találhatsz a következő helyen: [Asp
 
 ### Van elérhető próbaverzió az Aspose.Slides .NET-hez?
 Igen, kipróbálhatja az Aspose.Slides for .NET programot egy ingyenes próbaverzió letöltésével innen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

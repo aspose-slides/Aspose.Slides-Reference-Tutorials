@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 SmartArt 레이아웃 변경
 
 ## 소개
@@ -68,11 +62,3 @@ Aspose.Slides는 다양한 버전의 PowerPoint에서 만든 PowerPoint 프레�
 물론입니다. SmartArt 그래픽을 프로그래밍 방식으로 만들거나 기존 그래픽을 수정하여 요구 사항을 충족할 수 있습니다.
 ### Aspose.Slides와 관련하여 도움을 구할 수 있는 커뮤니티 포럼이 있나요?
 네, Aspose.Slides 포럼을 방문하실 수 있습니다. [여기](https://forum.aspose.com/c/slides/11) 질문을 하고 커뮤니티에 참여하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

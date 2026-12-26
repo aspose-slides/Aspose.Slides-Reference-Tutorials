@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides .NET 中为图表设置外部工作簿：分步指南
 
 ## 介绍
@@ -183,11 +178,3 @@ Aspose.Slides for .NET 是一个功能强大的库，允许开发人员以编程
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您就能在 .NET 项目中充分发挥 Aspose.Slides 的潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

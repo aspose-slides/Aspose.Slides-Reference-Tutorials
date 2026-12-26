@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint SmartArt शैलियाँ कैसे बदलें
 
 ## परिचय
@@ -180,11 +175,3 @@ Aspose.Slides को अन्य प्रणालियों के सा�
 - **सहयता मंच:** [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ आज ही अपनी प्रस्तुतियों को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

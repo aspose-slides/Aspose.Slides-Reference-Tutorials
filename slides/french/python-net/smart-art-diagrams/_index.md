@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint SmartArt et diagrammes pour Aspose.Slides Python
 
 Maîtrisez la création de diagrammes visuels grâce à nos tutoriels détaillés Aspose.Slides SmartArt pour Python. Ces guides pas à pas expliquent comment générer différents types de SmartArt, personnaliser des éléments de diagramme, implémenter des organigrammes et créer des visualisations de processus par programmation. Chaque tutoriel inclut des exemples de code Python complets pour exploiter ces puissantes fonctionnalités de PowerPoint et vous aider à créer des présentations qui communiquent efficacement des relations complexes et des informations hiérarchiques grâce à des diagrammes visuels.
@@ -86,11 +81,3 @@ Apprenez à modifier le texte des nœuds SmartArt dans vos présentations PowerP
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

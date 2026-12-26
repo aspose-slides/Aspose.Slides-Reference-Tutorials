@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření prezentace bez načítání v Java Slides
-
 
 ## Úvod do ověřování prezentace bez načítání v Java Slides
 
@@ -88,11 +81,3 @@ Rozhodně! Aspose.Slides pro Javu nabízí širokou škálu funkcí pro práci s
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/)Tato dokumentace vám pomůže zvládnout API a jeho funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

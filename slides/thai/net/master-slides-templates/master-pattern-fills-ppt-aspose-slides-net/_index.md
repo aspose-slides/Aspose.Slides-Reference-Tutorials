@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเติมรูปแบบใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**- [กระดานสนทนา Aspose - สไลด์](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างงานนำเสนอที่สวยงามด้วย Aspose.Slides สำหรับ .NET วันนี้และปล่อยให้ความคิดสร้างสรรค์ของคุณไหลลื่นในรูปแบบที่คุณไม่เคยคิดว่าเป็นไปได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

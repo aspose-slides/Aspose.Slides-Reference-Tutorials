@@ -78,10 +78,6 @@ url: /vi/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi PPTX sang PDF bằng xử lý hàng loạt Java
 
 Nếu bạn cần **chuyển đổi PPTX sang PDF** và xử lý hàng loạt các bản trình chiếu PowerPoint Java ở quy mô lớn, bạn đã đến đúng nơi. Trung tâm này tập hợp các hướng dẫn thực hành cho thấy cách tự động hoá việc chuyển đổi số lượng lớn, thao tác các slide một cách lập trình, và lên lịch các tác vụ lặp lại — tất cả đều sử dụng Aspose.Slides for Java. Dù bạn đang xây dựng dịch vụ phía máy chủ, tiện ích desktop, hay quy trình doanh nghiệp, những hướng dẫn này cung cấp mã cần thiết để bạn bắt đầu nhanh chóng và đáng tin cậy.
@@ -198,11 +194,3 @@ A: Có. Bạn có thể truy cập ghi chú slide và các shape ẩn qua API v�
 - [Chuyển đổi PPTX sang PDF bằng Aspose.Slides Java: Hướng dẫn toàn diện](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Cách chuyển đổi các slide PowerPoint cụ thể sang PDF bằng Aspose.Slides for Java | Hướng dẫn xuất & chuyển đổi](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Chuyển đổi PPT sang PDF với bố cục Handout bằng Aspose.Slides Java | Hướng dẫn xuất & chuyển đổi](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

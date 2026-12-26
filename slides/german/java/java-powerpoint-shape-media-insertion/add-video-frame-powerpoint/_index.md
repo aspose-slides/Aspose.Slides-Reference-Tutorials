@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videoframe in PowerPoint hinzufügen
 
 ## Einführung
@@ -68,11 +62,3 @@ Sie können die Abmessungen und Koordinaten des Videobildes anpassen, indem Sie 
 Ja, Sie können den Wiedergabemodus und die Lautstärke des Videobilds nach Ihren Wünschen einstellen.
 ### Wo finde ich weiteren Support und Ressourcen für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Hilfe, Dokumentation und Community-Support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

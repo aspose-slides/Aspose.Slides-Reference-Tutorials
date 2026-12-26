@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi HTML dengan Gambar Tertanam
-
 
 Di dunia digital saat ini, kebutuhan untuk mengonversi presentasi PowerPoint ke HTML menjadi semakin penting. Baik untuk berbagi konten daring atau membuat presentasi berbasis web, kemampuan mengonversi file PowerPoint ke HTML dapat menjadi aset yang berharga. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda melakukan konversi tersebut dengan lancar. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses mengonversi presentasi HTML dengan gambar tertanam menggunakan Aspose.Slides for .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides untuk .NET mendukung konversi presentasi dengan berbagai elemen, t
 
 ### Format apa lagi yang dapat saya ubah presentasi PowerPointnya menggunakan Aspose.Slides for .NET?
 Aspose.Slides untuk .NET mendukung konversi ke berbagai format, termasuk PDF, gambar, dan lainnya. Periksa dokumentasi untuk daftar lengkap format yang didukung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

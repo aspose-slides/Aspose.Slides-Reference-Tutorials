@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objectframe toevoegen in PowerPoint
 
 ## Invoering
@@ -88,11 +82,3 @@ Absoluut! Aspose.Slides biedt uitgebreide opties voor het aanpassen van het uite
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides voor Java?
 U kunt ondersteuning en hulp krijgen via het Aspose.Slides-forum [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

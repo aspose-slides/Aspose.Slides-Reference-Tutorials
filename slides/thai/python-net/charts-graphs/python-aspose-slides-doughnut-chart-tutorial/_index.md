@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิโดนัทใน Python โดยใช้ Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 ในแวดวงของการแสดงภาพข้อมูล การนำเสนอข้อมูลอย่างมีประสิทธิภาพสามารถส่งผลต่อความเข้าใจและการตัดสินใจได้อย่างมาก ไม่ว่าคุณจะกำลังสร้างงานนำเสนอทางธุรกิจหรือวิเคราะห์ชุดข้อมูลที่ซับซ้อน แผนภูมิเป็นเครื่องมือที่สำคัญ ในบรรดาแผนภูมิประเภทต่างๆ แผนภูมิโดนัทถือเป็นวิธีที่น่าสนใจในการแสดงข้อมูลตามสัดส่วนพร้อมรูตรงกลางที่ใช้งานง่าย คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับการสร้างแผนภูมิโดนัทใน Python โดยใช้ Aspose.Slides ซึ่งเป็นไลบรารีอันทรงพลังสำหรับการจัดการงานนำเสนอ
@@ -179,11 +174,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_add_doughnut_callout_out.pptx", slides.ex
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 - [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

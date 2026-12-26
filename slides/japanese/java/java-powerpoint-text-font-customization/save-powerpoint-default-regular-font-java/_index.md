@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してデフォルトの標準フォントでPowerPointを保存する
 
 ## 導入
@@ -77,11 +71,3 @@ Aspose.Slides for Java では、互換性のために JDK 1.8 以上が必要で
 はい、コミュニティのサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for Java を無料で試すことはできますか?
 はい、無料試用版をダウンロードしてください [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

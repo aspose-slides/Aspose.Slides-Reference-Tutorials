@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 HTML 변환에서 기본 글꼴을 제외하는 방법
 ## 소개
 프레젠테이션을 HTML로 변환할 때 기본 글꼴 설정으로 인해 사용자 지정 글꼴을 유지하는 것이 매우 중요합니다. 이 가이드에서는 Aspose.Slides for Java를 사용하여 이러한 기본 글꼴을 제거하고 다양한 플랫폼에서 일관된 타이포그래피를 유지하는 방법을 보여줍니다.
@@ -123,11 +118,3 @@ Aspose.Slides for Java를 사용하여 HTML 변환 시 기본 글꼴을 제외�
 - [무료 체험](https://releases.aspose.com/slides/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

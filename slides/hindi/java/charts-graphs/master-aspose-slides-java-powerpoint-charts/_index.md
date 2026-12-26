@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन बनाना और उसे बेहतर बनाना
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides का उपयोग करते समय अपने एप�
 - आवर्ती रिपोर्ट या डैशबोर्ड के लिए स्लाइड निर्माण के स्वचालन का अन्वेषण करें।
 
 क्या आप अपनी प्रस्तुति को अगले स्तर पर ले जाने के लिए तैयार हैं?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

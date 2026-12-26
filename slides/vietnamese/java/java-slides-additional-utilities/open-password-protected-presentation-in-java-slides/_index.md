@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở bài thuyết trình được bảo vệ bằng mật khẩu trong Java Slides
-
 
 ## Giới thiệu về Mở mật khẩu bảo vệ bài thuyết trình trong Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides cung cấp khả năng thiết lập và thay đổi mật khẩu 
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các ví dụ bổ sung trong [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) và trên [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

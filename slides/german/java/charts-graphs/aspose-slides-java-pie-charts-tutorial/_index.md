@@ -48,11 +48,6 @@ url: /de/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellung von Kreisdiagrammen mit Aspose.Slides für Java: Ein vollständiges Tutorial
 
 ## Einführung
@@ -282,17 +277,8 @@ A: Absolut – Aspose.Slides für Java ist plattformunabhängig und funktioniert
 **Getestet mit:** Aspose.Slides für Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Kreisdiagramme in Java‑Präsentationen mit Aspose.Slides erstellt: Ein umfassender Leitfaden](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Kreisdiagramme in Java mit Aspose.Slides meistern: Ein umfassender Leitfaden](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Diagrammtexte in Java mit Aspose.Slides drehen: Ein umfassender Leitfaden](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

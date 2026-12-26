@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đoạn thẳng vào hình dạng hình học trong PowerPoint
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Aspose.Slides for Java là một thư viện trả phí, nhưng bạn có thể 
 Bạn có thể thêm nhiều hình dạng khác nhau bao gồm hình chữ nhật, hình elip, đường thẳng và hình dạng hình học tùy chỉnh.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides cho Java như thế nào?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng và nhà phát triển.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

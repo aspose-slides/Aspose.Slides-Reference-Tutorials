@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące importu i eksportu danych programu PowerPoint dla Aspose.Slides Python
 
 Nasze samouczki importu i eksportu zapewniają szczegółowe wskazówki dotyczące wymiany danych między programem PowerPoint a źródłami zewnętrznymi przy użyciu Aspose.Slides w Pythonie. Te przewodniki krok po kroku pokazują, jak importować z baz danych, plików CSV i innych źródeł danych, a także eksportować zawartość prezentacji do różnych formatów. Każdy samouczek zawiera kompletne przykłady kodu Pythona dla typowych scenariuszy wymiany danych, pomagając Ci budować solidne integracje, które łączą Twoje prezentacje z ekosystemem danych.
@@ -26,11 +21,3 @@ Dowiedz się, jak eksportować slajdy programu PowerPoint do wysokiej jakości p
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

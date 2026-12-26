@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول إدارة جداول PowerPoint باستخدام Aspose.Slides لـ Java
 
 اكتشف كيفية التعامل بفعالية مع الجداول في عروض PowerPoint التقديمية من خلال دروسنا التعليمية الشاملة لجافا على Aspose.Slides. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إنشاء الجداول، وتنسيق الخلايا والحدود، ودمج الخلايا، وتطبيق الأنماط، وملء الجداول بالبيانات برمجيًا. يوفر كل درس أمثلة عملية على أكواد جافا لمهام معالجة الجداول الشائعة، مما يساعدك على بناء تطبيقات أكثر كفاءة لعرض البيانات الجدولية بوضوح واحترافية في عروضك التقديمية.
@@ -74,11 +69,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

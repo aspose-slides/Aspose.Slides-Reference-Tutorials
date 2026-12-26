@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления верхним и нижним колонтитулами в презентациях Python с помощью Aspose.Slides
 
 ## Введение
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## Раздел часто задаваемых вопросов (H2)
 1. **Как задать пользовательский текст нижнего колонтитула?**
    - Используйте `set_footer_and_child_footers_text` метод с желаемым текстом в качестве параметра.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

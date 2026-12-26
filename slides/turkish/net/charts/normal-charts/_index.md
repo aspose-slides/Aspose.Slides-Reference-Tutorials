@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Özel Sütun Grafikleri Oluşturma
 
 .NET için Aspose.Slides, PowerPoint sunumlarını programatik olarak oluşturmak ve düzenlemek için güçlü yetenekler sunar. Bu örnek, özelleştirilmiş veri noktaları, seri renkleri ve veri etiketleriyle profesyonelce biçimlendirilmiş bir sütun grafiğinin nasıl oluşturulacağını gösterir. Aspose.Slides ile, sisteminize Microsoft PowerPoint'in kurulmasını gerektirmeden veri görselleştirmeleri içeren iş sunumlarının oluşturulmasını otomatikleştirebilirsiniz.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -49,11 +38,3 @@
 ## Kaynaklar
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

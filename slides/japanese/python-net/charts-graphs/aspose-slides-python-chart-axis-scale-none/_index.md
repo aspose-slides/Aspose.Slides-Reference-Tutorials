@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用してチャートの軸スケールを「なし」に設定する方法
 ## 導入
 視覚的に魅力的なグラフを作成するには、軸のスケールを微調整する必要がある場合があります。このチュートリアルでは、横軸の主単位スケールを次のように設定する方法を説明します。 `NONE` Python で Aspose.Slides を使用してチャートを作成する場合、プレゼンテーションでデータの視覚化をカスタマイズするのに最適です。
@@ -117,11 +112,3 @@ Aspose.Slides for Python を使用してグラフの軸スケールをカスタ�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar desplazamiento de estiramiento para rellenar imágenes en PowerPoint
 
 ## Introducción
@@ -72,11 +66,3 @@ Aspose.Slides para Java puede manejar imágenes de varios tamaños, pero se reco
 Sí, puede aplicar una amplia gama de efectos y transformaciones a las imágenes utilizando la extensa API de Aspose.Slides para Java.
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides para Java?
 Puedes visitar el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/) Para obtener guías detalladas y explorar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para el apoyo de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

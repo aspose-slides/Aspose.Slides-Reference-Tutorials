@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 进行幻灯片背景操作
-
 
 ## 介绍
 
@@ -45,11 +38,3 @@
 在本分步指南中学习如何使用 Aspose.Slides 设置幻灯片背景。通过引人入胜的视觉效果，将您的演示文稿提升到一个新的水平。
 ### [更改普通幻灯片背景](./change-slide-background-normal/)
 学习如何更改普通幻灯片背景以吸引观众。本指南包含 Aspose.Slides for .NET 的详细步骤说明和代码示例，可供您参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

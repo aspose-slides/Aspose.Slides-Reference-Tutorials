@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ PowerPoint ของ .NET ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -202,11 +197,3 @@ A2: ใช่ Aspose.Slides รองรับไฟล์ PowerPoint หลา�
 
 **คำถามที่ 3: กรณีการใช้งานทั่วไปของ Aspose.Slides ใน .NET มีอะไรบ้าง**
 A3: กรณีการใช้งานทั่วไป ได้แก่ การสร้างรายงานอัตโนมัติ การสร้างเทมเพลตการนำเสนอ การอัปเดตสไลด์ด้วยข้อมูลจากฐานข้อมูล และการปรับปรุงการนำเสนอด้วย SmartArt และองค์ประกอบภาพอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

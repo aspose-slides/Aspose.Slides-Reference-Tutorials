@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extra dia's in de presentatie invoegen
-
 
 ## Inleiding tot het invoegen van extra dia's in een presentatie
 
@@ -115,11 +108,3 @@ Absoluut. Je kunt de lay-out, het ontwerp en de opmaak van de ingevoegde dia's w
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?
 
 Voor gedetailleerde documentatie en voorbeelden, zie de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

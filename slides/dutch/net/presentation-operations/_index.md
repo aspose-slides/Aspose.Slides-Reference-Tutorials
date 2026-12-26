@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bestandsbewerkingen: tutorials met Aspose.Slides voor .NET
 
 Onze tutorials over presentatiebewerkingen bieden uitgebreide begeleiding bij het programmatisch verwerken van PowerPoint-bestanden in .NET. Volg deze stapsgewijze handleidingen om te leren hoe u nieuwe presentaties maakt, bestaande bestanden uit verschillende bronnen opent, bestanden in verschillende formaten opslaat en converteert tussen populaire presentatietypen. Deze praktische tutorials bevatten complete codevoorbeelden voor bestandsconversie, beheer van presentatie-eigenschappen en optimalisatietechnieken om robuuste PowerPoint-verwerkingsapplicaties in .NET te bouwen.
@@ -92,11 +87,3 @@ Leer hoe u PowerPoint-presentaties veilig kunt opslaan zonder JavaScript-hyperli
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

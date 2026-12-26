@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu HTML'ye Dönüştürürken Notları İşle
-
 
 Günümüzün dijital çağında, sunumları HTML formatına dönüştürmek yaygın bir gereklilik haline geldi. Sunumlarınızı web'de kolayca paylaşmanızı sağlayarak daha geniş bir kitleye ulaşmalarını sağlar. Aspose.Slides for .NET bu süreci basitleştiren güçlü bir araçtır. Bu adım adım eğitimde, Aspose.Slides for .NET kullanarak bir sunumu HTML'ye dönüştürme sürecinde size rehberlik edeceğiz.
 
@@ -87,12 +80,3 @@ Projenizde Aspose.Slides for .NET'i kullanmak için Aspose'dan bir lisans edinme
 Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa, yardım isteyebilirsiniz. [Aspose.Slides forumu](https://forum.aspose.com/).
 
 Bu adımları izleyerek, Aspose.Slides for .NET kullanarak PowerPoint sunumlarınızı kolayca HTML'ye dönüştürebilirsiniz. Sunumlarınızı çevrimiçi olarak daha geniş bir kitleyle paylaşmanın tadını çıkarın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

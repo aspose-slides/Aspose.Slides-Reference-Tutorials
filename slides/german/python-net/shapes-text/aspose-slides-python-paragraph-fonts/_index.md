@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Absatzschriftarteigenschaften in PowerPoint mit Aspose.Slides für Python
 
 Optimieren Sie Ihre PowerPoint-Präsentationen durch die dynamische Anpassung von Absatzschriften mit Python. Dieses Tutorial führt Sie durch die Verwaltung der Absatzschrifteigenschaften in PowerPoint-Folien mithilfe der leistungsstarken Aspose.Slides-Bibliothek und ermöglicht Ihnen so mühelos die Erstellung optisch ansprechender und professionell gestalteter Präsentationen.
@@ -190,11 +185,3 @@ A: Während in diesem Beispiel bestimmte Folien geändert werden, können Sie mi
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Nachdem Sie dieses Tutorial abgeschlossen haben, können Sie mit Aspose.Slides experimentieren, um Ihre Präsentationsinhalte zum Leben zu erwecken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

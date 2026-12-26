@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートトレンドライン
-
 
 ## Javaスライドでのチャートトレンドラインの紹介：ステップバイステップガイド
 
@@ -198,11 +191,3 @@ pres.save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 ### Aspose.Slides for Java のその他のリソースや例にアクセスするにはどうすればよいでしょうか?
 
 Aspose.Slides for Javaの追加のリソース、ドキュメント、およびサンプルは、 [Aspose ウェブサイト](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

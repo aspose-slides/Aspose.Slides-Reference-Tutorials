@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formjustering och formatering i bilder
-
 
 ## Introduktion
 
@@ -52,11 +45,3 @@ Lär dig hur du skapar fängslande presentationsbilder med skissade former med A
 Lär dig hur du lägger till stretchoffset till vänster för en bildram i PowerPoint med Aspose.Slides för .NET. Steg-för-steg-guide med komplett källkodsexempel.
 ### [Ersätta bildtitel för OLE-objektram i presentationsbilder](./substituting-picture-title-ole-object-frame/)
 Lär dig hur du ersätter bildtitlar i OLE-objektramar i presentationsbilder med Aspose.Slides för .NET. Steg-för-steg-guide med komplett källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

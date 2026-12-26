@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में इमोजी और विशेष वर्णों का प्रतिपादन
 
 ## परिचय
@@ -59,11 +53,3 @@ Aspose.Slides इमोजी की एक विस्तृत श्रृ�
 Aspose.Slides समुदाय में शामिल हों [मंच](https://forum.aspose.com/c/slides/11) सहायता और चर्चा के लिए।
 ### क्या मैं स्थायी लाइसेंस के बिना Aspose.Slides का उपयोग कर सकता हूँ?
 हां, अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/) अल्पकालिक उपयोग के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

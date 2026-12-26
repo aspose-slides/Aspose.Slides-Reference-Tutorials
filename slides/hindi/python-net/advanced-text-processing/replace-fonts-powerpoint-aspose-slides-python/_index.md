@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में फ़ॉन्ट प्रतिस्थापन को स्वचालित करें
 ## पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint फ़ाइलों में फ़ॉन्ट कैसे बदलें
 ### परिचय
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 Aspose.Slides for Python के साथ अपनी समझ और क्षमताओं को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। यदि आपको समस्याएँ आती हैं, तो [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11) मदद लेने के लिए यह एक बेहतरीन जगह है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

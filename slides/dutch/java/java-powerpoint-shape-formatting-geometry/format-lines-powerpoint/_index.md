@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijnen opmaken in PowerPoint
 
 ## Invoering
@@ -95,11 +89,3 @@ Ja, Aspose.Slides voor Java ondersteunt een breed scala aan vormen en u kunt lij
 Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.com/).
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 Gedetailleerde documentatie is beschikbaar op de [documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

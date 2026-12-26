@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुतियों में कस्टम आकार आईडी के साथ SVG उत्पन्न करें
-
 
 क्या आप कस्टम शेप आईडी के साथ SVG फ़ाइलें बनाने के लिए .NET के लिए Aspose.Slides की शक्ति का उपयोग करना चाहते हैं? आप सही जगह पर हैं! इस चरण-दर-चरण ट्यूटोरियल में, हम आपको निम्नलिखित स्रोत कोड स्निपेट का उपयोग करके प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। अंत तक, आप अपनी प्रस्तुतियों में कस्टम शेप आईडी के साथ SVG फ़ाइलें बनाने के लिए अच्छी तरह से सुसज्जित होंगे।
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    अतिरिक्त दस्तावेज़ीकरण के लिए, यहां जाएं [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 अब, आगे बढ़ें और Aspose.Slides for .NET के साथ SVG जेनरेशन की अनंत संभावनाओं का पता लगाएं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

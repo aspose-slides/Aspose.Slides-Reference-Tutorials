@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट श्रृंखला ओवरलैप सेट करें
-
 
 ## जावा स्लाइड्स में सेट चार्ट सीरीज ओवरलैप का परिचय
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java चार्ट के लिए अनुकूलन �
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और उदाहरण कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, Aspose.Slides for Java संदर्भ पृष्ठ पर जाएँ: [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποιήστε τις παρουσιάσεις PowerPoint με το Aspose.Slides Java
 
 ## Πώς να μειώσετε το μέγεθος αρχείου και να βελτιώσετε την απόδοση αφαιρώντας τις αχρησιμοποίητες κύριες διαφάνειες και τις διαφάνειες διάταξης χρησιμοποιώντας το Aspose.Slides για Java
@@ -173,11 +168,3 @@ try {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον έτοιμοι να βελτιστοποιήσετε τις παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides σε Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

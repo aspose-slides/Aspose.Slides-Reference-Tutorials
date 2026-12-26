@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 프레임의 앵커 설정
 
 ## 소개
@@ -79,11 +73,3 @@ Java용 Aspose.Slides는 Java 개발자가 PowerPoint 프레젠테이션을 만�
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 지원 포럼을 방문할 수 있습니다 [여기](https://forum.aspose.com/c/slides/11) 문의사항이나 도움이 필요하시면 연락주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

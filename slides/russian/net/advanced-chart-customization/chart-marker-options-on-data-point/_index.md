@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование параметров маркера диаграммы в точке данных в Aspose.Slides .NET
-
 
 При работе с презентациями и визуализацией данных Aspose.Slides for .NET предлагает широкий спектр мощных функций для создания, настройки и управления диаграммами. В этом руководстве мы рассмотрим, как использовать параметры маркеров диаграмм на точках данных для улучшения презентаций диаграмм. Это пошаговое руководство проведет вас через весь процесс, начиная с предварительных условий и импорта пространств имен, и заканчивая разбиением каждого примера на несколько шагов.
 
@@ -156,11 +149,3 @@ Aspose.Slides для .NET предназначен для работы с раз
 
 ### Доступна ли пробная версия Aspose.Slides для .NET?
 Да, вы можете попробовать Aspose.Slides для .NET, загрузив бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

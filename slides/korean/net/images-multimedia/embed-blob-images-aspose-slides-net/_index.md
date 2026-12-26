@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에 Blob 이미지 삽입
 
 ## 소개
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **선적 서류 비치**: [Aspose.Slides .NET 문서](https://reference.aspose.com/slides/net/)
 - **다운로드**: [.NET용 Aspose.Slides 릴리스](https://releases.aspose.com/slides/net/)
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

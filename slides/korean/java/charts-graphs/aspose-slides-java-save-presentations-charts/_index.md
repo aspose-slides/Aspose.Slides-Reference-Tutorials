@@ -55,11 +55,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 차트 Java 만들기: Aspose.Slides를 사용하여 차트가 포함된 프레젠테이션 저장
 
 ## 소개
@@ -180,12 +175,3 @@ A: Aspose는 **per‑core** 또는 **per‑server** 라이선스를 제공하며
 - [Aspose.Slides for Java로 PowerPoint 차트 만들기](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Aspose.Slides를 사용한 Java 차트 만들기 – 차트 추가 및 검증](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Java 프레젠테이션에서 동적 차트 만들기: Aspose.Slides로 외부 워크북 연결](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando los objetivos de animación con Aspose.Slides para .NET
 
 ## Introducción
@@ -70,11 +64,3 @@ No, Aspose.Slides te permite animar una cantidad prácticamente ilimitada de for
 Sí, Aspose.Slides ofrece opciones para personalizar la duración y el tiempo de cada animación.
 ### ¿Dónde puedo encontrar más ejemplos y documentación para Aspose.Slides?
 Explora el [Documentación de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/) para obtener información detallada y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domyślne znaczniki w wykresie w slajdach Java
-
 
 ## Wprowadzenie do domyślnych znaczników w wykresie w Java Slajdy
 
@@ -150,11 +143,3 @@ Aby zmienić kolory wykresu, możesz użyć `IChartSeriesFormat` I `IShapeFillFo
 ### Czy mogę dodać etykiety do punktów danych?
 
 Tak, możesz dodawać etykiety do punktów danych za pomocą `IDataPoint.getLabel()` metodę i dostosować ją według potrzeb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

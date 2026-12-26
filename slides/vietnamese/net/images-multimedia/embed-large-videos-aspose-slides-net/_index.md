@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng video lớn vào PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Bước tiếp theo, hãy khám phá các tính năng khác như chuyển tiếp
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra các bài thuyết trình hấp dẫn, đa phương tiện ngay hôm nay với Aspose.Slides dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

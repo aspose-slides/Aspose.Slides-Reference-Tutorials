@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro vlastní vlastnosti a metadata v PowerPointu pro Aspose.Slides v Javě
 
 Naše tutoriály o vlastních vlastnostech ukazují, jak spravovat metadata dokumentů pomocí Aspose.Slides v Javě. Tyto praktické průvodce vám ukážou, jak číst a zapisovat vestavěné vlastnosti dokumentů, vytvářet vlastní pole metadat, implementovat systémy kategorizace a využívat metadata pro správu dokumentů. Každý tutoriál obsahuje funkční příklady kódu Java pro běžné scénáře metadat, které vám pomohou vytvářet aplikace, jež uchovávají komplexní informace o prezentaci pro lepší organizaci a vyhledávání.
@@ -53,11 +48,3 @@ Naučte se, jak efektivně aktualizovat a číst metadata prezentací pomocí As
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

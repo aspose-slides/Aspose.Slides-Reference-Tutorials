@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formattare i paragrafi nelle diapositive utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -163,11 +158,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando Aspose.Slides per Python, puoi migliorare le tue presentazioni con una formattazione del testo dinamica e visivamente accattivante. Prova a implementare queste funzionalità oggi stesso per portare le tue creazioni di slide a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

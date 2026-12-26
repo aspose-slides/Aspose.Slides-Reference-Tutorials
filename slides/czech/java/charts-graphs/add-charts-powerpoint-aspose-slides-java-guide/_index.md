@@ -66,11 +66,6 @@ url: /cs/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat graf do PowerPointu pomocí Aspose.Slides pro Java: krok za krokem průvodce
 
 ## Úvod
@@ -254,17 +249,8 @@ A: Omezte počet datových bodů na graf, kde je to možné, znovu použijte obj
 **Testováno s:** Aspose.Slides pro Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak otočit názvy os grafu v PowerPointu pomocí Aspose.Slides pro Java: krok za krokem průvodce](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [Animovat grafy v PowerPointu pomocí Aspose.Slides pro Java – krok za krokem průvodce](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Jak přizpůsobit barvy koláčového grafu v Javě s Aspose.Slides – kompletní průvodce](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

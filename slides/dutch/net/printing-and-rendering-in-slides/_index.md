@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afdrukken en weergeven in dia's
-
 
 ## Invoering:
 
@@ -49,11 +42,3 @@ Ontdek hoe u uw presentatieslides kunt verbeteren met Aspose.Slides voor .NET. O
 Leer hoe u specifieke dia's uit PowerPoint-presentaties kunt afdrukken met Aspose.Slides voor .NET. Onze stapsgewijze handleiding behandelt de installatie, aanpassing en het verwerken van uitzonderingen, en biedt een naadloze manier om PowerPoint-taken te automatiseren.
 ### [Ondersteuning van digitale handtekeningen in Aspose.Slides](./digital-signature-support/)
 Verbeter de beveiliging van presentaties met digitale handtekeningen in Aspose.Slides voor .NET. Leer stap voor stap hoe u handtekeningen in PowerPoint kunt toevoegen en verifiëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

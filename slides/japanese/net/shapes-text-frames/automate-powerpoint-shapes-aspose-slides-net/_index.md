@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint の図形を自動化する: 総合ガイド
 
 ## 導入
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // 例: Console.WriteLine("\ ポイント {0} の型は \"{1}\"\ です
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

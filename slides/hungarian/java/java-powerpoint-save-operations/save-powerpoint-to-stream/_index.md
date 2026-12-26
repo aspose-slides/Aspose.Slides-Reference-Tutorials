@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint mentése Streambe
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Abszolút! Az Aspose.Slides Java verziójával manipulálhatod a diák elrendez�
 Igen, letölthet egy ingyenes próbaverziót a következő címről: [weboldal](https://releases.aspose.com/).
 ### Hol találok támogatást az Aspose.Slides Java-hoz?
 Technikai segítségért és közösségi támogatásért látogassa meg a következőt: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

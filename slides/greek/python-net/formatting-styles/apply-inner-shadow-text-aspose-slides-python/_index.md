@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε εφέ εσωτερικής σκιάς σε κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -143,11 +138,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 - **Δωρεάν δοκιμή**Δοκιμάστε τη δωρεάν δοκιμαστική έκδοση κατεβάζοντάς την από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/python-net/)
 
 Τώρα που είστε εξοπλισμένοι με αυτές τις γνώσεις, προχωρήστε και ξεκινήστε να πειραματίζεστε με το Aspose.Slides για Python για να δημιουργήσετε εκπληκτικές παρουσιάσεις PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

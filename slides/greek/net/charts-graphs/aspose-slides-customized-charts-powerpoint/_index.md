@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμοσμένα γραφήματα PowerPoint σε .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **Ποιες είναι οι επιλογές αδειοδότησης για τη χρήση του Aspose.Slides σε ένα εμπορικό έργο;**
    - Μπορείτε να ξεκινήσετε με μια δωρεάν δοκιμαστική ή προσωρινή άδεια χρήσης και να αγοράσετε μια πλήρη άδεια χρήσης για εμπορική χρήση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

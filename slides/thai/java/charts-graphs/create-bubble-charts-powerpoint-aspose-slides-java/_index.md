@@ -71,10 +71,6 @@ url: /th/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิบับเบิลใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ## บทนำ
@@ -249,11 +245,3 @@ A: แน่นอน. คุณสามารถปรับแต่งสี
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java สร้างแผนภูมิ PowerPoint ด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [สร้างแผนภูมิ PowerPoint ด้วย Java – บันทึกการนำเสนอพร้อมแผนภูมิด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

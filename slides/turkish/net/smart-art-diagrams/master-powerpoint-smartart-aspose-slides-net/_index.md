@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint SmartArt Modifikasyonunun Otomatikleştirilmesi: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -194,11 +189,3 @@ PowerPoint otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısın�
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, Aspose.Slides .NET ile sunum yönetimi yeteneklerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

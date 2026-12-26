@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia wykresów i obliczania formuł w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Tworzenie dynamicznych wykresów i wykonywanie obliczeń formuł w prezentacji PowerPoint może znacznie zwiększyć atrakcyjność wizualną i oparte na danych spostrzeżenia Twoich slajdów. Dzięki **Aspose.Slides dla Pythona**, możesz sprawnie zautomatyzować te zadania, co czyni je nieocenionym narzędziem dla deweloperów, którzy chcą programowo generować profesjonalne prezentacje. Ten samouczek przeprowadzi Cię przez proces tworzenia wykresów kolumnowych klastrowanych i obliczania formuł w skoroszytach danych wykresu przy użyciu Aspose.Slides dla Pythona.
@@ -209,11 +204,3 @@ Postępując zgodnie z tym przewodnikiem, możesz skutecznie używać Aspose.Sli
 - **Podstawowe słowo kluczowe**:Aspose.Slides dla Pythona
 - **Słowo kluczowe drugorzędne 1**:Tworzenie wykresów PowerPoint
 - **Słowo kluczowe drugorzędne 2**:Obliczenia formuł w programie PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

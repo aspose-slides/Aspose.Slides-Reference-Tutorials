@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 지도 차트
-
 
 ## Aspose.Slides for Java를 사용하여 Java 슬라이드의 맵 차트 소개
 
@@ -139,11 +132,3 @@ try {
 ### Java용 Aspose.Slides를 내 프로젝트에 통합하려면 어떻게 해야 하나요?
 
 라이브러리를 다운로드하세요 [여기](https://releases.aspose.com/slides/java/) 프로젝트의 클래스 경로에 추가하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

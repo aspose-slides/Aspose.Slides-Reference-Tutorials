@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用してメモ付きのスライドサムネイルを作成する
 ## 印刷とレンダリング
 ### ステップバイステップガイド
@@ -159,11 +154,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 JavaプロジェクトにAspose.Slidesを実装する際には、これらのリソースでより詳しい情報やサポートをぜひご活用ください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

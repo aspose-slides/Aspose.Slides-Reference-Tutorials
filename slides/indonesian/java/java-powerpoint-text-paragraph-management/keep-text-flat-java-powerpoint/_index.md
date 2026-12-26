@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjaga Teks Tetap Datar di PowerPoint Java
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Mengunjungi [Di Sini](https://releases.aspose.com/) untuk mengunduh uji coba gra
 Ya, Anda dapat membeli lisensi [Di Sini](https://purchase.aspose.com/buy).
 ### Di mana saya bisa mendapatkan dukungan komunitas untuk Aspose.Slides untuk Java?
 Bergabunglah dengan forum komunitas Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

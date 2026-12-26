@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة أدلة الرسم الرأسية والأفقية في PowerPoint باستخدام Aspose.Slides وPython
 ## مقدمة
 غالبًا ما يتطلب إنشاء عروض تقديمية جذابة بصريًا ضبطًا دقيقًا للمحاذاة والتخطيط. باستخدام Aspose.Slides لـ Python، يمكنك برمجيًا إضافة أدلة رسم رأسية وأفقية إلى شرائحك، مما يُبسط عملية التصميم. سيرشدك هذا البرنامج التعليمي خلال إعداد هذه الميزة واستخدامها.
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/slides/python-net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

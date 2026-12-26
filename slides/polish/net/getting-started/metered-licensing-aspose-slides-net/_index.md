@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wdrażanie licencjonowania licznikowego w Aspose.Slides dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -169,11 +164,3 @@ Dlaczego nie spróbować wdrożyć licencjonowania mierzonego w swoim kolejnym p
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz przygotowany do wdrożenia licencjonowania mierzonego w Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

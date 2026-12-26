@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kolumny w ramkach tekstowych za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 
 dynamicznym świecie prezentacji kluczowe znaczenie ma zwiększanie wydajności i dostosowywanie. Dostosowywanie układów tekstu w programie PowerPoint może znacznie poprawić skuteczność prezentacji. Ten przewodnik przeprowadzi Cię przez korzystanie z **Aspose.Slides dla Java** dodawanie kolumn do ramki tekstowej na slajdzie prezentacji, przy jednoczesnym zapewnieniu odpowiedniego zarządzania zasobami poprzez usunięcie obiektu prezentacji.
@@ -176,11 +171,3 @@ Gotowy do wdrożenia? Zanurz się, poeksperymentuj i zobacz, jak ulepszony ukła
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi będziesz gotowy udoskonalić swoje prezentacje PowerPoint przy użyciu Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

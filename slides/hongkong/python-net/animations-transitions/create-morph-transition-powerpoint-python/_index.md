@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中建立變形過渡
 ## 介紹
 您是否希望在 PowerPoint 簡報中新增動態過渡？微軟推出的「變形」轉換功能可以無縫地實現幻燈片之間的動畫變化——非常適合創建引人入勝且專業的簡報。本教學將指導您使用強大的 Aspose.Slides 函式庫和 Python 來實現此功能。
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # 將簡報儲存到指定的輸出目錄。
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

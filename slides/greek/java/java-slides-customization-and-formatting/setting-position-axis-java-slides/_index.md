@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός άξονα θέσης σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό άξονα θέσης στο Aspose.Slides για Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Αυτό είναι όλο για αυτό το σεμινάριο. Μάθατε πώς να ορίσετε τον άξονα θέσης σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

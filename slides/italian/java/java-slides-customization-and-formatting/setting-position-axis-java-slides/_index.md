@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dell'asse di posizione in Java Slides
-
 
 ## Introduzione all'impostazione dell'asse di posizione in Aspose.Slides per Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Questo è tutto per questo tutorial. Hai imparato come impostare l'asse di posizione in un grafico usando Aspose.Slides per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

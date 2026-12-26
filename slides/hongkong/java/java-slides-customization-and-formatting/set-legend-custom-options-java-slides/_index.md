@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定圖例自訂選項
-
 
 ## Java Slides 中設定圖例自訂選項的介紹
 
@@ -139,11 +132,3 @@ finally
 ## 我可以自訂其他圖例屬性嗎？
 
 是的，您可以自訂圖例的各種屬性，例如字體樣式、邊框、背景顏色等。探索 Aspose.Slides 文件以取得進一步自訂圖例的詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

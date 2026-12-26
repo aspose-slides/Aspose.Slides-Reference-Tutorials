@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Posisi Slide dalam Presentasi dengan Aspose.Slides
-
 
 Apakah Anda ingin mengatur ulang slide presentasi dan ingin tahu cara menyesuaikan posisinya dengan Aspose.Slides untuk .NET? Panduan langkah demi langkah ini akan memandu Anda melalui prosesnya, memastikan Anda memahami setiap langkah dengan jelas. Sebelum kita menyelami tutorialnya, mari kita bahas prasyarat dan mengimpor namespace yang Anda perlukan untuk memulai.
 
@@ -119,11 +112,3 @@ Ya, Aspose.Slides untuk .NET menyediakan berbagai fitur untuk bekerja dengan pre
 ### 5. Dapatkah saya mencoba Aspose.Slides untuk .NET sebelum membelinya?
 
 Ya, Anda dapat menjelajahi versi uji coba gratis Aspose.Slides untuk .NET di [Uji Coba Gratis Aspose.Slides untuk .NET](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

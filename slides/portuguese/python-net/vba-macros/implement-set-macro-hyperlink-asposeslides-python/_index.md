@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar o clique de hiperlink de macro definido no Aspose.Slides usando Python: um guia passo a passo
 
 ## Introdução
@@ -162,11 +157,3 @@ R5: O Aspose.Slides suporta uma ampla variedade de formatos do PowerPoint, mas s
 - **Apoiar:** Para dúvidas, participe do fórum da comunidade em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Esperamos que este guia ajude você a tornar suas apresentações mais interativas e eficientes. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

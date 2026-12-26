@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod slidů PowerPointu do formátu EMF pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -138,11 +133,3 @@ Pro další zkoumání:
 - **Bezplatná zkušební verze a licence**: [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu s Aspose.Slides pro Python a odemkněte nové možnosti v oblasti konverze dokumentů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

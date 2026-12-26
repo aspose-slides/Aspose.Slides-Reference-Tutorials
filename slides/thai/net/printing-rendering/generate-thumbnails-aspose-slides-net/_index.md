@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อของรูปร่างสไลด์ PowerPoint ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การนำ Aspose.Slides สำหรับ .NET มาใช้ในโครงการของคุณจะเปิดโอกาสมากมาย ลองใช้และเริ่มปรับปรุงแอปพลิเคชันของคุณได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

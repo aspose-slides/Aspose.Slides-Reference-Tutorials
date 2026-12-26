@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าขนาดหน้า PDF โดยใช้ Aspose.Slides ใน Python: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ presentation.save(output_path, slides.export.SaveFormat.PDF, pdf_options)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 นำโซลูชันนี้ไปใช้วันนี้และยกระดับความสามารถในการจัดการการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

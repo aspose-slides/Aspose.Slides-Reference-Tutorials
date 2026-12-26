@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した PowerPoint プレゼンテーションの OLE オブジェクトの効率的な管理
 ## 導入
 PowerPointプレゼンテーションに埋め込まれたバイナリオブジェクトの扱いに苦労していませんか？OLE（オブジェクトのリンクと埋め込み）オブジェクトの扱いは複雑になりがちですが、このチュートリアルではそのプロセスを簡素化します。Aspose.Slides for Javaを活用してプレゼンテーションを読み込み、埋め込まれたバイナリを削除し、OLEオブジェクトのフレームを効率的にカウントする方法を説明します。
@@ -155,11 +150,3 @@ Aspose.Slides for Javaを使用して、埋め込まれたバイナリを管理�
 - **無料トライアル**https://releases.aspose.com/slides/java/
 - **一時ライセンス**https://purchase.aspose.com/temporary-license/
 - **サポート**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

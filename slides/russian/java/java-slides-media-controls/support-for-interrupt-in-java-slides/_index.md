@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка прерываний в Java Slides
 
 # Введение в поддержку прерываний в слайдах Java с Aspose.Slides для Java
@@ -141,11 +135,3 @@ tokenSource.interrupt();
 ### Где я могу получить доступ к дополнительным ресурсам и документации по Aspose.Slides для Java?
 
 Подробную документацию, руководства и примеры для Aspose.Slides для Java можно найти на сайте [Сайт Aspose](https://reference.aspose.com/slides/java/). Кроме того, вы можете обратиться в службу поддержки Aspose за помощью в вашем конкретном случае использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

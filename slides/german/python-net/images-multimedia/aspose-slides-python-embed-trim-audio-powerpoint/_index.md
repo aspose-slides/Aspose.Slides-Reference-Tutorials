@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Einbetten und Trimmen von Audio in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -149,11 +144,3 @@ Im nächsten Schritt erkunden Sie zusätzliche Funktionen von Aspose.Slides, wie
   - Temporäre Lizenz: [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.Slides Python dynamische, multimediale Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

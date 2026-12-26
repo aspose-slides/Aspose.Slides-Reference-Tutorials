@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างงานนำเสนอ PowerPoint ให้เป็นแบบอ่านอย่างเดียวด้วย Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -147,11 +142,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Slides ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

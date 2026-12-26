@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء المخططات وتخصيصها في شرائح Java باستخدام Aspose.Slides
 
 أطلق العنان لقوة تصور البيانات بإتقان إنشاء المخططات وتخصيصها باستخدام Aspose.Slides لجافا. يرشدك هذا البرنامج التعليمي الشامل خلال إنشاء المخططات وتكوينها وحفظها في شرائح PowerPoint لجعل بياناتك تفاعلية وغنية بالمعلومات.
@@ -219,11 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 
 ## موارد
 - [توثيق Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

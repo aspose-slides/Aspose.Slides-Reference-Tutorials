@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire SVG in forme in Aspose.Slides Java: una guida completa
 ## Introduzione
 Desideri migliorare le tue presentazioni integrando immagini SVG come gruppo di forme modificabili? Con Aspose.Slides per Java, puoi trasformare facilmente complesse grafiche SVG in gruppi di forme flessibili. Questa guida ti guiderà nella conversione di immagini SVG in raccolte di forme nelle applicazioni di presentazione basate su Java.
@@ -146,11 +141,3 @@ Seguendo questa guida, hai imparato a convertire le immagini SVG in gruppi di fo
 - **Prova gratuita:** [Prova la versione gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

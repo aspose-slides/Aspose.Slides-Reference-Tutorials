@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przełączanie wierszy i kolumn na wykresach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -183,11 +178,3 @@ A5: Możesz szukać pomocy poprzez [Forum wsparcia Aspose](https://forum.aspose.
 - **Zakup i licencje próbne:** Informacje dostępne na [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatne wersje próbne](https://releases.aspose.com/slides/net/).
 
 Ten kompleksowy przewodnik pomoże Ci efektywnie przełączać wiersze i kolumny na wykresach przy użyciu Aspose.Slides for .NET, zwiększając możliwości prezentacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη καρέ βίντεο στο PowerPoint
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ pres.save(dataDir + "VideoFrame_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να ρυθμίσετε τη λειτουργία αναπαραγωγής και την ένταση του καρέ βίντεο σύμφωνα με τις προτιμήσεις σας.
 ### Πού μπορώ να βρω περισσότερη υποστήριξη και πόρους για το Aspose.Slides;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για βοήθεια, τεκμηρίωση και υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

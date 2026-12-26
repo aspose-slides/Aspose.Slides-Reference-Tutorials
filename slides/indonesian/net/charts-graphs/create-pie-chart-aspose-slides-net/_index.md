@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menambahkan Diagram Lingkaran ke Presentasi Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Membuat presentasi yang menarik sering kali melibatkan lebih dari sekadar teks; elemen visual seperti diagram dapat secara signifikan meningkatkan dampak penceritaan data Anda. Jika Anda ingin menambahkan diagram pai dinamis ke presentasi PowerPoint Anda secara terprogram, **Aspose.Slides untuk .NET** adalah alat hebat yang membuat tugas ini lancar dan efisien. Tutorial ini akan memandu Anda menambahkan diagram pai ke slide presentasi dan mengonfigurasinya dengan sumber data eksternal.
@@ -130,11 +125,3 @@ Jelajahi lebih jauh dengan menyesuaikan gaya bagan, menambahkan lebih banyak jen
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 Mulailah mengintegrasikan Aspose.Slides ke dalam proyek Anda hari ini untuk menyempurnakan dan mengotomatiskan presentasi PowerPoint Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

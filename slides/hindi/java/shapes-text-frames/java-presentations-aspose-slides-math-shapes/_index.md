@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके Java प्रस्तुतियों में गणितीय आकृतियाँ कैसे जोड़ें
 
 **Aspose.Slides for Java के साथ गणितीय अभिव्यक्तियाँ जोड़कर अपनी Java प्रस्तुतियों को बेहतर बनाएँ**
@@ -197,11 +192,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/java/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

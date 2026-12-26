@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình dạng với Aspose.Slides cho Java: Hướng dẫn đầy đủ về thiết kế bản trình bày tùy chỉnh
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Các hình dạng tùy chỉnh trong bài thuyết trình có thể phục vụ 
 1. **Nội dung giáo dục**:Cải thiện tài liệu học tập bằng sơ đồ và biểu đồ.
 2. **Báo cáo kinh doanh**: Tạo các slide hấp dẫn với biểu đồ và hình ảnh dữ liệu độc đáo.
 3. **Kể chuyện sáng tạo**: Sử dụng các hình dạng tùy chỉnh để minh họa câu chuyện hoặc khái niệm một cách sinh động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

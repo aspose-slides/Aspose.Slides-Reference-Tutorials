@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET에서 듀오톤 효과 마스터하기
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides는 회색조, 세피아 등 다양한 이미지 변형 효과를 �
 물론입니다. 고급 사용자 지정 옵션은 Aspose.Slides 문서를 참조하세요.
 ### Aspose.Slides의 평가판이 있나요?
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

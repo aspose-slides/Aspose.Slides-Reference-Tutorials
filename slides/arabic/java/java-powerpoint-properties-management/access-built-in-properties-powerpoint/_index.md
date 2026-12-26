@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الخصائص المضمنة في PowerPoint
 
 ## مقدمة
@@ -109,11 +103,3 @@ System.out.println("Title : " + documentProperties.getTitle());
 نعم، يمكنك العثور على وثائق شاملة والوصول إلى منتديات الدعم على [موقع Aspose](https://reference.aspose.com/slides/java/).
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

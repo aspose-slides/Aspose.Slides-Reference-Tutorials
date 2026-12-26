@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'i Sunum Oluşturma veya Değiştirme Ayrıntılarını Kontrol Etmek İçin Nasıl Kullanabilirsiniz
 
 ## giriiş
@@ -182,11 +177,3 @@ Projelerinizde bu çözümü denemekten çekinmeyin ve Aspose.Slides ile daha fa
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

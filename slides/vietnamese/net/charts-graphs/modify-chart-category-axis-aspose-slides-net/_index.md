@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sửa đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -111,11 +106,3 @@ Cuối cùng, hãy lưu bản trình bày có biểu đồ đã chỉnh sửa v�
     // Lưu bản trình bày đã cập nhật
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

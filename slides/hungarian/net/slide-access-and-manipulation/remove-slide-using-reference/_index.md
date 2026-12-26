@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia törlése hivatkozáson keresztül
-
 
 Mint jártas SEO író, átfogó útmutatót nyújtok neked az Aspose.Slides for .NET használatához egy PowerPoint prezentáció diák törléséhez. Ebben a lépésről lépésre bemutatóban kezelhető lépésekre bontjuk a folyamatot, így biztosítva, hogy könnyen követhesd. Kezdjük is!
 
@@ -109,11 +102,3 @@ Ha bármilyen problémába ütközik, vagy kérdése van, segítséget kérhet a
 
 ### Visszavonhatom egy dia törlését az Aspose.Slides for .NET használatával?
 Miután egy dia eltávolításra került, a művelet nem vonható vissza könnyen. Javasoljuk, hogy az ilyen jellegű módosítások elvégzése előtt készítsen biztonsági másolatot a prezentációiról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

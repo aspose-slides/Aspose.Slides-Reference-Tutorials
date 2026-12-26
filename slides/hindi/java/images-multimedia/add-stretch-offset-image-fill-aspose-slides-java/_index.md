@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में स्ट्रेच ऑफ़सेट इमेज फ़िल कैसे जोड़ें
 
 ## परिचय
@@ -173,11 +168,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides for Java का उपयोग करके गतिशील छवि भरण के साथ शक्तिशाली प्रस्तुतियाँ बनाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

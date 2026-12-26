@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chuyển đổi PowerPoint với Aspose.Slides cho Python: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách chuyển đổi b�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn thành thạo việc chuyển đổi và xuất bản trình bày bằng Aspose.Slides cho Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन निर्माण को स्वचालित करें
 
 ## परिचय
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - एक लाइब्रेरी जो डेवलपर्स को माइक्रोसॉफ्ट ऑफिस स्थापित किए बिना प्रोग्रामेटिक रूप से पावरपॉइंट प्रस्तुतियों के साथ काम करने में सक्षम बनाती है।
 2. **मैं Aspose.Slides के लिए लाइसेंस कैसे प्राप्त करूं?**
    - मिलने जाना [खरीदें aspose.com](https://purchase.aspose.com/buy) परीक्षण लाइसेंस खरीदने या अनुरोध करने के बारे में अधिक जानकारी प्राप्त करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

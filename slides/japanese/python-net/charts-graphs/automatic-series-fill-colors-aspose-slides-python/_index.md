@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でチャートの系列の塗りつぶし色を自動設定する方法
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides for Python を使用してチャートの系列の塗りつぶし�
 - **無料トライアル**： [Aspose.Slidesを無料でお試しください](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時アクセスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

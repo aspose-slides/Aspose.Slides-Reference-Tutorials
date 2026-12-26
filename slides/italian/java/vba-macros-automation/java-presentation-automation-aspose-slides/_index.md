@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione delle presentazioni Java con Aspose.Slides: aggiunta e formattazione di forme
 
 Nell'attuale contesto aziendale frenetico, creare presentazioni accattivanti è fondamentale per trasmettere idee in modo efficace. Aggiungere manualmente forme e dettagli di formattazione in PowerPoint può essere noioso e soggetto a errori. Questo tutorial sfrutta la potenza di Aspose.Slides per Java per automatizzare queste attività in modo efficiente. Segui questa guida per imparare a creare directory, inizializzare presentazioni, aggiungere forme automatiche, impostare colori di riempimento, formattare linee e salvare la presentazione, il tutto con facilità.
@@ -215,11 +210,3 @@ Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto e 
 
 4. **C'è un limite al numero di diapositive che posso creare con questa libreria?**
    - Sebbene i limiti pratici dipendano dalle risorse del sistema, Aspose.Slides è progettato per gestire in modo efficiente presentazioni di grandi dimensioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

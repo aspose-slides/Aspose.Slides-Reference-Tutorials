@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen pfeilförmiger Linien zu Präsentationsfolien mit Aspose.Slides
 
 ## Einführung
@@ -87,11 +81,3 @@ Dokumentation erkunden [Hier](https://reference.aspose.com/slides/net/) für aus
 Ja, Sie können Aspose.Slides mit einer kostenlosen Testversion testen. Laden Sie es herunter [Hier](https://releases.aspose.com/).
 ### Wie erhalte ich Support für Aspose.Slides?
 Besuchen Sie die Community [Forum](https://forum.aspose.com/c/slides/11) für jegliche Hilfe oder Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

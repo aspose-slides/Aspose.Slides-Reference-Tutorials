@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione delle etichette dei grafici di PowerPoint con Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -170,11 +165,3 @@ Pronti ad agire? Implementate questa soluzione nel vostro prossimo progetto!
 - **Supporto**Per ulteriore assistenza, unisciti alle discussioni in [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Intraprendi oggi stesso il tuo viaggio per creare presentazioni dinamiche e visivamente accattivanti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

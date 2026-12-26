@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fügen Sie mit Aspose.Slides und Python vertikale und horizontale Zeichenhilfslinien in PowerPoint hinzu
 ## Einführung
 Die Erstellung optisch ansprechender Präsentationen erfordert oft präzise Ausrichtungs- und Layoutanpassungen. Mit Aspose.Slides für Python können Sie Ihren Folien programmgesteuert vertikale und horizontale Hilfslinien hinzufügen und so den Designprozess vereinfachen. Dieses Tutorial führt Sie durch die Einrichtung und Verwendung dieser Funktion.
@@ -113,11 +108,3 @@ Sie wissen nun, wie Sie mit Aspose.Slides für Python vertikale und horizontale 
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/python-net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

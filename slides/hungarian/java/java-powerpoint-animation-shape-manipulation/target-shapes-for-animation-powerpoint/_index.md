@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Célalakzatok animációhoz PowerPointban
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Támogatást és segítséget kérhet az Aspose.Slides közösségi fórumon. [i
 Ideiglenes jogosítványt szerezhet be [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol tudom megvásárolni az Aspose.Slides-t Java-hoz?
 Az Aspose.Slides for Java programot a weboldalról vásárolhatja meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

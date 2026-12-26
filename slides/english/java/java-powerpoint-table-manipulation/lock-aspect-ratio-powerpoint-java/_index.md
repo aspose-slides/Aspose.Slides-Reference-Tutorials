@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-table-manipulation/lock-aspect-ratio-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lock Aspect Ratio in PowerPoint using Java
 
 ## Introduction
@@ -69,11 +63,3 @@ Yes, Aspose.Slides for Java is designed to handle complex scenarios in enterpris
 You can seek support from the Aspose.Slides community [here](https://forum.aspose.com/c/slides/11).
 ### How can I try Aspose.Slides for Java before purchasing?
 You can get a free trial version [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

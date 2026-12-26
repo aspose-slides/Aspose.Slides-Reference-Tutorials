@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して特定の PowerPoint スライドを PDF に変換する方法
 ## 導入
 PowerPointプレゼンテーションから特定のスライドだけをPDF形式で共有したいとお考えですか？カスタマイズされたレポートの作成、特定の情報共有、ドキュメントサイズの効率的な管理など、目的に応じて、選択したスライドをPDFに変換することは非常に重要です。このチュートリアルでは、PowerPointファイルをプログラムで操作するために設計された強力なライブラリ、Aspose.Slides for Javaを使用して、これを実現する方法を説明します。
@@ -132,11 +127,3 @@ Aspose.Slides for Java を使用して、PowerPoint ファイルから特定の�
 - **無料トライアル**無料トライアルで機能をご確認ください [ここ](https://releases。aspose.com/slides/java/).
 - **一時ライセンス**一時ライセンスを取得するには [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加する [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

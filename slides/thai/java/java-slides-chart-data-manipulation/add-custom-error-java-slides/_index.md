@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มข้อผิดพลาดแบบกำหนดเองใน Java Slides
-
 
 ## การแนะนำการเพิ่มแถบข้อผิดพลาดแบบกำหนดเองใน Java Slides โดยใช้ Aspose.Slides
 
@@ -158,11 +151,3 @@ finally
 ### สามารถซ่อนแถบข้อผิดพลาดสำหรับจุดข้อมูลที่เจาะจงได้หรือไม่
 
 ใช่ คุณสามารถควบคุมการมองเห็นของแถบข้อผิดพลาดสำหรับจุดข้อมูลแต่ละจุดได้โดยการตั้งค่า `setVisible` ทรัพย์สินของ `IErrorBarsFormat` วัตถุ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

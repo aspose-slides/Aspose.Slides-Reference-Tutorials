@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 Notes 슬라이드에 머리글과 바닥글을 설정하는 방법
 ## 소개
 프레젠테이션의 모든 슬라이드에 머리글, 바닥글, 슬라이드 번호 또는 날짜와 시간을 일관되게 설정해야 하나요? Aspose.Slides for .NET을 사용하면 이 작업이 훨씬 수월해집니다. 이 튜토리얼에서는 C#을 사용하여 마스터 노트 슬라이드 머리글과 바닥글을 구성하는 방법을 안내합니다. 비즈니스 보고서든 교육 자료든 이러한 기능을 숙지하면 상당한 시간을 절약할 수 있습니다.
@@ -140,11 +135,3 @@ Aspose.Slides가 제공하는 슬라이드 전환이나 애니메이션 효과 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 자료들을 활용하면 Aspose.Slides for .NET을 더욱 심층적으로 살펴보고 프로젝트에서 그 잠재력을 최대한 발휘할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

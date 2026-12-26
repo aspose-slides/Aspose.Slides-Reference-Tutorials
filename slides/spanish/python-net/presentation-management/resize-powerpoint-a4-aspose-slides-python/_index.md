@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cambiar el tamaño de diapositivas de PowerPoint a A4 con Aspose.Slides en Python: una guía completa
 
 ## Introducción
@@ -192,11 +187,3 @@ Siguiendo esta guía, ha aprendido a redimensionar diapositivas de PowerPoint a 
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)
 - **Descargar Aspose.Slides**: Obtenga la última versión de [El sitio web de Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

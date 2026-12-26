@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Tablo İçinde Metin Biçimlendirmesini Ayarlama
 
 ## giriiş
@@ -88,11 +82,3 @@ Evet, PowerPoint sunumları içerisinde veri kaynaklarına veya önceden tanıml
 Sunum düzenlemeleri sırasında istisnaları etkili bir şekilde yönetmek için try-catch blokları gibi hata işleme tekniklerini uygulayın.
 ### Aspose.Slides for Java için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Ve [destek forumu](https://forum.aspose.com/c/slides/11) Kapsamlı kılavuzlar, örnekler ve topluluk desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

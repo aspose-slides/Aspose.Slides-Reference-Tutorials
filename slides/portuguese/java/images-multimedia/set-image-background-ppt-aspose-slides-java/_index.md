@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir uma imagem como plano de fundo no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -161,11 +156,3 @@ A: Visita [Página de licença temporária da Aspose](https://purchase.aspose.co
 - **Apoiar:** [Participe do fórum da comunidade para obter ajuda](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você agora está preparado para aprimorar suas apresentações do PowerPoint usando o Aspose.Slides para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

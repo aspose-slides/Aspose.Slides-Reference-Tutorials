@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció diavetítés beállítása Java Slides-ben
-
 
 ## Bevezetés a Java Slides prezentációs diavetítés beállításába
 
@@ -154,11 +147,3 @@ A beállított prezentáció fájlba mentéséhez használja a `pres.save()` met
 ### Hogyan tudom testreszabni a diavetítés beállításait?
 
 Az Aspose.Slides for Java által biztosított további diavetítési beállításokat is felfedezheti, hogy a diavetítés élményét az igényeihez igazítsa. További információ a dokumentációban található: [itt](https://reference.aspose.com/slides/java/) a rendelkezésre álló opciókkal és konfigurációkkal kapcsolatos részletes információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

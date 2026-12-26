@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как повернуть заголовки осей диаграммы в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство
 ## Введение
 Проблемы с ориентацией названий осей диаграммы в презентациях PowerPoint? Поворот названий осей диаграммы может значительно улучшить читаемость и эстетическую привлекательность презентации. В этом уроке мы рассмотрим, как задать угол поворота названий осей диаграммы с помощью Aspose.Slides для Java, предлагая вам точный контроль над вашими диаграммами PowerPoint.
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 Мы надеемся, что это руководство поможет вам освоить искусство поворота заголовков осей диаграммы в PowerPoint с помощью Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

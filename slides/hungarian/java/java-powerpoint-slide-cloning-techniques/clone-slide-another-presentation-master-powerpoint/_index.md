@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diák klónozása egy másik prezentációba a Masterrel
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Az Aspose.Slides Java-hoz ingyenes próbaverziót kínál. A teljes funkcionalit
 Ideiglenes jogosítványt igényelhet a [Aspose vásárlási oldal](https://purchase.aspose.com/temporary-license/).
 ### Hol találok további példákat és dokumentációt?  
 Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) további példákért és részletes információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

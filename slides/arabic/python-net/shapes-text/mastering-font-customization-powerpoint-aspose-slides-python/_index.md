@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص الخطوط في شرائح PowerPoint باستخدام Aspose.Slides لـ Python
 اكتشف قوة تحسين أنماط نص عرضك التقديمي بسهولة باستخدام مكتبة Aspose.Slides للغة بايثون. سيرشدك هذا الدليل الشامل إلى كيفية ضبط خصائص الخطوط داخل الأشكال لجعل شرائحك جذابة بصريًا.
 
@@ -171,11 +166,3 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## موارد
 - [توثيق Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [تنزيل Aspose.Slides لـ Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

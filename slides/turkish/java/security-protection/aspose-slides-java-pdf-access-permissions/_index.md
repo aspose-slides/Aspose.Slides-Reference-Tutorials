@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PDF'leri Nasıl Güvence Altına Alırsınız: Erişim İzinleri Kılavuzu
 
 ## giriiş
@@ -164,11 +159,3 @@ Keşfetmeye devam etmek için farklı ayarlarla denemeler yapmayı veya bu özel
 - **Ücretsiz Deneme ve Geçici Lisans**: [Java için Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/java/)
 
 Aspose.Slides for Java'yı kullanarak PDF'lerinizi güvenle güvenceye almaya hemen başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

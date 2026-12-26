@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comparación de diapositivas maestras en Python con Aspose.Slides
 
 ## Introducción
@@ -157,11 +152,3 @@ Como próximos pasos, considere explorar otras funciones que ofrece Aspose.Slide
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje para dominar la comparación de diapositivas y agilice sus tareas de gestión de PowerPoint como nunca antes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

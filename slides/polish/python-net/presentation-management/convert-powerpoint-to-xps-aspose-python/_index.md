@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PowerPoint do XPS za pomocą Aspose.Slides dla Pythona
 
 Witamy w tym kompleksowym przewodniku dotyczącym konwersji prezentacji PowerPoint na dokument XPS przy użyciu potężnej biblioteki Aspose.Slides w Pythonie. Niezależnie od tego, czy chcesz zachować swoje prezentacje z wysoką wiernością, czy usprawnić przepływy pracy, to rozwiązanie jest dla Ciebie idealne.
@@ -132,11 +127,3 @@ Poznaj dalsze możliwości Aspose.Slides, takie jak dodawanie animacji lub tworz
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wykorzystaj potencjał Aspose.Slides dla języka Python i przenieś zarządzanie dokumentami na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

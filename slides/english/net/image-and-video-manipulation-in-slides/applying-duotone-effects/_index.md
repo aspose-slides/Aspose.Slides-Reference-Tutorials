@@ -7,12 +7,6 @@ weight: 18
 url: /net/image-and-video-manipulation-in-slides/applying-duotone-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Duotone Effects in Aspose.Slides for .NET
 
 ## Introduction
@@ -89,11 +83,3 @@ Yes, Aspose.Slides is regularly updated to ensure compatibility with the latest 
 Absolutely. Explore the Aspose.Slides documentation for advanced customization options.
 ### Is there a trial version available for Aspose.Slides?
 Yes, you can download a free trial version [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ thực thể trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ thực thể trong Java Slides
 
@@ -309,11 +302,3 @@ Có, Aspose.Slides for Java hỗ trợ việc tạo biểu đồ 3D. Bạn có t
 ### Aspose.Slides for Java có tương thích với các phiên bản Java mới nhất không?
 
 Có, Aspose.Slides for Java được cập nhật thường xuyên để hỗ trợ các phiên bản Java mới nhất và tương thích với nhiều môi trường Java khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

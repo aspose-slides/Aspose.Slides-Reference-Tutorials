@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní formát textových rámců pro data v Javě PowerPoint
 
 ## Zavedení
@@ -80,11 +74,3 @@ Aspose.Slides pro Javu skutečně podporuje export prezentací do populárních 
 Ano, pomocí Aspose.Slides pro Javu můžete aplikovat animace na textové rámečky a další prvky v prezentacích v PowerPointu.
 ### Je k dispozici technická podpora pro Aspose.Slides pro Javu?
 Ano, technická podpora pro Aspose.Slides pro Javu je k dispozici prostřednictvím [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaátmeneti effektek
-
 
 ## Bevezetés:
 
@@ -45,11 +38,3 @@ Tanuld meg, hogyan adhatsz lenyűgöző átmeneti effekteket a prezentációid d
 Tanuld meg, hogyan állíthatsz be átmenet-morfotípust diákon az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató kódpéldákkal. Turbózd fel prezentációidat most! 
 ### [Egyszerű diaátmenetek](./simple-slide-transitions/)
 Tanuld meg, hogyan teheted még vonzóbbá PowerPoint prezentációidat egyszerű diaátmenetekkel az Aspose.Slides for .NET segítségével. Lépésről lépésre útmutató forráskóddal. Nyűgözd le közönségedet magával ragadó vizuális elemekkel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

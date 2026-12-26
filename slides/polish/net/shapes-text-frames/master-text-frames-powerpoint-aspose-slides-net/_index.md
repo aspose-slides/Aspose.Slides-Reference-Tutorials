@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ramek tekstowych w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Tworzenie i konfigurowanie ramek tekstowych w programie PowerPoint przy użyciu Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Postępuj zgodnie z najlepszymi praktykami, takimi jak usuwanie nieużywanych
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij już dziś tworzenie dopracowanych, zautomatyzowanych prezentacji PowerPoint z Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

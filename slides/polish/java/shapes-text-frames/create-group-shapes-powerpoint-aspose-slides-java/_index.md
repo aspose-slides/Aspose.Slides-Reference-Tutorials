@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć kształt grupy w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -169,11 +164,3 @@ Nauczyłeś się, jak tworzyć i konfigurować kształty grupowe w programie Pow
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik powinien umożliwić Ci efektywne wykorzystanie Aspose.Slides for Java w tworzeniu i zarządzaniu kształtami grup w prezentacjach PowerPoint. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

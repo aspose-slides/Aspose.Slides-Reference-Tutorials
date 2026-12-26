@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anker des Textrahmens in PowerPoint mit Java festlegen
 
 ## Einführung
@@ -79,11 +73,3 @@ Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.
 Ja, Sie können eine kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Sie können das Support-Forum besuchen [Hier](https://forum.aspose.com/c/slides/11) für Fragen oder Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

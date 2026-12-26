@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで段落画像の箇条書きを管理する
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Slides for Javaの全機能を使用するにはライセンスが必要�
 はい、各段落を個別に作成して設定することで、異なる箇条書きスタイルを持つ複数の段落を 1 つのオートシェイプに追加できます。
 ### さらに詳しい例やサポートはどこで見つかりますか?
 さらに多くの例については、 [ドキュメント](https://reference.aspose.com/slides/java/) Asposeコミュニティからのサポートを受けるには [フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja danymi w wykresach slajdów Java
 
 Czy jesteś gotowy, aby przenieść swoje prezentacje slajdów oparte na Javie na wyższy poziom? Dzięki Aspose.Slides dla Javy możesz bez wysiłku manipulować danymi wykresów, tworząc wizualnie oszałamiające i wnikliwe prezentacje, które oczarują Twoją publiczność. W tym artykule przyjrzymy się, w jaki sposób Aspose.Slides umożliwia programistom Javy ożywianie wykresów opartych na danych.
@@ -62,11 +56,3 @@ Twórz normalne wykresy w slajdach Java za pomocą Aspose.Slides dla Java. Przew
 Dowiedz się, jak tworzyć oszałamiające schematy organizacyjne w Java Slides dzięki samouczkom krok po kroku Aspose.Slides. Dostosuj i wizualizuj swoją strukturę organizacyjną bez wysiłku.
 ### [Wykres kołowy w slajdach Java](./pie-chart-java-slides/)
 Dowiedz się, jak tworzyć oszałamiające wykresy kołowe w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java. Przewodnik krok po kroku z kodem źródłowym dla programistów Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพขนาดย่อสำหรับ SmartArt Child Note ใน Aspose.Slides
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ A: ใช่ คุณสามารถขอใบอนุญาตชั่�
 ก. เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อมีส่วนร่วมกับชุมชน ถามคำถาม และค้นหาวิธีแก้ไข
 ### ถาม: ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้หรือไม่
 A: แน่นอน! สำรวจตัวเลือกการซื้อ [ที่นี่](https://purchase.aspose.com/buy) เพื่อปลดล็อคศักยภาพทั้งหมดของ Aspose.Slides ในโครงการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

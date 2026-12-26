@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Diagram Lingkaran PowerPoint dengan Aspose.Slides untuk Python
 
 **Kategori:** Bagan & Grafik
@@ -211,11 +206,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat diagram pai di
 - "Aspose.Slides untuk Python"
 - "Diagram Lingkaran PowerPoint"
 - "Grafik PowerPoint Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

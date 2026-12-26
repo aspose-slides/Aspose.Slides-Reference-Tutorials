@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل شريحة محددة إلى تنسيق PDF
-
-
 
 إذا كنت ترغب في تحويل شرائح محددة من عرض تقديمي على PowerPoint إلى صيغة PDF باستخدام Aspose.Slides لـ .NET، فأنت في المكان المناسب. في هذا البرنامج التعليمي الشامل، سنشرح لك العملية خطوة بخطوة، مما يُسهّل عليك تحقيق هدفك.
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 لمزيد من الموارد والوثائق[Aspose.Slides كمرجع لواجهة برمجة التطبيقات](https://reference.aspose.com/slides/net/).
 
 الآن وقد أتقنتَ فن تحويل شرائح مُحددة إلى PDF باستخدام Aspose.Slides لـ .NET، أنت جاهز لتبسيط مهام أتمتة PowerPoint. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

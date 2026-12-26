@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides ด้วย Python: เพิ่มประสิทธิภาพสไลด์ของคุณด้วยการเยื้องหัวข้อและการจัดรูปแบบย่อหน้า
 
 ## การแนะนำ
@@ -203,11 +198,3 @@ Aspose.Slides มีความสามารถหลากหลายอย
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางสู่การสร้างสรรค์งานนำเสนอที่สวยงามด้วย Aspose.Slides วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

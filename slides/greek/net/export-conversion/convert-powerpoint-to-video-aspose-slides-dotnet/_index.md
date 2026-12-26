@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε βίντεο χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ using (var player = new PresentationPlayer(animationsGenerator, FPS))
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/slides/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โคลนรูปทรง PowerPoint โดยใช้ Aspose.Slides ใน Python: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ pres.save(dir + "shapes_clone_out.pptx", slides.export.SaveFormat.PPTX)
 - **ซื้อ**- [ซื้อใบอนุญาตวันนี้](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**: มีจำหน่ายที่เว็บไซต์อย่างเป็นทางการของ Aspose
 - **ฟอรั่มสนับสนุน**เยี่ยม [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

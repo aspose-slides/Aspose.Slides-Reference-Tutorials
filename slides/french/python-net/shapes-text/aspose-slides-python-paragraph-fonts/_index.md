@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les propriétés des polices de paragraphe dans PowerPoint avec Aspose.Slides pour Python
 
 Améliorez vos présentations PowerPoint en personnalisant dynamiquement les polices de paragraphe avec Python. Ce tutoriel vous guide dans la gestion des propriétés des polices de paragraphe dans vos diapositives PowerPoint grâce à la puissante bibliothèque Aspose.Slides, vous permettant ainsi de créer facilement des présentations visuellement attrayantes et professionnelles.
@@ -190,11 +185,3 @@ R : Bien que cet exemple modifie des diapositives spécifiques, vous pouvez par
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous avez terminé ce tutoriel, commencez à expérimenter avec Aspose.Slides pour donner vie au contenu de votre présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

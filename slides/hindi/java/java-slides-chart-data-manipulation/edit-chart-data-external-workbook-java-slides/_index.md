@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में बाह्य कार्यपुस्तिका में चार्ट डेटा संपादित करें
-
 
 ## जावा स्लाइड्स में बाह्य कार्यपुस्तिका में चार्ट डेटा संपादित करने का परिचय
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### मैं एकाधिक प्रस्तुतियों के लिए इस प्रक्रिया को कैसे स्वचालित कर सकता हूँ?
 
 आप एकाधिक प्रस्तुतियों को संसाधित करने, प्रत्येक को लोड करने, वांछित परिवर्तन करने और संशोधित प्रस्तुतियों को एक-एक करके सहेजने के लिए एक लूप बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

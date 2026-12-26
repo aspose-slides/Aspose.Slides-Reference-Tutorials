@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok és képek manipulálásának elsajátítása PowerPointban az Aspose.Slides for Java segítségével
 
 A mai digitális korban a vizuálisan meggyőző prezentációk készítése kulcsfontosságú a hatékony kommunikációhoz. Az egyik gyakori kihívás a nem elérhető betűtípusok kezelése vagy a képek hatékony kinyerése a diákból. Ez az oktatóanyag végigvezet a betűtípusok cseréjén és a képek kinyerésén a következő eszközök segítségével: **Aspose.Slides Java-hoz**, biztosítva, hogy prezentációi professzionálisak és kifinomultak legyenek.
@@ -185,11 +180,3 @@ Az útmutató követésével megtanultad, hogyan cserélhetsz le hatékonyan bet
 - [Letöltés](https://releases.aspose.com/slides/java/)
 - [Vásárlás](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

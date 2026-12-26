@@ -7,12 +7,6 @@ weight: 17
 url: /net/image-and-video-manipulation-in-slides/creating-zoom-frame/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Dynamic Presentations with Aspose.Slides Zoom Frames
 
 ## Introduction
@@ -97,11 +91,3 @@ Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for suppor
 You can acquire a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Q: Where can I purchase the full version of Aspose.Slides for .NET?
 You can purchase the full version [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

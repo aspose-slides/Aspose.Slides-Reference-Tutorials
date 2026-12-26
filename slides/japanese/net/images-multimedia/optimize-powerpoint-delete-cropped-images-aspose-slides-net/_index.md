@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint で切り取られた画像領域を削除する方法
 
 ## 導入
@@ -160,11 +155,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを自由に活用し、何か問題があればサポートフォーラムで質問してください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

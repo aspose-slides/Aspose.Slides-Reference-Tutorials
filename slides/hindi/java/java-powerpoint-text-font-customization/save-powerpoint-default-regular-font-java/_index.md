@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट को डिफ़ॉल्ट नियमित फ़ॉन्ट के साथ सहेजें
 
 ## परिचय
@@ -77,11 +71,3 @@ Java के लिए Aspose.Slides को अनुकूलता के ल�
 हां, आप सामुदायिक सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
 ### क्या मैं Java के लिए Aspose.Slides निःशुल्क आज़मा सकता हूँ?
 हां, निःशुल्क परीक्षण संस्करण डाउनलोड करें [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

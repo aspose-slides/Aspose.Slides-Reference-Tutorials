@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Pengklonan Slide PowerPoint Java
 
 ##  Perkenalan
@@ -57,11 +51,3 @@ Pelajari cara mengkloning slide antar presentasi di Java menggunakan Aspose.Slid
 Gandakan slide dalam presentasi yang sama menggunakan Aspose.Slides untuk Java dengan panduan kami. Sempurna bagi pengembang yang ingin menyederhanakan manipulasi PowerPoint.
 ### [Klon Slide untuk Mengakhiri dalam Presentasi yang Sama](./clone-slide-end-within-same-presentation-powerpoint/)
 Pelajari cara mengkloning slide ke bagian akhir presentasi menggunakan Aspose.Slides untuk Java dengan panduan langkah demi langkah ini. Sempurna untuk pengembang Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

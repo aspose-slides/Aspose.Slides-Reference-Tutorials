@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme en rayons de soleil dans les diapositives Java
-
 
 ## Introduction au diagramme Sunburst en Java (diapositives) avec Aspose.Slides
 
@@ -176,11 +169,3 @@ Pour ajouter des info-bulles au graphique Sunburst, vous pouvez définir le form
 ### Est-il possible de créer des graphiques Sunburst interactifs avec des hyperliens ?
 
 Oui, vous pouvez créer des graphiques Sunburst interactifs avec des hyperliens en ajoutant des hyperliens vers des éléments ou des segments spécifiques du graphique. Consultez la documentation d'Aspose.Slides pour plus de détails sur l'ajout d'hyperliens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

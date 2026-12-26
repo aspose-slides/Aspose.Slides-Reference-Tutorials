@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Otomasyonunda Ustalaşma: Metin ve Şekiller
 
 ## giriiş
@@ -168,11 +163,3 @@ Bu özellikleri bugün projenizde uygulamaya çalışın!
 - **Destek Forumu**: [Aspose.Slides Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET kullanarak anlayışınızı derinleştirmek ve uygulamalarınızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

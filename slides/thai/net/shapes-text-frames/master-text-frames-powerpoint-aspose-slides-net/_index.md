@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างกรอบข้อความใน PowerPoint ด้วย Aspose.Slides .NET
 
 ## การสร้างและกำหนดค่าเฟรมข้อความใน PowerPoint โดยใช้ Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: ปฏิบัติตามแนวทางปฏิบัติที�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางสู่การสร้างการนำเสนอ PowerPoint ที่สวยงามและอัตโนมัติด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

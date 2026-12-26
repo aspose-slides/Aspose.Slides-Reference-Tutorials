@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So bearbeiten Sie PowerPoint-Schrifteigenschaften mit Aspose.Slides .NET
 
 ## Einführung
@@ -163,11 +158,3 @@ Experimentieren Sie mit verschiedenen Schriftarten und Farben, um herauszufinden
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für .NET, um Ihre Präsentationsfähigkeiten auf die nächste Stufe zu heben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

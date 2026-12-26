@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: คู่มือฉบับสมบูรณ์สำหรับการจัดการสไลด์และรูปภาพอย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ try {
    - ใช่ คุณสามารถเปิด แก้ไข และบันทึกไฟล์ PPTX ที่มีอยู่โดยใช้ Aspose.Slides
 3. **ฉันจะจัดการไฟล์รูปภาพขนาดใหญ่ได้อย่างไร**
    - เพิ่มประสิทธิภาพภาพของคุณโดยการปรับขนาดเพื่อเพิ่มประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

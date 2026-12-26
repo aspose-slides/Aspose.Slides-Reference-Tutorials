@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podział komórek w tabeli programu PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -103,11 +97,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 Możesz uzyskać pomoc na forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
 ### Czy mogę uzyskać tymczasową licencję na Aspose.Slides dla Java?
 Tak, możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

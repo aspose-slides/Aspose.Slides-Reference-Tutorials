@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometriai útvonalak módosítása PowerPoint alakzatokban az Aspose.Slides segítségével
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál a PowerPoint-bemutatók programozott módosításához, beleértve a fejlett alakzatkezelést is. Ez a példa bemutatja, hogyan hozhat létre egyéni alakzatokat egy meglévő alakzat geometriai útvonalának módosításával – konkrétan egy szív alakú szegmens eltávolításával egy egyedi változat létrehozásához.
@@ -19,11 +13,6 @@ A geometriai útvonal egy alakzat körvonalát határozza meg pontok és szegmen
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -52,11 +41,3 @@ A geometriai útvonal egy alakzat körvonalát határozza meg pontok és szegmen
 ## Dokumentációs források
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

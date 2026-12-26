@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaktualizować właściwości programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -199,11 +194,3 @@ Nauczyłeś się, jak skutecznie aktualizować właściwości programu PowerPoin
 - **Bezpłatna wersja próbna:** Wypróbuj to z [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa:** Poproś o jeden [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** Dołącz do dyskusji na temat [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

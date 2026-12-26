@@ -7,14 +7,7 @@ weight: 30
 url: /java/presentation-conversion/convert-whole-presentation-html-media-files-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Whole Presentation to HTML with Media Files in Java Slides
-
 
 ## Introduction to Convert Whole Presentation to HTML with Media Files in Java Slides
 
@@ -133,11 +126,3 @@ Yes, Aspose.Slides for Java is a robust and commercially viable solution for han
 ### How can I access the converted HTML presentation?
 
 Once you've completed the conversion, you can access the HTML presentation by locating the file specified in the `htmlDocumentFileName` variable.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

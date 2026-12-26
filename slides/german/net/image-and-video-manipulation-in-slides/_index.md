@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild- und Videobearbeitung in Folien
-
 
 ## Einführung in die Bild- und Videobearbeitung in Aspose.Slides
 
@@ -34,7 +27,6 @@ In diesem Tutorial vertiefen wir uns in die Feinheiten der Bild- und Videobearbe
 - Animation und Übergang: Tauchen Sie ein in die Welt der Animationen und Übergänge und sehen Sie, wie Sie mit Bildern und Videos fesselnde visuelle Sequenzen erstellen können.
 
 Nach Abschluss dieses Tutorials verfügen Sie über solide Grundlagen in der Verwendung von Aspose.Slides zur Bearbeitung von Bildern und Videos in Ihren Präsentationen und steigern so die visuelle Attraktivität und den Engagement-Faktor Ihrer Inhalte. Egal, ob Sie Entwickler sind und Ihre Geschäftspräsentationen verbessern möchten, oder Dozent auf der Suche nach innovativen Möglichkeiten zur Vermittlung von Konzepten – dieses Tutorial ist Ihr Einstieg, um das Potenzial von Multimedia in Folien zu erschließen.
-
 
 ## Bild- und Videobearbeitung in Folien-Tutorials
 ### [Erstellen einer Miniaturansicht mit Begrenzungen für die Form in Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Erfahren Sie, wie Sie Ihre Präsentationsfolien durch eingebettete Videoframes m
 Erfahren Sie, wie Sie eingebettete Dateidaten aus OLE-Objekten in PowerPoint-Präsentationen mit Aspose.Slides für .NET extrahieren. Folgen Sie dieser Schritt-für-Schritt-Anleitung mit Quellcode, um eingebettete Daten nahtlos abzurufen und zu verarbeiten.
 ### [Füllen von Formen mit Farbverlauf in Präsentationsfolien mithilfe von Aspose.Slides](./filling-shapes-gradient/)
 Erfahren Sie, wie Sie Ihre Präsentationsfolien mit Aspose.Slides für .NET mit faszinierenden Farbverläufen aufwerten. Folgen Sie dieser Schritt-für-Schritt-Anleitung mit vollständigem Quellcode, um Formen mit Farbverläufen zu füllen – von linear bis radial – und so Tiefe und Dimension zu verleihen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

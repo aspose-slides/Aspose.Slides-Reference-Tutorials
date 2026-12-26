@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia klónozásának elsajátítása PowerPoint PPTX-ben Aspose.Slides és Python segítségével
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat a pro
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásodra az Aspose.Slides Pythonhoz készült verziójával, és alakítsd át a PowerPoint-prezentációk kezelésének módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

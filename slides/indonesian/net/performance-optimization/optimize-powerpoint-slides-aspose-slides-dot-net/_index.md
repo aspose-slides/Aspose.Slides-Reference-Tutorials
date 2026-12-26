@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengoptimalkan Slide PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya untuk melihat perbeda
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan untuk mengoptimalkan ukuran slide menggunakan Aspose.Slides .NET, lanjutkan dan buat presentasi yang menonjol!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

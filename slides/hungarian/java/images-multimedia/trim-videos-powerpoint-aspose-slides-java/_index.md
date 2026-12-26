@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videók vágása és hozzáadása PowerPointban az Aspose.Slides for Java használatával
 
 A mai digitális korban a lebilincselő prezentációk készítése kulcsfontosságú a közönség figyelmének felkeltéséhez. Ennek egyik hatékony módja a multimédiás elemek, például videók hozzáadása. A videótartalom prezentációba való integrálása azonban kihívást jelenthet, különösen akkor, ha olyan speciális követelményekkel kell foglalkozni, mint a kezdési és befejezési időpontok vágása. Ez az oktatóanyag végigvezeti Önt az Aspose.Slides Java használatán, amellyel zökkenőmentesen adhat hozzá és vághat videókat PowerPoint-prezentációiban.
@@ -191,11 +186,3 @@ Készen állsz, hogy prezentációs készségeidet a következő szintre emeld? 
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

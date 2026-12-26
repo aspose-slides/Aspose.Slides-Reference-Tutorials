@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie efektów fazowania w Aspose.Slides — samouczek krok po kroku
 
 ## Wstęp
@@ -83,11 +77,3 @@ Tak, Aspose.Slides jest regularnie aktualizowany w celu zapewnienia zgodności z
 Choć nie jest to powszechne, możesz poeksperymentować z układaniem wielu kształtów lub modyfikowaniem właściwości ścięcia, aby uzyskać podobny efekt.
 ### 5. Czy w Aspose.Slides dostępne są inne efekty 3D?
 Oczywiście! Aspose.Slides oferuje różnorodne efekty 3D, aby dodać głębi i realizmu elementom prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

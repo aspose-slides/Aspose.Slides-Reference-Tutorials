@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepsvorm maken in PowerPoint
 
 ## Invoering
@@ -83,11 +77,3 @@ Jazeker, u kunt afbeeldingen samen met andere vormen toevoegen om vormen te groe
 Aspose.Slides voor Java stelt geen strikte beperkingen aan het aantal vormen dat aan een groepsvorm kan worden toegevoegd.
 ### Kan ik animaties toepassen op groepsvormen met Aspose.Slides voor Java?
 Ja, Aspose.Slides voor Java biedt uitgebreide ondersteuning voor het toepassen van animaties op groepsvormen, waardoor dynamische presentaties mogelijk worden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

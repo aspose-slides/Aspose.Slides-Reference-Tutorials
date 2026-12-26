@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointの表から行と列を削除する方法
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Slides for Python を使用して、PowerPoint の表から特定の行�
 - **サポートフォーラム**ご質問は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
 
 Aspose.Slides for Python を活用して、PowerPoint プレゼンテーションの編集を自動化する旅を今すぐ始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

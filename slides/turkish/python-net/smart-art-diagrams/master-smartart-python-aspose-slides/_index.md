@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da SmartArt'a Hakim Olma: Dinamik Sunumlar Oluşturma
 
 ## giriiş
@@ -158,11 +153,3 @@ A: Çalışma zamanı hatalarını etkili bir şekilde yakalamak ve yönetmek i�
 - **Geçici Lisans**:Ürünü tam olarak değerlendirmek için geçici bir lisans edinin.
 
 **Destek Forumu**: Sorunlarla karşılaşırsanız, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

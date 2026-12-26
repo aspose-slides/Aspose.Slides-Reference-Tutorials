@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание слайдов PowerPoint с автофигурами с помощью Aspose.Slides для Java
 ## Введение
 Создание динамических презентаций программным способом может сэкономить время и повысить согласованность между проектами. Независимо от того, автоматизируете ли вы отчеты или создаете слайды на лету, мастерство создания слайдов в Java бесценно. Это руководство проведет вас через создание каталогов, создание презентаций PowerPoint, добавление автофигур, форматирование текста с помощью маркеров и сохранение вашей работы с помощью Aspose.Slides для Java.
@@ -147,11 +142,3 @@ Aspose.Slides для Java — это не просто инструмент дл
 - **Бесплатная пробная версия и временная лицензия:** [Загрузки Aspose](https://releases.aspose.com/slides/java/) & [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Задавайте вопросы на форуме Aspose](https://forum.aspose.com/c/slides/11)
 Поэкспериментируйте с этими методами и изучите, как они могут вписаться в ваши проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

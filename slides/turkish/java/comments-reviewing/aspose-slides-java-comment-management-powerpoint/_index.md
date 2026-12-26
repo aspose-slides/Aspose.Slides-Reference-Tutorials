@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile PowerPoint'te Yorum Yönetiminde Ustalaşma
 
 **Aspose.Slides Java'yı Kullanarak PowerPoint Sunumlarında Üst Yorumları Verimli Şekilde Ekleyin ve Kaldırın**
@@ -191,11 +186,3 @@ Bu eğitim, Aspose.Slides for Java kullanarak PowerPoint sunumlarında üst yoru
    - Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya daha fazla yardım için müşteri hizmetleriyle iletişime geçin.
 
 ## Kaynaklar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

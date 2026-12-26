@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u het gegevensbereik van een grafiek in PowerPoint instelt met Aspose.Slides voor Python
 
 ## Invoering
@@ -192,11 +187,3 @@ Klaar om te implementeren? Duik erin en begin vandaag nog met het transformeren 
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het onder de knie krijgen van Aspose.Slides en verbeter uw PowerPoint-presentaties met dynamische gegevensintegratie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

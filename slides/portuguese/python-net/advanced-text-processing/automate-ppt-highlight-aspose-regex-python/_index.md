@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o destaque de texto no PowerPoint usando Aspose.Slides e Regex com Python
 
 ## Introdução
@@ -156,11 +151,3 @@ Considere explorar outros recursos oferecidos pelo Aspose.Slides para aprimorar 
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada para automatizar apresentações do PowerPoint e aproveite ao máximo seu tempo com o Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

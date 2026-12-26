@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드 축소판을 쉽게 만드세요
 
 ## 소개
@@ -173,11 +168,3 @@ A5: 네, 체험 기간 이후에도 모든 기능을 사용하려면 유효한 �
 - **구입**: 라이선스 요구 사항은 다음을 방문하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 체험판 옵션을 살펴보세요 [Aspose 릴리스](https://releases.aspose.com/slides/net/) 그리고 임시 면허를 취득하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 문의사항은 다음으로 이동하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

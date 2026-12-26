@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สไลด์การออกใบอนุญาตแบบวัดปริมาณการใช้งานใน Java
-
 
 ## การแนะนำการออกใบอนุญาตแบบมิเตอร์ใน Aspose.Slides สำหรับ Java
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### ฉันต้องมีการเชื่อมต่ออินเทอร์เน็ตเพื่อรับใบอนุญาตแบบคิดค่าบริการตามปริมาณการใช้งานหรือไม่
 
 ใช่ ต้องมีการเชื่อมต่ออินเทอร์เน็ตเพื่อตั้งค่าและตรวจสอบใบอนุญาตแบบคิดค่าบริการตามปริมาณการใช้งาน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

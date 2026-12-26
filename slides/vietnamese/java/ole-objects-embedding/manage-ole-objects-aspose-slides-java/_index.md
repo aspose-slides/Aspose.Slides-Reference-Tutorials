@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hiệu quả các đối tượng OLE trong bài thuyết trình PowerPoint bằng Aspose.Slides cho Java
 ## Giới thiệu
 Bạn đang gặp khó khăn với các đối tượng nhị phân nhúng trong bài thuyết trình PowerPoint của mình? Xử lý các đối tượng Liên kết và Nhúng Đối tượng (OLE) có thể phức tạp, nhưng hướng dẫn này sẽ đơn giản hóa quy trình. Chúng tôi sẽ hướng dẫn bạn cách tận dụng Aspose.Slides for Java để tải bài thuyết trình, xóa các tệp nhị phân nhúng và đếm các khung đối tượng OLE một cách hiệu quả.
@@ -155,11 +150,3 @@ Bạn đã học cách tải các bài thuyết trình với các tùy chọn đ
 - **Dùng thử miễn phí**: https://releases.aspose.com/slides/java/
 - **Giấy phép tạm thời**: https://purchase.aspose.com/temporary-license/
 - **Ủng hộ**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

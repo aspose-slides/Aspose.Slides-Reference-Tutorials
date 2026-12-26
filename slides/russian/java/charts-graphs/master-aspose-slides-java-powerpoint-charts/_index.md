@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: создание и улучшение презентаций PowerPoint
 
 ## Введение
@@ -177,11 +172,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - Изучите автоматизацию создания слайдов для повторяющихся отчетов или панелей мониторинга.
 
 Готовы ли вывести свои презентационные навыки на новый уровень?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

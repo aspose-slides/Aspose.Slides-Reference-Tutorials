@@ -94,10 +94,6 @@ url: /de/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein gruppiertes Säulendiagramm erstellt und Trendlinien mit Aspose.Slides für Java
 
 Ansprechende Präsentationen zu erstellen beginnt oft mit einer klaren Visualisierung Ihrer Daten. In diesem Leitfaden werden Sie **create clustered column chart**‑Objekte erstellen und sie dann mit einer Vielzahl von Trendlinien – exponentiell, linear, logarithmisch, gleitender Durchschnitt, polynomial und potenziell – mithilfe der leistungsstarken Aspose.Slides für Java API anreichern.
@@ -278,11 +274,3 @@ A: Ja, eine gekaufte Aspose.Slides‑Lizenz entfernt Evaluationsbeschränkungen 
 - [Aspose Slides Maven‑Abhängigkeit: Diagramme in Präsentationen hinzufügen und konfigurieren mit Aspose.Slides für Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Animation zu PowerPoint‑Diagramm mit Aspose.Slides für Java hinzufügen – Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [PowerPoint‑Diagramm in Java erstellen – Präsentationen mit Diagrammen speichern mit Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

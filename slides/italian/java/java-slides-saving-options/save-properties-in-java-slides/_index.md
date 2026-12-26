@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva proprietà in Java Slides
-
 
 ## Introduzione al salvataggio delle proprietà in Java Slides
 
@@ -178,11 +171,3 @@ Ciò aiuta a prevenire perdite di memoria nella tua applicazione.
 ### Come posso saperne di più su Aspose.Slides per Java e le sue funzionalità?
 
 Puoi esplorare la documentazione di Aspose.Slides per Java su [Qui](https://docs.aspose.com/slides/java/) per informazioni dettagliate, tutorial ed esempi sull'utilizzo della libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

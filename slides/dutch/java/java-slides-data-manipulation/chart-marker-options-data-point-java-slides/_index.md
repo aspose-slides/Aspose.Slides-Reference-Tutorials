@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opties voor grafiekmarkeringen op gegevenspunten in Java-dia's
-
 
 ## Inleiding tot grafiekmarkeringsopties op gegevenspunten in Java-dia's
 
@@ -162,11 +155,3 @@ Ja, u kunt verschillende aspecten van de grafiek aanpassen, zoals titels, assen,
 ### Waar kan ik de documentatie en downloads voor Aspose.Slides voor Java vinden?
 
 De documentatie vindt u op [hier](https://reference.aspose.com/slides/java/) en download de bibliotheek op [hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

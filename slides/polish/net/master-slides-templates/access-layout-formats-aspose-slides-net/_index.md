@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do formatów układu w .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -168,11 +163,3 @@ A5: Należy rozważyć ładowanie slajdów w razie potrzeby, korzystając ze str
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

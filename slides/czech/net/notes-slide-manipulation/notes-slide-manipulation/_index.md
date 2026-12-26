@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace se snímky pomocí Aspose.Slides
-
 
 dnešní digitální době je vytváření poutavých prezentací nezbytnou dovedností. Aspose.Slides pro .NET je výkonný nástroj, který vám umožňuje snadno manipulovat s vašimi snímky prezentace a upravovat je. V tomto podrobném návodu vás provedeme některými základními úkoly s Aspose.Slides pro .NET. Probereme, jak spravovat záhlaví a zápatí v poznámkových snímcích, jak odstraňovat poznámky u konkrétních snímků a jak odstraňovat poznámky ze všech snímků.
 
@@ -173,12 +166,3 @@ Ano, můžete získat dočasnou licenci pro účely testování od [tento odkaz]
 ### Mohu pomocí Aspose.Slides pro .NET manipulovat s dalšími aspekty prezentací v PowerPointu?
 
 Ano, Aspose.Slides pro .NET nabízí širokou škálu funkcí pro manipulaci s prezentacemi v PowerPointu, včetně snímků, tvarů, textu a dalších. Podrobnosti naleznete v dokumentaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

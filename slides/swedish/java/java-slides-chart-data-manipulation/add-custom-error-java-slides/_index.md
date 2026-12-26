@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassat fel i Java-bilder
-
 
 ## Introduktion till att lägga till anpassade felstaplar i Java Slides med hjälp av Aspose.Slides
 
@@ -158,11 +151,3 @@ Du kan loopa igenom datapunkterna och ange anpassade felstapelvärden för varje
 ### Är det möjligt att dölja felstaplar för specifika datapunkter?
 
 Ja, du kan styra synligheten av felstaplar för enskilda datapunkter genom att ställa in `setVisible` egendomen tillhörande `IErrorBarsFormat` objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

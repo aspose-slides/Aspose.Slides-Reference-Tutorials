@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python で図形アニメーション効果にアクセスする
 
 ## 導入
@@ -155,11 +150,3 @@ Aspose.Slides を使用する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルに従うことで、Aspose.Slides for Python を使ったプレゼンテーションアニメーションの操作に必要な基礎をしっかりと身に付けられるはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een callout instellen voor een gegevenslabel in Java-dia's
-
 
 ## Inleiding tot het instellen van een callout voor een gegevenslabel in Aspose.Slides voor Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Dit zijn enkele veelvoorkomende aanpassingsopties voor gegevenslabels en callouts in Aspose.Slides voor Java. U kunt het uiterlijk verder aanpassen aan uw specifieke behoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

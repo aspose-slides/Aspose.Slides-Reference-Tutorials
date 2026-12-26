@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 為 PowerPoint 投影片新增線條形狀
 
 歡迎閱讀我們的逐步指南，了解如何使用強大的 Aspose.Slides for Java 庫添加線條形狀來增強您的 PowerPoint 簡報。無論您是自動建立簡報還是以程式設計自訂投影片，掌握投影片元素操作都至關重要。在本教學中，我們將向您展示如何輕鬆地在 PowerPoint 投影片中新增簡單的線條形狀。
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

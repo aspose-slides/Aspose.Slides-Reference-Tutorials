@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 的 PowerPoint 表格管理教學課程
 
 透過我們全面的 Aspose.Slides Java 教學課程，了解如何有效處理 PowerPoint 簡報中的表格。這些逐步指南教您如何建立表格、設定儲存格和邊框的格式、合併儲存格、應用程式樣式以及以程式設計方式以資料填入表格。每個教程都提供了常見表格操作任務的實用 Java 程式碼範例，幫助您建立更有效率的應用程序，可以在簡報中清晰、專業地呈現表格資料。
@@ -74,11 +69,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

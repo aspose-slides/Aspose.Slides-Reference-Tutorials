@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة عائلة الخطوط في Java PowerPoint
 
 ## مقدمة
@@ -74,11 +68,3 @@ pres.save(dataDir + "pptxFont_out.pptx", SaveFormat.Pptx);
 نعم، يوفر Aspose.Slides واجهات برمجة التطبيقات لإنشاء عروض PowerPoint وتعديلها والتلاعب بها بالكامل من خلال التعليمات البرمجية.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides لـ Java من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

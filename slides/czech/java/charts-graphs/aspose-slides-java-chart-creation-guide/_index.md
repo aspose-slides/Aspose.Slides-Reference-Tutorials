@@ -44,11 +44,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření seskupeného sloupcového grafu v Javě s Aspose.Slides
 
 ## Jak vytvořit graf v Javě: Úvod
@@ -257,12 +252,3 @@ A: Načtěte prezentaci znovu pomocí `new Presentation("file.pptx")`, upravte d
 - [Jak vytvořit vrstvený sloupcový graf v Javě s Aspose.Slides – Kompletní průvodce](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Jak vytvořit graf v Javě s Aspose.Slides – Ovládání tvorby grafů a validace](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Vytvoření a formátování grafů v Javě pomocí Aspose.Slides: Kompletní průvodce](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Keadaan Tampilan Normal dalam Presentasi Menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Mengelola tampilan presentasi secara efektif sangat penting untuk meningkatkan keterlibatan pengguna dan menyederhanakan alur kerja. Tutorial ini akan menunjukkan cara menyesuaikan pengaturan tampilan normal menggunakan Aspose.Slides untuk Python, sehingga memudahkan penyesuaian status bilah horizontal dan vertikal, mengonfigurasi properti restorasi atas, dan mengelola visibilitas ikon garis besar.
@@ -119,11 +114,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk bereksperimen dengan fitur Aspo
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

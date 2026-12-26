@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till vertikala och horisontella ritstödlinjer i PowerPoint med hjälp av Aspose.Slides och Python
 ## Introduktion
 Att skapa visuellt tilltalande presentationer kräver ofta exakta justeringar av justeringar och layout. Med Aspose.Slides för Python kan du programmatiskt lägga till vertikala och horisontella ritstödlinjer till dina bilder, vilket förenklar designprocessen. Den här handledningen guidar dig genom att konfigurera och använda den här funktionen.
@@ -113,11 +108,3 @@ Nu vet du hur du lägger till vertikala och horisontella ritstödlinjer i PowerP
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

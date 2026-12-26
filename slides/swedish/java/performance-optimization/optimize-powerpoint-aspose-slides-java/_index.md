@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimera PowerPoint-presentationer med Aspose.Slides Java
 
 ## Hur man minskar filstorleken och förbättrar prestandan genom att ta bort oanvända master- och layoutbilder med Aspose.Slides för Java
@@ -173,11 +168,3 @@ Som nästa steg, utforska ytterligare funktioner i Aspose.Slides, såsom bildkon
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här omfattande guiden är du nu redo att optimera dina PowerPoint-presentationer med Aspose.Slides i Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση σχολίων στο PowerPoint
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ try {
 Ναι, χρησιμοποιώντας το Aspose.Slides, μπορείτε να αποδώσετε σχόλια σε εικόνες χωρίς να ανοίξετε την εφαρμογή PowerPoint.
 ### Υπάρχει τρόπος να αποδώσω σχόλια απευθείας σε ένα έγγραφο PDF;
 Ναι, το Aspose.Slides παρέχει λειτουργικότητα για την απευθείας απόδοση σχολίων σε έγγραφα PDF, επιτρέποντας την απρόσκοπτη ενσωμάτωση στη ροή εργασίας των εγγράφων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

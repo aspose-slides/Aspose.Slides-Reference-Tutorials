@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में SVG इमेज ऑब्जेक्ट को आकृतियों के समूह में बदलें
-
 
 ## जावा स्लाइड्स में SVG इमेज ऑब्जेक्ट को आकृतियों के समूह में बदलने का परिचय
 
@@ -137,11 +130,3 @@ finally
 ### क्या मैं परिवर्तित आकृतियों के स्वरूप को अनुकूलित कर सकता हूँ?
 
 ज़रूर! आप अपनी आवश्यकताओं के अनुसार परिवर्तित आकृतियों की उपस्थिति, आकार और स्थिति को अनुकूलित कर सकते हैं। Aspose.Slides आकृति हेरफेर के लिए व्यापक API प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

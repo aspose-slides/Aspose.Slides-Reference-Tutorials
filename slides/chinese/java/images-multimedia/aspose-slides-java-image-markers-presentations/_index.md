@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 中的图像标记创建引人入胜的演示文稿
 
 ## 介绍
@@ -221,11 +216,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 - “创建引人入胜的演示文稿”
 - “图表中的图像标记”
 - “Aspose.Slides for Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

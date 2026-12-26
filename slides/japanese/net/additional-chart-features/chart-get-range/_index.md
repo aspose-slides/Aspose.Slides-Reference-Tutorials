@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でチャートデータの範囲を取得する方法
-
 
 Aspose.Slides for .NET を使って、PowerPoint プレゼンテーションのグラフからデータ範囲を抽出したいとお考えですか？まさにうってつけの場所です。このステップバイステップガイドでは、プレゼンテーションからグラフのデータ範囲を取得する手順を詳しく説明します。Aspose.Slides for .NET は、PowerPoint ドキュメントをプログラムで操作できる強力なライブラリです。グラフのデータ範囲の取得は、Aspose.Slides for .NET が実現できる数多くのタスクの一つに過ぎません。
 
@@ -101,11 +94,3 @@ Aspose.Slides for .NET は、最新のものを含む様々な PowerPoint ファ
 
 ### Aspose.Slides for .NET ユーザーにはどのようなサポート オプションが利用できますか?
 Asposeコミュニティからサポートと援助を受けることができます。 [サポートフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

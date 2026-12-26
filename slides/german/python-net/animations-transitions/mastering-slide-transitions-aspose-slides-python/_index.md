@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienübergangstypen mit Aspose.Slides für Python meistern
 
 Willkommen zu diesem umfassenden Leitfaden zur Verbesserung Ihrer PowerPoint-Präsentationen mit Aspose.Slides für Python! Dieses Tutorial führt Sie durch die Anwendung verschiedener Folienübergänge, die Ihre Folien dynamischer und ansprechender gestalten.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Speichern der Präsentation
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

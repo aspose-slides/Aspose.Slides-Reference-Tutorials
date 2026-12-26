@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Stretch Offset vào bên trái trong PowerPoint bằng Aspose.Slide
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ A: Aspose.Slides được cập nhật thường xuyên để đảm bảo khả
 A: Khám phá [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/) để có ví dụ và hướng dẫn toàn diện.
 ### H: Tôi có thể áp dụng nhiều độ lệch giãn nở cho một hình dạng duy nhất không?
 A: Có, bạn có thể kết hợp nhiều hiệu ứng kéo giãn để tạo ra các hiệu ứng hình ảnh phức tạp và tùy chỉnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

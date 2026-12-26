@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Podrobný návod k tvorbě a stylování prezentací pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -228,11 +223,3 @@ Zde je několik reálných scénářů, kde může být Aspose.Slides pro Javu o
 1. **Automatizované generování reportů**Automaticky vytvářet a distribuovat reporty s dynamickými daty.
 2. **Vzdělávací nástroje**Vyvíjet aplikace, které generují vlastní prezentace pro vzdělávací účely.
 3. **Marketingové kampaně**Navrhněte vizuálně poutavé prezentace na podporu marketingového úsilí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

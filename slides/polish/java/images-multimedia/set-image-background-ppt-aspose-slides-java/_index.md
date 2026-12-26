@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić obraz jako tło w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -161,11 +156,3 @@ A: Odwiedź [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/tem
 - **Wsparcie:** [Dołącz do forum społeczności, aby uzyskać pomoc](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby ulepszyć swoje prezentacje PowerPoint za pomocą Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

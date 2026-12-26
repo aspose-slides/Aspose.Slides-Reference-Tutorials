@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form in Folie suchen
 
 ## Einführung
@@ -92,11 +86,3 @@ Ja, Aspose.Slides unterstützt verschiedene Dateiformate, darunter .ppt, .pptx, 
 Ja, Sie können eine kostenlose Testversion erhalten von [Kostenlose Testseite von Aspose](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Slides?
 Unterstützung finden Sie auf der [Aspose Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Format Tanggal pada Sumbu Kategori dalam Bagan Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -254,11 +249,3 @@ A3: Ya, Anda dapat mengintegrasikannya dengan sistem seperti Excel atau database
 - "Sesuaikan format tanggal dalam grafik"
 - "Aspose.Slides untuk .NET"
 - "Tutorial kustomisasi grafik"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

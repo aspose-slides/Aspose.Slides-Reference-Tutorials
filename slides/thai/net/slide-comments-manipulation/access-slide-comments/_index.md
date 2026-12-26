@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงความคิดเห็นของสไลด์โดยใช้ Aspose.Slides
-
 
 ในโลกของการนำเสนอแบบโต้ตอบและไดนามิก การจัดการความคิดเห็นภายในสไลด์ของคุณอาจเป็นส่วนสำคัญของกระบวนการทำงานร่วมกัน Aspose.Slides สำหรับ .NET มอบโซลูชันที่แข็งแกร่งและหลากหลายสำหรับการเข้าถึงและจัดการความคิดเห็นในสไลด์ ช่วยเพิ่มประสิทธิภาพเวิร์กโฟลว์การนำเสนอของคุณ ในคู่มือทีละขั้นตอนนี้ เราจะเจาะลึกถึงกระบวนการเข้าถึงความคิดเห็นในสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -120,11 +113,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Slides สำหรับ .NET ได้หรือไม่
 ใช่ คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Slides สำหรับ .NET ได้จาก [ลิงค์นี้](https://purchase.aspose.com/buy) เพื่อปลดล็อคศักยภาพทั้งหมดของห้องสมุดในโครงการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

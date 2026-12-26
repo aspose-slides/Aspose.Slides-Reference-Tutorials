@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и отформатировать прямоугольную фигуру в PowerPoint с помощью Aspose.Slides для Python
 ## Введение
 Вам когда-нибудь приходилось быстро добавлять пользовательские фигуры в презентации PowerPoint, но вы сталкивались с отсутствием автоматизации? Если вы устали вручную форматировать прямоугольники слайд за слайдом, то это руководство спасет вас. Используя «Aspose.Slides for Python», мы автоматизируем добавление и стилизацию прямоугольной фигуры всего за несколько строк кода. К концу этого руководства вы освоите:
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

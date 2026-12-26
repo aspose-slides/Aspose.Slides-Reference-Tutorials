@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση κεφαλίδων και υποσέλιδων σε παρουσιάσεις Python με το Aspose.Slides
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## Ενότητα Συχνών Ερωτήσεων (H2)
 1. **Πώς μπορώ να ορίσω ένα προσαρμοσμένο κείμενο υποσέλιδου;**
    - Χρησιμοποιήστε το `set_footer_and_child_footers_text` μέθοδο με το κείμενο που επιθυμείτε ως παράμετρο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

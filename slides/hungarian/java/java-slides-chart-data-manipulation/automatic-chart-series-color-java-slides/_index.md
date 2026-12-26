@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus diagramsorozat színezése Java diákban
-
 
 ## Bevezetés az automatikus diagramsorozat-színezésbe az Aspose.Slides Java-ban
 
@@ -198,11 +191,3 @@ Igen, a diagramot, sorozatokat és címkéket szükség szerint tovább formázh
 ### Hol találok további információt az Aspose.Slides Java-ban való használatáról?
 
 További információkért és részletes dokumentációért az Aspose.Slides for Java-ról, látogassa meg a referencia dokumentációt. [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

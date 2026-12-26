@@ -7,12 +7,6 @@ weight: 10
 url: /net/slide-animation-control/slide-animation-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Slide Animations with Aspose.Slides for .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for commun
 You can get a temporary license from [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I purchase Aspose.Slides for .NET?
 Purchase the library [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

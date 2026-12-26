@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ نظرية فيثاغورس في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -180,11 +175,3 @@ A4: على الرغم من أن Aspose.Slides فعال، فإن إدارة ال�
 - **شراء ترخيص**يزور [صفحة الشراء](https://purchase.aspose.com/buy) لمزيد من المعلومات حول الترخيص.
 - **نسخة تجريبية مجانية**:ابدأ الاستكشاف مع [النسخة التجريبية المجانية من Aspose](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

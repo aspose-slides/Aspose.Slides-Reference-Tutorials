@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose.Slides لـ .NET: تحميل واسترداد تأثيرات الرسوم المتحركة في عروض PowerPoint التقديمية
 
 في عالمنا الرقمي المتسارع، تُعدّ العروض التقديمية أداةً أساسيةً لعرض المعلومات بفعالية. ومع ذلك، قد تُشكّل إدارة هذه العروض التقديمية ومعالجتها برمجيًا تحديًا. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ .NET لتحميل عروض PowerPoint التقديمية واسترجاع تأثيرات الحركة من الأشكال، مما يُبسّط سير عملك ويفتح آفاقًا جديدة في إدارة العروض التقديمية.
@@ -169,11 +164,3 @@ IEffect[] masterShapeEffects = slide.LayoutSlide.MasterSlide.Timeline.MainSequen
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 لقد زوَّدك هذا البرنامج التعليمي بالأدوات والمعرفة اللازمة لاستخدام Aspose.Slides لـ .NET بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

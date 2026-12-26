@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج أنماط النص من PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -159,11 +154,3 @@ for i in range(9):
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتعظيم إمكانات Aspose.Slides لـ Python في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

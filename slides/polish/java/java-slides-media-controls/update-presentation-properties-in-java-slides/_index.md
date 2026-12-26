@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizowanie właściwości prezentacji w slajdach Java
-
 
 ## Wprowadzenie do aktualizacji właściwości prezentacji w slajdach Java
 
@@ -120,11 +113,3 @@ Tak, Aspose.Slides for Java może być używany zarówno do projektów osobistyc
 ### Jak mogę uzyskać dostęp do dokumentacji Aspose.Slides dla Java?
 
 Dostęp do dokumentacji Aspose.Slides for Java można uzyskać, odwiedzając poniższy link: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

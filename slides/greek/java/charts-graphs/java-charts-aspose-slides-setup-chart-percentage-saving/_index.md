@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και Προσαρμογή Γραφημάτων σε Παρουσιάσεις Java Χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Διαχείριση μνήμης**: Απορρίψτε `Presentation` αντικείμενα άμεσα για να ελευθερωθούν πόροι.
 - **Βελτιστοποίηση φόρτωσης γραφήματος**Φορτώστε μόνο τα απαραίτητα στοιχεία του γραφήματος στη μνήμη, εάν είναι δυνατόν.
 - **Μαζική επεξεργασία**Κατά την επεξεργασία πολλαπλών παρουσιάσεων, εξετάστε το ενδεχόμενο χειρισμού τους σε παρτίδες για αποτελεσματική διαχείριση της κατανάλωσης πόρων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

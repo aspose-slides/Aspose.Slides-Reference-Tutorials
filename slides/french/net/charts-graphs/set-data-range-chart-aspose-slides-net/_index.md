@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir une plage de données dans un graphique avec Aspose.Slides .NET
 
 ## Introduction
@@ -141,11 +136,3 @@ Prêt à commencer la mise en œuvre ? Essayez la solution dès aujourd'hui et 
 - **Forum d'assistance :** [Prise en charge d'Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage avec Aspose.Slides et révolutionnez la façon dont vous gérez les présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

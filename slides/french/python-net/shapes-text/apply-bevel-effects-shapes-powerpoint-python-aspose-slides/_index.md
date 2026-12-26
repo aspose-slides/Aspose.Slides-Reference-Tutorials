@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer des effets de biseau aux formes dans PowerPoint avec Aspose.Slides et Python
 
 ## Introduction
@@ -175,11 +170,3 @@ Prêt à améliorer vos compétences en présentation ? Essayez d'appliquer ces
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à explorer les vastes capacités d'Aspose.Slides pour Python et améliorez vos présentations dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

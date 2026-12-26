@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke TIFF dengan Format Gambar Kustom
-
 
 ## Konversi Presentasi ke TIFF dengan Format Gambar Kustom menggunakan Aspose.Slides untuk .NET
 
@@ -100,11 +93,3 @@ Selama proses konversi, penting untuk menangani potensi kesalahan dengan baik. A
 ### Apakah Aspose.Slides untuk .NET mendukung format keluaran lain selain TIFF?
 
 Ya, selain TIFF, Aspose.Slides for .NET mendukung berbagai format output untuk mengonversi presentasi, termasuk PDF, JPEG, PNG, GIF, dan banyak lagi. Ini memberi Anda fleksibilitas untuk memilih format yang paling sesuai untuk kasus penggunaan spesifik Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

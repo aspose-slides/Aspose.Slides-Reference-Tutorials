@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw tło slajdu głównego za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy, aby podnieść poziom swojej prezentacji? Zacznij wdrażać te kroki ju�
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby przetestować Aspose.Slides [Tutaj](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa:** Poproś o tymczasową licencję od [Licencjonowanie Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia:** Dołącz do społeczności, aby uzyskać wsparcie pod adresem [Wsparcie Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

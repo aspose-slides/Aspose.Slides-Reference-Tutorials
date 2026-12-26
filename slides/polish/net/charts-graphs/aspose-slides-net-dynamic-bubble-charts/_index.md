@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamiczne wykresy bąbelkowe w .NET z Aspose.Slides: kompletny przewodnik
 
 ## Wstęp
@@ -150,11 +145,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Wd
 - **Forum wsparcia**: [Dołącz do społeczności](https://forum.aspose.com/c/slides/11)
 
 Poznaj możliwości dynamicznego tworzenia wykresów dzięki Aspose.Slides i odkryj nowe możliwości wizualizacji danych już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

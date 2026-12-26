@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Çörek Grafiği Nasıl Oluşturulur
 Görsel olarak ilgi çekici grafikler oluşturmak, etkili veri sunumu için olmazsa olmazdır. Halka grafikler, bir bütünün parçalarını göstermek için mükemmeldir ve bu da onları yüzde tabanlı veri görselleştirmesi için ideal hale getirir. Bu eğitim, güçlü Aspose.Slides for .NET kitaplığını kullanarak PowerPoint'te dinamik bir halka grafik oluşturma konusunda size rehberlik edecektir.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Çözüm
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint'te dinamik bir halka grafiğinin nasıl oluşturulacağını öğrendiniz. Bu güçlü kitaplık, grafiklerinizi sunum ihtiyaçlarınıza göre tam olarak uyarlamanıza olanak tanıyan kapsamlı özelleştirmeye olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

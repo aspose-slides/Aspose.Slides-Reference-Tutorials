@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace prezentací v PowerPointu pomocí Pythonu: Přidávání tvarů a animací pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -229,11 +224,3 @@ Zde jsou některé případy použití z reálného světa:
 V tomto tutoriálu jste se naučili, jak automatizovat prezentace v PowerPointu pomocí Aspose.Slides pro Python. Nyní můžete přidávat tvary s textem, implementovat animační efekty a vytvářet interaktivní prvky s vlastními animacemi cest. Chcete-li tyto funkce dále prozkoumat, zvažte experimentování s různými typy tvarů a animačními efekty.
 
 **Další kroky**Zkuste tyto techniky aplikovat na své vlastní projekty a podělte se o své zkušenosti v komentářích níže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して特定のスライドに矢印形の線を追加する
 
 ## 導入
@@ -84,11 +78,3 @@ A: をご覧ください [Aspose.Slides フォーラム](https://forum.aspose.co
 A: 臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Q: Aspose.Slides for .NET はどこで購入できますか?
 A: Aspose.Slidesを購入できます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

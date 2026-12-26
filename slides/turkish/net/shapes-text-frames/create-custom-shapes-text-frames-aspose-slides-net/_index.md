@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Şekiller ve Metin Çerçeveleri Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -140,11 +135,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerin
    
 2. **Değişiklik yaptıktan sonra sunumu nasıl kaydedebilirim?**
    - `sunum.Kaydet("dosyaadı.pptx\" kullanın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

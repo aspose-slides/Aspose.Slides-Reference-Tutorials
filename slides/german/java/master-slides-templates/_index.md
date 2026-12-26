@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Masterfolien und -Vorlagen für Aspose.Slides Java
 
 Unsere Tutorials zu Masterfolien und Vorlagen bieten umfassende Anleitungen zur Erstellung konsistenter Präsentationsdesigns mit Aspose.Slides in Java. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie Folienmaster erstellen und bearbeiten, benutzerdefinierte Layouts implementieren, wiederverwendbare Vorlagen entwerfen und die Formatkonsistenz in allen Präsentationen gewährleisten. Jedes Tutorial enthält detaillierte Java-Codebeispiele für die vorlagenbasierte Präsentationserstellung und unterstützt Sie beim Erstellen von Anwendungen für professionell gestaltete Folien mit einheitlichem Branding und Layout.
@@ -44,11 +39,3 @@ Erfahren Sie, wie Sie die Hintergrundfarbe der Masterfolie in PowerPoint-Präsen
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

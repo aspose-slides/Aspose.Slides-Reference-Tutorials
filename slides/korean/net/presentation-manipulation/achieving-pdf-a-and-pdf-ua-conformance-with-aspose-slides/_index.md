@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PDF/A 및 PDF/UA 적합성 달성
-
 
 ## 소개
 
@@ -135,11 +128,3 @@ PDF/UA 문서의 접근성을 보장하기 위해 Aspose.Slides의 기능을 활
 ### 모든 문서에 PDF/UA 규정 준수가 필요합니까?
 
 PDF/UA 준수는 장애가 있는 사용자가 접근할 수 있도록 제작된 문서의 경우 특히 중요합니다. 하지만 PDF/UA 준수의 필요성은 대상 고객의 구체적인 요구 사항에 따라 달라집니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

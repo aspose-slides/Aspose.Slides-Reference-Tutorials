@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace vytváření tabulek v PowerPointu pomocí Aspose.Slides pro Python: Podrobný návod
 
 ## Zavedení
@@ -150,11 +145,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí Aspose.Slides, jak
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu budete na dobré cestě k zvládnutí manipulace s tabulkami v PowerPointu pomocí Pythonu. Přeji vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

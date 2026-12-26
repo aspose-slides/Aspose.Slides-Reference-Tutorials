@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie właściwości w slajdach Java
-
 
 ## Wprowadzenie do zapisywania właściwości w slajdach Java
 
@@ -178,11 +171,3 @@ Pomaga to zapobiegać wyciekom pamięci w aplikacji.
 ### Jak mogę dowiedzieć się więcej o Aspose.Slides for Java i jego funkcjach?
 
 Dokumentację Aspose.Slides dla języka Java można znaleźć pod adresem [Tutaj](https://docs.aspose.com/slides/java/) Aby uzyskać szczegółowe informacje, instrukcje i przykłady dotyczące korzystania z biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

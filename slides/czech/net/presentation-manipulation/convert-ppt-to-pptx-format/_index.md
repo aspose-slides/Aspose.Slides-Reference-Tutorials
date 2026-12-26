@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PPT do formátu PPTX
-
 
 Pokud jste někdy potřebovali převést soubory PowerPointu ze staršího formátu PPT do novějšího formátu PPTX pomocí .NET, jste na správném místě. V tomto podrobném návodu vás provedeme procesem s využitím rozhraní Aspose.Slides pro .NET API. S touto výkonnou knihovnou zvládnete takové převody snadno a bez námahy. Pojďme na to!
 
@@ -86,13 +79,3 @@ Ano, Aspose.Slides pro .NET také podporuje práci s dokumenty Word, tabulkami E
 
 ### 5. Kde mohu získat podporu nebo se zeptat na otázky ohledně Aspose.Slides pro .NET?
 Odpovědi na své otázky a podporu můžete najít v [Fóra Aspose.Slides](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

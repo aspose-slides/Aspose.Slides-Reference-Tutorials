@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Geliştiricileri için Başlarken Eğitimleri
 
 Yolculuğunuza, kurulum, lisans yapılandırması ve Java'da ilk PowerPoint sunumlarınızı oluşturma konusunda size yol gösterecek bu temel Aspose.Slides eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.Slides kitaplığını nasıl başlatacağınızı ve temel sunum işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel konularda hızla ustalaşmak ve Java uygulamalarınızda daha gelişmiş sunum otomasyon görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -71,11 +66,3 @@ Aspose.Slides kullanarak Java'da PowerPoint sunumlarını açmayı ve düzenleme
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

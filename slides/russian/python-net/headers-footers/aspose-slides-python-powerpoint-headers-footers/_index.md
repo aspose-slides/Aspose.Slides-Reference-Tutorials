@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление верхними и нижними колонтитулами PowerPoint с помощью Aspose.Slides на Python
 
 ## Введение
@@ -181,11 +176,3 @@ A5: Используйте скрипты Python для программного
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы сможете эффективно управлять элементами презентации с помощью Aspose.Slides для Python и с легкостью создавать профессиональные слайды. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

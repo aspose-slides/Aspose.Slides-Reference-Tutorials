@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot onderliggende knooppunten in SmartArt met behulp van Java
 
 ## Invoering
@@ -89,11 +83,3 @@ U kunt een tijdelijke vergunning verkrijgen bij [hier](https://purchase.aspose.c
 De documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
 ### Wat is de beste IDE voor ontwikkeling met Aspose.Slides voor Java?
 IntelliJ IDEA en Eclipse zijn populaire IDE's die goed werken met Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

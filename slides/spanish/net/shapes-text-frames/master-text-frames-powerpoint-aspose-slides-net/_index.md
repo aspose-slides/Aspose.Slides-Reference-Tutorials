@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los marcos de texto en PowerPoint con Aspose.Slides .NET
 
 ## Creación y configuración de marcos de texto en PowerPoint con Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Siga las mejores prácticas, como desechar objetos no utilizados y optimizar 
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje hacia la creación de presentaciones de PowerPoint pulidas y automatizadas con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

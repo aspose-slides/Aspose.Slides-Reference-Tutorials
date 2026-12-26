@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konuşmacı Notlarıyla PPTX'i Aspose.Slides for Java Kullanarak HTML'ye Dönüştürme: Kapsamlı Bir Kılavuz
 ## giriiş
 Aspose.Slides for Java kullanarak konuşmacı notlarını bozulmadan korurken PowerPoint sunumlarınızı dinamik, etkileşimli HTML sayfalarına dönüştürün. Bu eğitim, .pptx dosyasını her slaydın alt kısmında bilgilendirici açıklamalar tutan bir HTML biçimine dönüştürmenize yardımcı olacaktır.
@@ -110,11 +105,3 @@ A5: Kontrol edin `HtmlOptions` Ayarlarınızı yapın ve tüm yapılandırmalar�
 - **Destek:** [Aspose.Slides Topluluk Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, tüm önemli notları bozulmadan korurken sunumlarınızı sorunsuz bir şekilde dönüştürmek için artık donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

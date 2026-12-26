@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do PDF s aktualizací průběhu v Java Slides
-
 
 ## Úvod do převodu PowerPointu do PDF s aktualizacemi průběhu v Javě pomocí Aspose.Slides pro Javu
 
@@ -126,12 +119,3 @@ Ano, Aspose.Slides pro Javu poskytuje rozsáhlé funkce pro práci s prezentacem
 ### Jak si mohu přizpůsobit možnosti převodu PDF?
 
 Možnosti převodu PDF můžete přizpůsobit úpravou `PdfOptions` objekt před voláním `presentation.save` metoda. To zahrnuje nastavení vlastností, jako je velikost stránky, kvalita a další.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

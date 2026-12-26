@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الوصول إلى خصائص مستند PowerPoint وعرضها باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ print("Name of Application: " + document_properties.name_of_application)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية على [صفحة إصدار Aspose](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:للحصول على المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

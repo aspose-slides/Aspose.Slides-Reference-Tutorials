@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 在簡報中新增註釋
 
 ## 介紹
@@ -255,11 +250,3 @@ try {
 ## 結論
 
 使用 Aspose.Slides Java 在簡報中加入評論是增強協作和回饋機制的有效方法。透過遵循本指南，您現在擁有有效管理簡報評論所需的工具。繼續探索 Aspose.Slides 功能以進一步改善您的簡報工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

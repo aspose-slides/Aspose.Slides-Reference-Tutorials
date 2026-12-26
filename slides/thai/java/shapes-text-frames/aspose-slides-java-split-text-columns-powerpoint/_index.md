@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แบ่งข้อความเป็นคอลัมน์อย่างมีประสิทธิภาพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ String[] columnsText = textFrame.splitTextByColumns();
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมการสนทนา](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะทดลองและสำรวจเพิ่มเติมด้วย Aspose.Slides สำหรับ Java เพื่อเพิ่มประสิทธิภาพการนำเสนอของคุณในแบบที่คุณไม่เคยคาดคิดว่าเป็นไปได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

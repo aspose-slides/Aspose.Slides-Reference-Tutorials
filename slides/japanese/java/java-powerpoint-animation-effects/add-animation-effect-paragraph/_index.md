@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java で段落にアニメーション効果を追加する
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slides は、開始、終了、強調、モーション パス効果な�
 はい、Aspose.Slides はさまざまなバージョンの PowerPoint で作成されたプレゼンテーションで動作するように設計されています。
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 訪問することができます [サポートフォーラム](https://forum.aspose.com/c/slides/11) Aspose.Slides コミュニティおよびサポート チームからのサポートを受けられます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Slaytlarına Modern Yorumlar Nasıl Eklenir
 
 ## giriiş
@@ -172,11 +167,3 @@ Sunumlarınızı daha da zenginleştirmek için Aspose.Slides'ın multimedya ö�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Hadi şimdi bu teknikleri uygulayarak sunumlarınızı modern yorumlama yetenekleriyle zenginleştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

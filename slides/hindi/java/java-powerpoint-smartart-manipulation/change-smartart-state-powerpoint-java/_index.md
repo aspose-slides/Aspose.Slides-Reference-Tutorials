@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ PowerPoint में स्मार्टआर्ट स्थिति बदलें
 
 ## परिचय
@@ -70,11 +64,3 @@ presentation.save(dataDir + "ChangeSmartArtState_out.pptx", SaveFormat.Pptx);
 हां, Aspose.Slides फ़ाइल स्वरूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें PPTX, PPT, PDF, और बहुत कुछ शामिल है।
 ### क्या कोई सामुदायिक मंच है जहां मैं Aspose.Slides से संबंधित प्रश्नों में सहायता प्राप्त कर सकता हूं?
 हां, आप Aspose.Slides फोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11) सहायता और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

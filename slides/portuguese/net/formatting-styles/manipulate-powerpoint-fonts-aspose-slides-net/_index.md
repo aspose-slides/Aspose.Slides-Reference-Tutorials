@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como manipular propriedades de fontes do PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -163,11 +158,3 @@ Experimente diferentes estilos de fonte e cores para ver o que funciona melhor p
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Aproveite o poder do Aspose.Slides para .NET para levar suas habilidades de apresentação para o próximo nível!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

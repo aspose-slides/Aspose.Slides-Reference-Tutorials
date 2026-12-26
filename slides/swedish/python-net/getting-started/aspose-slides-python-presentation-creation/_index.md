@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande och förbättring av presentationer med Aspose.Slides för Python
 
 ## Introduktion
@@ -170,11 +165,3 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att dyka ner i
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

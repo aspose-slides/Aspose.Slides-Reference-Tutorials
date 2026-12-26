@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Özellikleri Değiştirmeye Erişim
-
 
 ## Java Slaytlarında Access Özelliklerini Değiştirmeye Giriş
 
@@ -125,11 +118,3 @@ Java'nın istisna işleme mekanizmalarını kullanarak hataları işleyebilirsin
 ### Daha fazla doküman ve örneği nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı dokümanları ve kod örneklerini şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

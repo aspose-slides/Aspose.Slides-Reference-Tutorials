@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa PowerPoint-tabeller med Aspose.Slides för .NET
 
 ## Introduktion
@@ -127,11 +122,3 @@ Slutligen, spara din presentation till en fil på disk. Detta steg säkerställe
 // Spara presentationen med angivet filnamn och format.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for .NET 在 PowerPoint 中有效檢索相機數據
 
 ## 介紹
@@ -159,11 +154,3 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for .NET 之旅，改變您處理 PowerPoint 簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

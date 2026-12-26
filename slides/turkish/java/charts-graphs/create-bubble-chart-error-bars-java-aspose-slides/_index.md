@@ -49,11 +49,6 @@ url: /tr/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose Slides Sunumunu Başlatma ve Özel Hata Çubuklarıyla Balon Grafik Oluşturma
 
 ## Giriş
@@ -321,12 +316,3 @@ Bu öğreticide **initialize presentation aspose slides** işlemini, balon grafi
 - [Java için Aspose.Slides kullanarak PowerPoint’te Balon Grafik Nasıl Oluşturulur (Öğretici)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Java’da Aspose.Slides ile Grafik Oluşturma – Grafik Ekleme ve Doğrulama](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Java’da Aspose.Slides ile Grafik Oluşturma: Kapsamlı Rehber](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

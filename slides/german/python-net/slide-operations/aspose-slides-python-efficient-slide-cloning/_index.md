@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So klonen Sie PowerPoint-Folien effizient mit Aspose.Slides für Python
 
 ### Einführung
@@ -169,11 +164,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Lösungen in Ihren Projekten z
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser umfassenden Anleitung sind Sie nun in der Lage, Folien mit Aspose.Slides für Python effektiv zu klonen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

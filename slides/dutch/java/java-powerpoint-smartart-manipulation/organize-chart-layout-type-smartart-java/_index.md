@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organiseer grafieklay-outtypen in SmartArt met behulp van Java
 
 ## Invoering
@@ -63,11 +57,3 @@ Ja, ontwikkelaars kunnen de gedetailleerde documentatie van Aspose.Slides voor J
 Ja, u kunt een gratis proefversie van Aspose.Slides uitproberen voordat u tot aankoop overgaat.
 ### Waar kan ik ondersteuning krijgen voor vragen over Aspose.Slides?
 Voor hulp of vragen over Aspose.Slides kunt u terecht op het ondersteuningsforum [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

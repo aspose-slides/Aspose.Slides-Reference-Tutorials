@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasikan Rangkaian Bagan dengan Aspose.Slides untuk .NET
-
 
 Apakah Anda ingin menambahkan sedikit gaya pada presentasi Anda dengan diagram animasi? Aspose.Slides for .NET hadir untuk membuat diagram Anda tampak lebih hidup. Dalam panduan langkah demi langkah ini, kami akan menunjukkan cara menganimasikan rangkaian dalam diagram menggunakan Aspose.Slides for .NET. Namun sebelum kita mulai, mari kita bahas prasyaratnya.
 
@@ -31,7 +24,6 @@ Pastikan Anda telah menginstal pustaka Aspose.Slides for .NET. Jika Anda belum m
 Siapkan presentasi PowerPoint (PPTX) dengan bagan yang ingin Anda animasikan.
 
 Sekarang setelah prasyarat telah terpenuhi, mari kita uraikan proses menjadi serangkaian langkah untuk menganimasikan rangkaian bagan.
-
 
 ## Langkah 1: Impor Namespace yang Diperlukan
 
@@ -117,11 +109,3 @@ Ya, Anda dapat mencoba perpustakaan dengan uji coba gratis dari [Aspose.Slides u
 
 ### Di mana saya dapat membeli lisensi Aspose.Slides untuk .NET?
 Anda dapat memperoleh lisensi untuk Aspose.Slides untuk .NET dari halaman pembelian [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

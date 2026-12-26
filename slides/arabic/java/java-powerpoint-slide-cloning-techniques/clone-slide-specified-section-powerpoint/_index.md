@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة في قسم محدد في PowerPoint
 
 ## مقدمة
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 النسخة التجريبية لها بعض القيود. للحصول على الميزات الكاملة، فكّر في الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 تتوفر وثائق مفصلة على [صفحة توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

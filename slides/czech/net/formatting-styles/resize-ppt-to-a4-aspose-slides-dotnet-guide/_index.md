@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Změna velikosti PowerPointu na A4 pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -183,11 +178,3 @@ této příručce jste se naučili, jak změnit velikost prezentace v PowerPoint
 
 5. **Jak to mohu integrovat s jinými systémy?**
    - Pro připojení k externím službám použijte funkce interoperability .NET nebo REST API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して埋め込みフォント付きの PowerPoint から HTML への変換をマスターする
 
 ## 導入
@@ -168,11 +163,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET でプレゼンテーション共有エクスペリエンスを変革し、あらゆるプラットフォームで一貫性のある高品質なコンテンツを提供できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

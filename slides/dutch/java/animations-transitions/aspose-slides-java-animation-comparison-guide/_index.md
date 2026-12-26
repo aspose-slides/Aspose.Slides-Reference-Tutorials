@@ -67,10 +67,6 @@ url: /nl/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak dynamische PowerPoint Java – Aspose.Slides animatietypen gids
 
 ## Introductie
@@ -278,11 +274,3 @@ A: Hergebruik `EffectType`‑instanties, maak presentaties snel vrij, en overwee
 - [Fly‑animatie toevoegen PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [PowerPoint‑animaties masteren Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [PowerPoint‑animaties ophalen Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

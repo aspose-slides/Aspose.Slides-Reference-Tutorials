@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda externt teckensnitt i PowerPoint med Java
 
 ## Introduktion
@@ -71,11 +65,3 @@ Ja, du kan ladda flera externa teckensnitt genom att upprepa processen för varj
 Så länge teckensnittsfilen är i TrueType-format (.ttf) och inom rimliga storleksgränser, borde du kunna ladda den utan problem.
 ### Påverkar inläsning av externa teckensnitt presentationens kompatibilitet med olika PowerPoint-versioner?
 Nej, presentationen förblir kompatibel med olika PowerPoint-versioner så länge teckensnitten är inbäddade eller laddade externt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat na snímek prostou čáru
 
 ## Zavedení
@@ -70,11 +64,3 @@ Rozhodně! Aspose.Slides nabízí širokou škálu typů tvarů, včetně obdél
 Ano, text, obrázky a další obsah můžete do snímku přidat pomocí rozhraní Aspose.Slides API.
 ### Je k dispozici bezplatná zkušební verze Aspose.Slides?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

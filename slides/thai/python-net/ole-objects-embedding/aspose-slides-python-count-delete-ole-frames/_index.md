@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # นับและลบเฟรม OLE Object ด้วย Aspose.Slides สำหรับ Python
 
 ในภูมิทัศน์ดิจิทัลสมัยใหม่ การจัดการการนำเสนอที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะสอนวิธีใช้ **Aspose.Slides สำหรับ Python** การนับและลบเฟรม OLE (Object Linking and Embedding) ในงานนำเสนอ PowerPoint เพื่อเพิ่มคุณภาพเนื้อหาและประสิทธิภาพของไฟล์ให้เหมาะสม
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python](https://releases.aspose.com/slides/python-net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

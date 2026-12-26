@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで読み取り専用として保存する
-
 
 ## Aspose.Slides for Java を使用して Java スライドを読み取り専用として保存する方法の紹介
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### 読み取り専用パスワードを設定後に変更することはできますか？
 
 はい、読み取り専用パスワードは設定後に変更できます。 `setReadProtection(String newPassword)` 新しいパスワードを使用して読み取り専用保護パスワードを更新します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

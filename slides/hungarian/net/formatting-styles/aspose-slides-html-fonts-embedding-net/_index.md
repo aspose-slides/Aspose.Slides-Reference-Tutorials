@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni HTML fejlécek és betűtípusok beágyazása az Aspose.Slides for .NET fájlba
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben!
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Lépjen be az Aspose.Slides segítségével dokumentumbemutatóinak fejlesztésébe, és vegye át teljes irányítását a tartalmak online megjelenítése felett!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

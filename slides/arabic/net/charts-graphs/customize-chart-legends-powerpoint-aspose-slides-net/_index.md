@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين خيارات التسمية التوضيحية المخصصة في مخططات PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باستخدام ميزات Aspose.Slides لـ .NET، يمكنك تحويل عروض PowerPoint التقديمية إلى عروض ديناميكية وغنية بالمعلومات. ابدأ التجربة اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

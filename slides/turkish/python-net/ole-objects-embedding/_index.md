@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint OLE Nesneleri ve Gömülü İçerik Eğitimleri
 
 OLE nesnesi eğitimlerimiz, Python için Aspose.Slides kullanarak PowerPoint sunumlarında gömülü içerikle nasıl çalışılacağını gösterir. Bu kapsamlı kılavuzlar, Excel elektronik tablolarını, Word belgelerini ve diğer dosya türlerini gömülü nesneler olarak eklemeyi, bağlantılı dosyaları yönetmeyi ve nesne davranışını programatik olarak kontrol etmeyi kapsar. Her eğitim, yaygın gömme senaryoları için pratik Python kod örnekleri içerir ve birden fazla kaynaktan gelen içeriği sorunsuz bir şekilde entegre eden zengin sunumlar oluşturmanıza yardımcı olur.
@@ -47,11 +42,3 @@ Aspose.Slides with Python kullanarak PowerPoint'te TextBox metinlerini, düğme 
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

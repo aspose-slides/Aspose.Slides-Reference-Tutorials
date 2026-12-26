@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Notları TIFF'e Nasıl Dönüştürülür
 
 ## giriiş
@@ -160,11 +155,3 @@ Aspose.Slides for .NET kullanarak PowerPoint notlarını TIFF'e nasıl dönüşt
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzla, Aspose.Slides for .NET kullanarak PowerPoint notlarını TIFF görüntülerine dönüştürmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

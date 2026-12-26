@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte miniatury snímků s poznámkami pomocí Aspose.Slides v Javě
 ## Tisk a renderování
 ### Podrobný průvodce
@@ -159,11 +154,3 @@ Nyní byste měli mít důkladné znalosti o tom, jak používat Aspose.Slides p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete podrobnější informace a podporu, než začnete implementovat Aspose.Slides ve svých projektech v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Sunumu Parola Korumalı PDF'ye Nasıl Dönüştürülür
 
 Günümüzün dijital çağında, sunumları güvenli bir şekilde paylaşmak hayati önem taşır. İş teklifinizi veya eğitim materyalinizi yalnızca yetkili kişilerin erişebildiğinden emin olarak dağıtmanız gerektiğini düşünün. PowerPoint sunumunuzu parola korumalı bir PDF'ye dönüştürmeniz tam da bu noktada işe yarar. Bu eğitim, bu işlevi sorunsuz bir şekilde elde etmek için Aspose.Slides for Python'ı kullanmanızda size rehberlik edecektir.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # Örnekleme amaçlı gerçek Aspose.Slides fonksiyonlarını simüle etmek için sahte yöntemler kullanılıyor.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση και περικοπή ήχου στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -149,11 +144,3 @@ current_pres = slides.Presentation()
   - Προσωρινή Άδεια: [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε δυναμικές, πλούσιες σε πολυμέσα παρουσιάσεις με το Aspose.Slides Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

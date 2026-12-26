@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile Şekiller Oluşturun: Özel Sunum Tasarımına İlişkin Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -194,11 +189,3 @@ Sunumlarda özel şekiller çeşitli amaçlara hizmet edebilir:
 1. **Eğitim İçeriği**: Öğrenme materyallerini diyagramlar ve akış şemalarıyla zenginleştirin.
 2. **İş Raporları**: Benzersiz grafikler ve veri görselleştirmeleriyle ilgi çekici slaytlar oluşturun.
 3. **Yaratıcı Hikaye Anlatımı**:Hikayeleri veya kavramları dinamik bir şekilde göstermek için özel şekiller kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

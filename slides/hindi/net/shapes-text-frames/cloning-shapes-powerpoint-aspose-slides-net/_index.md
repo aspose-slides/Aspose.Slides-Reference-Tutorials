@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में मास्टर शेप क्लोनिंग: एक डेवलपर गाइड
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Slides की क्षमताओं का और अधिक पत�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और एक पेशेवर की तरह अपने पावरपॉइंट प्रस्तुतियों में आकृतियों की क्लोनिंग शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις γραμματοσειρές του PowerPoint: Ένας πλήρης οδηγός για την τροποποίηση παραγράφων με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ presentation.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Εάν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε περαιτέρω βοήθεια, μη διστάσετε να επικοινωνήσετε μαζί μας μέσω του φόρουμ υποστήριξης!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

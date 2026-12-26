@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Access and Modify Presentation Document Properties with Aspose.Slides for Java
 
 Welcome to this detailed guide on utilizing Aspose.Slides for Java to manage document properties in presentations effectively. This tutorial is designed for both experienced developers and beginners, providing the necessary skills to leverage Aspose.Slides in your projects.
@@ -184,11 +179,3 @@ Consider exploring more advanced features of Aspose.Slides or integrating it wit
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 With this guide, you're well-equipped to handle document properties in presentations using Aspose.Slides for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

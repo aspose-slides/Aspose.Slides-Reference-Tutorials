@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Customize Scatter Charts in PowerPoint Using Python and Aspose.Slides
 
 Creating visually appealing presentations is crucial for effectively conveying data-driven insights. With the rise of data visualization, integrating dynamic charts like scatter plots into your presentations has never been easier using tools such as Aspose.Slides for Python. This tutorial will guide you through creating and customizing scatter charts in PowerPoint presentations with Python.
@@ -208,11 +203,3 @@ In this tutorial, you've learned how to create and customize scatter charts in P
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 By following this tutorial, you're well on your way to creating dynamic and visually appealing presentations with Python using Aspose.Slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

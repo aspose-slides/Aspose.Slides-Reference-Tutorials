@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير نصوص المخططات في جافا باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -172,11 +167,3 @@ private static void disposePresentation(Presentation pres) {
 - **يدعم**: [منتدى Aspose للشرائح](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد لتحويل عروضك التقديمية؟ انغمس في Aspose.Slides واكتشف إمكانيات جديدة في تصور البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

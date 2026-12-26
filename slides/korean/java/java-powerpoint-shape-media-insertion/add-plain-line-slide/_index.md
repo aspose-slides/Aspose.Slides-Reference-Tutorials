@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에 일반 선 추가
 
 ## 소개
@@ -70,11 +64,3 @@ pres.save("Your Document Directory/LineShape1_out.pptx", SaveFormat.Pptx);
 네, Aspose.Slides API를 사용하여 슬라이드에 텍스트, 이미지 및 기타 콘텐츠를 추가할 수 있습니다.
 ### Aspose.Slides에 대한 무료 평가판이 있나요?
 네, Aspose.Slides의 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire il fallback dei font in Java utilizzando Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -186,11 +181,3 @@ A: Concentrarsi sulla gestione efficiente della memoria eliminando le risorse in
 
 **D: Dove posso trovare altri esempi di utilizzo di Aspose.Slides?**
 A: Esplora il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/) per guide complete, esempi di codice e tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les zones rognées des cadres d'image dans PowerPoint avec Aspose.Slides pour Python
 
 Vous rencontrez des difficultés avec les sections rognées indésirables dans vos images PowerPoint ? Ce tutoriel vous guide pour supprimer ces zones à l'aide de la bibliothèque Aspose.Slides pour Python. En suivant ce processus étape par étape, vous améliorerez votre capacité à manipuler efficacement les images dans vos diapositives PowerPoint.
@@ -111,11 +106,3 @@ A5 : Utilisez les outils de débogage de Python et reportez-vous à la document
 - [Licence d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

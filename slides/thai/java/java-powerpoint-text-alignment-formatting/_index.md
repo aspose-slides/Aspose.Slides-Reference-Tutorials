@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งและการจัดรูปแบบข้อความใน Java PowerPoint
 
 ## การแนะนำ
@@ -53,11 +47,3 @@
 เรียนรู้วิธีการแยกข้อความจากโหนด SmartArt ในงานนำเสนอ PowerPoint ของ Java โดยใช้ Aspose.Slides คำแนะนำทีละขั้นตอนที่ง่ายดายสำหรับนักพัฒนา
 ### [เน้นข้อความโดยใช้ Regex ใน Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 เรียนรู้วิธีเน้นข้อความใน PowerPoint โดยใช้รูปแบบ regex ด้วย Aspose.Slides สำหรับ Java ปรับปรุงการนำเสนอของคุณอย่างไดนามิก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

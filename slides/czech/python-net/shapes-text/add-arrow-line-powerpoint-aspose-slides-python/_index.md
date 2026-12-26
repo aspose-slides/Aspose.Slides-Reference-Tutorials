@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání šipky do PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

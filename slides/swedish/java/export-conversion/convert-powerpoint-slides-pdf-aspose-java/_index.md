@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar specifika PowerPoint-bilder till PDF med hjälp av Aspose.Slides för Java
 ## Introduktion
 Vill du dela endast specifika bilder från en PowerPoint-presentation i PDF-format? Oavsett om det gäller skräddarsydda rapporter, selektiv informationsdelning eller effektiv hantering av dokumentstorlekar är det avgörande att konvertera valda bilder till en PDF. I den här handledningen visar vi hur man gör detta med Aspose.Slides för Java – ett kraftfullt bibliotek utformat för att arbeta med PowerPoint-filer programmatiskt.
@@ -132,11 +127,3 @@ För att fortsätta förbättra dina färdigheter, utforska andra funktioner i A
 - **Gratis provperiod**Utforska funktioner med en gratis provperiod tillgänglig [här](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens**Erhåll en tillfällig licens via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**: Engagera dig med samhället på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

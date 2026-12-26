@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Stretch Offset để Điền Hình ảnh trong Bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ
 Tham khảo [tài liệu](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết.
 ### Tôi có thể mua Aspose.Slides cho .NET không?
 Có, bạn có thể mua sản phẩm [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

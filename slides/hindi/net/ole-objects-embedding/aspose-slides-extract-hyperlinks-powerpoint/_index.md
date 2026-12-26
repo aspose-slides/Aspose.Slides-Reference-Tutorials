@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में हाइपरलिंक निष्कर्षण में महारत हासिल करना
 
 Aspose.Slides for .NET का उपयोग करके PowerPoint स्लाइड में एम्बेड किए गए डिस्प्ले (नकली) URL और वास्तविक हाइपरलिंक दोनों को सहजता से निकालने की तकनीकों की खोज करें। यह ट्यूटोरियल हाइपरलिंक निष्कर्षण में महारत हासिल करने, दस्तावेज़ स्वचालन को बढ़ाने और डेटा सटीकता में सुधार करने के लिए आपकी निर्णायक मार्गदर्शिका है।
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल .NET के लिए Aspose.Slides का उपयोग करके PowerPoint फ़ाइलों में हाइपरलिंक निष्कर्षण में महारत हासिल करने के लिए एक संरचित दृष्टिकोण प्रदान करता है, जिससे आप जटिल दस्तावेज़ स्वचालन कार्यों को कुशलतापूर्वक संभालने में सक्षम होते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

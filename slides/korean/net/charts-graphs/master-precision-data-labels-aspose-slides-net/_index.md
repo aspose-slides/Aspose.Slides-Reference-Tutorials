@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 차트의 데이터 레이블 정확도 향상
 
 ## 소개
@@ -162,11 +157,3 @@ Aspose는 클라우드 스토리지 솔루션에 대한 통합을 제공하며, 
 - **무료 체험:** [무료 체험판으로 시작하세요](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [1개 신청하기](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** 문의사항은 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

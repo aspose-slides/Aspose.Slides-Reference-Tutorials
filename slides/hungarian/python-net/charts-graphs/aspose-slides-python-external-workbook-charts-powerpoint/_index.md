@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Slides Python implementálása: Külső munkafüzet-diagramok létrehozása PowerPointban
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Készen állsz kipróbálni ezt a megoldást? Merülj el a kódban, és kezdj el
 
 5. **Hogyan szerezhetek ideiglenes licencet a teljes funkcionalitású hozzáféréshez?**
    - Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/) kérni egyet, további időt biztosítva a termék képességeinek felmérésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

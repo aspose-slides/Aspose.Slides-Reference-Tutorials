@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 中的 3D 渲染
 
 ## 介紹
@@ -80,11 +74,3 @@ try {
 雖然 Aspose.Slides 提供了高級 3D 渲染功能，但必須考慮效能影響，尤其是在處理複雜場景或大型簡報時。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求協助、文件和社群支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

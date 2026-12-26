@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa nya presentationer programmatiskt
-
 
 Om du vill skapa presentationer programmatiskt i .NET är Aspose.Slides för .NET ett kraftfullt verktyg som hjälper dig att effektivt utföra denna uppgift. Denna steg-för-steg-handledning guidar dig genom processen att skapa nya presentationer med hjälp av den medföljande källkoden.
 
@@ -95,11 +88,3 @@ Nu kan du börja integrera den här koden i dina .NET-projekt för att generera 
 
 4. ### Kan jag prova Aspose.Slides för .NET innan jag köper?
    Ja, du kan ladda ner en gratis testversion av Aspose.Slides för .NET [här](https://releases.aspose.com/)Testversionen har begränsningar, så se till att kontrollera om den uppfyller dina krav.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

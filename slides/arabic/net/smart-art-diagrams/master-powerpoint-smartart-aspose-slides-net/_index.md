@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تعديل SmartArt في PowerPoint باستخدام Aspose.Slides .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -194,11 +189,3 @@ pres.Save(outputDir + "ChangeAssitantNode_out.pptx", Aspose.Slides.Export.SaveFo
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتحسين قدراتك في إدارة العروض التقديمية باستخدام Aspose.Slides .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

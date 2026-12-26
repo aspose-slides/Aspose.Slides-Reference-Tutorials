@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Otomatik Seri Doldurma Rengini Ayarlama
-
 
 ## Java Slaytlarında Otomatik Seri Doldurma Rengi Ayarlamaya Giriş
 
@@ -134,11 +127,3 @@ Evet, Aspose.Slides for Java, slayt düzenleme, metin biçimlendirme ve animasyo
 ### Daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Java için Aspose.Slides'a ilişkin kapsamlı belgelere şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

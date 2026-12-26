@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的投影片放映媒體控件
-
 
 ## Java Slides 中的幻燈片放映媒體控制簡介
 
@@ -116,11 +109,3 @@ try {
 ### 有沒有辦法在 Java Slides 中為影片添加字幕或說明？
 
 是的，您可以透過在包含影片的幻燈片中新增文字方塊或形狀來為 Java Slides 中的影片新增字幕或說明。然後，您可以使用時間設定將文字與影片播放同步。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de introdução ao Aspose.Slides para desenvolvedores Python
 
 Comece sua jornada com estes tutoriais essenciais do Aspose.Slides, que o guiam pela instalação, configuração de licenciamento e criação dos seus primeiros documentos do PowerPoint em Python. Nossos guias para iniciantes demonstram como configurar seu ambiente de desenvolvimento, inicializar a biblioteca Aspose.Slides e executar operações fundamentais de apresentação. Siga estes tutoriais para dominar rapidamente o básico e se preparar para tarefas mais avançadas de automação do PowerPoint em seus aplicativos Python.
@@ -38,11 +33,3 @@ Aprenda a criar e personalizar apresentações usando o Aspose.Slides para Pytho
 - [Baixe Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar imagens às tabelas do PowerPoint usando Aspose.Slides e Python
 ## Introdução
 Aprimore suas apresentações do PowerPoint integrando imagens em células de tabela usando o Aspose.Slides para Python. Este tutorial guiará você pela adição de uma imagem dentro de uma célula de tabela em um slide do PowerPoint, permitindo criar slides dinâmicos e visualmente atraentes.
@@ -132,11 +127,3 @@ Você domina como adicionar imagens dentro de células de tabela no PowerPoint u
 - **Teste grátis**: [Comece um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání uzlů na určitou pozici v SmartArt pomocí Javy
 
 ## Zavedení
@@ -78,11 +72,3 @@ Ano, vzhled uzlů, včetně jejich velikosti, barvy a stylu, si můžete přizp�
 Ano, Aspose.Slides poskytuje knihovny pro více programovacích jazyků, včetně .NET a Pythonu.
 ### Je k dispozici zkušební verze pro Aspose.Slides?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

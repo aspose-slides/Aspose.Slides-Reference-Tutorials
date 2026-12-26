@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Bình luận trong PowerPoint với Aspose.Slides Java
 
 **Thêm và xóa bình luận của phụ huynh một cách hiệu quả trong bài thuyết trình PowerPoint bằng Aspose.Slides Java**
@@ -191,11 +186,3 @@ Hướng dẫn này đã hướng dẫn bạn cách thêm và xóa chú thích g
    - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc liên hệ với dịch vụ khách hàng để được hỗ trợ thêm.
 
 ## Tài nguyên
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στο Open Doc σε Java Slides
-
 
 ## Εισαγωγή στο Access Open Doc σε Java Slides
 
@@ -94,11 +87,3 @@ pres.save(dataDir + "AccessOpenDoc_out.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να επικοινωνήσω με την υποστήριξη της Aspose εάν έχω ερωτήσεις ή προβλήματα;
 
 Μπορείτε να επικοινωνήσετε με την υποστήριξη της Aspose μέσω των καναλιών υποστήριξης, τα οποία αναφέρονται στον ιστότοπό τους. Προσφέρουν εξειδικευμένη υποστήριξη για να σας βοηθήσουν με τυχόν ερωτήσεις ή προβλήματα που ενδέχεται να αντιμετωπίσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

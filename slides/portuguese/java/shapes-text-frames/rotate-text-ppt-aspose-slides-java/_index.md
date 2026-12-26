@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar texto no PowerPoint usando Aspose.Slides para Java: um guia completo
 ## Introdução
 Quer dar um toque criativo às suas apresentações do PowerPoint? Girar o texto pode tornar seus slides mais envolventes e visualmente atraentes, principalmente quando você precisa inserir mais informações em um espaço limitado ou destacar seções específicas. Neste tutorial, mostraremos como girar texto no PowerPoint usando o Aspose.Slides para Java.
@@ -171,11 +166,3 @@ R5: Os aplicativos podem ser executados em qualquer plataforma compatível com J
 - **Teste gratuito:** [Experimente agora](https://releases.aspose.com/slides/java/)
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

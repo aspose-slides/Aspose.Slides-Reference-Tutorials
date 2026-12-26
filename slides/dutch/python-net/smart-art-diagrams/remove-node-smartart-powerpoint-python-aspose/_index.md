@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een knooppunt uit SmartArt in PowerPoint verwijderen met behulp van Python en Aspose.Slides
 
 In de snelle digitale wereld van vandaag is het maken van effectieve presentaties essentieel voor heldere communicatie. Het onderhouden van deze presentaties kan een uitdaging zijn, vooral wanneer nauwkeurige aanpassingen nodig zijn, zoals het verwijderen van specifieke knooppunten uit SmartArt-afbeeldingen. Deze tutorial begeleidt je bij het gebruik van Aspose.Slides voor Python om een specifiek onderliggend knooppunt uit een SmartArt-object in je PowerPoint-dia's te verwijderen.
@@ -138,11 +133,3 @@ Voor meer informatie:
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze uitgebreide handleiding bent u goed toegerust om uw PowerPoint-presentaties te stroomlijnen met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

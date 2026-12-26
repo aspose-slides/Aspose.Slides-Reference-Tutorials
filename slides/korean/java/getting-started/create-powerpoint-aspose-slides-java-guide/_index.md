@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 활용한 PowerPoint 제작 마스터하기: 단계별 가이드
 
 Aspose.Slides for Java를 사용하여 강력한 파워포인트 프레젠테이션을 만드는 방법에 대한 종합 가이드에 오신 것을 환영합니다. 이제 막 시작했든 실력을 향상시키고 싶든, 다음 단계에 따라 매력적인 슬라이드를 만들어 보세요.
@@ -189,11 +184,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 설명서를 자세히 
 - **지원하다**: 커뮤니티 토론에 참여하고 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 이 가이드가 도움이 되었기를 바랍니다. 이제 Aspose.Slides for Java를 사용하여 자신 있게 역동적인 파워포인트 프레젠테이션을 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

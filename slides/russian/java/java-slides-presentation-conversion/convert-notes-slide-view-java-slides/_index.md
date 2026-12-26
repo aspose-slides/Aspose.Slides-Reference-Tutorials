@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование вида слайдов заметок в слайды Java
-
 
 ## Введение в преобразование представления слайдов заметок в слайды Java с использованием Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides предназначен для работы с различным
 ### Где я могу найти больше примеров кода и руководств по Aspose.Slides для Java?
 
 Вы можете найти множество примеров кода и учебных пособий в [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/). Изучите документацию, чтобы узнать больше о возможностях этой мощной библиотеки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

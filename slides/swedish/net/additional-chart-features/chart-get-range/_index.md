@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hämtar diagramdataintervall i Aspose.Slides för .NET
-
 
 Vill du extrahera dataintervallet från ett diagram i din PowerPoint-presentation med hjälp av Aspose.Slides för .NET? Då har du kommit rätt. I den här steg-för-steg-guiden guidar vi dig genom processen att hämta diagrammets dataintervall från din presentation. Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig arbeta med PowerPoint-dokument programmatiskt, och att hämta diagrammets dataintervall är bara en av de många uppgifter det kan hjälpa dig att utföra.
 
@@ -101,11 +94,3 @@ Du kan ansöka om en tillfällig licens från [här](https://purchase.aspose.com
 
 ### Vilka supportalternativ finns tillgängliga för Aspose.Slides för .NET-användare?
 Du kan få stöd och hjälp från Aspose-communityn på deras [supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

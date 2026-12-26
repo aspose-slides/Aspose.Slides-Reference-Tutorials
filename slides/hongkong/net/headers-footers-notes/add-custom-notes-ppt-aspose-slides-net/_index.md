@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 為 PowerPoint 投影片新增自訂註解：綜合指南
 ## 介紹
 透過無縫添加自訂註解來增強您的 PowerPoint 簡報。無論您是經驗豐富的開發人員還是剛起步，本指南都將協助您使用 Aspose.Slides for .NET 嵌入個人化註解。
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [免費試用版下載](https://releases.aspose.com/slides/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

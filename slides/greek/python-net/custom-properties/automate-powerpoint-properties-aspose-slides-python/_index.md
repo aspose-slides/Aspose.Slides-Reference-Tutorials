@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις ιδιότητες του PowerPoint με το Aspose.Slides σε Python: Ένας οδηγός για τη διαχείριση προσαρμοσμένων ιδιοτήτων
 
 ## Εισαγωγή
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **Απόδειξη με έγγραφα**Εξερευνήστε ολοκληρωμένους οδηγούς και αναφορές API στο [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/python-net/).
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Slides από το [σελίδα λήψης](https://releases.aspose.com/slides/python-net/).
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο να αγοράσετε μια άδεια χρήσης για όλες τις λειτουργίες του [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok módosítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -169,11 +164,3 @@ V: A korlát a rendszer erőforrásaitól függ; a nagyobb prezentációk gondos
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi fórumok](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

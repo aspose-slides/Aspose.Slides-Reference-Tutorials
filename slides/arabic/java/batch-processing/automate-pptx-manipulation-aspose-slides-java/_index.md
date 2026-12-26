@@ -36,11 +36,6 @@ url: /ar/java/batch-processing/automate-pptx-manipulation-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة معالجة PPTX باستخدام Java للمعالجة الدفعية مع Aspose.Slides
 
 في عالمنا الرقمي السريع اليوم، **automate pptx manipulation java** لإنشاء وتحرير عروض PowerPoint برمجيًا، مما يوفر وقتًا ثمينًا ويعزز الإنتاجية. سواء كنت مطور برامج يسعى لتبسيط مهام إنشاء الشرائح المتكررة أو محترف تقنية معلومات مكلف بتحديث مجموعات الشرائح المؤسسية بالجملة، فإن إتقان كيفية تحميل ومعالجة ملفات PPTX في Java باستخدام Aspose.Slides أمر أساسي. يقدّم هذا الدرس الشامل لك أهم الميزات، من تحميل العروض إلى الوصول إلى الأشكال واسترجاع تنسيق النص الفعّال، مع مراعاة الأداء طوال الوقت.
@@ -257,20 +252,11 @@ IPortionFormat pFmt = portion.getEffective();
 **تم الاختبار باستخدام:** Aspose.Slides for Java 24.10  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [أتمتة مهام PowerPoint مع Aspose.Slides for Java: دليل كامل للمعالجة الدفعية لملفات PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [أتمتة معالجة النصوص في الشرائح باستخدام Aspose.Slides Java لإدارة عروض تقديمية فعّالة](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
 - [إتقان معالجة PowerPoint مع Aspose.Slides Java: دليل شامل لعمليات العروض التقديمية](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.slides.IAutoShape;

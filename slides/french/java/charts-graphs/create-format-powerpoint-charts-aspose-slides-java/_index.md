@@ -48,10 +48,6 @@ url: /fr/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un graphique à colonnes groupées à PPT avec Aspose.Slides Java
 
 ## Introduction
@@ -270,11 +266,3 @@ Vous disposez maintenant d’une recette complète, de bout en bout, pour **ajou
 - [Comment ajouter un graphique à PowerPoint avec Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Créer un graphique PowerPoint Java – Enregistrer des présentations avec des graphiques en utilisant Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Ajouter une animation à un graphique PowerPoint avec Aspose.Slides pour Java – guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

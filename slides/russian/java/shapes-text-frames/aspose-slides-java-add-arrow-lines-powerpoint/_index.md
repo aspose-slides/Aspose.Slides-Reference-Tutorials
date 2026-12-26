@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: добавление линий в форме стрелок к слайдам PowerPoint
 
 ## Введение
@@ -175,12 +170,3 @@ A5: Загрузите последнюю версию с сайта [Aspose.Sli
 - **Скачать:** [Последние релизы](https://releases.aspose.com/slides/java/)
 - **Покупка:** [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

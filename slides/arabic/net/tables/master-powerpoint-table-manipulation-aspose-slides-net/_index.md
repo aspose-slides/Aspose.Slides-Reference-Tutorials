@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة معالجة جدول PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 قد يكون تحديث الجداول في عروض PowerPoint أمرًا صعبًا عند القيام بذلك يدويًا، خاصةً مع مجموعات البيانات الكبيرة. **Aspose.Slides لـ .NET** يقدم حلاً قويًا لأتمتة هذه المهام، مما يوفر الوقت ويقلل الأخطاء.
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

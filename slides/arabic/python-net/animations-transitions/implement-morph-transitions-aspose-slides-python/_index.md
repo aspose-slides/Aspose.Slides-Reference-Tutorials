@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ انتقالات Morph في عروض PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -166,11 +161,3 @@ A4: تتضمن المشكلات الشائعة مسارات الملفات غي�
 - **منتدى الدعم**: [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا لاستكشاف كامل إمكانيات Aspose.Slides لبايثون والارتقاء بعروض PowerPoint التقديمية إلى مستوى أعلى. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

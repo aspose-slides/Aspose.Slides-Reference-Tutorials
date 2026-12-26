@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-ábrák létrehozása és testreszabása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -110,11 +105,3 @@ Végül mentse el a prezentációt egy megadott könyvtárba:
 ```python
 # Mentse el a prezentációt a SmartArt\presentation.save("A_KIMENETI_KÖNYVTÁR/smart_art_organization_chart_layout_out.pptx\ paranccsal
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

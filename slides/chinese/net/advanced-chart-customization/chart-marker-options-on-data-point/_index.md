@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides .NET 中使用数据点上的图表标记选项
-
 
 在处理演示文稿和数据可视化时，Aspose.Slides for .NET 提供了丰富强大的功能来创建、自定义和操作图表。在本教程中，我们将探索如何在数据点上使用图表标记选项来增强图表演示效果。本分步指南将引导您完成整个过程，从先决条件和导入命名空间开始，到将每个示例分解为多个步骤。
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET 旨在与各种 PowerPoint 格式兼容，并定期更新
 
 ### 是否有 Aspose.Slides for .NET 的试用版？
 是的，您可以下载免费试用版来试用 Aspose.Slides for .NET [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

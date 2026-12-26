@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et personnaliser des graphiques à secteurs dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -192,11 +187,3 @@ Vous maîtrisez désormais les bases de la création et de la configuration de g
    - Utiliser `IsColorVaried` sur le `ParentSeriesGroup` pour permettre des couleurs de tranches variées.
 3. **Que faire si ma présentation est lente lors de la gestion de nombreux graphiques ?**
    - Optimisez en réduisant la complexité des données et en réutilisant les objets graphiques lorsque cela est possible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

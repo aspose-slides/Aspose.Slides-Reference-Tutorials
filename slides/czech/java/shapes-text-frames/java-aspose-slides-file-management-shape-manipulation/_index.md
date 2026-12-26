@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních souborů a manipulace s tvary v Javě s Aspose.Slides
 
 ## Zavedení
@@ -212,11 +207,3 @@ Použití `File.exists()` Chcete-li zkontrolovat, zda adresář existuje, použi
 
 **Q3: Co se stane, když zapomenu zlikvidovat objekt Presentation v Aspose.Slides?**
 Zapomenutí na odstranění může vést k únikům paměti a neefektivnímu využívání zdrojů, což ovlivňuje výkon aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

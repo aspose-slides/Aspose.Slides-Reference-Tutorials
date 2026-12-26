@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere collegamenti ipertestuali alle forme in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -205,11 +200,3 @@ Hai imparato come aggiungere collegamenti ipertestuali alle forme in PowerPoint 
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questo tutorial vi sia stato utile. Buon lavoro di programmazione e buona presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

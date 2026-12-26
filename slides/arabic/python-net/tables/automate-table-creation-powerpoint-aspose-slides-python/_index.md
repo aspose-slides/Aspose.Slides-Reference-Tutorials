@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء الجداول في PowerPoint باستخدام Aspose.Slides لـ Python
 
 إنشاء جداول منظمة في PowerPoint يُحسّن وضوح عرض البيانات وتأثيره. مع "Aspose.Slides for Python"، يمكنك أتمتة هذه العملية برمجيًا باستخدام Python. سيساعدك هذا الدليل على إعداد Aspose.Slides، وإنشاء جدول من البداية، وتخصيصه بخيارات تنسيق محددة.
@@ -170,11 +165,3 @@ A3: على الرغم من اتساع نطاقها، قد لا يتم دعم ب�
 
 **س5: هل يمكن لـ Aspose.Slides العمل مع مكتبات Python الأخرى في نفس الوقت؟**
 ج5: نعم، يمكن دمجه مع مكتبات أخرى طالما تتم إدارة التبعيات بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

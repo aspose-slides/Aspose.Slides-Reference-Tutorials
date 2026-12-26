@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní klonování snímků mezi prezentacemi pomocí Aspose.Slides Java API
 
 ## Zavedení
@@ -193,11 +188,3 @@ Jste připraveni udělat další krok? Zkuste toto řešení implementovat do sv
 - [Zakoupení předplatného Aspose.Slides](https://purchase.aspose.com/buy)
 - [Informace o bezplatné zkušební verzi a dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

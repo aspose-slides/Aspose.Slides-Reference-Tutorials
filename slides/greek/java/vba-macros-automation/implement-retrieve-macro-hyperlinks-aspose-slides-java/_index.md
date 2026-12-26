@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε και να ανακτήσετε υπερσυνδέσμους μακροεντολών στο Aspose.Slides για Java
 
 Στη σύγχρονη εποχή των ψηφιακών παρουσιάσεων, η προσθήκη δυναμικών στοιχείων όπως οι υπερσύνδεσμοι μακροεντολών μπορεί να μετατρέψει τις διαφάνειές σας σε διαδραστικά εργαλεία. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην εφαρμογή και ανάκτηση της λειτουργικότητας των υπερσυνδέσμων μακροεντολών χρησιμοποιώντας το Aspose.Slides για Java—μια ισχυρή βιβλιοθήκη που εμπλουτίζει τις δυνατότητες των παρουσιάσεών σας.
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **Επιλογές Αγοράς**Εξερευνήστε τις επιλογές αγοράς εδώ: [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε μια δωρεάν δοκιμή ή αποκτήστε μια προσωρινή άδεια χρήσης στη διεύθυνση: [Δωρεάν Δοκιμές](https://releases.aspose.com/slides/java/) | [Προσωρινές άδειες](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας για υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

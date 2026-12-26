@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les zones d'image recadrées dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -160,11 +155,3 @@ Vous savez maintenant comment supprimer efficacement les zones d'image rognées 
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 N'hésitez pas à explorer ces ressources et à poser vos questions sur le forum d'assistance si vous rencontrez des difficultés. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

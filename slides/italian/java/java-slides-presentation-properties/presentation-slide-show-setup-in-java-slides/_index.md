@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione della presentazione in Java Slides
-
 
 ## Introduzione all'impostazione della presentazione in Java Slides
 
@@ -154,11 +147,3 @@ Per salvare la presentazione configurata in un file, utilizzare `pres.save()` me
 ### Come posso personalizzare ulteriormente le impostazioni della presentazione?
 
 Puoi esplorare le impostazioni aggiuntive della presentazione fornite da Aspose.Slides per Java per personalizzare l'esperienza di presentazione in base alle tue esigenze. Consulta la documentazione all'indirizzo [Qui](https://reference.aspose.com/slides/java/) per informazioni dettagliate sulle opzioni e configurazioni disponibili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

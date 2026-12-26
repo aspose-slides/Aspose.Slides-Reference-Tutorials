@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PowerPoint 中的 OLE 物件提取嵌入文件數據
-
 
 ## 介紹
 在 Java 程式設計領域，從 PowerPoint 簡報中的 OLE（物件連結和嵌入）物件中提取嵌入的文件資料是一項經常出現的任務，尤其是在文件管理或資料擷取應用程式中。 Aspose.Slides for Java 為以程式設計方式處理 PowerPoint 簡報提供了強大的解決方案。在本教程中，我們將探討如何使用 Aspose.Slides for Java 從 OLE 物件中提取嵌入的檔案資料。
@@ -95,11 +88,3 @@ Aspose.Slides 為從各種嵌入物件（包括 OLE 物件、圖表等）提取�
 當然，Aspose.Slides 提供了全面的 API 來自動執行提取嵌入文件資料等任務，從而實現高效、簡化的文件處理。
 ### 在哪裡可以找到有關 Aspose.Slides 的進一步幫助或支援？
 如有任何疑問、技術幫助或社區支持，您可以訪問 Aspose.Slides 論壇或參考文檔 [Aspose.Slides](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

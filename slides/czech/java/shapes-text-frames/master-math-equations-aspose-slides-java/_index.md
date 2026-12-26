@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí matematických rovnic v prezentacích: Váš kompletní průvodce používáním Aspose.Slides v Javě
 
 ## Zavedení
@@ -204,11 +199,3 @@ Jste připraveni začít? Navštivte [Dokumentace k Aspose.Slides pro Javu](http
 5. **Jak mohu optimalizovat výkon při práci s rozsáhlými prezentacemi?**
    
    Efektivně spravujte zdroje a včas se zbavujte nepoužívaných předmětů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

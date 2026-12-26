@@ -55,10 +55,6 @@ url: /hu/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítható be a látómező és kezelhető a 3D kamera a PowerPointban az Aspose.Slides Java használatával
 
 Engedélyezze a **látómező beállítását** és a **3D kamera** kezelési beállításait a PowerPointban Java alkalmazásokon keresztül. Ez a részletes útmutató bemutatja, hogyan lehet kinyerni, módosítani és újra felhasználni a 3D kamera tulajdonságait a PowerPoint diák alakzataiból az Aspose.Slides for Java használatával.
@@ -205,11 +201,3 @@ A: Használjon licencelt verziót, tartsa a könyvtárat naprakészen, gyorsan s
 - [Hogyan állítsuk be az átmeneteket a PowerPoint diákon az Aspose.Slides for Java használatával](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Diák nagyítás beállítása PowerPointban az Aspose.Slides for Java segítségével – Útmutató](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Hogyan változtassuk meg a Dia mester nézetet a PowerPointban programozottan az Aspose.Slides for Java használatával](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

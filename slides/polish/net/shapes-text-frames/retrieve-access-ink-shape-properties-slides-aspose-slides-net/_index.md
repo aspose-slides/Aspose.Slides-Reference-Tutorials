@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać i uzyskać dostęp do właściwości kształtu atramentu w slajdach za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć rozwiązanie
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

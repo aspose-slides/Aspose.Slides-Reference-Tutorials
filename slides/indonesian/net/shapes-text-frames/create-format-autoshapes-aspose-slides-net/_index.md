@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memformat BentukOtomatis di PowerPoint dengan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Dalam tutorial ini, kami mengeksplorasi cara membuat dan memformat AutoShape dal
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk membuat dan menyesuaikan AutoShapes dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

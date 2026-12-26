@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar bildövergångar i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -146,11 +141,3 @@ Du har nu kunskaperna att implementera bildövergångar med Aspose.Slides för .
 - **Dokumentation:** Åtkomstguider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).
 - **Nedladdningar:** Hitta de senaste utgåvorna via [Aspose-nedladdningar](https://releases.aspose.com/slides/net/).
 - **Köp och prova:** Utforska licensalternativ på [Aspose-köp](https://purchase.aspose.com/buy) eller starta en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

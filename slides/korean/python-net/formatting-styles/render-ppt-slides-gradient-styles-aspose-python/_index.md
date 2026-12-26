@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 그라디언트 스타일로 PowerPoint 슬라이드를 렌더링하는 방법
 
 시각적으로 매력적인 프레젠테이션을 만드는 것은 비즈니스 전문가든 교육자든 매우 중요합니다. 슬라이드를 더욱 돋보이게 하는 효과적인 방법 중 하나는 시각적 요소에 깊이와 차원감을 더하는 그라데이션 스타일을 적용하는 것입니다. 이 단계별 가이드에서는 Aspose.Slides for Python을 사용하여 그라데이션 스타일이 적용된 PowerPoint 슬라이드를 렌더링하는 방법을 보여줍니다.
@@ -153,11 +148,3 @@ img.save(OUTPUT_DIRECTORY + 'GradientStyleExample-out.png', slides.ImageFormat.P
 - **지원하다**: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지원 및 커뮤니티 토론을 위해.
 
 오늘부터 여러분의 프로젝트에 이러한 기술을 구현하고, 여러분의 프레젠테이션에 특별한 장점을 더해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

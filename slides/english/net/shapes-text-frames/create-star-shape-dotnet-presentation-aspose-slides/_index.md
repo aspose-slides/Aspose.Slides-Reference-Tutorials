@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save Custom Star Shapes in .NET Presentations Using Aspose.Slides
 
 Incorporating unique shapes like stars can transform your presentation slides from ordinary to extraordinary. This tutorial guides you through creating and saving custom star-shaped geometries using Aspose.Slides for .NET, making your presentations more engaging and visually appealing.
@@ -126,11 +121,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

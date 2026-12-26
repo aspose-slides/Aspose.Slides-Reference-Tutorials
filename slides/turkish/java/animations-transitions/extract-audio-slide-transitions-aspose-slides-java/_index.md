@@ -37,11 +37,6 @@ url: /tr/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geçişlerden Aspose Slides Kullanarak PowerPoint Sesini Çıkarma
 
 ## Hızlı Yanıtlar
@@ -206,12 +201,3 @@ Aspose Slides for Java kullanarak slayt geçişlerinden **PowerPoint sesini çı
 - [Aspose.Slides for Java Kullanarak PowerPoint Hipermetinlerinden Ses Çıkarma: Tam Kılavuz](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Aspose.Slides Java Kullanarak PowerPoint Zaman Çizelgelerinden Ses Çıkarma: Adım Adım Kılavuz](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [Slayt Geçişleri Ekle – Aspose.Slides for Java Eğitimleri](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

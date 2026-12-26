@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-font-management/add-embedded-fonts-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Embedded Fonts in PowerPoint using Java
 
 ## Introduction
@@ -77,11 +71,3 @@ Yes, embedding fonts can slightly increase the file size of the presentation, bu
 Aspose.Slides for Java supports embedding TrueType fonts, which covers a wide range of fonts commonly used in presentations.
 ### Can I embed fonts programmatically using Aspose.Slides for Java?
 Yes, as demonstrated in this tutorial, you can embed fonts programmatically using the Aspose.Slides for Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में फ़नल चार्ट कैसे बनाएँ
 
 ## परिचय
@@ -161,11 +156,3 @@ A4: अपने डेटा की अखंडता की जांच क�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल आपको .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में प्रभावशाली फ़नल चार्ट बनाने के लिए आवश्यक उपकरण और ज्ञान प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

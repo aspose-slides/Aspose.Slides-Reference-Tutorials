@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image à partir d'un objet SVG à partir d'une ressource externe dans les diapositives Java
-
 
 ## Introduction à l'ajout d'images à partir d'un objet SVG à partir d'une ressource externe dans les diapositives Java
 
@@ -126,11 +119,3 @@ Oui, Aspose.Slides pour Java est compatible avec les dernières versions de Java
 ### Puis-je appliquer des animations aux images SVG ajoutées aux diapositives ?
 
 Oui, vous pouvez appliquer des animations aux images SVG dans vos diapositives à l’aide d’Aspose.Slides pour créer des présentations dynamiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

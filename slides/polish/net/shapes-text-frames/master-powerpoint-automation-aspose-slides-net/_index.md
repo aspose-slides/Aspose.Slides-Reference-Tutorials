@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj tworzenie prezentacji PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -174,11 +169,3 @@ Eksperymentuj z różnymi kształtami i efektami lub odkryj dodatkowe funkcje As
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z automatyzacją programu PowerPoint dzięki Aspose.Slides .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

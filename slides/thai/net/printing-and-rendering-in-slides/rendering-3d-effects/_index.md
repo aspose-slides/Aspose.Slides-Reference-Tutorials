@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้เอฟเฟกต์ 3 มิติอย่างเชี่ยวชาญ - บทช่วยสอน Aspose.Slides
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ pres.Slides[0].GetThumbnail(2, 2).Save(outPngFile, ImageFormat.Png);
 ใช่ คุณสามารถดาวน์โหลด Aspose.Slides เวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?
 เยี่ยมชมฟอรั่ม Aspose.Slides [ที่นี่](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและช่วยเหลือชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

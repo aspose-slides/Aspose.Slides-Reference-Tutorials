@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint स्लाइड्स को अनुकूलित करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अब जब आप Aspose.Slides .NET का उपयोग करके स्लाइड आकार को अनुकूलित करने के ज्ञान से लैस हैं, तो आगे बढ़ें और ऐसी प्रस्तुतियाँ बनाएँ जो सबसे अलग दिखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

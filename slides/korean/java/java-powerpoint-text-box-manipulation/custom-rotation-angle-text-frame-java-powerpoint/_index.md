@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 텍스트 프레임의 사용자 지정 회전 각도
 
 ## 소개
@@ -72,11 +66,3 @@ Java용 Aspose.Slides에 대한 자세한 설명서를 사용할 수 있습니�
 네, Aspose.Slides는 PowerPoint 프레젠테이션을 만들고 관리하는 데 필요한 엔터프라이즈 수준의 요구 사항을 처리하도록 설계되었습니다.
 ### Java용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 기술 지원 및 커뮤니티 상호 작용을 위해서는 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

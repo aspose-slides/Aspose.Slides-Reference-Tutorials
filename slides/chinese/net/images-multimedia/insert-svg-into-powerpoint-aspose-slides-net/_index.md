@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将 SVG 插入 PowerPoint 演示文稿
 
 ## 介绍
@@ -145,11 +140,3 @@ p.Save(outPptxPath, SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 尝试这些资源，在您的项目中充分利用 Aspose.Slides for .NET 的强大功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

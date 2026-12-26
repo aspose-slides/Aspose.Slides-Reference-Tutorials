@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize a substituição de fontes no PowerPoint com Aspose.Slides para Python
 ## Como substituir fontes em arquivos do PowerPoint usando Aspose.Slides para Python
 ### Introdução
@@ -122,11 +117,3 @@ Experimente outros recursos do Aspose.Slides para aprimorar ainda mais suas habi
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/python-net/)
 Explore estes recursos para aprofundar seu conhecimento e suas capacidades com o Aspose.Slides para Python. Se você encontrar problemas, [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) é um ótimo lugar para buscar ajuda. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

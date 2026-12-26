@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγκριση διαφανειών μέσα σε παρουσίαση
-
 
 ## Εισαγωγή στη σύγκριση διαφανειών μέσα σε παρουσίαση
 
@@ -151,11 +144,3 @@
 ### Υπάρχουν βέλτιστες πρακτικές για τη βελτιστοποίηση της απόδοσης της σύγκρισης παρουσιάσεων;
 
 Ναι, η εφαρμογή αποτελεσματικών αλγορίθμων και η διαχείριση της χρήσης μνήμης είναι το κλειδί για τη βελτιστοποίηση της απόδοσης της σύγκρισης παρουσιάσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

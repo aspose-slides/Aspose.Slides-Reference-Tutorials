@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra presentationshantering med Aspose.Slides för .NET: Spara och extrahera bilder från PowerPoint-filer
 
 ## Introduktion
@@ -168,11 +163,3 @@ Redo att omsätta dina nyfunna kunskaper i praktiken? Börja experimentera med A
 - **Stöd**För ytterligare hjälp, kontakta oss via [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides idag och revolutionera hur du hanterar presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

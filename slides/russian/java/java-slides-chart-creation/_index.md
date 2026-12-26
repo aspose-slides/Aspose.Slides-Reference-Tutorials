@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание диаграмм Java Slides
-
 
 Вы готовы раскрыть силу динамических диаграмм в слайдах Java? С Aspose.Slides для Java вы можете создавать захватывающие диаграммы без усилий. Это всеобъемлющее руководство проведет вас через основные шаги, от установки до совершенствования диаграммы.
 
@@ -43,11 +36,3 @@
 Узнайте, как настраивать диаграммы в Java Slides с помощью Aspose.Slides для Java. Изучите параметры второго графика и улучшите свои презентации.
 ### [Диаграмма древовидной карты в слайдах Java](./tree-map-chart-java-slides/)
 Создание диаграмм древовидных карт в Java Slides с помощью Aspose.Slides для Java. Пошаговое руководство с исходным кодом для визуализации иерархических данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

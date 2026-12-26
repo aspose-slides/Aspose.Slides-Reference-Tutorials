@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでレイアウトモードを設定する
-
 
 ## Javaスライドのレイアウトモードの設定の概要
 
@@ -103,11 +96,3 @@ Aspose.Slides for Javaでグラフのレイアウトモードを変更するに�
 ### Aspose.Slides for Java の詳細情報はどこで入手できますか?
 
 Aspose.Slides for Javaの詳細については、 [ドキュメント](https://reference.aspose.com/slides/java/)Java でスライドやグラフを効果的に操作するのに役立つ詳細な API リファレンスと例が含まれています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

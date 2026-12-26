@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de normale weergavestatus van een presentatie configureert met Aspose.Slides voor Java
 
 ## Invoering
@@ -178,11 +173,3 @@ Je beheerst de configuratie van de normale weergavestatus in Aspose.Slides voor 
 - **Aankoop**: Voor de aankoop van een licentie, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/slides/java/).
 - **Steun**: Doe mee met de [Aspose Community Forums](https://forum.aspose.com/c/slides/11) voor ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

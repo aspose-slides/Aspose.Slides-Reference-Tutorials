@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте обработку заметок к презентациям PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы сможете легко интегрировать автоматизацию PowerPoint в свои приложения .NET с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

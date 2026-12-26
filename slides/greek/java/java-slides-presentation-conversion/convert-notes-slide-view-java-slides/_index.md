@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή προβολής διαφανειών σημειώσεων σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή προβολής διαφανειών σημειώσεων σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -109,12 +102,3 @@ finally
 ### Πού μπορώ να βρω περισσότερα παραδείγματα κώδικα και εκπαιδευτικά βίντεο για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε μια πληθώρα παραδειγμάτων κώδικα και εκπαιδευτικών οδηγιών στο [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/)Εξερευνήστε την τεκμηρίωση για να μάθετε περισσότερα σχετικά με τις δυνατότητες αυτής της ισχυρής βιβλιοθήκης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

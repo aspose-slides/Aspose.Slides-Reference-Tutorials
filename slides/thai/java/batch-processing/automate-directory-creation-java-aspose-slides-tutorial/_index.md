@@ -60,11 +60,6 @@ url: /th/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อัตโนมัติการสร้างไดเรกทอรีใน Java ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -248,12 +243,3 @@ public class CreateDirectory {
 - [Java: สร้างไดเรกทอรีและเพิ่มรูปสี่เหลี่ยมโดยใช้ Aspose.Slides | คู่มือฉบับสมบูรณ์](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [อัตโนมัติการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์สำหรับการประมวลผลแบบแบตช์](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [อัตโนมัติการทำงาน PowerPoint ด้วย Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์สำหรับการประมวลผลไฟล์ PPTX แบบแบตช์](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

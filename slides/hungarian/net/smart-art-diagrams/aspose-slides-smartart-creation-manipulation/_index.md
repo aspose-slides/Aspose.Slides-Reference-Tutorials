@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-rajzok készítésének és manipulálásának elsajátítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Kísérletezz különböző elrendezésekkel és csomópont-manipulációkkal, h
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató segít lenyűgöző SmartArt grafikák létrehozásában a prezentációidban. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

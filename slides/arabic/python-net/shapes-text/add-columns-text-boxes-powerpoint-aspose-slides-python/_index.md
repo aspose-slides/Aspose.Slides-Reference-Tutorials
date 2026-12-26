@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة أعمدة إلى مربعات النص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -166,11 +161,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 حاول تنفيذ هذا الحل لترى كيف يمكنه تحويل عروض PowerPoint الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

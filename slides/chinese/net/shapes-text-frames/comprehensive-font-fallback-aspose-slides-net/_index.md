@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for .NET 中实现字体回退：综合指南
 
 ## 介绍
@@ -175,11 +170,3 @@ presentation.FontsManager.FontFallBackRulesCollection = userRulesList;
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 我们希望本指南能够帮助您使用 Aspose.Slides 在 .NET 应用程序中有效地处理字体回退。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 从 PowerPoint OLE 对象中提取嵌入文件
 
 ## 介绍
@@ -177,11 +172,3 @@ finally {
 - **支持和社区**：加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11). 
 
 立即踏上旅程，使用 Aspose.Slides for Java 释放演示文稿的全部潜力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

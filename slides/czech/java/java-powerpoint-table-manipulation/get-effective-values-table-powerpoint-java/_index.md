@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte efektivní hodnoty tabulky v PowerPointu s Javou
 
 ## Zavedení
@@ -69,11 +63,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.
 Navštivte fórum podpory komunity [zde](https://forum.aspose.com/c/slides/11) o pomoc.
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro Javu?
 Ano, můžete si zakoupit dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

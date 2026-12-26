@@ -60,11 +60,6 @@ url: /hu/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan formázzuk a diagram adatcímkéket pontos vonaldiagramokhoz Java-ban
 
 ## Bevezetés
@@ -240,11 +235,3 @@ Most már rendelkezik egy teljes **java vonaldiagram példa**-val, amely pontosa
 - [Vonaldiagramok létrehozása alapértelmezett jelölőkkel az Aspose.Slides for Java használatával](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Diagramok létrehozása és formázása Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Hogyan adjon hozzá és konfiguráljon diagramokat prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

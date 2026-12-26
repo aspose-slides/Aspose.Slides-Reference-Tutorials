@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Aspose.Slides .NET 自訂屬性和元資料教學課程
 
 我們的自訂屬性教學示範如何使用 .NET 中的 Aspose.Slides 管理文件元資料。這些實用指南向您展示如何讀取和寫入內建文件屬性、建立自訂元資料欄位、實施分類系統以及利用元資料進行文件管理。每個教程都包含適用於常見元資料場景的 C# 程式碼範例，可協助您建立可維護全面演示資訊的應用程序，以實現更好的組織和搜尋能力。
@@ -59,11 +54,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

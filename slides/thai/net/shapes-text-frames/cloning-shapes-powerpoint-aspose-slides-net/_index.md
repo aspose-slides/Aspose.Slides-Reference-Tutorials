@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโคลนรูปร่างอย่างมืออาชีพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ srcPres.Save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้ที่คุณได้รับความรู้เหล่านี้แล้ว เริ่มโคลนรูปทรงในงานนำเสนอ PowerPoint ของคุณแบบมืออาชีพได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

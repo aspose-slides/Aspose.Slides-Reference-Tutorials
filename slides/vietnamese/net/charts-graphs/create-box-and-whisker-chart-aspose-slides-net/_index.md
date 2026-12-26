@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ hộp và râu trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Chắc chắn rồi! Khám phá các thuộc tính bổ sung để tùy chỉnh 
 - **Mua:** [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Nhận Giấy phép tạm thời miễn phí](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

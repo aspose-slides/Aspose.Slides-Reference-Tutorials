@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man infogar SVG i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -145,11 +140,3 @@ Utforska vidare genom att dyka ner i Aspose.Slides omfattande dokumentation och 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Experimentera med dessa resurser för att fullt utnyttja kraften i Aspose.Slides för .NET i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

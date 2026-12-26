@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การดึงข้อมูลกล้องอย่างมีประสิทธิภาพด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 สามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 หากต้องการซื้อ Aspose.Slides โปรดไปที่ [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

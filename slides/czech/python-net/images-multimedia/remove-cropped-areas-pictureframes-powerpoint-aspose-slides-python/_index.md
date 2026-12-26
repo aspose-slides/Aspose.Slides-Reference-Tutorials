@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit oříznuté oblasti z PictureFrames v PowerPointu pomocí Aspose.Slides pro Python
 
 Máte potíže s nežádoucími oříznutými částmi v obrázcích v PowerPointu? Tento tutoriál vás provede odstraněním těchto oblastí pomocí knihovny Aspose.Slides pro Python. Dodržováním tohoto podrobného postupu si zlepšíte schopnost efektivně manipulovat s obrázky v rámci slidů v PowerPointu.
@@ -111,11 +106,3 @@ A5: Používejte ladicí nástroje Pythonu a pro efektivní řešení chybových
 - [Bezplatná zkušební licence](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

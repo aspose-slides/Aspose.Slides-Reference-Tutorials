@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sull'aggiunta di fotogrammi video con Aspose.Slides per .NET
 
 ## Introduzione
@@ -75,11 +69,3 @@ Assolutamente sì! Hai il pieno controllo sulle opzioni di riproduzione, come la
 Sì, puoi esplorare le funzionalità di Aspose.Slides per .NET scaricando la versione di prova [Qui](https://releases.aspose.com/).
 ### D5: Dove posso trovare supporto per Aspose.Slides per .NET?
 Per qualsiasi domanda o assistenza, visita il [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

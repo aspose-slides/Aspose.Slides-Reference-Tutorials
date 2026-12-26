@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ใน .NET โดยใช้ Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ A: แน่นอน เข้าถึงองค์ประกอบขอ�
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Slides สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

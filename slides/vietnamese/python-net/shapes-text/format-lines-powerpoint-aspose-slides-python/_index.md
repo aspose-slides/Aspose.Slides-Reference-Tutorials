@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng dòng trong PowerPoint với Aspose.Slides cho Python: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Bây giờ bạn đã học cách định dạng các dòng trên slide bằng A
 - **Mua giấy phép**: Để có đầy đủ tính năng, hãy cân nhắc mua giấy phép qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Đánh giá với giấy phép tạm thời có sẵn tại [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Truy cập trợ giúp và hỗ trợ của cộng đồng thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

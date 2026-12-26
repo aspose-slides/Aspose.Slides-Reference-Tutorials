@@ -65,10 +65,6 @@ url: /ko/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 타자기 텍스트 애니메이션 만들기 및 줌 레벨 설정
 
 프로그래밍 방식으로 눈에 띄는 타자기 스타일 텍스트 효과를 **추가하고** PowerPoint 파일의 보기 줌을 제어하고 싶다면, 이 튜토리얼이 바로 정답입니다. 이 가이드에서는 Aspose.Slides for Java가 텍스트를 문자별로 애니메이션하고, 슬라이드 레벨 줌을 조정하며, 부드러운 슬라이드 전환과 함께 이 작업들을 연결하는 방법을 PowerPoint를 직접 열지 않고도 설명합니다.
@@ -255,12 +251,3 @@ A: `Presentation.save("output", SaveFormat.Png)`를 사용해 애니메이션 �
 - [Java에서 문자별 텍스트 애니메이션&#58; 완전 가이드](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [PowerPoint 줌 레벨 설정&#58; Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [고급 슬라이드 애니메이션&#58; Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

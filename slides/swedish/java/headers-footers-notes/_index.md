@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledningar för sidhuvuden, sidfot och anteckningar för Aspose.Slides Java
 
 Bemästra presentationsmetadata med våra detaljerade Aspose.Slides-handledningar för sidhuvuden, sidfötter och anteckningar i Java. Dessa praktiska guider visar hur man skapar professionella presentationer genom att konfigurera sidhuvuden och sidfötter, hantera bildnummer och implementera omfattande talaranteckningar programmatiskt. Varje handledning innehåller fungerande Java-kodexempel som visar hur man implementerar konsekvent kompletterande innehåll över flera bilder, vilket säkerställer att dina presentationer innehåller all nödvändig kontextuell information för både publik och presentatörer.
@@ -47,11 +42,3 @@ Lär dig hur du effektivt hanterar sidhuvuden, sidfötter, bildnummer och datum 
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

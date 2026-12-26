@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiekmanipulatie in PowerPoint onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -163,11 +158,3 @@ Ontdek andere functies zoals dia-overgangen of animaties om uw presentaties verd
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het beheersen van diagrammen in PowerPoint met Aspose.Slides .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

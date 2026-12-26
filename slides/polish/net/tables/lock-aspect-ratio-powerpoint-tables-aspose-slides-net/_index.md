@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Blokowanie współczynnika proporcji w tabelach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: kompleksowy przewodnik
 ## Wstęp
 W dzisiejszym dynamicznym świecie prezentacji utrzymanie spójnego projektu jest kluczowe dla dostarczania profesjonalnie wyglądających slajdów. Jednym z powszechnych wyzwań, z jakimi mierzą się programiści podczas pracy z programem PowerPoint przy użyciu języka C#, jest dostosowywanie kształtów tabeli przy jednoczesnym zachowaniu ich proporcji. Ten przewodnik pokazuje, jak zablokować lub odblokować proporcje kształtu tabeli w prezentacji programu PowerPoint przy użyciu programu Aspose.Slides .NET, zapewniając, że tabele będą wyglądać idealnie za każdym razem.
@@ -108,11 +103,3 @@ A5: Optymalizacja poprzez przetwarzanie tylko niezbędnych elementów i zapewnie
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 Rozpocznij przygodę z tworzeniem profesjonalnych prezentacji z Aspose.Slides i poznaj wszystkie jego zaawansowane funkcje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

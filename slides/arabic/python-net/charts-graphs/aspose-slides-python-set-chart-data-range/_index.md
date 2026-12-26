@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين نطاق بيانات الرسم البياني في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -192,11 +187,3 @@ save_presentation(manager)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان Aspose.Slides اليوم، وقم بترقية عروض PowerPoint الخاصة بك من خلال التكامل الديناميكي للبيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

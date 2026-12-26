@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ bản đồ cây trong Java Slides
-
 
 ## Giới thiệu về Tree Map Chart trong Java Slides
 
@@ -160,11 +153,3 @@ Có, bạn có thể tạo nhiều biểu đồ Tree Map trong một bài thuy�
 ### Làm thế nào để lưu bài thuyết trình có biểu đồ Tree Map?
 
 Sử dụng `pres.save()` phương pháp lưu bản trình bày với biểu đồ Tree Map theo định dạng mong muốn (ví dụ: PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

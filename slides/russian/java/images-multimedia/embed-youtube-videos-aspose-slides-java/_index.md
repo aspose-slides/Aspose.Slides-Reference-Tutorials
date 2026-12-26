@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивайте видео YouTube в PowerPoint с помощью Aspose.Slides для Java
 
 В сегодняшнюю цифровую эпоху включение в презентации мультимедийных элементов, таких как видео, может значительно повысить вовлеченность и понимание аудитории. Если вы хотите легко интегрировать видео YouTube в слайды PowerPoint с помощью Aspose.Slides для Java, это всеобъемлющее руководство создано специально для вас.
@@ -158,11 +153,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFor
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/java/)
 
 Следуя этому руководству, вы будете хорошо подготовлены к улучшению своих презентаций с помощью динамического видеоконтента с использованием Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

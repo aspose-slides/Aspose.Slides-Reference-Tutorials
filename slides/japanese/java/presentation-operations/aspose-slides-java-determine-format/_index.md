@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーション ファイル形式を決定する
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides for Javaを使用してプレゼンテーションファイル形�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、Aspose.Slides をさらに深く理解し、Java プロジェクトでその可能性を最大限に引き出すための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

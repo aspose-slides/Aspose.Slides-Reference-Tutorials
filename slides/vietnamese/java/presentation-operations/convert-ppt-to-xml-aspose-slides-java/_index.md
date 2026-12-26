@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PowerPoint sang XML bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Xin chúc mừng! Bạn đã học được cách chuyển đổi các bài thuy
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/java/)
 
 Khám phá các tài nguyên này để nâng cao hơn nữa hiểu biết của bạn về khả năng của Aspose.Slides và khai thác toàn bộ tiềm năng của việc thao tác tệp trình bày trong Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

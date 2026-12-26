@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar el fondo de una diapositiva en Aspose.Slides .NET
-
 
 En el mundo del diseño de presentaciones, crear diapositivas atractivas y atractivas es esencial. Aspose.Slides para .NET es una potente herramienta que permite manipular presentaciones de PowerPoint mediante programación. En esta guía paso a paso, le mostraremos cómo cambiar el fondo de una diapositiva con Aspose.Slides para .NET. Esto puede ayudarle a mejorar el atractivo visual de sus presentaciones y hacerlas más impactantes. 
 
@@ -107,11 +100,3 @@ Sí, puedes probar Aspose.Slides para .NET con una prueba gratuita. Puedes desca
 ### 5. ¿Cómo puedo obtener una licencia temporal para Aspose.Slides para .NET?
 
 Si necesita una licencia temporal para su proyecto, puede obtenerla en [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

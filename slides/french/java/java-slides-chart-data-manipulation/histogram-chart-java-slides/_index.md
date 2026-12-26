@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Histogramme dans les diapositives Java
-
 
 ## Introduction aux histogrammes en Java (diapositives) avec Aspose.Slides
 
@@ -120,11 +113,3 @@ Un histogramme permet de visualiser la distribution des données sur un interval
 ### Puis-je personnaliser l’apparence du graphique d’histogramme ?
 
 Oui, vous pouvez personnaliser l’apparence du graphique, y compris ses couleurs, ses étiquettes et ses axes, à l’aide de l’API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

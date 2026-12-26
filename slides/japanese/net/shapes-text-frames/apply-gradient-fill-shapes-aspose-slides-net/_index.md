@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して図形にグラデーションの塗りつぶしを適用する方法
 
 今日のデジタル環境において、視覚的に魅力的なプレゼンテーションを作成することは不可欠です。ビジネス会議用スライドを作成する場合でも、教育目的のスライドを作成する場合でも、グラデーションの塗りつぶしを追加することで、PowerPoint の図形をありきたりなものから特別なものへと昇華させることができます。この包括的なガイドでは、Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション内の楕円にグラデーションの塗りつぶしを適用する方法を詳しく説明します。
@@ -156,11 +151,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET のパワーを活用して、魅力的なプレゼンテーションを作成する旅に今すぐ出発しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

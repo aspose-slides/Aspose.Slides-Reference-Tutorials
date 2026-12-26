@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcular Fórmulas em Slides Java
-
 
 ## Introdução ao cálculo de fórmulas em slides Java usando Aspose.Slides
 
@@ -122,12 +115,3 @@ Você pode definir valores para células de dados do gráfico usando o `setValue
 ### Como calculo fórmulas em uma pasta de trabalho?
 
 Você pode calcular fórmulas em uma pasta de trabalho usando o `calculateFormulas` método de `IChartDataWorkbook` em Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

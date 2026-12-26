@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer dia's naar PDF met notities in Java Slides
-
 
 ## Inleiding tot het converteren van dia's naar PDF met notities in Java
 
@@ -132,11 +125,3 @@ Zeker! Je kunt de dia's in je presentatie doorlopen en ze klonen in de nieuwe pr
 ### Waar kan ik meer documentatie vinden voor Aspose.Slides voor Java?
 
 Gedetailleerde documentatie voor Aspose.Slides voor Java vindt u op de site: [Aspose.Slides voor Java API-referentie](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

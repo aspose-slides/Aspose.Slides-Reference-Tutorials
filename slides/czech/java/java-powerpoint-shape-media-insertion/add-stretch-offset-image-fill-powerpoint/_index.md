@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání roztaženého odsazení pro výplň obrázku v PowerPointu
 
 ## Zavedení
@@ -72,11 +66,3 @@ Aspose.Slides pro Javu zvládá obrázky různých velikostí, ale pro lepší v
 Ano, pomocí rozsáhlého API Aspose.Slides pro Javu můžete na obrázky aplikovat širokou škálu efektů a transformací.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides pro Javu?
 Můžete navštívit [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) pro podrobné průvodce a prozkoumejte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

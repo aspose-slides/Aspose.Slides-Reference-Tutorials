@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij wartości tabeli z programu PowerPoint za pomocą Aspose.Slides Python
 
 ## Wstęp
@@ -157,11 +152,3 @@ Wypróbuj te techniki w swoim kolejnym projekcie i odkryj nowe możliwości auto
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, możesz sprawnie zarządzać i wyodrębniać cenne dane z prezentacji PowerPoint przy użyciu Aspose.Slides Python. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

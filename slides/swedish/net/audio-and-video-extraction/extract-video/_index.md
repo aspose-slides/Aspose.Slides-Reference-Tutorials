@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar video från en bild med Aspose.Slides för .NET
-
 
 Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig arbeta med PowerPoint-presentationer i en .NET-miljö. En av de användbara funktionerna det erbjuder är möjligheten att extrahera videor från bilder. I den här steg-för-steg-guiden visar vi dig hur du extraherar en video från en PowerPoint-bild med hjälp av Aspose.Slides för .NET.
 
@@ -118,11 +111,3 @@ Du kan ansöka om en tillfällig licens från [den här länken](https://purchas
 
 ### Var kan jag få support för Aspose.Slides för .NET?
 Du kan hitta stöd på [Aspose.Slides-forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

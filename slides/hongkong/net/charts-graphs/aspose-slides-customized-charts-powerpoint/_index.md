@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中自訂 PowerPoint 圖表
 
 ## 介紹
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **在商業項目中使用 Aspose.Slides 有哪些授權選項？**
    - 您可以從免費試用或臨時許可證開始，然後購買完整許可證以供商業使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

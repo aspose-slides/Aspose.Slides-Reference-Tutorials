@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรับช่วงข้อมูลแผนภูมิใน Aspose.Slides สำหรับ .NET
-
 
 คุณกำลังมองหาวิธีแยกช่วงข้อมูลจากแผนภูมิในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET อยู่ใช่หรือไม่ คุณมาถูกที่แล้ว ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการในการรับช่วงข้อมูลแผนภูมิจากงานนำเสนอของคุณ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณทำงานกับเอกสาร PowerPoint ได้ด้วยโปรแกรม และการรับช่วงข้อมูลแผนภูมิเป็นเพียงหนึ่งในหลายๆ งานที่สามารถช่วยคุณได้
 
@@ -101,11 +94,3 @@ Aspose.Slides สำหรับ .NET ได้รับการออกแบ
 
 ### มีตัวเลือกการสนับสนุนประเภทใดบ้างที่ใช้ได้สำหรับ Aspose.Slides สำหรับผู้ใช้ .NET?
 คุณสามารถรับการสนับสนุนและความช่วยเหลือจากชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

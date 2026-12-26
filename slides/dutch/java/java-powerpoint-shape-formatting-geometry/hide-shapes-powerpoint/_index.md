@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen verbergen in PowerPoint
 
 ## Invoering
@@ -89,11 +83,3 @@ Aspose.Slides is beschikbaar voor verschillende programmeertalen, waaronder .NET
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning krijgen van de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

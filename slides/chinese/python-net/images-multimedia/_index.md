@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 的 PowerPoint 图像和多媒体教程
 
 我们的图像和多媒体教程演示了如何使用 Python 中的 Aspose.Slides 增强 PowerPoint 演示文稿。这些分步指南涵盖了插入和格式化图片、添加音频和视频内容、管理媒体压缩以及以编程方式控制播放设置。每个教程都包含常见媒体集成场景的完整 Python 代码示例，帮助您构建引人入胜的演示文稿，有效地将视觉元素与丰富的多媒体内容相结合。
@@ -122,11 +117,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

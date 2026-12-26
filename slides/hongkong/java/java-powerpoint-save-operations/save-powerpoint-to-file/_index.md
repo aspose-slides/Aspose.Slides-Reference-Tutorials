@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PowerPoint 儲存為文件
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Slides for Java 支援各種 PowerPoint 格式，包括 PPT、PPTX、PPS 
 是的，您可以使用 Aspose.Slides for Java 提供的豐富功能動態地為投影片新增動畫、轉場和其他視覺效果。
 ### 如果我遇到 Aspose.Slides for Java 的任何問題，我可以在哪裡獲得幫助或支援？
 如果您在使用 Aspose.Slides for Java 時有任何問題或遇到問題，您可以從社群論壇尋求協助 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

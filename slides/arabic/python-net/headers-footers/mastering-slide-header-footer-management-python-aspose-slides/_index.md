@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الرأس والتذييل في عروض Python التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## قسم الأسئلة الشائعة (H2)
 1. **كيف أقوم بتعيين نص تذييل مخصص؟**
    - استخدم `set_footer_and_child_footers_text` الطريقة مع النص المطلوب كمعلمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

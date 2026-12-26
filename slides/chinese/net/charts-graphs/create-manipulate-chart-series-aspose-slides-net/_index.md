@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 创建和操作主图表系列，实现有效的数据可视化
 
 ## 介绍
@@ -152,11 +147,3 @@ series[0].DataPoints.AddDataPointForBarSeries(chart.ChartData.ChartDataWorkbook.
 - **免费试用**：从试用开始 [这里](https://releases.aspose.com/slides/net/)
 - **临时执照**：从 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**：参与讨论 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

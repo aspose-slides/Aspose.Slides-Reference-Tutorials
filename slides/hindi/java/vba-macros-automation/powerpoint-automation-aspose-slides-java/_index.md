@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 
 **प्रश्न 4: यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?**
 उत्तर: यहाँ जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट बुलेट पॉइंट्स में महारत हासिल करना: Aspose.Slides .NET का उपयोग करना
 
 Aspose.Slides for .NET का उपयोग करके PowerPoint में बुलेट पॉइंट बनाने और उन्हें कस्टमाइज़ करने के बारे में विस्तृत गाइड में आपका स्वागत है। चाहे आप प्रेजेंटेशन निर्माण को स्वचालित करने वाले डेवलपर हों या PowerPoint की उन्नत सुविधाओं में महारत हासिल कर रहे हों, यह ट्यूटोरियल आपके लिए तैयार किया गया है। जानें कि Aspose.Slides स्लाइड में बुलेट पॉइंट को संभालने के आपके तरीके को कैसे बदल सकता है।
@@ -193,12 +188,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
    - उपयोग `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` कहाँ `yourCharacterCode` आपके इच्छित प्रतीक का यूनिकोड कोड है।
 3. **यदि मेरे निर्देशिका पथ में रिक्त स्थान या विशेष वर्ण हों तो क्या होगा?**
    - अपने पथ को उद्धरण चिह्नों में रखें, जैसे, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 演示文稿中加载外部字体
 
 自定义字体可以显著提升演示文稿的视觉效果。本指南将教您如何使用 Aspose.Slides for Python 加载外部字体，确保您的幻灯片既专业又独特。
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南，您将能够使用自定义字体增强您的演示文稿，充分发挥 Aspose.Slides for Python 的潜力。立即尝试，看看它如何改变您的项目！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

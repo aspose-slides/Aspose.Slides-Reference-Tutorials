@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghapus Catatan pada Slide Tertentu dengan Aspose.Slides .NET
-
 
 Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses menghapus catatan pada slide tertentu dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Aspose.Slides adalah pustaka canggih yang memungkinkan Anda bekerja dengan file PowerPoint secara terprogram. Baik Anda seorang pengembang atau seseorang yang ingin mengotomatiskan tugas dalam presentasi PowerPoint, tutorial ini akan membantu Anda melakukannya dengan mudah.
 
@@ -90,11 +83,3 @@ Meskipun beberapa pengetahuan pemrograman bermanfaat, Aspose.Slides menyediakan 
 
 ### Apakah ada versi uji coba Aspose.Slides untuk .NET yang tersedia?
 Ya, Anda dapat menjelajahi Aspose.Slides dengan mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

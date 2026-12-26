@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus SmartArt-Knoten in Java PowerPoint abrufen
 
 ## Einführung
@@ -74,11 +68,3 @@ Ja, Aspose.Slides für Java kann kommerziell genutzt werden. Sie können Lizenze
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java erhalten. [Hier](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Slides für Java?
 Technische Hilfe und Community-Support erhalten Sie auf der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

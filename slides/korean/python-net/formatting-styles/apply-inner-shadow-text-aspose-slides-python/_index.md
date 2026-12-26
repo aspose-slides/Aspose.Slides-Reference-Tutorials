@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 텍스트에 내부 그림자 효과를 적용하는 방법
 
 ## 소개
@@ -143,11 +138,3 @@ Aspose.Slides가 제공하는 기능을 더 자세히 알아보려면 라이브�
 - **무료 체험**: 무료 체험판을 다운로드하여 사용해 보세요. [Aspose 릴리스](https://releases.aspose.com/slides/python-net/)
 
 이제 이러한 지식을 갖추었으니, Aspose.Slides for Python을 사용하여 멋진 PowerPoint 프레젠테이션을 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

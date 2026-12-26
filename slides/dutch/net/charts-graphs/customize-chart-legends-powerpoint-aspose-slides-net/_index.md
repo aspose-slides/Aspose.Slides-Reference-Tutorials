@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste legenda-opties instellen in PowerPoint-grafieken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ Het aanpassen van grafieklegenda's met Aspose.Slides voor .NET kan de visuele aa
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door de functies van Aspose.Slides voor .NET te benutten, kunt u uw PowerPoint-presentaties transformeren tot dynamische en informatieve presentaties. Begin vandaag nog met experimenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

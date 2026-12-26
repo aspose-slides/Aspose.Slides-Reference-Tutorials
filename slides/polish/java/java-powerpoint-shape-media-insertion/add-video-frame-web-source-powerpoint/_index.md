@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj klatkę wideo ze źródła internetowego w programie PowerPoint
 
 ## Wstęp
@@ -92,11 +86,3 @@ Oczywiście! Aspose.Slides zapewnia rozbudowane opcje dostosowywania wyglądu i 
 Aspose.Slides obsługuje szeroką gamę wersji programu PowerPoint, zapewniając kompatybilność na różnych platformach.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy, dokumentacji i wsparcia społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

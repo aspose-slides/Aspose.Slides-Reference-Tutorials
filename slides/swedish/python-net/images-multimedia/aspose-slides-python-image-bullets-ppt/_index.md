@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Python: Hur man lägger till bildpunkter i PowerPoint-filer
 
 ## Introduktion
@@ -184,11 +179,3 @@ Redo att testa det? Implementera dessa tekniker i ditt nästa presentationsproje
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Med dessa resurser och den här guiden är du på god väg att skapa mer dynamiska och visuellt tilltalande presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

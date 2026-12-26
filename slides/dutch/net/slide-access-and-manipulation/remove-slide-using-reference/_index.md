@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia verwijderen via referentie
-
 
 Als ervaren SEO-schrijver ben ik hier om je een uitgebreide handleiding te geven over het gebruik van Aspose.Slides voor .NET om een dia uit een PowerPoint-presentatie te verwijderen. In deze stapsgewijze tutorial delen we het proces op in hanteerbare stappen, zodat je het gemakkelijk kunt volgen. Laten we beginnen!
 
@@ -109,11 +102,3 @@ Als u problemen ondervindt of vragen heeft, kunt u hulp zoeken bij de Aspose-com
 
 ### Kan ik het verwijderen van een dia ongedaan maken met Aspose.Slides voor .NET?
 Als een dia eenmaal is verwijderd, kan dit niet eenvoudig ongedaan worden gemaakt. Het is raadzaam om back-ups van uw presentaties te maken voordat u dergelijke wijzigingen aanbrengt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phát hiện định dạng PPT95 trong Python bằng Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Sẵn sàng áp dụng giải pháp này vào thực tế chưa? Hãy thử tri�
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

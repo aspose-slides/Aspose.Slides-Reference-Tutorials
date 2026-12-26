@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan dan Memformat Beberapa Paragraf di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Membuat presentasi PowerPoint yang dinamis dan menarik secara visual dapat ditingkatkan secara signifikan dengan menambahkan dan memformat teks secara terprogram. Tutorial ini memandu Anda menggunakan Aspose.Slides untuk Python untuk menambahkan beberapa paragraf dengan format khusus ke slide Anda, sehingga menyederhanakan pembuatan presentasi atau integrasi aplikasi.
@@ -177,11 +172,3 @@ A5: Gunakan teknik manajemen sumber daya seperti membuang objek saat tidak lagi 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Contoh GitHub**: Jelajahi contoh kode pada repositori GitHub Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

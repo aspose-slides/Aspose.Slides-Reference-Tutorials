@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Animasi Lalat di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Siap untuk mulai membuat animasi? Cobalah menerapkan teknik-teknik ini dalam pro
    - Optimalkan dengan memproses bagian yang lebih kecil secara individual atau sesuaikan konten slide sesuai kebutuhan.
 5. **Bagaimana saya dapat mengotomatiskan tugas-tugas berulang dengan Aspose.Slides?**
    - Gunakan skrip Python untuk mengotomatiskan tugas-tugas umum dan menyederhanakan alur kerja Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

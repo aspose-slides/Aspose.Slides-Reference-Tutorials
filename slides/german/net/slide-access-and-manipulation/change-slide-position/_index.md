@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie die Folienposition innerhalb der Präsentation mit Aspose.Slides an
-
 
 Möchten Sie Ihre Präsentationsfolien neu organisieren und fragen sich, wie Sie deren Position mit Aspose.Slides für .NET anpassen können? Diese Schritt-für-Schritt-Anleitung führt Sie durch den Prozess und stellt sicher, dass Sie jeden Schritt klar verstehen. Bevor wir mit dem Tutorial beginnen, gehen wir die Voraussetzungen und Import-Namespaces durch, die Sie für den Einstieg benötigen.
 
@@ -119,11 +112,3 @@ Ja, Aspose.Slides für .NET bietet eine breite Palette an Funktionen für die Ar
 ### 5. Kann ich Aspose.Slides für .NET vor dem Kauf testen?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET unter [Kostenlose Testversion von Aspose.Slides für .NET](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

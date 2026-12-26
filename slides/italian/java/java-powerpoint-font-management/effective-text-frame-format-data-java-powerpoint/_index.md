@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato efficace dei dati della cornice di testo in Java PowerPoint
 
 ## Introduzione
@@ -80,11 +74,3 @@ Infatti, Aspose.Slides per Java supporta l'esportazione di presentazioni in form
 Sì, puoi applicare animazioni alle cornici di testo e ad altri elementi nelle tue presentazioni PowerPoint utilizzando Aspose.Slides per Java.
 ### È disponibile supporto tecnico per Aspose.Slides per Java?
 Sì, il supporto tecnico per Aspose.Slides per Java è disponibile tramite [foro](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

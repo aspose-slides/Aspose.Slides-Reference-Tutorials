@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram-helyreállítási munkafüzet Java diákban
-
 
 ## Bevezetés a Java diavetítési munkafüzetbe
 
@@ -117,11 +110,3 @@ Abszolút! Az Aspose.Slides Java-hoz egy hatékony könyvtár a PowerPoint-felad
 ### Hogyan férhetek hozzá további dokumentációhoz az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides Java-hoz készült részletes dokumentációjáért és referenciáiért látogassa meg a dokumentációs oldalt a következő címen: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

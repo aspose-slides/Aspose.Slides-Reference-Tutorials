@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání animačního efektu do odstavce pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -89,11 +83,3 @@ Aspose.Slides podporuje širokou škálu animací, včetně efektů vstupu, výs
 Ano, Aspose.Slides je navržen pro práci s prezentacemi vytvořenými v různých verzích PowerPointu.
 ### Kde mohu získat pomoc, pokud narazím na problémy?
 Můžete navštívit [fórum podpory](https://forum.aspose.com/c/slides/11) za pomoc od komunity a týmu podpory Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint onder de knie krijgen: innerlijke schaduw toepassen op tekst met Aspose.Slides
 
 ## Invoering
@@ -192,11 +187,3 @@ A: Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/ja
 - **Documentatie**: Ontdek gedetailleerde richtlijnen op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).
 - **Download**: Download de nieuwste versie van [Uitgaven](https://releases.aspose.com/slides/java/).
 - **Aankoop**: Koop direct een licentie via [Aspose Aankooppagina](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és formázhat téglalapot PowerPointban az Aspose.Slides for .NET használatával
 ## Bevezetés
 A vizuálisan vonzó prezentációk létrehozása jelentősen növelheti üzeneted hatását, akár üzleti prezentációt tartasz, akár összetett adatokat mutatsz be. A diák kiemelésének egyik módja az egyéni alakzatok precíz formázással történő beépítése – például téglalapok, amelyek színükkel és szegélystílusukkal vonzzák a tekintetet.
@@ -131,11 +126,3 @@ Kísérletezz különböző színekkel és szegélystílusokkal, hogy lásd, hog
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el az Aspose.Slides for .NET segítségével PowerPoint-készítés és -formázás automatizálásának útját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

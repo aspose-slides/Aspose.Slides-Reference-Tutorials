@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة Blob إلى العرض التقديمي في Java Slides
-
 
 ## مقدمة لإضافة صورة الكائن إلى العرض التقديمي في شرائح Java
 
@@ -141,11 +134,3 @@ pres.save(dataDir + "presentationWithBlobImage.pptx", SaveFormat.Pptx);
 ### هل برنامج Aspose.Slides مناسب لمهام أتمتة PowerPoint المتقدمة؟
 
 بالتأكيد! يوفر Aspose.Slides إمكانيات متقدمة لأتمتة PowerPoint، بما في ذلك إنشاء الشرائح وتعديلها واستخراج البيانات. إنها أداة فعّالة لتبسيط مهام PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

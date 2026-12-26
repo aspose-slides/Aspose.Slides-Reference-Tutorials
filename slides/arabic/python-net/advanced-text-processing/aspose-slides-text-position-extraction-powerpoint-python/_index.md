@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج مواضع النص من PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا البرنامج التعليمي، ستتمكن من التعامل مع مواضع النصوص في شرائح PowerPoint بكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

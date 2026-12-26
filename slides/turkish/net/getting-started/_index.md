@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Geliştiricileri için Başlarken Eğitimleri
 
 Yolculuğunuza, kurulum, lisans yapılandırması ve .NET'te ilk PowerPoint sunumlarınızı oluşturma konusunda size yol gösterecek bu temel Aspose.Slides eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.Slides kitaplığını nasıl başlatacağınızı ve temel sunum işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel bilgileri hızla öğrenmek ve .NET uygulamalarınızda daha gelişmiş sunum otomasyon görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -41,11 +36,3 @@ Aspose.Slides for .NET ile PowerPoint sunumlarını nasıl otomatikleştireceği
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

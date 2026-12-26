@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt dia's klonen tussen presentaties met Aspose.Slides Java API
 
 ## Invoering
@@ -193,11 +188,3 @@ Klaar om de volgende stap te zetten? Implementeer deze oplossing vandaag nog in 
 - [Koop Aspose.Slides-abonnementen](https://purchase.aspose.com/buy)
 - [Informatie over gratis proefversie en tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

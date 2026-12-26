@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de una llamada para la etiqueta de datos en diapositivas de Java
-
 
 ## Introducción a la configuración de llamadas para etiquetas de datos en Aspose.Slides para Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Estas son algunas opciones de personalización comunes para etiquetas de datos y llamadas en Aspose.Slides para Java. Puede personalizar aún más la apariencia según sus necesidades específicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

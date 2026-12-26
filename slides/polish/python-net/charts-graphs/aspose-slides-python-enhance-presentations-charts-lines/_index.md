@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepsz swoje prezentacje PowerPoint: dodawaj wykresy i niestandardowe linie za pomocą Aspose.Slides
 ## Jak dodawać wykresy i niestandardowe linie do prezentacji PowerPoint za pomocą Aspose.Slides dla Pythona
 Witamy w tym kompleksowym przewodniku, w którym odkryjemy, jak możesz przekształcić swoje prezentacje PowerPoint, dodając wykresy i niestandardowe linie za pomocą Aspose.Slides dla Pythona. Niezależnie od tego, czy jesteś analitykiem danych, profesjonalistą biznesowym czy nauczycielem, wzbogacanie prezentacji o elementy wizualne, takie jak wykresy, ma kluczowe znaczenie dla skutecznej komunikacji. W tym samouczku poznasz krok po kroku proces dodawania wykresów kolumnowych klastrowanych i dostosowywania ich za pomocą dodatkowych funkcji graficznych na slajdach.
@@ -182,11 +177,3 @@ W tym samouczku omówiliśmy, jak dodawać wykresy i niestandardowe linie do pre
 - **Pobierać:** Rozpocznij pracę z Aspose.Slides za pośrednictwem [Wydania Pythona](https://releases.aspose.com/slides/python-net/).
 - **Zakup:** Kup licencję, aby uzyskać pełny dostęp do wszystkich funkcji na [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Uzyskaj dostęp do wersji limitowanej bez konieczności zakupu za pośrednictwem [Strona bezpłatnej wersji próbnej](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il teorema di Pitagora in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -180,11 +175,3 @@ A5: Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/slides/11) p
 - **Acquista una licenza**Visita [Pagina di acquisto](https://purchase.aspose.com/buy) per maggiori informazioni sulle licenze.
 - **Prova gratuita**: Inizia ad esplorare con [Prova gratuita di Aspose](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Ottieni una licenza temporanea da [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

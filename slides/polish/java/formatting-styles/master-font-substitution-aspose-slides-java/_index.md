@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie podmiany czcionek w prezentacjach Java z Aspose.Slides
 
 ## Wstęp
@@ -180,11 +175,3 @@ A5: Bezpłatna wersja próbna może nakładać pewne ograniczenia na funkcjonaln
 - **Bezpłatna wersja próbna**: [Zacznij tutaj](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Prośba jedna](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

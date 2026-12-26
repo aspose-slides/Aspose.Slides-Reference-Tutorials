@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स एनीमेशन और लेआउट
-
 
 क्या आप अपनी प्रस्तुतियों में जान डालना चाहते हैं और Java के साथ आकर्षक स्लाइड बनाना चाहते हैं? Aspose.Slides for Java आपके लिए सबसे अच्छा समाधान है। इस विस्तृत गाइड में, हम यह पता लगाएंगे कि Java स्लाइड एनीमेशन और लेआउट में महारत कैसे हासिल करें, जिससे यह सुनिश्चित हो सके कि आपकी प्रस्तुतियाँ बाकी से अलग दिखें।
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java के साथ अपने Java प्रेजें�
 Aspose.Slides for Java में सीरीज एनिमेशन के साथ अपनी प्रस्तुतियों को अनुकूलित करें। आकर्षक PowerPoint एनिमेशन बनाने के लिए स्रोत कोड उदाहरणों के साथ हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [जावा स्लाइड्स में श्रृंखला तत्वों को एनिमेट करना](./animating-series-elements-java-slides/)
 Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड में श्रृंखला तत्वों को एनिमेट करना सीखें। अपने प्रस्तुतियों को बेहतर बनाने के लिए स्रोत कोड के साथ इस व्यापक चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

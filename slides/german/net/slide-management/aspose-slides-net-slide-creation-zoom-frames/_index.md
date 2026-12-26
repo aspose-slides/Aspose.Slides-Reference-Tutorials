@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienerstellung und Zoomrahmen mit Aspose.Slides .NET für verbesserte Präsentationen meistern
 
 ## Einführung
@@ -189,11 +184,3 @@ A: Stellen Sie die Kompatibilität sicher, indem Sie Ihre Präsentation in versc
 - [Kaufen](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo bản trình bày PowerPoint chỉ đọc bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Hãy thử áp dụng giải pháp này vào dự án của bạn ngay hôm nay!
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá các tài nguyên này để hiểu sâu hơn và tận dụng toàn bộ tiềm năng của Aspose.Slides trong các dự án của bạn. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

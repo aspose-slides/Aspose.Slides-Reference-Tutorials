@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst in kolommen splitsen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -138,11 +133,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u tekst in PowerPoint-dia's 
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip en beheersing van Aspose.Slides voor .NET te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

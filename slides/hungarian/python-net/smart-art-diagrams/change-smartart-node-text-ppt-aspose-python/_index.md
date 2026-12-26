@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt csomópont szövegének módosítása PowerPointban Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -133,11 +128,3 @@ A: Fedezzen fel további funkciókat, például animációkat, átmeneteket és 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ennek a megoldásnak a bevezetése nemcsak a PowerPoint-bemutatóid minőségét javítja, hanem egyszerűsíti a tartalomfrissítési folyamatot is, így időt és energiát takarít meg neked. Próbáld ki még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

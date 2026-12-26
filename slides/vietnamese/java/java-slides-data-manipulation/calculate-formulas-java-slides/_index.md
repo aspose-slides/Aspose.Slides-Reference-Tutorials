@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán công thức trong Java Slides
-
 
 ## Giới thiệu về tính toán công thức trong Java Slides sử dụng Aspose.Slides
 
@@ -122,12 +115,3 @@ Bạn có thể thiết lập giá trị cho các ô dữ liệu biểu đồ b�
 ### Làm thế nào để tính toán công thức trong bảng tính?
 
 Bạn có thể tính toán các công thức trong một bảng tính bằng cách sử dụng `calculateFormulas` phương pháp của `IChartDataWorkbook` trong Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

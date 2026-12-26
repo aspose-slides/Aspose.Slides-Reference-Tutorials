@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中明確替換字體
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Slides for Java 是一個商業庫，但您可以從 [Aspose 網站](http
 不，一旦您下載並將 Aspose.Slides 庫包含在您的專案中，您就可以離線使用它。
 ### 如果我遇到 Aspose.Slides 問題，我可以在哪裡獲得支援？
 您可以從 [Aspose.Slides 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

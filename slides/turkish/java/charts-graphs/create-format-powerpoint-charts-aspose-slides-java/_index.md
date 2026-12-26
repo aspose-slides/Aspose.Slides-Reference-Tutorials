@@ -48,10 +48,6 @@ url: /tr/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Java kullanarak PPT'ye kümelenmiş sütun grafik ekleme
 
 ## Giriş
@@ -269,10 +265,3 @@ Artık Aspose.Slides for Java ile bir PowerPoint slaytına **kümelenmiş sütun
 - [Aspose.Slides for Java kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint Grafik Oluşturma Java – Aspose.Slides Kullanarak Grafiklerle Sunumları Kaydet](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose.Slides for Java kullanarak PowerPoint grafiğine animasyon ekleme – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentare in PowerPoint rendern
 
 ## Einführung
@@ -80,11 +74,3 @@ Ja, neben PNG können Sie Kommentare auch in anderen Bildformaten rendern, die v
 Ja, mit Aspose.Slides können Sie Kommentare zu Bildern rendern, ohne die PowerPoint-Anwendung zu öffnen.
 ### Gibt es eine Möglichkeit, Kommentare direkt in ein PDF-Dokument zu rendern?
 Ja, Aspose.Slides bietet die Möglichkeit, Kommentare direkt in PDF-Dokumente zu rendern, was eine nahtlose Integration in Ihren Dokumenten-Workflow ermöglicht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

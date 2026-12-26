@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοίχιση και μορφοποίηση κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -53,11 +47,3 @@
 Μάθετε πώς να εξάγετε κείμενο από κόμβους SmartArt σε παρουσιάσεις Java PowerPoint χρησιμοποιώντας το Aspose.Slides. Εύκολος οδηγός βήμα προς βήμα για προγραμματιστές.
 ### [Επισήμανση κειμένου χρησιμοποιώντας Regex σε Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Μάθετε πώς να επισημαίνετε κείμενο στο PowerPoint χρησιμοποιώντας μοτίβα regex με το Aspose.Slides για Java. Βελτιώστε δυναμικά τις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

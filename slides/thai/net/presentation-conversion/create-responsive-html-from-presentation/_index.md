@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง HTML ที่ตอบสนองจากการนำเสนอ
-
 
 การสร้าง HTML ที่ตอบสนองจากงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET ถือเป็นทักษะอันมีค่าสำหรับนักพัฒนาที่ต้องการแปลงงานนำเสนอ PowerPoint ให้เป็นรูปแบบที่เป็นมิตรกับเว็บ ในบทช่วยสอนนี้ เราจะแนะนำคุณตลอดกระบวนการทีละขั้นตอนโดยใช้โค้ดต้นฉบับที่ให้มา
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 คุณสามารถเข้าร่วมฟอรัมชุมชน Aspose เพื่อรับการสนับสนุนและการสนทนา [ที่นี่](https://forum-aspose.com/).
 
 ตอนนี้คุณมีความรู้ในการแปลงงานนำเสนอเป็น HTML ที่ตอบสนองได้แล้ว ลงมือสร้างเนื้อหาของคุณให้เข้าถึงผู้ชมได้มากขึ้น สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro integraci dat v PowerPointu pro Aspose.Slides v Javě
 
 Naše tutoriály o integraci dat vám ukážou, jak vytvářet prezentace založené na datech pomocí Aspose.Slides v Javě. Tyto podrobné návody ukazují, jak se připojit k různým zdrojům dat, implementovat dynamické generování grafů, vytvářet tabulky vázané na data a automaticky naplňovat obsah prezentací. Každý tutoriál obsahuje praktické příklady kódu Java pro běžné scénáře integrace dat, které vám pomohou vytvářet aplikace, jež dokáží transformovat obchodní data do poutavých vizuálních prezentací s minimálním manuálním úsilím.
@@ -32,11 +27,3 @@ Naučte se, jak používat Aspose.Slides pro Javu k vytváření dynamických pr
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Najít a nahradit text v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -83,11 +77,3 @@ Prozkoumejte komplexní dokumentaci a příklady na [Dokumentace k Aspose.Slides
 Ano, Aspose.Slides podporuje různé formáty souborů PowerPointu, včetně PPT, PPTX a dalších.
 ### Mohu si před zakoupením vyzkoušet Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

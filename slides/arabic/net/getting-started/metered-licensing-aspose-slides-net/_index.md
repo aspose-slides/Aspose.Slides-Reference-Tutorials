@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ الترخيص المقنن في Aspose.Slides لـ .NET: دليل المطور
 
 ## مقدمة
@@ -169,11 +164,3 @@ Console.WriteLine($"Is metered license accepted: {Metered.IsMeteredLicensed()}")
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتطبيق تراخيص مُقاسة في Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

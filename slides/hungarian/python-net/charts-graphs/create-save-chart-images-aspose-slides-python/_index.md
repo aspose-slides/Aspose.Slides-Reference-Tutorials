@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramképek létrehozása és mentése az Aspose.Slides használatával Pythonban: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -174,11 +169,3 @@ V5: Az Aspose.Slides támogatja a prezentációk exportálását különféle fo
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Pythonhoz](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Kiadások oldal](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

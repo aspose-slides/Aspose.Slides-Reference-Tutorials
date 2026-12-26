@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Yazdırma ve İşleme
-
 
 ## Giriiş:
 
@@ -49,11 +42,3 @@ Aspose.Slides for .NET ile sunum slaytlarınızı nasıl geliştireceğinizi ö�
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarından belirli slaytları nasıl yazdıracağınızı öğrenin. Adım adım kılavuzumuz, kurulum, özelleştirme ve istisnaların işlenmesini kapsayarak PowerPoint görevlerini otomatikleştirmenin sorunsuz bir yolunu sunar.
 ### [Aspose.Slides'ta Dijital İmzaların Desteği](./digital-signature-support/)
 Aspose.Slides for .NET kullanarak dijital imzalarla sunum güvenliğini artırın. PowerPoint'te adım adım imza eklemeyi ve doğrulamayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

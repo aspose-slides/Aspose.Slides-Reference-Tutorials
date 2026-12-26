@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में स्मार्टआर्ट में नोड्स जोड़ें
 
 ## परिचय
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 हां, Aspose.Slides for Java पावरपॉइंट हेरफेर के लिए सुविधाओं का एक व्यापक सूट प्रदान करता है, जिसमें स्लाइड निर्माण, एनीमेशन और आकार प्रबंधन शामिल है।
 ### मैं Aspose.Slides for Java के लिए सहायता या समर्थन कहां से प्राप्त कर सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समुदाय समर्थन के लिए कृपया यहां क्लिक करें या विस्तृत मार्गदर्शन के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

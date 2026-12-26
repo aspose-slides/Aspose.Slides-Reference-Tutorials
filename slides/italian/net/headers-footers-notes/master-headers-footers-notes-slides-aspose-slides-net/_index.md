@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare intestazioni e piè di pagina nelle diapositive di Notes utilizzando Aspose.Slides per .NET
 ## Introduzione
 Devi impostare intestazioni, piè di pagina, numeri di diapositiva o data e ora in modo coerente in tutte le diapositive di una presentazione? Con Aspose.Slides per .NET, questo compito diventa semplice. Questo tutorial ti guida nella configurazione dell'intestazione e del piè di pagina delle diapositive delle note master utilizzando C#. Che tu stia preparando report aziendali o materiale didattico, padroneggiare queste funzionalità ti farà risparmiare molto tempo.
@@ -140,11 +135,3 @@ Per ulteriori letture e strumenti:
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Con queste risorse, sarai pronto per approfondire Aspose.Slides per .NET e sfruttarne appieno il potenziale nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

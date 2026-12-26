@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-tulajdonságok beállítása PowerPointban Java használatával
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Igen, az Aspose.Slides segítségével PowerPoint sablonokkal dolgozhatsz.
 Igen, az Aspose.Slides lehetővé teszi a prezentációk exportálását különféle formátumokba, beleértve a PDF-et is.
 ### Hol találok további segítséget és támogatást az Aspose.Slides-hez?
 Látogatás [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért és útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

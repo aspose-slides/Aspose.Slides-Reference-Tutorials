@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák konvertálása SVG formátumba az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -188,11 +183,3 @@ Készen állsz SVG-k létrehozására a prezentációidból? Merülj el a részl
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével jó úton haladsz afelé, hogy hatékonyan használd ki az Aspose.Slides for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

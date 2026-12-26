@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hình ảnh - Thêm phân đoạn với Aspose.Slides trong .NET
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ
 Khám phá [tài liệu](https://reference.aspose.com/slides/net/) để có hướng dẫn và ví dụ toàn diện.
 ### Tôi có thể dùng thử Aspose.Slides miễn phí trước khi mua không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

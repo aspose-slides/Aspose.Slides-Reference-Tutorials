@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení dat grafu ze sešitu v Java Slides
-
 
 ## Úvod do nastavení dat grafu ze sešitu v Javě - Slides
 
@@ -150,11 +143,3 @@ Ano, data grafu v prezentaci můžete dynamicky aktualizovat úpravou podkladov�
 ### Kde najdu další příklady a zdroje pro práci s Aspose.Slides pro Javu?
 
 Další příklady a zdroje si můžete prohlédnout na [Webové stránky Aspose](https://www.aspose.com/)Dokumentace k Aspose.Slides pro Javu navíc poskytuje komplexní pokyny k práci s knihovnou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

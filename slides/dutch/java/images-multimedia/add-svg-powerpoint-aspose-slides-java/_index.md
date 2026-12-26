@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een SVG-afbeelding toevoegen aan een PowerPoint-presentatie met Aspose.Slides voor Java
 
 ## Invoering
@@ -191,11 +186,3 @@ Als u verder wilt ontdekken wat u met Aspose.Slides kunt bereiken, kunt u zich v
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van dynamische en boeiende presentaties met Aspose.Slides voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 하이퍼링크 조작
-
 
 하이퍼링크는 프레젠테이션에서 필수적인 요소로, 슬라이드 간 이동이나 외부 리소스 접근을 편리하게 해줍니다. Aspose.Slides for .NET은 프레젠테이션 슬라이드에 하이퍼링크를 추가하고 제거하는 강력한 기능을 제공합니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 하이퍼링크를 조작하는 과정을 안내합니다. 슬라이드에 하이퍼링크를 추가하고 제거하는 방법도 다룹니다. 자, 시작해 볼까요!
 
@@ -129,11 +122,3 @@ Aspose.Slides for .NET은 프레젠테이션을 제작, 조작 및 변환하는 
 
 ### Aspose.Slides에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 Aspose.Slides에 대한 임시 라이센스가 필요한 경우 다음을 얻을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

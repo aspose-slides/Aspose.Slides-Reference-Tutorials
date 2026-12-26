@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 从 PowerPoint 中的 PictureFrames 中删除裁剪区域
 
 还在为 PowerPoint 图像中多余的裁剪部分而苦恼吗？本教程将指导您使用 Python 的 Aspose.Slides 库去除这些区域。通过循序渐进的学习，您将能够更有效地处理 PowerPoint 幻灯片中的图像。
@@ -111,11 +106,3 @@ A5：使用 Python 的调试工具并参考 Aspose 文档来有效地解决错�
 - [免费试用许可证](https://releases.aspose.com/slides/python-net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

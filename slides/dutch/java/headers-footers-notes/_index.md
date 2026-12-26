@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies voor kopteksten, voetteksten en notities voor Aspose.Slides Java
 
 Beheers presentatiemetadata met onze gedetailleerde Aspose.Slides-tutorials voor kopteksten, voetteksten en notities in Java. Deze praktische handleidingen laten zien hoe u professionele presentaties maakt door kopteksten en voetteksten te configureren, dianummers te beheren en uitgebreide sprekersnotities programmatisch te implementeren. Elke tutorial bevat werkende Java-codevoorbeelden die laten zien hoe u consistente aanvullende content over meerdere dia's implementeert, zodat uw presentaties alle benodigde contextuele informatie bevatten voor zowel het publiek als de sprekers.
@@ -47,11 +42,3 @@ Leer hoe u kopteksten, voetteksten, dianummers en datums in PowerPoint-presentat
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

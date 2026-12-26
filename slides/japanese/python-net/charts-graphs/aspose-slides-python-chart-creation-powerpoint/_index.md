@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用した PowerPoint でのグラフ作成の習得
 
 ## 導入
@@ -32,7 +27,6 @@
 ### 必要なライブラリ
 - **Python 用 Aspose.Slides**: このチュートリアルを実行するには、バージョン 22.10 以降が必要です。
   
-
 ### 環境設定要件
 - Python 開発環境 (バージョン 3.7 以上を推奨)。
 - Python プログラミングの基本的な理解。
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

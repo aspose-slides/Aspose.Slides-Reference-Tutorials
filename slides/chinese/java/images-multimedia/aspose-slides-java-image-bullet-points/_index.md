@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for Java 中添加图像项目符号：综合指南
 
 ## 介绍
@@ -221,11 +216,3 @@ Aspose.Slides 支持各种格式，包括 PPTX、PPT、PDF 等。
 - **文档：** [Aspose.Slides for Java 参考](https://reference.aspose.com/slides/java/)
 - **下载：** [最新发布](https://releases.aspose.com/slides/java/)
 - **购买：** 购买完整许可证 [这里](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

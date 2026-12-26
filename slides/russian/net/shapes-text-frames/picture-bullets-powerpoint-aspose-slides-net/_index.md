@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать маркеры изображений в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -176,11 +171,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните применять эти методы и выведите свои навыки презентации на новый уровень с Aspose.Slides для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

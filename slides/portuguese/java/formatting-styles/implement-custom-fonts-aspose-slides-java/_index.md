@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar fontes personalizadas no Aspose.Slides para Java: um guia completo
 
 ## Introdução
@@ -166,11 +161,3 @@ Como próximos passos, considere experimentar diferentes combinações de fontes
 - Teste gratuito: [Teste grátis do Aspose Slides para Java](https://releases.aspose.com/slides/java/)
 - Licença temporária: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

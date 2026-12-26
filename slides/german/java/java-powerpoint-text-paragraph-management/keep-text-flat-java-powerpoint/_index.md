@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Halten Sie den Text in Java PowerPoint flach
 
 ## Einführung
@@ -72,11 +66,3 @@ Besuchen [Hier](https://releases.aspose.com/) um eine kostenlose Testversion her
 Ja, Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy).
 ### Wo erhalte ich Community-Support für Aspose.Slides für Java?
 Treten Sie dem Aspose.Slides-Community-Forum bei [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

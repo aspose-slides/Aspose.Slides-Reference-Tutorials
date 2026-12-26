@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormafschuiningseigenschappen ophalen en optimaliseren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -150,11 +145,3 @@ Ontdek de extra functies van Aspose.Slides om je presentaties verder te personal
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze tutorial je helpt om Aspose.Slides voor .NET effectief te gebruiken in je projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

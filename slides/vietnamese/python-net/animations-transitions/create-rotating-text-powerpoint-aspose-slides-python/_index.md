@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo văn bản xoay trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A: Hình dạng lớn có thể ảnh hưởng đến hiệu suất, do đó hã
 - **Diễn đàn hỗ trợ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy tận dụng các nguồn tài nguyên này để hiểu sâu hơn và thành thạo Aspose.Slides cho Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

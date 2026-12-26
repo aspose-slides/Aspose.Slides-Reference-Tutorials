@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อด้วย Aspose.Slides สำหรับ Python
 
 ## วิธีการสร้างรูปขนาดย่อของรูปทรงโดยใช้ Aspose.Slides สำหรับ Python
@@ -163,11 +158,3 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Python วันนี้และปลดล็อกประสิทธิภาพใหม่ในการจัดการการนำเสนอ PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

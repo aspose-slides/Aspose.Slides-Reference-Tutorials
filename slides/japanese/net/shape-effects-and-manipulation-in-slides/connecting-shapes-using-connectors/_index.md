@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET でシームレスに図形を接続する
 
 ## 導入
@@ -85,11 +79,3 @@ Aspose.Slides for .NET は、基本図形、スマート アート、カスタ�
 線のスタイルや色など、コネクタの外観をカスタマイズする方法については、Aspose.Slides のドキュメントを参照してください。
 ### Aspose.Slides サポートのコミュニティ フォーラムはありますか?
 はい、サポートを見つけたり、経験を共有したりできます。 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

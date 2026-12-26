@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание динамических презентаций с помощью Aspose.Slides .NET: автоматизация создания слайдов
 ## Введение
 Возникают трудности с созданием нескольких слайдов PowerPoint вручную? **Aspose.Slides для .NET** предлагает мощное решение для эффективной автоматизации этой задачи. Это руководство проведет вас через настройку Aspose.Slides в вашей среде .NET и динамическое добавление слайдов с помощью C#. Независимо от того, являетесь ли вы опытным разработчиком или новичком в .NET, эти навыки могут значительно повысить вашу производительность.
@@ -165,11 +160,3 @@ Aspose.Slides можно использовать в различных сцен
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Slides бесплатно](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

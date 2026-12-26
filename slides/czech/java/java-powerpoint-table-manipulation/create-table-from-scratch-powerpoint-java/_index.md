@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte tabulku od nuly v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -94,11 +88,3 @@ O dočasnou licenci můžete požádat u [místo](https://purchase.aspose.com/te
 Aspose.Slides je kompatibilní s Java SE 6 a vyššími verzemi.
 ### Kde najdu dokumentaci k Aspose.Slides?
 Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

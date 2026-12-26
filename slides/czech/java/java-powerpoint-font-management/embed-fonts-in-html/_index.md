@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání písem do HTML pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -66,11 +60,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu komunity nebo kontaktujte podporu Aspose pro odbornou pomoc.
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro Javu?
 Ano, můžete získat dočasnou licenci od [stránka nákupu](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

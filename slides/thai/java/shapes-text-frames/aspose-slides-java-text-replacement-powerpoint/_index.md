@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแทนที่ข้อความอัตโนมัติในสไลด์ PowerPoint ด้วย Aspose.Slides สำหรับ Java
 **ปลดล็อกพลังของระบบอัตโนมัติของ PowerPoint: เรียนรู้วิธีการแทนที่ข้อความในสไลด์อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการทำงานอัตโนมัติของ PowerPoint ของคุณวันนี้ด้วย Aspose.Slides สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

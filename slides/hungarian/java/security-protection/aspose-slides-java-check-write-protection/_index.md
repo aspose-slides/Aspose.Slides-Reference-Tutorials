@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató: Prezentációk írásvédelmi ellenőrzéseinek megvalósítása Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -171,12 +166,3 @@ Most már megtanultad, hogyan ellenőrizheted a prezentáció írásvédelmét a
    Hozzáadhatod Maven vagy Gradle függőségként, vagy letöltheted a JAR fájlokat közvetlenül a kiadási oldalukról.
 3. **Ellenőrizhetem külön a jelszóvédelmet a megnyitási és mentési műveleteknél?**  
    Igen, használom `IPresentationInfo` nyílt jelszavakért és `IProtectionManager` a mentéssel kapcsolatos írásvédelem kezelésére.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

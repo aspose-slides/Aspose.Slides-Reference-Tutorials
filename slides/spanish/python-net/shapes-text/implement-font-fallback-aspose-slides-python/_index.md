@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar la reserva de fuentes en presentaciones con Aspose.Slides para Python
 ## Introducción
 Al crear presentaciones, es fundamental garantizar que el texto se visualice correctamente en diferentes idiomas y conjuntos de caracteres. Esto puede ser un desafío cuando ciertas fuentes no son compatibles con rangos Unicode específicos. **Aspose.Slides para Python**Puede administrar de manera eficaz las reglas de reserva de fuentes para mantener la integridad visual de sus diapositivas independientemente de los caracteres utilizados.
@@ -106,11 +101,3 @@ Siguiendo esta guía, aprendiste a configurar reglas de reserva de fuentes en pr
 - [Prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

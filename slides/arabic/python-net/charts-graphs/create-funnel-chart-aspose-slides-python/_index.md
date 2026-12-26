@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات قمعية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -179,11 +174,3 @@ self.presentation.save("YOUR_OUTPUT_DIRECTORY/charts_funnel_chart_out.pptx", sli
 - **شراء الترخيص**: [اشتري الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على الوصول المؤقت](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

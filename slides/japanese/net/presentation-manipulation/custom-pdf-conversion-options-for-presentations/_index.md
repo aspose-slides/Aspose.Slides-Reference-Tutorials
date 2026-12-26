@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーション用のカスタム PDF 変換オプション
-
 
 ドキュメント管理と操作の世界において、Aspose.Slides for .NETはプレゼンテーション作成のための強力なツールとして際立っています。高度なカスタマイズ性を備え、プレゼンテーションをPDFを含む様々な形式に変換できます。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使ってカスタムPDF変換を行う方法を説明します。さあ、コーディングツールを手に取り、早速始めましょう！
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 技術的な質問や使用方法に関する質問については、Asposeコミュニティフォーラムでサポートを受けることができます。 [ここ](https://forum。aspose.com/).
 
 カスタム PDF 変換を実行するための知識が得られたので、Aspose.Slides for .NET を使用してドキュメント管理の新たな可能性を解き放ちましょう。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

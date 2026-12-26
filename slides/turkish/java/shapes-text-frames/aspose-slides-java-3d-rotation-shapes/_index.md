@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D Efektlerde Ustalaşma: Java için Aspose.Slides'ı Kullanarak Şekillere 3D Döndürme Uygulama
 
 Günümüzün dinamik sunum dünyasında, derinlik ve boyut eklemek slaytlarınızın öne çıkmasını sağlayabilir. İster deneyimli bir geliştirici olun ister programlamaya yeni başlayan biri olun, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki şekillere 3B dönüş efektleri uygulamak görsel çekiciliği önemli ölçüde artırabilir. Bu eğitim, dikdörtgen şekillerde büyüleyici 3B efektler oluşturma sürecinde size rehberlik edecektir.
@@ -159,11 +154,3 @@ Sunum oyununuzu bir üst seviyeye taşımaya hazır mısınız? Bugün öğrendi
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

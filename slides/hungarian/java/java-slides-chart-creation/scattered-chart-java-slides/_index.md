@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szétszórt diagram Java diákban
-
 
 ## Bevezetés a szórt diagramba az Aspose.Slides Java-ban
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 További testreszabási lehetőségeket az Aspose.Slides for Java dokumentációjában találsz.
 
 Ne felejtsd el kicserélni `"Your Document Directory"` a prezentáció mentésének tényleges elérési útjával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

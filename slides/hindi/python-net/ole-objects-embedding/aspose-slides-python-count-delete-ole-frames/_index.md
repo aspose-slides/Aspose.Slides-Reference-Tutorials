@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ OLE ऑब्जेक्ट फ़्रेम की गणना करें और हटाएं
 
 आधुनिक डिजिटल परिदृश्य में, प्रभावी प्रेजेंटेशन प्रबंधन महत्वपूर्ण है। यह ट्यूटोरियल आपको सिखाएगा कि इसका उपयोग कैसे करें **पायथन के लिए Aspose.Slides** पावरपॉइंट प्रस्तुतियों में OLE (ऑब्जेक्ट लिंकिंग और एम्बेडिंग) फ़्रेमों की गणना और हटाने के लिए, सामग्री की गुणवत्ता और फ़ाइल प्रदर्शन दोनों को अनुकूलित करना।
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [पायथन के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [खरीद लाइसेंस](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

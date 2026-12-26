@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování komentářů ke snímkům v Aspose.Slides
 
 ## Zavedení
@@ -94,11 +88,3 @@ A: Prozkoumejte dokumentaci [zde](https://reference.aspose.com/slides/net/).
 A: Můžete získat dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde mohu hledat pomoc a podporu pro Aspose.Slides?
 A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So schließen Sie Standardschriftarten mit Aspose.Slides für Java von der HTML-Konvertierung aus
 ## Einführung
 Beim Konvertieren von Präsentationen in HTML ist die Beibehaltung Ihrer benutzerdefinierten Schriftarten aufgrund der Standardeinstellungen entscheidend. Diese Anleitung zeigt, wie Aspose.Slides für Java Ihnen hilft, diese Standardeinstellungen zu vermeiden und eine konsistente Typografie über verschiedene Plattformen hinweg sicherzustellen.
@@ -123,11 +118,3 @@ Experimentieren Sie mit verschiedenen Schriftartenausschlüssen und beobachten S
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

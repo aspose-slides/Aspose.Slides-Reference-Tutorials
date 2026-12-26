@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中高效地将大图像添加为 Blob
 
 ## 介绍
@@ -134,11 +129,3 @@ A5：您可以将其连接到数据库或内容管理平台，以实现幻灯片
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 欢迎随意探索这些资源，获取更深入的信息和支持。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

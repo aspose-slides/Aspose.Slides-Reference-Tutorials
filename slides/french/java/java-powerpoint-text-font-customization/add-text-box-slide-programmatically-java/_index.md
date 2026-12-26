@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de texte sur une diapositive par programmation avec Java
 
 ## Introduction
@@ -75,11 +69,3 @@ Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/jav
 Vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) de Aspose.
 ### Aspose.Slides prend-il en charge la conversion de présentations vers d’autres formats ?
 Oui, il prend en charge divers formats, notamment PDF et images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

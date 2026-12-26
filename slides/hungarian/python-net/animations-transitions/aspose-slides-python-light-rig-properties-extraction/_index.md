@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Light Rig tulajdonságainak kinyerése és kezelése PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Készen állsz a cselekvésre? Próbáld meg megvalósítani ezt a megoldást a 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ennek az oktatóanyagnak a követésével felkészült leszel arra, hogy kihasználd az Aspose.Slides for Python erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

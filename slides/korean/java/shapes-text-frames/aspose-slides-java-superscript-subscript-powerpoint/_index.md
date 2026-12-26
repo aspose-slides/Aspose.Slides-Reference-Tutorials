@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 위첨자 및 아래첨자 텍스트 마스터하기
 
 ## 소개
@@ -219,12 +214,3 @@ Java용 Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사�
 ## 추가 자료
 - [Aspose.Slides 문서](https://docs.aspose.com/slides/java/)
 - [Java 개발 환경 설정 가이드](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

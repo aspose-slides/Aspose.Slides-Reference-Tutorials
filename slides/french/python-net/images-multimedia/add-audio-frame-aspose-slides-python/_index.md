@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter une image audio dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -144,11 +139,3 @@ A5 : Oui, accédez aux propriétés de la forme après son ajout pour modifier 
 - **Essai gratuit :** [Essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

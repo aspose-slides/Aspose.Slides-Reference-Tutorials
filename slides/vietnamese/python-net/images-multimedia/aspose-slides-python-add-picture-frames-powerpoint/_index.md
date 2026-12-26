@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm & Định dạng Khung ảnh trong PowerPoint bằng Thư viện Python Aspose.Slides
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Xin chúc mừng vì đã thành thạo nghệ thuật thêm và định dạng 
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
 - **Mua**: Hãy cân nhắc mua giấy phép sử dụng mở rộng tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Hãy dùng thử Aspose.Slides với bản dùng thử miễn phí hoặc giấy phép tạm thời.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

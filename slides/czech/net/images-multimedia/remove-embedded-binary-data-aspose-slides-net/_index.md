@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit vložená binární data ze souborů PPTX pomocí Aspose.Slides .NET | Podrobný návod
 ## Zavedení
 Chcete vyčistit prezentaci v PowerPointu odstraněním nepotřebných vložených binárních dat? Ať už je vaším cílem optimalizace velikosti souborů nebo příprava prezentací k distribuci, tento úkol lze zefektivnit pomocí správných nástrojů. V této příručce si ukážeme, jak vylepšit váš pracovní postup pomocí Aspose.Slides .NET – výkonné knihovny určené pro manipulaci se soubory PowerPoint v prostředí .NET.
@@ -167,11 +162,3 @@ A: Bezplatná zkušební verze nabízí omezené funkce a může obsahovat vodoz
 
 **Otázka: Jak mohu integrovat Aspose.Slides s jinými systémy nebo platformami?**
 A: Použijte jeho API k připojení k webovým službám, databázím nebo cloudovým úložištím pro automatizované pracovní postupy zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

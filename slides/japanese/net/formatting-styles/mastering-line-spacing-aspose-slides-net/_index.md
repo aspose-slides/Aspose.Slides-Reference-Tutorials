@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint スライドの行間をマスターする
 ## 導入
 行間調整をマスターすることで、PowerPointプレゼンテーションの読みやすさを向上させましょう。プロフェッショナルなスライドショーを作成する場合でも、教育用プレゼンテーションを作成する場合でも、適切なテキスト書式設定は、明瞭性と視聴者のエンゲージメントを高める鍵となります。このチュートリアルでは、Aspose.Slides for .NETを使用して行間をシームレスに調整する方法を説明します。
@@ -137,11 +132,3 @@ Aspose.Slidesは、PPTやPPTXを含むさまざまなPowerPoint形式をサポ�
 ## リソース
 - **ドキュメント**詳細なAPIドキュメントについては、 [Aspose.Slides .NET リファレンス](https://reference。aspose.com/slides/net/).
 - **ダウンロード**Aspose.Slides for .NETの最新バージョンをNuGetから入手するか、 [Aspose リリース](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Slide PowerPoint với AutoShapes bằng Aspose.Slides cho Java
 ## Giới thiệu
 Tạo các bài thuyết trình động theo chương trình có thể tiết kiệm thời gian và tăng cường tính nhất quán trong các dự án. Cho dù tự động hóa báo cáo hay tạo các slide deck tức thời, việc thành thạo việc tạo slide trong Java là vô cùng có giá trị. Hướng dẫn này hướng dẫn bạn cách tạo thư mục, tạo bài thuyết trình PowerPoint, thêm AutoShapes, định dạng văn bản bằng dấu đầu dòng và lưu công việc của bạn bằng Aspose.Slides for Java.
@@ -147,11 +142,3 @@ Bây giờ bạn đã biết cách tận dụng Aspose.Slides for Java để t�
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Tải xuống Aspose](https://releases.aspose.com/slides/java/) & [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi trên Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 Hãy thử nghiệm các kỹ thuật này và khám phá xem chúng có thể phù hợp với dự án của bạn như thế nào. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

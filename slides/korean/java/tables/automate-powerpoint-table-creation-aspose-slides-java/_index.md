@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 생성 자동화
 
 오늘날의 빠르게 변화하는 전문 환경에서는 시각적으로 매력적이고 체계적으로 구성된 슬라이드를 만드는 것이 필수적입니다. **Java용 Aspose.Slides**PowerPoint 프레젠테이션에서 표를 만들고 서식을 지정하는 작업을 자동화하여 시간을 절약하고 프레젠테이션 품질을 향상시킬 수 있습니다.
@@ -176,11 +171,3 @@ A4: 대용량 프레젠테이션은 상당한 메모리를 소모할 수 있습�
 
 **질문 5: Aspose.Slides를 사용하여 PowerPoint에서 표 셀에 조건부 서식을 적용하려면 어떻게 해야 하나요?**
 A5: Excel과 같은 조건부 서식에 대한 직접적인 지원은 제공되지 않지만, 코드에서 논리를 사용하여 스타일이나 색상을 프로그래밍 방식으로 변경하여 조건에 따라 셀을 서식 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

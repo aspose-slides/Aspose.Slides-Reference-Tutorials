@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint ग्रिड स्पेसिंग कॉन्फ़िगरेशन को स्वचालित करें
 
 ## परिचय
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **सहयता मंच:** सामुदायिक सहायता और समाधान तक पहुँचें.
 
 इस ट्यूटोरियल का उद्देश्य पावरपॉइंट प्रेजेंटेशन को कॉन्फ़िगर करने के आपके अनुभव को यथासंभव सहज बनाना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

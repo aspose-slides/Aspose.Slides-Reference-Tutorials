@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Columns in Text Frames Using Aspose.Slides for Java: A Step-by-Step Guide
 
 In the dynamic world of presentations, enhancing efficiency and customization is crucial. Adjusting text layouts in PowerPoint can significantly improve your presentation's effectiveness. This guide will walk you through using **Aspose.Slides for Java** to add columns to a text frame within a presentation slide while ensuring proper resource management by disposing of the presentation object.
@@ -181,11 +176,3 @@ Ready to implement? Dive in, experiment, and see how enhanced text layout and ef
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 With this guide, you’re all set to enhance your PowerPoint presentations using Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

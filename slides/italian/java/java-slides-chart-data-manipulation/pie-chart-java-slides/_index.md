@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a torta in Java Slides
-
 
 ## Introduzione alla creazione di un grafico a torta in Java Slides utilizzando Aspose.Slides
 
@@ -291,11 +284,3 @@ Sì, Aspose.Slides per Java supporta vari tipi di grafici, inclusi grafici a bar
 ### Come posso trovare maggiori informazioni ed esempi su come lavorare con Aspose.Slides per Java?
 
 Per ulteriori informazioni, documentazione dettagliata ed esempi aggiuntivi, è possibile visitare il sito [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)Fornisce risorse complete per aiutarti a utilizzare la biblioteca in modo efficace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

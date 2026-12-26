@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κινούμενα Σχέδια και Εφέ PowerPoint σε Java
 
 ## Εισαγωγή
@@ -43,11 +37,3 @@
 Μάθετε πώς να εφαρμόζετε εφέ εσωτερικής σκιάς σε σχήματα σε παρουσιάσεις Java PowerPoint χρησιμοποιώντας το Aspose.Slides. Βελτιώστε τις διαφάνειές σας με αυτόν τον οδηγό βήμα προς βήμα.
 ### [Εφαρμογή εξωτερικής σκιάς στο PowerPoint με Java](./apply-outer-shadow-powerpoint-java/)
 Μάθετε πώς να εφαρμόζετε εφέ εξωτερικής σκιάς στο PowerPoint χρησιμοποιώντας Java με Aspose.Slides. Βελτιώστε τις παρουσιάσεις σας με βάθος και οπτική ελκυστικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

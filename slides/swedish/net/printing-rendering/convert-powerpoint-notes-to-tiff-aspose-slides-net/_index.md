@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PowerPoint-anteckningar till TIFF med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -160,11 +155,3 @@ Du har lärt dig hur du konverterar PowerPoint-anteckningar till TIFF med Aspose
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här omfattande guiden är du väl rustad för att börja konvertera PowerPoint-anteckningar till TIFF-bilder med hjälp av Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

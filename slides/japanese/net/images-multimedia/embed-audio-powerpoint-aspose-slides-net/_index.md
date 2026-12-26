@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint スライドに音声を埋め込む方法: 完全ガイド
 
 ## 導入
@@ -176,11 +171,3 @@ Aspose.Slides を CRM ソフトウェアなどの他のシステムと統合す�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドに従うことで、Aspose.Slides for .NET をプロジェクトに活用し、没入感のある PowerPoint プレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

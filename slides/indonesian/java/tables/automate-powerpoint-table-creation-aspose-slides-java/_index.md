@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Tabel di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Dalam lingkungan profesional yang serba cepat saat ini, membuat slide yang menarik secara visual dan terorganisir dengan baik sangatlah penting. Dengan **Aspose.Slides untuk Java**, Anda dapat mengotomatiskan pembuatan dan pemformatan tabel dalam presentasi PowerPoint Anda, menghemat waktu dan meningkatkan kualitas presentasi.
@@ -176,11 +171,3 @@ A4: Presentasi yang besar dapat menghabiskan banyak memori. Optimalkan dengan me
 
 **Q5: Bagaimana cara menerapkan pemformatan bersyarat ke sel tabel di PowerPoint menggunakan Aspose.Slides?**
 A5: Meskipun dukungan langsung untuk pemformatan bersyarat seperti Excel tidak tersedia, Anda dapat menggunakan logika dalam kode Anda untuk memformat sel berdasarkan kondisi dengan mengubah gaya atau warna secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

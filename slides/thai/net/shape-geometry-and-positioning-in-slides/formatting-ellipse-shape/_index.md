@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสอนการจัดรูปแบบรูปทรงวงรีด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides ช่วยให้มั่นใจได้ว่าสาม
 ขอความช่วยเหลือจากชุมชนได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### มีตัวเลือกการซื้อโดยตรงสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 ใช่ครับ สามารถซื้อห้องสมุดได้โดยตรงครับ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

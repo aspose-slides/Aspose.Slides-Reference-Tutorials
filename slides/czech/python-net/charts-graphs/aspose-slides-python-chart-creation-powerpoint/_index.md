@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby grafů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -32,7 +27,6 @@ Než začneme, ujistěte se, že máte následující:
 ### Požadované knihovny
 - **Aspose.Slides pro Python**Pro sledování tohoto tutoriálu budete potřebovat verzi 22.10 nebo novější.
   
-
 ### Požadavky na nastavení prostředí
 - Vývojové prostředí Pythonu (doporučena verze 3.7+).
 - Základní znalost programování v Pythonu.
@@ -112,11 +106,3 @@ Po provedení změn v grafu uložte prezentaci:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

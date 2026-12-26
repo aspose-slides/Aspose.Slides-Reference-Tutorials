@@ -5,11 +5,6 @@ weight: 12
 url: "/java/comments-reviewing/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Comments and Review Features Tutorials for Aspose.Slides Java
 
 Our comments and reviewing tutorials show you how to implement collaborative features in PowerPoint documents using Aspose.Slides for Java. These step-by-step guides cover creating and managing comments, implementing review workflows, controlling comment visibility, and working with markup features programmatically. Each tutorial includes practical Java code examples that demonstrate how to enhance your presentations with collaborative annotation capabilities to support team review processes.
@@ -32,11 +27,3 @@ Learn how to effectively add and remove comments and replies in PowerPoint slide
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

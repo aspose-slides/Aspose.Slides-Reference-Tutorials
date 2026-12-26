@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在文字方塊中新增列：逐步指南
 
 在動態的演示世界中，提高效率和客製化至關重要。調整 PowerPoint 中的文字佈局可以顯著提高簡報的效果。本指南將引導您使用 **Aspose.Slides for Java** 在簡報投影片中的文字方塊中新增列，同時透過處理簡報物件來確保正確的資源管理。
@@ -176,11 +171,3 @@ finally {
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您就可以使用 Aspose.Slides for Java 增強您的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

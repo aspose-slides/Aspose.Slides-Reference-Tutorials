@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποκτήσετε πρόσβαση και να χειριστείτε σχήματα SmartArt σε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για Java
 ## Εισαγωγή
 Θέλετε να χειριστείτε και να αποκτήσετε πρόσβαση σε σχήματα SmartArt στις παρουσιάσεις PowerPoint σας μέσω προγραμματισμού χρησιμοποιώντας Java; Με τα κατάλληλα εργαλεία, μπορείτε εύκολα να αναγνωρίσετε και να αλληλεπιδράσετε με αυτά τα γραφικά στοιχεία, βελτιώνοντας τόσο τη λειτουργικότητα όσο και την αισθητική των διαφανειών σας. Αυτός ο οδηγός θα σας δείξει πώς να αξιοποιήσετε το Aspose.Slides για Java για να ολοκληρώσετε αυτήν την εργασία αποτελεσματικά.
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **Δωρεάν δοκιμή:** https://releases.aspose.com/slides/java/
 - **Προσωρινή Άδεια:** https://purchase.aspose.com/temporary-license/
 - **Υποστήριξη:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

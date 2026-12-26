@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro objekty OLE v PowerPointu a jejich vkládání v Aspose.Slides v Javě
 
 Zvládněte složité prezentační komponenty s našimi tutoriály Aspose.Slides pro objekty OLE a vkládání v Javě. Tyto podrobné návody ukazují, jak vkládat, extrahovat a manipulovat s vloženými objekty, spravovat propojené soubory a programově pracovat se složenými prezentacemi. Každý tutoriál obsahuje funkční příklady kódu Java, které ukazují, jak implementovat bohaté dokumenty PowerPoint obsahující vložený obsah z různých zdrojů a vylepšit vaše snímky interaktivními prvky a funkcemi externích aplikací.
@@ -44,11 +39,3 @@ Naučte se, jak si přizpůsobit prezentace v PowerPointu nastavením vlastního
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

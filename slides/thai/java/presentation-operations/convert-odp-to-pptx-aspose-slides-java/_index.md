@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง ODP เป็น PPTX ด้วย Aspose.Slides Java: คำแนะนำทีละขั้นตอนสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ finally {
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากมีคำถามเพิ่มเติมหรือต้องการความช่วยเหลือ โปรดติดต่อผ่านฟอรัมสนับสนุน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

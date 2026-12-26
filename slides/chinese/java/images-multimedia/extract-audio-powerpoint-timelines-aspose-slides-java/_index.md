@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 从 PowerPoint 幻灯片时间轴中提取音频：分步指南
 
 ## 介绍
@@ -167,11 +162,3 @@ A5：考虑分解您的任务并分批处理幻灯片以更好地管理内存使
 - **购买**：直接获取许可证 [Aspose 商店](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：开始尝试使用其网站上提供的临时许可证。
 - **支持论坛**：加入社区并获得支持 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

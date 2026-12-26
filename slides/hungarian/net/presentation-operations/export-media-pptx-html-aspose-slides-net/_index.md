@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Média exportálása PowerPointból HTML-be az Aspose.Slides for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ További információért és támogatásért:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Most, hogy felvértezve ezzel a tudással, vágjon bele, és kezdje el magabiztosan exportálni a médiatartalmakat PowerPoint-bemutatóiból HTML-be!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

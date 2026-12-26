@@ -66,11 +66,6 @@ url: /vi/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Tạo Hoạt Ảnh PowerPoint với Aspose.Slides trong Java – Tải và Tạo Hoạt Ảnh Bài Thuyết Trình Dễ Dàng
 
 ## Giới thiệu
@@ -326,17 +321,8 @@ A: Lấy `IEffect` mong muốn và gọi `effect.setDuration(2.5);` trong đó g
 **Kiểm tra với:** Aspose.Slides for Java 25.4 (jdk16)  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Hướng Dẫn Liên Quan
 
 - [aspose slides maven - Nắm Vững Hoạt Ảnh Slide Nâng Cao trong Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Tạo Powerpoint Động Java – Hướng Dẫn Các Loại Hoạt Ảnh Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Nắm Vững Aspose.Slides Java cho Bản Trình Chiếu PowerPoint Động: Hướng Dẫn Toàn Diện](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

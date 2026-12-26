@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java 中的幻灯片大小和比例适配
 ## 介绍
 还在为如何将演示文稿内容适配到特定的幻灯片尺寸而苦恼吗？使用 Aspose.Slides for Java，您可以轻松设置幻灯片大小，并使用“缩放适配”功能确保内容完美适配。本指南将向您展示如何在演示文稿中有效地执行这些设置。
@@ -128,11 +123,3 @@ A5：是的，只要您使用 Aspose.Slides 及其依赖项正确配置了您的
 - **购买选项**：考虑购买不间断访问许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和许可**：开始免费试用或通过以下方式申请临时许可证 [Aspose 免费试用](https://releases.aspose.com/slides/java/) 和 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持社区**：加入讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

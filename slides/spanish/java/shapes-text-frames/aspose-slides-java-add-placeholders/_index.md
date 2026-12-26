@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar marcadores de posición a diapositivas de Java con Aspose.Slides: una guía completa para desarrolladores
 
 ## Introducción
@@ -187,11 +182,3 @@ A5: Optimice eliminando objetos no utilizados y gestionando la memoria eficazmen
 ## Recursos
 - **Documentación**: [Documentación de Java de Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Descargar**: [Obtenga Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

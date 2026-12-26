@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Füllen Sie Formen mit Mustern in Aspose.Slides für Python
 
 Willkommen zu unserem umfassenden Leitfaden zur Verbesserung von Präsentationen durch das Füllen von Formen mit Mustern mithilfe von **Aspose.Slides für Python**Egal, ob Sie ein erfahrener Entwickler sind oder neu in der Präsentationsautomatisierung, dieses Tutorial führt Sie Schritt für Schritt durch den Prozess. Entdecken Sie, wie Sie mühelos optisch ansprechende Folien erstellen.
@@ -151,11 +146,3 @@ Wir empfehlen Ihnen, diese Fähigkeiten in Ihrem nächsten Projekt anzuwenden un
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis von Aspose.Slides für Python zu vertiefen, und zögern Sie nicht, den Community-Foren beizutreten, wenn Sie weitere Unterstützung benötigen. Viel Spaß beim Erstellen beeindruckender Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

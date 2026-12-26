@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować prezentacje PowerPoint do HTML z oryginalnymi czcionkami za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -153,11 +148,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne online? Wypróbuj to 
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/slides/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

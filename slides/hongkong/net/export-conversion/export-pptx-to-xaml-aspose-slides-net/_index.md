@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PPTX 轉換為 XAML：逐步指南
 
 歡迎閱讀我們關於使用 Aspose.Slides for .NET 將 PowerPoint 簡報 (PPTX) 轉換為 XAML 檔案的綜合教學。本指南專為尋求自動化簡報轉換的開發人員和旨在將幻燈片匯出功能整合到其應用程式中的組織而設計。
@@ -210,11 +205,3 @@ A5：是的，Aspose.Slides 允許透過其匯出選項進行廣泛的自訂。
 - **購買：** [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用：** [免費試用 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

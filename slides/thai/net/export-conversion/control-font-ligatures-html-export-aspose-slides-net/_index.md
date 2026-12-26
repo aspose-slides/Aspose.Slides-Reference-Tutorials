@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการควบคุมฟอนต์ลิเกเจอร์เมื่อส่งออกงานนำเสนอเป็น HTML โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ A: คุณสามารถใช้ Aspose.Slides ในโค้ดแบ�
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะจัดการฟอนต์ลิเกเจอร์ในไฟล์ส่งออกงานนำเสนอของคุณโดยใช้ Aspose.Slides สำหรับ .NET ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

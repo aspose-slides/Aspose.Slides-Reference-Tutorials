@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zur PowerPoint-Folienverwaltung für Aspose.Slides Java
 
 Meistern Sie die Folienbearbeitung mit unseren ausführlichen Aspose.Slides Java-Tutorials. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie neue Folien erstellen, Folien zwischen Präsentationen kopieren, Folienlayout und Masterfolien verwalten und Ihre PowerPoint-Präsentationen programmatisch organisieren. Jedes Tutorial enthält funktionierende Java-Codebeispiele, Implementierungshinweise und Best Practices, die Ihnen helfen, Anwendungen zu erstellen, die Präsentationen mit mehreren Folien effizient und mit sauberem, wartungsfreundlichem Code verwalten.
@@ -86,11 +81,3 @@ Erfahren Sie, wie Sie Ihre Präsentationserstellung mit Aspose.Slides für Java 
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

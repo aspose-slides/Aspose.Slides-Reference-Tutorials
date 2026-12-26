@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí zarovnání tvarů s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -90,11 +84,3 @@ Rozhodně! Aspose.Slides poskytuje metody pro rovnoměrné rozložení tvarů, a
 Aspose.Slides pro .NET je primárně navržen pro aplikace pro Windows, ale Aspose poskytuje knihovny i pro Javu a další platformy.
 ### Jak mohu získat další pomoc nebo podporu?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

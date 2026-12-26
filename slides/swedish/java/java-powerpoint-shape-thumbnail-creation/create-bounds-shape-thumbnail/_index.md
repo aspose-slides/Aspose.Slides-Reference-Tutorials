@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild av gränsform
 
 ## Introduktion
@@ -65,11 +59,3 @@ Ja, du kan justera egenskaperna för miniatyrbilderna, såsom storlek och kvalit
 Ja, Aspose.Slides för Java erbjuder omfattande funktioner för att arbeta med PowerPoint-presentationer, inklusive bildmanipulation, textutvinning och diagramgenerering.
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

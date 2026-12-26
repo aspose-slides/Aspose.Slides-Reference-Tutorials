@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Introduction 
  
 Les tableaux dans PowerPoint sont essentiels pour présenter des données structurées de manière claire et organisée. Ils permettent d'afficher des informations telles que des statistiques, des comparaisons ou des points détaillés dans un format visuellement attrayant. PowerPoint propose des outils de création de tableaux polyvalents qui vous permettent de personnaliser les couleurs, les bordures et les styles en fonction du thème de votre présentation. Que vous créiez des rapports commerciaux, des présentations académiques ou des chronologies de projet, la maîtrise des tableaux peut améliorer considérablement la clarté et l'impact de vos diapositives.  
 
 De l'insertion d'une simple grille à la création de tableaux de données complexes, PowerPoint offre des fonctionnalités puissantes pour répondre à vos besoins. Vous pouvez facilement ajouter des en-têtes, ajuster l'espacement des cellules, fusionner des cellules et appliquer une mise en forme pour une meilleure lisibilité. Grâce à ces outils, vous garantissez des tableaux à la fois informatifs et visuellement attrayants, permettant à votre public de saisir facilement les informations clés.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Ajout d'images aux cellules d'un tableau dans PowerPoint avec Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Créer et formater des tableaux dans PowerPoint avec Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Créez des tableaux standardisés dans PowerPoint avec Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Définir la transparence d'un tableau dans PowerPoint avec Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Créer des tableaux sans bordures dans les présentations PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Créer des tableaux avec du texte vertical dans les présentations PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Plus de tutoriels
 
@@ -104,11 +86,3 @@ Apprenez à maîtriser la mise en forme du texte dans les tableaux PowerPoint av
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

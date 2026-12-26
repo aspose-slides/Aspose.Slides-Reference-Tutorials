@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Header & Footer Updates in Presentations using Aspose.Slides for Python
 
 ## Introduction
@@ -162,11 +157,3 @@ By following this guide, you've learned how to automate the process of updating 
 - **Free Trial & Temporary License:** [Get Your Free Trial or Temporary License](https://releases.aspose.com/slides/python-net/)
 
 Explore these resources to deepen your understanding and application of Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

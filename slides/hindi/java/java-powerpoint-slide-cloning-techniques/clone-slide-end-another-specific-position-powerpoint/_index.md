@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # किसी अन्य प्रस्तुति के अंत में स्लाइड को विशिष्ट स्थान पर क्लोन करें
 
 ## परिचय
@@ -83,11 +77,3 @@ Aspose.Slides for Java एक निःशुल्क परीक्षण प
 बड़ी प्रस्तुतियों के लिए, प्रस्तुतियों का उचित तरीके से निपटान करके कुशल मेमोरी प्रबंधन सुनिश्चित करें और बड़ी फ़ाइलों को संभालने के लिए Aspose की उन्नत सुविधाओं का उपयोग करने पर विचार करें।
 ### क्या मैं क्लोन की गई स्लाइडों को अनुकूलित कर सकता हूँ?
 बिल्कुल। क्लोनिंग के बाद, आप अपनी आवश्यकताओं के अनुरूप Aspose.Slides for Java के व्यापक API का उपयोग करके स्लाइड्स में हेरफेर कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

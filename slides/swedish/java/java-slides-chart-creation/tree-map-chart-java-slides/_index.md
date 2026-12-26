@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trädkarta i Java-presentationer
-
 
 ## Introduktion till träddiagram i Java-presentationer
 
@@ -160,11 +153,3 @@ Ja, du kan skapa flera trädkartor i en enda presentation genom att följa samma
 ### Hur sparar jag presentationen med trädkartan?
 
 Använd `pres.save()` metod för att spara presentationen med trädkartdiagrammet i önskat format (t.ex. PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie efektów After-Animation w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -191,11 +186,3 @@ A1: Zainstaluj za pomocą pip `pip install aspose.slides`.
 
 **P2: Czy mogę zmienić efekty animacji na wszystkich slajdach jednocześnie?**
 A2: Tak, możesz wprowadzać zmiany na wielu slajdach, powtarzając każdy slajd prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

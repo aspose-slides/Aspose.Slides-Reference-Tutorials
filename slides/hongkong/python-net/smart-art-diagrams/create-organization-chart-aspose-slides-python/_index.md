@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 建立組織結構圖
 
 ## 介紹
@@ -142,11 +137,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_organization_chart_out.pptx", slides.exp
 - [免費試用版](https://releases.aspose.com/slides/python-net/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

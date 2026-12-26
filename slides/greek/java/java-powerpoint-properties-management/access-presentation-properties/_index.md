@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες παρουσίασης της Access
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 Για οποιαδήποτε απορία ή βοήθεια, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11), όπου οι ειδικοί και η κοινότητα είναι άμεσα διαθέσιμοι να βοηθήσουν.
 ### Μπορώ να λάβω προσωρινή άδεια χρήσης για το Aspose.Slides;
 Ναι, διατίθενται προσωρινές άδειες χρήσης για σκοπούς αξιολόγησης ή δοκιμής. Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

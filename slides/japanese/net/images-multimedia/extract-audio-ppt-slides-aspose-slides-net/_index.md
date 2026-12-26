@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドからオーディオを抽出する方法
 
 ## 導入
@@ -192,11 +187,3 @@ A5: Aspose.Slides for .NET はプラットフォームに依存しませんが�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET で今すぐオーディオ抽出の旅を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

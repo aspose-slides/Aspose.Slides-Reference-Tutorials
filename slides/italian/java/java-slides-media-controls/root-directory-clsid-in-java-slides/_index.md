@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Directory radice ClsId in Java Slides
-
 
 ## Introduzione all'impostazione del ClsId della directory radice in Aspose.Slides per Java
 
@@ -115,11 +108,3 @@ No, il ClsId della directory radice viene in genere impostato a livello di prese
 ### Ci sono delle limitazioni sui CLSID che posso utilizzare?
 
 CLSID utilizzabili sono in genere determinati dalle applicazioni installate sul sistema. È consigliabile utilizzare CLSID che corrispondano ad applicazioni valide in grado di gestire collegamenti ipertestuali. Tenere presente che l'utilizzo di un CLSID non valido potrebbe causare comportamenti imprevisti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

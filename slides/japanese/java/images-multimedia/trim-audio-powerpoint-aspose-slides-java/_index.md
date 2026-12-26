@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でオーディオをトリミングする
 
 Aspose.Slides for Java を使ってオーディオクリップを効率的にトリミングし、PowerPoint プレゼンテーションの質を高めましょう。企業向けプレゼンテーションでも教育用資料でも、オーディオをシームレスに管理することが、聴衆のエンゲージメントを維持する鍵となります。
@@ -163,11 +158,3 @@ A: 訪問 [Asposeのウェブサイト](https://purchase.aspose.com/temporary-li
 - **サポート：** 訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティと公式サポートのため。
 
 これで準備は完了です。Aspose.Slides for Java を使って、PowerPoint プレゼンテーションのオーディオクリップを自信を持ってトリミングしましょう。プレゼンテーションを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

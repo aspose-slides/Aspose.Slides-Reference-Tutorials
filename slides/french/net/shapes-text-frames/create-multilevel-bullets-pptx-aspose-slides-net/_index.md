@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des puces à plusieurs niveaux dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -197,11 +192,3 @@ Vous avez appris à créer une présentation PowerPoint avec puces multiniveaux 
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Prêt à donner une nouvelle dimension à vos présentations ? Découvrez Aspose.Slides pour .NET et commencez à créer dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

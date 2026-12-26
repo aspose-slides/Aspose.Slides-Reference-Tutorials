@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでPDFコンプライアンスに変換する
-
 
 ## JavaスライドでPDFコンプライアンスに変換する方法の紹介
 
@@ -122,11 +115,3 @@ PDF/A-2aは高度な機能を提供しますが、特に複雑なドキュメン
 ## Aspose.Slides for Java および PDF コンプライアンスに関する詳細情報はどこで入手できますか?
 
 Aspose.Slides for Javaとその機能（PDFコンプライアンス設定を含む）の詳細については、 [Aspose.Slides for Java API リファレンス](https://reference.aspose.com/slides/java/)さらに、コード例やチュートリアルを参照して、ライブラリに関する知識をさらに深めることもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

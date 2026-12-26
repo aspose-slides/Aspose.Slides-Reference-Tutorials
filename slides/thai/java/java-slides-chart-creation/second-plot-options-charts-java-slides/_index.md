@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกพล็อตที่สองสำหรับแผนภูมิใน Java Slides
-
 
 ## การแนะนำตัวเลือกพล็อตที่สองสำหรับแผนภูมิใน Java Slides
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### ฉันจะตั้งค่าตำแหน่งการแยกในแผนภูมิวงกลมของวงกลมได้อย่างไร
 
 คุณสามารถกำหนดตำแหน่งการแบ่งในแผนภูมิวงกลมของวงกลมได้โดยใช้ `setPieSplitPosition` วิธีการ ปรับค่าเพื่อระบุตำแหน่งที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

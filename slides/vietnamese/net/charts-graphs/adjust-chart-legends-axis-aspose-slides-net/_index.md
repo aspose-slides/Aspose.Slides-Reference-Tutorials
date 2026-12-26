@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh chú giải biểu đồ và giá trị trục bằng Aspose.Slides .NET
 
 Bạn có muốn tăng cường sức hấp dẫn trực quan cho các bài thuyết trình PowerPoint của mình bằng cách điều chỉnh chú giải biểu đồ và giá trị trục không? Cho dù bạn là nhà phát triển muốn tạo báo cáo động hay người được giao nhiệm vụ cải thiện tính thẩm mỹ của bài thuyết trình, việc thành thạo các tính năng này trong Aspose.Slides cho .NET có thể mang tính chuyển đổi. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Slides .NET để điều chỉnh kích thước phông chữ chú giải và cấu hình các giá trị min và max của trục dọc trong biểu đồ của bạn.
@@ -173,11 +168,3 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn lên một tầm ca
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

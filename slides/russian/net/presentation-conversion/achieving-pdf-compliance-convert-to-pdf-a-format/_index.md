@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте PowerPoint в PDF/A с помощью Aspose.Slides для .NET
-
 
 # Как добиться соответствия PDF с помощью Aspose.Slides для .NET
 
@@ -107,11 +100,3 @@ PDF/A — это версия PDF, стандартизированная по I
 
 ### Где я могу найти поддержку Aspose.Slides для .NET, если у меня возникнут какие-либо проблемы?
 Если у вас возникли вопросы или проблемы, вы можете обратиться за помощью и поддержкой на [Форум Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

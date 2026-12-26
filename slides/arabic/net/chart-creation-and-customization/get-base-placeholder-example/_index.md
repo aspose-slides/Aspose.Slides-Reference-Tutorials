@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على مثال العنصر النائب الأساسي
-
 
 في عالم تطوير .NET، يُعد إنشاء عروض PowerPoint ديناميكية وجذابة مطلبًا شائعًا. تُعدّ Aspose.Slides for .NET مكتبة فعّالة تُمكّن المطورين من العمل مع ملفات PowerPoint بسلاسة. في هذا الدليل المُفصّل، سنشرح لك كيفية البدء باستخدام Aspose.Slides for .NET، مُقسّمًا كل مثال إلى خطوات مُتعددة. بنهاية هذا البرنامج التعليمي، ستكون مُجهزًا تمامًا لاستخدام إمكانيات Aspose.Slides for .NET لإنشاء عروض تقديمية رائعة. هيا بنا!
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة للعمل مع عروض Pow
 
 ### 5. أين يمكنني الحصول على الدعم أو طرح الأسئلة حول Aspose.Slides لـ .NET؟
 للحصول على الدعم والمناقشات، يمكنك زيارة منتدى Aspose.Slides for .NET [هنا](https://forum.aspose.com/)إنه مكان رائع للحصول على المساعدة والتواصل مع مجتمع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

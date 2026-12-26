@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich Portion Rectangle in PowerPoint mit Java
 
 ## Einführung
@@ -146,11 +140,3 @@ Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://rel
 Die Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/java/).
 ### Wie erhalte ich Support für Aspose.Slides für Java?
 Sie können Unterstützung vom Aspose-Forum erhalten [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでテキストフレームの自動調整を設定する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Slides for Javaは以下からダウンロードできます。 [ここ](
 Aspose.Slides for Javaの詳細なドキュメントは以下を参照のこと。 [ここ](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java のサポートを受けるにはどうすればよいですか?
 Aspose.Slides for Javaのコミュニティおよび専門家によるサポートは以下から受けられます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

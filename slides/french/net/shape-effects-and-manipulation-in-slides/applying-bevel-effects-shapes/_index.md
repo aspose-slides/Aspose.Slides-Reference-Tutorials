@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les effets de biseau dans Aspose.Slides – Tutoriel étape par étape
 
 ## Introduction
@@ -83,11 +77,3 @@ Oui, Aspose.Slides est régulièrement mis à jour pour assurer la compatibilit�
 Bien que cela ne soit pas courant, vous pouvez expérimenter l'empilement de plusieurs formes ou la manipulation des propriétés de biseau pour obtenir un effet similaire.
 ### 5. Existe-t-il d’autres effets 3D disponibles dans Aspose.Slides ?
 Absolument ! Aspose.Slides propose une variété d'effets 3D pour ajouter de la profondeur et du réalisme à vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

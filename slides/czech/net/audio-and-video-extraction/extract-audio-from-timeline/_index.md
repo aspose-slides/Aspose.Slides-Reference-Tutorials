@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat zvuk z časové osy PowerPointu
-
 
 Ve světě multimediálních prezentací může být zvuk mocným nástrojem pro efektivní sdělení vašeho sdělení. Aspose.Slides pro .NET nabízí bezproblémové řešení pro extrakci zvuku z prezentací v PowerPointu. V tomto podrobném návodu vám ukážeme, jak extrahovat zvuk z prezentace v PowerPointu pomocí Aspose.Slides pro .NET.
 
@@ -118,11 +111,3 @@ Ano, Aspose.Slides nabízí rozsáhlé funkce pro manipulaci a úpravu zvuku po 
 ### 5. Kde najdu komplexní dokumentaci k Aspose.Slides pro .NET?
 
 Podrobnou dokumentaci a příklady pro Aspose.Slides pro .NET naleznete zde. [zde](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

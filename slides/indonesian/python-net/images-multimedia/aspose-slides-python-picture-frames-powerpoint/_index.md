@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kustomisasi Bingkai Foto Master di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Siap untuk mempraktikkan pengetahuan ini? Terapkan teknik-teknik ini dalam prese
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

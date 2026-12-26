@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit měřítko osy grafu pomocí TimeUnitType v Aspose.Slides .NET pro vizualizaci dat založenou na čase
 
 ## Zavedení
@@ -154,11 +149,3 @@ Experimentujte s různými `TimeUnitType` hodnoty a prozkoumejte další funkce 
 - **Bezplatná zkušební verze:** [Dočasná licence](https://purchase.aspose.com/temporary-license/) 
 
 Nyní, když máte solidní znalosti o nastavení měřítek os grafu pomocí TimeUnitType v Aspose.Slides pro .NET, můžete tyto znalosti implementovat do svých projektů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

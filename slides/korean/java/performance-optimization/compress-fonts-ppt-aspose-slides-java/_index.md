@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 글꼴을 압축하여 파일 크기를 줄이는 방법
 
 ## 소개
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 솔루션을 직접 프레젠테이션에 구현할 준비가 되셨나요? Aspose.Slides for Java를 살펴보고 자동 글꼴 압축의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

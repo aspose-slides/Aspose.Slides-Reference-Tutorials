@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός αριθμών διαφανειών για παρουσιάσεις χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -71,11 +65,3 @@ presentation.Save(dataDir + "Set_Slide_Number_out.pptx", SaveFormat.Pptx);
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη μέσω της κοινότητας ή εξερευνήστε επιλογές υποστήριξης premium.
 ### Μπορώ να δοκιμάσω το Aspose.Slides πριν το αγοράσω;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

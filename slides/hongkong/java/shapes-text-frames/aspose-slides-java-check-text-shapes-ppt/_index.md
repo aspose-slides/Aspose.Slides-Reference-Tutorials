@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 自動偵測 PowerPoint 簡報中的文字框
 
 ## 介紹
@@ -154,11 +149,3 @@ for (IShape shape : pres.getSlides().get_Item(0).getShapes()) {
 - [免費試用許可證](https://releases.aspose.com/slides/java/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

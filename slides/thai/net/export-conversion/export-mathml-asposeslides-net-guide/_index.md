@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งออก MathML จากงานนำเสนอโดยใช้ Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ MathML ช่วยให้คุณสามารถแสดงสมกา�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือนี้ออกแบบมาเพื่อช่วยให้คุณมีทักษะที่จำเป็นในการส่งออกนิพจน์ทางคณิตศาสตร์ได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET ช่วยเพิ่มฟังก์ชันการทำงานและขอบเขตการใช้งานของโครงการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

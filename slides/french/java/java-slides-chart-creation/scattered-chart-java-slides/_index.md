@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphique dispersé dans les diapositives Java
-
 
 ## Introduction aux graphiques dispersés dans Aspose.Slides pour Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 N'hésitez pas à explorer davantage d'options de personnalisation dans la documentation Aspose.Slides pour Java.
 
 N'oubliez pas de remplacer `"Your Document Directory"` avec le chemin réel où vous souhaitez enregistrer la présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

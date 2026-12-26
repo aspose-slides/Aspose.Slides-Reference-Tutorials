@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中取得相機有效數據
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Slides 適用於多種程式語言，包括 .NET，但本指南重點介�
 是的，可以購買商業許可證 [這裡](https://purchase。aspose.com/buy).
 ### 在哪裡可以找到 Aspose.Slides for Java 的文檔？
 文件可用 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

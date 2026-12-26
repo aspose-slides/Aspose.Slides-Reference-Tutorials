@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile Slaytlardan Köprüler Nasıl Kaldırılır
-
 
 Profesyonel sunumlar dünyasında, slaytlarınızın temiz ve düzenli görünmesini sağlamak esastır. Slaytları sıklıkla karıştıran ortak bir unsur köprü metinleridir. İster web sitelerine, belgelere veya sunumunuzdaki diğer slaytlara köprü metinleriyle uğraşıyor olun, daha temiz ve daha odaklı bir görünüm için bunları kaldırmak isteyebilirsiniz. Aspose.Slides for .NET ile bu görevi kolayca başarabilirsiniz. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak slaytlardan köprü metinlerini kaldırma sürecinde size yol göstereceğiz.
 
@@ -92,11 +85,3 @@ Evet, Aspose.Slides for .NET, slayt oluşturma, düzenleme ve çeşitli formatla
 
 ### Aspose.Slides for .NET için teknik destek mevcut mu?
 Evet, teknik destek alabilir ve Aspose topluluğuyla etkileşime girebilirsiniz. [Aspose forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

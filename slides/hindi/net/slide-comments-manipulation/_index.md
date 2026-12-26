@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड टिप्पणियाँ हेरफेर
-
 
 ## परिचय
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET का उपयोग करके पैरेंट �
 Aspose.Slides API के साथ अपनी प्रस्तुतियों में गहराई और सहभागिता जोड़ें। .NET का उपयोग करके आसानी से अपनी स्लाइड्स में टिप्पणियाँ एकीकृत करना सीखें। सहभागिता बढ़ाएँ और अपने दर्शकों को आकर्षित करें।
 ### [आधुनिक टिप्पणी प्रबंधन](./modern-comments/)
 Aspose.Slides का उपयोग करके आधुनिक टिप्पणी प्रबंधन के साथ सहयोग और प्रतिक्रिया प्रक्रियाओं को बेहतर बनाएँ। जानें कि अपनी प्रस्तुतियों में संचार को कैसे सुव्यवस्थित करें और उत्पादकता को अधिकतम करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

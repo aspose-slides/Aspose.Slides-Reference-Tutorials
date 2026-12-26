@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके समूह आकृतियों में वैकल्पिक पाठ तक पहुँचना
-
 
 जब प्रस्तुतियों को प्रबंधित करने और उनमें हेरफेर करने की बात आती है, तो .NET के लिए Aspose.Slides उपकरणों का एक शक्तिशाली सेट प्रदान करता है। इस लेख में, हम इस API के एक विशिष्ट पहलू पर चर्चा करेंगे - समूह आकृतियों में वैकल्पिक पाठ तक पहुँचना। चाहे आप एक अनुभवी डेवलपर हों या Aspose.Slides के साथ अभी शुरुआत कर रहे हों, यह व्यापक मार्गदर्शिका आपको प्रक्रिया के माध्यम से ले जाएगी, चरण-दर-चरण निर्देश और कोड उदाहरण प्रदान करेगी। अंत तक, आपको Aspose.Slides का उपयोग करके समूह आकृतियों में वैकल्पिक पाठ के साथ प्रभावी ढंग से काम करने के तरीके की ठोस समझ होगी।
 
@@ -126,11 +119,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### क्या Aspose.Slides शुरुआती और अनुभवी डेवलपर्स दोनों के लिए उपयुक्त है?
 
 हां, Aspose.Slides को सभी कौशल स्तरों के डेवलपर्स को ध्यान में रखकर डिज़ाइन किया गया है। शुरुआती लोग दस्तावेज़ में दिए गए चरण-दर-चरण गाइड का पालन कर सकते हैं, जबकि अनुभवी डेवलपर्स इसकी उन्नत सुविधाओं का लाभ उठा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

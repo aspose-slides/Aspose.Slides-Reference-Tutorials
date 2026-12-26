@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar guías de dibujo verticales y horizontales en PowerPoint con Aspose.Slides y Python
 ## Introducción
 Crear presentaciones visualmente atractivas suele requerir ajustes precisos de alineación y diseño. Con Aspose.Slides para Python, puedes añadir guías de dibujo verticales y horizontales a tus diapositivas mediante programación, simplificando así el proceso de diseño. Este tutorial te guiará en la configuración y el uso de esta función.
@@ -113,11 +108,3 @@ Ya sabes cómo añadir guías de dibujo verticales y horizontales en PowerPoint 
 - [Acceso de prueba gratuito](https://releases.aspose.com/slides/python-net/)
 - [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

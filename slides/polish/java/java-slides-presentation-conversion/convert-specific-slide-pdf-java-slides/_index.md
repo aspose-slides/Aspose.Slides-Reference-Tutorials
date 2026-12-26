@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj konkretny slajd do pliku PDF w slajdach Java
-
 
 ## Wprowadzenie do konwersji konkretnych slajdów do formatu PDF w Java Slides
 
@@ -115,11 +108,3 @@ Możesz dostosować wygląd przekonwertowanego pliku PDF, modyfikując zawartoś
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji Aspose.Slides dla Java?
 
 Pełną dokumentację i przykłady kodu można znaleźć na stronie dokumentacji Aspose.Slides for Java [Tutaj](https://reference.aspose.com/slides/java/). Przeglądaj dokumentację, aby odkryć więcej funkcji i przypadków użycia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

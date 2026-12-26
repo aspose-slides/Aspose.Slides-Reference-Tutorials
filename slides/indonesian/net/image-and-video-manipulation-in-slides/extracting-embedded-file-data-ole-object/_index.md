@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides untuk .NET - Tutorial Mengekstrak Data Objek OLE
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Jelajahi dokumentasi Aspose.Slides [Di Sini](https://reference.aspose.com/slides
 Ya, Anda bisa mendapatkan versi uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk pertanyaan terkait Aspose.Slides?
 Kunjungi forum dukungan Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

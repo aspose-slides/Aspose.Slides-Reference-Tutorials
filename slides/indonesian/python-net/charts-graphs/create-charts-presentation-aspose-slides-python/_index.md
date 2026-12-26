@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memformat Bagan dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -211,11 +206,3 @@ Menggunakan Aspose.Slides untuk menambahkan dan memformat grafik dalam presentas
 3. **Presentasi Proyek:** Gunakan bagan untuk menggambarkan kemajuan dan hasil proyek secara efektif.
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan Aspose.Slides untuk Python untuk membuat presentasi yang berdampak dan menonjol.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มบรรทัดแบบกำหนดเองใน Java Slides
-
 
 ## บทนำสู่การเพิ่มบรรทัดแบบกำหนดเองใน Java Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // ตั้งค่าความหนา
 ### สามารถเพิ่มหลายบรรทัดลงในสไลด์ได้หรือไม่
 
 ใช่ คุณสามารถเพิ่มหลายบรรทัดลงในสไลด์ได้โดยทำซ้ำขั้นตอนที่กล่าวถึงในบทช่วยสอนนี้ แต่ละบรรทัดสามารถปรับแต่งได้อย่างอิสระ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

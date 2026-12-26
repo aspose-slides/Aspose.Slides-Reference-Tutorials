@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spalten im Textrahmen mit Aspose.Slides für Java hinzufügen
 
 ## Einführung
@@ -89,11 +83,3 @@ Ja, Sie können eine kostenlose Testversion herunterladen [Hier](https://release
 Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/java/).
 ### Wie erhalte ich technischen Support für Aspose.Slides für Java?
 Sie können Unterstützung von der Community suchen [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

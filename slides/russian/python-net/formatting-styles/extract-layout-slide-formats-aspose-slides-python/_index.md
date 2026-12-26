@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Python: извлечение форматов слайдов макета из PowerPoint
 
 ## Введение
@@ -148,11 +143,3 @@ The `Presentation` Объект позволяет работать с файл�
 - **Временная лицензия:** [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы будете полностью готовы улучшить свои презентации PowerPoint с помощью программного доступа и управления форматами макетов слайдов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar líneas personalizadas en diapositivas de Java
-
 
 ## Introducción a la adición de líneas personalizadas en diapositivas de Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Establezca el grosor de línea en 2 puntos
 ### ¿Es posible agregar varias líneas a una diapositiva?
 
 Sí, puedes agregar varias líneas a una diapositiva repitiendo los pasos de este tutorial. Cada línea se puede personalizar de forma independiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

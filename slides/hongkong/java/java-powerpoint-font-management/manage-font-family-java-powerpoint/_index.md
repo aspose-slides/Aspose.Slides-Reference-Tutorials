@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中管理字型系列
 
 ## 介紹
@@ -74,11 +68,3 @@ pres.save(dataDir + "pptxFont_out.pptx", SaveFormat.Pptx);
 是的，Aspose.Slides 提供 API 來完全透過程式碼建立、修改和操作 PowerPoint 簡報。
 ### Aspose.Slides for Java 有試用版嗎？
 是的，您可以從以下網址下載 Aspose.Slides for Java 的免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

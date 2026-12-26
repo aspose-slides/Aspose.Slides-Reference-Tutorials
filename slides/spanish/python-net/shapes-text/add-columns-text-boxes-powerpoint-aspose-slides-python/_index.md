@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar columnas a cuadros de texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -166,11 +161,3 @@ Para explorar más, considere experimentar con otras funciones ofrecidas por Asp
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Pruebe implementar esta solución para ver cómo puede transformar sus presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

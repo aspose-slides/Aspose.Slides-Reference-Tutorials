@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обрезка звука в PowerPoint с помощью Aspose.Slides для Java
 
 Улучшите свои презентации PowerPoint, эффективно обрезая аудиоклипы с помощью Aspose.Slides для Java. Независимо от того, создаете ли вы корпоративные презентации или образовательные материалы, бесперебойное управление аудио является ключом к поддержанию вовлеченности аудитории.
@@ -163,11 +158,3 @@ A: Всегда звоните `dispose()` на объектах презент�
 - **Поддерживать:** Посетите [Форум Aspose](https://forum.aspose.com/c/slides/11) за общественную и официальную поддержку.
 
 Теперь, когда вы вооружены, уверенно обрезайте аудиоклипы в презентациях PowerPoint с помощью Aspose.Slides для Java. Удачной презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

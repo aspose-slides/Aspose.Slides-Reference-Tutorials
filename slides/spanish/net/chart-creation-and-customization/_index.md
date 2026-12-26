@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación y personalización de gráficos
-
 
 ## Introducción:
 
@@ -35,11 +28,3 @@ Aprenda a comparar diapositivas en presentaciones con Aspose.Slides para .NET. G
 Aprenda a utilizar Aspose.Slides para .NET para crear presentaciones dinámicas de PowerPoint con marcadores de posición base.
 ### [Administrar encabezado y pie de página en diapositivas](./header-footer-manager/)
 Aprenda a administrar encabezados y pies de página en diapositivas con Aspose.Slides para .NET. Personalice sus presentaciones con facilidad y precisión.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

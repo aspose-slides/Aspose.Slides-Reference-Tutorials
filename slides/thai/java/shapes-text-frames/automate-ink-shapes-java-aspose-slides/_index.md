@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดรูปร่างหมึกอัตโนมัติใน Java โดยใช้ Aspose.Slides สำหรับการนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **ซื้อใบอนุญาต**- [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://startasposetrial.com/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

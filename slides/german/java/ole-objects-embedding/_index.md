@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE-Objekte und Einbettungs-Tutorials für Aspose.Slides Java
 
 Meistern Sie komplexe Präsentationskomponenten mit unseren Aspose.Slides-Tutorials für OLE-Objekte und Einbettung in Java. Diese ausführlichen Anleitungen zeigen, wie Sie eingebettete Objekte einfügen, extrahieren und bearbeiten, verknüpfte Dateien verwalten und programmgesteuert mit zusammengesetzten Präsentationen arbeiten. Jedes Tutorial enthält funktionierende Java-Codebeispiele, die zeigen, wie Sie umfangreiche PowerPoint-Dokumente mit eingebetteten Inhalten aus verschiedenen Quellen implementieren und Ihre Folien mit interaktiven Elementen und externen Anwendungsfunktionen erweitern.
@@ -44,11 +39,3 @@ Erfahren Sie, wie Sie PowerPoint-Präsentationen anpassen, indem Sie mit Aspose.
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

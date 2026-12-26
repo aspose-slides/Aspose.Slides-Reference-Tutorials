@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة فعالة لكائنات OLE في عروض PowerPoint باستخدام Aspose.Slides لـ Java
 ## مقدمة
 هل تواجه صعوبة في التعامل مع الكائنات الثنائية المضمنة في عروض PowerPoint التقديمية؟ قد يكون التعامل مع كائنات ربط الكائنات وتضمينها (OLE) معقدًا، لكن هذا البرنامج التعليمي يُبسط العملية. سنرشدك خلال استخدام Aspose.Slides لـ Java لتحميل العروض التقديمية، وحذف الملفات الثنائية المضمنة، وحساب إطارات كائنات OLE بفعالية.
@@ -155,11 +150,3 @@ public static int GetOleObjectFrameCount(ISlideCollection slides) {
 - **نسخة تجريبية مجانية**: https://releases.aspose.com/slides/java/
 - **رخصة مؤقتة**: https://purchase.aspose.com/temporary-license/
 - **يدعم**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

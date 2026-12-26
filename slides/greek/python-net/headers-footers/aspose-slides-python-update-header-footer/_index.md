@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις ενημερώσεις κεφαλίδων και υποσέλιδων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** [Αποκτήστε τη δωρεάν δοκιμή ή την προσωρινή άδεια χρήσης σας](https://releases.aspose.com/slides/python-net/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και την εφαρμογή του Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

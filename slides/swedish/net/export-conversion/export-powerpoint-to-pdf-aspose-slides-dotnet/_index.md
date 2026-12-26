@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera PowerPoint till PDF med Aspose.Slides för .NET: En omfattande guide till efterlevnad
 
 ## Introduktion
@@ -168,11 +163,3 @@ Se till att sökvägarna är absoluta under utvecklingen och kontrollera om det 
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Redo att ta dina dokumenthanteringsfärdigheter till nästa nivå? Testa att implementera den här lösningen idag och se hur den kan förbättra ditt projekts efterlevnadsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

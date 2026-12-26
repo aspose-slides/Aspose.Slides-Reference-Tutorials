@@ -54,10 +54,6 @@ url: /hi/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में Aspose.Slides Java का उपयोग करके फ़ील्ड ऑफ़ व्यू सेट करना और 3D कैमरा को नियंत्रित करना
 
 Java एप्लिकेशन के माध्यम से PowerPoint में **फ़ील्ड ऑफ़ व्यू सेट** करने और **3D कैमरा** सेटिंग्स को नियंत्रित करने की क्षमता को अनलॉक करें। यह विस्तृत गाइड बताता है कि कैसे PowerPoint स्लाइड्स में आकारों से 3D कैमरा प्रॉपर्टीज़ को निकालें, समायोजित करें और पुनः उपयोग करें, Aspose.Slides for Java का उपयोग करके।
@@ -204,11 +200,3 @@ A: लाइसेंस्ड संस्करण का उपयोग क�
 - [Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड्स में ट्रांज़िशन कैसे सेट करें](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Aspose.Slides for Java के साथ PowerPoint स्लाइड ज़ूम सेट करें – गाइड](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में स्लाइड मास्टर व्यू प्रोग्रामेटिकली कैसे बदलें](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 글머리 기호 채우기 형식을 효과적으로 적용
 
 ## 소개
@@ -98,11 +92,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 글머�
 네, Aspose.Slides for Java는 클라우드 기반 통합을 위한 API를 제공합니다.
 ### 구매하기 전에 Aspose.Slides for Java를 사용해 볼 수 있나요?
 네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/) 그 기능을 평가합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

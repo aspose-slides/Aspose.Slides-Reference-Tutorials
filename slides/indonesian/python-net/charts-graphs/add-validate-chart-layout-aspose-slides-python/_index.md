@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan dan Memvalidasi Tata Letak Bagan dalam Presentasi Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur lain yang dis
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Mendukung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

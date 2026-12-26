@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션 최적화
 
 ## Aspose.Slides for Java를 사용하여 사용하지 않는 마스터 및 레이아웃 슬라이드를 제거하여 파일 크기를 줄이고 성능을 개선하는 방법
@@ -173,11 +168,3 @@ Java에서 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 최적
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 통해 이제 Java에서 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 최적화할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

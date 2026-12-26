@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение размера слайда и параметров экспорта PDF в Aspose.Slides .NET
 
 ## Введение
@@ -163,11 +158,3 @@ Presentation presentation = new Presentation();
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Сообщество Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

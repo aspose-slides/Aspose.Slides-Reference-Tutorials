@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Sunumlardan MathML Nasıl Dışa Aktarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -173,11 +168,3 @@ Kusursuz entegrasyon için uygulamanızın iş akışında Aspose.Slides API'sin
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun amacı, Aspose.Slides for .NET kullanarak matematiksel ifadeleri sorunsuz bir şekilde dışarı aktarmak için gereken becerileri size kazandırmak, projelerinizin işlevselliğini ve erişimini artırmaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

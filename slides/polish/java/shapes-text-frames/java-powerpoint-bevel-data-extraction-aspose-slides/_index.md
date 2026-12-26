@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji w programie PowerPoint w języku Java: wyodrębnianie danych o kształcie skosu za pomocą Aspose.Slides
 
 ## Wstęp
@@ -31,7 +26,6 @@ Przejdźmy teraz do wymagań wstępnych, zanim przejdziemy do szczegółów impl
 Aby wdrożyć tę funkcję, będziesz potrzebować:
 - **Aspose.Slides dla Java**: Potężna biblioteka zaprojektowana specjalnie do zarządzania plikami PowerPoint. Wersja używana w tym samouczku to `25.4` z `jdk16` klasyfikator.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 
 Upewnij się, że na Twoim komputerze jest skonfigurowana następująca konfiguracja:
@@ -190,11 +184,3 @@ A: Chociaż potężne, niektóre złożone efekty lub niestandardowe animacje mo
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

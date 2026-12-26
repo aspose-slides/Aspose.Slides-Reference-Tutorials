@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van audiofade-duur in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -178,11 +173,3 @@ A: Met Aspose.Slides kunt u volume-eigenschappen instellen op `IAudioFrame` obje
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met Aspose.Slides voor Java kunt u dynamische en boeiende presentaties maken met professionele audio-overgangen. Duik dieper in de mogelijkheden van de bibliotheek om het volledige potentieel te benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

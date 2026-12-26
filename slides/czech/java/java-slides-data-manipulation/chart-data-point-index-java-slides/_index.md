@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Index datových bodů grafu v Javě Slides
-
 
 ## Úvod do indexu datových bodů grafu v Javě – Slidy
 
@@ -106,11 +99,3 @@ Prezentaci v PowerPointu s grafy můžete exportovat do různých formátů, jak
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní příklady a dokumentaci k Aspose.Slides pro Javu naleznete na webových stránkách dokumentace k Aspose. [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

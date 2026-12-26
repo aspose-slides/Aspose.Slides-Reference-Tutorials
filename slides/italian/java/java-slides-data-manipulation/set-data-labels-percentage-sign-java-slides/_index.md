@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il segno percentuale delle etichette dati in Java Slides
-
 
 ## Introduzione al segno percentuale delle etichette dati in Aspose.Slides per Java
 
@@ -184,12 +177,3 @@ Sì, puoi personalizzare la dimensione del carattere delle etichette dati impost
 ### Come posso aggiungere altre serie al grafico?
 
 È possibile aggiungere ulteriori serie al grafico utilizzando `add` metodo sul `IChartSeriesCollection` oggetto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

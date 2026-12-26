@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Diagram Lingkaran di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Anda kini telah menguasai pembuatan dan penyesuaian diagram pai menggunakan Aspo
 - **Pembelian**: Dapatkan lisensi melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Mulailah dengan uji coba gratis atau minta lisensi sementara untuk penggunaan jangka panjang.
 - **Mendukung**: Cari bantuan di Forum Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

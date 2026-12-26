@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'une présentation au format HTML avec intégration de toutes les polices dans les diapositives Java
-
 
 ## Introduction à la conversion d'une présentation au format HTML avec l'intégration de toutes les polices dans les diapositives Java
 
@@ -116,11 +109,3 @@ Oui, cette méthode fonctionne pour les présentations au contenu complexe, incl
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Slides pour Java ?
 
 Vous pouvez accéder à une documentation et à des ressources complètes pour Aspose.Slides pour Java à l'adresse [Références de l'API Java pour Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

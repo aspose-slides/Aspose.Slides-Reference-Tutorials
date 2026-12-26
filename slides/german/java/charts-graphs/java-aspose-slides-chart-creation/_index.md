@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung in Java mit Aspose.Slides meistern
 
 ## Diagramme und Grafiken
@@ -207,11 +202,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - **Kostenlose Testversion:** [Beginnen Sie mit der Evaluierung](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

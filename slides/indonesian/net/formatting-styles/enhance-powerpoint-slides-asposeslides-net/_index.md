@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Slide PowerPoint dengan Aspose.Slides .NET: Menambahkan dan Memformat Bingkai Gambar
 
 ## Cara Menambahkan dan Memformat Bingkai Foto di PowerPoint Menggunakan Aspose.Slides untuk .NET
@@ -173,11 +168,3 @@ Untuk pembelajaran dan dukungan lebih lanjut:
 - **Uji Coba Gratis:** [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

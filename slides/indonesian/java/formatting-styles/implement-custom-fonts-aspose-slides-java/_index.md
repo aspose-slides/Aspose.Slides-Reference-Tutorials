@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Font Kustom di Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk bereksperimen dengan berbagai k
 - Uji Coba Gratis: [Uji Coba Gratis Aspose Slides untuk Java](https://releases.aspose.com/slides/java/)
 - Lisensi Sementara: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

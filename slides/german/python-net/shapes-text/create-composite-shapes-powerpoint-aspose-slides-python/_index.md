@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie zusammengesetzte benutzerdefinierte Formen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -148,11 +143,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie andere Funktionen von As
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de embudo en diapositivas de Java
-
 
 ## Diapositivas de introducción al gráfico de embudo en Java
 
@@ -152,11 +145,3 @@ Puede gestionar errores y excepciones mediante los mecanismos estándar de gesti
 ### ¿Dónde puedo encontrar más ejemplos y documentación de Aspose.Slides para Java?
 
 Puede encontrar más ejemplos y documentación detallada sobre el uso de Aspose.Slides para Java en [documentación](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

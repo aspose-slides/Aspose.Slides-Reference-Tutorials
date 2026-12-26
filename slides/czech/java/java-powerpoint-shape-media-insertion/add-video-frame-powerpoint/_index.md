@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání videorámečku v PowerPointu
 
 ## Zavedení
@@ -68,11 +62,3 @@ Rozměry a souřadnice videozáznamu můžete přizpůsobit úpravou parametrů 
 Ano, režim přehrávání a hlasitost videozáznamu můžete nastavit podle svých preferencí.
 ### Kde najdu další podporu a zdroje pro Aspose.Slides?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za pomoc, dokumentaci a podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

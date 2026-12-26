@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление диаграммами свойств в Java Slides
-
 
 ## Введение в управление свойствами и диаграммами в Java Slides с помощью Aspose.Slides
 
@@ -206,11 +199,3 @@ presentation.save(dataDir + "Rotation3D_out.pptx", SaveFormat.Pptx);
 ### Какие еще 3D-свойства я могу настроить?
 
 Вы можете изучить другие 3D-свойства диаграммы, такие как глубина, перспектива и освещение, обратившись к документации Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

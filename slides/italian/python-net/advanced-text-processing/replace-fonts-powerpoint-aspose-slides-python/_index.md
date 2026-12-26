@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza la sostituzione dei caratteri in PowerPoint con Aspose.Slides per Python
 ## Come sostituire i font nei file di PowerPoint utilizzando Aspose.Slides per Python
 ### Introduzione
@@ -122,11 +117,3 @@ Prova a sperimentare altre funzionalità di Aspose.Slides per migliorare ulterio
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/python-net/)
 Esplora queste risorse per approfondire la tua comprensione e le tue capacità con Aspose.Slides per Python. In caso di problemi, [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) è un ottimo posto per cercare aiuto. Buon divertimento con la programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

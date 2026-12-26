@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm các dòng mũi tên trong PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Aspose.Slides Java cung cấp nhiều khả năng tích hợp các tính năng t
 1. **Quản lý dự án:** Tự động tạo mốc thời gian và mối quan hệ phụ thuộc giữa các nhiệm vụ bằng các mũi tên chỉ hướng để trực quan hóa tiến trình.
 2. **Công cụ giáo dục:** Tạo sơ đồ tương tác giúp giải thích các khái niệm phức tạp bằng các hướng dẫn rõ ràng có mũi tên chỉ dẫn.
 3. **Báo cáo kinh doanh:** Cải thiện sơ đồ luồng công việc và bản đồ quy trình trong báo cáo bằng cách sử dụng các đường mũi tên có thể tùy chỉnh để rõ ràng hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

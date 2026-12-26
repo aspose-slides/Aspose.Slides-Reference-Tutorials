@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة إطارات الصور باستخدام مقياس نسبي في Aspose.Slides .NET: دليل خطوة بخطوة
 
 ## مقدمة

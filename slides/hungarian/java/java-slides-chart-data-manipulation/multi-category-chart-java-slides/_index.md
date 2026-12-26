@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többkategóriás diagram Java diákban
-
 
 ## Bevezetés a többkategóriás diagramokba Java diákban az Aspose.Slides segítségével
 
@@ -165,11 +158,3 @@ A diagram típusának módosításához cserélje ki a `ChartType.ClusteredColum
 ### Hogyan adhatok címet a diagramhoz?
 
 A diagramhoz a következővel adhatsz címet: `ch.getChartTitle().getTextFrame().setText("Chart Title");` módszer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

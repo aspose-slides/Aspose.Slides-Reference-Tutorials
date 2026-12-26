@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và xuất bản trình bày PowerPoint dưới dạng XML bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -102,11 +97,3 @@ using (Presentation pres = new Presentation())
     // Lưu bài thuyết trình vào một tập tin
     pres.Save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

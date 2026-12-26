@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-indelingen in PowerPoint wijzigen met Python en Aspose.Slides
 
 ## Invoering
@@ -155,11 +150,3 @@ A: Ontdek de officiële [Aspose-documentatie](https://reference.aspose.com/slide
 - **Gratis proefperiode**: [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

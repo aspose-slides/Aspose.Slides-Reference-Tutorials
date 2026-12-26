@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint にハイパーリンクを追加し、テキストを書式設定する方法
 
 ## 導入
@@ -216,11 +211,3 @@ Python で Aspose.Slides を使用する場合は、最適なパフォーマン�
    - はい、Aspose.Slides を使用して、PowerPoint 内のさまざまなテキスト要素にハイパーリンクを適用できます。
 3. **Aspose.Slides for Python をセットアップする際によくある問題は何ですか?**
    - Python のバージョンが正しいこと、およびすべての依存関係が適切にインストールされていることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

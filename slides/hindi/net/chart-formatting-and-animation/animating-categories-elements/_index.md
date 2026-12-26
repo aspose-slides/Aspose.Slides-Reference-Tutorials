@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ शक्तिशाली चार्ट एनिमेशन
-
 
 प्रस्तुतियों की दुनिया में, एनिमेशन आपकी सामग्री को जीवंत बना सकते हैं, खासकर चार्ट के साथ काम करते समय। Aspose.Slides for .NET कई शक्तिशाली सुविधाएँ प्रदान करता है जो आपको अपने चार्ट के लिए शानदार एनिमेशन बनाने की अनुमति देता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके चार्ट में श्रेणी तत्वों को एनिमेट करने की प्रक्रिया से अवगत कराएँगे।
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET को विभिन्न PowerPoint संस्क�
 
 ### 5. क्या Aspose.Slides for .NET समर्थन के लिए कोई सामुदायिक मंच है?
 हां, आप .NET के लिए Aspose.Slides के लिए एक सहायक सामुदायिक मंच पा सकते हैं [यहाँ](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

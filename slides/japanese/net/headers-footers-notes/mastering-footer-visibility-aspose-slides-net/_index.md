@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint のフッターの表示をマスターする
 
 ## 導入
@@ -186,11 +181,3 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // 可視性を有
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースがあれば、Aspose.Slides for .NET を使って PowerPoint プレゼンテーションを充実させる準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

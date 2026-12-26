@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploración de líneas de tendencia de gráficos en Aspose.Slides para .NET
-
 
 En el mundo de la visualización y presentación de datos, incorporar gráficos puede ser una forma eficaz de transmitir información. Aspose.Slides para .NET ofrece un conjunto de herramientas con numerosas funciones para trabajar con gráficos, incluyendo la posibilidad de añadir líneas de tendencia. En este tutorial, profundizaremos en el proceso de añadir líneas de tendencia a un gráfico paso a paso con Aspose.Slides para .NET. 
 
@@ -153,11 +146,3 @@ Para comprar Aspose.Slides para .NET, visite la página de compra [aquí](https:
 
 ### ¿Necesito una licencia temporal para Aspose.Slides para .NET?
 Puede obtener una licencia temporal para Aspose.Slides para .NET en [este enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

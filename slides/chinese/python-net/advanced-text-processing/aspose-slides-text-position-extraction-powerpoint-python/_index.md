@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 从 PowerPoint 中提取文本位置
 
 ## 介绍
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过本教程，您将能够高效地处理 PowerPoint 幻灯片中的文本位置。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

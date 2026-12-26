@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer des formes d'étoiles personnalisées dans des présentations .NET avec Aspose.Slides
 
 Intégrer des formes uniques comme des étoiles peut transformer vos diapositives de présentation ordinaires en diapositives extraordinaires. Ce tutoriel vous guide dans la création et l'enregistrement de géométries personnalisées en forme d'étoile avec Aspose.Slides pour .NET, rendant vos présentations plus attrayantes et visuellement plus captivantes.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

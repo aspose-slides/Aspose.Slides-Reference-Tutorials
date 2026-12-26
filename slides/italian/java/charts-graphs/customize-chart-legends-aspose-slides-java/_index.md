@@ -71,11 +71,6 @@ url: /it/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come cambiare il colore del carattere della legenda in Aspose.Slides per Java
 
 ## Introduzione
@@ -260,12 +255,3 @@ R: Un grafico può avere fino a 256 voci della legenda, limitato solo dal numero
 - [Migliorare i grafici PowerPoint: personalizzazione di caratteri e assi con Aspose.Slides per Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides per Java: guida a riquadri di testo dinamici e personalizzazione dei caratteri](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Animare i grafici PowerPoint usando Aspose.Slides per Java – Guida passo‑passo](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

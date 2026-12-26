@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cải thiện biểu đồ PowerPoint bằng đường viền bo tròn trong Aspose.Slides
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án thuyết trình ti
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu cải thiện bài thuyết trình PowerPoint của bạn với Aspose.Slides for Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

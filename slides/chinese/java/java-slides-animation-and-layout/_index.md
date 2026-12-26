@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片动画和布局
-
 
 您是否希望使用 Java 为您的演示文稿注入活力，并创建引人入胜的幻灯片？Aspose.Slides for Java 是您的首选解决方案。在本指南中，我们将探索如何掌握 Java 幻灯片动画和布局，确保您的演示文稿脱颖而出。
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java 是一款功能强大的 API，可帮助 Java 开发人�
 使用 Aspose.Slides for Java 中的系列动画优化您的演示文稿。按照我们包含源代码示例的分步指南，创建引人入胜的 PowerPoint 动画。
 ### [Java 幻灯片中的动画系列元素](./animating-series-elements-java-slides/)
 学习如何使用 Aspose.Slides for Java 为 PowerPoint 幻灯片中的系列元素添加动画效果。遵循这份包含源代码的全面分步指南，提升您的演示文稿效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přizpůsobit odrážky v prezentacích pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -208,11 +203,3 @@ A4: Ověřte nastavení prostředí Pythonu, ujistěte se, že jsou nainstalová
 
 **Q5: Existují nějaká omezení při používání Aspose.Slides v bezplatné zkušební verzi?**
 A5: Bezplatná zkušební verze může omezovat určité funkce; zvažte pořízení dočasné licence pro plnou funkčnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

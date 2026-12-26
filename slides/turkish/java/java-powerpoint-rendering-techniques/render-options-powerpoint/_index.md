@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Oluşturma Seçenekleri
 
 ## giriiş
@@ -83,11 +77,3 @@ Evet, animasyonların işleme süreci sırasında nasıl işleneceğini, dahil e
 Elbette! Aspose.Slides, slaytları işlemeden önce onlar için özel arka planlar ayarlamanıza olanak tanır.
 ### Slaytları doğrudan PDF belgesine dönüştürmenin bir yolu var mı?
 Evet, Aspose.Slides, PowerPoint sunumlarını doğrudan yüksek doğrulukta PDF dosyalarına dönüştürme işlevi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

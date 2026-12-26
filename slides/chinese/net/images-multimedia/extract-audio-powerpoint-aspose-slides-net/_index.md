@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 PowerPoint 幻灯片时间轴中提取音频
 ## 介绍
 您是否希望高效地 **提取音频** 从 PowerPoint 幻灯片的时间线中提取音频？无论是重新利用多媒体内容，还是将幻灯片演示文稿集成到其他应用程序中，提取音频都非常有用。本教程将指导您使用 **Aspose.Slides for .NET** 来完成这个任务。
@@ -128,11 +123,3 @@ File.WriteAllBytes(outMediaPath, audio);
 - **免费试用**：立即开始免费试用 [Aspose 免费试用](https://releases。aspose.com/slides/net/).
 - **临时执照**：请求 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：如需进一步帮助，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

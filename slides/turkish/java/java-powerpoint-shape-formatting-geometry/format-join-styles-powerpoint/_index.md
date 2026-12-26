@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Birleştirme Stillerini Biçimlendir
 
 ## giriiş
@@ -120,11 +114,3 @@ Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [Burada](https:/
 Çizgi birleştirme stilleri, iki çizginin birleştiği köşelerin şeklini ifade eder. Yaygın stiller arasında Miter, Bevel ve Round bulunur.
 ### Aspose.Slides for Java hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

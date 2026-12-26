@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter arquivos PowerPoint (PPT) para XPS usando Aspose.Slides em Python
 
 ## Introdução
@@ -142,11 +137,3 @@ Pronto para começar sua jornada de conversão? Experimente implementar esta sol
 - **Teste grátis**: [Comece seu teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Para qualquer problema, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

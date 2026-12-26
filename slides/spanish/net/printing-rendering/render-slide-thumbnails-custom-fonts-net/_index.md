@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo renderizar miniaturas de diapositivas con fuentes personalizadas en .NET usando Aspose.Slides
 
 ## Introducción
@@ -153,11 +148,3 @@ R: Sí, Aspose.Slides admite varios formatos de imagen. Consulta la documentaci�
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Apoyo](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงการนำเสนอสไลด์ Java
-
 
 คุณพร้อมที่จะก้าวเข้าสู่โลกแห่งการแปลงการนำเสนอสไลด์ด้วย Java แล้วหรือยัง? ด้วยพลังของ Aspose.Slides สำหรับ Java ในมือของคุณ คุณกำลังจะเริ่มออกเดินทางที่ช่วยให้คุณสามารถแปลงการนำเสนอของคุณได้อย่างง่ายดาย ในคู่มือที่ครอบคลุมนี้ เราจะพาคุณผ่านขั้นตอนสำคัญต่างๆ และมอบข้อมูลเชิงลึกอันมีค่าแก่คุณเพื่อเชี่ยวชาญศิลปะแห่งการแปลงการนำเสนอสไลด์ด้วย Java
 
@@ -95,11 +88,3 @@
 แปลงงานนำเสนอ PowerPoint เป็นรูปแบบ SWF ใน Java โดยใช้ Aspose.Slides ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราพร้อมโค้ดต้นฉบับเพื่อการแปลงที่ราบรื่น
 ### [แปลงเป็น PDF ด้วย Progress Update ใน Java Slides](./convert-pdf-progress-update-java-slides/)
 แปลง PowerPoint เป็น PDF ด้วย Progress Updates ใน Java โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับและการติดตามความคืบหน้าเพื่อการแปลงที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

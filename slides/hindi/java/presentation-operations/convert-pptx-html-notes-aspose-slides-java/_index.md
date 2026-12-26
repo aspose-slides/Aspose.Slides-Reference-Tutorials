@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # स्पीकर नोट्स के साथ PPTX को HTML में बदलें Java के लिए Aspose.Slides का उपयोग करना: एक व्यापक गाइड
 ## परिचय
 Aspose.Slides for Java का उपयोग करके स्पीकर नोट्स को बरकरार रखते हुए अपने PowerPoint प्रेजेंटेशन को गतिशील, इंटरैक्टिव HTML पेज में बदलें। यह ट्यूटोरियल आपको .pptx फ़ाइल को HTML फ़ॉर्मेट में बदलने में मार्गदर्शन करेगा जो प्रत्येक स्लाइड के नीचे सूचनात्मक एनोटेशन को बनाए रखता है।
@@ -110,11 +105,3 @@ A5: अपनी जाँच करें `HtmlOptions` सेटिंग्�
 - **सहायता:** [Aspose.Slides सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, अब आप सभी महत्वपूर्ण नोट्स को बरकरार रखते हुए अपनी प्रस्तुतियों को सहजता से परिवर्तित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

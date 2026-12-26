@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε σύνθετα αντικείμενα σε γεωμετρικά σχήματα
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ if (pres != null) pres.dispose();
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και υποστήριξη;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

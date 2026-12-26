@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드 차트의 글꼴 속성
-
 
 ## Java 슬라이드 차트의 글꼴 속성 소개
 
@@ -110,11 +103,3 @@ finally
 ### 특정 차트 요소에 대한 글꼴 속성을 사용자 지정하려면 어떻게 해야 하나요?
 
 축 레이블이나 범례 텍스트와 같은 특정 차트 요소의 글꼴 속성을 사용자 지정하려면 위에 표시된 것과 유사한 방법을 사용하여 해당 요소에 액세스하고 글꼴 속성을 설정하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

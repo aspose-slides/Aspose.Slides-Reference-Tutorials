@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el estado de SmartArt en PowerPoint con Java
 
 ## Introducción
@@ -70,11 +64,3 @@ Sí, Aspose.Slides admite presentaciones de PowerPoint en diferentes versiones, 
 Sí, Aspose.Slides admite una amplia gama de formatos de archivos, incluidos PPTX, PPT, PDF y más.
 ### ¿Existe un foro comunitario donde pueda obtener ayuda con preguntas relacionadas con Aspose.Slides?
 Sí, puedes visitar el foro de Aspose.Slides en [aquí](https://forum.aspose.com/c/slides/11) Para asistencia y discusiones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint till responsiv HTML med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -157,11 +152,3 @@ Du har nu bemästrat grunderna i att konvertera PowerPoint-filer till responsiv 
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

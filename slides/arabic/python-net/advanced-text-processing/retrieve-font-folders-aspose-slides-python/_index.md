@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرجاع مجلدات الخطوط في بايثون باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -144,11 +139,3 @@ def get_fonts_folder():
 - **يدعم**: [انضم إلى منتدى Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون جاهزًا لإدارة مجلدات الخطوط بفعالية باستخدام Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

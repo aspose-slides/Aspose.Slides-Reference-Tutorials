@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć makra VBA z prezentacji PowerPoint za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -157,11 +152,3 @@ A5: Tak, ale potrzebujesz odpowiedniej licencji. Sprawdź ich [opcje zakupu](htt
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/java/).
 - **Zakup i licencjonowanie**:Dowiedz się więcej o opcjach zakupu i uzyskaniu licencji na stronie [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie społeczności**:Dołącz do dyskusji na temat [Fora Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Font Fallback trong Aspose.Slides Java: Hướng dẫn từng bước
 
 Bạn có đang gặp khó khăn trong việc đảm bảo rằng các bài thuyết trình của mình hiển thị đúng phông chữ, đặc biệt là khi xử lý nhiều bộ ký tự khác nhau không? Với Aspose.Slides for Java, bạn có thể triển khai các quy tắc dự phòng phông chữ tùy chỉnh được thiết kế riêng cho các phạm vi Unicode cụ thể, đảm bảo hiển thị văn bản liền mạch. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách thiết lập và sử dụng các tính năng mạnh mẽ này trong Aspose.Slides for Java.
@@ -170,11 +165,3 @@ A: Có, bạn có thể viết kịch bản hoặc áp dụng các quy tắc the
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose.Slides cho bản phát hành Java](https://releases.aspose.com/slides/java/).
 - **Mua và dùng thử**Tìm hiểu cách để có được giấy phép hoặc dùng thử tại [mua.aspose.com/mua](https://purchase.aspose.com/buy) Và [liên kết giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

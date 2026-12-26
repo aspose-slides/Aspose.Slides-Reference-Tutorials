@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट चार्ट हेरफेर को स्वचालित करना
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर अपने पावरपॉइंट प्रेजेंटेशन में स्वचालित चार्ट प्रबंधन की शक्ति को अनलॉक करें। चाहे आप डेटा विश्लेषक हों या डेवलपर, यह गाइड आपको दिखाएगा कि PPTX फ़ाइलों में चार्ट को कुशलतापूर्वक कैसे एक्सेस, संशोधित और बढ़ाया जाए।
@@ -188,11 +183,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_existing_chart_out.pptx", slides.export.
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides की शक्ति को अपनाएं और आज ही अपनी चार्ट हेरफेर क्षमताओं में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

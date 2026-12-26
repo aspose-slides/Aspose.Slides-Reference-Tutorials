@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة البيانات باستخدام شرائح جافا
-
 
 هل أنت مستعد لإتقان فن معالجة البيانات باستخدام شرائح جافا؟ لا داعي للبحث أكثر. في هذا الدليل الشامل، سنشرح لك تفاصيل استخدام Aspose.Slides لجافا لإنشاء عروضك التقديمية وتعديلها وتحسينها. سواء كنت مطورًا محترفًا أو بدأت للتو رحلتك في عالم شرائح جافا، ستزودك دروسنا التعليمية بالمعرفة والمهارات اللازمة.
 
@@ -104,11 +97,3 @@ Aspose.Slides for Java هي واجهة برمجة تطبيقات فعّالة ت
 تعرّف على كيفية إعداد تسميات البيانات في Aspose.Slides لجافا. دليل خطوة بخطوة مع الكود المصدر.
 ### [ضبط تنسيق التاريخ لمحور الفئة في شرائح Java](./setting-date-format-category-axis-java-slides/)
 تعرّف على كيفية تعيين تنسيق التاريخ لمحور الفئة في مخطط PowerPoint باستخدام Aspose.Slides لـ Java. دليل خطوة بخطوة مع الكود المصدر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

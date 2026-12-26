@@ -60,11 +60,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Sunumlarda Alan Grafiği Nasıl Oluşturulur
 
 ## Giriş
@@ -315,17 +310,8 @@ Bu rehberde artık **java create area chart** nesnelerini nasıl oluşturacağı
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java’da Aspose.Slides ile Grafik Oluşturma – Grafik Oluşturma ve Doğrulama](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides for Java ile Grafikli Sunumları Kaydetme: Tam Kılavuz](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Java Sunumlarında Dinamik Grafikler Oluşturma: Aspose.Slides ile Dış Çalışma Kitaplarına Bağlantı](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

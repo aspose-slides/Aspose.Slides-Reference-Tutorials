@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen aan het einde van een andere presentatie op een specifieke positie
 
 ## Invoering
@@ -83,11 +77,3 @@ Ja, Aspose.Slides voor Java ondersteunt het klonen van dia's tussen presentaties
 Zorg bij grote presentaties voor efficiënt geheugenbeheer door presentaties op de juiste manier te verwijderen en overweeg om de geavanceerde functies van Aspose voor het verwerken van grote bestanden te gebruiken.
 ### Kan ik de gekloonde dia's aanpassen?
 Absoluut. Na het klonen kunt u de dia's naar wens aanpassen met de uitgebreide API van Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

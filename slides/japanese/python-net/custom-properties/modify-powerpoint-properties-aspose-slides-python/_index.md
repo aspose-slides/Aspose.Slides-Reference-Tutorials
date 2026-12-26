@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointプレゼンテーションのプロパティを変更する方法
 
 ## 導入
@@ -148,11 +143,3 @@ PowerPointのプロパティを変更する **Python 用 Aspose.Slides** 手順�
 - **ライセンスを購入:** [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料トライアルを開始](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

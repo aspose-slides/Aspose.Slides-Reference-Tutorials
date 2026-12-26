@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trattdiagram i Java Slides
-
 
 ## Introduktion till trattdiagram i Java-presentationer
 
@@ -152,11 +145,3 @@ Du kan hantera fel och undantag med hjälp av standardmekanismer för Java-undan
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides för Java?
 
 Du hittar fler exempel och detaljerad dokumentation om hur du använder Aspose.Slides för Java i [dokumentation](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

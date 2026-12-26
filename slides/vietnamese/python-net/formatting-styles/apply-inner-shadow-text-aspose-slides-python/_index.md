@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng hiệu ứng Inner Shadow cho văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -143,11 +138,3 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những điều sau để 
 - **Dùng thử miễn phí**: Hãy dùng thử miễn phí bằng cách tải xuống từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/)
 
 Bây giờ bạn đã có kiến thức này, hãy bắt đầu thử nghiệm với Aspose.Slides for Python để tạo các bài thuyết trình PowerPoint ấn tượng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

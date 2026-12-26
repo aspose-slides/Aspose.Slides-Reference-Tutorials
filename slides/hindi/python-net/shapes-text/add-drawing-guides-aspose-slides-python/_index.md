@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके PowerPoint में वर्टिकल और हॉरिजॉन्टल ड्राइंग गाइड जोड़ें
 ## परिचय
 दृश्य रूप से आकर्षक प्रस्तुतियाँ बनाने के लिए अक्सर सटीक संरेखण और लेआउट समायोजन की आवश्यकता होती है। Aspose.Slides for Python के साथ, आप प्रोग्रामेटिक रूप से अपनी स्लाइड्स में लंबवत और क्षैतिज ड्राइंग गाइड जोड़ सकते हैं, जिससे डिज़ाइन प्रक्रिया सरल हो जाती है। यह ट्यूटोरियल आपको इस सुविधा को सेट अप करने और उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

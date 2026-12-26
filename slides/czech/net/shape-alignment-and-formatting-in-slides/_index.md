@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarovnání a formátování tvarů v snímcích
-
 
 ## Zavedení
 
@@ -52,11 +45,3 @@ Naučte se, jak vytvářet poutavé prezentační snímky s načrtnutými tvary 
 Naučte se, jak v PowerPointu přidat roztažený posun doleva pro rámeček obrázku pomocí Aspose.Slides pro .NET. Podrobný návod s kompletním příkladem zdrojového kódu.
 ### [Nahrazení názvu obrázku rámečku objektu OLE v prezentačních snímcích](./substituting-picture-title-ole-object-frame/)
 Naučte se, jak nahradit názvy obrázků rámců objektů OLE v prezentačních slidech pomocí Aspose.Slides pro .NET. Podrobný návod s kompletním zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のテキスト ボックスに列を追加する方法
 
 ## 導入
@@ -166,11 +161,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 - サポート： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このソリューションを実装して、PowerPoint プレゼンテーションがどのように変化するかを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

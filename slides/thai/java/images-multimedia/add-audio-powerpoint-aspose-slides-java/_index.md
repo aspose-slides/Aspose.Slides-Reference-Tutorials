@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มเสียงลงใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ Aspose.Slides รองรับรูปแบบต่างๆ เช่น M
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ตอนนี้ คุณพร้อมที่จะเพิ่มมิติการได้ยินให้กับการนำเสนอของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

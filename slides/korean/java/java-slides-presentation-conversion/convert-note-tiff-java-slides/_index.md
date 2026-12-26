@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 노트를 TIFF로 변환
-
 
 ## Java 슬라이드에서 노트와 함께 TIFF로 변환 소개
 
@@ -119,11 +112,3 @@ Java용 Aspose.Slides를 다운로드할 수 있습니다. [여기](https://rele
 ### 내 프로젝트에서 Aspose.Slides for Java를 사용할 때 라이선스 고려 사항이 있습니까?
 
 네, Aspose.Slides for Java는 상업적 용도로 유효한 라이선스가 필요합니다. 라이선스 정보는 Aspose 웹사이트에서 확인하실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

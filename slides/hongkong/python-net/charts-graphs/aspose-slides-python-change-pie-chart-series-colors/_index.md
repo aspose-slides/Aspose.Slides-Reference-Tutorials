@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中更改餅圖系列顏色：逐步指南
 
 ## 介紹
@@ -185,11 +180,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_changing_series_color_out.pptx", slides.
 - **免費試用：** [Aspose Slides 免費試用](https://releases.aspose.com/slides/python-net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

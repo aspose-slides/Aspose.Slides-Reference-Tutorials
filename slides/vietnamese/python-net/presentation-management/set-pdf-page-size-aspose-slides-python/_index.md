@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập kích thước trang PDF bằng Aspose.Slides trong Python: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Bạn đã sẵn sàng để bắt đầu xuất bản bài thuyết trình củ
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Triển khai giải pháp này ngay hôm nay và nâng cao khả năng quản lý bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

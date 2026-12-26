@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar comentarios y autores a diapositivas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -87,11 +82,3 @@ Cree un objeto de autor utilizando el `CommentAuthors.AddAuthor` método. Esto l
 // Añadir un autor para los comentarios
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

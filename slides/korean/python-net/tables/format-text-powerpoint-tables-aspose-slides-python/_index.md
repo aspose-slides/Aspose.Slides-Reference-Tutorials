@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint 테이블 행 내부에 텍스트 서식을 구현하는 방법
 
 ## 소개
@@ -180,11 +175,3 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 자료를 활용해 다음 단계로 나아가 손쉽게 멋진 프레젠테이션을 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

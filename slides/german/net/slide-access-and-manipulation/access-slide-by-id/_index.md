@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf die Folie über die eindeutige Kennung
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -120,11 +113,3 @@ Absolut. Egal, ob Sie an einer einfachen Präsentation mit wenigen Folien oder e
 ### Wo finde ich ausführlichere Dokumentation und Ressourcen?
 
 Umfassende Dokumentation, Codebeispiele, Tutorials und mehr finden Sie auf Aspose.Slides für .NET im [Dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

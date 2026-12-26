@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和操作图表
 
 在 PowerPoint 演示文稿中创建视觉上有吸引力的图表可以显著增强数据呈现效果，使其更易于有效地传达复杂信息。借助强大的库 **Aspose.Slides for Python**，您可以直接在 Python 脚本中自动创建和操作图表。本教程将指导您创建簇状柱形图、添加序列数据点以及自定义属性，例如 `invert_if_negative`。
@@ -168,11 +163,3 @@ series.data_points[2].invert_if_negative = True
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 
 有了这些资源和本教程所学的知识，您已经准备好使用 Aspose.Slides for Python 创建动态演示文稿了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

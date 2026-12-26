@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides .NET: Dodawanie wykresów i formuł do prezentacji PowerPoint
 
 ## Wstęp
@@ -194,11 +189,3 @@ Poznałeś już sposób wykorzystania Aspose.Slides for .NET do dodawania dynami
   Tak, Aspose udostępnia podobne biblioteki dla języków Java, C++, Python i innych.
 - **Gdzie mogę znaleźć więcej materiałów na temat korzystania z Aspose.Slides?**
   Odwiedź [Dokumentacja Aspose](https://docs.aspose.com/slides/net/) lub dołącz do forów społecznościowych, aby uzyskać wsparcie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

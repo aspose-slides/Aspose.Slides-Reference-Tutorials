@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides pro Javu: Efektivní správa nastavení a šablon prezentací
 
 ## Zavedení
@@ -193,11 +188,3 @@ Při práci s Aspose.Slides zvažte pro optimální výkon tyto tipy:
 
 ## Závěr
 V tomto tutoriálu jste se naučili, jak efektivně spravovat nastavení prezentací pomocí Aspose.Slides pro Javu. Od konfigurace časování a barev pera až po klonování snímků a nastavení specifických rozsahů zobrazení, tyto techniky umožňují vývojářům zlepšit kvalitu prezentací a automatizaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

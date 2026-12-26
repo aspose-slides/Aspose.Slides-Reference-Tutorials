@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 자동화: Python용 Aspose.Slides를 사용하여 슬라이드에서 모양 찾기 및 조작
 
 ## 소개
@@ -174,12 +169,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 고급 기능을 살펴
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼은 Python을 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 안내합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

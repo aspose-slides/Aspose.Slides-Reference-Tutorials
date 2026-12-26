@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 사용자 정의 픽셀 형식으로 PPT를 TIFF로 변환
 
 ## 소개
@@ -161,11 +156,3 @@ A5: 명시적인 제한은 없지만, 슬라이드 수가 매우 많으면 성�
 - **다운로드**: [Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

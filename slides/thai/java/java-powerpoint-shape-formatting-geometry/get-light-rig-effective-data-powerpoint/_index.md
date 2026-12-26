@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลที่มีประสิทธิภาพของ Light Rig ใน PowerPoint
 
 ## การแนะนำ
@@ -74,11 +68,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 เอกสารประกอบสามารถดูได้ที่ [ลิงค์นี้](https://reference-aspose.com/slides/java/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้อย่างไร
 คุณสามารถรับการสนับสนุนจากฟอรัมสนับสนุน Aspose.Slides ได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

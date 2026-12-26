@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 표 행 내부의 텍스트 서식 지정
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose 커뮤니티를 방문하여 지원을 받을 수 있습니다. [지원 �
 네, 라이센스를 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java는 어떤 파일 형식을 지원합니까?
 Aspose.Slides for Java는 PPT, PPTX, ODP 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

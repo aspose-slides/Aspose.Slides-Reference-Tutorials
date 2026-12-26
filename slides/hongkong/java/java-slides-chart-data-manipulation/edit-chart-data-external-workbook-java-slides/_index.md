@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中的外部工作簿中編輯圖表數據
-
 
 ## Java Slides 中編輯外部工作簿中的圖表資料簡介
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### 我怎麼能自動執行多個簡報的這個過程？
 
 您可以建立一個循環來處理多個演示文稿，載入每個演示文稿，進行所需的更改，然後逐一儲存修改後的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

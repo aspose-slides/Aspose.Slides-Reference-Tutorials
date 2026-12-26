@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'ancre du cadre de texte dans PowerPoint avec Java
 
 ## Introduction
@@ -79,11 +73,3 @@ Vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/tempo
 Oui, vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/).
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez visiter le forum d'assistance [ici](https://forum.aspose.com/c/slides/11) pour toute question ou assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

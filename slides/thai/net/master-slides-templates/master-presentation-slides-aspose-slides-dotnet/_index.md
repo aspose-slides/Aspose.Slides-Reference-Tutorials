@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างสไลด์การนำเสนออย่างมืออาชีพด้วย Aspose.Slides สำหรับ .NET
 
 ## การสร้างและกำหนดค่าสไลด์การนำเสนอด้วย Aspose.Slides สำหรับ .NET
@@ -185,11 +180,3 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 - **[ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)**
 
 สัมผัสพลังของ Aspose.Slides สำหรับ .NET และเปลี่ยนแปลงวิธีการสร้างงานนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

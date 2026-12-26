@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 将图像添加到 PowerPoint 表格
 ## 介绍
 使用 Aspose.Slides for Python 将图像集成到表格单元格中，增强您的 PowerPoint 演示文稿。本教程将指导您在 PowerPoint 幻灯片的表格单元格中添加图像，从而创建动态且视觉上引人入胜的幻灯片。
@@ -132,11 +127,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/tables_add_image_to_cell_out.pptx', sli
 - **免费试用**： [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

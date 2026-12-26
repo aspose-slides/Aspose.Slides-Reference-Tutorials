@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint'te Yazı Tipi ve Görüntü Düzenlemede Ustalaşma
 
 Günümüzün dijital çağında, görsel olarak ilgi çekici sunumlar oluşturmak etkili iletişim için hayati önem taşır. Yaygın zorluklardan biri, kullanılamayan yazı tiplerini yönetmek veya slaytlardan resimleri verimli bir şekilde çıkarmaktır. Bu eğitim, yazı tipi değiştirme ve resim çıkarma konusunda size rehberlik eder. **Java için Aspose.Slides**Sunumlarınızın profesyonel ve kusursuz olmasını sağlıyoruz.
@@ -185,11 +180,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint sunumlar
 - [İndirmek](https://releases.aspose.com/slides/java/)
 - [Satın almak](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

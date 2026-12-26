@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текстовых позиций из PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С помощью этого руководства вы будете готовы эффективно обрабатывать позиции текста на слайдах PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

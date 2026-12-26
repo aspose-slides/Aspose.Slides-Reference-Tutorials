@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu và bảo vệ an toàn các tệp PPTX bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao củ
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

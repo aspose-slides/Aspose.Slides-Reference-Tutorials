@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الرأس والتذييل في PowerPoint باستخدام Aspose.Slides لـ Python
 
 في عصرنا الرقمي، يُعدّ إعداد عروض تقديمية احترافية أمرًا بالغ الأهمية. سواء كنت تُحضّر عرضًا تقديميًا تجاريًا أو تُلقي محاضرة تعليمية، فإنّ الشرائح المُهندمة ذات الرؤوس والتذييلات المناسبة ضرورية. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Python لإدارة الرؤوس والتذييلات في شرائح ملاحظات PowerPoint بكفاءة.
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **التوثيق:** [مرجع واجهة برمجة تطبيقات Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)
 - **تنزيل المكتبة:** [تنزيلات Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **رخصة الشراء:** [شراء Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

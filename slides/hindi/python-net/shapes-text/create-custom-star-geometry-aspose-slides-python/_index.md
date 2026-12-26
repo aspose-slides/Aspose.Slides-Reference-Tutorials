@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रस्तुतियों के लिए Aspose.Slides का उपयोग करके पायथन में कस्टम स्टार ज्यामिति बनाएं
 
 ## परिचय
@@ -203,11 +198,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुतियों में कस्टम ज्यामिति बनाने के लिए तैयार हैं? आज ही Aspose.Slides for Python के साथ शुरुआत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

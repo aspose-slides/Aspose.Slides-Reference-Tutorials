@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando gráficos de colunas personalizados com Aspose.Slides
 
 Aspose.Slides para .NET oferece recursos avançados para criar e manipular apresentações do PowerPoint programaticamente. Este exemplo demonstra como criar um gráfico de colunas com formatação profissional, com pontos de dados, cores de série e rótulos de dados personalizados. Com o Aspose.Slides, você pode automatizar a geração de apresentações corporativas contendo visualizações de dados sem precisar instalar o Microsoft PowerPoint em seu sistema.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 
 1. Instalar via Gerenciador de Pacotes NuGet:
@@ -49,11 +38,3 @@ Aspose.Slides para .NET oferece recursos avançados para criar e manipular apres
 ## Recursos
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

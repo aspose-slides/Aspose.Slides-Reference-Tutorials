@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint にカスタム プロンプト テキストを追加する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Slides は幅広いバージョンの PowerPoint をサポートし、互
 あなたは [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose.Slides の全機能を評価します。
 ### Aspose.Slides for Java はスライドへのカスタム アニメーションの追加をサポートしていますか?
 はい、Aspose.Slides はスライドアニメーションをプログラムで管理するための API を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

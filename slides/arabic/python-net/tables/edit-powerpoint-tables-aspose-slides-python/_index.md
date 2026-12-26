@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة صف وعمود من جدول PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **منتدى الدعم**:للاستفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
 
 ابدأ رحلتك لأتمتة تحرير العروض التقديمية في PowerPoint اليوم من خلال الاستفادة من Aspose.Slides لـ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

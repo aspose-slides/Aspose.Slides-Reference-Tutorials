@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 순차 인덱스로 슬라이드 접근
-
 
 ## 순차 인덱스별 Access 슬라이드 소개
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NET은 프레젠테이션을 처음부터 만들고, 슬라�
 ### Aspose.Slides를 사용한 PowerPoint 자동화에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 Aspose.Slides를 사용한 PowerPoint 자동화에 대해 자세히 알아보려면 해당 사이트에서 제공되는 자세한 설명서와 코드 샘플을 살펴보세요. [선적 서류 비치](https://reference.aspose.com/slides/net/) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

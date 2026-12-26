@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Header dan Footer di Slide Notes Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Apakah Anda perlu mengatur header, footer, nomor slide, atau tanggal dan waktu secara konsisten di semua slide dalam presentasi? Dengan Aspose.Slides untuk .NET, tugas ini menjadi mudah. Tutorial ini memandu Anda mengonfigurasi header dan footer slide catatan utama menggunakan C#. Baik saat menyiapkan laporan bisnis atau materi pendidikan, menguasai fitur-fitur ini akan menghemat banyak waktu.
@@ -140,11 +135,3 @@ Untuk bacaan dan alat lebih lanjut:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk mendalami Aspose.Slides for .NET lebih dalam dan memaksimalkan potensinya dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

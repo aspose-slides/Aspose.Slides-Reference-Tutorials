@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint में शानदार ग्रेडिएंट बनाएं
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Slides for .NET के साथ, आप आसानी से अपन
 उत्तर: सहायता प्राप्त करें और समुदाय के साथ जुड़ें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### प्रश्न: क्या मैं .NET के लिए Aspose.Slides हेतु अस्थायी लाइसेंस खरीद सकता हूँ?
 उत्तर: निश्चित रूप से, आप एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

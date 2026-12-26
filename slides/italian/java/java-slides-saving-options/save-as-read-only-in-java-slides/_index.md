@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva come sola lettura in Java Slides
-
 
 ## Introduzione al salvataggio in sola lettura in Java Slides utilizzando Aspose.Slides per Java
 
@@ -135,11 +128,3 @@ Se dimentichi la password di protezione da scrittura, non esiste un metodo integ
 ### Posso modificare la password di sola lettura dopo averla impostata?
 
 Sì, puoi modificare la password di sola lettura dopo averla impostata. Usa il `setReadProtection(String newPassword)` metodo con la nuova password per aggiornare la password di protezione di sola lettura.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

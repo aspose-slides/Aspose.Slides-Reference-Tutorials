@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ điều khiển làm mới hình thu nhỏ với Aspose.Slides Python
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides
 - **Ủng hộ**: Để được hỗ trợ thêm, hãy liên hệ với nhóm hỗ trợ trên diễn đàn của họ.
 
 Hãy khám phá Aspose.Slides và khám phá những khả năng mạnh mẽ của nó để nâng cao quy trình quản lý bài thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

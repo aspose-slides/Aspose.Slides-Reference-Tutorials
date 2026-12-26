@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie externe Schriftarten in Java mit Aspose.Slides: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -177,11 +172,3 @@ Beachten Sie beim Arbeiten mit externen Ressourcen wie Schriftarten Folgendes:
 
 ## Abschluss
 Sie haben nun gelernt, wie Sie externe Schriftarten in Aspose.Slides für Java laden und so die visuelle Attraktivität Ihrer Präsentationen steigern. Mit diesen Schritten können Sie benutzerdefinierte Schriftarten nahtlos integrieren und Ihren Dokumenten einen professionellen Touch verleihen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

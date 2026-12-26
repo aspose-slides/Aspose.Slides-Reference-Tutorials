@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het extraheren van PowerPoint-grafiekgegevens met Aspose.Slides in Python
 
 ## Invoering
@@ -176,11 +171,3 @@ A5: Controleer de presentatiestructuur, zorg dat alle afhankelijkheden correct z
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de mogelijkheden te ontdekken.
 - **Tijdelijke licentie**: Koop een tijdelijke licentie om alle functies te ontgrendelen.
 - **Steun**: Bezoek de Aspose communityforums voor ondersteuning en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

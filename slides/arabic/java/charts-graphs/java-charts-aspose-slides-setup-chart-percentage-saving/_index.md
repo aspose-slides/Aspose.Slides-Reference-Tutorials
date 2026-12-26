@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء المخططات وتخصيصها في العروض التقديمية بلغة Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **إدارة الذاكرة**:التخلص من `Presentation` الأشياء على الفور لتحرير الموارد.
 - **تحسين تحميل الرسم البياني**:قم بتحميل عناصر الرسم البياني الأساسية فقط إلى الذاكرة إذا كان ذلك ممكنًا.
 - **معالجة الدفعات**:عند معالجة عروض تقديمية متعددة، فكر في التعامل معها على دفعات لإدارة استهلاك الموارد بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

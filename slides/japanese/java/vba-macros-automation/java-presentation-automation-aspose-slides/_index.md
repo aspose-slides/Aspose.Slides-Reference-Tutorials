@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java プレゼンテーションの自動化: 図形の追加と書式設定
 
 今日のめまぐるしく変化するビジネス環境において、アイデアを効果的に伝えるには、魅力的なプレゼンテーションの作成が不可欠です。PowerPointで図形や書式設定を手動で行うのは面倒で、ミスが発生しやすい作業です。このチュートリアルでは、Aspose.Slides for Javaの強力な機能を活用して、これらの作業を効率的に自動化します。このガイドに沿って、ディレクトリの作成、プレゼンテーションの初期化、オートシェイプの追加、塗りつぶしの色の設定、線の書式設定、プレゼンテーションの保存など、すべて簡単に実行する方法を学びましょう。
@@ -215,11 +210,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 
 4. **このライブラリで作成できるスライドの数に制限はありますか?**
    - 実際の制限はシステム リソースによって異なりますが、Aspose.Slides は大規模なプレゼンテーションを効率的に処理できるように設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

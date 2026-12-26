@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és tölthetünk ki alakzatokat képekkel az Aspose.Slides for .NET programban?
 
 ## Bevezetés
@@ -174,11 +169,3 @@ V5: Ellenőrizze, hogy minden fájlútvonal érvényes-e, léteznek-e könyvtár
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Szerezd meg itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で効果的なカメラデータ抽出をマスターする
 
 ## 導入
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 臨時免許証を取得できる [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for .NET はどこで購入できますか?
 Aspose.Slidesを購入するには、 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

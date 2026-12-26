@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzare i commenti in PowerPoint
 
 ## Introduzione
@@ -80,11 +74,3 @@ Sì, oltre a PNG, è possibile visualizzare i commenti in altri formati immagine
 Sì, utilizzando Aspose.Slides è possibile aggiungere commenti alle immagini senza aprire l'applicazione PowerPoint.
 ### Esiste un modo per visualizzare i commenti direttamente in un documento PDF?
 Sì, Aspose.Slides offre funzionalità per visualizzare i commenti direttamente nei documenti PDF, consentendo un'integrazione perfetta nel flusso di lavoro dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

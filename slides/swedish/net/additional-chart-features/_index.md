@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ytterligare diagramfunktioner
-
 
 ## Introduktion
 
@@ -40,11 +33,3 @@ Lär dig hur du extraherar diagramdata effektivt med Aspose.Slides för .NET. St
 Lär dig hur du återställer en arbetsbok från ett diagram med hjälp av Aspose.Slides för .NET. Extrahera diagramdata och skapa Excel-arbetsböcker programmatiskt.
 ### [Rensa specifika datapunkter för diagramserier](./clear-specific-chart-series-data-points-data/)
 Lär dig hur du rensar specifika diagramdatapunkter i Aspose.Slides för .NET. Steg-för-steg-guide med källkod inkluderad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

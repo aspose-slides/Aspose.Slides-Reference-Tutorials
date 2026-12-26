@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Rentang Data dalam Bagan Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -141,11 +136,3 @@ Siap untuk mulai menerapkan? Cobalah solusinya hari ini dan percepat pembaruan p
 - **Forum Dukungan:** [Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides dan revolusikan cara Anda mengelola presentasi PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

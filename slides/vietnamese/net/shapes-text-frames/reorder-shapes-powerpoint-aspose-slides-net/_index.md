@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sắp xếp lại các hình dạng trong PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Nâng cao bài thuyết trình PowerPoint của bạn bằng cách sắp xếp lại hình dạng một cách linh hoạt bằng Aspose.Slides for .NET, một thư viện mạnh mẽ để quản lý các tệp thuyết trình theo chương trình.
@@ -123,11 +118,3 @@ Khám phá thêm bằng cách thử nghiệm các kỹ thuật thao tác hình d
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

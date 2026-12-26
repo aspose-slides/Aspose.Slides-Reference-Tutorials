@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 단색으로 도형 채우기
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Slides for Java는 Java에서 PowerPoint 프레젠테이션 작업을 위
 네, 무료 평가판을 다운로드할 수 있습니다. [Aspose 웹사이트](https://releases.aspose.com/).
 ### 더 많은 문서와 지원은 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 확인할 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/slides/java/), 그리고 당신은 지원을 구할 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

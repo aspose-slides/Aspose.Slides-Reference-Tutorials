@@ -54,11 +54,6 @@ url: /id/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Transisi Slide di Java Menggunakan Aspose.Slides
 
 **Kategori**: Animasi & Transisi  
@@ -184,12 +179,3 @@ Anda kini tahu **cara mengatur transisi** di PowerPoint menggunakan Aspose.Slide
 - [Buat Powerpoint Dinamis Java – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - Kuasai Animasi Slide Lanjutan di Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Buat Presentasi Secara Programatis di Java - Otomatisasi Transisi PowerPoint dengan Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

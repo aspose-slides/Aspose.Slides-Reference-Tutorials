@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slides sobre licenciamento medido em Java
-
 
 ## Introdução ao Licenciamento Medido no Aspose.Slides para Java
 
@@ -115,12 +108,3 @@ Se você exceder o limite medido, talvez seja necessário atualizar sua licença
 ### Preciso de uma conexão com a internet para o licenciamento medido?
 
 Sim, é necessária uma conexão com a Internet para definir e validar o licenciamento medido.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

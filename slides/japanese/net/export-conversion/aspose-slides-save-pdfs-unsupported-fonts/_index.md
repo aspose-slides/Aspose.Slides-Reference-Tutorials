@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でプレゼンテーションを PDF として保存する際にサポートされていないフォントを処理する方法
 ## 導入
 今日のデジタル環境において、プレゼンテーションはアイデアを効果的に伝える上で不可欠です。しかし、プレゼンテーションをPDF形式にエクスポートする際に、サポートされていないフォントスタイルが原因で、よくある問題が発生します。これらの問題は、コンテンツの読みやすさに影響を与える書式の不一致につながる可能性があります。このチュートリアルでは、Aspose.Slides .NETを使用して、 `PdfOptions.RasterizeUnsupportedFontStyles` プロパティにより、サポートされていないフォントは結果の PDF でビットマップとしてラスタライズされるようになります。
@@ -120,11 +115,3 @@ Aspose.Slides でスムーズなパフォーマンスを確保するには:
 - **無料トライアル**： [無料評価版を試す](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

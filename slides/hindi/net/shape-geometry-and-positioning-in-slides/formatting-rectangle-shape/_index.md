@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुतियों को बेहतर बनाएँ - Aspose.Slides के साथ आयताकार आकृतियों को प्रारूपित करें
 
 ## परिचय
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 हां, आप निःशुल्क परीक्षण का लाभ उठा सकते हैं [यहाँ](https://releases.aspose.com/).
 ### प्रश्न 5: मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 आप .NET के लिए Aspose.Slides खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

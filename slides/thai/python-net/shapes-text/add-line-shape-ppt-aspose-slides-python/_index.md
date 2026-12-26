@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปร่างเส้นลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ### การแนะนำ
@@ -149,11 +144,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_plain_line_out.pptx", slides.export.
 - **ฟอรั่มสนับสนุน**: https://forum.aspose.com/c/slides/11
 
 การใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ช่วยให้คุณสามารถสร้างระบบอัตโนมัติและปรับปรุงการนำเสนอ PowerPoint ของคุณได้อย่างมีประสิทธิภาพ เริ่มนำเทคนิคเหล่านี้มาใช้ในเวิร์กโฟลว์ของคุณตั้งแต่วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

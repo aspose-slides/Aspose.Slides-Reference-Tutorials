@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط متعدد الفئات في شرائح Java
-
 
 ## مقدمة إلى مخططات الفئات المتعددة في Java Slides باستخدام Aspose.Slides
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### كيف يمكنني إضافة عنوان إلى الرسم البياني؟
 
 يمكنك إضافة عنوان إلى الرسم البياني باستخدام `ch.getChartTitle().getTextFrame().setText("Chart Title");` طريقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

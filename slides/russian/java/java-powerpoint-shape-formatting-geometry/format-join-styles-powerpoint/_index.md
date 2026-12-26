@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматировать стили объединения в PowerPoint
 
 ## Введение
@@ -120,11 +114,3 @@ Aspose.Slides для Java — это мощный API для программн�
 Стили соединения линий относятся к форме углов, где встречаются две линии. Распространенные стили включают Miter, Bevel и Round.
 ### Где я могу найти дополнительную документацию по Aspose.Slides для Java?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

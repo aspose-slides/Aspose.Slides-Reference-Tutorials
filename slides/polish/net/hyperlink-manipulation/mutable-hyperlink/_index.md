@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie zmiennych hiperłączy w Aspose.Slides dla .NET
-
 
 W świecie nowoczesnego rozwoju oprogramowania tworzenie dynamicznych prezentacji z interaktywnymi hiperlinkami jest kluczowe dla zaangażowania odbiorców. Aspose.Slides for .NET to potężne narzędzie, które umożliwia manipulowanie prezentacjami PowerPoint i dostosowywanie ich, w tym tworzenie zmiennych hiperlinków. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces tworzenia zmiennych hiperlinków przy użyciu Aspose.Slides for .NET. 
 
@@ -104,11 +97,3 @@ Oczywiście. Aspose.Slides dla .NET oferuje rozbudowane opcje dostosowywania wyg
 
 ### 5. Czy Aspose.Slides for .NET nadaje się do tworzenia interaktywnych treści e-learningowych?
 Tak, Aspose.Slides for .NET to wszechstronne narzędzie, które można wykorzystać do tworzenia interaktywnych treści e-learningowych, w tym hiperłączy, quizów i elementów multimedialnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

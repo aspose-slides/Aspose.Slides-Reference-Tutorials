@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile Sunum Özelliklerini Otomatikleştirin
 
 ## giriiş
@@ -156,11 +151,3 @@ A: Burada ele alınmasa da, Python'un iş parçacığı veya çoklu işlem modü
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek, Python için Aspose.Slides'ı kullanarak sunum özelliklerinin güncellenmesini etkili bir şekilde yönetebilir ve otomatikleştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

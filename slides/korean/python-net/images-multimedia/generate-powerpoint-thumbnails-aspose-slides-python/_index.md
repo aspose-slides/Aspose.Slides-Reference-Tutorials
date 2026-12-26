@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드 썸네일을 생성하는 방법
 
 ## 소개
@@ -145,11 +140,3 @@ img.save(output_directory + "thumbnail_from_slide_out.jpg", slides.ImageFormat.J
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides의 힘을 활용해 프레젠테이션 프로젝트의 새로운 잠재력을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

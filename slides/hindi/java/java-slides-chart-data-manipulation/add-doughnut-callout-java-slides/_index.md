@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में डोनट कॉलआउट जोड़ें
-
 
 ## Aspose.Slides for Java का उपयोग करके Java स्लाइड्स में डोनट कॉलआउट जोड़ने का परिचय
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### मैं स्लाइड पर डोनट चार्ट की स्थिति और आकार को कैसे समायोजित कर सकता हूं?
 
 आप डोनट चार्ट में पैरामीटर संशोधित करके इसकी स्थिति और आकार बदल सकते हैं। `addChart` इस विधि में चार संख्याएं चार्ट के ऊपरी बाएं कोने के X और Y निर्देशांक तथा उसकी चौड़ाई और ऊंचाई के अनुरूप होती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

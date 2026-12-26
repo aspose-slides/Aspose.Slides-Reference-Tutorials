@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и форматирование таблиц в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Как создать и отформатировать таблицу в PowerPoint с помощью Aspose.Slides для .NET
@@ -171,11 +166,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\tblSLD.ppt", SaveFormat.Ppt);
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Slides бесплатно](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форумы поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

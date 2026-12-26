@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar binära teckensnittsdata från PowerPoint med hjälp av Aspose.Slides för .NET
 ## Introduktion
 Har du någonsin behövt extrahera teckensnittsdata direkt från dina PowerPoint-presentationer? Oavsett om det gäller att skapa anpassade designer eller säkerställa enhetlighet mellan dokument, kan det vara ovärderligt att hämta binära teckensnittsdata. Den här handledningen utnyttjar kraften i **Aspose.Slides för .NET** för att enkelt klara denna uppgift.
@@ -115,11 +110,3 @@ Nästa steg kan innefatta att utforska fler funktioner i Aspose.Slides, såsom b
 - **Stöd**: [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att utnyttja presentationers fulla potential med Aspose.Slides för .NET. Testa att implementera dessa tekniker idag och lås upp nya funktioner i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

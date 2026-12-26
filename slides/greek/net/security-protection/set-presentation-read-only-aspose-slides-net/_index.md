@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός παρουσίασης σε λειτουργία μόνο για ανάγνωση χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Κατανοώντας αυτά τα βήματα και τους πόρους, είστε άρτια εξοπλισμένοι για να διαχειριστείτε αποτελεσματικά την ασφάλεια των παρουσιάσεων με το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

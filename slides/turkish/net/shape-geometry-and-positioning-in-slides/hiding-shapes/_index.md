@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET Eğitimi ile PowerPoint'te Şekilleri Gizleme
 
 ## giriiş
@@ -81,11 +75,3 @@ Belgeleri keşfedin [Burada](https://reference.aspose.com/slides/net/) Ayrıntı
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/) test amaçlı.
 ### Aspose.Slides için topluluk desteğini nasıl alabilirim?
 Aspose.Slides topluluğuna katılın [forum](https://forum.aspose.com/c/slides/11) Tartışmalar ve yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

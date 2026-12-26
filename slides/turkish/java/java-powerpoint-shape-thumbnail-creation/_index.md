@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Şekil ve Küçük Resim Oluşturma
 
 ## giriiş
@@ -60,11 +54,3 @@ Aspose.Slides ile Java'da SmartArt alt not küçük resimlerinin nasıl oluştur
  Bu kapsamlı adım adım eğitimle Aspose.Slides for Java'yı kullanarak PowerPoint'te Özet Yakınlaştırma'nın nasıl oluşturulacağını öğrenin.
 ### [PowerPoint'te Yakınlaştırma Çerçevesi Oluşturma](./create-zoom-frame-powerpoint/)
 Aspose.Slides for Java kullanarak PowerPoint'te ilgi çekici Zoom Çerçeveleri oluşturmayı öğrenin. Sunumlarınıza etkileşimli öğeler eklemek için kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

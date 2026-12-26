@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 바깥쪽 그림자 효과 적용
 
 ## 소개
@@ -122,11 +116,3 @@ Java용 Aspose.Slides는 Java 애플리케이션에서 PowerPoint 프레젠테�
 임시면허를 받을 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 더 많은 예와 자세한 문서는 다음에서 찾을 수 있습니다. [Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

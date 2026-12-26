@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и настройка диаграмм TreeMap с помощью Aspose.Slides для Python
 
 ## Введение
@@ -179,11 +174,3 @@ A5: Конечно! Используйте циклы для программн�
 ## Ресурсы
 - **Документация:** Посетите [Документация Aspose.Slides](https://docs.aspose.com/slides/python/) для получения подробной информации обо всех функциях.
 - **Форум сообщества:** Присоединяйтесь к обсуждениям или задавайте вопросы в [Форум сообщества Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

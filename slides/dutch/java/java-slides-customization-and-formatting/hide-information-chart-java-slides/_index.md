@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informatie verbergen uit grafiek in Java-dia's
-
 
 ## Inleiding tot het verbergen van informatie uit een grafiek in Java-dia's
 
@@ -180,11 +173,3 @@ Ja, u kunt het grafiektype dynamisch wijzigen door een nieuwe grafiek van het ge
 ### Hoe kan ik de titel en aslabels van het diagram programmatisch wijzigen?
 
 U kunt de titel en labels van de grafiek en de assen instellen door de bijbehorende eigenschappen te openen en de gewenste tekst en opmaak in te stellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

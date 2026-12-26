@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение координат текстовой части в слайдах PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -146,11 +141,3 @@ if (presentation != null) presentation.dispose();
 - **Скачать:** Получить библиотеку от [Релизы Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Покупка и лицензирование:** Узнайте больше о покупке и лицензировании на сайте [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Начните бесплатную пробную версию с [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

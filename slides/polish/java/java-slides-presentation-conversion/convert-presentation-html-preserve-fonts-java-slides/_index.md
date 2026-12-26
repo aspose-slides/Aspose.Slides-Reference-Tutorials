@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja prezentacji do formatu HTML z zachowaniem oryginalnych czcionek w slajdach Java
-
 
 ## Wprowadzenie do konwersji prezentacji do HTML z zachowaniem oryginalnych czcionek w slajdach Java
 
@@ -119,11 +112,3 @@ Ten przykład kodu jest przeznaczony dla plików PPTX. Jeśli musisz przekonwert
 ### W jaki sposób mogę jeszcze bardziej dostosować wyjście HTML?
 
 Możesz zbadać `HtmlOptions` Klasa umożliwiająca dostosowanie różnych aspektów wyjścia HTML, takich jak rozmiar slajdu, jakość obrazu i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektywny format ramki tekstowej Dane w programie Java PowerPoint
 
 ## Wstęp
@@ -80,11 +74,3 @@ Rzeczywiście, Aspose.Slides for Java obsługuje eksportowanie prezentacji do po
 Tak, możesz stosować animacje w ramkach tekstowych i innych elementach prezentacji PowerPoint, korzystając z Aspose.Slides for Java.
 ### Czy dla Aspose.Slides for Java dostępna jest pomoc techniczna?
 Tak, pomoc techniczna dla Aspose.Slides dla Java jest dostępna poprzez [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

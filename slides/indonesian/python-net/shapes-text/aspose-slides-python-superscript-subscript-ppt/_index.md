@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Superskrip & Subskrip di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -189,11 +184,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides
 - **Mendukung**: Bergabunglah dengan forum komunitas untuk dukungan dan diskusi tambahan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Dengan panduan ini, Anda kini siap membuat presentasi dinamis yang secara efektif memanfaatkan format teks superskrip dan subskrip. Selamat berpresentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

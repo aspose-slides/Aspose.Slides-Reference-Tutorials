@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε τη διαφάνεια σκιάς κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -36,7 +31,6 @@
 - Ένα περιβάλλον ανάπτυξης που υποστηρίζει C#, όπως το Visual Studio.
 - .NET Core ή .NET Framework, ανάλογα με τις ανάγκες του έργου σας.
   
-
 ### Προαπαιτούμενα Γνώσεων
 - Βασική κατανόηση του προγραμματισμού C# και των αρχών αντικειμενοστρεφούς προγραμματισμού.
 - Η εμπειρία εργασίας με αρχεία PowerPoint μέσω προγραμματισμού είναι επωφελής αλλά όχι υποχρεωτική.
@@ -83,11 +77,3 @@ Install-Package Aspose.Slides
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

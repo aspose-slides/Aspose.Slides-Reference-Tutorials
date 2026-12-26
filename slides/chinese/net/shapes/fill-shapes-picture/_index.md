@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中创建带有平铺图像填充的形状
 
 Aspose.Slides for .NET 提供了强大的功能，可用于以编程方式创建和操作 PowerPoint 演示文稿。此示例演示了如何创建一个矩形并使用平铺图像图案填充它。平铺图像填充对于在演示文稿中创建纹理背景、水印或装饰元素特别有用。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-picture" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装：
@@ -42,11 +31,3 @@ Aspose.Slides for .NET 提供了强大的功能，可用于以编程方式创建
 
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

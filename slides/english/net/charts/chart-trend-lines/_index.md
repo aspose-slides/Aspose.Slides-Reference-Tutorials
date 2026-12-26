@@ -7,23 +7,12 @@ keywords: [Aspose.Slides for .NET, add trend line in PowerPoint, PowerPoint char
 url: /net/charts/chart-trend-lines/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Trend Lines to PowerPoint Charts Using Aspose.Slides
 
 Adding trend lines to PowerPoint charts can enhance data visualization and improve insights. With [Aspose.Slides for .NET](https://docs.aspose.com/slides/net/), you can effortlessly create PowerPoint presentations and add various trend lines such as exponential, linear, logarithmic, and polynomial directly in your C# applications. This example demonstrates a step-by-step guide to inserting trend lines in clustered column charts, ensuring your presentations are both professional and informative. For detailed API references, visit the [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/).
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/chart-trend-lines" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 To get started with Aspose.Slides for .NET, follow these steps:
 
@@ -38,12 +27,3 @@ To get started with Aspose.Slides for .NET, follow these steps:
 
 3. Apply a License (Optional but Recommended)  
    For full functionality without evaluation limitations, obtain a [temporary license](https://purchase.aspose.com/temporary-license/) or purchase a [full license](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Sửa đổi các điều khiển ActiveX của PowerPoint
 
 Trong bối cảnh kỹ thuật số năng động ngày nay, việc tùy chỉnh các bài thuyết trình Microsoft PowerPoint là điều cần thiết để tạo ra nội dung hấp dẫn. Cho dù bạn đang phát triển các mô-đun đào tạo tương tác hay cải thiện các bài thuyết trình kinh doanh với khả năng nhập dữ liệu của người dùng, việc sửa đổi các điều khiển ActiveX của PowerPoint có thể tăng cường đáng kể chức năng của bài thuyết trình của bạn. Hướng dẫn này khám phá cách sử dụng Aspose.Slides for Python để thay đổi văn bản TextBox và chú thích nút, thay thế hình ảnh, định vị lại hoặc xóa các điều khiển ActiveX khỏi các trang chiếu.
@@ -191,11 +186,3 @@ Bằng cách làm theo hướng dẫn này, bạn có thể hiệu quả sửa �
 - "Aspose.Slides cho Python"
 - "Thay đổi văn bản TextBox trong PowerPoint"
 - "Thay thế hình ảnh trong các điều khiển ActiveX"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

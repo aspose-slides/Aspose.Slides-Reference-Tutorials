@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta alla bilder i en presentation
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -147,11 +140,3 @@ Absolut. Du kan lägga till text, bilder, former, diagram och mer i dina bilder 
 ### Var kan jag hitta mer information om Aspose.Slides för .NET?
 
 För mer detaljerad information, API-referenser och kodexempel kan du besöka [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint képek létrehozása és méretezése az Aspose.Slides .NET használatával
 
 **Bevezetés**
@@ -31,7 +26,6 @@ Mielőtt elkezdené, győződjön meg arról, hogy mindent megfelelően beállí
 ### Szükséges könyvtárak és verziók
 - **Aspose.Slides .NET-hez**: A PowerPoint fájlok kezeléséhez szükséges alapkönyvtár. Győződjön meg róla, hogy a 22.10-es vagy újabb verzió telepítve van.
   
-
 ### Környezeti beállítási követelmények
 - **Fejlesztői környezet**: Használjon .NET fejlesztői környezetet, például a Visual Studio-t (2019-es vagy újabb).
 
@@ -167,11 +161,3 @@ Végigmentünk a diaképek létrehozásán és méretezésén az Aspose.Slides .
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

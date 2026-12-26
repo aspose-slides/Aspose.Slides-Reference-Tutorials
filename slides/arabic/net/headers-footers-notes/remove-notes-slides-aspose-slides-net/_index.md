@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الملاحظات من جميع الشرائح باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **شراء**:للحصول على ترخيص تجاري، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ بتجربة لتقييم الميزات في [إصدارات Aspose Slides](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:احصل على ترخيص مؤقت مجاني من [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

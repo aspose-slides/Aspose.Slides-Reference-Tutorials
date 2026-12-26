@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट चार्ट में गतिशील बबल आकारों में महारत हासिल करें
 
 ## परिचय
@@ -168,12 +163,3 @@ Aspose.Slides के साथ काम करते समय अपने क
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और आज गतिशील प्रस्तुतियाँ बनाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

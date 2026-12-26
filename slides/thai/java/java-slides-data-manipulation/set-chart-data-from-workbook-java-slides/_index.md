@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าข้อมูลแผนภูมิจากเวิร์กบุ๊กใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าข้อมูลแผนภูมิจากเวิร์กบุ๊กใน Java Slides
 
@@ -150,11 +143,3 @@ Aspose.Slides สำหรับ Java รองรับแผนภูมิป
 ### ฉันสามารถหาตัวอย่างและแหล่งข้อมูลเพิ่มเติมเกี่ยวกับการทำงานกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถสำรวจตัวอย่างและทรัพยากรเพิ่มเติมได้ที่ [เว็บไซต์อาโพส](https://www.aspose.com/)นอกจากนี้ เอกสาร Aspose.Slides สำหรับ Java ยังให้คำแนะนำที่ครอบคลุมเกี่ยวกับการทำงานกับไลบรารีอีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

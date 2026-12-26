@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 中创建箱线图
 
 ## 介绍
@@ -172,11 +167,3 @@ Aspose.Slides 支持 PowerPoint 文件（PPT/PPTX）和其他演示格式，如 
 - **购买：** [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用：** [获取免费临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

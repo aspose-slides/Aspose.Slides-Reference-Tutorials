@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从幻灯片中提取音频
-
 
 在演示文稿领域，为幻灯片添加音频可以增强整体效果和参与度。Aspose.Slides for .NET 提供了一套强大的演示文稿处理工具，在本教程中，我们将逐步指导您如何从幻灯片中提取音频。无论您是希望自动化此过程的开发人员，还是仅仅想了解如何操作，本教程都将引导您完成整个过程。
 
@@ -95,11 +88,3 @@ Aspose.Slides for .NET 支持多种音频格式，包括 MP3 和 WAV。提取的
 
 ### 5. 在哪里可以找到额外的支持或询问与 Aspose.Slides for .NET 相关的问题？
 您可以访问 [Aspose.Slides for .NET 支持论坛](https://forum.aspose.com/) 寻求帮助、提出问题或与 Aspose 社区分享您的经验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

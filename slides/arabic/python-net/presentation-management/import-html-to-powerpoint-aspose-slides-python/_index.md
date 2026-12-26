@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استيراد HTML إلى شرائح PowerPoint باستخدام Aspose.Slides في Python
 في عالمنا المتسارع، يُعدّ عرض البيانات بفعالية أمرًا بالغ الأهمية. هل واجهتَ يومًا تحدي تحويل محتوى الويب إلى عرض تقديمي أنيق؟ سيرشدك هذا البرنامج التعليمي خلال عملية استيراد نص HTML إلى شرائح PowerPoint باستخدام Aspose.Slides للغة بايثون، مما يوفر لك الوقت والجهد مع الحفاظ على سلامة التنسيق.
 ## ما سوف تتعلمه:
@@ -124,11 +119,3 @@ presentation = slides.Presentation()
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 مع هذا الدليل، ستكون جاهزًا تمامًا للارتقاء بعروضك التقديمية باستخدام محتوى HTML. عرض تقديمي ممتع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

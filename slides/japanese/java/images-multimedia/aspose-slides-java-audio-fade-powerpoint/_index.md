@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でオーディオのフェード期間を制御する
 
 ## 導入
@@ -178,11 +173,3 @@ A: Aspose.Slidesでは、ボリュームプロパティを設定できます。 
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java を活用することで、プロ仕様のオーディオトランジションを活用した、ダイナミックで魅力的なプレゼンテーションを作成できます。ライブラリの機能を深く掘り下げて、その可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

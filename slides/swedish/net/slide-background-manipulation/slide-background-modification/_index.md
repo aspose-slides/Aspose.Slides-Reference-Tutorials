@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändring av bildbakgrund i Aspose.Slides
-
 
 När det gäller att skapa visuellt fängslande presentationer spelar bakgrunden en avgörande roll. Aspose.Slides för .NET låter dig enkelt anpassa bildbakgrunder. I den här handledningen utforskar vi hur man modifierar bildbakgrunder med Aspose.Slides för .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides för .NET erbjuder ett brett utbud av funktioner, inklusive skapan
 ### 5. Kan jag anpassa bildbakgrunder för flera bilder i en presentation?
 
 Ja, du kan ändra bildbakgrunder för alla bilder i en presentation med Aspose.Slides för .NET. Markera bara den bild du vill anpassa och följ samma steg som beskrivs i den här handledningen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

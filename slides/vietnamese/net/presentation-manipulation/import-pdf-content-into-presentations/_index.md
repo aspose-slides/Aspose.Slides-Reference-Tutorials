@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập nội dung PDF vào bài thuyết trình
-
 
 ## Giới thiệu
 Việc kết hợp nội dung từ nhiều nguồn khác nhau vào bài thuyết trình của bạn có thể nâng cao khía cạnh trực quan và thông tin của các slide. Aspose.Slides for .NET cung cấp giải pháp mạnh mẽ để nhập nội dung PDF vào bài thuyết trình, cho phép bạn nâng cao slide của mình bằng thông tin bên ngoài. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình nhập nội dung PDF bằng Aspose.Slides for .NET. Với hướng dẫn từng bước chi tiết và ví dụ về mã nguồn, bạn sẽ có thể tích hợp liền mạch nội dung PDF vào bài thuyết trình của mình.
@@ -75,11 +68,3 @@ Hoàn toàn đúng. Aspose.Slides cung cấp nhiều tính năng để tạo cá
 
 ## Phần kết luận
 Tích hợp nội dung PDF vào bài thuyết trình bằng Aspose.Slides for .NET là một cách mạnh mẽ để nâng cao các slide của bạn bằng thông tin bên ngoài. Bằng cách làm theo hướng dẫn từng bước và sử dụng các ví dụ về mã nguồn được cung cấp, bạn có thể nhập nội dung PDF một cách liền mạch và tạo các bài thuyết trình kết hợp nhiều nguồn thông tin khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

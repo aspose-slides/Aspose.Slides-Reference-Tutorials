@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texthervorhebung und Fallback-Regeln in Java PowerPoint
-
 
 ## Einführung
 
@@ -34,11 +27,3 @@ Mit diesen Tutorials sind Sie bestens gerüstet, um Ihre Java-PowerPoint-Präsen
 Erfahren Sie, wie Sie mit Aspose.Slides für Java Text in PowerPoint hervorheben. Automatisieren und optimieren Sie Präsentationen mühelos mit unserer ausführlichen Anleitung.
 ### [Fallback-Regelsammlung in Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Erfahren Sie, wie Sie mit Aspose.Slides für Java Schriftarten-Fallback-Regeln in PowerPoint-Präsentationen verwalten. Verbessern Sie mühelos die Gerätekompatibilität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

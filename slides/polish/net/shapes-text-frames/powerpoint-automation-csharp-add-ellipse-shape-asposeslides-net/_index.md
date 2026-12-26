@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji programu PowerPoint w języku C#: dodawanie kształtu elipsy za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -163,11 +158,3 @@ Następnym krokiem jest zapoznanie się z bardziej zaawansowanymi funkcjami paki
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i możliwości Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

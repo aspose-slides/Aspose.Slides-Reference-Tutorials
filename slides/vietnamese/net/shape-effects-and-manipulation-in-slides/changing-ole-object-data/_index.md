@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi dữ liệu đối tượng OLE trong bài thuyết trình với Aspose.Slides
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Bạn có thể tải xuống thư viện từ trang phát hành [đây](https:/
 Có, bạn có thể truy cập bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 Để được hỗ trợ và thảo luận, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

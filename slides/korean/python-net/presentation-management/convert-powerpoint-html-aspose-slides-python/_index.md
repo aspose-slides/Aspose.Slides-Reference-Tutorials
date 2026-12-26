@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint를 HTML로 변환: 내장 이미지 포함 여부
 
 ## 소개
@@ -190,11 +185,3 @@ A1: 네, Python용 Aspose.Slides는 다양한 옵션을 사용하여 PPTX 파일
 
 **질문 2: 대규모 프레젠테이션을 변환할 때 효율적으로 처리하려면 어떻게 해야 하나요?**
 A2: 변환하기 전에 이미지를 최적화하고 가능한 경우 일괄 처리를 활용하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την Προσαρμογή Γραφημάτων Γραμμών σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -291,11 +286,3 @@ class LineChartExample {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να χρησιμοποιήσετε αποτελεσματικά το Aspose.Slides για Java για να δημιουργήσετε και να προσαρμόσετε γραφήματα γραμμών στις παρουσιάσεις σας. Πειραματιστείτε με διαφορετικά στοιχεία και στυλ γραφήματος για να βελτιώσετε την οπτική ελκυστικότητα των δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

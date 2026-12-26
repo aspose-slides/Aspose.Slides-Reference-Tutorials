@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So identifizieren und verwalten Sie verbundene Zellen in PowerPoint-Tabellen mit Aspose.Slides für Python
 
 ## Einführung
@@ -143,11 +138,3 @@ Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Versuchen Sie, die Lös
 - **Kaufen:** https://purchase.aspose.com/buy
 - **Kostenlose Testversion:** https://releases.aspose.com/slides/python-net/
 - **Temporäre Lizenz:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

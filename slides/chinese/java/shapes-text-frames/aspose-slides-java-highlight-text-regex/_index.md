@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：使用正则表达式在 PowerPoint 中突出显示文本
 
 欢迎阅读这份全面的指南，了解如何使用 Aspose.Slides Java 操作 PowerPoint 演示文稿，并使用正则表达式 (regex) 高亮文本。本教程将指导您加载演示文稿、编译正则表达式模式、应用它们来高亮幻灯片中的文本以及保存更新后的文件。通过遵循本分步指南，您将获得关于自动化演示文稿修改的宝贵见解。
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助。立即体验 Aspose.Slides Java，探索它如何改变您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

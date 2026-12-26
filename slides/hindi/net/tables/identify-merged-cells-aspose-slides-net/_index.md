@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं में मर्ज किए गए कक्षों की पहचान कैसे करें
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, अब आप PowerPoint तालिकाओं में मर्ज किए गए सेल को आत्मविश्वास के साथ संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

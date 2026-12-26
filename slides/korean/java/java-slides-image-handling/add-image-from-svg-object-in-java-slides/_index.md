@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 SVG 객체의 이미지 추가
-
 
 ## Java Slides에서 SVG 객체의 이미지 추가 소개
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java는 다양한 SVG 이미지를 처리할 수 있습니다.
 ### 슬라이드에 SVG 이미지를 추가한 후 색상이나 스타일 등 모양을 사용자 지정할 수 있나요?
 
 네, Aspose.Slides for Java의 광범위한 API를 사용하여 SVG 이미지의 모양을 사용자 지정할 수 있습니다. 필요에 따라 색상을 변경하고, 스타일을 적용하고, 기타 조정 작업을 수행할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

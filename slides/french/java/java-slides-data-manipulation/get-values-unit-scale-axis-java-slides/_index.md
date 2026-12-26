@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les valeurs et l'échelle des unités à partir de l'axe dans les diapositives Java
-
 
 ## Introduction à l'obtention des valeurs et de l'échelle des unités à partir des axes en Java (diapositives)
 
@@ -130,11 +123,3 @@ Oui, vous pouvez utiliser Aspose.Slides pour Java dans des projets commerciaux. 
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Slides pour Java ?
 
 Vous trouverez une documentation complète et des ressources supplémentaires sur le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) site web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

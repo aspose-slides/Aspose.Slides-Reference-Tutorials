@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar imagens em células de tabela do PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ R: Embora o Aspose.Slides seja poderoso, tenha cuidado com o tamanho do arquivo 
 - **Teste grátis**: [Obtenha uma avaliação gratuita do Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**:Para quaisquer dúvidas ou problemas, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

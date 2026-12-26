@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して内側の影付きのテキスト ボックスを追加する方法
 
 ## 導入
@@ -174,11 +169,3 @@ Aspose.Slides for .NET を使用して、内側の影効果を持つテキスト
 - **サポートフォーラム**： [Aspose スライドのサポート](https://forum.aspose.com/c/slides/11)
 
 このガイドに従えば、Aspose.Slides for .NET を使って、視覚効果を高めた魅力的なプレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

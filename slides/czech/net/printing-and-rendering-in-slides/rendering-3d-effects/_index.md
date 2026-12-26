@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí 3D efektů - tutoriál Aspose.Slides
 
 ## Zavedení
@@ -85,11 +79,3 @@ Prozkoumejte dokumentaci k Aspose.Slides [zde](https://reference.aspose.com/slid
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides. [zde](https://releases.aspose.com/).
 ### Jak mohu získat podporu, pokud narazím na problémy?
 Navštivte fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) za podporu a pomoc komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

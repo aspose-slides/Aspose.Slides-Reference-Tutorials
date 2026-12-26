@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in sidhuvuden och sidfot i anteckningsbilder med hjälp av Aspose.Slides för .NET
 ## Introduktion
 Behöver du ställa in sidhuvuden, sidfot, bildnummer eller datum och tid konsekvent över alla bilder i en presentation? Med Aspose.Slides för .NET blir den här uppgiften sömlös. Den här handledningen guidar dig genom att konfigurera sidhuvudet och sidfoten för huvudanteckningar med hjälp av C#. Oavsett om du förbereder affärsrapporter eller utbildningsmaterial sparar du avsevärd tid genom att behärska dessa funktioner.
@@ -140,11 +135,3 @@ För vidare läsning och verktyg:
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad att fördjupa dig i Aspose.Slides för .NET och frigöra dess fulla potential i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

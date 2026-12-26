@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ställer in en bild som bakgrund i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -161,11 +156,3 @@ A: Besök [Asposes tillfälliga licenssida](https://purchase.aspose.com/temporar
 - **Stöd:** [Gå med i communityforumet för att få hjälp](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du nu rustad för att förbättra dina PowerPoint-presentationer med Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

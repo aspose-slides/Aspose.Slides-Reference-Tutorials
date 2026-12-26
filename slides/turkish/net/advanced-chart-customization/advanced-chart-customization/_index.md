@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Gelişmiş Grafik Özelleştirmesi
-
 
 Görsel olarak çekici ve bilgilendirici grafikler oluşturmak, birçok uygulamada veri sunumunun önemli bir parçasıdır. Aspose.Slides for .NET, grafik özelleştirme için sağlam araçlar sunarak grafiklerinizin her yönünü ince ayar yapmanıza olanak tanır. Bu eğitimde, Aspose.Slides for .NET kullanarak gelişmiş grafik özelleştirme tekniklerini keşfedeceğiz.
 
@@ -312,11 +305,3 @@ Evet, Aspose.Slides for .NET, sunumunuzu grafiklerle birlikte PDF ve resim forma
 
 ### Aspose.Slides for .NET için daha fazla öğretici ve örneği nerede bulabilirim?
 Aspose.Slides'ta çok sayıda öğretici, kod örneği ve belge bulabilirsiniz [web sitesi](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnianie kształtów jednolitym kolorem w programie PowerPoint
 
 ## Wstęp
@@ -93,11 +87,3 @@ Tak, Aspose.Slides for Java umożliwia otwieranie, edycję i zapisywanie istniej
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Strona internetowa Aspose](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej dokumentacji i pomocy?
 Szczegółowa dokumentacja jest dostępna na stronie [Strona internetowa Aspose](https://reference.aspose.com/slides/java/)i możesz szukać wsparcia na [Fora Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

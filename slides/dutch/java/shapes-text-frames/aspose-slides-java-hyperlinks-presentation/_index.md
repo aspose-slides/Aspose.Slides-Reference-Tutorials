@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Java onder de knie krijgen: hyperlinks toevoegen in presentaties
 
 Welkom bij je uitgebreide handleiding over hoe je de kracht van Aspose.Slides voor Java kunt benutten om hyperlinks in PowerPoint-presentaties te maken en op te maken. Of je nu een ervaren ontwikkelaar bent of net begint, deze tutorial geeft je alles wat je nodig hebt om je dia's programmatisch te verbeteren.
@@ -210,11 +205,3 @@ A: Veelvoorkomende problemen zijn onder meer een onjuiste URL-opmaak en kleurins
 
 **V: Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides voor Java?**
 A: Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

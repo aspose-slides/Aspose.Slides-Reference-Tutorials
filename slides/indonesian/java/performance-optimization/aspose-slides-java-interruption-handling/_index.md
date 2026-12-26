@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penanganan Token Interupsi dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan berbagai skenario interupsi atau
 - **Pembelian:** [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Memulai dengan Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera hela presentationen till HTML i Java-bilder
-
 
 ## Introduktion till att konvertera hela presentationen till HTML i Java Slides
 
@@ -125,11 +118,3 @@ Ja, Aspose.Slides för Java stöder olika utdataformat, inklusive PDF, PPTX och 
 ### Kan jag konvertera specifika bilder istället för hela presentationen?
 
 Ja, du kan konvertera specifika bilder genom att markera dem i koden innan du sparar presentationen. Detta ger dig kontroll över vilka bilder som konverteras till HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

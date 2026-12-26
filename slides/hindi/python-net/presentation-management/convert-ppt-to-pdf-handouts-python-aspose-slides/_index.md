@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके पावरपॉइंट को पीडीएफ हैंडआउट्स में बदलें
 
 ## परिचय
@@ -180,11 +175,3 @@ def convert_to_handout():
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुति साझाकरण को सहज और पेशेवर बनाने के लिए Aspose.Slides की शक्ति को अपनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

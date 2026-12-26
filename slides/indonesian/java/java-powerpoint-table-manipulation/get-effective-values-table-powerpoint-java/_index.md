@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Nilai Efektif Tabel di PowerPoint dengan Java
 
 ## Perkenalan
@@ -69,11 +63,3 @@ Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.a
 Kunjungi forum dukungan komunitas [Di Sini](https://forum.aspose.com/c/slides/11) untuk bantuan.
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides untuk Java?
 Ya, Anda dapat membeli lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

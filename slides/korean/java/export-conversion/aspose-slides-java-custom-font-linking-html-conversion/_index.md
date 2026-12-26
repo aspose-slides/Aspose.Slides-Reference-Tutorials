@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용한 HTML 변환에서 사용자 정의 글꼴 연결 마스터하기
 
 ## 소개
@@ -181,11 +176,3 @@ A5: 글꼴을 호스팅하는 서버가 조직의 보안 정책을 준수하는�
 - **지원하다**: Aspose의 토론에 참여하세요 [지원 포럼](https://forum.aspose.com/c/slides/11) 문의사항이나 문제 해결에 도움이 필요하면 문의하세요.
 
 이러한 단계를 구현하면 Aspose.Slides Java를 사용하여 사용자 정의 글꼴 링크가 포함된 프레젠테이션을 원활하게 변환할 수 있으므로 파일을 어디에서 보든 멋지게 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

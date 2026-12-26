@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren einer Präsentation in HTML mit „Alle Schriftarten in Java-Folien einbetten“
-
 
 ## Einführung in die Konvertierung von Präsentationen in HTML mit „Alle Schriftarten in Java-Folien einbetten“
 
@@ -116,11 +109,3 @@ Ja, diese Methode eignet sich für Präsentationen mit komplexen Inhalten, einsc
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Sie können auf umfassende Dokumentation und Ressourcen für Aspose.Slides für Java zugreifen unter [Aspose.Slides für Java-API-Referenzen](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

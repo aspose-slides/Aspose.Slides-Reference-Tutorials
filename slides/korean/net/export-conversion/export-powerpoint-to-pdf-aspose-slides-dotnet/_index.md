@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint를 PDF로 내보내기: 포괄적인 규정 준수 가이드
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides는 PDF/A1b, PDF/A2a 등 다양한 PDF/A 규격을 지원합니다.
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 문서 처리 능력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 이 솔루션을 구현하여 프로젝트의 규정 준수 역량을 어떻게 향상시킬 수 있는지 확인해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

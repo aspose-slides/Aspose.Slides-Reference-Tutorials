@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的 Aspose.Slides 创建 SmartArt 并提取缩略图
 
 无论您准备的是商业报告还是教育幻灯片，创建视觉吸引力十足的演示文稿都至关重要。增强演示文稿效果的一种方法是使用 SmartArt 图形来有效地传达信息。本教程将指导您如何使用 Aspose.Slides for Java 在演示文稿中创建 SmartArt 形状，并从其子注释中提取缩略图。
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 尝试使用 Aspose.Slides for Java 并释放演示文稿的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

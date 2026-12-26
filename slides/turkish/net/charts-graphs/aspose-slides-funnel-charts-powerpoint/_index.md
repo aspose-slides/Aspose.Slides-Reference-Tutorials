@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Huni Grafikleri Nasıl Oluşturulur
 
 ## giriiş
@@ -161,11 +156,3 @@ C5: Bazı özellikler sağlam olsa da, tam erişim için tam lisans gerekebilir.
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim size Aspose.Slides for .NET kullanarak PowerPoint'te etkili huni grafikleri oluşturmaya başlamak için gereken araçları ve bilgileri sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

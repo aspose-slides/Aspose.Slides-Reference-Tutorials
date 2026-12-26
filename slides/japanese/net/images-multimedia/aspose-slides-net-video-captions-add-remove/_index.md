@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でビデオキャプションを追加および削除する: 包括的なガイド
 
 今日のデジタル時代において、プレゼンテーション中に聴衆の注目を集めることは、これまで以上に重要です。スライド内の動画にキャプションを追加すると、エンゲージメントとアクセシビリティが大幅に向上します。開発者でもプレゼンテーションデザイナーでも、Aspose.Slides for .NET を使った動画キャプション管理をマスターすることは不可欠です。
@@ -192,11 +187,3 @@ A5: Aspose.Slides は大きなファイルを効率的に処理しますが、�
 - **ライセンスを購入**： [今すぐ購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [無料トライアルを開始](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

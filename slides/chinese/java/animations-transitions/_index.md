@@ -65,10 +65,6 @@ url: /zh/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建打字机文本动画并设置缩放级别
 
 如果您需要以编程方式添加引人注目的打字机风格文本效果 **and** 控制 PowerPoint 文件的视图缩放，您已经找到了正确的教程。在本指南中，我们将演示 Aspose.Slides for Java 如何实现逐字母动画、调整幻灯片级别的缩放，并将这些操作与平滑的幻灯片切换链式连接——全部无需手动打开 PowerPoint。
@@ -255,11 +251,3 @@ A: 可以使用 `Presentation.save("output", SaveFormat.Png)` 将动画幻灯片
 - [使用 Aspose.Slides 在 Java 中逐字母动画文本 – 完整指南](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [设置 PowerPoint 缩放级别 – Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [高级幻灯片动画 – Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

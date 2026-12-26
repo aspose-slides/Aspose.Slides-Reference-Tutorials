@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Embed Excel in PowerPoint Using Aspose.Slides for .NET: A Complete Guide to OLE Object Frames
 
 ## Introduction
@@ -27,7 +22,6 @@ Embedding complex documents like Excel spreadsheets into PowerPoint presentation
 - Techniques for substituting a default icon image with a custom one.
 - Methods for setting captions on OLE object icons to improve clarity and presentation quality.
   
-
 Before diving into the code, let's outline what you need to get started.
 
 ## Prerequisites
@@ -216,11 +210,3 @@ By following this tutorial, you've learned how to add and customize OLE object f
    - While you can interact with the embedded document, editing requires opening the original file format.
 5. **Can I use Aspose.Slides for .NET without a license?**
    - You can try it with limitations; acquiring a license removes watermarks and unlocks full functionality.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

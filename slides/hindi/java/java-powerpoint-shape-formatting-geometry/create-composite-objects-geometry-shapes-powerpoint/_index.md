@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ज्यामिति आकृतियों में संयुक्त ऑब्जेक्ट बनाएँ
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Slides for Java जावा में पावरपॉइंट प्
 हां, आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मुझे अधिक दस्तावेज और सहायता कहां मिल सकती है?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/slides/java/) और [सहयता मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

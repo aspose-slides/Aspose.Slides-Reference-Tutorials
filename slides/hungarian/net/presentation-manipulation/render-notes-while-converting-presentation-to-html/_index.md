@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek renderelése prezentáció HTML-be konvertálása közben
-
 
 mai digitális korban a prezentációk HTML formátumba konvertálása mindennapos követelmény. Ez lehetővé teszi a prezentációk egyszerű megosztását az interneten, így szélesebb közönség számára is elérhetővé téve azokat. Az Aspose.Slides for .NET egy hatékony eszköz, amely leegyszerűsíti ezt a folyamatot. Ebben a lépésről lépésre bemutató útmutatóban végigvezetjük Önt a prezentációk HTML formátumba konvertálásának folyamatán az Aspose.Slides for .NET segítségével.
 
@@ -87,12 +80,3 @@ Az Aspose.Slides for .NET használatához a projektedben licencet kell szerezned
 Ha bármilyen problémába ütközik, vagy kérdése van, segítséget kérhet a [Aspose.Slides fórum](https://forum.aspose.com/).
 
 A következő lépéseket követve könnyedén konvertálhatod PowerPoint prezentációidat HTML-be az Aspose.Slides for .NET segítségével. Élvezd prezentációid online megosztását szélesebb közönséggel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

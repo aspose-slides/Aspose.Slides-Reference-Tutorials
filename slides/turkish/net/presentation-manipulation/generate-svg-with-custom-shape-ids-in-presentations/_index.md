@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumlarda Özel Şekil Kimlikleriyle SVG Oluşturun
-
 
 Özel şekil kimliklerine sahip SVG dosyaları oluşturmak için Aspose.Slides for .NET'in gücünden yararlanmak mı istiyorsunuz? Doğru yerdesiniz! Bu adım adım eğitimde, aşağıdaki kaynak kod parçacığını kullanarak sizi süreç boyunca yönlendireceğiz. Sonunda, sunumlarınızda özel şekil kimliklerine sahip SVG dosyaları oluşturmak için iyi bir donanıma sahip olacaksınız.
 
@@ -86,12 +79,3 @@ Ve işte oldu! Aspose.Slides for .NET kullanarak özel şekil kimliklerine sahip
    Ek belgeler için şu adresi ziyaret edin: [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/).
 
 Şimdi devam edin ve Aspose.Slides for .NET ile SVG üretiminin sonsuz olasılıklarını keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

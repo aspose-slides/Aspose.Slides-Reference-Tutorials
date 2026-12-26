@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Grafikler Nasıl Oluşturulur ve İşlenir
 
 Bir PowerPoint sunumunda görsel olarak çekici grafikler oluşturmak, veri sunumunu önemli ölçüde iyileştirebilir ve karmaşık bilgileri etkili bir şekilde iletmeyi kolaylaştırabilir. Güçlü kütüphaneyle **Python için Aspose.Slides**, Python betiklerinizde doğrudan grafik oluşturma ve düzenlemeyi otomatikleştirebilirsiniz. Bu eğitim, kümelenmiş bir sütun grafiği oluşturma, seri veri noktaları ekleme ve şu gibi özellikleri özelleştirme konusunda size rehberlik eder: `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Top
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kaynaklar ve bu eğitimden edinilen bilgilerle, Python için Aspose.Slides kullanarak dinamik sunumlar oluşturmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

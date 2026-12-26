@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแทนที่แบบอักษรในงานนำเสนอ Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ A5: รุ่นทดลองใช้งานฟรีอาจมีข้�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นที่นี่](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอหนึ่ง](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

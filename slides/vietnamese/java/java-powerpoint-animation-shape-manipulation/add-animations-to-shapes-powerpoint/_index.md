@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hoạt ảnh vào hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -116,11 +110,3 @@ Aspose.Slides hỗ trợ Java SE 6 trở lên.
 Bạn có thể thêm nhiều hình ảnh động khác nhau vào nhiều hình dạng bằng cách lặp lại các bước cho từng hình dạng và chỉ định các hiệu ứng khác nhau khi cần.
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/slides/java/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết thêm ví dụ và trợ giúp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

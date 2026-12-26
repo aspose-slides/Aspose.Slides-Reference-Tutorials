@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei font e sostituzione del testo in Java PowerPoint
 
 ## Introduzione
@@ -43,11 +37,3 @@ Gestisci senza sforzo i font incorporati nelle presentazioni Java di PowerPoint 
 Sostituisci senza sforzo i font nelle presentazioni PowerPoint utilizzando Java con Aspose.Slides. Segui la nostra guida dettagliata per una transizione fluida tra font.
 ### [Sostituisci il testo in PowerPoint usando Java](./replace-text-powerpoint-java/)
 Scopri come sostituire il testo nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Segui questa guida passo passo per automatizzare gli aggiornamenti delle tue presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

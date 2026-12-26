@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中新增上標和下標文本
 
 ## 介紹
@@ -97,11 +91,3 @@ Aspose.Slides for Java 是一個強大的函式庫，可讓開發人員以程式
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以獲得 Aspose.Slides for Java 的支援？
 如需支援和討論，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

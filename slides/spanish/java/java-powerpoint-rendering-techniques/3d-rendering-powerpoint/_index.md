@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizado 3D en PowerPoint
 
 ## Introducción
@@ -80,11 +74,3 @@ Sí, Aspose.Slides admite varios formatos de PowerPoint, lo que garantiza la com
 Si bien Aspose.Slides ofrece funciones avanzadas de renderizado 3D, es esencial tener en cuenta las implicaciones en el rendimiento, especialmente cuando se trabaja con escenas complejas o presentaciones grandes.
 ### ¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Slides?
 Puedes visitar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para asistencia, documentación y apoyo comunitario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

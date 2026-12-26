@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok kitöltése képekkel PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Végül mentse el a bemutatót kitöltött alakzatokkal:
 ```python
 pres.save(out_dir + "shapes_filltype_picture_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

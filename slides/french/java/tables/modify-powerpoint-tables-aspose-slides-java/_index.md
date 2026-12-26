@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier efficacement des tableaux PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -180,11 +175,3 @@ R : Oui, vous pouvez utiliser des méthodes comme `getRows().addClone()` pour du
 - **Essai gratuit :** Commencez par un essai gratuit en téléchargeant depuis [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
 - **Licence temporaire :** Obtenez une licence temporaire pour un accès complet aux fonctionnalités via [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Visitez le [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

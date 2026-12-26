@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة نص علوي في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **نسخة تجريبية مجانية**:اختبر الميزات مجانًا باستخدام الإصدار التجريبي المتوفر على [الإصدارات](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**: اطلب الوصول المؤقت إذا لزم الأمر في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

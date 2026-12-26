@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل ملفات PDF إلى PPTX بسهولة مع خاصية اكتشاف الجداول باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/SimpleTableExample.pptx", SaveFormat.Pptx);
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك نحو إتقان تحويلات PDF باستخدام Aspose.Slides لـ Java، واكتشف الإمكانات الكاملة لمستنداتك في عروض PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

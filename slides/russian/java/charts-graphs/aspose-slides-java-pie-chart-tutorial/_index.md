@@ -70,11 +70,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавить Excel в PowerPoint: Динамическая презентация с круговой диаграммой с использованием Aspose.Slides для Java
 
 В сегодняшней среде, ориентированной на данные, **add Excel to PowerPoint** быстро и надёжно, чтобы ваша аудитория могла видеть цифры в визуальном формате. Этот учебник проведёт вас через создание PowerPoint из Excel, создание круговой диаграммы на Java и настройку диапазона данных диаграммы — всё с помощью Aspose.Slides для Java. К концу вы получите готовую к использованию презентацию, которая извлекает живые данные непосредственно из книги Excel.
@@ -302,17 +297,8 @@ A: Да — после получения серии вы можете уста�
 **Тестировано с:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как обновить диапазон данных диаграммы PowerPoint с помощью Aspose.Slides для Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Как добавить круговую диаграмму в PowerPoint с помощью Aspose.Slides для Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Как добавить диаграммы в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

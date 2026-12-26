@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bandingkan Slide dalam Presentasi
-
 
 ## Pengantar untuk Membandingkan Slide dalam Presentasi
 
@@ -151,11 +144,3 @@ Anda dapat mengekspor laporan perbandingan ke format seperti PDF, DOCX, dan HTML
 ### Apakah ada praktik terbaik untuk mengoptimalkan kinerja perbandingan presentasi?
 
 Ya, penerapan algoritma yang efisien dan pengelolaan penggunaan memori adalah kunci untuk mengoptimalkan kinerja perbandingan presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

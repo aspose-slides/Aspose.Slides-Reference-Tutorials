@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで書式設定された四角形を作成する
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Slides for Javaの無料トライアルは以下からダウンロード�
 はい、処分します `Presentation` オブジェクトはリソースを解放し、メモリ リークを回避するのに役立ちます。
 ### Aspose.Slides for Java のドキュメントはどこにありますか?
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

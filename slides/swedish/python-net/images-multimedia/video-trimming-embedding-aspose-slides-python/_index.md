@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trimma och bädda in videor i PowerPoint med Aspose.Slides Python: En komplett guide
 
 ## Introduktion
@@ -158,11 +153,3 @@ Nu har du kunskapen för att trimma och bädda in videor i PowerPoint-bilder med
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Dyk ner i det, utforska möjligheterna och förbättra dina presentationer med Aspose.Slides för Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

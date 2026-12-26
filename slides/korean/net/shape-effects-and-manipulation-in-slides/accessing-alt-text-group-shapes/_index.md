@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 그룹 모양에서 대체 텍스트에 액세스하기
-
 
 Aspose.Slides for .NET은 프레젠테이션 관리 및 조작에 강력한 도구 세트를 제공합니다. 이 문서에서는 이 API의 특정 측면인 그룹 도형의 대체 텍스트에 액세스하는 방법을 자세히 살펴보겠습니다. 숙련된 개발자든 Aspose.Slides를 처음 사용하는 초보자든, 이 포괄적인 가이드는 단계별 지침과 코드 예제를 통해 프로세스를 안내합니다. 이 가이드를 마치면 Aspose.Slides를 사용하여 그룹 도형의 대체 텍스트를 효과적으로 처리하는 방법을 확실히 이해하게 될 것입니다.
 
@@ -126,11 +119,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### Aspose.Slides는 초보자와 숙련된 개발자 모두에게 적합합니까?
 
 네, Aspose.Slides는 모든 수준의 개발자를 위해 설계되었습니다. 초보자는 설명서에 제공된 단계별 가이드를 따라 할 수 있으며, 숙련된 개발자는 고급 기능을 활용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

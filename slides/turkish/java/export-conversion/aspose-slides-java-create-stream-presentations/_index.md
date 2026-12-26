@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile Sunum Oluşturma ve Yayınlamada Ustalaşma
 
 ## giriiş
@@ -167,11 +162,3 @@ A: Kesinlikle. Java'nın ağ yeteneklerini kullanarak sunumu doğrudan bir ağa 
 ## Kaynaklar
 Daha fazla araştırma ve destek için:
 - **Belgeler:** [Java Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

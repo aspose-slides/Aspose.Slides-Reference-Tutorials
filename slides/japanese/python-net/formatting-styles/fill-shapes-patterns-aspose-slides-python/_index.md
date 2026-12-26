@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でパターンを使って図形を塗りつぶす
 
 図形をパターンで塗りつぶしてプレゼンテーションを強化するための完全ガイドへようこそ **Python 用 Aspose.Slides**！経験豊富な開発者の方でも、プレゼンテーション自動化の初心者の方でも、このチュートリアルではプロセスの各ステップを丁寧に解説します。視覚的に魅力的なスライドを簡単に作成する方法を学びましょう。
@@ -151,11 +146,3 @@ Aspose.Slides for Python を使って図形をパターンで塗りつぶす方�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides for Python の理解を深めましょう。さらにサポートが必要な場合は、コミュニティフォーラムにお気軽にご参加ください。魅力的なプレゼンテーションの作成をお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

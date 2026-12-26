@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания диаграмм на Java с помощью Aspose.Slides
 
 ## Диаграммы и графики
@@ -207,11 +202,3 @@ A: Требуется совместимый комплект разработк
 - **Бесплатная пробная версия:** [Начните оценку](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

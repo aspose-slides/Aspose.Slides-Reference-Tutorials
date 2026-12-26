@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير مقاطع الفيديو والصوت من عروض PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - واجهة برمجة تطبيقات قوية مع توثيق واسع النطاق.
 2. **هل يمكنني استخراج أنواع أخرى من الوسائط من العروض التقديمية؟**
    - يركز هذا البرنامج التعليمي حاليًا على مقاطع الفيديو والصوت. مع ذلك، يدعم Aspose.Slides استخراج أنواع مختلفة من الوسائط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

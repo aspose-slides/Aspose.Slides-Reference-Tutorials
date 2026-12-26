@@ -69,10 +69,6 @@ url: /th/java/animations-transitions/master-aspose-slides-java-morph-transitions
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการเปลี่ยนแปลงแบบ morph ด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -250,8 +246,6 @@ A: สำรวจคุณสมบัติเพิ่มเติมขอ�
 **ทดสอบด้วย:** Aspose.Slides 25.4 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -270,10 +264,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [วิธีสร้างการเปลี่ยนแปลง PowerPoint ด้วย Aspose.Slides for Java | คู่มือขั้นตอน](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [สร้าง Powerpoint แบบไดนามิก Java – คู่มือประเภทแอนิเมชัน Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [สร้างการนำเสนอด้วยโปรแกรมใน Java - อัตโนมัติการเปลี่ยนแปลง PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

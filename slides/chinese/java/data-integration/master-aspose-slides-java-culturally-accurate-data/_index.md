@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：设置首选文化并计算电子表格公式以确保文化准确性
 
 ## 介绍
@@ -184,11 +179,3 @@ public class Main {
 - **下载**：从获取最新版本 [Aspose.Slides 发布](https://releases。aspose.com/slides/java/).
 - **购买**：通过购买许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用**：尝试一下 Aspose。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

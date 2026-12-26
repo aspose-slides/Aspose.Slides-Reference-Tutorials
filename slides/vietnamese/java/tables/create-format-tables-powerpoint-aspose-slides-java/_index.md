@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng bảng trong PowerPoint bằng Aspose.Slides Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Chúng tôi khuyến khích bạn thử nghiệm những khả năng này và t�
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ và tận hưởng việc cải thiện bài thuyết trình PowerPoint của bạn với Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

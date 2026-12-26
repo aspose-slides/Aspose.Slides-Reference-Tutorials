@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay Khung Văn Bản trong PowerPoint với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xoay văn b�
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose cho Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

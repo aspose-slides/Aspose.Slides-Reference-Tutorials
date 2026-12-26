@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام الخطوط البديلة في Aspose.Slides Java: دليل خطوة بخطوة
 
 هل تواجه صعوبة في ضمان عرض عروضك التقديمية للخطوط الصحيحة، خاصةً عند التعامل مع مجموعات أحرف متنوعة؟ مع Aspose.Slides لجافا، يمكنك تطبيق قواعد خطوط بديلة مخصصة مصممة خصيصًا لنطاقات Unicode محددة، مما يضمن عرضًا سلسًا للنصوص. في هذا الدليل الشامل، سنستكشف كيفية إعداد هذه الميزات القوية واستخدامها في Aspose.Slides لجافا.
@@ -170,11 +165,3 @@ IFontFallBackRule secondRule = new FontFallBackRule(0x3040, 0x309F, "MS Mincho, 
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/).
 - **الشراء والتجربة**:تعرف على كيفية الحصول على ترخيص أو تجربة في [buy.aspose.com/buy](https://purchase.aspose.com/buy) و [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى مناقشات المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

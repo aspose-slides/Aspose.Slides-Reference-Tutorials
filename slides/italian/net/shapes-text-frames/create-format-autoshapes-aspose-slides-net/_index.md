@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e formattazione di forme automatiche in PowerPoint con Aspose.Slides per .NET: una guida passo passo
 
 ## Introduzione
@@ -186,11 +181,3 @@ In questo tutorial abbiamo illustrato come creare e formattare forme nelle prese
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai pronto a creare e personalizzare le forme nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

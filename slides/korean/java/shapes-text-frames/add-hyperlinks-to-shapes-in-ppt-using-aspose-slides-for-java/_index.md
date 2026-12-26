@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 도형에 하이퍼링크를 추가하는 방법
 
 ## 소개
@@ -205,11 +200,3 @@ Java용 Aspose.Slides를 사용하여 PowerPoint에서 도형에 하이퍼링크
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩과 프레젠테이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

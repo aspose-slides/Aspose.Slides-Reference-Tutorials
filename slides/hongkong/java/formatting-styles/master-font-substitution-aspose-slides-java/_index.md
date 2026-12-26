@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 簡報中的字體替換
 
 ## 介紹
@@ -180,11 +175,3 @@ A5：免費試用可能會對功能施加某些限制，例如浮水印或檔案
 - **免費試用**： [從這裡開始](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [請求一個](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

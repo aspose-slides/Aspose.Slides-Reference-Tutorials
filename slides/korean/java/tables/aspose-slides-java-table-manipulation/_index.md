@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 활용한 Java 프레젠테이션의 마스터 테이블 조작
 ## Aspose.Slides for Java를 사용하여 프레젠테이션에서 테이블을 만들고 조작하는 방법
 오늘날처럼 빠르게 변화하는 디지털 세상에서 역동적인 프레젠테이션을 만드는 것은 그 어느 때보다 중요합니다. Aspose.Slides for Java를 사용하면 몇 줄의 코드만으로 PowerPoint 슬라이드에서 표를 원활하게 만들고 조작할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 설정하고 프레젠테이션을 더욱 향상시켜 줄 다양한 기능을 구현하는 과정을 안내합니다.
@@ -214,11 +209,3 @@ try {
 
 ### 결론
 이제 Java용 Aspose.Slides 설정, PowerPoint 슬라이드 내에서 표 생성 및 조작, 셀 텍스트 사용자 지정, 텍스트 세로 정렬, 프레젠테이션 저장 방법을 알아보았습니다. 이러한 기술을 익히면 동적이고 데이터가 풍부한 표로 프레젠테이션을 더욱 풍성하게 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

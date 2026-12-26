@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera presentationsegenskaper med ny mall
 
 ## Introduktion
@@ -83,11 +77,3 @@ Aspose.Slides erbjuder verkligen funktioner och tillförlitlighet i företagskla
 Aspose.Slides erbjuder verkligen omfattande anpassningsalternativ för presentationsegenskaper, så att du kan skräddarsy dem efter dina specifika behov.
 ### Var kan jag hitta ytterligare support och resurser för Aspose.Slides?
 Du kan utforska Aspose.Slides-dokumentationen, gå med i communityforum eller kontakta Aspose-supporten för hjälp eller frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

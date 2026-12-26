@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία παρουσίασης Master σε Java χρησιμοποιώντας Aspose.Slides: Ένας ολοκληρωμένος οδηγός
 
 **Δημιουργήστε, προσαρμόστε και αποθηκεύστε παρουσιάσεις απρόσκοπτα χρησιμοποιώντας το Aspose.Slides για Java**
@@ -247,11 +242,3 @@ public class FeatureSavePresentation {
 - Βελτιστοποιήστε την απόδοση σχήματος και κειμένου για μεγάλες παρουσιάσεις.
 
 Βεβαιωθείτε ότι όλος ο κώδικας δοκιμάζεται σε διαφορετικά περιβάλλοντα για συμβατότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

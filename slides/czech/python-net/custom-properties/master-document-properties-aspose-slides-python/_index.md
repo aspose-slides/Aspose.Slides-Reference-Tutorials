@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy vlastností dokumentů s Aspose.Slides pro Python
 
 ## Zavedení
@@ -161,11 +156,3 @@ A5: Navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11) za komunitn
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu k zvládnutí Aspose.Slides pro Python ještě dnes a zrevolucionizujte způsob, jakým pracujete s prezentacemi v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

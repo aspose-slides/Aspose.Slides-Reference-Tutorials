@@ -70,11 +70,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-doughnut-charts-ppt-powerpoint/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder Aspose för att skapa doughnut-diagram i PowerPoint (Java)
 
 ## Introduktion
@@ -292,11 +287,3 @@ pres.save(dataDir + "/chart.pptx", SaveFormat.Pptx);
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides for Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides for Java: En omfattande guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Animera diagram i PowerPoint med Aspose.Slides for Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

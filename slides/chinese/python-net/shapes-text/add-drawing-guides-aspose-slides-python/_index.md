@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 在 PowerPoint 中添加垂直和水平绘图参考线
 ## 介绍
 创建视觉吸引力十足的演示文稿通常需要精确的对齐和布局调整。使用 Aspose.Slides for Python，您可以通过编程方式为幻灯片添加垂直和水平绘图参考线，从而简化设计流程。本教程将指导您设置和使用此功能。
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照获取](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

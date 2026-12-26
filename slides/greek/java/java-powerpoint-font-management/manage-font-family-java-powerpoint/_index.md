@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση οικογένειας γραμματοσειρών στο Java PowerPoint
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@ pres.save(dataDir + "pptxFont_out.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides παρέχει API για τη δημιουργία, τροποποίηση και χειρισμό παρουσιάσεων PowerPoint εξ ολοκλήρου μέσω κώδικα.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides για Java;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για Java από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

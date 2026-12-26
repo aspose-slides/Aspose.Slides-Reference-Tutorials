@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーションを読み込む方法
 
 ## 導入
@@ -150,11 +145,3 @@ Aspose.Slides for Javaを使用してプレゼンテーションを読み込む�
 - **ドキュメント:** 包括的なガイドとAPIリファレンスは [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/java/).
 - **ダウンロード：** Aspose.Slidesの最新バージョンにアクセスするには、 [Aspose リリース](https://releases。aspose.com/slides/java/).
 - **購入：** 商用利用向けの購入オプションを見る [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

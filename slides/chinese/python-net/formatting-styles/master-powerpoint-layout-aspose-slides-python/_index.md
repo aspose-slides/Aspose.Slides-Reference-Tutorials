@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 幻灯片布局
 在当今的专业领域，创建动态且视觉上引人入胜的 PowerPoint 演示文稿至关重要，因为有效的沟通可以决定您信息的成败。通过策略性地利用不同的幻灯片布局，您可以显著提升幻灯片的效果。如果您一直想使用 Aspose.Slides for Python 为 PowerPoint 演示文稿添加自定义布局幻灯片，那么本教程就是为您量身定制的。让我们深入了解如何轻松灵活地简化幻灯片创建流程。
 
@@ -144,11 +139,3 @@ presentation.save(out_dir, slides.export.SaveFormat.PPTX)
 - **免费试用**： [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 请随意探索这些资源并将您的演示技巧提升到一个新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

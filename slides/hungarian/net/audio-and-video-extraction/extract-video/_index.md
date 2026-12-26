@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet videót kinyerni diából az Aspose.Slides for .NET használatával
-
 
 Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi PowerPoint prezentációkkal való munkát .NET környezetben. Az egyik hasznos funkciója a videók kinyerésének lehetősége diákból. Ebben a lépésről lépésre bemutatjuk, hogyan kinyerhet videót egy PowerPoint diából az Aspose.Slides for .NET segítségével.
 
@@ -118,11 +111,3 @@ Ideiglenes engedélyt kérhetsz a [ez a link](https://purchase.aspose.com/tempor
 
 ### Hol kaphatok támogatást az Aspose.Slides for .NET-hez?
 Támogatást találhatsz a [Aspose.Slides fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

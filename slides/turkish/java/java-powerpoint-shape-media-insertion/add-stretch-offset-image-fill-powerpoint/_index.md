@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Görüntü Doldurma için Germe Ofseti Ekleme
 
 ## giriiş
@@ -72,11 +66,3 @@ Java için Aspose.Slides çeşitli boyutlardaki resimleri işleyebilir, ancak su
 Evet, Aspose.Slides for Java'nın kapsamlı API'sini kullanarak görsellere çok çeşitli efektler ve dönüşümler uygulayabilirsiniz.
 ### Aspose.Slides for Java için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Ayrıntılı kılavuzlar için ve keşfetmek için [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

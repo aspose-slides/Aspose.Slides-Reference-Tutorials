@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 為 PowerPoint 檔案新增自訂屬性
 ## 介紹
 管理需要詳細、自訂元資料（例如作者詳細資料或版本追蹤）的 PowerPoint 簡報可能具有挑戰性。 **Aspose.Slides for Python** 透過允許將自訂文件屬性無縫新增至您的 PowerPoint 檔案來簡化此流程。透過利用這個強大的庫，您可以輕鬆地自動化和自訂演示管理任務。
@@ -122,11 +117,3 @@ PowerPoint 中的自訂屬性可用於各種實際場景，例如：
 - [免費試用](https://releases.aspose.com/slides/python-net/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

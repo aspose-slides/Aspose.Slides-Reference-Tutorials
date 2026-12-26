@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Properti Font Paragraf di PowerPoint dengan Aspose.Slides untuk Python
 
 Sempurnakan presentasi PowerPoint Anda dengan menyesuaikan font paragraf secara dinamis menggunakan Python. Tutorial ini memandu Anda mengelola properti font paragraf di slide PowerPoint dengan memanfaatkan pustaka Aspose.Slides yang canggih, sehingga Anda dapat membuat presentasi yang menarik secara visual dan bergaya profesional dengan mudah.
@@ -190,11 +185,3 @@ A: Walaupun contoh ini memodifikasi slide tertentu, Anda dapat mengulangi semua 
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang setelah Anda menyelesaikan tutorial ini, mulailah bereksperimen dengan Aspose.Slides untuk menghidupkan konten presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

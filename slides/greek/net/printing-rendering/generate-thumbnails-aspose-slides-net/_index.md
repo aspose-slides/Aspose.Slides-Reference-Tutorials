@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε μικρογραφίες σχημάτων διαφανειών PowerPoint με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Η εφαρμογή του Aspose.Slides για .NET στο έργο σας ανοίγει πολλές δυνατότητες. Δοκιμάστε το και ξεκινήστε να βελτιώνετε τις εφαρμογές σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

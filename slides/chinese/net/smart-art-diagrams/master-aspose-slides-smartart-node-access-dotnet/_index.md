@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides：.NET 中的 SmartArt 节点访问
 
 ## 介绍
@@ -177,11 +172,3 @@ Aspose.Slides 可用于各种实际场景：
 - **支持**： [Aspose 幻灯片论坛](https://forum.aspose.com/c/slides/11)
 
 立即利用 Aspose.Slides for .NET 的强大功能来提升您的演示自动化能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

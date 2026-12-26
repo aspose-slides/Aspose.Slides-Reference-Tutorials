@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekil Sırasını Değiştir
 
 ## giriiş
@@ -81,11 +75,3 @@ Evet, Aspose.Slides for Java PPT, PPTX ve diğer PowerPoint formatlarını deste
 Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose.Slides for Java indirme sayfası](https://releases.aspose.com/).
 ### Aspose.Slides for Java hakkında daha fazla dokümanı nerede bulabilirim?
 Ayrıntılı belgeleri şu adreste bulabilirsiniz: [Java için Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

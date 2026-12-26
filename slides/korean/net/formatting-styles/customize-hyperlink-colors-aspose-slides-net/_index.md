@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: PowerPoint에서 하이퍼링크 색상 사용자 지정
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Slides의 다른 기능을 살펴보고 PowerPoint 슬라이드를 더욱
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 생생한 하이퍼링크로 PowerPoint 프레젠테이션을 더욱 돋보이게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

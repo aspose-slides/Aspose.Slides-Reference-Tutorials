@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken toevoegen en valideren in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -197,11 +192,3 @@ Klaar om je presentatie naar een hoger niveau te tillen? Duik in Aspose.Slides v
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Haal uw tijdelijke rijbewijs](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose.Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

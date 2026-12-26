@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปร่างเส้นลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ยินดีต้อนรับสู่คู่มือทีละขั้นตอนของเราในการปรับปรุงการนำเสนอ PowerPoint ของคุณด้วยการเพิ่มรูปร่างเส้นโดยใช้ไลบรารี Aspose.Slides สำหรับ Java ที่มีประสิทธิภาพ ไม่ว่าคุณจะกำลังสร้างการนำเสนออัตโนมัติหรือปรับแต่งสไลด์ด้วยโปรแกรม การเรียนรู้การจัดการองค์ประกอบสไลด์เป็นสิ่งสำคัญ ในบทช่วยสอนนี้ เราจะแสดงวิธีการเพิ่มรูปร่างเส้นที่เรียบง่ายลงในสไลด์ PowerPoint ของคุณได้อย่างง่ายดาย
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

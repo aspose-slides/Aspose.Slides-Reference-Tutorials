@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление маркеров изображений в Aspose.Slides для Java: подробное руководство
 
 ## Введение
@@ -221,11 +216,3 @@ Aspose.Slides поддерживает различные форматы, вкл
 - **Документация:** [Справочник по Aspose.Slides для Java](https://reference.aspose.com/slides/java/)
 - **Скачать:** [Последние релизы](https://releases.aspose.com/slides/java/)
 - **Покупка:** Купить полную лицензию [здесь](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

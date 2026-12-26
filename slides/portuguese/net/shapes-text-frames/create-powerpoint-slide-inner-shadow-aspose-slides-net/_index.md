@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a criação de slides do PowerPoint com texto de sombra interna usando Aspose.Slides .NET
 ## Introdução
 Criar apresentações visualmente atraentes é essencial, especialmente quando você quer que seus slides se destaquem. Adicionar efeitos de texto sofisticados, como sombras internas, pode melhorar significativamente o apelo visual dos seus slides. Este tutorial guiará você na criação de um slide do PowerPoint usando o Aspose.Slides para .NET e aplicando um efeito de sombra interna impressionante ao seu texto.
@@ -152,11 +147,3 @@ R4: Com certeza. Você pode criar scripts de slides e aplicar efeitos dinamicame
 
 **P5: Como faço para comprar uma licença para recursos estendidos?**
 A5: Visite o [página de compra](https://purchase.aspose.com/buy) para explorar opções de licenciamento que atendam às suas necessidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

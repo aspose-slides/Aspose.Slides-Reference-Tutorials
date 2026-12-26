@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visuals onder de knie krijgen - Segmenten toevoegen met Aspose.Slides in .NET
 
 ## Invoering
@@ -80,11 +74,3 @@ Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor onder
 Ontdek de [documentatie](https://reference.aspose.com/slides/net/) voor uitgebreide handleidingen en voorbeelden.
 ### Kan ik Aspose.Slides gratis uitproberen voordat ik het koop?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

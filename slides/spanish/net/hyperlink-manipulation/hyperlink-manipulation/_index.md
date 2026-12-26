@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de hipervínculos en Aspose.Slides
-
 
 Los hipervínculos son elementos esenciales en las presentaciones, ya que facilitan la navegación entre diapositivas o el acceso a recursos externos. Aspose.Slides para .NET ofrece potentes funciones para añadir y eliminar hipervínculos en las diapositivas de tus presentaciones. En este tutorial, te guiaremos en el proceso de manipulación de hipervínculos con Aspose.Slides para .NET. Analizaremos cómo añadir y eliminar hipervínculos a una diapositiva. ¡Comencemos!
 
@@ -129,11 +122,3 @@ Para obtener documentación detallada y soporte de la comunidad, visite el sitio
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Slides?
 Si necesita una licencia temporal para Aspose.Slides, puede obtener una [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ tính năng xoay 3D trong bài thuyết trình với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.Slides cho .NET ở đâu?
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

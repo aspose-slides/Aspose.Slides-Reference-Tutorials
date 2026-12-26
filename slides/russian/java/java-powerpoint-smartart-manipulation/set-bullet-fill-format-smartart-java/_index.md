@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка формата заполнения маркера в SmartArt с помощью Java
 
 ## Введение
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 Да, вы можете изучить возможности Aspose.Slides с помощью бесплатной пробной версии. Просто загрузите ее с [веб-сайт](https://releases.aspose.com/slides/java/) и начните исследовать.
 ### Где я могу найти поддержку Aspose.Slides для Java?
 Если у вас есть вопросы или вам нужна помощь, посетите форум Aspose.Slides по адресу [эта ссылка](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

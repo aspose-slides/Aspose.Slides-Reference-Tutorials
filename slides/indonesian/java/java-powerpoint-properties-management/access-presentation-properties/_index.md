@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Properti Presentasi
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Ya, Anda dapat menjelajahi fungsionalitas Aspose.Slides dengan memanfaatkan uji 
 Untuk pertanyaan atau bantuan apa pun, Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11), di mana para ahli dan masyarakat siap membantu.
 ### Bisakah saya memperoleh lisensi sementara untuk Aspose.Slides?
 Ya, lisensi sementara tersedia untuk tujuan evaluasi atau pengujian. Anda dapat memperoleh lisensi sementara dari [halaman pembelian](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các nút ở vị trí cụ thể trong SmartArt bằng Java
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Có, bạn có thể tùy chỉnh giao diện của các nút, bao gồm kích t
 Có, Aspose.Slides cung cấp thư viện cho nhiều ngôn ngữ lập trình, bao gồm .NET và Python.
 ### Có phiên bản dùng thử nào cho Aspose.Slides không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

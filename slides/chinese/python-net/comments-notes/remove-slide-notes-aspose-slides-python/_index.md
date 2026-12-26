@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 从 PowerPoint 中高效删除幻灯片注释
 
 ## 介绍
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 我们希望本教程能够帮助您了解如何使用 Aspose.Slides 和 Python 来满足您的演示需求。立即开始实践，探索这个强大库的丰富功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # További diák beszúrása a prezentációba
-
 
 ## Bevezetés a további diák beszúrásába a prezentációba
 
@@ -115,11 +108,3 @@ Teljesen. Az Aspose.Slides kiterjedt funkcióival módosíthatod a beszúrt diá
 ### Hol találok további információt az Aspose.Slides for .NET-ről?
 
 Részletes dokumentációért és példákért lásd a [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

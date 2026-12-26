@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำระบบการออกใบอนุญาตแบบมิเตอร์ไปใช้ใน Aspose.Slides สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ Console.WriteLine($"Is metered license accepted: {Metered.IsMeteredLicensed()}")
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณก็พร้อมที่จะนำการออกใบอนุญาตแบบจำกัดปริมาณไปใช้ใน Aspose.Slides สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

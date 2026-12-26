@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e salvare un semplice rettangolo in PowerPoint utilizzando Aspose.Slides Python
 ## Introduzione
 Hai mai avuto bisogno di automatizzare la creazione di forme nelle presentazioni di PowerPoint? Che si tratti di presentazioni per riunioni di lavoro o per scopi didattici, l'aggiunta di elementi di design coerenti come i rettangoli può migliorare significativamente l'aspetto visivo della tua presentazione. Questo tutorial ti guiderà nella creazione e nel salvataggio di una semplice forma rettangolare nella prima diapositiva di una nuova presentazione di PowerPoint utilizzando Aspose.Slides per Python.
@@ -117,11 +112,3 @@ Ti consigliamo di leggere più a fondo la documentazione di Aspose.Slides, dove 
 - [Download di prova gratuito](https://releases.aspose.com/slides/python-net/)
 - [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto della comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

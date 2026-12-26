@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a úpravy grafů v Aspose.Slides
-
 
 ## Zavedení
 
@@ -118,11 +111,3 @@ Navštivte fórum podpory Aspose [zde](https://forum.aspose.com/) pro jakékoli 
 
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro .NET?
 Ano, dočasnou licenci můžete získat na webových stránkách Aspose. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

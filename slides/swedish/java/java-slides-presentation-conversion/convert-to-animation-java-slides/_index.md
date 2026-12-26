@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera till animering i Java-bilder
-
 
 # Introduktion till konvertering till animering i Java-presentationer med Aspose.Slides för Java
 
@@ -138,12 +131,3 @@ Ja, du kan anpassa filformatet för de exporterade ramarna. I vårt exempel spar
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och resurser för Aspose.Slides för Java på [Aspose.Slides för Java API-referens](https://reference.aspose.com/slides/java/) sida.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

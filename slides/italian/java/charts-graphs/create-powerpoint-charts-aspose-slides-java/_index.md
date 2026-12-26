@@ -113,10 +113,6 @@ url: /it/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a colonne raggruppate in PowerPoint con Aspose.Slides per Java
 
 Creare un grafico a colonne raggruppate in un file PowerPoint richiedeva in passato una noiosa manipolazione XML o un'installazione completa di Office. Con **Aspose.Slides for Java** è possibile generare il grafico programmaticamente, regolare i suoi dati e esportare l'immagine in pochi secondi. Questo tutorial ti guida nella creazione di una presentazione, nell'inserimento di un grafico a colonne raggruppate e nella lettura dell'intervallo di dati sottostante, così da poterlo convalidare o registrare in seguito. Per ulteriori informazioni, visita il [sito web di Aspose](https://releases.aspose.com/slides/java/).
@@ -286,17 +282,8 @@ Buon lavoro con i grafici con Aspose.Slides per Java!
 **Testato con:** Aspose.Slides for Java 24.12 (ultima versione al momento della stesura)  
 **Autore:** Aspose  
 
-
-
 ## Tutorial correlati
 
 - [Dominare la manipolazione di PowerPoint con Aspose.Slides Java: Guida completa per le operazioni di presentazione](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Dominare l'automazione delle diapositive PowerPoint con Aspose.Slides Java: Guida completa per l'elaborazione batch](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Creare grafici Sunburst in Java usando Aspose.Slides: Guida completa](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

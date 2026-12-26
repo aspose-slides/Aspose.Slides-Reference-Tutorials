@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET: пошаговое руководство
 
 ## Введение
@@ -177,11 +172,3 @@ IOleObjectFrame oof = sld.Shapes.AddOleObjectFrame(0, 0, pres.SlideSize.Size.Wid
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Пройдя этот урок, вы уже на пути к освоению автоматизации презентаций с использованием Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

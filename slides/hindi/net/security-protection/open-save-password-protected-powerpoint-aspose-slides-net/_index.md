@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके पासवर्ड-संरक्षित पावरपॉइंट्स को कैसे खोलें और सेव करें
 
 ## परिचय
@@ -167,11 +162,3 @@ pres.Save(outputPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **डाउनलोड करना**: रिलीज़ तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/slides/net/).
 - **खरीदना**यदि आपको विस्तारित सुविधाओं और समर्थन की आवश्यकता है तो पूर्ण लाइसेंस खरीदने पर विचार करें।
 - **मुफ्त परीक्षण**Aspose.Slides की क्षमताओं का पता लगाने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

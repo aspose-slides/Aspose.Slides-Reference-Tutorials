@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 사용자 정의 글꼴을 사용하여 PPT를 HTML/PDF로 변환
 
 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션을 HTML 및 PDF 형식으로 변환하고 기본 일반 글꼴을 지정하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 플랫폼 전반에 걸쳐 일관된 타이포그래피를 원하든 문서 관리 워크플로를 간소화하고 싶든, 이 튜토리얼은 Aspose.Slides의 강력한 기능을 손쉽게 활용하는 데 도움이 될 것입니다.
@@ -146,11 +141,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 팁을 고려
 - **다운로드:** 라이브러리에서 다운로드하세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/).
 - **구매 및 체험판 라이센스:** 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 자세한 내용은.
 - **지원하다:** 통해 연락하세요 [지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ phục hồi Workbook trong Java Slides
-
 
 ## Giới thiệu về Chart Recover Workbook trong Java Slides
 
@@ -117,11 +110,3 @@ Chắc chắn rồi! Aspose.Slides for Java là một thư viện mạnh mẽ đ
 ### Làm thế nào tôi có thể truy cập thêm tài liệu về Aspose.Slides cho Java?
 
 Để biết tài liệu chi tiết và tham khảo về Aspose.Slides cho Java, hãy truy cập trang tài liệu tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

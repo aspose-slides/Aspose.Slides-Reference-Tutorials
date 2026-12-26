@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение в ячейки таблицы в Java PowerPoint
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Slides поддерживает различные форматы изо�
 Вы можете обратиться к [документация](https://reference.aspose.com/slides/java/) для получения более подробной информации и примеров.
 ### Как я могу приобрести Aspose.Slides для Java?
 Вы можете приобрести его у [Сайт Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

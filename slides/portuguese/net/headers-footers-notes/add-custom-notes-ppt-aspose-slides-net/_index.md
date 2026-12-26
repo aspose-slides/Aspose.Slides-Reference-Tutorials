@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicione notas personalizadas aos slides do PowerPoint usando o Aspose.Slides para .NET: um guia completo
 ## Introdução
 Aprimore suas apresentações do PowerPoint adicionando notas personalizadas sem complicações. Seja você um desenvolvedor experiente ou iniciante, este guia ajudará você a incorporar notas personalizadas usando o Aspose.Slides para .NET.
@@ -124,11 +119,3 @@ Você aprendeu a adicionar notas personalizadas aos slides do PowerPoint usando 
 - [Download de teste gratuito](https://releases.aspose.com/slides/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

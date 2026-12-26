@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat efekt vnitřního stínu na text v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -143,11 +138,3 @@ Chcete-li dále prozkoumat, co Aspose.Slides nabízí, zvažte experimentování
 - **Bezplatná zkušební verze**Vyzkoušejte si bezplatnou zkušební verzi stažením z [Aspose Releases](https://releases.aspose.com/slides/python-net/)
 
 Nyní, když máte tyto znalosti, můžete začít experimentovat s Aspose.Slides pro Python a vytvářet úžasné prezentace v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

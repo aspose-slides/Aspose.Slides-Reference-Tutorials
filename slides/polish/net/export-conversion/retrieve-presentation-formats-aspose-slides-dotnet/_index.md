@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odzyskać formaty plików prezentacji za pomocą Aspose.Slides dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -183,11 +178,3 @@ Teraz wiesz, jak używać Aspose.Slides dla .NET do pobierania formatu pliku dok
 - **Wsparcie**: [Forum Aspose - Slajdy](https://forum.aspose.com/c/slides/11) 
 
 Rozpocznij przygodę z Aspose.Slides i odkryj potencjał zautomatyzowanego zarządzania prezentacjami w środowisku .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

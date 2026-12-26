@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Folien mit Aspose.Slides .NET optimieren: Bilderrahmen hinzufügen und formatieren
 
 ## So fügen Sie mit Aspose.Slides für .NET einen Bilderrahmen in PowerPoint hinzu und formatieren ihn
@@ -173,11 +168,3 @@ Für weiteres Lernen und Unterstützung:
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

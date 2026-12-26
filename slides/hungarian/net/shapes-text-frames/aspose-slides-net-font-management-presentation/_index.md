@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-kezelés elsajátítása prezentációkban az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen állsz ezen technikák alkalmazására? Csapj bele! [dokumentáció](htt
 - **Ingyenes próbaverzió:** [Próbálja ki ingyen](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

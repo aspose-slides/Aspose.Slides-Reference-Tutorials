@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование в XAML в Java Slides
-
 
 ## Введение Преобразование в XAML в Java Слайды
 
@@ -169,11 +162,3 @@ XAML (Extensible Application Markup Language) — язык разметки, и�
 ### Поддерживаются ли Aspose.Slides какие-либо другие форматы вывода?
 
 Да, Aspose.Slides поддерживает широкий спектр выходных форматов, включая PDF, HTML, изображения и т. д. Вы можете изучить эти параметры в документации API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

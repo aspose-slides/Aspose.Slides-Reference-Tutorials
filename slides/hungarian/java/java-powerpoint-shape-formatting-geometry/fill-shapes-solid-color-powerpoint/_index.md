@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok kitöltése egyszínűvel a PowerPointban
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Igen, az Aspose.Slides Java-hoz lehetővé teszi a meglévő PowerPoint-bemutat�
 Igen, letölthetsz egy ingyenes próbaverziót innen: [Aspose weboldal](https://releases.aspose.com/).
 ### Hol találok további dokumentációt és támogatást?
 Részletes dokumentáció elérhető a [Aspose weboldal](https://reference.aspose.com/slides/java/), és támogatást kérhet a [Aspose fórumok](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

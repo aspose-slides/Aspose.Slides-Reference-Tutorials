@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Tải và xuất bản bài thuyết trình hiệu quả
 ## Giới thiệu
 Quản lý các tệp trình bày có thể là một thách thức, đặc biệt là khi xử lý các kiểu phông chữ không nhất quán trên các hệ thống khác nhau. Hướng dẫn này trình bày cách sử dụng **Aspose.Slides cho .NET** để tải các bài thuyết trình với phông chữ mặc định đã chỉ định và xuất chúng ở nhiều định dạng khác nhau một cách liền mạch. Cho dù bạn đang chuẩn bị slide cho khán giả quốc tế hay đảm bảo tính nhất quán trên nhiều nền tảng, các tính năng này sẽ nâng cao quy trình làm việc của bạn.
@@ -154,11 +149,3 @@ Bằng cách tích hợp Aspose.Slides for .NET vào các dự án của bạn, 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình làm chủ khả năng quản lý bài thuyết trình với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的效果文本框段落
 
 ## 介绍
@@ -68,11 +62,3 @@ Aspose.Slides for Java 支持 Java 6 及更高版本。
 您可以从 [这里](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java 是否支持除 .pptx 之外的其他 PowerPoint 文件格式？
 是的，它支持各种 PowerPoint 格式，包括 .ppt、.pptx、.pptm 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

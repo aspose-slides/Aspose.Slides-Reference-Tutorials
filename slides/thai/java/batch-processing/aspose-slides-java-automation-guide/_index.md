@@ -61,11 +61,6 @@ url: /th/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อัตโนมัติการทำงานของ PowerPoint ด้วย Aspose.Slides for Java: คู่มือครบวงจรสำหรับการประมวลผลชุดไฟล์ PPTX
 
 ## บทนำ
@@ -260,17 +255,8 @@ A: ใช่ – สามารถสตรีมการนำเสนอโ
 **ทดสอบกับ:** Aspose.Slides for Java 25.4  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Automate Text Replacement in PowerPoint Using Aspose.Slides for Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [Automate Presentation Saving in Java with Aspose.Slides: A Step-by-Step Guide](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Optimize PPTX Files Using Aspose.Slides for Java: A Complete Guide to Performance Optimization](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

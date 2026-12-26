@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'teki Görüntülere Duotone Efektleri Uygulama
 
 ## giriiş
@@ -94,11 +88,3 @@ Evet, Aspose.Slides for Java, IntelliJ IDEA, Eclipse ve NetBeans dahil olmak üz
 Evet, ücretsiz deneme alabilirsiniz [Aspose.Slides ücretsiz deneme sayfası](https://releases.aspose.com/).
 ### Aspose.Slides for Java için daha fazla örnek ve dokümanı nerede bulabilirim?
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

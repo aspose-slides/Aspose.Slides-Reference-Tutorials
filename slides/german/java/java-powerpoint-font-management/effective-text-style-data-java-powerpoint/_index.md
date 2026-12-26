@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektive Textstildaten in Java PowerPoint
 
 ## Einführung
@@ -84,11 +78,3 @@ Ja, für die kommerzielle Nutzung von Aspose.Slides für Java ist eine gültige 
 Ja, Aspose.Slides für Java bietet umfassende APIs zur programmgesteuerten Bearbeitung von Textstilen und ermöglicht so die dynamische Inhaltserstellung.
 ### Wo kann ich Hilfe erhalten, wenn bei der Verwendung von Aspose.Slides für Java Probleme auftreten?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder wenden Sie sich an das technische Team von Aspose, um direkte Hilfe zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

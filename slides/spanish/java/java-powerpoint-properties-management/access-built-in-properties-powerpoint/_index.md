@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a las propiedades integradas en PowerPoint
 
 ## Introducción
@@ -109,11 +103,3 @@ Sí, además de las propiedades integradas, también puedes recuperar y modifica
 Sí, puede encontrar documentación completa y acceder a foros de soporte en el [Sitio web de Aspose](https://reference.aspose.com/slides/java/).
 ### ¿Hay una versión de prueba disponible de Aspose.Slides para Java?
 Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

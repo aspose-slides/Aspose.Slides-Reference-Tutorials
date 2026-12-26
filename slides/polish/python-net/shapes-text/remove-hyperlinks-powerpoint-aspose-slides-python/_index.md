@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usuwanie hiperłączy z programu PowerPoint za pomocą Aspose.Slides dla języka Python
 ## Wstęp
 Poruszanie się po zaśmieconej prezentacji PowerPoint może być frustrujące, zwłaszcza gdy trzeba usunąć niepotrzebne hiperłącza. Ten samouczek poprowadzi Cię przez używanie „Aspose.Slides for Python” do efektywnego usuwania wszystkich hiperłączy z prezentacji.
@@ -105,11 +100,3 @@ A5: Ten [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) to �
 - **Bezpłatna wersja próbna**:Dostęp do wersji próbnej za pośrednictwem [Link do bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**:Złóż wniosek na [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**Skontaktuj się z nami za pośrednictwem [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

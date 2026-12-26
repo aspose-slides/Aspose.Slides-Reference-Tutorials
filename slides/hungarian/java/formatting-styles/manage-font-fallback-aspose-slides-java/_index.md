@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-tartalék kezelése Java-ban az Aspose.Slides használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -186,11 +181,3 @@ A: A memória hatékony kezelésére kell összpontosítani a fel nem használt 
 
 **K: Hol találok további példákat az Aspose.Slides használatára?**
 A: Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért, kódmintákért és oktatóanyagokért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

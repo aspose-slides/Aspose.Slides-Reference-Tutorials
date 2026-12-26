@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการตารางใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -68,11 +62,3 @@
 เรียนรู้วิธีจัดรูปแบบข้อความภายในตาราง PowerPoint โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดสำหรับนักพัฒนา
 ### [สร้างตารางมาตรฐานใน PowerPoint ด้วย Java](./create-standard-tables-powerpoint-java/)
 เรียนรู้วิธีสร้างตารางมาตรฐานใน PowerPoint ด้วย Java โดยใช้ Aspose.Slides ปฏิบัติตามคำแนะนำทีละขั้นตอนโดยละเอียดของเราเพื่อประสบการณ์ที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

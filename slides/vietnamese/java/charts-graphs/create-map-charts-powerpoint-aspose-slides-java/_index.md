@@ -12,11 +12,6 @@ url: /vi/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Tạo Biểu Đồ Bản Đồ trong PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -225,11 +220,3 @@ A: Sử dụng `presentation.getProtectionManager().setPassword("yourPassword");
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

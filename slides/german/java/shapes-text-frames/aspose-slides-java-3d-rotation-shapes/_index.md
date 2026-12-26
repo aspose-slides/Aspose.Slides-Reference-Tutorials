@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D-Effekte meistern: 3D-Rotation auf Formen anwenden mit Aspose.Slides für Java
 
 In der heutigen dynamischen Präsentationswelt können Tiefe und Dimension Ihre Folien hervorstechen lassen. Ob erfahrener Entwickler oder Programmieranfänger: 3D-Rotationseffekte auf Formen in PowerPoint-Präsentationen mit Aspose.Slides für Java können die visuelle Attraktivität deutlich steigern. Dieses Tutorial führt Sie durch die Erstellung faszinierender 3D-Effekte auf rechteckigen Formen.
@@ -159,11 +154,3 @@ Bereit, Ihre Präsentationsfähigkeiten zu verbessern? Versuchen Sie, das Gelern
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

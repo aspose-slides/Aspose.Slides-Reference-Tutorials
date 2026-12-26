@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar pastas de fontes no Aspose.Slides para .NET: um guia completo
 
 ## Introdução
@@ -155,11 +150,3 @@ Por que não tentar implementar essas soluções em seu próximo projeto de apre
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você agora está preparado para gerenciar diretórios de fontes com o Aspose.Slides para .NET de forma eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

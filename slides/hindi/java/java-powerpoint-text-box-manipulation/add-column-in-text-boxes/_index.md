@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के लिए Aspose.Slides के साथ टेक्स्ट बॉक्स में कॉलम जोड़ें
 
 ## परिचय
@@ -90,11 +84,3 @@ try {
 नहीं, Aspose.Slides को मशीन पर Microsoft Office स्थापित करने की आवश्यकता नहीं है।
 ### मैं Aspose.Slides for Java के बारे में अधिक दस्तावेज़ कहां पा सकता हूं?
 विस्तृत दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

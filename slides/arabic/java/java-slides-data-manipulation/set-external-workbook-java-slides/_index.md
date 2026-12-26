@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مصنف خارجي في شرائح Java
-
 
 ## مقدمة لتعيين المصنف الخارجي في شرائح Java
 
@@ -127,11 +120,3 @@ finally
 ### هل يمكنني إضافة مخططات متعددة تشير إلى نفس المصنف الخارجي؟
 
 نعم، يمكنك إضافة عدة مخططات بيانية إلى عرضك التقديمي، بحيث تشير جميعها إلى نفس المصنف الخارجي. ما عليك سوى تكرار الخطوات الموضحة في هذا البرنامج التعليمي لكل مخطط بياني ترغب في إنشائه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

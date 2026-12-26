@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj dane dotyczące kształtu Bevel Effective w programie PowerPoint
 
 ## Wstęp
@@ -66,11 +60,3 @@ Aspose.Slides gwarantuje zgodność z różnymi wersjami programu PowerPoint, um
 Oczywiście, masz pełną kontrolę nad właściwościami efektu ścięcia i możesz je dostosować do swoich potrzeb.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w przypadku pytań, chęci uzyskania pomocy lub uzyskania dodatkowych zasobów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

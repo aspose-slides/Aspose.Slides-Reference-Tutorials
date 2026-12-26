@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do właściwości prezentacji
 
 ## Wstęp
@@ -72,11 +66,3 @@ Tak, możesz zapoznać się z funkcjonalnościami Aspose.Slides, korzystając z 
 W przypadku pytań lub potrzeby pomocy możesz odwiedzić stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11), gdzie eksperci i społeczność są gotowi pomóc.
 ### Czy mogę uzyskać tymczasową licencję na Aspose.Slides?
 Tak, licencje tymczasowe są dostępne do celów ewaluacyjnych lub testowych. Możesz nabyć licencję tymczasową od [strona zakupu](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

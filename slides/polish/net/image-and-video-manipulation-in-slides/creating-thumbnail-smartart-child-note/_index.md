@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie miniatury dla notatki podrzędnej SmartArt w Aspose.Slides
 
 ## Wstęp
@@ -70,11 +64,3 @@ A: Tak, możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspos
 A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby zaangażować się w społeczność, zadawać pytania i znajdować rozwiązania.
 ### P: Czy mogę kupić Aspose.Slides dla platformy .NET?
 A: Oczywiście! Przeanalizuj opcje zakupu [Tutaj](https://purchase.aspose.com/buy) aby w pełni wykorzystać potencjał Aspose.Slides w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

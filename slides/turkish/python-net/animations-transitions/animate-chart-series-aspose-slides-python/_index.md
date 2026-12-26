@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Grafik Serilerini Nasıl Canlandırabilirsiniz
 
 ## giriiş
@@ -171,11 +166,3 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın diğer özellik
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı bugün Aspose.Slides for Python ile geliştirmeye başlayın ve verilerinizi canlandırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

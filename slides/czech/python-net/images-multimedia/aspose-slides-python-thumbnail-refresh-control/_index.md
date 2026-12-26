@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ovládání obnovování miniatur pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -156,11 +151,3 @@ A: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) na o
 - **Podpora**Pro další pomoc kontaktujte tým podpory na jejich fóru.
 
 Ponořte se do Aspose.Slides a objevte jeho výkonné funkce pro vylepšení vašeho pracovního postupu správy prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

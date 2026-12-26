@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τη διαφάνεια σκιάς κειμένου στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 - **Προσωρινή Άδεια**: Αποκτήστε ένα εδώ: [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 
 Αυτός ο οδηγός σάς δίνει τη δυνατότητα να βελτιώσετε αποτελεσματικά τις παρουσιάσεις σας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Απολαύστε τη δημιουργία εκπληκτικών γραφικών με ευκολία!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

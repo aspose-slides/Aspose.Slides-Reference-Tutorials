@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Audio-Überblenddauer in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -178,11 +173,3 @@ A: Mit Aspose.Slides können Sie Lautstärkeeigenschaften festlegen auf `IAudioF
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für Java erstellen Sie dynamische und ansprechende Präsentationen mit professionellen Audioübergängen. Entdecken Sie die Funktionen der Bibliothek, um ihr volles Potenzial auszuschöpfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

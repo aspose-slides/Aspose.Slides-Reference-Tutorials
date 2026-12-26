@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till moderna kommentarer till bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ Känn dig uppmuntrad att prova att implementera den här lösningen i dina proje
 - [Support och forum](https://forum.aspose.com/c/slides/11)
 
 Genom att bemästra dessa tekniker kan du avsevärt förbättra dina PowerPoint-presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

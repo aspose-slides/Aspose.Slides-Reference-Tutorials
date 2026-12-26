@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hapus Catatan Slide dari PowerPoint Secara Efisien Menggunakan Aspose.Slides Python
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Sebagai langkah selanjutnya, jelajahi lebih banyak fitur Aspose.Slides atau inte
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat dalam menunjukkan cara menggunakan Aspose.Slides dengan Python untuk kebutuhan presentasi Anda. Mulailah menerapkannya hari ini dan jelajahi berbagai kemampuan pustaka yang hebat ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

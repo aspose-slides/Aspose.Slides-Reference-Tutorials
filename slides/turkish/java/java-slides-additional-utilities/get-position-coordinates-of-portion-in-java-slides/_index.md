@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Bölümün Konum Koordinatlarını Alın
-
 
 ## Java Slaytlarında Bir Bölümün Konum Koordinatlarını Almaya Giriş
 
@@ -128,11 +121,3 @@ Evet, Aspose.Slides for Java, PPTX, PPT ve daha fazlası dahil olmak üzere çe�
 ### Aspose.Slides for Java ile ilgili daha fazla destek veya yardımı nasıl alabilirim?
 
 Aspose web sitesinde ek destek ve kaynaklara erişebilirsiniz. Kullanıcılar için forumlar, belgeler ve premium destek seçenekleri sunarlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

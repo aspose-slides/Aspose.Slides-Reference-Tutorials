@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένου κειμένου προτροπής σε Java PowerPoint
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ try {
 Μπορείτε να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για να αξιολογήσετε όλες τις δυνατότητες του Aspose.Slides.
 ### Υποστηρίζει το Aspose.Slides για Java την προσθήκη προσαρμοσμένων κινήσεων σε διαφάνειες;
 Ναι, το Aspose.Slides παρέχει API για τη διαχείριση κινούμενων εικόνων διαφανειών μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してHTMLをPowerPointスライドにインポートする方法
 今日のめまぐるしく変化する世界では、データを効果的に提示することが不可欠です。Webベースのコンテンツを洗練されたプレゼンテーションに変換するのに苦労したことはありませんか？このチュートリアルでは、Aspose.Slides for Pythonを使用してHTMLテキストをPowerPointスライドにインポートする方法を説明します。これにより、書式の整合性を維持しながら、時間と労力を節約できます。
 ## 学習内容:
@@ -124,11 +119,3 @@ Aspose.Slides for Pythonを使ってHTMLをPowerPointスライドにインポー
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 このガイドを活用すれば、HTMLコンテンツを活用してプレゼンテーションの質を高めることができます。楽しいプレゼンテーションを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

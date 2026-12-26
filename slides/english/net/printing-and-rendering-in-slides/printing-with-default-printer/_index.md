@@ -7,12 +7,6 @@ weight: 10
 url: /net/printing-and-rendering-in-slides/printing-with-default-printer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Printing Presentations with Default Printer in Aspose.Slides
 
 ## Introduction
@@ -59,11 +53,3 @@ Explore the documentation [here](https://reference.aspose.com/slides/net/) for c
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/) for testing and evaluation.
 ### How can I seek assistance or connect with the Aspose.Slides community?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) to ask questions, share insights, and connect with fellow developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

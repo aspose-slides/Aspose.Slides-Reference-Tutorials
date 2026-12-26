@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خطوط على شكل أسهم إلى شرائح العرض التقديمي باستخدام Aspose.Slides
 
 ## مقدمة
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تجربة Aspose.Slides بفترة تجريبية مجانية. حمّله الآن. [هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides؟
 قم بزيارة المجتمع [المنتدى](https://forum.aspose.com/c/slides/11) لأي مساعدة أو استفسار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

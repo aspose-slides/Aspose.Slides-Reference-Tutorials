@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε τη δημιουργία και την προσαρμογή πινάκων στο PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -204,11 +199,3 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 ## Πόροι
 - [Επίσημη τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Σελίδα προϊόντος Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

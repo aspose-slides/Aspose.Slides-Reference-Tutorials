@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obramowania komórek do tabeli w programie Java PowerPoint
 
 ## Wstęp
@@ -104,11 +98,3 @@ Oczywiście! Możesz wstawiać obrazy do komórek tabeli za pomocą Aspose.Slide
 Tak, możesz zautomatyzować ten proces, powtarzając slajdy i stosując logikę tworzenia tabeli do każdego slajdu.
 ### Jakie formaty plików obsługuje Aspose.Slides?
 Aspose.Slides obsługuje różne formaty, w tym PPT, PPTX, PDF i inne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik PowerPoint: Mengatur Jarak Label Sumbu Kategori dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Langkah selanjutnya dapat mencakup penjelajahan opsi penyesuaian bagan lain atau
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk menyempurnakan presentasi Anda, dan jangan ragu untuk mengeksplorasi kemungkinan lebih jauh dengan alat serbaguna ini. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Makró hiperhivatkozások megvalósítása és lekérése az Aspose.Slides Java-ban
 
 A digitális prezentációk modern korában a dinamikus elemek, például a makró hiperhivatkozások hozzáadása interaktív eszközökké alakíthatja a diákat. Ez az átfogó útmutató végigvezeti Önt a makró hiperhivatkozások funkcióinak megvalósításán és lekérésén az Aspose.Slides for Java segítségével – ez egy hatékony könyvtár, amely gazdagítja prezentációs képességeit.
@@ -170,11 +165,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk hozzá és kérhet
 - **Vásárlási lehetőségek**: Tekintse meg a vásárlási lehetőségeket itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Indítson el egy ingyenes próbaidőszakot, vagy szerezzen be egy ideiglenes licencet a következő címen: [Ingyenes próbaverziók](https://releases.aspose.com/slides/java/) | [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a közösségi fórumhoz támogatásért: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

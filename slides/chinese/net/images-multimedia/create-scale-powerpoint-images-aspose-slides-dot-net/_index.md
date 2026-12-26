@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 创建和缩放 PowerPoint 图像
 
 **介绍**
@@ -31,7 +26,6 @@
 ### 所需的库和版本
 - **Aspose.Slides for .NET**：用于操作 PowerPoint 文件的核心库。请确保安装了 22.10 或更高版本。
   
-
 ### 环境设置要求
 - **开发环境**：使用.NET 开发环境，如 Visual Studio（2019 或更高版本）。
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [免费试用版](https://releases.aspose.com/slides/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

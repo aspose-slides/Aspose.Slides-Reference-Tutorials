@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε μακροεντολές VBA στο PowerPoint χρησιμοποιώντας Aspose.Slides και Python
 
 ## Εισαγωγή
@@ -200,11 +195,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 - **Αγορά**: Εξερευνήστε επιλογές αδειοδότησης στο [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες δωρεάν στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/slides/python-net/).
 - **Προσωρινή Άδεια**Υποβάλετε αίτηση για προσωρινή άδεια στον ιστότοπο της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

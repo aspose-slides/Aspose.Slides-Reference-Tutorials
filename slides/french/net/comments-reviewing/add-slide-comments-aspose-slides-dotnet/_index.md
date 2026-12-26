@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des commentaires de diapositives dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -181,11 +176,3 @@ Explorez d'autres ressources pour améliorer votre maîtrise d'Aspose.Slides pou
 - **Options d'achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: [Essayez gratuitement](https://releases.aspose.com/slides/net/), [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: Engagez-vous avec la communauté sur les [Forums d'assistance Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

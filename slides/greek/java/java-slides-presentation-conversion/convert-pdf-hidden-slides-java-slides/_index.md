@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε PDF με κρυφές διαφάνειες σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης PowerPoint σε PDF με κρυφές διαφάνειες χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Πώς μπορώ να κατεβάσω το Aspose.Slides για Java;
 
 Μπορείτε να κατεβάσετε το Aspose.Slides για Java από τον ιστότοπο της Aspose. Επισκεφθείτε το [Σελίδα λήψης του Aspose.Slides για Java](https://releases.aspose.com/slides/java/) για να λάβετε την πιο πρόσφατη έκδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके छिपी हुई स्लाइडों सहित पावरपॉइंट प्रस्तुतियों को पीडीएफ में बदलें
 
 ## परिचय
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर, आप जटिल प्रेजेंटेशन प्रोसेसिंग कार्यों को आसानी से संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

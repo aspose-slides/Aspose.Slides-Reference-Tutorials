@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των γραφημάτων TreeMap στο PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ public class AsposeSlidesDemo {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να συνεχίσετε να εξερευνάτε τις δυνατότητες του Aspose.Slides για τη βελτίωση των παρουσιάσεών σας στο PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

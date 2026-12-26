@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 3D 모양에서 베벨 효과 속성을 검색하는 방법
 
 ## 소개
@@ -158,11 +153,3 @@ Python용 Aspose.Slides를 사용하여 3D 모양의 윗면에서 베벨 속성�
 - **무료 체험**: [Aspose.Slides를 무료로 사용해 보세요](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

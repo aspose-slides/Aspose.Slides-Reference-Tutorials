@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare le formule dei grafici in Python con Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -185,11 +180,3 @@ Per ulteriori informazioni e risoluzione dei problemi:
 - **Acquista licenza:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Licenze temporanee](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

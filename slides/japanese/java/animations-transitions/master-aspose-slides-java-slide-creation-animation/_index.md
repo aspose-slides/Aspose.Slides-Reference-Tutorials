@@ -61,11 +61,6 @@ url: /ja/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用したスライド作成とアニメーションのマスター
 
 ## はじめに
@@ -212,12 +207,3 @@ A: 完全機能のトライアルが利用可能です。購入したライセ�
 - [Java でアニメーション付き PowerPoint を作成 – Aspose.Slides で PowerPoint チャートをアニメーション化](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Java で動的 PowerPoint を作成 – Aspose.Slides アニメーションタイプガイド](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java で PowerPoint 作成をマスターする：ステップバイステップガイド](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod prezentací PowerPointu s emotikony do PDF pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -147,11 +142,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svých projektec
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Neváhejte a prozkoumejte tyto zdroje, kde najdete podrobnější informace a podporu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

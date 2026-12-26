@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มไฮเปอร์ลิงก์ลงในข้อความในสไลด์ .NET โดยใช้ Aspose.Slides เพื่อการโต้ตอบที่ดีขึ้น
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ A: ปรับแต่งผ่าน `HyperlinkClick.Tooltip` คุณสม
 - **สนับสนุน:** [เข้าร่วมฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณมีอุปกรณ์ครบครันในการเพิ่มไฮเปอร์ลิงก์อย่างมีประสิทธิภาพ ทำให้การนำเสนอของคุณมีชีวิตชีวาและมีประโยชน์มากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

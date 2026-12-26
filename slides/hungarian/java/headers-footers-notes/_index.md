@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejlécek, láblécek és jegyzetek oktatóanyagai Aspose.Slides Java-hoz
 
 Sajátítsd el a prezentációk metaadatait részletes Aspose.Slides oktatóanyagainkkal, amelyek fejléceket, lábléceket és jegyzeteket tartalmaznak Java nyelven. Ezek a gyakorlati útmutatók bemutatják, hogyan hozhatsz létre professzionális prezentációkat fejlécek és láblécek konfigurálásával, diaszámok kezelésével és átfogó előadói jegyzetek programozott megvalósításával. Minden oktatóanyag működő Java kódpéldákat tartalmaz, amelyek bemutatják, hogyan valósíthatsz meg konzisztens kiegészítő tartalmat több dián, biztosítva, hogy a prezentációid minden szükséges kontextuális információt tartalmazzanak mind a közönség, mind az előadók számára.
@@ -47,11 +42,3 @@ Tanuld meg, hogyan kezelheted hatékonyan a fejléceket, lábléceket, diaszámo
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

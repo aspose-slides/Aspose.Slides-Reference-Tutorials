@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 中渲染帶有自訂字體的幻燈片縮圖
 
 ## 介紹
@@ -153,11 +148,3 @@ A：循環 `pres.Slides` 並將相同的渲染邏輯應用於每張投影片。
 - [免費試用](https://releases.aspose.com/slides/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

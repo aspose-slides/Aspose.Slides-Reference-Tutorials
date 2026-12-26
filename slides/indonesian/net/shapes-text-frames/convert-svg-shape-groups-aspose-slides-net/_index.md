@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ubah Presentasi Anda: Ubah Gambar SVG menjadi Grup Bentuk menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -30,7 +25,6 @@ Pastikan Anda telah menyiapkan hal-hal berikut sebelum memulai:
 ### Pustaka dan Ketergantungan yang Diperlukan
 - **Aspose.Slides untuk .NET**: Pustaka ini penting untuk memanipulasi file PowerPoint secara terprogram. Pastikan Anda memiliki versi 21.7 atau yang lebih baru.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Lingkungan pengembangan yang mendukung C# (misalnya, Visual Studio).
 - Pengetahuan dasar tentang pemrograman .NET.
@@ -150,11 +144,3 @@ Dengan mengonversi gambar SVG ke dalam kelompok bentuk menggunakan Aspose.Slides
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/net/).
 - **Pembelian dan Uji Coba Gratis**Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk informasi lebih lanjut tentang perolehan lisensi.
 - **Mendukung**: Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

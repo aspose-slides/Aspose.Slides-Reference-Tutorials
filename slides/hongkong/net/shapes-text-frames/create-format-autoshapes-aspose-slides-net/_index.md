@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中建立和格式化自選圖形：逐步指南
 
 ## 介紹
@@ -186,11 +181,3 @@ Aspose.Slides for .NET 可用於各種場景，例如：
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您應該能夠使用 Aspose.Slides for .NET 在 PowerPoint 簡報中建立和自訂自選圖形。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

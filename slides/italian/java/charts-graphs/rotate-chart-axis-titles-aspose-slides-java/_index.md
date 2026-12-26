@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per Java: una guida passo passo
 ## Introduzione
 Hai difficoltà con l'orientamento dei titoli degli assi dei grafici nelle tue presentazioni PowerPoint? Ruotare i titoli degli assi dei grafici può migliorare significativamente la leggibilità e l'aspetto estetico della tua presentazione. In questo tutorial, esploreremo come impostare l'angolo di rotazione per i titoli degli assi dei grafici utilizzando Aspose.Slides per Java, offrendoti un controllo preciso sui tuoi grafici di PowerPoint.
@@ -117,11 +112,3 @@ In questo tutorial, abbiamo spiegato come ruotare i titoli degli assi dei grafic
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 Speriamo che questa guida ti aiuti a padroneggiare l'arte di ruotare i titoli degli assi dei grafici in PowerPoint utilizzando Aspose.Slides per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

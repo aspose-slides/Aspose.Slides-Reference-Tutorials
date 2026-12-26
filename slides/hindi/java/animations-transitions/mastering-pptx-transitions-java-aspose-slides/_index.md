@@ -48,10 +48,6 @@ url: /hi/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Slides के साथ PPTX ट्रांज़िशन संशोधनों में महारत हासिल करना
 
 इस गाइड में आप सीखेंगे **Aspose Slides Maven डिपेंडेंसी कैसे जोड़ें** और फिर इसे **PPTX ट्रांज़िशन को प्रोग्रामेटिकली संशोधित करने** के लिए उपयोग करेंगे। चाहे आपको एनीमेशन टाइमिंग बदलनी हो, एक समान ट्रांज़िशन शैली लागू करनी हो, या CI/CD पाइपलाइन के लिए स्लाइड डेक्स को ऑटोमेट करना हो, नीचे दिए गए चरण आपको जावा‑आधारित वर्कफ़्लो में प्रत्येक स्लाइड इफ़ेक्ट पर पूर्ण नियंत्रण देंगे।
@@ -252,11 +248,3 @@ A: हाँ—ऑब्जेक्ट्स को तुरंत डिस�
 - [aspose slides maven डिपेंडेंसी: Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [उन्नत स्लाइड एनीमेशन Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Aspose.Slides का उपयोग करके जावा में एनीमेशन के साथ PPTX को HTML5 में कनवर्ट करें](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

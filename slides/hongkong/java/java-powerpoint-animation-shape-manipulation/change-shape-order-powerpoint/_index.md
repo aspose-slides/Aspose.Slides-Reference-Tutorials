@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中更改形狀順序
 
 ## 介紹
@@ -81,11 +75,3 @@ Aspose.Slides for Java 是一個 Java API，用於建立和操作 PowerPoint 簡
 您可以從 [Aspose.Slides for Java下載頁面](https://releases。aspose.com/).
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多文件？
 您可以找到有關 [Aspose.Slides for Java 文件頁面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

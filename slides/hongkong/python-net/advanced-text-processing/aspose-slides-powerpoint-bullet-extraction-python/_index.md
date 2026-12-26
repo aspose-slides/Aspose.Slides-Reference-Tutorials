@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 為 Python 開發人員掌握 PowerPoint 中的項目符號填滿格式擷取
 
 ## 介紹
@@ -171,11 +166,3 @@ A4：當然。 Aspose.Slides 允許根據需要設定和更新項目符號樣式
 
 **問題 5：使用此方法可以處理的投影片數量有限制嗎？**
 A5：實際限制取決於系統記憶體和效能，尤其是對於非常大的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

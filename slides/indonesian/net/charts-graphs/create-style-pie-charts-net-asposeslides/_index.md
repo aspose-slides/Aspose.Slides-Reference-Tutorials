@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Diagram Lingkaran dalam Presentasi .NET Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -241,11 +236,3 @@ Anda kini telah mempelajari cara membuat dan menyesuaikan diagram lingkaran dala
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides untuk .NET, pertimbangkan untuk mempelajari fitur tambahan seperti membuat jenis bagan lain atau mengintegrasikan elemen desain yang lebih kompleks ke dalam slide Anda.
 
 Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

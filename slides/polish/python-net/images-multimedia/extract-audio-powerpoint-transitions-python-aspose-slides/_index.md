@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić dźwięk z przejść slajdów programu PowerPoint za pomocą języka Python i Aspose.Slides
 
 ## Wstęp
@@ -174,11 +169,3 @@ Odwiedź ich oficjalną stronę [dokumentacja](https://reference.aspose.com/slid
 - **Wsparcie:** [Fora Aspose](https://forum.aspose.com/c/slides/11) 
 
 Rozpocznij przygodę z Aspose.Slides już dziś i odkryj pełen potencjał prezentacji PowerPoint w Pythonie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

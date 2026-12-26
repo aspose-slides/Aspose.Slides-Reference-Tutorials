@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите язык текста по умолчанию в Java PowerPoint
 
 ## Введение
@@ -74,11 +68,3 @@ finally {
 Да, Aspose.Slides для Java предоставляет API, поддерживающие интеграцию с популярными облачными платформами.
 ### Могу ли я оценить Aspose.Slides для Java перед покупкой?
 Да, вы можете получить бесплатную пробную версию Aspose.Slides для Java от [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

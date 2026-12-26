@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Template PowerPoint dan Pelaporan untuk Aspose.Slides Python
 
 Pelajari cara membuat solusi pelaporan yang canggih dengan tutorial templat Aspose.Slides kami untuk Python. Panduan terperinci ini menunjukkan cara membuat dan menggunakan templat PowerPoint, menerapkan pengikatan data, membuat presentasi dinamis, dan membuat sistem pelaporan otomatis secara terprogram. Setiap tutorial menyertakan contoh kode Python yang berfungsi untuk skenario pelaporan umum, yang membantu Anda membangun sistem pembuatan dokumen fleksibel yang menghasilkan laporan PowerPoint yang konsisten dan tampak profesional dari data aplikasi Anda.
@@ -26,11 +21,3 @@ Pelajari cara menggunakan Aspose.Slides untuk Python untuk mengotomatiskan pembu
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديد الخلايا المدمجة في جداول PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لتقييم الميزات في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة**:طلب ترخيص مؤقت للتقييم الموسع من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى مناقشات المجتمع أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ đường xu hướng trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ Đường xu hướng trong Java Slides: Hướng dẫn từng bước
 
@@ -198,11 +191,3 @@ Có, bạn có thể tùy chỉnh màn hình hiển thị phương trình đư�
 ### Làm thế nào tôi có thể truy cập thêm nhiều tài nguyên và ví dụ về Aspose.Slides cho Java?
 
 Bạn có thể truy cập các tài nguyên, tài liệu và ví dụ bổ sung cho Aspose.Slides cho Java trên [Trang web Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

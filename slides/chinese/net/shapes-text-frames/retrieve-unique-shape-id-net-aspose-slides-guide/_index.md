@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 中检索唯一形状 ID：分步指南
 
 ## 介绍
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过实施本指南，您现在可以使用 Aspose.Slides 在 .NET 应用程序中处理形状识别。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

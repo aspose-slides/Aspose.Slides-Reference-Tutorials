@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändra SmartArt-nodtext i PowerPoint med hjälp av Python och Aspose.Slides
 
 ## Introduktion
@@ -133,11 +128,3 @@ A: Utforska ytterligare funktioner som animationer, övergångar och multimediai
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Att implementera den här lösningen förbättrar inte bara dina PowerPoint-presentationer utan effektiviserar även innehållsuppdateringsprocessen, vilket sparar tid och ansträngning. Testa det idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

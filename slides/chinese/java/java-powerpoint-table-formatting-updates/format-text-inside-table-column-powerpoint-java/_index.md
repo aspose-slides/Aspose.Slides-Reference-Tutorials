@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中格式化表格列内的文本
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Slides 支持多种 PowerPoint 格式，确保与大多数版本兼容。
 您可以从 [Aspose 免费试用页面](https://releases。aspose.com/).
 ### 在哪里可以找到更多示例和文档？
 查看 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 以获得详细的示例和指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

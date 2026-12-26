@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Függőleges és vízszintes rajzsegédvonalak hozzáadása PowerPointban az Aspose.Slides és a Python használatával
 ## Bevezetés
 vizuálisan vonzó prezentációk létrehozása gyakran precíz igazítást és elrendezési beállításokat igényel. Az Aspose.Slides Pythonhoz segítségével programozottan adhatsz hozzá függőleges és vízszintes rajzsegédvonalakat a diákhoz, leegyszerűsítve a tervezési folyamatot. Ez az oktatóanyag végigvezet a funkció beállításán és használatán.
@@ -113,11 +108,3 @@ Most már tudja, hogyan adhat hozzá függőleges és vízszintes rajzsegédvona
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

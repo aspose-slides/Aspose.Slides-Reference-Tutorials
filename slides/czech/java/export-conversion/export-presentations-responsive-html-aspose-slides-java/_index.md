@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export prezentací PowerPointu do responzivního HTML pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -176,11 +171,3 @@ Pro další vylepšení vaší implementace prozkoumejte další možnosti přiz
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste připraveni začít exportovat své prezentace do responzivních formátů HTML. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg szabályalapú betűtípus-cserét prezentációkban az Aspose.Slides for Python használatával?
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Az útmutató követésével megtanultad, hogyan valósíthatsz meg szabályalap
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Készen állsz, hogy új készségeidet a gyakorlatban is alkalmazd? Kezdd el felfedezni az Aspose.Slides Pythonhoz készült verziójának teljes potenciálját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計量許可使用情況
-
 
 ## 介紹
 
@@ -122,11 +115,3 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員以
 
 ### 是否有一個 Aspose.Slides 支持和討論的論壇？
 是的，您可以在 Aspose.Slides 論壇上尋求支持並參與討論 [此連結](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

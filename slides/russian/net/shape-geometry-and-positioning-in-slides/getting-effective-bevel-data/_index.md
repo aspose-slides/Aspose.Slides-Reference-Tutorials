@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Раскрытие магии эффективного извлечения данных с помощью слайдов
 
 ## Введение
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 Да, вы можете приобрести Aspose.Slides для .NET [здесь](https://purchase.aspose.com/buy) чтобы разблокировать его премиум-функции для коммерческих проектов.
 ### Что делать, если у меня возникнут проблемы в ходе внедрения?
 Обратитесь за помощью к сообществу Aspose.Slides for .NET по адресу [форум поддержки](https://forum.aspose.com/c/slides/11) за быстрые и полезные решения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على إحداثيات موضع الجزء في شرائح Java
-
 
 ## مقدمة للحصول على إحداثيات موضع الجزء في شرائح Java
 
@@ -128,11 +121,3 @@ finally
 ### كيف يمكنني الحصول على مزيد من الدعم أو المساعدة مع Aspose.Slides لـ Java؟
 
 يمكنك الوصول إلى دعم وموارد إضافية على موقع Aspose الإلكتروني. يوفر الموقع منتديات ووثائق وخيارات دعم مميزة للمستخدمين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

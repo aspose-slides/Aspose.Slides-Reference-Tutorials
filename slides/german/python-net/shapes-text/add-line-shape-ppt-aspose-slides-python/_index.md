@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie PowerPoint-Folien mit Aspose.Slides für Python eine Linienform hinzu
 
 ### Einführung
@@ -149,11 +144,3 @@ Bereit, einen Schritt weiterzugehen? Versuchen Sie, diese Techniken in Ihren Pro
 - **Support-Forum**: https://forum.aspose.com/c/slides/11
 
 Mit Aspose.Slides für Python können Sie Ihre PowerPoint-Präsentationen effektiv automatisieren und optimieren. Integrieren Sie diese Techniken noch heute in Ihren Workflow!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

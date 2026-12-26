@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een aangepaste rootdirectoryclsid instellen in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -195,11 +190,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - **Gratis proefperiode**: [Probeer Aspose gratis](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

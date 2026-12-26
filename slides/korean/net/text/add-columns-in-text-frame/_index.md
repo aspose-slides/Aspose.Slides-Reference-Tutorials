@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 열 만들기
 
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 조작할 수 있는 강력한 기능을 제공합니다. 이 예제는 프레젠테이션에서 텍스트 열을 사용하는 방법을 보여주며, 여러 열에 걸쳐 텍스트가 흐르는 전문적인 슬라이드를 만들 수 있습니다. 텍스트 열은 뉴스레터 스타일 레이아웃, 비교 슬라이드 또는 열 배열이 필요한 콘텐츠를 만드는 데 특히 유용합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/add-columns-in-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1. NuGet 패키지 관리자를 통해 설치:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сжимать изображения в PowerPoint с помощью Aspose.Slides Python
 ## Оптимизируйте презентации PowerPoint, эффективно сжимая изображения
 ### Введение
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # В байтах
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя эти ресурсы, вы сможете углубить свои знания и эффективно использовать Aspose.Slides для Python для управления презентациями PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

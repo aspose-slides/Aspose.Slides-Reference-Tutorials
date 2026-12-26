@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como proteger PDFs com Aspose.Slides para Java: um guia de permissões de acesso
 
 ## Introdução
@@ -164,11 +159,3 @@ Para continuar explorando, considere experimentar configurações diferentes ou 
 - **Teste gratuito e licença temporária**: [Experimente o Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 
 Comece a proteger seus PDFs com confiança usando o Aspose.Slides para Java hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-shape-media-insertion/add-video-frame-web-source-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Video Frame from Web Source in PowerPoint
 
 ## Introduction
@@ -92,11 +86,3 @@ Absolutely! Aspose.Slides provides extensive options for customizing the appeara
 Aspose.Slides supports a wide range of PowerPoint versions, ensuring compatibility across different platforms.
 ### Where can I find more resources and support for Aspose.Slides?
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for assistance, documentation, and community support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

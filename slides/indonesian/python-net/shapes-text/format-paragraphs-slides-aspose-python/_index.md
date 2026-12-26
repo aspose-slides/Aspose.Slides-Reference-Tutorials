@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memformat Paragraf dalam Slide Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur lain yang dit
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan Aspose.Slides untuk Python, Anda dapat menyempurnakan presentasi Anda dengan format teks yang dinamis dan menarik secara visual. Cobalah menerapkan fitur-fitur ini hari ini untuk membawa kreasi slide Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

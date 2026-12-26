@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας μέσα σε κελιά πίνακα σε Java PowerPoint
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ try {
 Μπορείτε να ανατρέξετε στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) για πιο λεπτομερείς πληροφορίες και παραδείγματα.
 ### Πώς μπορώ να αγοράσω το Aspose.Slides για Java;
 Μπορείτε να το αγοράσετε από το [Ιστότοπος Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

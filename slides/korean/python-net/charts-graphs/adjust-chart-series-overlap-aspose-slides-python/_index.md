@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 시리즈 겹침 마스터하기
 
 **소개**
@@ -145,11 +140,3 @@ Python에서 Aspose.Slides를 사용하여 차트 시리즈 겹침을 조정하�
 - 무료 체험: [Aspose Slides 릴리스 다운로드](https://releases.aspose.com/slides/python-net/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

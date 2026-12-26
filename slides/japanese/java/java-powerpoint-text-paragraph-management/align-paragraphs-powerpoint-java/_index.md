@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointの段落を揃える
 
 ## 導入
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 Aspose.Slides は幅広い PowerPoint 形式をサポートし、異なるバージョン間の互換性を保証します。
 ### 購入前に Aspose.Slides を試すことはできますか?
 はい、無料試用版は以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

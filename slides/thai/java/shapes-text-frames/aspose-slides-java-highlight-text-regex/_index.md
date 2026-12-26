@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides Java: เน้นข้อความใน PowerPoint โดยใช้ Regex
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์นี้เกี่ยวกับวิธีการจัดการการนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java โดยการเน้นข้อความด้วยนิพจน์ทั่วไป (regex) บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการโหลดการนำเสนอ การคอมไพล์รูปแบบ regex การใช้รูปแบบดังกล่าวเพื่อเน้นข้อความในสไลด์ของคุณ และการบันทึกไฟล์ที่อัปเดตแล้ว โดยปฏิบัติตามคู่มือทีละขั้นตอนนี้ คุณจะได้รับข้อมูลเชิงลึกอันมีค่าเกี่ยวกับการปรับเปลี่ยนการนำเสนอโดยอัตโนมัติ
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าคุณจะพบว่าบทช่วยสอนนี้มีประโยชน์ เริ่มทดลองใช้ Aspose.Slides Java และค้นพบว่ามันจะเปลี่ยนแปลงเวิร์กโฟลว์ของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

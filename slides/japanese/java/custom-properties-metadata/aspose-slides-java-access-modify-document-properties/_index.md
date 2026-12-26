@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java でプレゼンテーション ドキュメントのプロパティにアクセスして変更する
 
 Aspose.Slides for Java を活用してプレゼンテーションのドキュメントプロパティを効果的に管理する方法を詳しく説明したガイドへようこそ。このチュートリアルは、経験豊富な開発者と初心者の両方を対象としており、プロジェクトで Aspose.Slides を活用するために必要なスキルを習得できます。
@@ -179,11 +174,3 @@ Aspose.Slides のより高度な機能を調べたり、他のシステムと統
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、Aspose.Slides for Java を使ってプレゼンテーションのドキュメントプロパティを操作できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

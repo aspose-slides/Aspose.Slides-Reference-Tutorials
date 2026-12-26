@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat obdélníkový tvar vyplněný obrázkem v PowerPointu pomocí Aspose.Slides pro .NET
 Vytváření vizuálně poutavých prezentací v PowerPointu je v dnešní digitální krajině zásadní, protože upoutání pozornosti publika může výrazně ovlivnit účinnost vašeho sdělení. Ať už se připravujete na obchodní schůzky nebo vzdělávací přednášky, přidání grafiky, jako jsou například tvary vyplněné obrázky, do snímků je může učinit poutavějšími a zapamatovatelnějšími. Tento tutoriál vás provede přidáním obdélníkového tvaru vyplněného obrázkem pomocí Aspose.Slides pro .NET.
 
@@ -136,11 +131,3 @@ Ano, nastavením `TileOffsetX`, `TileOffsetY`a další vlastnosti obkladů `IPic
 - [Bezplatná zkušební verze a dočasné licence](https://releases.aspose.com/slides/net/)
 
 Pro další podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

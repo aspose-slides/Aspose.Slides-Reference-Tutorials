@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alapértelmezett betűtípusok beállítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -154,11 +149,3 @@ V: Látogassa meg a [dokumentációs oldal](https://reference.aspose.com/slides/
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj prezentacje PowerPoint do formatu HTML5 za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -130,11 +125,3 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspo
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

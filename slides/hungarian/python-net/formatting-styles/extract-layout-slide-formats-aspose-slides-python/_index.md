@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Pythonban: Elrendezési diaformátumok kinyerése PowerPointból
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Fedezze fel a lehetőségeket az Aspose.Slides más rendszerekkel való integrá
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével felkészült leszel arra, hogy programozott hozzáféréssel és az elrendezési diaformátumok manipulálásával fejlesszd PowerPoint-bemutatóidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Slayt Küçük Resmi Oluşturma
-
 
 Aspose.Slides kullanarak .NET uygulamalarınızda slayt küçük resimleri oluşturmak istiyorsanız doğru yerdesiniz. Slayt küçük resimleri oluşturmak, özel PowerPoint görüntüleyicileri oluşturma veya sunumların görüntü önizlemelerini oluşturma gibi çeşitli senaryolarda değerli bir özellik olabilir. Bu kapsamlı kılavuzda, sizi adım adım süreçte yönlendireceğiz. Ön koşulları, ad alanlarını içe aktarmayı ve her örneği birden fazla adıma ayırmayı ele alacağız, böylece slayt küçük resmi oluşturmayı sorunsuz bir şekilde uygulamanızı kolaylaştıracağız.
 
@@ -119,11 +112,3 @@ A: Evet, parametreleri değiştirerek boyutları ayarlayabilirsiniz. `GetThumbna
 C: Evet, Aspose.Slides hem kişisel hem de ticari uygulamalar için sağlam bir çözümdür. Lisanslama ayrıntılarını Aspose web sitesinde bulabilirsiniz.
 
 Daha fazla yardım veya soru için lütfen şu adresi ziyaret edin: [Aspose.Slides Destek Forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

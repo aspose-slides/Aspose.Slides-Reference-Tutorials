@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakú alakzat létrehozása egyéni vonalformázással PowerPointban
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók programozott létrehozásához és módosításához. Ez a példa bemutatja, hogyan hozhat létre téglalap alakú alakzatot testreszabott vonalformázással, beleértve a vonalstílus, a szélesség, a szaggatott vonal mintázata és a szín beállítását. A mintakód létrehoz egy új bemutatót, hozzáad egy téglalapot az első diához, és speciális formázást alkalmaz az alakzat kitöltésére és körvonalára, így egy vizuálisan vonzó elemet hoz létre fehér kitöltéssel és kék szaggatott körvonallal.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/format-lines" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítse az Aspose.Slides for .NET programot az alábbi módszerek egyikével:
@@ -51,11 +40,3 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
 ## Dokumentációs linkek
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

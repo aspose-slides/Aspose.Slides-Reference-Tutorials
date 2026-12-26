@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint dia klónozási technikák
 
 ##  Bevezetés
@@ -57,11 +51,3 @@ Tanuld meg, hogyan klónozhatsz diákat prezentációk között Java nyelven az 
 Klónozd a diákat ugyanazon a prezentáción belül az Aspose.Slides for Java segítségével útmutatónkkal. Tökéletes azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék a PowerPoint-manipulációkat.
 ### [Dia klónozása a prezentáció végére](./clone-slide-end-within-same-presentation-powerpoint/)
 Tanuld meg, hogyan klónozhatsz egy diát egy prezentáció végére az Aspose.Slides for Java segítségével ezzel a lépésről lépésre szóló útmutatóval. Tökéletes Java fejlesztők számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

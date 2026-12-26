@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando o Font Fallback no Aspose.Slides para .NET: um guia completo
 
 ## Introdução
@@ -175,11 +170,3 @@ Para mais exploração:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este guia ajude você a lidar com fallbacks de fontes de forma eficaz em seus aplicativos .NET usando o Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

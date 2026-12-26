@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi Bentuk Dibuat Mudah dengan Aspose.Slides
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Jelajahi [dokumentasi](https://reference.aspose.com/slides/net/) dan mencari ban
 Ya, Anda bisa memperoleh lisensi [Di Sini](https://purchase.aspose.com/buy) untuk membuka potensi penuh Aspose.Slides.
 ### Bisakah saya mencoba Aspose.Slides sebelum membeli?
 Tentu saja! Manfaatkan [uji coba gratis](https://releases.aspose.com/) untuk merasakan kemampuan Aspose.Slides sebelum membuat komitmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

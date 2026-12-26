@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的检查密码示例
-
 
 ## Java 幻灯片中检查密码示例的介绍
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多文档？
 
 您可以在 Aspose 网站上找到有关 Aspose.Slides for Java 的全面文档 [这里](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

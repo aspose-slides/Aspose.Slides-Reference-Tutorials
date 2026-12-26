@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo Slide: Thêm và tùy chỉnh văn bản trong Slide .NET với Aspose.Slides
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Khám phá thêm bằng cách thử nghiệm với các thành phần slide khá
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).
 - **Tải xuống:** Truy cập phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/slides/net/).
 - **Mua và dùng thử:** Tìm hiểu thêm về các tùy chọn cấp phép và dùng thử miễn phí trên [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des nœuds enfants personnalisés dans SmartArt à l'aide de Java
 
 ## Introduction
@@ -87,11 +81,3 @@ Absolument ! Avec Aspose.Slides pour Java, vous pouvez personnaliser par progra
 Oui, vous pouvez trouver une documentation complète et accéder aux forums de support communautaire sur le site Web d'Aspose.
 ### Existe-t-il une version d'essai disponible pour Aspose.Slides pour Java ?
 Oui, vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides pour Java à partir du site Web pour explorer ses fonctionnalités et capacités avant de procéder à un achat. [ici](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

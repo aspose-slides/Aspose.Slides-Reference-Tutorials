@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 기본 프린터로 프레젠테이션 인쇄
 
 ## 소개
@@ -59,11 +53,3 @@ Aspose.Slides for .NET을 사용하면 기본 프린터로 프레젠테이션을
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 테스트 및 평가를 위해.
 ### Aspose.Slides 커뮤니티에 도움을 요청하거나 연결하려면 어떻게 해야 하나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 질문을 하고, 통찰력을 공유하고, 다른 개발자들과 소통하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

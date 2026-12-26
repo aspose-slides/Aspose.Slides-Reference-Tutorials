@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη εφέ σκιάς σε σχήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 ## Εισαγωγή
 Βελτιώστε τις παρουσιάσεις σας στο PowerPoint προσθέτοντας οπτικά ελκυστικά εφέ σκιάς σε σχήματα χρησιμοποιώντας την Python και την ισχυρή βιβλιοθήκη Aspose.Slides. Αυτό το σεμινάριο θα σας καθοδηγήσει στην εφαρμογή δυναμικών σκιών μέσω προγραμματισμού, βελτιώνοντας τόσο την αισθητική όσο και την αλληλεπίδραση.
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

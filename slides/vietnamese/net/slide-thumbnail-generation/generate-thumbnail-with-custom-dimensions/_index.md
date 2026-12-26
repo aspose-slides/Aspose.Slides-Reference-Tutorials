@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ trong Slides với kích thước tùy chỉnh
-
 
 Tạo hình ảnh thu nhỏ tùy chỉnh cho bài thuyết trình PowerPoint của bạn có thể là một tài sản có giá trị, cho dù bạn đang xây dựng một ứng dụng tương tác, nâng cao trải nghiệm người dùng hay tối ưu hóa nội dung cho nhiều nền tảng khác nhau. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hình ảnh thu nhỏ tùy chỉnh từ bài thuyết trình PowerPoint bằng thư viện Aspose.Slides for .NET. Thư viện mạnh mẽ này cho phép bạn thao tác, chuyển đổi và nâng cao các tệp PowerPoint theo chương trình trong các ứng dụng .NET.
 
@@ -123,11 +116,3 @@ Mặc dù một số kiến thức về lập trình .NET sẽ có ích, Aspose.
 
 ### Có hỗ trợ kỹ thuật cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể truy cập hỗ trợ kỹ thuật và diễn đàn cộng đồng [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

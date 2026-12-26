@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień kolejność kształtów w programie PowerPoint
 
 ## Wstęp
@@ -81,11 +75,3 @@ Tak, Aspose.Slides for Java obsługuje formaty PPT, PPTX i inne formaty PowerPoi
 Darmową wersję próbną możesz pobrać ze strony [Strona pobierania Aspose.Slides dla Java](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Slides dla Java?
 Szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Slides dla języka Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте цвета серий диаграмм PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -194,11 +189,3 @@ A4: Используйте цикл для динамического добав
 
 **В5: Что делать, если данные моей диаграммы поступают из внешнего источника, например из базы данных?**
 A5: Интегрируйте Aspose.Slides с коннекторами баз данных Python (например, SQLAlchemy, PyODBC) для извлечения и вставки данных непосредственно в диаграммы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

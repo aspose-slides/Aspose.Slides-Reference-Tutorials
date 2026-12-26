@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 프레젠테이션의 모양에 애니메이션을 적용하는 단계별 가이드
 
 ## 소개
@@ -184,11 +179,3 @@ Python용 Aspose.Slides의 기능을 더욱 자세히 알아보려면 라이브�
    이 기능은 프로그래밍 방식으로 슬라이드를 만들고 애니메이션을 적용하는 데 필요한 광범위한 기능을 제공합니다.
 5. **Python용 Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
    방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-net/) 포괄적인 가이드와 예시를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

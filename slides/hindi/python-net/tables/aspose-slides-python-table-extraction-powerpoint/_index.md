@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint से तालिका मान निकालें
 
 ## परिचय
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides Python का उपयोग करके अपने PowerPoint प्रस्तुतियों से मूल्यवान डेटा को कुशलतापूर्वक प्रबंधित और निकाल सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

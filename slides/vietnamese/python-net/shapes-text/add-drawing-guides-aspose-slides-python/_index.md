@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm hướng dẫn vẽ theo chiều dọc và chiều ngang trong PowerPoint bằng Aspose.Slides & Python
 ## Giới thiệu
 Việc tạo các bài thuyết trình hấp dẫn về mặt thị giác thường đòi hỏi phải căn chỉnh chính xác và điều chỉnh bố cục. Với Aspose.Slides for Python, bạn có thể lập trình thêm các đường dẫn vẽ theo chiều dọc và chiều ngang vào các slide của mình, giúp đơn giản hóa quy trình thiết kế. Hướng dẫn này sẽ hướng dẫn bạn thiết lập và sử dụng tính năng này.
@@ -113,11 +108,3 @@ Bây giờ bạn đã biết cách thêm các đường dẫn vẽ theo chiều 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

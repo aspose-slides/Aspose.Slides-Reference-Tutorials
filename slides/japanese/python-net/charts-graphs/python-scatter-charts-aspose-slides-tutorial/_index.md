@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonとAspose.Slidesを使用してPowerPointで散布図を作成およびカスタマイズする方法
 
 データに基づく洞察を効果的に伝えるには、視覚的に魅力的なプレゼンテーションの作成が不可欠です。データビジュアライゼーションの普及に伴い、散布図などの動的なグラフをプレゼンテーションに組み込むことが、Aspose.Slides for Pythonなどのツールを使用することで、かつてないほど容易になりました。このチュートリアルでは、Pythonを使ってPowerPointプレゼンテーションで散布図を作成およびカスタマイズする方法を説明します。
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルに従えば、Aspose.Slides を使って Python でダイナミックで視覚的に魅力的なプレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinkmanipulatie
-
 
 ## Invoering:
 
@@ -35,11 +28,3 @@ Leer hoe u hyperlinks toevoegt aan dia's in PowerPoint met Aspose.Slides voor .N
 Leer hoe u hyperlinks in presentaties effectief kunt beheren met Aspose.Slides voor .NET. Automatiseer taken, maak interactieve menu's en verbeter de gebruikersbetrokkenheid.
 ### [Veranderlijke hyperlinkcreatie](./mutable-hyperlink/)
 Leer hoe u veranderlijke hyperlinks kunt maken met Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode voor dynamische presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

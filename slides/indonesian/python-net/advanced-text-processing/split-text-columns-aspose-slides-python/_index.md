@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membagi Teks ke dalam Kolom Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah
 
 Selamat datang di panduan lengkap ini tentang mengotomatiskan proses pemisahan teks menjadi beberapa kolom dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Tutorial ini dirancang untuk pengembang berpengalaman dan pendatang baru, memandu Anda memanfaatkan Aspose.Slides untuk mengubah bingkai teks secara efisien.
@@ -140,11 +135,3 @@ Siap menerapkan solusi ini? Cobalah dan lihat perbedaannya dalam alur kerja Anda
 - **Uji Coba Gratis:** Mulailah dengan evaluasi di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara:** Minta lisensi Anda [Di Sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** Bergabunglah dalam diskusi komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

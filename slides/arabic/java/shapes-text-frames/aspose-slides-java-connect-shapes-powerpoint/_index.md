@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides في Java: ربط الأشكال في PowerPoint
 
 **مقدمة**
@@ -156,11 +151,3 @@ A5: تأكد من صحة مسار الملف وتحقق من وجود أي مش�
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تنزيلات Aspose](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول عليه عبر [هذا الرابط](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:احصل على المساعدة من المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

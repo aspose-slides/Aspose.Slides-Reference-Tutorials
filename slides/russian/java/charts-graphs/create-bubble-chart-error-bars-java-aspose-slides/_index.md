@@ -50,11 +50,6 @@ url: /ru/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как инициализировать презентацию Aspose Slides и создать пузырчатую диаграмму с пользовательскими линиями ошибок в Java
 
 ## Введение
@@ -323,12 +318,3 @@ In this tutorial, you learned how to **initialize presentation aspose slides**, 
 - [Как создать пузырчатые диаграммы в PowerPoint с помощью Aspose.Slides for Java (Учебник)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Создать диаграмму в Java с Aspose.Slides – Добавление и проверка диаграмм](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Как создать диаграмму в Java с Aspose.Slides: Полное руководство](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

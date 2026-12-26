@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でチャートシリーズをアニメーション化する
-
 
 アニメーショングラフでプレゼンテーションに華やかさを加えたいと思いませんか？Aspose.Slides for .NET を使えば、グラフに躍動感を与えることができます。このステップバイステップガイドでは、Aspose.Slides for .NET を使ってグラフ内の系列にアニメーションを設定する方法をご紹介します。実際に操作を始める前に、前提条件を確認しましょう。
 
@@ -31,7 +24,6 @@ Aspose.Slides for .NETライブラリがインストールされていること�
 アニメーション化する既存のグラフを含む PowerPoint プレゼンテーション (PPTX) を準備します。
 
 前提条件が満たされたので、チャート シリーズをアニメーション化するプロセスを一連の手順に分解してみましょう。
-
 
 ## ステップ1: 必要な名前空間をインポートする
 
@@ -117,11 +109,3 @@ Aspose.Slides for .NET は、PowerPoint 2007 以降を含むさまざまな Powe
 
 ### Aspose.Slides for .NET のライセンスはどこで購入できますか?
 Aspose.Slides for .NETのライセンスは購入ページから取得できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

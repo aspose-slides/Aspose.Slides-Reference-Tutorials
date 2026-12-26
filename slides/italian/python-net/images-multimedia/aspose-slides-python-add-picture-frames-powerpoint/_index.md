@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere e formattare cornici per immagini in PowerPoint utilizzando la libreria Python Aspose.Slides
 
 ## Introduzione
@@ -196,11 +191,3 @@ Congratulazioni per aver padroneggiato l'arte di aggiungere e formattare cornici
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/slides/python-net/).
 - **Acquistare**: Considerare l'acquisto di una licenza per un utilizzo esteso su [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Prova Aspose.Slides con la versione di prova gratuita o la licenza temporanea.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

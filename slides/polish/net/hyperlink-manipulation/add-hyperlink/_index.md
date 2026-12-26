@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie hiperłączy do slajdów w .NET przy użyciu Aspose.Slides
-
 
 świecie prezentacji cyfrowych interaktywność jest kluczowa. Dodawanie hiperłączy do slajdów może sprawić, że prezentacja będzie bardziej angażująca i pouczająca. Aspose.Slides for .NET to potężna biblioteka, która umożliwia programowe tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint. W tym samouczku pokażemy, jak dodawać hiperłącza do slajdów za pomocą Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides oferuje szeroką gamę interaktywnych funkcji, w tym przyciski akc
 ### 5. Czy Aspose.Slides jest dostępny dla innych języków programowania?
 
 Tak, Aspose.Slides jest dostępny dla różnych języków programowania, w tym Java i Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

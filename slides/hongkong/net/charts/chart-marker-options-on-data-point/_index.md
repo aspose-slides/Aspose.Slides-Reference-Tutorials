@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 折線圖中自訂圖片標記
 
 Aspose.Slides for .NET 提供了以程式設計方式建立功能豐富的 PowerPoint 簡報的全面功能。此範例示範如何使用自訂影像標記建立折線圖，使您可以使用品牌或有意義的影像而不是標準標記來增強資料視覺化。該庫提供對圖表元素的完全控制，使開發人員能夠以最少的努力創建專業的簡報。
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## 其他資源
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

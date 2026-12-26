@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo alternar filas y columnas de gráficos en Aspose.Slides .NET: una guía experta para una mejor visualización de datos
 
 ## Introducción
@@ -184,11 +179,3 @@ Cambiar filas y columnas en gráficos con Aspose.Slides para .NET es una forma e
 - **Prueba gratuita**: [Comience su prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de la comunidad de Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

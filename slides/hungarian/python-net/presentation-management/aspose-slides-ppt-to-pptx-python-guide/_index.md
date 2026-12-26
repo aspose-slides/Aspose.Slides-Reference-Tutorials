@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása PPTX-be Pythonban az Aspose.Slides használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -113,11 +108,3 @@ Fedezd fel az Aspose.Slides további funkcióit, vagy próbáld meg integrálni 
 - **Dokumentáció**Részletes útmutatók itt: [Aspose Diák dokumentáció](https://reference.aspose.com/slides/python-net/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások oldala](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás és licencelés**További információ az ideiglenes engedély megvásárlásáról vagy beszerzéséről a következő címen található: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất với Phông chữ Fallback trong Java PowerPoint
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Phông chữ dự phòng là phông chữ thay thế được sử dụng khi ph
 Có, bạn có thể thêm nhiều quy tắc dự phòng để xử lý nhiều phông chữ và phạm vi Unicode khác nhau.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

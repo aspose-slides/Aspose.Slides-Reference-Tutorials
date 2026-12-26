@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κλωνοποίηση διαφανειών PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Πώς να κλωνοποιήσετε μια διαφάνεια από μια παρουσίαση σε μια άλλη με το Aspose.Slides σε Python
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 - **Υποστήριξη**: [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Κατακτώντας αυτές τις τεχνικές, θα βελτιώσετε την ικανότητά σας να διαχειρίζεστε παρουσιάσεις αποτελεσματικά και με ακρίβεια. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

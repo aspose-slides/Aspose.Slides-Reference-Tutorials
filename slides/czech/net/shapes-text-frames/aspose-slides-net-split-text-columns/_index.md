@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rozdělení textu do sloupců pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -138,11 +133,3 @@ Dodržováním tohoto návodu jste se naučili, jak rozdělit text do sloupců v
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a zvládnutí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

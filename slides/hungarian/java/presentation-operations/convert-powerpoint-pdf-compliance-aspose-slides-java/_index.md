@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PowerPoint fájlokat PDF-be, speciális megfelelőséggel, az Aspose.Slides Java használatával
 
 A mai digitális környezetben elengedhetetlen a PowerPoint-bemutatók (PPTX) univerzálisan hozzáférhető PDF formátumba konvertálása. Akár a megfelelőségről, akár a platformok közötti kompatibilitásról van szó, ez az útmutató bemutatja, hogyan használhatja az Aspose.Slides for Java programot a PPTX fájlok kompatibilis PDF formátumba konvertálásához.
@@ -171,11 +166,3 @@ Most már megtanultad, hogyan konvertálhatsz PowerPoint prezentációkat PDF f�
 - **Ingyenes próbaverzió**https://releases.aspose.com/slides/java/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
 - **Támogatás**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

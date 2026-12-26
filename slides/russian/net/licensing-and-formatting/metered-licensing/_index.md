@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование измеренного лицензирования
-
 
 ## Введение
 
@@ -122,11 +115,3 @@ Aspose.Slides for .NET — мощная библиотека, которая п�
 
 ### Существует ли форум для поддержки и обсуждений Aspose.Slides?
 Да, вы можете найти поддержку и принять участие в обсуждениях на форуме Aspose.Slides по адресу [эта ссылка](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

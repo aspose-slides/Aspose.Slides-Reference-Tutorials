@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint のテキスト配置と書式設定
 
 ## 導入
@@ -53,11 +47,3 @@ Aspose.Slides for Javaを使用して、PowerPointプレゼンテーション内
 Aspose.Slidesを使用して、Java PowerPointプレゼンテーションのSmartArtノードからテキストを抽出する方法を学びましょう。開発者向けの簡単なステップバイステップガイドです。
 ### [Java PowerPointで正規表現を使用してテキストを強調表示する](./highlight-text-using-regex-java-powerpoint/)
 Aspose.Slides for Java を使って、PowerPoint で正規表現パターンを使ってテキストを強調表示する方法を学びましょう。プレゼンテーションをダイナミックに強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

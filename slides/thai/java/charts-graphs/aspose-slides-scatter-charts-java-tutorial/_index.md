@@ -44,11 +44,6 @@ url: /th/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งแผนภูมิกระจาย Aspose ใน Java
 
 ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีการปรับแต่งแผนภูมิ** — โดยเฉพาะแผนภูมิกระจาย — โดยใช้ไลบรารี Aspose.Slides for Java ที่ทรงพลัง เราจะเดินผ่านการตั้งค่าโครงการ การสร้างแผนภูมิกระจาย การปรับแต่งประเภทซีรีส์และเครื่องหมาย แล้วบันทึกงานนำเสนอในที่สุด เมื่อเสร็จสิ้น คุณจะสามารถสร้างแผนภูมิกระจายที่ดูเป็นมืออาชีพโดยอัตโนมัติและปรับแต่งรายละเอียดภาพทุกอย่างให้ตรงกับแบรนด์หรือความต้องการรายงานของคุณ
@@ -229,17 +224,8 @@ A: Aspose.Slides รองรับเอฟเฟกต์การเคลื
 **ทดสอบกับ:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างและปรับแต่งแผนภูมิ PowerPoint ใน Java ด้วย Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [วิธีสร้างแผนภูมิบับเบิลใน PowerPoint ด้วย Aspose.Slides for Java (บทแนะนำ)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [สร้างและปรับแต่งแผนภูมิพร้อมเส้นแนวโน้มใน Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

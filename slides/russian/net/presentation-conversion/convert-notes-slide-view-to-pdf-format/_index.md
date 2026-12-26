@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать слайд-шоу заметок в формат PDF
-
 
 В этом подробном руководстве мы проведем вас через процесс конвертации Notes Slide View в формат PDF с помощью Aspose.Slides для .NET. Вы найдете подробные инструкции и фрагменты кода для выполнения этой задачи без усилий.
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 Вы можете изучить дополнительные руководства и примеры на [Документация API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
 
 Теперь, когда вы успешно преобразовали Notes Slide View в формат PDF, вы можете изучить больше функций и возможностей Aspose.Slides для .NET для улучшения задач автоматизации PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

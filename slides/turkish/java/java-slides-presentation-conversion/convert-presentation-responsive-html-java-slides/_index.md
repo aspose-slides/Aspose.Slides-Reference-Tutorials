@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunumu Duyarlı HTML'ye Dönüştürme
-
 
 ## Java Slaytlarında Sunumu Duyarlı HTML'ye Dönüştürmeye Giriş
 
@@ -116,11 +109,3 @@ Kesinlikle! Aspose.Slides, toplu işleme için güçlü özellikler sunarak, bir
 ### Sunumları başka formatlara da dönüştürebilir miyim?
 
 Evet, Aspose.Slides PDF, resimler ve daha fazlası dahil olmak üzere çok çeşitli çıktı biçimlerini destekler. Ek dönüştürme seçenekleri için belgeleri inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

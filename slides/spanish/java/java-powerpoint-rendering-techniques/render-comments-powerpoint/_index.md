@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representar comentarios en PowerPoint
 
 ## Introducción
@@ -80,11 +74,3 @@ Sí, además de PNG, puedes representar comentarios en otros formatos de imagen 
 Sí, al utilizar Aspose.Slides, puedes representar comentarios en imágenes sin abrir la aplicación PowerPoint.
 ### ¿Hay alguna forma de representar comentarios directamente en un documento PDF?
 Sí, Aspose.Slides proporciona una funcionalidad para representar comentarios directamente en documentos PDF, lo que permite una integración perfecta en su flujo de trabajo de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

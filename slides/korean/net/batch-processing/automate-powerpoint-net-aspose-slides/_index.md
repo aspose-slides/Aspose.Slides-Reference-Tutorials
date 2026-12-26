@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint 자동화 마스터하기: Aspose.Slides를 사용한 로드 및 애니메이션
 
 ## 소개
@@ -161,11 +156,3 @@ A5: 공식 탐색 [Aspose.Slides 문서](https://reference.aspose.com/slides/net
 - **지원하다**: [슬라이드를 위한 Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 자동화를 즐겨보세요! Aspose.Slides의 가능성을 탐색하고 프로그래밍 방식으로 프레젠테이션에 생동감을 불어넣으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

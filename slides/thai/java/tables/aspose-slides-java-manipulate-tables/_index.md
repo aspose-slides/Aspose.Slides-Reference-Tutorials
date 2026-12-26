@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการตารางหลักในงานนำเสนอ Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ pres.save(outputDir + "ModifiedTestTable_out.pptx", SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะเริ่มปรับปรุงการนำเสนอของคุณด้วย Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

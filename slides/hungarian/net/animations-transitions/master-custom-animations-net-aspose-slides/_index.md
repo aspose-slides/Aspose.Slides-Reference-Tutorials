@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni animációs effektek elsajátítása prezentációkban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Ebben az oktatóanyagban megtanultad, hogyan valósíthatsz meg különféle egy
 - [Letöltés](https://releases.aspose.com/slides/net/)
 - [Vásárlás](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

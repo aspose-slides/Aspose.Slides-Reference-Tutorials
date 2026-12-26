@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 中的普通圖表
-
 
 ## Java 投影片中的普通圖表簡介
 
@@ -248,11 +241,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### 如何將圖表儲存為不同的文件格式？
 
 若要將圖表儲存為不同的檔案格式，請變更 `SaveFormat` 參數 `pres.save()` 方法轉換為所需的格式（例如 PDF、PNG、JPEG）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل مسارات الهندسة في أشكال PowerPoint باستخدام Aspose.Slides
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لتعديل عروض PowerPoint التقديمية برمجيًا، بما في ذلك معالجة متقدمة للأشكال. يوضح هذا المثال كيفية إنشاء أشكال مخصصة عن طريق تعديل مسار هندسة شكل موجود - وتحديدًا عن طريق إزالة جزء من شكل قلب لإنشاء شكل فريد.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. التثبيت عبر مدير حزمة NuGet:
@@ -52,11 +41,3 @@
 ## موارد التوثيق
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

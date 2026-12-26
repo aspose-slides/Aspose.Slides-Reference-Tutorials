@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับเปลี่ยนคุณสมบัติการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ A: Aspose.Slides รองรับชุดคุณสมบัติในต
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างระบบอัตโนมัติและเพิ่มประสิทธิภาพการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

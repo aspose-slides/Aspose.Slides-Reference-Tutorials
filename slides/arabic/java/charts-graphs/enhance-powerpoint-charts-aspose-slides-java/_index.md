@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين مخططات PowerPoint: تخصيص الخطوط والمحاور باستخدام Aspose.Slides لـ Java
 
 يُعد إنشاء مخططات بيانية جذابة بصريًا أمرًا بالغ الأهمية عند عرض البيانات، ولكن من المهم بنفس القدر أن تكون سهلة القراءة وتنقل الرسالة المقصودة بدقة. **Aspose.Slides لـ Java**يمكنك بسهولة تخصيص مخططاتك في عروض PowerPoint التقديمية عن طريق تعديل أحجام خطوط العناوين وضبط قيم المحاور. سيرشدك هذا البرنامج التعليمي إلى تحسين جمالية المخططات باستخدام هذه الميزات.
@@ -184,11 +179,3 @@ try {
 - منتدى الدعم: [دعم Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 نشجعك على تجربة هذه الميزات واستكشاف المزيد من التحسينات التي يقدمها Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

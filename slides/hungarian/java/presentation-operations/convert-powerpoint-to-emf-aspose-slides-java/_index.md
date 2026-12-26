@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhat PowerPoint diákat EMF formátumba az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Fedezze fel az Aspose.Slides további funkcióit, például a teljes prezentáci
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje utazását az Aspose.Slides Java-val, és emelje prezentációkezelési képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

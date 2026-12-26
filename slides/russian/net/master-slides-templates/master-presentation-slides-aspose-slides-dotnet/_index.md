@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер слайдов презентации с Aspose.Slides для .NET
 
 ## Создание и настройка слайдов презентации с помощью Aspose.Slides для .NET
@@ -185,11 +180,3 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 - **[Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)**
 
 Воспользуйтесь возможностями Aspose.Slides для .NET и измените свой подход к созданию презентаций уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

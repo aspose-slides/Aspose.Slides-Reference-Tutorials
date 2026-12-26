@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quy tắc tô sáng và dự phòng văn bản PowerPoint Java
-
 
 ## Giới thiệu
 
@@ -34,11 +27,3 @@ Bằng cách làm theo các hướng dẫn này, bạn sẽ được trang bị 
 Tìm hiểu cách làm nổi bật văn bản trong PowerPoint bằng Aspose.Slides for Java. Tự động hóa và cải thiện bài thuyết trình một cách dễ dàng với hướng dẫn chi tiết của chúng tôi.
 ### [Bộ sưu tập quy tắc dự phòng trong Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Tìm hiểu cách quản lý các quy tắc dự phòng phông chữ trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Nâng cao khả năng tương thích trên nhiều thiết bị một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

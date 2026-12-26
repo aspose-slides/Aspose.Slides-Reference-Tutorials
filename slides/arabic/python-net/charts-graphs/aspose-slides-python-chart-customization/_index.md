@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص المخططات باستخدام Aspose.Slides لـ Python: سلسلة إخفاء المعلومات والتنسيق
 
 ## مقدمة
@@ -207,11 +202,3 @@ def customize_series_style():
 - **تحسين الموارد**:تأكد من أن الكود الخاص بك قادر على التعامل مع مجموعات البيانات الكبيرة دون حدوث مشكلات في الأداء.
 - **معالجة الأخطاء**:تنفيذ معالجة الأخطاء لإدارة المشكلات المحتملة المتعلقة بالوصول إلى الملفات أو معالجة البيانات.
 - **قابلية التوسع**:قم بتصميم البرامج النصية الخاصة بك لتكون قابلة للتطوير لتلبية الاحتياجات المستقبلية، مثل تخصيصات المخططات الإضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby prezentací s Aspose.Slides v Javě: Přidávání tvarů a správa adresářů
 
 Vítejte u vašeho komplexního průvodce používáním Aspose.Slides pro Javu! Pokud máte potíže s programovou tvorbou prezentací nebo efektivní správou adresářů, tento tutoriál vám ukáže, jak přidávat tvary, jako jsou elipsy, do snímků a zároveň zajistit bezproblémové zpracování adresářů. Po dokončení tohoto průvodce zvládnete používat Aspose.Slides v Javě a vylepšíte si tak pracovní postup tvorby prezentací.
@@ -214,11 +209,3 @@ Optimalizace používání Aspose.Slides v Javě je klíčová:
 V tomto tutoriálu jste zvládli, jak vytvářet adresáře, pokud neexistují, a přidávat elipsovité tvary do snímků prezentace pomocí Aspose.Slides pro Javu. Tyto dovednosti mohou výrazně vylepšit způsob, jakým automatizujete a spravujete prezentace. 
 
 Další kroky? Zkuste tyto funkce integrovat do většího projektu nebo prozkoumejte pokročilejší možnosti Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

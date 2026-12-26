@@ -67,11 +67,6 @@ url: /th/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิใน .NET ด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -362,17 +357,8 @@ A: ไม่, wrapper .NET ของ Aspose.Slides for Java จะจัดก�
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีฝังแผนภูมิในงานนำเสนอ .NET ด้วย Aspose.Slides เพื่อการแสดงข้อมูลที่มีประสิทธิภาพ](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [วิธีดึงประเภทแหล่งข้อมูลแผนภูมิด้วย Aspose.Slides สำหรับ .NET - แผนภูมิและกราฟ](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [การสร้างและจัดการ Series ของแผนภูมิด้วย Aspose.Slides .NET เพื่อการแสดงข้อมูลที่มีประสิทธิภาพ](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

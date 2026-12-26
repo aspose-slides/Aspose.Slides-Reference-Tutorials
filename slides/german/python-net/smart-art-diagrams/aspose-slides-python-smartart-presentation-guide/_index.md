@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie SmartArt in PowerPoint mit Aspose.Slides für Python
 ## Einführung
 PowerPoint ist ein wichtiges Werkzeug in der Geschäftskommunikation und ermöglicht die visuelle Präsentation von Ideen. Die Erstellung ansprechender Folien kann jedoch zeitaufwändig sein. **Aspose.Slides für Python** vereinfacht diesen Prozess, indem es Ihre Folienerstellung mit SmartArt-Formen automatisiert und verbessert.
@@ -181,11 +176,3 @@ A5: Verwenden Sie Try-Except-Blöcke, um Ausnahmen während des Erstellungsproze
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

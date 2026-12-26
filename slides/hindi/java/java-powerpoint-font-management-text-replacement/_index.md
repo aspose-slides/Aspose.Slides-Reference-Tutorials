@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट फ़ॉन्ट प्रबंधन और पाठ प्रतिस्थापन
 
 ## परिचय
@@ -43,11 +37,3 @@ Aspose.Slides के साथ Java PowerPoint प्रस्तुतियो
 Aspose.Slides के साथ Java का उपयोग करके PowerPoint प्रस्तुतियों में फ़ॉन्ट को आसानी से बदलें। सहज फ़ॉन्ट परिवर्तन प्रक्रिया के लिए हमारी विस्तृत मार्गदर्शिका का पालन करें।
 ### [जावा का उपयोग करके PowerPoint में टेक्स्ट बदलें](./replace-text-powerpoint-java/)
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में टेक्स्ट को बदलने का तरीका जानें। अपनी प्रस्तुति अपडेट को स्वचालित करने के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

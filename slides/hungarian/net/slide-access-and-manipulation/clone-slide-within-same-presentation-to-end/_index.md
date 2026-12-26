@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia duplikálása a meglévő prezentáció végére
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -104,11 +97,3 @@ Igen, az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a PPT
 ### Módosíthatom a dia tartalmát az Aspose.Slides segítségével?
 
 Abszolút! Az Aspose.Slides nemcsak a diák másolását teszi lehetővé, hanem a tartalmuk, például a szöveg, képek, alakzatok és animációk programozott kezelését is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh Blob vào bài thuyết trình trong Java Slides
-
 
 ## Giới thiệu về Thêm hình ảnh Blob vào bài thuyết trình trong Java Slides
 
@@ -141,11 +134,3 @@ Bạn có thể điều chỉnh vị trí và kích thước của hình ảnh B
 ### Aspose.Slides có phù hợp với các tác vụ tự động hóa nâng cao của PowerPoint không?
 
 Chắc chắn rồi! Aspose.Slides cung cấp các khả năng nâng cao để tự động hóa PowerPoint, bao gồm tạo slide, chỉnh sửa và trích xuất dữ liệu. Đây là một công cụ mạnh mẽ để sắp xếp hợp lý các tác vụ liên quan đến PowerPoint của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

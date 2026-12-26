@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enhance Your PowerPoint Presentations: Add Charts and Custom Lines Using Aspose.Slides
 ## How to Add Charts and Custom Lines to PowerPoint Presentations with Aspose.Slides for Python
 Welcome to this comprehensive guide where we'll explore how you can transform your PowerPoint presentations by adding charts and custom lines using Aspose.Slides for Python. Whether you're a data analyst, business professional, or educator, enhancing presentations with visual elements like charts is crucial for effective communication. In this tutorial, you’ll learn the step-by-step process to add clustered column charts and customize them with additional graphical features in your slides.
@@ -187,11 +182,3 @@ In this tutorial, we’ve covered how to add charts and custom lines to PowerPoi
 - **Download:** Get started with Aspose.Slides via [Python Releases](https://releases.aspose.com/slides/python-net/).
 - **Purchase:** Buy a license for full access to all features at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial:** Access a limited version without purchase through the [Free Trial Page](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

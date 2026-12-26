@@ -55,11 +55,6 @@ url: /hi/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint को ट्रांज़िशन के साथ Aspose.Slides for Java का उपयोग करके सहेजें
 
 एक परिष्कृत डेक बनाना अक्सर सिर्फ बेहतरीन सामग्री से अधिक की मांग करता है – आप चाहते हैं कि स्लाइड परिवर्तन सुगम हों जो दर्शकों को व्यस्त रखें। **Aspose Slides Maven dependency का उपयोग करके**, आप प्रोग्रामेटिक रूप से ट्रांज़िशन के साथ PowerPoint सहेज सकते हैं, स्लाइड परिवर्तन को स्वचालित कर सकते हैं, और बड़े पैमाने पर डायनेमिक PowerPoint प्रस्तुतियां बना सकते हैं। इस ट्यूटोरियल में आप सीखेंगे कि लाइब्रेरी कैसे सेटअप करें, विभिन्न ट्रांज़िशन इफ़ेक्ट्स कैसे लागू करें, और अंत में प्रस्तुति को कैसे सहेजें।
@@ -232,12 +227,3 @@ A7: बिल्कुल – Aspose.Slides लेगेसी `.ppt` और आ
 - [Java में प्रोग्रामेटिक रूप से प्रस्तुति बनाएं - Aspose.Slides के साथ PowerPoint ट्रांज़िशन ऑटोमेट करें](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Java में Aspose.Slides के साथ PowerPoint शैप्स में महारत: डायनेमिक प्रस्तुतियों के लिए शैप्स बनाएं और कनेक्ट करें](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Java में उन्नत स्लाइड एनीमेशन में महारत हासिल करें](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подсчет и удаление кадров объектов OLE с помощью Aspose.Slides для Python
 
 В современном цифровом ландшафте эффективное управление презентациями имеет решающее значение. Этот урок научит вас, как использовать **Aspose.Slides для Python** для подсчета и удаления кадров OLE (Object Linking and Embedding) в презентациях PowerPoint, оптимизируя как качество контента, так и производительность файла.
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [Загрузить Aspose.Slides для Python](https://releases.aspose.com/slides/python-net/)
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

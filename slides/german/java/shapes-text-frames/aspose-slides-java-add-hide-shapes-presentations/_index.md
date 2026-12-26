@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: Formen in Präsentationen hinzufügen und ausblenden
 
 Möchten Sie Ihre PowerPoint-Präsentationen durch dynamische Formen verbessern oder deren Sichtbarkeit programmgesteuert steuern? Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Java, einer robusten Bibliothek zum einfachen Erstellen und Bearbeiten von PowerPoint-Dateien. Ob Sie die Folienerstellung automatisieren oder die Sichtbarkeit von Inhalten anpassen – die Beherrschung dieser Fähigkeiten kann Ihren Workflow erheblich optimieren.
@@ -189,11 +184,3 @@ Versuchen Sie, diese Techniken noch heute in Ihren Projekten zu implementieren!
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.Slides für Java und verändern Sie die Art und Weise, wie Sie mit Präsentationsinhalten umgehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

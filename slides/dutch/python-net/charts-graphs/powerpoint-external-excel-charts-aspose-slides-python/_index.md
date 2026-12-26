@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak PowerPoint met externe Excel-grafieken met Aspose.Slides voor Python
 
 ## Excel-grafieken integreren in PowerPoint-presentaties met Aspose.Slides voor Python
@@ -160,11 +155,3 @@ Klaar om een stap verder te gaan? Probeer deze technieken eens in je volgende pr
 - [Aspose.Slides-documentatie](https://reference.aspose.com/slides/python-net/)
 - [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)
 - [Koop een licentie](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie die Textschattentransparenz in PowerPoint mit Aspose.Slides für Java an
 
 ## Einführung
@@ -156,11 +151,3 @@ A5: Absolut, solange Sie in Ihrer Cloud-Umgebung Zugriff auf die Bibliothek von 
 - **Kostenlose Testversion**: [Aspose.Slides kostenloser Download](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

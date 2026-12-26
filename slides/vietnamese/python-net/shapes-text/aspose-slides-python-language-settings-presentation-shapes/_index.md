@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập ngôn ngữ trong PowerPoint Shapes bằng Aspose.Slides Python
 ## Giới thiệu
 Bạn có thấy mệt mỏi khi phải tự tay điều chỉnh cài đặt ngôn ngữ cho văn bản trong các hình dạng PowerPoint không? Cho dù bạn đang làm việc trên các bài thuyết trình quốc tế hay cần kiểm tra chính tả nhất quán trên nhiều ngôn ngữ khác nhau, việc tự động hóa quy trình này có thể tiết kiệm thời gian và nâng cao độ chính xác. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách đặt ngôn ngữ trình bày và định dạng văn bản bằng Aspose.Slides Python, một thư viện mạnh mẽ giúp đơn giản hóa việc quản lý các tệp PowerPoint theo chương trình.
@@ -137,11 +132,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-n
 - **Mua & Dùng thử miễn phí:** Hãy cân nhắc đăng ký để có quyền truy cập đầy đủ hoặc bắt đầu dùng thử miễn phí từ [Mua Aspose](https://purchase.aspose.com/buy).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia thảo luận và tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

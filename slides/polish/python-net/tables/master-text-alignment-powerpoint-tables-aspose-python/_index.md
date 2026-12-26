@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie pionowego wyrównania tekstu w tabelach programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -162,11 +157,3 @@ Więcej informacji znajdziesz pod poniższymi linkami:
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem atrakcyjnych prezentacji z Aspose.Slides for Python już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

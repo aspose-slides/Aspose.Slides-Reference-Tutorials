@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में क्रॉप किए गए छवि क्षेत्रों को कैसे हटाएं
 
 ## परिचय
@@ -160,11 +155,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें और यदि आपको कोई चुनौती आती है तो सहायता फ़ोरम में प्रश्न पूछें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

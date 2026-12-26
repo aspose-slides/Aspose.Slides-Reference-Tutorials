@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Bingkai Teks yang Efektif di PowerPoint menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Langkah selanjutnya mungkin termasuk mengeksplorasi manipulasi slide yang lebih 
 - **Uji Coba Gratis**: [Coba Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

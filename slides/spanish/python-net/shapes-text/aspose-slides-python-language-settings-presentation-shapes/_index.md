@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurar el idioma en las formas de PowerPoint con Aspose.Slides Python
 ## Introducción
 ¿Cansado de ajustar manualmente la configuración de idioma del texto en las formas de PowerPoint? Ya sea que trabajes en presentaciones internacionales o necesites una corrección ortográfica consistente en diferentes idiomas, automatizar este proceso puede ahorrarte tiempo y mejorar la precisión. Esta guía completa te mostrará cómo configurar el idioma de la presentación y el texto de las formas usando Aspose.Slides Python, una potente biblioteca que simplifica la gestión programática de archivos de PowerPoint.
@@ -137,11 +132,3 @@ A5: Visita el [Documentación de Aspose](https://reference.aspose.com/slides/pyt
 - **Compra y prueba gratuita:** Considere una suscripción para tener acceso completo o comience con una prueba gratuita desde [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Licencia temporal:** Obtenga una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Únase a las discusiones y busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

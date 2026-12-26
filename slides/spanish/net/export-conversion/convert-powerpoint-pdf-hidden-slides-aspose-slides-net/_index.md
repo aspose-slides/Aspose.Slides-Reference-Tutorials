@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convierte PowerPoint a PDF, incluidas diapositivas ocultas, con Aspose.Slides .NET
 
 ## Introducción
@@ -153,11 +148,3 @@ Explore más personalizando PdfOptions y experimentando con otras funciones que 
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Pruebe implementar esta solución hoy y agilice su proceso de gestión de presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

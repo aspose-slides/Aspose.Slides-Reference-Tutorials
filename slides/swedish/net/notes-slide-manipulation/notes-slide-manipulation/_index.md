@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av anteckningsbilder med Aspose.Slides
-
 
 dagens digitala tidsålder är det en viktig färdighet att skapa engagerande presentationer. Aspose.Slides för .NET är ett kraftfullt verktyg som låter dig enkelt manipulera och anpassa dina presentationsbilder. I den här steg-för-steg-guiden guidar vi dig igenom några viktiga uppgifter med Aspose.Slides för .NET. Vi går igenom hur du hanterar sidhuvud och sidfot i anteckningsbilder, tar bort anteckningar på specifika bilder och tar bort anteckningar från alla bilder.
 
@@ -173,12 +166,3 @@ Ja, du kan få en tillfällig licens för teständamål från [den här länken]
 ### Kan jag manipulera andra aspekter av PowerPoint-presentationer med Aspose.Slides för .NET?
 
 Ja, Aspose.Slides för .NET erbjuder ett brett utbud av funktioner för manipulation av PowerPoint-presentationer, inklusive bilder, former, text och mer. Utforska dokumentationen för mer information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

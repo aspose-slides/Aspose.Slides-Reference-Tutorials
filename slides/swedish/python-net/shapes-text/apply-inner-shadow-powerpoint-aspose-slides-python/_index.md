@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Använda inre skugga i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -186,11 +181,3 @@ A5: Användning `pres.save()` metod med lämplig filsökväg och format.
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลด จัดการ และบันทึกการนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java
 
 ในโลกดิจิทัลทุกวันนี้ การสร้างงานนำเสนอแบบไดนามิกถือเป็นสิ่งสำคัญสำหรับมืออาชีพทางธุรกิจ นักการศึกษา และผู้สร้างเนื้อหา การแก้ไขไฟล์ PowerPoint ด้วยโปรแกรมอาจเป็นเรื่องยุ่งยากหากไม่มีเครื่องมือที่เหมาะสม คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีใช้ Aspose.Slides Java เพื่อโหลด จัดการ และบันทึกงานนำเสนอ PowerPoint ได้อย่างราบรื่น
@@ -171,11 +166,3 @@ Aspose.Slides Java สามารถใช้ในสถานการณ์�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

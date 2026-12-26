@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van commentaarhiërarchieën in PPTX met Aspose.Slides voor Python
 
 ## Invoering
@@ -233,11 +228,3 @@ Door Aspose.Slides voor Python in uw workflow te integreren, kunt u de verwerkin
 - **Tijdelijke licentie:** [Haal uw tijdelijke rijbewijs](https://purchase.aspose.com/temporary-license/)
 
 Met deze gids bent u goed op weg om het beheer van opmerkingen in PowerPoint onder de knie te krijgen met Aspose.Slides voor Python. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

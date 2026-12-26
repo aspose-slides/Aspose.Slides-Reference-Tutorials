@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de segundo gráfico para gráficos en diapositivas de Java
-
 
 ## Introducción a las opciones de segundo gráfico para gráficos en diapositivas de Java
 
@@ -101,11 +94,3 @@ El `PieSplitBy` La propiedad controla cómo se divide el gráfico circular. Pued
 ### ¿Cómo establezco la posición de la división en un gráfico circular?
 
 Puede establecer la posición de la división en un gráfico circular utilizando el `setPieSplitPosition` método. Ajuste el valor para especificar la posición deseada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås bildförhållandet i PowerPoint med Java
 
 ## Introduktion
@@ -69,11 +63,3 @@ Ja, Aspose.Slides för Java är utformat för att effektivt hantera komplexa sce
 Du kan söka stöd från Aspose.Slides-communityn [här](https://forum.aspose.com/c/slides/11).
 ### Hur kan jag prova Aspose.Slides för Java innan jag köper?
 Du kan få en gratis testversion [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отрегулируйте углы соединительных линий в PowerPoint с помощью Aspose.Slides
 
 ## Введение
@@ -95,11 +89,3 @@ public static double getDirection(float w, float h, bool flipH, bool flipV)
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Есть ли форум поддержки Aspose.Slides?
 Да, вы можете посетить форум поддержки. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

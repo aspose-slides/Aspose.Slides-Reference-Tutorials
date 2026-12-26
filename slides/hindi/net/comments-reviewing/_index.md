@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए PowerPoint टिप्पणियाँ और समीक्षा सुविधाएँ ट्यूटोरियल
 
 हमारी टिप्पणियाँ और समीक्षा ट्यूटोरियल आपको दिखाते हैं कि Aspose.Slides for .NET का उपयोग करके PowerPoint दस्तावेज़ों में सहयोगी सुविधाओं को कैसे लागू किया जाए। ये चरण-दर-चरण मार्गदर्शिकाएँ टिप्पणियाँ बनाना और प्रबंधित करना, समीक्षा वर्कफ़्लो लागू करना, टिप्पणी दृश्यता को नियंत्रित करना और प्रोग्रामेटिक रूप से मार्कअप सुविधाओं के साथ काम करना शामिल करती हैं। प्रत्येक ट्यूटोरियल में व्यावहारिक C# कोड उदाहरण शामिल हैं जो दर्शाते हैं कि टीम समीक्षा प्रक्रियाओं का समर्थन करने के लिए सहयोगी एनोटेशन क्षमताओं के साथ अपनी प्रस्तुतियों को कैसे बढ़ाया जाए।
@@ -41,11 +36,3 @@ Aspose.Slides for .NET का उपयोग करके आसानी स�
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

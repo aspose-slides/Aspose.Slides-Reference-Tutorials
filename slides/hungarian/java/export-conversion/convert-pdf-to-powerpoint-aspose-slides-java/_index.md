@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF konvertálása PowerPoint-ba az Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Készen állsz a kezdésre? Merülj el az alábbi forrásokban, hogy elmélyíts
 - **Ingyenes próbaverzió:** Tölts le egy próbaverziót innen [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Ideiglenes jogosítvány beszerzése a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

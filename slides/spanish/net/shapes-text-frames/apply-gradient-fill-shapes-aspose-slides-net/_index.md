@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo aplicar relleno degradado a formas usando Aspose.Slides para .NET
 
 Crear presentaciones visualmente atractivas es crucial en el panorama digital actual. Ya sea que prepares diapositivas para reuniones de negocios o con fines educativos, añadir rellenos degradados puede transformar tus formas de PowerPoint de ordinarias a extraordinarias. Esta guía completa te guiará en el uso de Aspose.Slides para .NET para aplicar un relleno degradado a una elipse en una presentación de PowerPoint.
@@ -156,11 +151,3 @@ Ya aprendiste a aplicar rellenos degradados a formas en presentaciones de PowerP
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje para crear presentaciones impresionantes aprovechando el poder de Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

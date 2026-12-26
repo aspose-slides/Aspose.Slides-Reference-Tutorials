@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立圓餅圖
 
 ## 介紹
@@ -164,11 +159,3 @@ using (Presentation pres = new Presentation())
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 我們希望本教學可以幫助您使用 Aspose.Slides 增強您的簡報。嘗試實現這些功能並探索可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

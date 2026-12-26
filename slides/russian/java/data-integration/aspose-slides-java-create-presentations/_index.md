@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: создание динамических презентаций
 
 ## Введение
@@ -175,11 +170,3 @@ A: Загрузите библиотеку через Maven/Gradle или нап
 - **Документация**: Узнайте больше о функциях на сайте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Скачать**: Получите последнюю версию с сайта [Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/)
 - **Покупка**: Изучите варианты покупки на [Покупка Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

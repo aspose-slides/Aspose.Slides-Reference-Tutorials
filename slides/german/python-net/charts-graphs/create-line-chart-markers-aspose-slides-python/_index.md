@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Liniendiagramm mit Markierungen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -211,11 +206,3 @@ Sind Sie bereit, diese Lösungen umzusetzen? Erstellen Sie noch heute eine Präs
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für Python erstellen Sie mühelos überzeugende und informative Präsentationen. Viel Spaß beim Diagrammerstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

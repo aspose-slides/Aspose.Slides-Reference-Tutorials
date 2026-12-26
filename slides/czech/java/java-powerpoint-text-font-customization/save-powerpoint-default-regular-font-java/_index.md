@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PowerPointu s výchozím běžným písmem pomocí Javy
 
 ## Zavedení
@@ -77,11 +71,3 @@ Prozkoumejte komplexní dokumentaci [zde](https://reference.aspose.com/slides/ja
 Ano, můžete získat podporu komunity [zde](https://forum.aspose.com/c/slides/11).
 ### Mohu si Aspose.Slides pro Javu vyzkoušet zdarma?
 Ano, stáhněte si bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

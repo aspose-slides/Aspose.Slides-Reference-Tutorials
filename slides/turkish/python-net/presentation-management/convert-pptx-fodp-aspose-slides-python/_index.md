@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides'ı Kullanarak PPTX'i FODP'ye ve Tam Tersine Dönüştürme
 
 ## giriiş
@@ -161,11 +156,3 @@ Python için Aspose.Slides'ı kullanarak PPTX ve FODP formatları arasında dön
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python ile sunum yönetimi yolculuğunuza başlayın ve uygulamalarınızı bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

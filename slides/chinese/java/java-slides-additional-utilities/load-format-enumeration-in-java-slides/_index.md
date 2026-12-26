@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 中的加载格式枚举
-
 
 ## Java Slides 中加载演示文稿格式的介绍
 
@@ -76,12 +69,3 @@ boolean isOldFormat = PresentationFactory.getInstance().getPresentationInfo(data
 ### Aspose.Slides for Java 适合商业项目吗？
 
 是的，Aspose.Slides for Java 适用于商业项目。它提供了一套强大的功能，用于在 Java 应用程序中处理 PowerPoint 演示文稿，广泛应用于商业和企业环境。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

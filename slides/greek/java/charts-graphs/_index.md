@@ -9,11 +9,6 @@ url: /el/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μαθήματα για Διαγράμματα και Γραφήματα PowerPoint με Aspose.Slides Java
 
 Σε αυτόν τον οδηγό θα **δημιουργήσετε δυναμικές διαγράμματα Java** παρουσιάσεις με το Aspose.Slides. Είτε χρειάζεστε να προσθέσετε ένα απλό διάγραμμα πίτας είτε να δημιουργήσετε σύνθετες, δεδομένα‑οδηγούμενες οπτικοποιήσεις, αυτά τα μαθήματα σας καθοδηγούν βήμα προς βήμα. Στο τέλος της σειράς θα είστε άνετοι να **προσθέσετε παραδείγματα διάγραμμα πίτας java**, να προσαρμόσετε το στυλ και να συνδέσετε τα διαγράμματα με ζωντανές πηγές δεδομένων—όλα από κώδικα Java.
@@ -154,11 +149,3 @@ A: Το Aspose.Slides υποστηρίζει PPTX, PDF, XPS, HTML και μορ�
 **Τελευταία Ενημέρωση:** 2026-02-09  
 **Δοκιμή με:** Aspose.Slides for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

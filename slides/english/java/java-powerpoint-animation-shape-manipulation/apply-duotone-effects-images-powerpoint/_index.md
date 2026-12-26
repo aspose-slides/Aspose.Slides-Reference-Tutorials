@@ -7,12 +7,6 @@ weight: 20
 url: /java/java-powerpoint-animation-shape-manipulation/apply-duotone-effects-images-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Duotone Effects on Images in PowerPoint
 
 ## Introduction
@@ -94,11 +88,3 @@ Yes, Aspose.Slides for Java is compatible with all major IDEs, including Intelli
 Yes, you can get a free trial from the [Aspose.Slides free trial page](https://releases.aspose.com/).
 ### Where can I find more examples and documentation for Aspose.Slides for Java?
 You can find comprehensive documentation and examples on the [Aspose.Slides documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

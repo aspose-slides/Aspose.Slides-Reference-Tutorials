@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Slide Transition Types with Aspose.Slides for Python
 
 Welcome to this comprehensive guide on enhancing your PowerPoint presentations using Aspose.Slides for Python! This tutorial will walk you through applying various slide transitions, perfect for making your slides more dynamic and engaging.
@@ -91,11 +86,3 @@ def apply_circle_transition():
         # Save the presentation
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí efektivních textových stylů v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -185,11 +180,3 @@ Jste připraveni posunout své dovednosti v oblasti správy prezentací na dalš
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

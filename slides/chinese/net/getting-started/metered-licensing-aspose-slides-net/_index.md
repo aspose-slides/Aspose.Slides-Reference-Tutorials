@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for .NET 中实施计量许可：开发人员指南
 
 ## 介绍
@@ -169,11 +164,3 @@ Console.WriteLine($"Is metered license accepted: {Metered.IsMeteredLicensed()}")
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照这份全面的指南，您现在可以在 Aspose.Slides for .NET 中实现计量许可了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

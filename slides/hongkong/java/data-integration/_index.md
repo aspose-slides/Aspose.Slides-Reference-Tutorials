@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 的 PowerPoint 資料整合教學課程
 
 我們的資料整合教學向您展示如何使用 Java 中的 Aspose.Slides 建立資料驅動的簡報。這些詳細的指南示範如何連接各種資料來源、實現動態圖表生成、建立資料綁定表以及自動填入演示內容。每個教學都包含常見資料整合場景的實用 Java 程式碼範例，可協助您建立能夠以最少的手動工作將業務資料轉換為引人注目的視覺呈現的應用程式。
@@ -32,11 +27,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

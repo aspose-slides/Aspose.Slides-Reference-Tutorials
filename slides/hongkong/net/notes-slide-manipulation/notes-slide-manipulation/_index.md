@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 進行筆記投影片操作
-
 
 在當今數位時代，創建引人入勝的簡報是一項必備技能。 Aspose.Slides for .NET 是一款功能強大的工具，可讓您輕鬆操作和自訂簡報投影片。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 的一些基本任務。我們將介紹如何管理註釋投影片中的頁首和頁尾、如何刪除特定投影片中的註釋以及如何從所有投影片中刪除註釋。
 
@@ -173,12 +166,3 @@ Aspose.Slides for .NET 讓您可以完全掌控您的 PowerPoint 簡報。透過
 ### 我可以使用 Aspose.Slides for .NET 來操作 PowerPoint 簡報的其他方面嗎？
 
 是的，Aspose.Slides for .NET 為 PowerPoint 簡報操作提供了廣泛的功能，包括投影片、形狀、文字等。探索文件以了解詳細資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

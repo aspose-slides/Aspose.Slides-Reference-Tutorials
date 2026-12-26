@@ -68,10 +68,6 @@ url: /ru/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать box plot java с Aspose.Slides for PowerPoint
 
 В этом руководстве вы **создадите box plot java** с помощью Aspose.Slides, а затем встроите диаграмму непосредственно в слайд PowerPoint. Программная генерация диаграмм box‑and‑whisker позволяет преобразовать сырые статистические данные в наглядные визуальные инсайты, не выходя из вашего кода Java. Если вам нужно автоматизировать создание отчетов PowerPoint, Aspose.Slides for Java предоставляет надежный, высокопроизводительный API.
@@ -307,11 +303,3 @@ Aspose.Slides может обрабатывать презентации с **50
 - [How to Add Chart to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java create powerpoint chart using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animazione di serie in Java Slides
-
 
 ## Introduzione all'animazione di serie in Aspose.Slides per Java
 
@@ -133,11 +126,3 @@ Puoi estendere il ciclo nel passaggio 3 per aggiungere animazioni a tutte le ser
 ### Come posso personalizzare la durata e il ritardo dell'animazione?
 
 È possibile personalizzare la durata e il ritardo dell'animazione impostando le proprietà degli effetti di animazione. Consultare la documentazione di Aspose.Slides per Java per dettagli sulle opzioni di personalizzazione disponibili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar superíndices y subíndices en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -189,11 +184,3 @@ Como próximos pasos, considere explorar otras características de Aspose.Slides
 - **Apoyo**Únase al foro de la comunidad para obtener ayuda adicional y debates en [Foro de Aspose](https://forum.aspose.com/c/slides/11).
 
 Con esta guía, ya está preparado para crear presentaciones dinámicas que aprovechan eficazmente el formato de texto en superíndice y subíndice. ¡Que disfrute de sus presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

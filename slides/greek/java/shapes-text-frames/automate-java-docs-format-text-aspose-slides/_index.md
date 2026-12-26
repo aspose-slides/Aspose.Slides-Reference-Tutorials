@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε την τεκμηρίωση Java και τη μορφοποίηση κειμένου με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -210,11 +205,3 @@ try {
 
 ## Πόροι
 - **Απόδειξη με έγγραφα:** Εξερευνήστε τον αναλυτικό οδηγό
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

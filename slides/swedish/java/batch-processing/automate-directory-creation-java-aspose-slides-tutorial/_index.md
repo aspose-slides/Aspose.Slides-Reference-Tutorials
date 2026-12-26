@@ -60,11 +60,6 @@ url: /sv/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera katalogskapande i Java med Aspose.Slides: En komplett guide
 
 ## Introduktion
@@ -249,12 +244,3 @@ A: Besök [Aspose Documentation](https://reference.aspose.com/slides/java/) för
 - [Java: Skapa katalog & lägg till rektangelform med Aspose.Slides | Omfattande guide](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Automatisera PowerPoint-presentationer med Aspose.Slides för Java: En omfattande guide till batch‑bearbetning](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Automatisera PowerPoint-uppgifter med Aspose.Slides för Java: En komplett guide till batch‑bearbetning av PPTX‑filer](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

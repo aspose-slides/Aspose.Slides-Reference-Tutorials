@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить макросы VBA из PowerPoint с помощью Aspose.Slides для Python (пошаговое руководство)
 
 ## Введение
@@ -143,11 +138,3 @@ document.save(output_directory + "vba_RemovedVBAMacros_out.pptm", slides.export.
 - **Бесплатная пробная версия**: [Начните здесь](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

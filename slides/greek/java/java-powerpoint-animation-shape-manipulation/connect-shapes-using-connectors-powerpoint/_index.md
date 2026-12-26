@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεση σχημάτων χρησιμοποιώντας συνδέσμους στο PowerPoint
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ if (input != null) input.dispose();
 Απολύτως, μπορείτε εύκολα να προσθέσετε κείμενο σε σχήματα και συνδέσμους μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για Java.
 ### Υπάρχει κάποιο φόρουμ κοινότητας ή κανάλι υποστήριξης διαθέσιμο για το Aspose.Slides για χρήστες Java;
 Ναι, μπορείτε να βρείτε χρήσιμους πόρους, να κάνετε ερωτήσεις και να αλληλεπιδράσετε με άλλους χρήστες στο φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

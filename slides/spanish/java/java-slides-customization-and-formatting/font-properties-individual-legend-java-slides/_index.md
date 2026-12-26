@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propiedades de fuente para leyendas individuales en diapositivas de Java
-
 
 ## Introducción a las propiedades de fuente para leyendas individuales en diapositivas de Java
 
@@ -121,11 +114,3 @@ Recuerde desechar el objeto de presentación cuando haya terminado para liberar 
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

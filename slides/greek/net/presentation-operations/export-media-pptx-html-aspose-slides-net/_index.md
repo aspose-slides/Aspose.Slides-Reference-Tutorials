@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή πολυμέσων από το PowerPoint σε HTML χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ pres.Save(Path.Combine(outputDir, fileName), SaveFormat.Html, htmlOptions);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Τώρα που είστε εξοπλισμένοι με αυτές τις γνώσεις, προχωρήστε και ξεκινήστε την εξαγωγή πολυμέσων από τις παρουσιάσεις του PowerPoint σε HTML με σιγουριά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

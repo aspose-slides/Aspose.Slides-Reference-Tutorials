@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textschriftarteigenschaften in PowerPoint mit Java festlegen
 
 ## Einführung
@@ -93,11 +87,3 @@ Ja, Sie können Aspose.Slides zum Arbeiten mit PowerPoint-Vorlagen verwenden.
 Ja, Aspose.Slides ermöglicht den Export von Präsentationen in verschiedene Formate, einschließlich PDF.
 ### Wo finde ich weitere Hilfe und Unterstützung für Aspose.Slides?
 Besuchen [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung und Anleitung durch die Community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy k vlastním vlastnostem PowerPointu pro Aspose.Slides v Pythonu
 
 Naše tutoriály o vlastních vlastnostech poskytují komplexní pokyny pro správu metadat prezentací pomocí Aspose.Slides v Pythonu. Tyto praktické průvodce ukazují, jak přidávat, upravovat a načítat standardní a vlastní vlastnosti dokumentů, implementovat systémy sledování dokumentů a integrovat metadata s externími systémy. Každý tutoriál obsahuje kompletní příklady kódu Pythonu pro běžné scénáře správy metadat, které vám pomohou vytvářet robustní aplikace, které uchovávají důležité informace o vašich souborech PowerPoint po celou dobu jejich životního cyklu.
@@ -50,11 +45,3 @@ Naučte se, jak spravovat a upravovat vlastnosti dokumentů PowerPoint pomocí A
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

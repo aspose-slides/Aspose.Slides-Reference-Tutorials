@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में बड़े वीडियो कैसे एम्बेड करें
 
 ## परिचय
@@ -156,11 +151,3 @@ pres.Slides[0].Shapes.AddVideoFrame(0, 0, 480, 270, video);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ आज ही आकर्षक, मल्टीमीडिया-समृद्ध प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

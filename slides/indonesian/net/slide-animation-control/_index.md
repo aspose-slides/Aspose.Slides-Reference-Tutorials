@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Animasi Slide
-
 
 ## Perkenalan:
 
@@ -44,11 +37,3 @@ Pelajari cara mengontrol jenis animasi dalam slide PowerPoint menggunakan Aspose
 Pelajari cara mengulang animasi pada slide menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah ini menyediakan kode sumber dan petunjuk yang jelas untuk menambahkan animasi yang menarik ke presentasi PowerPoint secara terprogram.
 ### [Putar Ulang Animasi pada Slide](./rewind-animation-on-slide/)
 Pelajari cara memutar balik animasi pada slide PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan langkah demi langkah ini dengan contoh kode sumber lengkap untuk menyempurnakan presentasi Anda secara dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

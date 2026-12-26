@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Thiết lập phông chữ mặc định và chuyển đổi bài thuyết trình
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ Trong hướng dẫn này, bạn đã học cách thiết lập phông chữ m�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình với Aspose.Slides for Java và nâng cao khả năng thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

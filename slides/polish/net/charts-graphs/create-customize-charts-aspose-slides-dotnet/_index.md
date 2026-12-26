@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i dostosowywać wykresy za pomocą Aspose.Slides .NET: Wyświetlanie procentów jako etykiet
 
 ## Wstęp
@@ -191,11 +186,3 @@ A2: Tak, można go zintegrować z aplikacjami ASP.NET. Zapewnij odpowiednią alo
 
 **P3: Czy można eksportować wykresy utworzone w Aspose.Slides do innych formatów?**
 A3: Oczywiście! Możesz eksportować prezentacje zawierające Twoje spersonalizowane wykresy do różnych formatów, takich jak pliki PDF i obrazy, korzystając z możliwości biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

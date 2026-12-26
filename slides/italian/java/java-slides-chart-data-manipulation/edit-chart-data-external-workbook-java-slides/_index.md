@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare i dati del grafico nella cartella di lavoro esterna in Java Slides
-
 
 ## Introduzione alla modifica dei dati del grafico in una cartella di lavoro esterna in Java Slides
 
@@ -111,11 +104,3 @@ Sì, puoi modificare i dati in più grafici all'interno della stessa presentazio
 ### Come posso automatizzare questo processo per più presentazioni?
 
 È possibile creare un ciclo per elaborare più presentazioni, caricandone una alla volta, apportando le modifiche desiderate e salvando le presentazioni modificate una alla volta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico existente en diapositivas de Java
-
 
 ## Introducción a los gráficos existentes en diapositivas de Java con Aspose.Slides para Java
 
@@ -192,11 +185,3 @@ Para modificar los nombres de las series, utilice `fact.getCell(worksheetIndex, 
 ### ¿Hay alguna forma de eliminar una serie del gráfico?
 
 Sí, puedes eliminar una serie del gráfico mediante el uso del `chart.getChartData().getSeries().removeAt(index)` método, donde `index` es el índice de la serie que desea eliminar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

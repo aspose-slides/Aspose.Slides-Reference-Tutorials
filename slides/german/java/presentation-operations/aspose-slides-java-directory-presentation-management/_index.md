@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Verzeichnis- und Präsentationsverwaltung mit Aspose.Slides Java
 
 Willkommen zu einer umfassenden Anleitung zur Nutzung der Leistungsfähigkeit von Aspose.Slides für Java zur effizienten Verwaltung von Verzeichnissen und Erstellung dynamischer Präsentationen. Dieses Tutorial ist ideal, wenn Sie erweiterte Präsentationsfunktionen in Ihre Java-Anwendungen integrieren möchten.
@@ -175,11 +170,3 @@ Sie haben nun gelernt, wie Sie Verzeichnisse effizient verwalten und dynamische 
 - **Aspose.Slides herunterladen:** [Neuerscheinungen](https://releases.aspose.com/slides/java/)
 - **Kauflizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Kostenlose Testversion starten](https://releases.aspose.com/slides/java/) | [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

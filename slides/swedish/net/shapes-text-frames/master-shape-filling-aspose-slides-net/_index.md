@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra formfyllning med Aspose.Slides för .NET
 
 ## Introduktion
@@ -157,11 +152,3 @@ Du har nu bemästrat hur man fyller former med solida färger med Aspose.Slides 
 - **Stöd**: [Aspose Slides Forum](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du väl rustad för att förbättra dina presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

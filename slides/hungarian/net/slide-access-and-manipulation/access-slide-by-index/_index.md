@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia elérése szekvenciális index alapján
-
 
 ## Bevezetés az Access Slide by Sequential Index (Dia szekvenciális index alapján) használatába
 
@@ -94,11 +87,3 @@ Az Aspose.Slides for .NET számos funkciót kínál, beleértve a prezentációk
 ### Hogyan tudhatok meg többet a PowerPoint automatizálásról az Aspose.Slides segítségével?
 
 Ha többet szeretne megtudni a PowerPoint automatizálásáról az Aspose.Slides segítségével, tekintse meg a részletes dokumentációt és kódmintákat, amelyek elérhetők a következő weboldalon: [dokumentáció](https://reference.aspose.com/slides/net/) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

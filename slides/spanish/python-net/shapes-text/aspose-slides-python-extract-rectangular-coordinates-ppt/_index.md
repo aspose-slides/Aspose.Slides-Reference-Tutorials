@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer coordenadas rectangulares de un texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -179,11 +174,3 @@ Ya domina la extracción de coordenadas rectangulares de párrafos de formas de 
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Compra y prueba gratuita**:Acceda a más recursos a través de [Compra de Aspose](https://purchase.aspose.com/buy) o comience con una prueba gratuita en [Descargas de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Apoyo**Únase a la comunidad para obtener apoyo en el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

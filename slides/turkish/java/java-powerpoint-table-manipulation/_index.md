@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Tablo Düzenlemesi
 
 ## giriiş
@@ -68,11 +62,3 @@ Aspose.Slides for Java kullanarak PowerPoint tablolarında ilk satırı başlık
 Aspose.Slides for Java kullanarak PowerPoint tablolarındaki metinleri nasıl biçimlendireceğinizi öğrenin. Geliştiriciler için kod örnekleri içeren adım adım kılavuz.
 ### [Java ile PowerPoint'te Standart Tablolar Oluşturun](./create-standard-tables-powerpoint-java/)
 Aspose.Slides kullanarak Java ile PowerPoint'te standart tablolar oluşturmayı öğrenin. Sorunsuz bir deneyim için ayrıntılı, adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

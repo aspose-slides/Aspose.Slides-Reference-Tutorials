@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 設定簡報中的本機字體高度
 
 在當今這個以簡報為主導的世界裡，客製化幻燈片至關重要。無論您是向投資者推銷還是在會議上演講，您的演講方式與您演講的內容一樣重要。那就是 **Aspose.Slides for Python** 提供工具來輕鬆創建視覺震撼的簡報。本教學將指導您使用 Aspose.Slides 設定文字框架內的局部字體高度 - 此功能可確保您的關鍵訊息脫穎而出。
@@ -139,11 +134,3 @@ A5：使用循環遍歷投影片集合併套用文字方塊自訂程式碼。
 - **購買**：要購買許可證，請前往 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/python-net/).
 - **支援**：如有疑問或需要支持，請訪問 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

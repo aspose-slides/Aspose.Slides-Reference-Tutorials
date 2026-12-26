@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 創建令人驚嘆的草圖形狀
 
 ## 介紹
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 要購買 Aspose.Slides for .NET，請訪問 [購買頁面](https://purchase。aspose.com/buy).
 ### 5. 你們提供臨時許可證嗎？
 是的，有臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

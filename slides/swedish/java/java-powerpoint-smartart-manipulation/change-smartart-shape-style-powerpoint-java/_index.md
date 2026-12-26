@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra SmartArt-formstil i PowerPoint med Java
 
 ## Introduktion
@@ -77,11 +71,3 @@ Du kan få support för Aspose.Slides för Java genom att besöka [forum](https:
 Ja, du kan köpa en tillfällig licens för Aspose.Slides för Java från [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta detaljerad dokumentation för Aspose.Slides för Java?
 Du hittar detaljerad dokumentation för Aspose.Slides för Java [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

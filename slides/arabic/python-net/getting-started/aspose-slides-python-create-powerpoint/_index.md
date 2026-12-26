@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وحفظ عرض تقديمي في PowerPoint باستخدام Aspose.Slides لـ Python
 
 في بيئة الأعمال المتسارعة اليوم، يُعدّ إنشاء عروض تقديمية احترافية بسرعة أمرًا بالغ الأهمية. سواء كنت تُحضّر عرضًا تقديميًا أو تُعدّ تقريرًا، فإن أتمتة هذه العملية تُوفّر الوقت وتضمن الاتساق. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام "Aspose.Slides for Python" لإنشاء عرض تقديمي على PowerPoint بشكل بيضاوي وحفظه بسهولة.
@@ -147,11 +142,3 @@ total_pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_ellipse_out.pptx", slide
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

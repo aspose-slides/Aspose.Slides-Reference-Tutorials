@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verzeichnis automatisch erstellen und Ellipsenform in PowerPoint hinzufügen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -172,11 +167,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Funktionen in Ihrem nächsten 
 - **Kostenlose Testversion**: [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

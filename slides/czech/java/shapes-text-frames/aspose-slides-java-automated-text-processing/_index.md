@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace zpracování textu v prezentaci pomocí Aspose.Slides v Javě
 ## Zavedení
 Už vás nebaví ruční úpravy nebo extrahování textu ze snímků? Automatizace tohoto procesu může ušetřit čas a snížit počet chyb. S… **Aspose.Slides pro Javu**, můžete bez námahy načítat prezentace, zpracovávat textové části v rámci snímků a provádět řadu manipulací programově. Tento tutoriál vás provede používáním Aspose.Slides v Javě pro zvýšení vaší produktivity.
@@ -125,11 +120,3 @@ A: Ano, efektivně spravujte paměť a podle potřeby upravujte nastavení JVM.
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 Prozkoumejte tyto zdroje a prohloubete si znalosti a rozšířte své dovednosti s Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Komentar dalam Presentasi Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -255,11 +250,3 @@ try {
 ## Kesimpulan
 
 Menambahkan komentar ke presentasi dengan Aspose.Slides Java merupakan cara yang ampuh untuk meningkatkan kolaborasi dan mekanisme umpan balik. Dengan mengikuti panduan ini, Anda kini memiliki alat yang dibutuhkan untuk mengelola komentar presentasi secara efisien. Terus jelajahi fitur-fitur Aspose.Slides untuk lebih meningkatkan alur kerja presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

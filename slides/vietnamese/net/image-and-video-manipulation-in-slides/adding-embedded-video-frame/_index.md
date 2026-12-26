@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Thêm Video Nhúng vào Bài thuyết trình .NET
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Chắc chắn rồi! Điều chỉnh các thông số trong `AddVideoFrame(x, y,
 Số lượng video nhúng thường bị giới hạn bởi dung lượng của phần mềm trình chiếu.
 ### Tôi có thể tìm kiếm sự hỗ trợ thêm hoặc chia sẻ kinh nghiệm của mình bằng cách nào?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

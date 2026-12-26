@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a přistupovat k vlastnostem tvaru rukopisu v slidech pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Jste připraveni tyto znalosti uvést do praxe? Zkuste implementovat toto řeše
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

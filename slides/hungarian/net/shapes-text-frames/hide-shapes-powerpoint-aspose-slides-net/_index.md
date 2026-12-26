@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan rejthetünk el bizonyos alakzatokat egy .NET prezentációban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Javasoljuk, hogy alkalmazza ezt a megoldást a projektjeiben. Kihívások eseté
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

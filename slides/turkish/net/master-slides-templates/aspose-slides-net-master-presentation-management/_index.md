@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile Sunum Yönetimine İlişkin Kapsamlı Kılavuz: Slaytları Yükleme ve Kaydetme
 
 ## giriiş
@@ -149,11 +144,3 @@ Evet, slaytlardaki metinleri, görselleri, şekilleri ve diğer öğeleri progra
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/net/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek Forumu**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

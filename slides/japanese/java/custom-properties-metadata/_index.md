@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 向け PowerPoint カスタム プロパティとメタデータのチュートリアル
 
 カスタムプロパティチュートリアルでは、JavaでAspose.Slidesを使用してドキュメントのメタデータを管理する方法を説明します。これらの実践的なガイドでは、組み込みのドキュメントプロパティの読み書き、カスタムメタデータフィールドの作成、分類システムの実装、そしてメタデータをドキュメント管理に活用する方法を解説します。各チュートリアルには、一般的なメタデータシナリオに対応した実用的なJavaコードサンプルが含まれており、包括的なプレゼンテーション情報を維持し、整理と検索性を向上させるアプリケーションの構築に役立ちます。
@@ -53,11 +48,3 @@ Aspose.Slides for Java を使用して、プレゼンテーションのメタデ
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

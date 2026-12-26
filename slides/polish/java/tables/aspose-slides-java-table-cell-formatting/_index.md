@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Formatowanie komórek tabeli głównej w programie PowerPoint
 
 ## Jak ustawić wysokość czcionki komórek tabeli, wyrównanie tekstu i typ pionowy za pomocą Aspose.Slides dla Java
@@ -213,11 +208,3 @@ Gotowy, aby zastosować te techniki w praktyce? Zacznij od zastosowania ich w sw
 
 1. **Jak zmienić rozmiar czcionki całego tekstu w komórce tabeli?**
    - Używać `PortionFormat.setFontHeight()` aby ustawić żądaną wysokość czcionki we wszystkich komórkach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

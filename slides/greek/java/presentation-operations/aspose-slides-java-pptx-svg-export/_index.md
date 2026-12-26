@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Tutorial: Μετατροπή PPTX σε SVG για ενσωμάτωση στο Web
 ## Εισαγωγή
 Χρειάζεται να αυτοματοποιήσετε τον χειρισμό παρουσιάσεων PowerPoint; Είτε πρόκειται για τη δημιουργία αναφορών είτε για τη μετατροπή διαφανειών σε μορφές φιλικές προς το web, η εργασία με αρχεία παρουσιάσεων μπορεί να είναι δύσκολη. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να φορτώνουμε και να μετατρέπουμε αποτελεσματικά αρχεία PowerPoint (PPTX) χρησιμοποιώντας το Aspose.Slides για Java. Μέχρι το τέλος, θα ξέρετε πώς να διαβάζετε υπάρχουσες παρουσιάσεις και να μετατρέπετε διαφάνειες σε μορφή SVG, ιδανική για χρήση στο web.
@@ -163,11 +158,3 @@ import com.aspose.slides.Presentation;
    - Ναι, μπορείτε να έχετε πρόσβαση σε υποστήριξη από την κοινότητα και τους επαγγελματίες μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

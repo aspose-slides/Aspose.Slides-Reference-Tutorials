@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otevřít a uložit prezentace PowerPoint chráněné heslem pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -167,11 +162,3 @@ Další kroky zahrnují prozkoumání dalších funkcí Aspose.Slides, jako je m
 - **Stáhnout**Přístup k vydáním přes [Aspose Releases](https://releases.aspose.com/slides/net/).
 - **Nákup**Pokud potřebujete rozšířené funkce a podporu, zvažte zakoupení plné licence.
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte možnosti Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

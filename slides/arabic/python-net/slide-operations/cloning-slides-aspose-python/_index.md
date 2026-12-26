@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ الشرائح عبر الأقسام باستخدام Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -156,11 +151,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/crud_append_empty_section_out.p
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
 
 لمزيد من المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

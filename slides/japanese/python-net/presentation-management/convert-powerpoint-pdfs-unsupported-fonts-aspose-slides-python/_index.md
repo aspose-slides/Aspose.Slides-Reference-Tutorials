@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して、サポートされていないフォントを含む PowerPoint プレゼンテーションを PDF に変換する方法
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Slides for Python を使用して、サポートされていないフォ�
    - はい、Aspose.Slides は PPTX、XLSX などのさまざまなエクスポート形式をサポートしています。
 4. **プレゼンテーションに画像やマルチメディア ファイルが含まれている場合はどうなりますか?**
    - Aspose.Slides は、変換中にプレゼンテーション内の埋め込まれたメディアを効率的に処理します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

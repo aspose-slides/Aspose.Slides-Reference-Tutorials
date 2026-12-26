@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Bir Morph Geçişi Nasıl Oluşturulur
 ## giriiş
 PowerPoint sunumlarınıza dinamik geçişler eklemek mi istiyorsunuz? Microsoft tarafından tanıtılan "Morph" geçişi, slaytlar arasındaki değişiklikleri kusursuz bir şekilde canlandırır; ilgi çekici ve profesyonel sunumlar oluşturmak için mükemmeldir. Bu eğitim, Python ile güçlü Aspose.Slides kütüphanesini kullanarak bu özelliği uygulamanızda size rehberlik edecektir.
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # Sunumu belirtilen çıktı dizinine kaydedin.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja tworzenia tabel w programie PowerPoint za pomocą Aspose.Slides dla języka Python: przewodnik krok po kroku
 
 ## Wstęp
@@ -150,11 +145,3 @@ Kolejne kroki mogą obejmować zapoznanie się z innymi funkcjami Aspose.Slides,
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, będziesz na dobrej drodze do opanowania manipulacji tabelami w programie PowerPoint za pomocą Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

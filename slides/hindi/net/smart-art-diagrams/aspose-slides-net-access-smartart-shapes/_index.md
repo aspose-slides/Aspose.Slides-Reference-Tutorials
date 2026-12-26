@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint में स्मार्टआर्ट आकृतियों तक पहुँचें और उनमें हेरफेर करें
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, गतिशील और आकर्षक प्रस्तुतियाँ बनाना बहुत ज़रूरी है। अगर आप जटिल PowerPoint फ़ाइलों से निपट रहे हैं, जिनमें जटिल SmartArt आरेख शामिल हैं, तो इन आकृतियों को प्रभावी ढंग से एक्सेस और मैनिपुलेट करने का तरीका जानने से आपका समय बच सकता है और आपकी प्रस्तुति का प्रभाव बढ़ सकता है। यह ट्यूटोरियल आपको अपनी प्रस्तुतियों में SmartArt आकृतियों को सहजता से पहचानने और उनके साथ काम करने के लिए Aspose.Slides for .NET का उपयोग करने में मार्गदर्शन करेगा।
@@ -167,11 +162,3 @@ Aspose.Slides की आगे की कार्यक्षमताओं �
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

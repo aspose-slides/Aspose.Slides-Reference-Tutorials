@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте настройку интервалов сетки PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **Форум поддержки:** Получите доступ к помощи и решениям сообщества.
 
 Цель этого руководства — сделать ваш опыт настройки презентаций PowerPoint максимально простым. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

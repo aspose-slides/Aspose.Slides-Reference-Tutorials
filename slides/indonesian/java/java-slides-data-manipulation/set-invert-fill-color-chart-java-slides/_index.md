@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Bagan Warna Isian Terbalik di Slide Java
-
 
 ## Pengantar untuk Mengatur Bagan Warna Isian Terbalik di Slide Java
 
@@ -161,11 +154,3 @@ Ya, Anda dapat menyesuaikan berbagai aspek tampilan bagan, termasuk label sumbu,
 ### Bisakah saya menyimpan grafik dalam format yang berbeda?
 
 Ya, Anda dapat menyimpan grafik dalam format yang berbeda menggunakan Aspose.Slides untuk Java. Dalam contoh kode yang diberikan, kami menyimpan presentasi sebagai file PPTX. Anda dapat menggunakan format yang berbeda `SaveFormat` pilihan untuk menyimpannya dalam format lain seperti PDF, PNG, atau SVG, tergantung pada kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

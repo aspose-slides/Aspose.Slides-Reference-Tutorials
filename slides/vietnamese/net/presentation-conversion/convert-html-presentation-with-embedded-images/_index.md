@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bản trình bày HTML có nhúng hình ảnh
-
 
 Trong thế giới kỹ thuật số ngày nay, nhu cầu chuyển đổi các bài thuyết trình PowerPoint sang HTML đang ngày càng trở nên quan trọng. Cho dù là để chia sẻ nội dung trực tuyến hay tạo các bài thuyết trình trên web, khả năng chuyển đổi các tệp PowerPoint của bạn sang HTML có thể là một tài sản có giá trị. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn thực hiện các chuyển đổi như vậy một cách liền mạch. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình chuyển đổi một bài thuyết trình HTML có nhúng hình ảnh bằng Aspose.Slides for .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET hỗ trợ chuyển đổi các bài thuyết trình vớ
 
 ### Tôi có thể chuyển đổi bài thuyết trình PowerPoint sang những định dạng nào khác bằng Aspose.Slides cho .NET?
 Aspose.Slides for .NET hỗ trợ chuyển đổi sang nhiều định dạng khác nhau, bao gồm PDF, hình ảnh, v.v. Kiểm tra tài liệu để biết danh sách đầy đủ các định dạng được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

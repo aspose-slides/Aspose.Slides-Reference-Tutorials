@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centrare il testo nelle diapositive di PowerPoint con Aspose.Slides per .NET
 
 Questo tutorial illustra come allineare al centro il testo nelle diapositive di una presentazione PowerPoint tramite Aspose.Slides per .NET. L'esempio mostra come caricare una presentazione esistente, accedere alle cornici di testo all'interno delle forme, modificare il contenuto del testo e applicare l'allineamento al centro ai paragrafi. Questo è utile per creare presentazioni formattate in modo coerente o per automatizzare il processo di allineamento del testo su più diapositive.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa tramite NuGet Package Manager:
@@ -48,11 +37,3 @@ Questo tutorial illustra come allineare al centro il testo nelle diapositive di 
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

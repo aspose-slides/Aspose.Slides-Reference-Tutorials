@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra effektiv kameradatahämtning i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -159,11 +154,3 @@ Redo att dyka djupare? Försök att implementera dessa tekniker i ditt nästa Po
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för .NET och förändra hur du hanterar PowerPoint-presentationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

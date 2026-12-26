@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Präsentationsdateiformate mit Aspose.Slides für .NET ab: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -183,11 +178,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET das Dateiformat von P
 - **Unterstützung**: [Aspose Forum - Folien](https://forum.aspose.com/c/slides/11) 
 
 Begeben Sie sich mit Aspose.Slides auf Ihre Reise und erschließen Sie das Potenzial der automatisierten Präsentationsverwaltung in .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Fitur Komentar dan Tinjauan PowerPoint untuk Aspose.Slides Java
 
 Tutorial komentar dan peninjauan kami menunjukkan kepada Anda cara mengimplementasikan fitur kolaboratif dalam dokumen PowerPoint menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah ini mencakup pembuatan dan pengelolaan komentar, penerapan alur kerja peninjauan, pengendalian visibilitas komentar, dan penggunaan fitur markup secara terprogram. Setiap tutorial mencakup contoh kode Java praktis yang menunjukkan cara menyempurnakan presentasi Anda dengan kemampuan anotasi kolaboratif untuk mendukung proses peninjauan tim.
@@ -32,11 +27,3 @@ Pelajari cara menambahkan dan menghapus komentar dan balasan secara efektif di s
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

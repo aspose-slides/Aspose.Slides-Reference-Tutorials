@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-animering och formmanipulation
-
 
 ## Introduktion
 
@@ -98,11 +91,3 @@ Lär dig hur du använder Duotone-effekter på bilder i PowerPoint med hjälp av
 Lär dig hur du bäddar in videobildrutor i PowerPoint med hjälp av Aspose.Slides för Java med den här steg-för-steg-handledningen. Förbättra dina presentationer enkelt.
 ### [Extrahera inbäddade fildata från OLE-objekt i PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Lär dig hur du extraherar inbäddade fildata från PowerPoint-presentationer med Aspose.Slides för Java, vilket förbättrar dokumenthanteringsfunktionerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 高效能複製 PowerPoint 投影片
 
 ### 介紹
@@ -169,11 +164,3 @@ YOUR_OUTPUT_DIRECTORY = 'YOUR_OUTPUT_DIRECTORY/'
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過這份綜合指南，您現在可以使用 Aspose.Slides for Python 有效地複製投影片。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc chỉnh sửa phông chữ và hình ảnh trong PowerPoint với Aspose.Slides cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để giao tiếp hiệu quả. Một thách thức phổ biến là xử lý các phông chữ không khả dụng hoặc trích xuất hình ảnh từ các trang chiếu một cách hiệu quả. Hướng dẫn này hướng dẫn bạn cách thay thế phông chữ và trích xuất hình ảnh bằng **Aspose.Slides cho Java**, đảm bảo bài thuyết trình của bạn chuyên nghiệp và chỉn chu.
@@ -185,11 +180,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thay thế ph
 - [Tải về](https://releases.aspose.com/slides/java/)
 - [Mua](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ja/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 動的な PowerPoint Java の作成 – Aspose.Slides アニメーションタイプガイド
 
 ## はじめに
@@ -280,11 +276,3 @@ A: `EffectType` インスタンスを再利用し、プレゼンテーション�
 - [Fly アニメーションの追加（PowerPoint Aspose Slides Java）](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [PowerPoint アニメーションのマスター（Aspose Slides Java）](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [PowerPoint アニメーションの取得（Aspose Slides Java）](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

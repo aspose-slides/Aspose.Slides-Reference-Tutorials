@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 從 PowerPoint 擷取表格值
 
 ## 介紹
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以使用 Aspose.Slides Python 有效地管理 PowerPoint 簡報並從中提取有價值的資料。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

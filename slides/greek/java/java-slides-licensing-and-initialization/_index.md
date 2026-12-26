@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άδειες χρήσης και αρχικοποίηση διαφανειών Java
-
 
 Στον κόσμο των Java Slides, η αδειοδότηση και η αρχικοποίηση είναι τα πρώτα κρίσιμα βήματα. Το Aspose.Slides για Java παρέχει μια ισχυρή πλατφόρμα για τη δημιουργία εκπληκτικών παρουσιάσεων και προβολών διαφανειών. Σε αυτό το άρθρο, θα σας καθοδηγήσουμε στη διαδικασία αδειοδότησης και αρχικοποίησης του Aspose.Slides για Java, διασφαλίζοντας ότι έχετε όλα τα εργαλεία που χρειάζεστε για να δημιουργήσετε συναρπαστικές παρουσιάσεις.
 
@@ -46,11 +39,3 @@
 ## Εκπαιδευτικά σεμινάρια για άδειες χρήσης και αρχικοποίηση διαφανειών Java
 ### [Άδειες χρήσης με μετρητή σε διαφάνειες Java](./metered-licensing-java-slides/)
 Βελτιστοποιήστε το Aspose.Slides για χρήση Java με το Metered Licensing. Μάθετε πώς να το ρυθμίσετε και να παρακολουθείτε την κατανάλωση API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

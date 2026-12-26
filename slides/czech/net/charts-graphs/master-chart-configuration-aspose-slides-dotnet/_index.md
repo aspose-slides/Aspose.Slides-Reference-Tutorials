@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí konfigurace grafů v .NET s Aspose.Slides
 
 ## Zavedení
@@ -207,11 +202,3 @@ Díky těmto krokům jste se naučili, jak efektivně konfigurovat grafy pomocí
 - „Aspose.Slides pro .NET“
 - konfigurace grafu v .NET
 - "Přizpůsobení grafu v Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

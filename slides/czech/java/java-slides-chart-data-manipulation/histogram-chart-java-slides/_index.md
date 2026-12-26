@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Histogram v Javě Slides
-
 
 ## Úvod do histogramu v Javě s využitím Aspose.Slides
 
@@ -120,11 +113,3 @@ Histogram se používá k vizualizaci rozložení dat v spojitém intervalu. Ve 
 ### Mohu si přizpůsobit vzhled histogramu?
 
 Ano, vzhled grafu, včetně jeho barev, popisků a os, si můžete přizpůsobit pomocí rozhraní API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

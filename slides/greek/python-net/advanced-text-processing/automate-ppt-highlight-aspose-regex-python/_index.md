@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση επισήμανσης κειμένου στο PowerPoint χρησιμοποιώντας Aspose.Slides και Regex με Python
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_highlight_regex_out.pptx", slides.
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να αυτοματοποιήσετε παρουσιάσεις PowerPoint και αξιοποιήστε στο έπακρο τον χρόνο σας με το Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

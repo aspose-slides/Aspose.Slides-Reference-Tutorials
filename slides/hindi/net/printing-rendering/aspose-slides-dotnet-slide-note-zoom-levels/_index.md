@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # स्लाइड और नोट दृश्य में महारत हासिल करना: Aspose.Slides .NET के साथ PowerPoint में ज़ूम स्तर सेट और अनुकूलित करें
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करें [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

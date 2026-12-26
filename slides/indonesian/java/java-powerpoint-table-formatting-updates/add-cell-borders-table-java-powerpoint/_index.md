@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Batas Sel ke Tabel di Java PowerPoint
 
 ## Perkenalan
@@ -104,11 +98,3 @@ Tentu saja! Anda dapat menyisipkan gambar ke dalam sel tabel menggunakan Aspose.
 Ya, Anda dapat mengotomatiskan proses dengan mengulang slide dan menerapkan logika pembuatan tabel pada setiap slide.
 ### Format file apa yang didukung Aspose.Slides?
 Aspose.Slides mendukung berbagai format termasuk PPT, PPTX, PDF, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

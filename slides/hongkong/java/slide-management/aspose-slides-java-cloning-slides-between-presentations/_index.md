@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java API 在簡報之間有效地複製投影片
 
 ## 介紹
@@ -193,11 +188,3 @@ destPres.save("YOUR_OUTPUT_DIRECTORY/Aspose_CloneToEnd_out.pptx", SaveFormat.Ppt
 - [購買 Aspose.Slides 訂閱](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證信息](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

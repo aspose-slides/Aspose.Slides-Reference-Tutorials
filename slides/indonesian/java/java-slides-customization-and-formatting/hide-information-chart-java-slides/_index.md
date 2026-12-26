@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Informasi dari Bagan di Java Slides
-
 
 ## Pengantar Menyembunyikan Informasi dari Bagan di Java Slides
 
@@ -180,11 +173,3 @@ Ya, Anda dapat mengubah jenis bagan secara dinamis dengan membuat bagan baru den
 ### Bagaimana cara mengubah judul grafik dan label sumbu secara terprogram?
 
 Anda dapat mengatur judul dan label bagan dan sumbu dengan mengakses propertinya masing-masing dan mengatur teks dan format yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용하여 특정 슬라이드의 노트를 제거하는 방법
-
 
 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 특정 슬라이드에서 메모를 제거하는 과정을 안내합니다. Aspose.Slides는 PowerPoint 파일을 프로그래밍 방식으로 작업할 수 있는 강력한 라이브러리입니다. 개발자든 PowerPoint 프레젠테이션에서 작업을 자동화하려는 사람이든 이 튜토리얼을 통해 쉽게 작업을 수행할 수 있습니다.
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NET은 PowerPoint 파일을 프로그래밍 방식으로 작�
 
 ### .NET용 Aspose.Slides 평가판이 있나요?
 예, 무료 평가판을 다운로드하여 Aspose.Slides를 탐색할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

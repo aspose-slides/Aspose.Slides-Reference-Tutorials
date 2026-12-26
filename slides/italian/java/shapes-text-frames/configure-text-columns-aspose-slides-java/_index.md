@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare le colonne di testo in Aspose.Slides per Java: una guida passo passo
 
 ## Introduzione
@@ -217,11 +212,3 @@ Ora che hai imparato a configurare le colonne di testo utilizzando Aspose.Slides
 - **Prova gratuita:** Inizia con [Prova gratuita di Aspose](https://releases.aspose.com/slides/java/) per testare le funzionalità.
 - **Licenza temporanea:** Ottieni funzionalità di test estese tramite [licenze temporanee](https://purchase.aspose.com/temporary-license/).
 - **Supporto:** Contatta la community o il supporto Aspose su [Forum di Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

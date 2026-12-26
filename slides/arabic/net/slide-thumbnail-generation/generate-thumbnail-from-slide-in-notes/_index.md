@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة من الشريحة في الملاحظات
-
 
 في عالم العروض التقديمية الحديثة، يُعدّ المحتوى المرئي عنصرًا أساسيًا. يُعدّ إنشاء شرائح جذابة أمرًا أساسيًا للتواصل الفعال. إحدى طرق تحسين عروضك التقديمية هي إنشاء صور مصغرة من الشرائح، خاصةً عند الرغبة في إبراز تفاصيل محددة أو مشاركة لمحة عامة. تُعد Aspose.Slides for .NET أداة فعّالة تُساعدك على تحقيق ذلك بسلاسة. في هذا الدليل المُفصّل، سنشرح لك عملية إنشاء صور مصغرة من الشرائح في قسم الملاحظات في العرض التقديمي باستخدام Aspose.Slides for .NET.
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### أين يمكنني الحصول على الدعم أو المساعدة الإضافية مع Aspose.Slides لـ .NET؟
 يمكنك العثور على المساعدة والتفاعل مع مجتمع Aspose على [منتدى دعم Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Yazı Tipi Yönetimi
 
 ## giriiş
@@ -80,11 +74,3 @@ Aspose.Slides kullanarak Java PowerPoint sunumlarında font değişiminin nasıl
 Aspose.Slides for Java ile Java PowerPoint sunumlarındaki metin çerçevelerini biçimlendirmeyi öğrenin. Slaytlarınızın görsel çekiciliğini zahmetsizce artırın.
 ### [Java PowerPoint'te Etkili Metin Stili Verileri](./effective-text-style-data-java-powerpoint/)
 Aspose.Slides for Java ile Java PowerPoint sunumlarında metin stili düzenlemede ustalaşın. Etkili içerik oluşturmak için biçimlendirmeyi dinamik olarak özelleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh phông chữ chú thích biểu đồ trong bài thuyết trình bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -136,11 +131,3 @@ Cuối cùng, hãy lưu bài thuyết trình của bạn với những tùy ch�
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_font_properties_for_individual_legend_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj punkty wypunktowania w slajdach za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -208,11 +203,3 @@ Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie 
 - **Dokumentacja:** [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)
 - **Pobierać:** [Wydania Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Zakup:** [Strona zakupu Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

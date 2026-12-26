@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création et validation de graphiques à colonnes groupées avec Aspose.Slides .NET
 
 Dans le monde dynamique de la présentation des données, les graphiques sont des outils indispensables pour transmettre efficacement des informations complexes. Ce tutoriel vous guide dans la création et la validation d'un histogramme groupé à l'aide de **Aspose.Slides pour .NET**.
@@ -143,11 +138,3 @@ A5 : Explorez la documentation Aspose.Slides pour en savoir plus sur les config
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 En maîtrisant ces techniques, vous pourrez créer des graphiques visuellement percutants et fonctionnels qui sublimeront vos présentations. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

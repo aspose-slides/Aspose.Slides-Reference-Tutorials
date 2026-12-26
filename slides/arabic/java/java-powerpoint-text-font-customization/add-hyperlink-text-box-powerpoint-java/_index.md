@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ارتباط تشعبي إلى مربع النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 نعم، التراخيص المؤقتة متاحة للشراء [هنا](https://purchase.aspose.com/temporary-license/).
 ### هل Aspose.Slides متوافق مع مكتبات Java الأخرى؟
 يتكامل Aspose.Slides بشكل جيد مع مكتبات Java المختلفة للتعامل الشامل مع PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

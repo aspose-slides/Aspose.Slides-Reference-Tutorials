@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken van diagrammen in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 ## Invoering
@@ -32,7 +27,6 @@ Voordat we beginnen, zorg ervoor dat u het volgende heeft:
 ### Vereiste bibliotheken
 - **Aspose.Slides voor Python**: Om deze tutorial te kunnen volgen, hebt u versie 22.10 of hoger nodig.
   
-
 ### Vereisten voor omgevingsinstellingen
 - Een Python-ontwikkelomgeving (versie 3.7+ aanbevolen).
 - Basiskennis van Python-programmering.
@@ -112,11 +106,3 @@ Nadat u wijzigingen in uw grafiek hebt aangebracht, slaat u uw presentatie op:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

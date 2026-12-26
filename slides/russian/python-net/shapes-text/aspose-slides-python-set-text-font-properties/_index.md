@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Python: настройка свойств шрифта текста в презентациях PowerPoint
 
 ## Введение
@@ -184,11 +179,3 @@ def save_presentation(presentation, output_directory):
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь по созданию потрясающих презентаций с помощью Aspose.Slides и Python уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

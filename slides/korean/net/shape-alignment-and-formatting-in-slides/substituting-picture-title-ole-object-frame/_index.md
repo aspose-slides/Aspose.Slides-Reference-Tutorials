@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용한 OLE 개체 임베딩 가이드
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드에 OLE �
 물론입니다. OLE 개체를 완벽하게 프로그래밍 방식으로 제어할 수 있으므로 필요에 따라 속성과 모양을 수정할 수 있습니다.
 ### 내장된 OLE 개체의 크기에 제한이 있습니까?
 크기 제한은 있지만 일반적으로 넉넉합니다. 최적의 성능을 보장하려면 특정 사용 사례에서 테스트하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

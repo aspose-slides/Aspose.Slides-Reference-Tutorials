@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och placera diagram i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -163,11 +158,3 @@ Redo att omsätta dina färdigheter i praktiken? Försök att implementera dessa
 - **Gratis provperiod och tillfällig licens**Testa funktioner utan begränsningar genom att skaffa en gratis provperiod eller tillfällig licens från [Aspose Gratis Testperioder](https://releases.aspose.com/slides/python-net/) eller [Tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 
 Lycka till med kartläggningen! Om du har frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

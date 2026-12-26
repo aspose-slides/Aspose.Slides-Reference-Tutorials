@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションでカスタムシェイプIDを使用してSVGを生成する
-
 
 Aspose.Slides for .NET のパワーを活用して、カスタムシェイプ ID 付きの SVG ファイルを生成してみませんか？まさにうってつけです！このステップバイステップのチュートリアルでは、以下のソースコードスニペットを使って手順を解説します。最後まで読めば、プレゼンテーションでカスタムシェイプ ID 付きの SVG ファイルを作成できるようになります。
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    追加のドキュメントについては、 [Aspose.Slides for .NET API リファレンス](https://reference。aspose.com/slides/net/).
 
 さあ、Aspose.Slides for .NET で SVG 生成の無限の可能性を探求してみましょう。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

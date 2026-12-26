@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中設定主投影片背景：綜合指南
 
 ## 介紹
@@ -136,11 +131,3 @@ pres.Save(outputDir + "SetSlideBackgroundMaster_out.pptx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 現在您已經掌握了這些知識，請繼續將這些技巧應用到您的下一個演示專案中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

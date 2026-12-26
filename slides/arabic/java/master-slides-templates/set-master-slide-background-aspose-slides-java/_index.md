@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين خلفية الشريحة الرئيسية باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -170,11 +165,3 @@ pres.save(dataDir + "/SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار Aspose.Slides [هنا](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة:** طلب ترخيص مؤقت من [ترخيص Aspose](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** انضم إلى المجتمع للحصول على الدعم في [دعم Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

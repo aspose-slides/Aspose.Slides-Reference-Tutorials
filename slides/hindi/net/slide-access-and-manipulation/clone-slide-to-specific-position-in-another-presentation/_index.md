@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड को अलग प्रेजेंटेशन में सटीक स्थान पर कॉपी करें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -102,11 +95,3 @@ Aspose.Slides for .NET का उपयोग करके किसी स्�
 ### मैं Aspose.Slides के लिए अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 आप दस्तावेज़ में Aspose.Slides for .NET के लिए व्यापक दस्तावेज़ और उदाहरण पा सकते हैं: [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

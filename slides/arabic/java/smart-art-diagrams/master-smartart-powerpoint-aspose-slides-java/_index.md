@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان SmartArt في PowerPoint باستخدام Aspose.Slides Java
 
 ## إنشاء عروض تقديمية جذابة باستخدام Aspose.Slides Java: أتمتة رسومات SmartArt في PowerPoint
@@ -265,11 +260,3 @@ presentation.save("path_to_save\YourPresentation.pptx", SaveFormat.Pptx);
 باتباع هذا البرنامج التعليمي، ستتعلم كيفية أتمتة عروض PowerPoint التقديمية وتحسينها باستخدام Aspose.Slides لجافا. يمكنك الآن إنشاء رسومات SmartArt برمجيًا، وتخصيصها بالنصوص والألوان، وحفظ عملك بكفاءة. استكشف المزيد من ميزات Aspose.Slides لتوسيع وظائف تطبيقاتك.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

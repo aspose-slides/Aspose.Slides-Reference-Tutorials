@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen naar een andere presentatie met Master
 
 ## Invoering
@@ -91,11 +85,3 @@ Aspose.Slides voor Java biedt een gratis proefversie. Voor volledige functionali
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer voorbeelden en documentatie vinden?  
 Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) voor meer voorbeelden en gedetailleerde informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

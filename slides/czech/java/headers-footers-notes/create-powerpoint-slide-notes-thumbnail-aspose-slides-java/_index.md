@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte miniatury poznámek k snímkům v PowerPointu pomocí Aspose.Slides pro Javu
 
 V dnešním rychle se měnícím digitálním světě je vytváření vizuálně poutavých a informativních prezentací klíčové. Často přehlíženým, ale zásadním aspektem vylepšování snímků prezentací je efektivní využití poznámek ke snímkům jako miniatur. Tento tutoriál se zabývá tím, jak můžete využít Aspose.Slides pro Javu k vytvoření miniatury z poznámek přidružených ke snímku v PowerPointu.
@@ -158,11 +153,3 @@ A: Zkontrolujte kompatibilitu v dokumentaci k Aspose.Slides, kde najdete požada
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k vylepšení svých prezentací s Aspose.Slides pro Javu. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

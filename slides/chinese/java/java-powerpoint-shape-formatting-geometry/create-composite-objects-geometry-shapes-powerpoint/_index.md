@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建几何形状的复合对象
 
 ## 介绍
@@ -103,11 +97,3 @@ Aspose.Slides for Java 是一个功能强大的库，用于在 Java 中创建、
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
 ### 在哪里可以找到更多文档和支持？
 查看 [文档](https://reference.aspose.com/slides/java/) 和 [支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

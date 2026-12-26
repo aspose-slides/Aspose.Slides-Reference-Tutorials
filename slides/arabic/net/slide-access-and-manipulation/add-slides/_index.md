@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج شرائح إضافية في العرض التقديمي
-
 
 ## مقدمة حول إدراج شرائح إضافية في العرض التقديمي
 
@@ -115,11 +108,3 @@ presentation.Save("path_to_modified_presentation.pptx", SaveFormat.Pptx);
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ .NET؟
 
 للحصول على توثيقات وأمثلة مفصلة، راجع [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

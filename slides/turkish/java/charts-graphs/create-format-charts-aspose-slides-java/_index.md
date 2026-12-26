@@ -67,10 +67,6 @@ url: /tr/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java ile bir grafiğe ızgara çizgileri ekleme
 
 ## Giriş
@@ -308,11 +304,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven bağımlılığı: Aspose.Slides for Java kullanarak Sunumlarda Grafik Ekle ve Yapılandır](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose Slides Java ile Grafik Trend Çizgileri Oluştur ve Özelleştir](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

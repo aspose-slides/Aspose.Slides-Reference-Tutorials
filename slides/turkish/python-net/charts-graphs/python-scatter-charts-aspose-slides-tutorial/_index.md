@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose Kullanarak PowerPoint'te Dağılım Grafikleri Nasıl Oluşturulur ve Özelleştirilir. Slaytlar
 
 Görsel olarak çekici sunumlar oluşturmak, veri odaklı içgörüleri etkili bir şekilde iletmek için çok önemlidir. Veri görselleştirmenin yükselişiyle, Aspose.Slides for Python gibi araçları kullanarak dağılım grafikleri gibi dinamik grafikleri sunumlarınıza entegre etmek hiç bu kadar kolay olmamıştı. Bu eğitim, Python ile PowerPoint sunumlarında dağılım grafikleri oluşturma ve özelleştirme konusunda size rehberlik edecektir.
@@ -203,11 +198,3 @@ Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint'te dağılım grafi
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimi takip ederek, Aspose.Slides kullanarak Python ile dinamik ve görsel olarak çekici sunumlar oluşturma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

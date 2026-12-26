@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에 EMF 이미지를 추가하는 방법
 
 ## 소개
@@ -144,11 +139,3 @@ EMF 이미지를 PowerPoint 프레젠테이션에 통합하면 다양한 시나�
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 
 오늘부터 멋진 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

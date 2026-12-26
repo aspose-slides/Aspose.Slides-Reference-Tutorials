@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: प्रस्तुतियों से OLE ऑब्जेक्ट डेटा निकालना
 
 आज के डिजिटल परिदृश्य में, प्रस्तुतियों को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है, खासकर जब स्प्रेडशीट या पावरपॉइंट स्लाइड के भीतर दस्तावेज़ जैसे एम्बेडेड ऑब्जेक्ट्स से निपटना हो। यह ट्यूटोरियल आपको प्रस्तुति फ़ाइल लोड करने, इसकी सामग्री तक पहुँचने और एम्बेडेड OLE (ऑब्जेक्ट लिंकिंग और एम्बेडिंग) ऑब्जेक्ट्स से डेटा को सहजता से निकालने के लिए Aspose.Slides for Java का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/java/)
 
 यह ट्यूटोरियल आपको Aspose.Slides for Java का उपयोग करके प्रस्तुतियों के भीतर OLE ऑब्जेक्ट्स को प्रबंधित करने के ज्ञान से लैस करता है, तथा जटिल फ़ाइल प्रकारों को संभालने में आपके वर्कफ़्लो को सुव्यवस्थित करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

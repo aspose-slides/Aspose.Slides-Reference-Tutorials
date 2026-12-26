@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy phạm vi dữ liệu biểu đồ trong Aspose.Slides cho .NET
-
 
 Bạn có muốn trích xuất phạm vi dữ liệu từ biểu đồ trong bản trình bày PowerPoint của mình bằng Aspose.Slides for .NET không? Bạn đã đến đúng nơi rồi. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình lấy phạm vi dữ liệu biểu đồ từ bản trình bày của mình. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn làm việc với các tài liệu PowerPoint theo chương trình và việc lấy phạm vi dữ liệu biểu đồ chỉ là một trong nhiều tác vụ mà nó có thể giúp bạn hoàn thành.
 
@@ -101,11 +94,3 @@ Bạn có thể yêu cầu giấy phép tạm thời từ [đây](https://purcha
 
 ### Có những tùy chọn hỗ trợ nào dành cho Aspose.Slides dành cho người dùng .NET?
 Bạn có thể nhận được sự hỗ trợ và trợ giúp từ cộng đồng Aspose trên [diễn đàn hỗ trợ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

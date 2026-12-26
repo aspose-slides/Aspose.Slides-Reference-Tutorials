@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de cabeçalhos e rodapés do PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -212,11 +207,3 @@ R: Sim, use `setFooterAndChildFootersVisibility(true)` para configurações de v
 - [Documentação](https://reference.aspose.com/slides/java/)
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Licença de compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

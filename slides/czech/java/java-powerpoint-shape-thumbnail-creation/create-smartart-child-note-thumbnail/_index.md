@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit miniaturu podřízené poznámky SmartArt
 
 ## Zavedení
@@ -78,11 +72,3 @@ Ano, Aspose.Slides je navržen tak, aby efektivně a spolehlivě zvládal úlohy
 Jistě! Aspose.Slides poskytuje komplexní podporu pro vytváření a manipulaci s diagramy SmartArt různé složitosti.
 ### Nabízí Aspose.Slides technickou podporu pro vývojáře?
 Ano, Aspose.Slides poskytuje specializovanou technickou podporu pro vývojáře prostřednictvím svých [forum](https://forum.aspose.com/c/slides/11) a další kanály.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder y manipular nodos secundarios de SmartArt en Aspose.Slides .NET | Guía y tutorial
 
 ## Cómo acceder programáticamente a un nodo secundario SmartArt específico mediante Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Asegúrese de que el índice esté dentro de los límites comprobando el tam
 - **Foro de soporte:** [Soporte de diapositivas de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, podrá acceder y manipular eficazmente los nodos secundarios de SmartArt en sus presentaciones con Aspose.Slides .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

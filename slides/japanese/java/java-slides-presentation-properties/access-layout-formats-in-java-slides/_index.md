@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのレイアウト形式にアクセスする
-
 
 ## JavaスライドでのAccessレイアウト形式の概要
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // レイアウトスライ�
 ```
 
 その後、 `IFillFormat` そして `ILineFormat` 前の回答に示した方法を使用して、図形の塗りつぶしと線の形式を変更します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Többszintű felsorolásjelek létrehozása PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -197,11 +192,3 @@ Sikeresen megtanultad, hogyan készíthetsz többszintű felsorolásjelekkel ell
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Készen állsz, hogy prezentációidat a következő szintre emeld? Merülj el az Aspose.Slides .NET-hez készült verziójában, és kezdj el alkotni még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

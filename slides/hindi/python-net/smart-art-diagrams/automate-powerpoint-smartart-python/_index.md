@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके Python के साथ PowerPoint स्मार्टआर्ट निर्माण और संशोधन को स्वचालित करें
 ## परिचय
 क्या आप स्मार्टआर्ट ग्राफ़िक्स को स्वचालित करके अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाना चाहते हैं? यह ट्यूटोरियल आपको पायथन के लिए Aspose.Slides का उपयोग करने में मार्गदर्शन करेगा, जो एक शक्तिशाली लाइब्रेरी है जो Microsoft Office स्वचालन को सरल बनाती है। इस गाइड के अंत तक, आप आसानी से स्मार्टआर्ट आरेखों में नोड्स को जोड़ना और संशोधित करना सीख जाएँगे।
@@ -135,11 +130,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

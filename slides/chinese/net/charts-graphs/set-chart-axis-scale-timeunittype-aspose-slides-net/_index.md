@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides .NET 中使用 TimeUnitType 设置图表轴比例以实现基于时间的数据可视化
 
 ## 介绍
@@ -154,11 +149,3 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 - **免费试用：** [临时执照](https://purchase.aspose.com/temporary-license/) 
 
 现在您已经对使用 Aspose.Slides for .NET 中的 TimeUnitType 设置图表轴比例有了深入的了解，请继续将这些知识运用到您的项目中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

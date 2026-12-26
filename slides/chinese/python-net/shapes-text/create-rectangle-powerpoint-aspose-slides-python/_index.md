@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Python 在 PowerPoint 中创建和保存简单矩形
 ## 介绍
 您是否曾经需要在 PowerPoint 演示文稿中自动创建形状？无论是用于商务会议还是教育目的的幻灯片，添加矩形等一致的设计元素都可以显著提升演示文稿的视觉吸引力。本教程将指导您使用 Aspose.Slides for Python 在新的 PowerPoint 演示文稿的第一张幻灯片上创建并保存一个简单的矩形形状。
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_rectangle_out.pptx", slides.export.S
 - [免费试用版下载](https://releases.aspose.com/slides/python-net/)
 - [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社区支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

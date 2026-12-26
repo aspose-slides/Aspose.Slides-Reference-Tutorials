@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videó csatolása ActiveX vezérlővel PowerPointban
 
 Videó csatolása ActiveX vezérlőn keresztül egy prezentációban az Aspose.Slides for .NET használatával
@@ -88,11 +82,3 @@ A linkelt videó mérete befolyásolhatja a prezentáció teljes méretét és t
 Az útmutatóban ismertetett lépéseket követve könnyedén csatolhat videókat ActiveX-vezérlőn keresztül egy Aspose.Slides for .NET bemutatóhoz. Ez a funkció lehetővé teszi, hogy lebilincselő és interaktív bemutatókat készítsen, amelyek zökkenőmentesen beépítik a multimédiás tartalmakat.
 
 További részletekért és a speciális beállításokért tekintse meg a [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

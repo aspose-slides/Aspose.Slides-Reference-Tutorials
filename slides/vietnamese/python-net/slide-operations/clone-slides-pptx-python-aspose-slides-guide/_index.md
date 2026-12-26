@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc sao chép slide trong PowerPoint PPTX với Aspose.Slides & Python
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử áp dụng các kỹ t
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides for Python và thay đổi cách bạn xử lý các bài thuyết trình PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

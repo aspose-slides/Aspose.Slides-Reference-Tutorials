@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια κατάσταση κανονικής προβολής σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python
 ## Εισαγωγή
 Η αποτελεσματική διαχείριση των προβολών παρουσίασης είναι ζωτικής σημασίας για την ενίσχυση της εμπλοκής των χρηστών και την απλοποίηση των ροών εργασίας. Αυτό το σεμινάριο θα δείξει πώς να προσαρμόσετε τις κανονικές ρυθμίσεις προβολής χρησιμοποιώντας το Aspose.Slides για Python, διευκολύνοντας την προσαρμογή των καταστάσεων της οριζόντιας και κάθετης γραμμής, τη διαμόρφωση των ιδιοτήτων επαναφοράς στο πάνω μέρος και τη διαχείριση της ορατότητας των εικονιδίων περιγράμματος.
@@ -119,11 +114,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 - **Δωρεάν δοκιμή**: [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

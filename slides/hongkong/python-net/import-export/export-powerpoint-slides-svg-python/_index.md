@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 將 PowerPoint 投影片匯出為 SVG
 ## 介紹
 您是否希望以程式設計方式將 PowerPoint 投影片轉換為高品質的 SVG 檔案？無論您是建立自動報告工具的開發人員，還是需要用於簡報的可縮放向量圖形，Aspose.Slides for Python 都是您的理想解決方案。本綜合指南將向您展示如何使用 Aspose.Slides（一個用於在 Python 中處理 PowerPoint 檔案的強大函式庫）將簡報投影片匯出為 SVG。
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [免費試用](https://releases.aspose.com/slides/python-net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

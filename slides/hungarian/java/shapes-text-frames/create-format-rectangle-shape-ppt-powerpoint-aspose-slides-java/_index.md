@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Téglalap alakú alakzat létrehozása és formázása PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -202,11 +197,3 @@ A: Győződjön meg arról, hogy a könyvtár elérési utak érvényesek és í
 
 **K: Vannak-e korlátozások az Aspose.Slides Java-ban való használatára vonatkozóan?**
 V: A könyvtár funkciókban gazdag, de mindig tekintse át a legfrissebb dokumentációt az esetleges használati korlátozások miatt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

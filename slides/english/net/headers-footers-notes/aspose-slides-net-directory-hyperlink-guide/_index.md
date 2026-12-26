@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Building Presentations with Directory and Hyperlink Functionality
 
 ## Introduction
@@ -180,11 +175,3 @@ We encourage you to dive deeper into Aspose.Slides' documentation and apply thes
 ## FAQ Section
 **1. How do I install Aspose.Slides for .NET?**
    - You can install it via .NET CLI, Package Manager Console, or NuGet Package Manager UI.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

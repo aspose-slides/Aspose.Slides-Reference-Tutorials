@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyújtott eltolás hozzáadása képkitöltéshez PowerPoint prezentációkban
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) k�
 Lásd a [dokumentáció](https://reference.aspose.com/slides/net/) részletes információkért.
 ### Megvásárolhatom az Aspose.Slides .NET-et?
 Igen, megvásárolhatja a terméket [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

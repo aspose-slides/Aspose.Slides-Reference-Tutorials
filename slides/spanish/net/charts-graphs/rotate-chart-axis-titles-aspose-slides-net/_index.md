@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Girar los títulos de los ejes de un gráfico en PowerPoint con Aspose.Slides para .NET: guía paso a paso
 ## Introducción
 Crear presentaciones visualmente atractivas suele implicar la personalización de gráficos para transmitir mejor la historia de los datos. Un desafío común es ajustar la orientación de los títulos de los ejes de los gráficos, especialmente cuando se trabaja con espacio limitado o se busca una estética de diseño específica. Este tutorial se centra en cómo configurar fácilmente el ángulo de rotación de un título de eje de gráfico con Aspose.Slides para .NET.
@@ -117,11 +112,3 @@ Al configurar el ángulo de rotación del título del eje de un gráfico con Asp
 - **Prueba gratuita**: [Pruebas gratuitas de Aspose](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 모프 전환을 만드는 방법
 ## 소개
 PowerPoint 프레젠테이션에 역동적인 전환 효과를 추가하고 싶으신가요? Microsoft에서 도입한 "Morph" 전환 효과는 슬라이드 간의 전환을 매끄럽게 애니메이션으로 구현하여 매력적이고 전문적인 프레젠테이션을 만드는 데 적합합니다. 이 튜토리얼에서는 Python과 함께 강력한 Aspose.Slides 라이브러리를 사용하여 이 기능을 구현하는 방법을 안내합니다.
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # 지정된 출력 디렉토리에 프레젠테이션을 저장합니다.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

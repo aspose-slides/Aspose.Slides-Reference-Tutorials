@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhat PowerPoint diákat SVG-vé az Aspose.Slides for Java használatával?
 
 ## Bevezetés
@@ -191,11 +186,3 @@ A1: Az Aspose.Slides Java egy hatékony könyvtár PowerPoint-bemutatók program
 
 **5. kérdés: Hogyan biztosíthatom a nagy teljesítményt az Aspose.Slides segítségével?**
 V5: Hatékony memóriakezelési gyakorlatokat alkalmazzon, például az objektumok eltávolítását a műveletek befejezése után, és pufferelt adatfolyamok használatát a fájlműveletekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

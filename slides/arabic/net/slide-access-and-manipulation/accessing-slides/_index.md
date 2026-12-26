@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الشرائح في Aspose.Slides
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -142,11 +135,3 @@ presentation.Save("path/to/modified/presentation.pptx", SaveFormat.Pptx);
 ### هل برنامج Aspose.Slides مناسب لإنشاء العروض التقديمية من الصفر؟
 
 بالتأكيد! يُمكّنك Aspose.Slides من إنشاء عروض تقديمية جديدة من الصفر، وإضافة شرائح، وتعيين تخطيطاتها، وإضافة محتوى إليها، مما يمنحك تحكمًا كاملاً في عملية إنشاء العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

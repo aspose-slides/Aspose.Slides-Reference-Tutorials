@@ -7,14 +7,7 @@ weight: 12
 url: /java/chart-elements/existing-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Existing Chart in Java Slides
-
 
 ## Introduction to Existing Chart in Java Slides using Aspose.Slides for Java
 
@@ -192,11 +185,3 @@ To modify series names, use `fact.getCell(worksheetIndex, columnIndex, rowIndex,
 ### Is there a way to remove a series from the chart?
 
 Yes, you can remove a series from the chart by using the `chart.getChartData().getSeries().removeAt(index)` method, where `index` is the index of the series you want to remove.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

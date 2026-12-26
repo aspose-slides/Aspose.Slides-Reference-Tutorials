@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ SmartArt trong Python với Aspose.Slides: Tạo bài thuyết trình động
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A: Hãy đảm bảo rằng bạn đang sử dụng cách xử lý ngoại lệ 
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá đầy đủ sản phẩm.
 
 **Diễn đàn hỗ trợ**: Nếu bạn gặp vấn đề, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自动执行 PowerPoint 图表操作
 
 利用 Aspose.Slides for Python，在您的 PowerPoint 演示文稿中解锁自动化图表管理的强大功能。无论您是数据分析师还是开发人员，本指南都将向您展示如何在 PPTX 文件中高效无缝地访问、修改和增强图表。
@@ -188,11 +183,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_existing_chart_out.pptx", slides.export.
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 拥抱 Aspose.Slides for Python 的强大功能，立即彻底改变您的图表处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

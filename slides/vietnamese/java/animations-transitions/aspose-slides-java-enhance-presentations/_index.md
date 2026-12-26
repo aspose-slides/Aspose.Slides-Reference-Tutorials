@@ -70,10 +70,6 @@ url: /vi/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách vẽ khung quanh văn bản và tạo bảng trong PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -314,10 +310,3 @@ A: API truyền dữ liệu theo luồng và giải phóng tài nguyên khi gọ
 - [Aspose.Slides cho Java&#58; Làm chủ Bảng PPTX & Manipulation Văn bản trong PowerPoint Presentations](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Cách tạo khung văn bản động trong PowerPoint bằng Aspose.Slides cho Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Thêm cột trong khung văn bản bằng Aspose.Slides cho Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：在簡報的圖表中加入趨勢線
 
 ## 介紹
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### 結論
 
 透過遵循本指南，您已經學會如何使用 Aspose.Slides for Python 在簡報中的圖表中建立和自訂趨勢線。這些技術可以顯著增強數據驅動幻燈片的視覺吸引力和分析深度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुक्रमिक सूचकांक द्वारा स्लाइड मिटाएँ
-
 
 ## अनुक्रमिक अनुक्रमणिका द्वारा स्लाइड मिटाने का परिचय
 
@@ -94,11 +87,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 ### मैं Aspose.Slides for .NET के बारे में अधिक कैसे जान सकता हूँ?
 
 आप .NET के लिए Aspose.Slides के विस्तृत दस्तावेज़ और API संदर्भ का पता लगा सकते हैं [दस्तावेज़ पृष्ठ](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać i usuwać napisy do filmów w programie PowerPoint za pomocą Java i Aspose.Slides
 
 ## Wstęp
@@ -191,11 +186,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Wdrażaj te techniki w swoich proje
 
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

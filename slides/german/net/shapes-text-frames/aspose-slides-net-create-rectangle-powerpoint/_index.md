@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie mit Aspose.Slides .NET ein Rechteck in PowerPoint: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -199,11 +194,3 @@ Probieren Sie diese Techniken in Ihrem nächsten Projekt aus und sehen Sie, welc
 - **Kostenlose Testversion**: [Holen Sie sich eine kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

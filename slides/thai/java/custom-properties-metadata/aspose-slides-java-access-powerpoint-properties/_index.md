@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเข้าถึงคุณสมบัติของ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ System.out.println("Title : " + documentProperties.getTitle());
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides Java เพื่อตอบสนองความต้องการในการจัดการการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

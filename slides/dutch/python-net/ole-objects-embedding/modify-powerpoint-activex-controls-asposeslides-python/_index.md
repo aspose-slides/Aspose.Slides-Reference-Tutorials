@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Python onder de knie krijgen: PowerPoint ActiveX-besturingselementen wijzigen
 
 In het huidige dynamische digitale landschap is het aanpassen van Microsoft PowerPoint-presentaties essentieel voor het creëren van boeiende content. Of u nu interactieve trainingsmodules ontwikkelt of zakelijke presentaties verbetert met mogelijkheden voor gebruikersinvoer, het aanpassen van ActiveX-besturingselementen in PowerPoint kan de functionaliteit van uw presentatie aanzienlijk verbeteren. Deze tutorial onderzoekt het gebruik van Aspose.Slides voor Python om tekstvakken en knopbijschriften te wijzigen, afbeeldingen te vervangen, te verplaatsen of ActiveX-besturingselementen uit dia's te verwijderen.
@@ -191,11 +186,3 @@ Door deze handleiding te volgen, kunt u PowerPoint ActiveX-besturingselementen e
 - "Aspose.Slides voor Python"
 - "Tekstvaktekst wijzigen in PowerPoint"
 - "Afbeeldingen vervangen in ActiveX-besturingselementen"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

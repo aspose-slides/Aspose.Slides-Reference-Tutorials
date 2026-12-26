@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して、ディレクトリを効率的に管理し、プレゼンテーションに画像図形を追加する
 
 ## 導入
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **サポート：** コミュニティサポートにアクセスする [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for .NET を使用してディレクトリを管理し、プレゼンテーションを強化するための実践的なスキルを習得します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

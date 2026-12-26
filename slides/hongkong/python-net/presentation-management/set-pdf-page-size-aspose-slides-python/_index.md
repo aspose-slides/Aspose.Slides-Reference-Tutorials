@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 設定 PDF 頁面大小：開發人員指南
 
 ## 介紹
@@ -170,11 +165,3 @@ presentation.save(output_path, slides.export.SaveFormat.PDF, pdf_options)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 立即實施此解決方案並提升您的簡報管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

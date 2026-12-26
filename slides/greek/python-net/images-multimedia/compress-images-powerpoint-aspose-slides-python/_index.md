@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συμπιέσετε εικόνες στο PowerPoint με το Aspose.Slides Python
 ## Βελτιστοποιήστε τις παρουσιάσεις του PowerPoint συμπιέζοντας εικόνες αποτελεσματικά
 ### Εισαγωγή
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # Σε bytes
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας και να χρησιμοποιήσετε αποτελεσματικά το Aspose.Slides για Python για τη διαχείριση παρουσιάσεων PowerPoint. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parágrafo de caixa de texto de efeito no PowerPoint Java
 
 ## Introdução
@@ -68,11 +62,3 @@ Documentação detalhada está disponível [aqui](https://reference.aspose.com/s
 Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/temporary-license/).
 ### O Aspose.Slides para Java oferece suporte a formatos de arquivo do PowerPoint diferentes de .pptx?
 Sim, ele suporta vários formatos do PowerPoint, incluindo .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

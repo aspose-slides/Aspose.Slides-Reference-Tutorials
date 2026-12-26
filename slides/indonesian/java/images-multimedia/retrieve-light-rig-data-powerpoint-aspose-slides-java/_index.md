@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Data Light Rig dari Slide PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Anda telah mempelajari cara mengambil data yang efektif dan ringan dari slide Po
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

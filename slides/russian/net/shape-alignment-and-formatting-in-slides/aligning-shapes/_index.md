@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение выравнивания фигур с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Slides предлагает различные варианты выра�
 Aspose.Slides для .NET в первую очередь предназначен для приложений Windows, но Aspose предоставляет библиотеки для Java и других платформ.
 ### Как я могу получить дополнительную помощь или поддержку?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ प्रस्तुति स्लाइड्स को नया आकार देना
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides for .NET प्रेजेंटेशन स्लाइड्�
 उत्तर: यहाँ जाएँ [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन प्राप्त करने और समुदाय के साथ जुड़ने के लिए।
 ### प्रश्न: मैं .NET के लिए Aspose.Slides हेतु अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूं?
 उत्तर: आप एक प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन प्रयोजनों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

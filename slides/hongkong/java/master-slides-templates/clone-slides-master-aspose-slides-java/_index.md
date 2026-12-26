@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 複製 PowerPoint 投影片和主佈局
 
 ## 介紹
@@ -32,7 +27,6 @@
 ### 所需的庫和版本
 - **Aspose.Slides for Java** 版本 25.4 或更高版本。
   
-
 ### 環境設定要求
 - 確保您已設定 Maven 或 Gradle，或準備直接下載 JAR。
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您的理解並使用 Aspose.Slides 擴展 Java 應用程式的功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

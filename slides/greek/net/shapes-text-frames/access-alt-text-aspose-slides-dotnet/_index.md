@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε εναλλακτικό κείμενο σε σχήματα ομάδας χρησιμοποιώντας το Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ for (int j = 0; j < grphShape.Shapes.Count; j++)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

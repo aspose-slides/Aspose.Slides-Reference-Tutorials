@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффект текстового поля абзаца в Java PowerPoint
 
 ## Введение
@@ -68,11 +62,3 @@ Aspose.Slides для Java поддерживает Java 6 и выше.
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Поддерживает ли Aspose.Slides for Java форматы файлов PowerPoint, отличные от .pptx?
 Да, он поддерживает различные форматы PowerPoint, включая .ppt, .pptx, .pptm и т. д.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

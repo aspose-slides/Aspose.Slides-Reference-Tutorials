@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление семейством шрифтов в Java PowerPoint
 
 ## Введение
@@ -74,11 +68,3 @@ pres.save(dataDir + "pptxFont_out.pptx", SaveFormat.Pptx);
 Да, Aspose.Slides предоставляет API-интерфейсы для создания, изменения и управления презентациями PowerPoint исключительно с помощью кода.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides для Java с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

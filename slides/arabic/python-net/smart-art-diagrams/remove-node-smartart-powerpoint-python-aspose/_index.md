@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة عقدة من SmartArt في PowerPoint باستخدام Python و Aspose.Slides
 
 في عالمنا الرقمي سريع الخطى، يُعدّ إنشاء عروض تقديمية فعّالة أمرًا أساسيًا للتواصل الواضح. قد يكون الحفاظ على هذه العروض التقديمية أمرًا صعبًا، خاصةً عند الحاجة إلى تعديلات دقيقة، مثل إزالة عُقد مُحددة من رسومات SmartArt. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Python لإزالة عُقد فرعية مُحددة من كائن SmartArt ضمن شرائح PowerPoint.
@@ -138,11 +133,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_remove_node_pos_out.pptx", slides.exp
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا لتبسيط عروض PowerPoint التقديمية باستخدام Aspose.Slides للغة بايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

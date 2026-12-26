@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在 PowerPoint 中嵌入 Blob 映像
 
 ## 介紹
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **文件**： [Aspose.Slides .NET文檔](https://reference.aspose.com/slides/net/)
 - **下載**： [Aspose.Slides for .NET 發布](https://releases.aspose.com/slides/net/)
 - **購買**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

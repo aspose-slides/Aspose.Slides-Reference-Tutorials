@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình ảnh Stretch Offset vào PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Bây giờ bạn đã biết cách thêm hiệu ứng đổ hình ảnh bù giã
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có khả năng tạo các bài thuyết trình mạnh mẽ với hiệu ứng hình ảnh động bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

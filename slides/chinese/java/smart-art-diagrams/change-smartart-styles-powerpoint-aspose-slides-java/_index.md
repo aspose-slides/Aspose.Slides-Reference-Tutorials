@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 更改 PowerPoint 中的 SmartArt 样式
 使用 Aspose.Slides for Java 无缝更改 SmartArt 样式，让您的 PowerPoint 演示文稿焕然一新。本指南将全程指导您，让您轻松提升演示文稿的视觉吸引力和专业性。
 
@@ -164,11 +159,3 @@ if (presentation != null) presentation.dispose();
 - **支持：** [Aspose 论坛支持](https://forum.aspose.com/c/slides/11) 
 
 掌握这些功能后，您就可以使用 Aspose.Slides for Java 创建动态且引人入胜的 PowerPoint 演示文稿了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

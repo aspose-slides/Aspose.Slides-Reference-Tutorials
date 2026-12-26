@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにすべてのフォントを埋め込んでプレゼンテーションをHTMLに変換する
-
 
 ## Javaスライドにすべてのフォントを埋め込む方法を使用してプレゼンテーションをHTMLに変換する方法の紹介
 
@@ -116,11 +109,3 @@ HTMLファイルのソースコードを調べてフォント参照を探して�
 ### Aspose.Slides for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaの包括的なドキュメントとリソースは、以下からアクセスできます。 [Aspose.Slides for Java API リファレンス](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

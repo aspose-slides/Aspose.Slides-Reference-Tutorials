@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint のグラフ系列の色を変更する方法
 
 ## 導入
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides をマスターすれば、特定のニーズに合わせて、ダイナミックで視覚的に魅力的なプレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

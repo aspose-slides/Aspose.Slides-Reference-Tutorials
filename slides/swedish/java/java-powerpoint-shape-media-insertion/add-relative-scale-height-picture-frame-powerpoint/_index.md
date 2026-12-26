@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en bildram med relativ skala i höjd i PowerPoint
 
 ## Introduktion
@@ -76,11 +70,3 @@ Absolut, du kan justera positions- och storleksparametrarna i `addPictureFrame` 
 Ja, Aspose.Slides för Java stöder olika bildformat, inklusive PNG, GIF, BMP och mer.
 ### Finns det ett communityforum eller en supportkanal tillgänglig för Aspose.Slides-användare?
 Ja, du kan besöka Aspose.Slides-forumet för frågor, diskussioner eller hjälp gällande biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

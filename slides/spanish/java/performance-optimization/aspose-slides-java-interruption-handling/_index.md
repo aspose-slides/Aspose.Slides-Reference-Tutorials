@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el manejo de tokens de interrupción con Aspose.Slides Java
 
 ## Introducción
@@ -168,11 +163,3 @@ Explore más a fondo experimentando con diferentes escenarios de interrupción o
 - **Compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Introducción a Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

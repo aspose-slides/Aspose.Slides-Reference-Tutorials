@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunburst Grafiği
-
 
 ## Java Slaytlarında Aspose.Slides ile Sunburst Grafiğine Giriş
 
@@ -176,11 +169,3 @@ Sunburst grafiğine araç ipuçları eklemek için, grafik segmentlerinin üzeri
 ### Bağlantılı etkileşimli Sunburst grafikleri oluşturmak mümkün müdür?
 
 Evet, belirli grafik öğelerine veya segmentlerine köprüler ekleyerek köprülerle etkileşimli Sunburst grafikleri oluşturabilirsiniz. Köprüler ekleme hakkında ayrıntılar için Aspose.Slides belgelerine bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar las coordenadas de un fragmento de texto en diapositivas de PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -146,11 +141,3 @@ Recuperar las coordenadas de fragmentos de texto con Aspose.Slides para Java per
 - **Descargar:** Obtenga la biblioteca de [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Compra y Licencia:** Obtenga más información sobre compras y licencias en [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** Comience una prueba gratuita con [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

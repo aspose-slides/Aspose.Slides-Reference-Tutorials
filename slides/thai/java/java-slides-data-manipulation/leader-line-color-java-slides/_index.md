@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สีเส้นผู้นำในสไลด์ Java
-
 
 ## บทนำเกี่ยวกับสีเส้นผู้นำใน Aspose.Slides สำหรับ Java
 
@@ -124,11 +117,3 @@ pres.save(outPath, SaveFormat.Pptx);
 ### ฉันสามารถใช้ Aspose.Slides สำหรับ Java ร่วมกับไลบรารีและเฟรมเวิร์ก Java อื่นๆ ได้หรือไม่
 
 ใช่ คุณสามารถรวม Aspose.Slides สำหรับ Java เข้ากับไลบรารีและเฟรมเวิร์ก Java อื่นๆ ตามความต้องการของโปรเจ็กต์ของคุณ Aspose.Slides นำเสนอ API สำหรับการทำงานกับฟีเจอร์ต่างๆ ของ PowerPoint ทำให้สามารถรวมเข้ากับเครื่องมือและเทคโนโลยีอื่นๆ เพื่อสร้างแอปพลิเคชันอันทรงพลังได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में तालिका निर्माण को स्वचालित करें
 
 आज के तेज़-तर्रार व्यावसायिक माहौल में, देखने में आकर्षक और सुव्यवस्थित स्लाइड बनाना बहुत ज़रूरी है। **जावा के लिए Aspose.Slides**, आप अपने पावरपॉइंट प्रस्तुतियों में तालिकाओं के निर्माण और स्वरूपण को स्वचालित कर सकते हैं, जिससे समय की बचत होगी और प्रस्तुति की गुणवत्ता बढ़ेगी।
@@ -176,11 +171,3 @@ A4: बड़ी प्रस्तुतियाँ काफी मेमो�
 
 **प्रश्न 5: मैं Aspose.Slides का उपयोग करके PowerPoint में तालिका कक्षों पर सशर्त स्वरूपण कैसे लागू करूं?**
 A5: यद्यपि एक्सेल जैसे सशर्त स्वरूपण के लिए प्रत्यक्ष समर्थन उपलब्ध नहीं है, फिर भी आप प्रोग्रामेटिक रूप से शैलियों या रंगों को बदलकर शर्तों के आधार पर कक्षों को प्रारूपित करने के लिए अपने कोड में तर्क का उपयोग कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

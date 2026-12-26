@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobení písma v tabulkách dat grafů pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -182,11 +177,3 @@ Díky tomuto tutoriálu jste se naučili, jak přizpůsobit vlastnosti písma pr
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

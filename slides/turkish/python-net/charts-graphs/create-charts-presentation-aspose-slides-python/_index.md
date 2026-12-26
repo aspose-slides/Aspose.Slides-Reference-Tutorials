@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Sunumlarında Grafikler Oluşturun ve Biçimlendirin
 
 ## giriiş
@@ -211,11 +206,3 @@ Sunumlara grafik eklemek ve biçimlendirmek için Aspose.Slides'ı kullanmanın 
 3. **Proje Sunumları:** Projenin ilerleyişini ve sonuçlarını etkili bir şekilde göstermek için çizelgeleri kullanın.
 
 Bu kılavuzu takip ederek, Aspose.Slides for Python'ı kullanarak dikkat çeken etkili sunumlar oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

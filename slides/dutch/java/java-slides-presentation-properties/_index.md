@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie-eigenschappen verkennen met Aspose.Slides
-
 
 In de steeds veranderende wereld van digitale communicatie zijn boeiende presentaties een noodzaak. Of je nu een doorgewinterde professional bent of net begint met Java Slides-presentaties, het beheersen van de kunst van presentatie-eigenschappen is cruciaal. Gelukkig biedt Aspose.Slides voor Java een krachtige set tools en functies om je presentaties te laten schitteren.
 
@@ -65,11 +58,3 @@ Leer hoe u de presentatiebeveiliging in Java-dia's controleert met Aspose.Slides
 Optimaliseer je Java-diavoorstelling met Aspose.Slides. Maak boeiende presentaties met aangepaste instellingen. Bekijk stapsgewijze handleidingen en veelgestelde vragen.
 ### [Alleen-lezen aanbevolen eigenschappen in Java-dia's](./read-only-recommended-properties-in-java-slides/)
 Leer hoe u 'Alleen-lezen aanbevolen'-eigenschappen in Java PowerPoint-presentaties inschakelt met Aspose.Slides voor Java. Volg onze stapsgewijze handleiding met broncodevoorbeelden voor verbeterde presentatiebeveiliging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

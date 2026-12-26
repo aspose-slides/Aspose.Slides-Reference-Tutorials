@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengimpor Konten PDF ke Presentasi
-
 
 ## Perkenalan
 Menggabungkan konten dari berbagai sumber ke dalam presentasi Anda dapat meningkatkan aspek visual dan informasional slide Anda. Aspose.Slides untuk .NET menyediakan solusi yang kuat untuk mengimpor konten PDF ke dalam presentasi, yang memungkinkan Anda untuk menyempurnakan slide Anda dengan informasi eksternal. Dalam panduan komprehensif ini, kami akan memandu Anda melalui proses mengimpor konten PDF menggunakan Aspose.Slides untuk .NET. Dengan petunjuk langkah demi langkah yang terperinci dan contoh kode sumber, Anda akan dapat mengintegrasikan konten PDF ke dalam presentasi Anda dengan lancar.
@@ -75,11 +68,3 @@ Tentu saja. Aspose.Slides menawarkan berbagai fitur untuk membuat presentasi yan
 
 ## Kesimpulan
 Mengintegrasikan konten PDF ke dalam presentasi menggunakan Aspose.Slides for .NET merupakan cara yang ampuh untuk menyempurnakan slide Anda dengan informasi eksternal. Dengan mengikuti panduan langkah demi langkah dan memanfaatkan contoh kode sumber yang disediakan, Anda dapat mengimpor konten PDF dengan mudah dan membuat presentasi yang menggabungkan berbagai sumber informasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

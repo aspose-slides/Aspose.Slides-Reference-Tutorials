@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie benutzerdefinierte Sternformen in .NET-Präsentationen mit Aspose.Slides
 
 Einzigartige Formen wie Sterne können Ihre Präsentationsfolien von gewöhnlich zu außergewöhnlich machen. Dieses Tutorial führt Sie durch das Erstellen und Speichern benutzerdefinierter sternförmiger Geometrien mit Aspose.Slides für .NET und macht Ihre Präsentationen ansprechender und optisch ansprechender.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

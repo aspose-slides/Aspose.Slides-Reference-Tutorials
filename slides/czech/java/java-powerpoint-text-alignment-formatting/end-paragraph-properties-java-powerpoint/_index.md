@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti konce odstavce v PowerPointu v Javě
 
 ## Zavedení
@@ -93,11 +87,3 @@ Aspose.Slides samozřejmě poskytuje API pro přidávání a manipulaci s grafy,
 Ano, animace a přechody do snímků můžete přidávat pomocí rozhraní API Aspose.Slides.
 ### Kde mohu najít podporu, pokud narazím na problémy nebo mám otázky?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

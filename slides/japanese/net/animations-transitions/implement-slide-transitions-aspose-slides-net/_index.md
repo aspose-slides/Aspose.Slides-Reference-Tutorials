@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でスライドの切り替えを実装する方法
 
 ## 導入
@@ -146,11 +141,3 @@ Aspose.Slides for .NET を使用してスライドトランジションを実装
 - **ドキュメント:** ガイドとAPIリファレンスにアクセスするには、 [Aspose ドキュメント](https://reference。aspose.com/slides/net/).
 - **ダウンロード:** 最新リリースはこちら [Aspose ダウンロード](https://releases。aspose.com/slides/net/).
 - **購入と試用:** ライセンスオプションについては、 [Aspose 購入](https://purchase.aspose.com/buy) または無料トライアルを開始してください [Aspose 無料トライアル](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

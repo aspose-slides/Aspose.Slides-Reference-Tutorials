@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat komentáře a autory do slidů PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -87,11 +82,3 @@ Vytvořte objekt autora pomocí `CommentAuthors.AddAuthor` metoda. To vám umož
 // Přidat autora pro komentáře
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأثيرات انتقال الشريحة
-
 
 ## مقدمة:
 
@@ -45,11 +38,3 @@
 تعلم كيفية ضبط نوع تحويل الانتقال على الشرائح باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع أمثلة برمجية. حسّن عروضك التقديمية الآن! 
 ### [انتقالات الشرائح البسيطة](./simple-slide-transitions/)
 تعلّم كيفية تحسين عروض PowerPoint التقديمية باستخدام انتقالات شرائح بسيطة باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري. أشرك جمهورك بصور جذابة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

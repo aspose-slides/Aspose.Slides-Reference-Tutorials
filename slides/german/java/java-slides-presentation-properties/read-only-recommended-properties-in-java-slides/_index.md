@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schreibgeschützte empfohlene Eigenschaften in Java-Folien
-
 
 ## Einführung in die Aktivierung schreibgeschützter empfohlener Eigenschaften in Java-Folien
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Denken Sie daran, zu ersetzen `"YourPassword"` mit Ihrem gewünschten Passwort.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

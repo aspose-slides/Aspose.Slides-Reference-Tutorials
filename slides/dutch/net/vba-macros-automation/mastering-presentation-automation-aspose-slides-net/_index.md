@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatie-automatisering onder de knie krijgen met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -189,11 +184,3 @@ A3: Absoluut! Je kunt animatie-effecten op vormen in dia's maken en instellen vi
 
 **V4: Kan ik Aspose.Slides integreren in een webapplicatie?**
 A4: Ja, Aspose.Slides is compatibel met ASP.NET-toepassingen, wat een robuuste integratie mogelijk maakt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

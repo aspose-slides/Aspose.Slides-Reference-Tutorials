@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gráficos de PowerPoint personalizados en .NET con Aspose.Slides
 
 ## Introducción
@@ -226,11 +221,3 @@ Siguiendo esta guía, ha aprendido a mejorar sus presentaciones de PowerPoint co
 
 5. **¿Cuáles son las opciones de licencia para utilizar Aspose.Slides en un proyecto comercial?**
    - Puede comenzar con una prueba gratuita o una licencia temporal y comprar una licencia completa para uso comercial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

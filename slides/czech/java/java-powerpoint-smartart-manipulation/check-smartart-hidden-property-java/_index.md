@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola skryté vlastnosti SmartArt pomocí Javy
 
 ## Zavedení
@@ -84,11 +78,3 @@ Rozhodně! Aspose.Slides pro Javu nabízí rozsáhlé možnosti pro úpravu exis
 Ano, Aspose.Slides pro Javu podporuje širokou škálu formátů souborů PowerPointu, včetně PPT, PPTX, POT, POTX, PPS a dalších.
 ### Existuje nějaká komunita nebo fórum, kde bych mohl získat pomoc s Aspose.Slides pro Javu?
 Ano, můžete navštívit fórum Aspose.Slides (https://forum.aspose.com/c/slides/11), kde můžete klást otázky, sdílet nápady a získat podporu od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

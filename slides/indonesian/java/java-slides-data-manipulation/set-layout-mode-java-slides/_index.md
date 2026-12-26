@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Mode Tata Letak di Slide Java
-
 
 ## Pengenalan Mode Tata Letak Set pada Slide Java
 
@@ -103,11 +96,3 @@ Ya, Anda dapat menyesuaikan posisi dan ukuran grafik di dalam slide dengan mengg
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?
 
 Anda dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java di [dokumentasi](https://reference.aspose.com/slides/java/)Termasuk referensi API terperinci dan contoh-contoh untuk membantu Anda bekerja dengan slide dan grafik secara efektif di Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

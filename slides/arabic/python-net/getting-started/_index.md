@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس Aspose.Slides التعليمية للمبتدئين لمطوري Python
 
 ابدأ رحلتك مع هذه الدروس التعليمية الأساسية لـ Aspose.Slides، والتي تشرح لك خطوات التثبيت، وتكوين الترخيص، وإنشاء مستندات PowerPoint الأولى باستخدام بايثون. توضح أدلة المبتدئين كيفية إعداد بيئة التطوير، وتهيئة مكتبة Aspose.Slides، وإجراء عمليات العرض التقديمي الأساسية. اتبع هذه الدروس التعليمية لإتقان الأساسيات بسرعة والاستعداد لمهام أتمتة PowerPoint الأكثر تقدمًا في تطبيقات بايثون.
@@ -38,11 +33,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

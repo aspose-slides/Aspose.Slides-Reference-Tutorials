@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να περιστρέψετε κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ A5: Εξερευνήστε την ολοκληρωμένη τεκμηρίωση 
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

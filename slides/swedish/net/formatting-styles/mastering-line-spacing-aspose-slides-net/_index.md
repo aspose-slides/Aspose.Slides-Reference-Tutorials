@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra radavstånd i PowerPoint-presentationer med Aspose.Slides för .NET
 ## Introduktion
 Förbättra läsbarheten i dina PowerPoint-presentationer genom att bemästra justeringar av radavstånd. Oavsett om du skapar ett professionellt bildspel eller en pedagogisk presentation är korrekt textformatering nyckeln till att förbättra tydlighet och publikens engagemang. Den här handledningen guidar dig genom att använda Aspose.Slides för .NET för att justera radavståndet sömlöst.
@@ -137,11 +132,3 @@ Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/slides
 ## Resurser
 - **Dokumentation**Utforska detaljerad API-dokumentation på [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/).
 - **Ladda ner**Få åtkomst till den senaste versionen av Aspose.Slides för .NET från NuGet eller [Aspose-utgåvor](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

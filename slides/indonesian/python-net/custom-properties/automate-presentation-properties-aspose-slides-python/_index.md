@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Properti Presentasi dengan Aspose.Slides di Python
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A: Meskipun tidak dibahas di sini, modul threading atau multiprocessing Python d
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan lengkap ini, Anda dapat mengelola dan mengotomatiskan pembaruan properti presentasi secara efektif menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

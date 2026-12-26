@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kommentarhierarkier i PPTX med Aspose.Slides för Python
 
 ## Introduktion
@@ -233,11 +228,3 @@ Genom att integrera Aspose.Slides för Python i ditt arbetsflöde kan du avsevä
 - **Tillfällig licens:** [Skaffa din tillfälliga licens](https://purchase.aspose.com/temporary-license/)
 
 Med den här guiden är du på god väg att bemästra kommentarhantering i PowerPoint med hjälp av Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

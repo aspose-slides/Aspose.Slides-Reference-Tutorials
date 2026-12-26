@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit vlastní možnosti legendy v grafech PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ Optimalizace výkonu při práci s Aspose.Slides:
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Využitím funkcí Aspose.Slides pro .NET můžete proměnit své prezentace v PowerPointu v dynamické a informativní zobrazení. Začněte experimentovat ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

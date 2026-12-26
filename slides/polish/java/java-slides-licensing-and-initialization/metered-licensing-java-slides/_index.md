@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencjonowanie licznikowe w Java Slajdy
-
 
 ## Wprowadzenie do licencjonowania licznikowego w Aspose.Slides dla Java
 
@@ -115,12 +108,3 @@ Jeśli przekroczysz limit, może być konieczne uaktualnienie licencji lub skont
 ### Czy do zakupu licencji licznikowej potrzebuję połączenia internetowego?
 
 Tak, do ustawienia i zatwierdzenia licencji licznikowej wymagane jest połączenie internetowe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

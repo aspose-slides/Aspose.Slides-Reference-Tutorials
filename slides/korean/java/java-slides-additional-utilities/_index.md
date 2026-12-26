@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java 튜토리얼을 통해 새로운 가능성을 열어보세요
 
 Java Slides 프레젠테이션을 한 단계 업그레이드할 준비가 되셨나요? Aspose.Slides for Java는 슬라이드를 매력적인 작품으로 탈바꿈시켜 줄 풍부한 추가 유틸리티와 기능을 제공합니다. 이 글에서는 Aspose.Slides for Java가 제공하는 다양한 도구와 기법을 살펴보고, 오래도록 기억에 남는 프레젠테이션을 제작할 수 있도록 도와드리겠습니다.
@@ -56,11 +50,3 @@ Aspose.Slides for Java를 사용하여 Java에서 PowerPoint 프레젠테이션�
 Aspose.Slides를 사용하여 Java Slides에서 PDF 문서에 접근 권한을 부여하는 방법을 알아보세요. 이 단계별 가이드에서는 암호 보호 등을 다룹니다.
 ### [Java 슬라이드를 로드하지 않고 프레젠테이션 확인](./verify-presentation-without-loading-in-java-slides/)
 Aspose.Slides for Java를 사용하여 Java Slides에 프레젠테이션을 로드하지 않고도 검증하는 방법을 알아보세요. 이 단계별 가이드를 통해 파일 무결성을 효율적으로 보장하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

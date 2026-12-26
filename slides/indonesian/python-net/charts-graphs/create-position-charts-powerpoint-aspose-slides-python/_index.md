@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memposisikan Bagan di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Siap untuk menerapkan keterampilan Anda? Cobalah menerapkan teknik ini dalam pro
 - **Uji Coba Gratis dan Lisensi Sementara**: Uji fitur tanpa batasan dengan mendapatkan uji coba gratis atau lisensi sementara dari [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/) atau [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 
 Selamat membuat grafik! Jika Anda memiliki pertanyaan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

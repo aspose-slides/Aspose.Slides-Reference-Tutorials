@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'allineamento verticale del testo nelle tabelle di PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -162,11 +157,3 @@ Per ulteriori approfondimenti, fare riferimento a questi link:
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia subito il tuo viaggio per creare presentazioni accattivanti con Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

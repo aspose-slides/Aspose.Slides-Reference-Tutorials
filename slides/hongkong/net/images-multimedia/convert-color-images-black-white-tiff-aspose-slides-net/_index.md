@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將彩色影像轉換為黑白 TIFF：綜合指南
 
 ## 介紹
@@ -148,11 +143,3 @@ using (Presentation presentation = new Presentation(presentationName))
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for .NET 之旅，立即為您的應用程式解鎖強大的圖片處理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekilleri Sunumdan SVG Formatına Aktar
-
 
 Günümüzün dijital dünyasında sunumlar, bilgileri etkili bir şekilde iletmede önemli bir rol oynar. Ancak bazen çeşitli amaçlar için sunumlarımızdan belirli şekilleri farklı formatlara aktarmamız gerekir. Bu formatlardan biri de ölçeklenebilirliği ve uyarlanabilirliğiyle bilinen SVG'dir (Ölçeklenebilir Vektör Grafikleri). Bu eğitimde, .NET için Aspose.Slides kullanarak bir sunumdan şekilleri SVG formatına aktarma sürecinde size rehberlik edeceğiz.
 
@@ -91,11 +84,3 @@ Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/) destek v
 Artık şekilleri SVG formatına nasıl aktaracağınızı öğrendiğinize göre, sunumlarınızı geliştirebilir ve farklı amaçlar için daha çok yönlü hale getirebilirsiniz. İyi kodlamalar!
 
 Daha fazla ayrıntı ve gelişmiş özellikler için şuraya bakın: [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

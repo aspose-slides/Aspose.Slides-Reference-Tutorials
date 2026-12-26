@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja hiperlinkami w Aspose.Slides
-
 
 Hiperłącza są niezbędnymi elementami prezentacji, ponieważ zapewniają wygodny sposób nawigowania między slajdami lub uzyskiwania dostępu do zasobów zewnętrznych. Aspose.Slides for .NET oferuje potężne funkcje dodawania i usuwania hiperłączy w slajdach prezentacji. W tym samouczku przeprowadzimy Cię przez proces manipulacji hiperłączami za pomocą Aspose.Slides for .NET. Omówimy dodawanie hiperłączy do slajdu i usuwanie hiperłączy ze slajdu. Więc zanurzmy się!
 
@@ -129,11 +122,3 @@ Aby uzyskać szczegółową dokumentację i uzyskać wsparcie społeczności, od
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Slides?
 Jeśli potrzebujesz tymczasowej licencji na Aspose.Slides, możesz ją uzyskać [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

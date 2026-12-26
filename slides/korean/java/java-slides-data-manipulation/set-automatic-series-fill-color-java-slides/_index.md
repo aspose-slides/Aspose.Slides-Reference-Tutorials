@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 자동 시리즈 채우기 색상 설정
-
 
 ## Java 슬라이드에서 자동 시리즈 채우기 색상 설정 소개
 
@@ -134,11 +127,3 @@ finally
 ### 더 많은 자료와 문서는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 포괄적인 설명서는 다음에서 확인할 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

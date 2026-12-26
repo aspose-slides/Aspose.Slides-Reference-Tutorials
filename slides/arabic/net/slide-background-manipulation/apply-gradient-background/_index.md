@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق خلفية متدرجة على الشريحة
-
 
 في عالم تصميم العروض التقديمية، يُعدّ إنشاء شرائح جذابة بصريًا أمرًا أساسيًا لجذب انتباه جمهورك. إحدى طرق تحقيق ذلك هي إضافة خلفية متدرجة إلى شرائحك. يُسهّل Aspose.Slides for .NET هذه المهمة، مما يسمح لك بإنشاء عروض تقديمية احترافية. في هذا الدليل المُفصّل، سنشرح لك عملية إضافة خلفية متدرجة إلى شريحة باستخدام Aspose.Slides for .NET.
 
@@ -107,12 +100,3 @@ pres.Save(dataDir + "ContentBG_Grad_out.pptx", SaveFormat.Pptx);
 
 ### ما هي الميزات الأخرى التي يوفرها Aspose.Slides for .NET لتصميم العرض التقديمي؟
 يوفر Aspose.Slides for .NET مجموعة واسعة من الميزات، بما في ذلك إنشاء الشرائح وتحريرها ومعالجتها، وإدارة المخططات والجداول، والتصدير إلى تنسيقات مختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengamankan PDF dengan Aspose.Slides untuk Java: Panduan Izin Akses
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Untuk terus menjelajah, pertimbangkan untuk bereksperimen dengan pengaturan yang
 - **Uji Coba Gratis & Lisensi Sementara**: [Coba Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 
 Mulailah mengamankan PDF Anda dengan percaya diri menggunakan Aspose.Slides untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

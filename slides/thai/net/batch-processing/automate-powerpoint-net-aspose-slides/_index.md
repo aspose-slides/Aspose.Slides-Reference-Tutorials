@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานอัตโนมัติของ PowerPoint .NET: โหลดและสร้างภาพเคลื่อนไหวด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A5: สำรวจอย่างเป็นทางการ [เอกส�
 - **สนับสนุน**- [ฟอรั่ม Aspose สำหรับสไลด์](https://forum.aspose.com/c/slides/11)
 
 เพลิดเพลินไปกับการทำงานอัตโนมัติ! สำรวจความเป็นไปได้ด้วย Aspose.Slides และทำให้การนำเสนอของคุณมีชีวิตชีวาด้วยโปรแกรม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

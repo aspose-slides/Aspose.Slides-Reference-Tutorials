@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folienübergangseffekte in Aspose.Slides
 
 # Folienübergangseffekte in Aspose.Slides
@@ -126,11 +120,3 @@ Haben Sie Fragen oder benötigen Sie Unterstützung? Besuchen Sie das Aspose.Sli
 
 ### Gibt es eine kostenlose Testversion für Aspose.Slides für .NET?
    Ja, Sie können Aspose.Slides für .NET ausprobieren, indem Sie eine kostenlose Testversion von diesem Link herunterladen: [Kostenlose Testversion](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

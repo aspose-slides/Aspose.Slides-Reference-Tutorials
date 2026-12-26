@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使ってスライドを削除する方法：包括的なガイド
 
 詳細なガイドへようこそ **Python用のAspose.Slidesを使用する** 参照に基づいてプログラム的にプレゼンテーションからスライドを削除します。PowerPointのスライド管理を自動化する場合でも、他のシステムと統合する場合でも、この機能は不可欠です。
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドが、Aspose.Slides for Python を使ったスライド削除の習得に役立つことを願っています。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Header & Footer PowerPoint dengan Aspose.Slides untuk .NET
 ## Mengelola Header, Footer, Nomor Slide, dan Placeholder Tanggal-Waktu di Slide PowerPoint dengan Aspose.Slides untuk .NET
 ### Perkenalan
@@ -129,11 +124,3 @@ Jangan ragu untuk menerapkan teknik ini dalam proyek Anda berikutnya!
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/net/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

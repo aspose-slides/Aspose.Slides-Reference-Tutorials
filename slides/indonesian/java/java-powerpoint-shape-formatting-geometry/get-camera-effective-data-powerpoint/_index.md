@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Data Efektif Kamera di PowerPoint
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Anda bisa mendapatkan dukungan dari [Forum Aspose.Slides](https://forum.aspose.c
 Ya, lisensi komersial dapat dibeli [Di Sini](https://purchase.aspose.com/buy).
 ### Di mana saya dapat menemukan dokumentasi untuk Aspose.Slides untuk Java?
 Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

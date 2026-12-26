@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie łączenia niestandardowych czcionek w konwersji HTML za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -181,11 +176,3 @@ A5: Upewnij się, że serwer, na którym hostowane są czcionki, jest zgodny z p
 - **Wsparcie**:Dołącz do dyskusji w Aspose [forum wsparcia](https://forum.aspose.com/c/slides/11) w celu uzyskania pomocy w rozwiązywaniu problemów lub zapytań.
 
 Wdrażając te kroki, będziesz w stanie bezproblemowo konwertować prezentacje z niestandardowymi połączeniami czcionek za pomocą Aspose.Slides Java, dzięki czemu Twoje pliki będą wyglądać świetnie niezależnie od miejsca, w którym są wyświetlane.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

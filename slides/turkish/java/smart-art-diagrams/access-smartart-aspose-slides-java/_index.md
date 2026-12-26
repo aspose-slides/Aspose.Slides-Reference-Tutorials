@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Kullanarak Bir Sunumdaki SmartArt Şekillerine Nasıl Erişilir ve Bunlar Nasıl Düzenlenir
 ## giriiş
 Java kullanarak PowerPoint sunumlarınızdaki SmartArt şekillerini programatik olarak düzenlemek ve erişmek mi istiyorsunuz? Doğru araçlarla, bu grafik öğeleri kolayca tanımlayabilir ve onlarla etkileşime girebilir, slaytlarınızın hem işlevselliğini hem de estetik çekiciliğini artırabilirsiniz. Bu kılavuz, bu görevi verimli bir şekilde başarmak için Aspose.Slides for Java'nın nasıl kullanılacağını gösterecektir.
@@ -140,11 +135,3 @@ Sonraki adımlar arasında Aspose.Slides tarafından sunulan diğer özellikleri
 - **Ücretsiz Deneme:** https://releases.aspose.com/slides/java/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
 - **Destek:** https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

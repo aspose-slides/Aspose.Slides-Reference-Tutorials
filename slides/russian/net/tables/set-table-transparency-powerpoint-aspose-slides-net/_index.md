@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить прозрачность таблицы в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -153,11 +148,3 @@ pres.Save("TableTransparency_out.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Получить временно](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Сообщество Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

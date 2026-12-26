@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa bài thuyết trình PowerPoint bằng Python: Thêm hình dạng và hoạt ảnh bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -229,11 +224,3 @@ Sau đây là một số trường hợp sử dụng thực tế:
 Trong hướng dẫn này, bạn đã học cách tự động hóa các bài thuyết trình PowerPoint bằng Aspose.Slides for Python. Bây giờ bạn có thể thêm hình dạng với văn bản, triển khai hiệu ứng hoạt hình và tạo các thành phần tương tác với hoạt ảnh đường dẫn tùy chỉnh. Để khám phá thêm các tính năng này, hãy cân nhắc thử nghiệm với các loại hình dạng và hiệu ứng hoạt hình khác nhau.
 
 **Các bước tiếp theo**:Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và chia sẻ kinh nghiệm trong phần bình luận bên dưới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

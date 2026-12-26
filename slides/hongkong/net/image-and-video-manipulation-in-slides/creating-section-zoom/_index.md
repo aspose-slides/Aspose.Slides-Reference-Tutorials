@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 部分縮放 - 提升您的簡報
 
 ## 介紹
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 是的，您可以使用以下方式探索 Aspose.Slides 的功能 [免費試用](https://releases。aspose.com/).
 ### 我可以在哪裡獲得與 Aspose.Slides 相關的查詢支援？
 如需任何支援或疑問，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

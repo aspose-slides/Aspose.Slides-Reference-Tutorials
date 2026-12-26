@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bình luận vào Slide
-
 
 Trong thế giới quản lý bản trình bày, khả năng thêm chú thích vào slide có thể là một bước ngoặt. Chú thích không chỉ tăng cường sự cộng tác mà còn hỗ trợ trong việc hiểu và sửa đổi nội dung slide. Với Aspose.Slides for .NET, một thư viện mạnh mẽ và đa năng, bạn có thể dễ dàng kết hợp chú thích vào slide trình bày của mình. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình thêm chú thích vào slide bằng Aspose.Slides for .NET. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay là người mới bước vào thế giới phát triển .NET, hướng dẫn này sẽ cung cấp tất cả những hiểu biết bạn cần.
 
@@ -112,11 +105,3 @@ Có, Aspose.Slides for .NET hỗ trợ nhiều định dạng tệp PowerPoint, 
 ### 5. Tôi có thể dùng thử Aspose.Slides cho .NET trước khi mua không?
 
 Có, bạn có thể khám phá Aspose.Slides cho .NET bằng cách sử dụng bản dùng thử miễn phí. Truy cập [Trang dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/) để bắt đầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

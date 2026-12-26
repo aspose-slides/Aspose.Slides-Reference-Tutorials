@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez et enregistrez des présentations PowerPoint avec Aspose.Slides en Python
 
 ## Maîtriser Aspose.Slides pour Python : créer et enregistrer des présentations PowerPoint directement dans un flux
@@ -162,11 +157,3 @@ Nous vous encourageons à tester la mise en œuvre décrite dans ce guide et à 
 - **Télécharger**: [Obtenez Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)
 - **Achat et essai gratuit**: [Obtenez votre licence](https://purchase.aspose.com/buy) et commencer par un [essai gratuit](https://releases.aspose.com/slides/python-net/).
 - **Soutien**: Pour obtenir de l'aide, rejoignez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

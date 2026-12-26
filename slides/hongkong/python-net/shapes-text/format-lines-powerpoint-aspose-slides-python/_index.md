@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的行格式：完整指南
 
 ## 介紹
@@ -209,11 +204,3 @@ class PresentationDemo:
 - **購買許可證**：如需完整功能，請考慮透過以下方式購買許可證 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用**：使用臨時許可證進行評估 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援**：透過以下方式獲取社區協助和支持 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

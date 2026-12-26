@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में इमोजी प्रस्तुत करें
 
 ## परिचय
@@ -60,11 +54,3 @@ Java के लिए Aspose.Slides मानक यूनिकोड इमो
 हां, Java के लिए Aspose.Slides पावरपॉइंट के सभी संस्करणों के साथ संगत है, जो विभिन्न प्लेटफार्मों पर इमोजीस के निर्बाध रेंडरिंग को सुनिश्चित करता है।
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप जावा के लिए Aspose.Slides का एक निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [वेबसाइट](https://releases.aspose.com/) खरीदने से पहले इसकी विशेषताओं का पता लगाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

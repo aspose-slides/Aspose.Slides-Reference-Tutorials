@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa miniatyrbilder av former i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -147,11 +142,3 @@ A: Optimera bildstorlekar och frigör resurser snabbt för att bibehålla presta
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att fördjupa din förståelse och dina förmågor med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

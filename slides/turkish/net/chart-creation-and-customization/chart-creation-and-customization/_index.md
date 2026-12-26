@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Grafik Oluşturma ve Özelleştirme
-
 
 ## giriiş
 
@@ -118,11 +111,3 @@ Aspose destek forumunu ziyaret edin [Burada](https://forum.aspose.com/) Herhangi
 
 ### Aspose.Slides for .NET için geçici bir lisans satın alabilir miyim?
 Evet, Aspose web sitesinden geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

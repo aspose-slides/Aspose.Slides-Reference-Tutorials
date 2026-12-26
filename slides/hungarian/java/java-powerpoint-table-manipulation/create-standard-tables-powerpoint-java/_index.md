@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standard táblázatok létrehozása PowerPointban Java használatával
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen: [weboldal](https://release
 Licenc vásárlása a következő címen lehetséges: [Aspose Vásárlási oldal](https://purchase.aspose.com/buy).
 ### Az Aspose.Slides for Java támogatja az összes PowerPoint formátumot?
 Igen, az Aspose.Slides Java-hoz támogatja az összes főbb PowerPoint formátumot, beleértve a PPT-t, PPTX-et, PPS-t és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

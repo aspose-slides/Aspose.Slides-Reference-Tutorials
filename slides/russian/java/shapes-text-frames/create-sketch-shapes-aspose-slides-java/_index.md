@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать стили эскизов в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -200,11 +195,3 @@ slide.getImage(4/3f, 4/3f).save(outPngFile, ImageFormat.Png);
 - **Документация**: Изучите подробные руководства на [Документация Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/java/).
 - **Покупка**: Купить лицензию для коммерческого использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

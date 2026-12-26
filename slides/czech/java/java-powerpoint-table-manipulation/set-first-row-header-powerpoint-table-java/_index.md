@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení prvního řádku jako záhlaví v tabulce PowerPoint s Javou
 
 ## Zavedení
@@ -84,11 +78,3 @@ Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
 ### Jak mohu získat podporu pro Aspose.Slides pro Javu?
 Můžete získat podporu komunity [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

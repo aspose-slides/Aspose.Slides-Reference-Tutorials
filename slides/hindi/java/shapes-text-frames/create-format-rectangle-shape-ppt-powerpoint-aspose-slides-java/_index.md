@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में एक आयत आकार बनाएँ और प्रारूपित करें
 
 ## परिचय
@@ -202,11 +197,3 @@ Java के लिए Aspose.Slides का उपयोग करते सम�
 
 **प्रश्न: क्या Java के लिए Aspose.Slides का उपयोग करते समय कोई सीमाएँ हैं?**
 उत्तर: लाइब्रेरी में बहुत सारी सुविधाएं हैं, लेकिन उपयोग संबंधी किसी भी बाधा के लिए हमेशा नवीनतम दस्तावेज़ों की समीक्षा करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides สำหรับ Java: สร้างพื้นหลังแบบไล่เฉดสีอันน่าทึ่งในสไลด์ PowerPoint
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ if (pres != null) pres.dispose();
 - **ใบอนุญาตชั่วคราว:** https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณสร้างการนำเสนอที่น่าสนใจและเป็นมืออาชีพมากขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

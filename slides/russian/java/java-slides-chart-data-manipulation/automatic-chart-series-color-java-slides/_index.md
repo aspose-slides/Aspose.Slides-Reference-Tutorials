@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматический цвет серии диаграмм в слайдах Java
-
 
 ## Введение в автоматическую раскраску серии диаграмм в Aspose.Slides для Java
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### Где я могу найти более подробную информацию о работе с Aspose.Slides для Java?
 
 Для получения дополнительной информации и подробной документации по Aspose.Slides для Java вы можете посетить справочную документацию. [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

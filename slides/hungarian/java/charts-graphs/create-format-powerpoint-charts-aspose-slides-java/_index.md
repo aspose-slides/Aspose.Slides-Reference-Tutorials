@@ -48,10 +48,6 @@ url: /hu/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportos oszlopdiagram hozzáadása PPT-hez az Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -270,10 +266,3 @@ Most már egy teljes, vég‑a‑végéig tartó útmutatód van a **csoportos o
 - [Hogyan adjunk diagramot a PowerPoint-hoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint diagram létrehozása Java‑ban – Prezentációk mentése diagramokkal az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java használatával – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

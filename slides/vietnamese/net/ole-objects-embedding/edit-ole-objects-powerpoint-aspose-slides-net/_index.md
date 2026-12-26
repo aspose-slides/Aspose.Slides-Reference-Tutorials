@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chỉnh sửa đối tượng OLE trong PowerPoint bằng Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Tài liệu Aspose](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Diễn đàn cộng đồng](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

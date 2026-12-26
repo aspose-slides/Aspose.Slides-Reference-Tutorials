@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een afbeelding met stretch-offset kunt invullen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -173,11 +168,3 @@ Als u de mogelijkheden nog verder wilt verkennen, kunt u experimenteren met ande
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u in staat om krachtige presentaties met dynamische afbeeldingsvullingen te maken met Aspose.Slides voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

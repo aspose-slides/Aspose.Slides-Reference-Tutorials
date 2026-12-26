@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でヒストグラム チャートを作成する方法
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Slides を使用する際の最適なパフォーマンス:
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for Python を使用して PowerPoint でヒストグラム チャートを作成するための構造化されたアプローチを提供し、説得力のあるデータ駆動型プレゼンテーションを作成するために必要なツールを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

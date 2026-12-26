@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET を使用してスライドからビデオを抽出する方法
-
 
 Aspose.Slides for .NETは、.NET環境でPowerPointプレゼンテーションを操作できる強力なライブラリです。その便利な機能の一つとして、スライドからビデオを抽出する機能があります。このステップバイステップガイドでは、Aspose.Slides for .NETを使用してPowerPointスライドからビデオを抽出する方法を説明します。
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET は、コンテンツの作成、編集、抽出など、
 
 ### Aspose.Slides for .NET のサポートはどこで受けられますか?
 サポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

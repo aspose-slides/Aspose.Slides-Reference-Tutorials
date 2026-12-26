@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การส่งออกวัตถุ OLE จาก PowerPoint ไปยัง PDF โดยใช้ Aspose.Slides Java
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการและแปลงเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจและผู้เชี่ยวชาญ บทช่วยสอนนี้จะแสดงให้เห็นว่าคุณสามารถใช้ประโยชน์จากสิ่งนี้ได้อย่างไร **Aspose.Slides สำหรับ Java** เพื่อส่งออกวัตถุ OLE (Object Linking and Embedding) จากไฟล์ PowerPoint (PPTX) ไปยัง PDF ในขณะที่ยังคงรักษาข้อมูลที่ฝังไว้
@@ -161,11 +156,3 @@ pres.save(outFilePath, SaveFormat.Pdf, options);
 - **ซื้อใบอนุญาต**:สำรวจตัวเลือกการซื้อได้ที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือสมัครใบอนุญาตชั่วคราวผ่าน [ลิงค์ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มสนับสนุน**: หากต้องการสอบถามเพิ่มเติม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

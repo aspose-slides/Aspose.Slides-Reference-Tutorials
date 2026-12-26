@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe lettertypemappen in Python op te halen met Aspose.Slides: een uitgebreide handleiding
 
 ## Invoering
@@ -144,11 +139,3 @@ In deze tutorial hebben we behandeld hoe je lettertypemappen kunt ophalen met As
 - **Steun**: [Word lid van het Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed toegerust om lettertypemappen effectief te beheren met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

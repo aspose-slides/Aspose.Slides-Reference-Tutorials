@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące kształtów i manipulacji tekstem w programie PowerPoint dla platformy Aspose.Slides .NET
 
 Nasze samouczki dotyczące kształtów i manipulacji tekstem zapewniają szczegółowe wskazówki dotyczące tworzenia i modyfikowania elementów prezentacji za pomocą .NET. Postępuj zgodnie z tymi praktycznymi przewodnikami, aby dowiedzieć się, jak dodawać różne kształty, tworzyć i formatować ramki tekstowe, stosować efekty tekstowe i implementować dynamiczną zawartość tekstową. Te samouczki obejmują kompletne przykłady kodu C# dla typowych operacji na kształtach i tekście, pomagając w tworzeniu aplikacji, które mogą precyzyjnie kontrolować zawartość programu PowerPoint za pomocą profesjonalnej typografii i elementów projektowych.
@@ -290,11 +285,3 @@ Dowiedz się, jak efektywnie dzielić tekst na kolumny w prezentacjach PowerPoin
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

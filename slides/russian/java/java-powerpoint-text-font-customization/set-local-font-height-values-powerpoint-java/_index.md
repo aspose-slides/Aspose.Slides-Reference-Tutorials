@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка локальных значений высоты шрифта в PowerPoint с помощью Java
 
 ## Введение
@@ -73,11 +67,3 @@ Aspose.Slides для Java — это мощный API для программн�
 Для получения поддержки посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Где я могу приобрести лицензию на Aspose.Slides для Java?
 Вы можете приобрести лицензию [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

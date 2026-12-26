@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: 正規表現を使用して PowerPoint でテキストを強調表示する
 
 Aspose.Slides Java を使って、正規表現（regex）でテキストをハイライト表示し、PowerPoint プレゼンテーションを操作する方法を解説する包括的なガイドへようこそ。このチュートリアルでは、プレゼンテーションの読み込み、正規表現パターンのコンパイル、スライド内のテキストのハイライト表示への適用、そして更新されたファイルの保存までを解説します。このステップバイステップガイドに従うことで、プレゼンテーションの自動修正に関する貴重な洞察が得られます。
@@ -182,11 +177,3 @@ Aspose.Slides で環境が設定されると、機能の実装を開始する準
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルがお役に立てば幸いです。Aspose.Slides Java を試してみて、ワークフローをどう変革できるかを実感してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

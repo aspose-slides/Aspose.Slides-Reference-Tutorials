@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java でレーダーチャートを作成する
 
 ## 導入
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## 結論
 
 このガイドでは、Aspose.Slides を使用して Java でレーダーチャートを作成およびカスタマイズする方法を学習しました。この強力なライブラリは、アプリケーション内での広範なカスタマイズと統合を可能にするため、プレゼンテーション機能を強化したい開発者にとって最適な選択肢となります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

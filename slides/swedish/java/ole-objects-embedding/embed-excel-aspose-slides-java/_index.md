@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in Excel-filer i PowerPoint-bilder med hjälp av Aspose.Slides för Java
 
 dagens datacentrerade värld är det avgörande att effektivt integrera kalkylblad i presentationer. Den här guiden visar hur du bäddar in Microsoft Excel-filer som OLE-objekt (Object Linking and Embedding) med hjälp av det kraftfulla Aspose.Slides för Java-biblioteket.
@@ -191,11 +186,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt bäddar in Ex
 - **Gratis provperiod**Börja med en gratis provperiod för att testa Aspose.Slides
 - **Tillfällig licens**Skaffa ett tillfälligt körkort här: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i gemenskapen för hjälp på [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

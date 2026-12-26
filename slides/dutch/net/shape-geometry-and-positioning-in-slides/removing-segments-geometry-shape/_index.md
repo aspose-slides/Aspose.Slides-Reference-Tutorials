@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormsegmenten verwijderen - Aspose.Slides .NET-zelfstudie
 
 ## Invoering
@@ -76,11 +70,3 @@ Implementeer de juiste foutverwerking met behulp van try-catch-blokken.
 Nee, de wijzigingen zijn onomkeerbaar na het opslaan. Overweeg om back-ups te maken voordat u wijzigingen aanbrengt.
 ### Waar kan ik aanvullende ondersteuning of hulp krijgen?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

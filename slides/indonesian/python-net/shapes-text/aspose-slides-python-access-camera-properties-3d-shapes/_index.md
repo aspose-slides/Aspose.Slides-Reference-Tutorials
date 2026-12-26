@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengakses dan Menampilkan Properti Kamera Bentuk 3D Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -143,11 +138,3 @@ Siap untuk mencobanya? Pelajari sumber daya di bawah ini atau bereksperimenlah d
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk menjelajahi dan menerapkan fitur-fitur canggih menggunakan Aspose.Slides di Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

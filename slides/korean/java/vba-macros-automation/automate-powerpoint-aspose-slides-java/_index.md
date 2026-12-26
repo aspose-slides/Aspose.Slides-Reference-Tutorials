@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션 자동화: 포괄적인 가이드
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 매력적이고 역동적인 프레젠테이션을 만드는 것은 모든 산업 분야의 전문가에게 필수적입니다. PowerPoint 파일 사용자 지정 프로세스를 자동화하면 시간을 절약하고 슬라이드 디자인과 콘텐츠의 일관성을 유지할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션을 손쉽게 로드, 수정 및 저장하는 방법을 안내합니다.
@@ -193,11 +188,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 자동�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 탐색하여 이해를 심화하고 오늘부터 PowerPoint 프레젠테이션을 자동화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

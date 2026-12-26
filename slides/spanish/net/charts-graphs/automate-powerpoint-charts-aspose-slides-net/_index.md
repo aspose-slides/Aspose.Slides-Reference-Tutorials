@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar gráficos de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -165,11 +160,3 @@ Para explorar más, considere integrar funciones adicionales, como agregar nuevo
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión y ampliar tu uso de Aspose.Slides .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

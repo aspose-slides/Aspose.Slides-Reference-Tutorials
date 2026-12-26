@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 프레임에 열을 추가하는 방법
 ## 소개
 PowerPoint에서 도형 안에 콘텐츠를 열로 구성하면 프레젠테이션을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 텍스트 프레임에 열을 추가하는 방법을 안내합니다. 이를 통해 디자인과 워크플로 효율성을 모두 향상시킬 수 있습니다.
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/net/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

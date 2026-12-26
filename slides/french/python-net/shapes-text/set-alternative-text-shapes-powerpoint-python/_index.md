@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir un texte alternatif pour les formes avec Aspose.Slides pour Python
 
 ## Introduction
@@ -167,11 +162,3 @@ A5 : Pensez à ajouter des sous-titres aux vidéos et à garantir un contraste 
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

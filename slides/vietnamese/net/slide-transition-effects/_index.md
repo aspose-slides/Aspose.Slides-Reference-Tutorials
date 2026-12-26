@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng chuyển tiếp slide
-
 
 ## Giới thiệu:
 
@@ -45,11 +38,3 @@ Tìm hiểu cách thêm hiệu ứng chuyển tiếp tuyệt đẹp vào slide t
 kiếm cách thiết lập kiểu chuyển tiếp trên slide bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với các ví dụ về mã. Cải thiện bài thuyết trình của bạn ngay! 
 ### [Chuyển đổi Slide đơn giản](./simple-slide-transitions/)
 Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng các hiệu ứng chuyển tiếp slide đơn giản bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với mã nguồn. Thu hút khán giả bằng hình ảnh hấp dẫn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

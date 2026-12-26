@@ -7,12 +7,6 @@ weight: 19
 url: /java/java-powerpoint-shape-formatting-geometry/add-segment-geometry-shape-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Segment to Geometry Shape in PowerPoint
 
 ## Introduction
@@ -86,11 +80,3 @@ Aspose.Slides for Java is a paid library, but you can download a [free trial](ht
 You can add various shapes including rectangles, ellipses, lines, and custom geometry shapes.
 ### How can I get support for Aspose.Slides for Java?
 You can get support from the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) where you can ask questions and get help from the community and developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

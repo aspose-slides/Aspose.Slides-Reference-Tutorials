@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके PowerPoint से चार्ट डेटा निकालें
 
 ## परिचय
@@ -184,11 +179,3 @@ data += "FAQs अपडेट किए गए."
 यह व्यापक गाइड आपको चार्ट डेटा को कुशलतापूर्वक प्रबंधित करने और निकालने के लिए Aspose.Slides for Python की शक्ति का उपयोग करने में मदद करेगी। हैप्पी कोडिंग!
 
 data += "सामग्री अनुकूलित."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

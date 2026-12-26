@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Python: Estrarre i formati di layout delle diapositive da PowerPoint
 
 ## Introduzione
@@ -148,11 +143,3 @@ Esplora ulteriormente integrando Aspose.Slides con altri sistemi o potenziando l
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai in grado di migliorare le tue presentazioni PowerPoint tramite l'accesso programmatico e la manipolazione dei formati di layout delle diapositive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

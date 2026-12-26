@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint를 PDF 핸드아웃으로 변환
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Slides를 Python과 함께 사용하여 PowerPoint 파일을 전문적인
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides의 힘을 빌려 원활하고 전문적인 프레젠테이션을 공유하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uložit prezentaci v PowerPointu bez hypertextových odkazů v JavaScriptu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -146,11 +141,3 @@ Dodržováním tohoto návodu jste se naučili, jak používat Aspose.Slides pro
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Implementací tohoto řešení zvýšíte zabezpečení svých prezentací v PowerPointu a zároveň využijete výkonné funkce Aspose.Slides pro .NET. Vyzkoušejte si to ještě dnes a objevte více o tom, co Aspose.Slides nabízí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Notlarla TIFF'e Dönüştürme
-
 
 ## Java Slaytlarında Notlarla TIFF'e Dönüştürmeye Giriş
 
@@ -96,11 +89,3 @@ Evet, Aspose.Slides for Java ticari kullanım için geçerli bir lisans gerektir
 ### Aspose.Slides for Java için daha fazla doküman ve örneği nerede bulabilirim?
 
 Aspose.Slides for Java API Referansları sayfasında kapsamlı belgeleri ve kod örneklerini inceleyebilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

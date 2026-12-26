@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 開発者向け Aspose.Slides 入門チュートリアル
 
 Aspose.Slides の基本的なチュートリアルから始めましょう。インストール、ライセンス設定、そして.NET での最初の PowerPoint プレゼンテーションの作成方法を丁寧に解説します。初心者向けのガイドでは、開発環境のセットアップ、Aspose.Slides ライブラリの初期化、そして基本的なプレゼンテーション操作の実行方法を解説しています。これらのチュートリアルに沿って、基本を素早く習得し、.NET アプリケーションでより高度なプレゼンテーション自動化タスクを実行する準備をしましょう。
@@ -41,11 +36,3 @@ Aspose.Slides for .NET を使って PowerPoint プレゼンテーションを自
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

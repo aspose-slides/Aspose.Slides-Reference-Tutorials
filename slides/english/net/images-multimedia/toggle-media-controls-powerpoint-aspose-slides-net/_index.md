@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Media Controls in PowerPoint with Aspose.Slides .NET: A Comprehensive Guide
 
 ## Introduction
@@ -167,11 +162,3 @@ Ready to take your presentations to the next level? Try implementing these solut
 - **Free Trial:** [Start a Free Trial](https://releases.aspose.com/slides/net/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

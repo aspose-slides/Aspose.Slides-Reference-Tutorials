@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengambil dan Menampilkan Warna Duotone dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Anda telah mempelajari cara mengambil dan menampilkan warna duotone yang efektif
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat! Cobalah terapkan solusi ini untuk melihat bagaimana solusi ini dapat mengubah presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

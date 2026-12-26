@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Slaytlarından Etkili Metin Stili Verileri Nasıl Alınır
 
 ## giriiş
@@ -186,11 +181,3 @@ Bu teknikleri denemenizi ve Aspose.Slides'ın ek özelliklerini keşfetmenizi ö
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisanslar](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

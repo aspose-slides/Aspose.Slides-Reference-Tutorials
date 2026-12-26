@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytları Kaydetme Seçenekleri
-
-
 
 Dinamik sunumlar dünyasında Java, slayt gösterilerinizi geliştirmek için çok sayıda araç ve kütüphane sunan çok yönlü bir dil olarak ortaya çıkmıştır. Slaytları yönetme ve özelleştirme söz konusu olduğunda, Aspose.Slides for Java güçlü bir çözüm olarak öne çıkmaktadır. Bu makalede, Aspose.Slides for Java kullanarak heyecan verici Java Slayt kaydetme seçeneklerinin dünyasına dalacağız.
 
@@ -54,11 +46,3 @@ Java Slaytlarında Aspose.Slides for Java kullanarak önceden tanımlanmış gö
 Aspose.Slides kullanarak Java'da PowerPoint sunumlarını salt okunur olarak nasıl kaydedeceğinizi öğrenin. İçeriğinizi adım adım talimatlar ve kod örnekleriyle koruyun.
 ### [Java Slaytlarında Özellikleri Kaydetme](./save-properties-in-java-slides/)
 PowerPoint sunumlarınızı Aspose.Slides for Java ile optimize edin. Özellikleri ayarlamayı, şifrelemeyi devre dışı bırakmayı, parola koruması eklemeyi ve zahmetsizce kaydetmeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

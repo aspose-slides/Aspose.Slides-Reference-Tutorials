@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание организационных диаграмм с помощью Aspose.Slides для .NET: подробное руководство
 Создание организационной диаграммы может быть обременительным, если делать это вручную, особенно для больших команд или сложных структур. **Aspose.Slides для .NET**, вы можете автоматизировать этот процесс эффективно и точно. Это руководство проведет вас через создание базовой организационной диаграммы с использованием Aspose.Slides для .NET.
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Готовы попробовать? Начните с настройки среды и интеграции Aspose.Slides в ваш следующий проект для беспрепятственного создания организационной диаграммы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: SmartArt maken en aanpassen
 
 Benut de kracht van Aspose.Slides Java om boeiende presentaties te maken door SmartArt-graphics naadloos te integreren. Volg deze uitgebreide tutorial om een presentatie met SmartArt te laden, voor te bereiden, toe te voegen, aan te passen en op te slaan met Aspose.Slides voor Java.
@@ -219,11 +214,3 @@ A: Je moet de Java Development Kit (JDK) op je computer geïnstalleerd hebben. Z
 
 **V: Kan ik deze gids gebruiken voor commerciële projecten?**
 A: Ja, maar zorg ervoor dat u voldoet aan de licentievoorwaarden van Aspose als u van plan bent om applicaties te distribueren of verkopen met behulp van hun bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

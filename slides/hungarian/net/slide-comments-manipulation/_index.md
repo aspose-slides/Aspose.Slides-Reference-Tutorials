@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diahozzászólások kezelése
-
 
 ## Bevezetés
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan teheted interaktív elemekkel gazdagabbá prezentációidat s
 Adj mélységet és interaktivitást prezentációidhoz az Aspose.Slides API segítségével. Tanuld meg, hogyan integrálhatsz egyszerűen megjegyzéseket a diákba a .NET használatával. Fokozd a közönséged elköteleződését és ragadd meg a figyelmedet.
 ### [Modern megjegyzéskezelés](./modern-comments/)
 Javítsa az együttműködési és visszajelzési folyamatokat a modern megjegyzéskezeléssel az Aspose.Slides segítségével. Ismerje meg, hogyan korszerűsítheti a kommunikációt a prezentációiban és maximalizálja a termelékenységet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

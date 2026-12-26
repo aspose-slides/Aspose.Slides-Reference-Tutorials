@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie benutzerdefinierte Diagramme in .NET mit Aspose.Slides
 ## So erstellen und passen Sie Diagramme in .NET mit Aspose.Slides an
 ### Einführung
@@ -160,11 +155,3 @@ Bereit zum Ausprobieren? Beginnen Sie noch heute mit der Erstellung aussagekräf
 ### Ressourcen
 - [Aspose Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides herunterladen](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

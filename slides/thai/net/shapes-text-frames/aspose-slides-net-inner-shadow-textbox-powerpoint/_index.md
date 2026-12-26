@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มกล่องข้อความที่มีเงาภายในโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ class Program
 - **ฟอรั่มสนับสนุน**- [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณก็สามารถสร้างงานนำเสนอที่สวยงามพร้อมเอฟเฟกต์ภาพขั้นสูงโดยใช้ Aspose.Slides สำหรับ .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení úhlu spojovací čáry v PowerPointu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Aspose.Slides se snaží podporovat většinu funkcí PowerPointu. Pro specifick
 Jistě! Aspose.Slides nabízí rozsáhlé možnosti pro úpravu spojovacích čar, včetně stylů, tloušťky a koncových bodů, což vám umožňuje vytvářet vizuálně přitažlivé prezentace.
 ### Kde najdu podporu pro dotazy týkající se Aspose.Slides?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro pomoc s jakýmikoli dotazy nebo problémy, se kterými se setkáte během procesu vývoje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

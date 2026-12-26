@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memodifikasi Objek OLE di PowerPoint Menggunakan Aspose.Slides dan Java
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk bereksperimen dengan berbagai je
    - Verifikasi bahwa semua aliran ditutup dengan benar dan data ditulis dengan benar ke objek OLE.
 4. **Apakah ada batasan ukuran file yang dapat saya modifikasi menggunakan metode ini?**
    - Meskipun tidak ada batasan yang ketat, pastikan sistem Anda memiliki cukup memori untuk operasi file besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PPT sang HTML/PDF với Phông chữ Tùy chỉnh Sử dụng Aspose.Slides cho Java
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách tận dụng Aspose.Slides for Java để chuyển đổi các bài thuyết trình PowerPoint sang định dạng HTML và PDF trong khi chỉ định phông chữ thông thường mặc định. Cho dù bạn đang hướng đến kiểu chữ nhất quán trên nhiều nền tảng hay muốn hợp lý hóa quy trình quản lý tài liệu của mình, hướng dẫn này sẽ giúp bạn tận dụng sức mạnh của Aspose.Slides một cách dễ dàng.
@@ -146,11 +141,3 @@ Hãy thử triển khai các chuyển đổi này vào dự án của bạn ho�
 - **Tải xuống:** Nhận thư viện từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Giấy phép mua và dùng thử:** Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
 - **Ủng hộ:** Tiếp cận thông qua [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) nếu bạn cần giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

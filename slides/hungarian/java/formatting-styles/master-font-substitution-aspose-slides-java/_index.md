@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-helyettesítés elsajátítása Java prezentációkban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -180,11 +175,3 @@ A4: Az Aspose.Slides számos keretrendszerrel kompatibilis; csak függőségkén
 - **Ingyenes próbaverzió**: [Kezdje itt](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Kérj egyet](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

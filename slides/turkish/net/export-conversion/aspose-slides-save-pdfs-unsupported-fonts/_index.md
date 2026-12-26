@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile Sunumları PDF Olarak Kaydederken Desteklenmeyen Yazı Tipleri Nasıl İşlenir
 ## giriiş
 Günümüzün dijital ortamında, sunumlar fikirleri etkili bir şekilde iletmek için hayati önem taşır. Ancak, desteklenmeyen yazı tipleri nedeniyle sunumları PDF formatına aktarırken yaygın bir zorluk ortaya çıkar. Bu sorunlar, içerik okunabilirliğini etkileyen biçimlendirme tutarsızlıklarına yol açabilir. Bu eğitim, Aspose.Slides .NET'i kullanarak bu sorunun nasıl çözüleceğini gösterir. `PdfOptions.RasterizeUnsupportedFontStyles` Bu özellik, desteklenmeyen yazı tiplerinin sonuçta ortaya çıkan PDF'de bitmap olarak rasterleştirilmesini sağlar.
@@ -120,11 +115,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün projelerinizde deneyin!
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Sürümünü Deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

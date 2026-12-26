@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثيرات الحواف على الأشكال في PowerPoint
 
 ## مقدمة
@@ -100,11 +94,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 نعم، يسمح لك Aspose.Slides for Java بتطبيق تأثيرات ثلاثية الأبعاد مختلفة، بما في ذلك تأثيرات العمق والإضاءة والكاميرا.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على الدعم من مجتمع Aspose وفريق الدعم على [منتدى الدعم](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

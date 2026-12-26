@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET meistern: Präsentationen mit Verzeichnis- und Hyperlink-Funktionalität erstellen
 
 ## Einführung
@@ -175,11 +170,3 @@ Wir empfehlen Ihnen, tiefer in die Dokumentation von Aspose.Slides einzutauchen 
 ## FAQ-Bereich
 **1. Wie installiere ich Aspose.Slides für .NET?**
    - Sie können es über die .NET-CLI, die Package Manager-Konsole oder die NuGet Package Manager-Benutzeroberfläche installieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

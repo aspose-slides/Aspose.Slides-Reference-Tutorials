@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 .NET 簡報中建立和自訂圖表
 
 ## 介紹
@@ -190,11 +185,3 @@ Aspose.Slides 與其他系統無縫集成，允許在企業環境中實現文件
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了本指南，您就可以開始利用 Aspose.Slides 在 .NET 中建立具有動態圖表的專業簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε γραμμές βέλους στο PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ public class AddArrowShapedLine {
 1. **Διαχείριση Έργου:** Δημιουργήστε αυτόματα χρονοδιαγράμματα και εξαρτήσεις εργασιών με βέλη κατεύθυνσης για να οπτικοποιήσετε την πρόοδο.
 2. **Εκπαιδευτικά Εργαλεία:** Δημιουργήστε διαδραστικά διαγράμματα που βοηθούν στην εξήγηση σύνθετων εννοιών με σαφείς διαδρομές που υποδεικνύονται με βέλη.
 3. **Επιχειρηματικές Αναφορές:** Βελτιώστε τα διαγράμματα ροής και τους χάρτες διεργασιών στις αναφορές χρησιμοποιώντας προσαρμόσιμες γραμμές βέλους για μεγαλύτερη σαφήνεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

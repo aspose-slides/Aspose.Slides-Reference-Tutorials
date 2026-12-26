@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepsz slajdy programu PowerPoint za pomocą Aspose.Slides .NET: dodawanie i formatowanie ramek obrazów
 
 ## Jak dodać i sformatować ramkę obrazu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
@@ -173,11 +168,3 @@ Aby uzyskać dalszą naukę i wsparcie:
 - **Bezpłatna wersja próbna:** [Rozpocznij](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra OLE-objektdata i PowerPoint
 
 ## Introduktion
@@ -108,11 +102,3 @@ Ja, om OLE-objektet är ett Excel-kalkylblad behöver du Aspose.Cells för att �
 Ja, du kan få en [gratis provperiod](https://releases.aspose.com/) för att testa funktionerna i Aspose.Slides.
 ### Var kan jag hitta dokumentationen för Aspose.Slides?
 Du kan hitta detaljerad dokumentation på [Dokumentationssida för Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

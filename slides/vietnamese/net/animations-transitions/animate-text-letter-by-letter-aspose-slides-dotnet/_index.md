@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm động văn bản theo chữ cái trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Hoạt hình hóa văn bản từng chữ cái bằng Aspose.Slides cho .NET có
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Nộp đơn tại đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Cần giúp đỡ? Hãy liên hệ với [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksploracja linii trendów wykresów w Aspose.Slides dla .NET
-
 
 W świecie wizualizacji i prezentacji danych włączanie wykresów może być potężnym sposobem na skuteczne przekazywanie informacji. Aspose.Slides dla .NET zapewnia bogaty w funkcje zestaw narzędzi do pracy z wykresami, w tym możliwość dodawania linii trendu do wykresów. W tym samouczku zagłębimy się w proces dodawania linii trendu do wykresu krok po kroku przy użyciu Aspose.Slides dla .NET. 
 
@@ -153,11 +146,3 @@ Aby zakupić Aspose.Slides dla .NET, odwiedź stronę zakupu [Tutaj](https://pur
 
 ### Czy potrzebuję tymczasowej licencji na Aspose.Slides dla .NET?
 Tymczasową licencję na Aspose.Slides dla .NET można uzyskać na stronie [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

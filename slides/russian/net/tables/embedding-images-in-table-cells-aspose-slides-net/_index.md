@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить изображения в ячейки таблицы PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -192,11 +187,3 @@ A: Несмотря на всю мощь Aspose.Slides, при работе с �
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Если у вас есть вопросы или проблемы, посетите [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

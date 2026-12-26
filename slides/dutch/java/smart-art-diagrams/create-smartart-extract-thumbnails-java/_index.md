@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt maken en miniaturen extraheren met Aspose.Slides in Java
 
 Het maken van visueel aantrekkelijke presentaties is cruciaal, of u nu een zakelijk rapport of een educatieve diavoorstelling voorbereidt. Een manier om uw presentaties te verbeteren, is door SmartArt-afbeeldingen te gebruiken om informatie effectief over te brengen. Deze tutorial begeleidt u bij het maken van een SmartArt-vorm in een presentatie en het extraheren van een miniatuur uit de onderliggende notitie met Aspose.Slides voor Java.
@@ -166,11 +161,3 @@ Wij moedigen u aan om met deze mogelijkheden te experimenteren en te ontdekken h
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Experimenteer met Aspose.Slides voor Java en haal het volledige potentieel uit uw presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

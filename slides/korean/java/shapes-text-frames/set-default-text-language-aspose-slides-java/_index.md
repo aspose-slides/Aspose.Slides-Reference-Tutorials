@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java 프레젠테이션에서 기본 텍스트 언어를 구현하는 방법
 
 ## 소개
@@ -186,12 +181,3 @@ public class Main {
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides 사용 경험이나 궁금한 점이 있으시면 아래 댓글로 알려주세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

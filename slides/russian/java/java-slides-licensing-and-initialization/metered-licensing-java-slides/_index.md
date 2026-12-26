@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Измеренное лицензирование в Java Slides
-
 
 ## Введение в измеренное лицензирование в Aspose.Slides для Java
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### Необходимо ли мне подключение к Интернету для получения почасового лицензирования?
 
 Да, для настройки и проверки лицензии с учетом показаний требуется подключение к Интернету.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

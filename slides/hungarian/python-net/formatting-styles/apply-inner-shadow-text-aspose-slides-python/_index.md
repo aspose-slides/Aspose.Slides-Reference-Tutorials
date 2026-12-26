@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan alkalmazzunk belső árnyék effektust szövegre PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -143,11 +138,3 @@ Az Aspose.Slides további funkcióinak felfedezéséhez érdemes lehet kipróbá
 - **Ingyenes próbaverzió**: Próbálja ki az ingyenes próbaverziót a letöltéssel innen: [Aspose kiadások](https://releases.aspose.com/slides/python-net/)
 
 Most, hogy felvértezve ezzel a tudással, kezdj el kísérletezni az Aspose.Slides Pythonhoz való használatával, hogy lenyűgöző PowerPoint prezentációkat készíts!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

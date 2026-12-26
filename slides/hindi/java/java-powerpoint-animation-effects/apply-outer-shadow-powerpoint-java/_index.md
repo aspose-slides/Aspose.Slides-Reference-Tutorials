@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ PowerPoint में बाहरी छाया लागू करें
 
 ## परिचय
@@ -129,11 +123,3 @@ presentation.save("output.pptx", SaveFormat.Pptx);
 
 ### मैं Aspose.Slides के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप इसका संदर्भ ले सकते हैं [प्रलेखन](https://reference.aspose.com/slides/java/) विस्तृत API संदर्भों के लिए और अन्वेषण करें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

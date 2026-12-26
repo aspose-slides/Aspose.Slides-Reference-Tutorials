@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPTX إلى XAML باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 أهلاً بكم في دليلنا الشامل لتحويل عروض PowerPoint التقديمية (PPTX) إلى ملفات XAML باستخدام Aspose.Slides لـ .NET. صُمم هذا الدليل للمطورين الذين يسعون إلى أتمتة تحويل العروض التقديمية، وللمؤسسات التي تسعى إلى دمج وظائف تصدير الشرائح في تطبيقاتها.
@@ -210,11 +205,3 @@ A2: يدعم Aspose.Slides تصدير العروض التقديمية التي �
 - **شراء:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

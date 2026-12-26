@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint हेडर और फ़ुटर को स्वचालित करें
 ## .NET के लिए Aspose.Slides के साथ PowerPoint स्लाइड्स में हेडर, फ़ुटर, स्लाइड नंबर और दिनांक-समय प्लेसहोल्डर्स का प्रबंधन करना
 ### परिचय
@@ -129,11 +124,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/net/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

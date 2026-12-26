@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides Java untuk Manipulasi Presentasi PowerPoint
 
 Temukan kekuatan Aspose.Slides untuk Java dalam mengotomatiskan dan memanipulasi presentasi PowerPoint. Tutorial komprehensif ini akan memandu Anda melalui berbagai operasi penting seperti memuat presentasi, mengakses bentuk slide, dan menghitung arah bentuk.
@@ -199,11 +194,3 @@ A5: Proses satu slide pada satu waktu dan pastikan sumber daya seperti pegangan 
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Slides Java untuk manipulasi PowerPoint yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

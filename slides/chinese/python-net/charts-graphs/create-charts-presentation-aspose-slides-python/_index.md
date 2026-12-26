@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中创建和格式化图表
 
 ## 介绍
@@ -211,11 +206,3 @@ populate_and_format_series_data()
 3. **项目介绍：** 使用图表有效地说明项目进度和成果。
 
 通过遵循本指南，您可以利用 Aspose.Slides for Python 创建引人注目的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

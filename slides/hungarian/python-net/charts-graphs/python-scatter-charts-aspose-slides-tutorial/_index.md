@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és testreszabhat szóródási diagramokat PowerPointban Python és Aspose.Slides használatával
 
 A vizuálisan vonzó prezentációk készítése kulcsfontosságú az adatvezérelt információk hatékony közvetítéséhez. Az adatvizualizáció térnyerésével a dinamikus diagramok, például a szóródási diagramok integrálása a prezentációkba minden eddiginél egyszerűbb volt olyan eszközök használatával, mint az Aspose.Slides for Python. Ez az oktatóanyag végigvezeti Önt a szóródási diagramok létrehozásán és testreszabásán PowerPoint-prezentációkban Pythonnal.
@@ -203,11 +198,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és szabhatsz testr
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az oktatóanyaggal jó úton haladsz afelé, hogy dinamikus és vizuálisan vonzó Python prezentációkat készíts az Aspose.Slides használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

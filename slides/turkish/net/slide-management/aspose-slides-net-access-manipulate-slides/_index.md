@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides .NET: Sunum Slaytlarına Verimli Şekilde Erişim ve Düzenleme
 
 ## giriiş
@@ -171,11 +166,3 @@ Daha detaylı inceleme ve belgeler için aşağıdakileri ziyaret edin:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides for .NET'in yeteneklerini kullanmak ve uygulamalarınızdaki sunum dosyalarıyla çalışma şeklinizi dönüştürmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

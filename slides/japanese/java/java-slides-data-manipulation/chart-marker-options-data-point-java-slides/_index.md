@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのデータポイントのチャートマーカーオプション
-
 
 ## Javaスライドのデータポイントのチャートマーカーオプションの紹介
 
@@ -162,11 +155,3 @@ Aspose.Slides for Java を使えば、データポイント上のチャートマ
 ### Aspose.Slides for Java のドキュメントとダウンロードにはどこでアクセスできますか?
 
 ドキュメントは次の場所にあります。 [ここ](https://reference.aspose.com/slides/java/) ライブラリをダウンロードするには [ここ](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

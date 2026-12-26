@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκκαθάριση δεδομένων συγκεκριμένων σημείων σειράς γραφημάτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στη διαύγεια δεδομένων συγκεκριμένων σειρών γραφημάτων σε διαφάνειες Java
 
@@ -129,11 +122,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε αναλυτική τεκμηρίωση και παραδείγματα στο [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

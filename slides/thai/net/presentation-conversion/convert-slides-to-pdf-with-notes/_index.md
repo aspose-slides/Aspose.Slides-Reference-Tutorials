@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสไลด์เป็น PDF ด้วย Notes
-
 
 # เขียนคำแนะนำทีละขั้นตอนในการแปลงสไลด์เป็น PDF ด้วย Notes โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 ใช่ คุณสามารถซื้อใบอนุญาตชั่วคราวได้ที่ [https://purchase.aspose.com/ใบอนุญาตชั่วคราว/](https://purchase-aspose.com/temporary-license/).
 
 สรุปแล้ว การใช้ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามารถแปลงสไลด์ PowerPoint เป็นรูปแบบ PDF พร้อมบันทึกย่อได้อย่างง่ายดาย ถือเป็นเครื่องมือที่มีประโยชน์สำหรับผู้เชี่ยวชาญที่ต้องการแบ่งปันงานนำเสนอกับเพื่อนร่วมงานและลูกค้า พร้อมทั้งมั่นใจได้ว่าจะไม่สูญเสียบริบทที่สำคัญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

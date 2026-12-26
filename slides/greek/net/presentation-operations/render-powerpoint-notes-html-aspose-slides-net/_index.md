@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή σημειώσεων παρουσίασης PowerPoint σε HTML με το Aspose.Slides .NET
 ## Εισαγωγή
 Η μετατροπή των παρουσιάσεων PowerPoint και των συνοδευτικών σημειώσεών τους σε μια εύκολα κοινοποιήσιμη μορφή HTML είναι απλή με το Aspose.Slides .NET. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην απόδοση διαφανειών παρουσίασης και σημειώσεων, μετατρέποντας εύκολα τα αρχεία .pptx σε έγγραφα HTML.
@@ -117,11 +112,3 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Βοήθεια στην κοινότητα Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

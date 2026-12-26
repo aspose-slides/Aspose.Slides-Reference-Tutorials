@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportuj wyrażenia matematyczne do LaTeX za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -165,11 +160,3 @@ Nauczyłeś się, jak konwertować akapity matematyczne do LaTeX za pomocą Aspo
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z doskonaleniem prezentacji matematycznych dzięki Aspose.Slides for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

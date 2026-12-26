@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint لمعالجة الأشكال والنصوص باستخدام Aspose.Slides Python
 
 تقدم دروسنا التعليمية حول الأشكال والنصوص إرشادات مفصلة للتعامل مع العناصر المرئية في عروض PowerPoint التقديمية باستخدام بايثون. اتبع هذه الأدلة العملية لتتعلم كيفية إنشاء أشكال مختلفة وتنسيقها وتحديد مواقعها، وإضافة نص وتنسيقه داخلها، والعمل مع مربعات النص، وتطبيق تنسيقات نصية متقدمة. تتضمن هذه الدروس أمثلة برمجية كاملة بلغة بايثون لعمليات الأشكال والنصوص الشائعة، مما يساعدك على بناء تطبيقات تتحكم بدقة في محتوى العرض التقديمي، وصولاً إلى العناصر المرئية الفردية.
@@ -257,11 +252,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

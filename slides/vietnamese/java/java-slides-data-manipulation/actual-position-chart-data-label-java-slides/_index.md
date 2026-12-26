@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Vị trí Thực tế của Nhãn Dữ liệu Biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Lấy Vị trí Thực tế của Nhãn Dữ liệu Biểu đồ trong Java Slides
 
@@ -165,11 +158,3 @@ Bạn có thể lưu bản trình bày đã tạo bằng cách sử dụng `save
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

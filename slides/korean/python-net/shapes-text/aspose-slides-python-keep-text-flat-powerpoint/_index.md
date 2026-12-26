@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides 마스터하기: PowerPoint 도형 및 텍스트의 '텍스트를 평평하게 유지' 속성을 수정하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ pres.dispose()
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼은 PowerPoint에서 텍스트 속성을 관리하기 위해 Aspose.Slides Python을 구현하는 방법을 포괄적으로 안내합니다. 즐거운 코딩을 하시고, 프레젠테이션이 더욱 효과적이기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

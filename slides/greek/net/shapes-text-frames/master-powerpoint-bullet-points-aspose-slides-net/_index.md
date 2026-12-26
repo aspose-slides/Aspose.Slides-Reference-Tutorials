@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας τα Σημεία Κουκκίδων του PowerPoint: Χρησιμοποιώντας το Aspose.Slides .NET
 
 Καλώς ορίσατε στον ολοκληρωμένο οδηγό για τη δημιουργία και την προσαρμογή κουκκίδων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Είτε είστε προγραμματιστής που αυτοματοποιεί τη δημιουργία παρουσιάσεων είτε εξοικειώνεστε με τις προηγμένες λειτουργίες του PowerPoint, αυτό το σεμινάριο είναι προσαρμοσμένο για εσάς. Ανακαλύψτε πώς το Aspose.Slides μπορεί να μεταμορφώσει την προσέγγισή σας στον χειρισμό κουκκίδων σε διαφάνειες.
@@ -193,12 +188,3 @@ if (!isExists)
    - Χρήση `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` όπου `yourCharacterCode` είναι ο κώδικας Unicode του επιθυμητού συμβόλου σας.
 3. **Τι γίνεται αν η διαδρομή του καταλόγου μου περιέχει κενά ή ειδικούς χαρακτήρες;**
    - Περικλείστε τη διαδρομή σας σε εισαγωγικά, π.χ. `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

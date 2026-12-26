@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diabélyegképek egyszerű létrehozása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -173,11 +168,3 @@ V5: Igen, érvényes licenc szükséges a teljes funkciók eléréséhez a prób
 - **Vásárlás**Engedélyezési igényekkel kapcsolatban látogassa meg a következőt: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tekintse meg a próbaverzió lehetőségeit itt: [Aspose kiadások](https://releases.aspose.com/slides/net/) és szerezzen ideiglenes jogosítványt a [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

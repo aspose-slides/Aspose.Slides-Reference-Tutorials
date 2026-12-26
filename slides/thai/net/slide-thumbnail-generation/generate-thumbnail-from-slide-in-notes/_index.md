@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพขนาดย่อจากสไลด์ใน Notes
-
 
 ในโลกของการนำเสนอแบบสมัยใหม่ เนื้อหาภาพถือเป็นราชา การสร้างสไลด์ที่น่าสนใจถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ วิธีหนึ่งในการปรับปรุงการนำเสนอของคุณคือการสร้างภาพขนาดย่อจากสไลด์ โดยเฉพาะอย่างยิ่งเมื่อคุณต้องการเน้นรายละเอียดเฉพาะหรือแชร์ภาพรวม Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่จะช่วยให้คุณทำสิ่งนี้ได้อย่างราบรื่น ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างภาพขนาดย่อจากสไลด์ในส่วนบันทึกของการนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### ฉันจะได้รับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหาความช่วยเหลือและมีส่วนร่วมกับชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

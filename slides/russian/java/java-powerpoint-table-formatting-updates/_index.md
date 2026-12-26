@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование и обновление таблиц Java PowerPoint
-
 
 ## Введение
 
@@ -44,11 +37,3 @@
 Узнайте, как форматировать текст внутри строк таблицы в PowerPoint с помощью Aspose.Slides для Java. Улучшите свои презентации с помощью нашего пошагового руководства.
 ### [Обновление существующей таблицы в PowerPoint с помощью Java](./update-existing-table-powerpoint-java/)
 Узнайте, как обновить существующие таблицы в PowerPoint с помощью Java с Aspose.Slides. Пошаговое руководство, подробные инструкции и часто задаваемые вопросы включены.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

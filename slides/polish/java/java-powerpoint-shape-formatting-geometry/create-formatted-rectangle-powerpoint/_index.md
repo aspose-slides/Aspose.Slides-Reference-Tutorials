@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz sformatowany prostokąt w programie PowerPoint
 
 ## Wstęp
@@ -99,11 +93,3 @@ Bezpłatną wersję próbną Aspose.Slides dla języka Java można pobrać ze st
 Tak, pozbycie się `Presentation` Obiekt pomaga zwolnić zasoby i uniknąć wycieków pamięci.
 ### Gdzie mogę znaleźć dokumentację Aspose.Slides dla Java?
 Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

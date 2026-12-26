@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить диаграммы PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -169,11 +164,3 @@ A: Ограничение зависит от ресурсов вашей сис
 - **Бесплатная пробная версия:** [Попробуйте Aspose.Slides бесплатно](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Форумы сообщества Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

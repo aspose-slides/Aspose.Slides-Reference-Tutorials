@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa specifika datapunkter för diagramserier med Aspose.Slides .NET
-
 
 Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig arbeta med PowerPoint-presentationer programmatiskt. I den här handledningen guidar vi dig genom processen att rensa specifika datapunkter för diagramserier i en PowerPoint-presentation med hjälp av Aspose.Slides för .NET. I slutet av handledningen kommer du att kunna manipulera diagramdatapunkter med lätthet.
 
@@ -103,11 +96,3 @@ Ja, du kan anpassa utseendet på diagram genom att ändra deras egenskaper, till
 
 ### Finns det en community eller utvecklarcommunity för Aspose.Slides för .NET?
 Ja, du kan gå med i Aspose-communityn på deras forum för diskussioner, frågor och för att dela dina erfarenheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

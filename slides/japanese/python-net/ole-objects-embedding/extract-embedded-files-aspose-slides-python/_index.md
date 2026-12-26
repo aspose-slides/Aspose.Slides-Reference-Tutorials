@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointのOLEオブジェクトから埋め込みファイルを抽出する方法
 
 ## 導入
@@ -189,11 +184,3 @@ Aspose.Slides は復号化を処理しません。抽出する前に、埋め込
 - [無料トライアルダウンロード](https://releases.aspose.com/slides/python-net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

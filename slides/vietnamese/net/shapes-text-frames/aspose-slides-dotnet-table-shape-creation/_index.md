@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bảng và hình dạng trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -89,11 +84,3 @@ Cuối cùng, hãy lưu bài thuyết trình của bạn:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/CreateTable_Out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

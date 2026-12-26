@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τις επιλογές εξαγωγής PDF στο Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ A5: Αποκτήστε πρόσβαση σε λεπτομερή τεκμηρίω
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τις εξαγωγές PDF με το Aspose.Slides Java και μεταμορφώστε τον τρόπο που παρουσιάζετε πληροφορίες σε ψηφιακή μορφή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Properti PowerPoint dengan Aspose.Slides dalam Python: Panduan untuk Manajemen Properti Kustom
 
 ## Perkenalan
@@ -139,11 +134,3 @@ Siap untuk mengendalikan pengeditan presentasi Anda? Gunakan alat canggih ini da
 - **Dokumentasi**:Jelajahi panduan komprehensif dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 - **Unduh**:Dapatkan versi terbaru Aspose.Slides dari mereka [halaman unduhan](https://releases.aspose.com/slides/python-net/).
 - **Pembelian**: Pertimbangkan untuk membeli lisensi untuk fitur lengkap di [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

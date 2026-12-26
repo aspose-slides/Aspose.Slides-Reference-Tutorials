@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Verimli Slayt Numaralandırma
 
 Günümüzün hızlı tempolu profesyonel ortamında sunumlar olmazsa olmaz iletişim araçlarıdır. Slayt numaralarının etkili yönetimi sunum netliğini ve sırasını önemli ölçüde artırabilir. Bu eğitim size Aspose.Slides for Python kullanarak slayt numaralarını nasıl ayarlayacağınızı ve göstereceğinizi öğretecek ve PowerPoint sunumlarınızın amaçlanan sırasını korumasını sağlayacaktır.
@@ -160,11 +155,3 @@ Denemeye hazır mısınız? Koda dalın, ihtiyaçlarınıza göre ayarlayın ve 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides ile yolculuğunuza başlayın ve sunumlarınızı yönetme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

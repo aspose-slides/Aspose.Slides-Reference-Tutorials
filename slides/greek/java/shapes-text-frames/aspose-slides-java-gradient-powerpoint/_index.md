@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Java: Δημιουργήστε εκπληκτικά φόντο με διαβάθμιση σε διαφάνειες PowerPoint
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ if (pres != null) pres.dispose();
 - **Προσωρινή Άδεια:** https://purchase.aspose.com/temporary-license/
 
 Ελπίζουμε ότι αυτό το σεμινάριο θα σας δώσει τη δυνατότητα να δημιουργήσετε πιο ελκυστικές και επαγγελματικές παρουσιάσεις. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

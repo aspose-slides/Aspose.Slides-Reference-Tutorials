@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des présentations PowerPoint avec du texte formaté
 
 Aspose.Slides pour .NET est une API puissante qui permet aux développeurs de créer, manipuler et convertir des présentations PowerPoint sans utiliser Microsoft PowerPoint. Cet exemple montre comment créer une présentation simple contenant une forme rectangulaire avec des paragraphes de texte formatés.
@@ -19,11 +13,6 @@ Le code crée une nouvelle présentation, ajoute une forme rectangulaire à la p
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -53,11 +42,3 @@ Le code crée une nouvelle présentation, ajoute une forme rectangulaire à la p
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
 - [Télécharger la version d'essai gratuite](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

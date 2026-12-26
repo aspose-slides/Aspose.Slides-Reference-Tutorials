@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Animate PowerPoint Charts with Aspose.Slides for .NET: A Developer’s Guide
 ## Introduction
 Creating dynamic and visually appealing presentations is crucial, especially when animating charts in PowerPoint files programmatically. With **Aspose.Slides for .NET**, you can seamlessly integrate animations into chart categories directly from your .NET applications. This tutorial guides you through using Aspose.Slides to load, manipulate, animate, and save PowerPoint presentations with a focus on chart animation.
@@ -166,11 +161,3 @@ Ready to take your PowerPoint presentations to the next level? Implement these t
 - **Download Aspose.Slides**: Get the latest version from [Aspose Releases](https://releases.aspose.com/slides/net/).
 - **Purchase a License**: For commercial use, visit [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial**: Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

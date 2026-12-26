@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Rendering Bentuk 3D di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Slides yang lebih c
 - [Informasi Uji Coba Gratis dan Lisensi](https://releases.aspose.com/slides/python-net/)
 
 Kami harap panduan ini membantu Anda memanfaatkan kekuatan bentuk 3D dalam presentasi Anda. Selamat berpresentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

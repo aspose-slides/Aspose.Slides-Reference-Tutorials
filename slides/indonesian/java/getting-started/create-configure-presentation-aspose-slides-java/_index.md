@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengonfigurasi Presentasi Menggunakan Aspose.Slides Java
 
 Membuat presentasi dinamis secara terprogram dapat memperlancar alur kerja, terutama saat menangani visualisasi data seperti diagram. Dalam tutorial ini, Anda akan mempelajari cara membuat dan mengonfigurasi presentasi menggunakan Aspose.Slides untuk Java, yang memungkinkan otomatisasi pembuatan presentasi yang menarik secara visual dan informatif.
@@ -194,11 +189,3 @@ A5: Pastikan semua sumber daya dibuang dengan benar dan periksa pengaturan kompa
 - **Uji Coba Gratis**: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

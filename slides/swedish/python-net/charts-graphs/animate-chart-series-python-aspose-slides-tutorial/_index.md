@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animera PowerPoint-diagramserier med Python
 
 ## Introduktion
@@ -158,11 +153,3 @@ A5: Verifiera elementindex och effekttyper. Kontrollera din Python-miljös inst�
 - **Gratis provperiod:** Börja med en gratis provperiod på [Aspose-nedladdningar](https://releases.aspose.com/slides/python-net/).
 - **Tillfällig licens:** Ansök om ett tillfälligt körkort för deras [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Få hjälp från samhället på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint एनिमेशन को स्वचालित करें: आसानी से लोड करें और निकालें
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 - **प्रलेखन**विस्तृत API संदर्भों के लिए, यहां जाएं [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/).
 - **डाउनलोड करना**: अपना निःशुल्क परीक्षण यहां से प्राप्त करें [रिलीज़ एस्पोज स्लाइड्स पायथन नेट](https://releases.aspose.com/slides/python-net/).
 - **खरीद और लाइसेंसिंग**: अस्थायी लाइसेंस खरीदने या प्राप्त करने के लिए, यहां जाएं [एस्पोज स्टोर](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

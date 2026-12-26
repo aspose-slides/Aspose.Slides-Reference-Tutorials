@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Sunum Slaytlarındaki Şekilleri Klonlama
-
 
 ## giriiş
 
@@ -105,11 +98,3 @@ Klonlanmış şekiller, kaynak şekildeki etkileşimlerini ve köprülerini koru
 ## Çözüm
 
 Sunum slaytlarında şekilleri klonlamanın gücünü Aspose.Slides ile açığa çıkarmak, içerik oluşturucuları ve geliştiriciler için yaratıcı olasılıklar dünyasının kapılarını açar. Bu kılavuz, kurulumdan gelişmiş özelleştirmeye kadar süreci adım adım anlatarak sunumlarınızı öne çıkarmak için ihtiyaç duyduğunuz araçları sağlar. Aspose.Slides ile iş akışınızı kolaylaştırabilir ve sunum vizyonlarınızı zahmetsizce hayata geçirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

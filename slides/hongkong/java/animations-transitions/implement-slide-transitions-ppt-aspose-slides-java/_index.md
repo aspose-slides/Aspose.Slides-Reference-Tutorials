@@ -54,11 +54,6 @@ url: /zh-hant/java/animations-transitions/implement-slide-transitions-ppt-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 儲存含轉場的 PowerPoint
 
 建立一份精緻的簡報往往不只需要優秀的內容，還需要流暢的投影片切換以吸引觀眾。**透過 Aspose Slides Maven 相依套件**，您可以以程式方式儲存含轉場的 PowerPoint、自動化投影片切換，並在大規模下產生動態簡報。在本教學中，您將學會如何設定函式庫、套用各種轉場效果，最後將簡報寫入檔案。
@@ -229,12 +224,3 @@ A7：完全支援 – Aspose.Slides 可處理舊版 `.ppt` 以及新版 `.pptx` 
 - [以 Java 程式方式建立簡報 – 使用 Aspose.Slides 自動化 PowerPoint 轉場](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [精通 Java 中的 PowerPoint 形狀 – 建立與連接形狀以製作動態簡報](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven – 精通 Java 中的進階投影片動畫](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

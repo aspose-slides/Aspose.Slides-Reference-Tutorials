@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare la sostituzione dei font basata su regole nelle presentazioni utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -171,11 +166,3 @@ Seguendo questa guida, hai imparato a implementare la sostituzione dei font basa
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Pronti a mettere in pratica le vostre nuove competenze? Iniziate a esplorare il pieno potenziale di Aspose.Slides per Python oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

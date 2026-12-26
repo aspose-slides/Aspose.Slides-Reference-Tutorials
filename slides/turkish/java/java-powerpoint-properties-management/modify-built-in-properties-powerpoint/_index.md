@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Yerleşik Özellikleri Değiştirme
 
 ## giriiş
@@ -73,11 +67,3 @@ Kesinlikle! Sunum grupları için özellik değişikliklerini otomatikleştirmek
 Aspose.Slides kapsamlı işlevler sunsa da, bazı gelişmiş özellikler PowerPoint formatına ve sürümüne bağlı olarak sınırlamalara sahip olabilir.
 ### Aspose.Slides için teknik destek mevcut mu?
 Evet, yardım alabilir ve tartışmalara katılabilirsiniz. [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

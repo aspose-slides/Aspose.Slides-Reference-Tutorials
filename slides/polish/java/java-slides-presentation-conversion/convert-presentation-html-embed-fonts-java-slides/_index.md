@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja prezentacji do HTML z osadzeniem wszystkich czcionek w slajdach Java
-
 
 ## Wprowadzenie do konwersji prezentacji do HTML z osadzeniem wszystkich czcionek w slajdach Java
 
@@ -116,11 +109,3 @@ Tak, ta metoda działa w przypadku prezentacji ze złożoną treścią, w tym ob
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Pełną dokumentację i zasoby dotyczące Aspose.Slides dla języka Java można uzyskać pod adresem [Aspose.Slides dla Java API References](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 프레젠테이션에서 슬라이드 복제: 포괄적인 가이드
 
 ## 소개
@@ -164,11 +159,3 @@ A: Aspose.Slides를 사용하면 전체 슬라이드를 복제할 수 있지만,
 - **지원 포럼**: 커뮤니티에 참여하거나 지원을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되시고, Aspose.Slides를 활용하여 프레젠테이션을 더욱 풍성하게 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

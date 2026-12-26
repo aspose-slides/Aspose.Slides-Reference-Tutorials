@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างสไลด์: เพิ่มและปรับแต่งข้อความในสไลด์ .NET ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ Aspose.Slides สำหรับ .NET ไม่ใช่แค่เพียง
 - **เอกสารประกอบ:** สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/slides/net/).
 - **ดาวน์โหลด:** เข้าถึงเวอร์ชั่นล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/slides/net/).
 - **การซื้อและทดลองใช้งาน:** เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกใบอนุญาตและการทดลองใช้ฟรีบน [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

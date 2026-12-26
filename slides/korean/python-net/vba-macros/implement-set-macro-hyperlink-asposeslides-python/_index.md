@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python을 사용하여 Aspose.Slides에서 매크로 하이퍼링크 클릭 설정 구현 방법: 단계별 가이드
 
 ## 소개
@@ -162,11 +157,3 @@ A5: Aspose.Slides는 다양한 PowerPoint 형식을 지원하지만 이전 버�
 - **지원하다:** 문의사항은 커뮤니티 포럼에 참여하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 이 가이드가 여러분의 프레젠테이션을 더욱 인터랙티브하고 효율적으로 만드는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

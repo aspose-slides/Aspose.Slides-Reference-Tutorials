@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm siêu liên kết vào hộp văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose [đâ
 Có, giấy phép tạm thời có thể mua được [đây](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides có tương thích với các thư viện Java khác không?
 Aspose.Slides tích hợp tốt với nhiều thư viện Java để thao tác toàn diện trên PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

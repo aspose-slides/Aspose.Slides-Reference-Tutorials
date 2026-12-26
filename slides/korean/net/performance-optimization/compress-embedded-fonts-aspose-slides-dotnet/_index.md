@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 프레젠테이션 최적화: Aspose.Slides for .NET을 사용하여 내장 글꼴 압축
 ## 성능 최적화 가이드
 **URL**: optimize-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Aspose.Slides를 사용하여 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 프레젠테이션 워크플로를 간소화해 보세요. 성공 사례를 공유해 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

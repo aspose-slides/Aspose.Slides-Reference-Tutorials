@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aynı Sunumda Sonlanacak Klon Slayt
 
 ## giriiş
@@ -72,11 +66,3 @@ Java için Aspose.Slides ücretli bir kütüphanedir, ancak bir [ücretsiz denem
 Destek alabilirsiniz [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11).
 ### Sunumları PDF'ye dönüştürmek için Aspose.Slides for Java'yı kullanabilir miyim?
 Evet, Aspose.Slides for Java sunumların PDF de dahil olmak üzere çeşitli formatlara dönüştürülmesini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

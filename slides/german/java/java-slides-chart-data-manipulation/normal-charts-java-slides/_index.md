@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normale Diagramme in Java-Folien
-
 
 ## Einführung in normale Diagramme in Java-Folien
 
@@ -248,11 +241,3 @@ Sie können den Diagrammtitel weiter anpassen, indem Sie die Eigenschaften von `
 ### Wie speichere ich das Diagramm in einem anderen Dateiformat?
 
 Um das Diagramm in einem anderen Dateiformat zu speichern, ändern Sie das `SaveFormat` Parameter im `pres.save()` Methode in das gewünschte Format (z. B. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

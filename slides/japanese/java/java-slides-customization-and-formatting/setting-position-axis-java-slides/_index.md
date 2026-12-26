@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで位置軸を設定する
-
 
 ## Aspose.Slides for Java での位置軸の設定の概要
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 このチュートリアルはこれで終わりです。Aspose.Slides for Java を使用してグラフの位置軸を設定する方法を学習しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

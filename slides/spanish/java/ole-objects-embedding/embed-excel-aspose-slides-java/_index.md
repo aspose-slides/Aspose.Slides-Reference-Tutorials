@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar archivos de Excel en diapositivas de PowerPoint con Aspose.Slides para Java
 
 En el mundo actual, centrado en los datos, integrar eficazmente hojas de cálculo en presentaciones es crucial. Esta guía le mostrará cómo incrustar archivos de Microsoft Excel como objetos OLE (vinculación e incrustación de objetos) utilizando la potente biblioteca Aspose.Slides para Java.
@@ -191,11 +186,3 @@ Siguiendo esta guía, ha aprendido a incrustar eficazmente archivos de Excel com
 - **Prueba gratuita**:Comience con una prueba gratuita para probar Aspose.Slides
 - **Licencia temporal**:Obtenga una licencia temporal aquí: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**Únase a la comunidad para obtener ayuda en [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

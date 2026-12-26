@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में स्लाइड शो मीडिया नियंत्रण
-
 
 ## जावा स्लाइड्स में स्लाइड शो मीडिया नियंत्रण का परिचय
 
@@ -116,11 +109,3 @@ try {
 ### क्या जावा स्लाइड्स में वीडियो में उपशीर्षक या कैप्शन जोड़ने का कोई तरीका है?
 
 हां, आप जावा स्लाइड्स में वीडियो में उपशीर्षक या कैप्शन जोड़ सकते हैं, इसके लिए आपको वीडियो वाली स्लाइड में टेक्स्ट फ्रेम या आकृतियाँ जोड़नी होंगी। फिर आप टाइमिंग सेटिंग का उपयोग करके वीडियो प्लेबैक के साथ टेक्स्ट को सिंक्रोनाइज़ कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

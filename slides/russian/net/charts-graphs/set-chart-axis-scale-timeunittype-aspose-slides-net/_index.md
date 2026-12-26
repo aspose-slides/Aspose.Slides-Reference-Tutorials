@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать масштаб оси диаграммы с помощью TimeUnitType в Aspose.Slides .NET для визуализации данных на основе времени
 
 ## Введение
@@ -154,11 +149,3 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 - **Бесплатная пробная версия:** [Временная лицензия](https://purchase.aspose.com/temporary-license/) 
 
 Теперь, когда у вас есть четкое понимание настройки масштабов осей диаграммы с помощью TimeUnitType в Aspose.Slides для .NET, смело внедряйте эти знания в свои проекты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ana Sunum Yönetimi: Java için Aspose.Slides ile Sunumları Yükleyin ve Dönüştürün
 
 ## giriiş
@@ -156,11 +151,3 @@ Bilginizi daha da artırmak için resmi [Aspose.Slides belgeleri](https://refere
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/slides/11)
 
 Java için Aspose.Slides'ın gücünü kucaklayın ve sunum yönetiminde yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

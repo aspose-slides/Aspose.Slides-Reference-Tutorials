@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak dan Menyimpan Font dari Presentasi PowerPoint Menggunakan Aspose.Slides di Python
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Untuk informasi lebih lanjut dan mengunduh versi terbaru Aspose.Slides untuk Pyt
 - [Dapatkan Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk mempelajari lebih dalam dunia manipulasi PowerPoint menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

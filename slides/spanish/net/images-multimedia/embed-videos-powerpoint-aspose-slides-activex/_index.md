@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar vídeos en PowerPoint con Aspose.Slides y controles ActiveX: guía paso a paso
 
 ## Introducción
@@ -175,11 +170,3 @@ Este tutorial abordó la configuración de una plantilla de PowerPoint, la clona
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje hacia la creación de presentaciones dinámicas con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

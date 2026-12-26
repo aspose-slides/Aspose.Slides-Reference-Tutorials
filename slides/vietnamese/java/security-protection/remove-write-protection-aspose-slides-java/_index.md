@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa chế độ bảo vệ ghi khỏi bản trình bày PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides để nâng cao kỹ n�
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Slides](https://downloads.aspose.com/slides/java)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Kurtarma Çalışma Kitabı
-
 
 ## Java Slaytlarında Grafik Kurtarma Çalışma Kitabına Giriş
 
@@ -117,11 +110,3 @@ Kesinlikle! Aspose.Slides for Java, PowerPoint görevlerini otomatikleştirmek i
 ### Aspose.Slides for Java için daha fazla dokümana nasıl erişebilirim?
 
 Java için Aspose.Slides hakkında ayrıntılı belgeler ve referanslar için şu adresteki belgeler sayfasını ziyaret edin: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

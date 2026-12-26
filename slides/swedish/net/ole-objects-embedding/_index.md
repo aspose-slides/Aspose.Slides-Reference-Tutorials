@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE-objekt och inbäddningshandledningar för Aspose.Slides .NET
 
 Bemästra komplexa presentationskomponenter med våra Aspose.Slides-handledningar för OLE-objekt och inbäddning i .NET. Dessa detaljerade guider visar hur du infogar, extraherar och manipulerar inbäddade objekt, hanterar länkade filer och arbetar med sammansatta presentationer programmatiskt. Varje handledning innehåller exempel på fungerande C#-kod som visar hur du implementerar omfattande PowerPoint-dokument som innehåller inbäddat innehåll från olika källor, och förbättrar dina bilder med interaktiva element och extern applikationsfunktionalitet.
@@ -53,11 +48,3 @@ Lär dig hur du extraherar både falska och riktiga hyperlänkar från PowerPoin
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

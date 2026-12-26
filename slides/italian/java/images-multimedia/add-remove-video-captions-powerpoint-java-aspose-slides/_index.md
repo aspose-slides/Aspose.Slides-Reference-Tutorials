@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere e rimuovere sottotitoli video in PowerPoint utilizzando Java e Aspose.Slides
 
 ## Introduzione
@@ -191,11 +186,3 @@ Pronti a migliorare ulteriormente le vostre competenze? Implementate queste tecn
 
 ## Risorse
 - [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용한 PowerPoint의 미디어 컨트롤 마스터링: 종합 가이드
 
 ## 소개
@@ -162,11 +157,3 @@ PowerPoint 슬라이드에서 미디어 컨트롤을 전환하는 기능을 익�
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

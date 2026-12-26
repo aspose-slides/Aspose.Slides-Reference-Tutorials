@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับ Python: เพิ่มและดึงเค้าโครงแผนภูมิ
 
 ภาพมีบทบาทสำคัญในการดึงดูดความสนใจและถ่ายทอดข้อมูลในงานนำเสนอได้อย่างมีประสิทธิภาพ ด้วย Aspose.Slides สำหรับ Python คุณสามารถเพิ่มแผนภูมิที่ซับซ้อนลงในสไลด์ของคุณโดยใช้โปรแกรมและดึงข้อมูลขนาดเค้าโครงของแผนภูมิได้อย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มและจัดการเค้าโครงแผนภูมิโดยใช้ Aspose.Slides ช่วยให้คุณสร้างงานนำเสนอที่น่าสนใจได้อย่างง่ายดาย
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

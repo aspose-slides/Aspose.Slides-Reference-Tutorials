@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Presentasi dengan Aspose.Slides: Atur Bahasa Teks & Tambahkan Bentuk
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda berikutnya dan rasakan kekuatan 
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

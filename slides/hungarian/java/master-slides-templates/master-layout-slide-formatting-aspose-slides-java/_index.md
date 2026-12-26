@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaformázás elsajátítása Aspose.Slides Java-ban
 
 ## Bevezetés
@@ -144,11 +139,3 @@ A5: Látogatás [Aspose.Slides dokumentáció](https://reference.aspose.com/slid
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az erőforrásokat, hogy tovább fejleszd Aspose.Slides készségeidet, és a legtöbbet hozd ki a hatékony funkcióiból!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

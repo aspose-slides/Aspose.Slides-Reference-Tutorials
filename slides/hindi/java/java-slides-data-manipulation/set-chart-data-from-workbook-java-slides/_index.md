@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में वर्कबुक से चार्ट डेटा सेट करें
-
 
 ## जावा स्लाइड्स में वर्कबुक से चार्ट डेटा सेट करने का परिचय
 
@@ -150,11 +143,3 @@ Aspose.Slides for Java विभिन्न चार्ट प्रकार�
 ### मैं Aspose.Slides for Java के साथ काम करने के लिए और अधिक उदाहरण और संसाधन कहां पा सकता हूं?
 
 आप अतिरिक्त उदाहरण और संसाधन देख सकते हैं [Aspose वेबसाइट](https://www.aspose.com/)इसके अतिरिक्त, Aspose.Slides for Java दस्तावेज़ लाइब्रेरी के साथ काम करने पर व्यापक मार्गदर्शन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

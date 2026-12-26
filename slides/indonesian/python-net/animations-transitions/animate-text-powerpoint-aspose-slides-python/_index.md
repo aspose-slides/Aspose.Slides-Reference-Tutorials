@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animasikan Teks di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -137,11 +132,3 @@ Terakhir, simpan presentasi Anda ke direktori yang ditentukan:
     # Simpan presentasi dengan animasi
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

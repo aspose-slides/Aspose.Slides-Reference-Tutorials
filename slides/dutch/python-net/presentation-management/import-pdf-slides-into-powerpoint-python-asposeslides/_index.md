@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-dia's importeren in PowerPoint met Python en Aspose.Slides
 
 ## Invoering
@@ -151,11 +146,3 @@ Overweeg de verdere functies van Aspose.Slides, zoals diamanipulatie en geavance
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze gids nuttig is geweest. Als je nog vragen hebt, kun je de bronnen bekijken of contact opnemen met de Aspose-community op hun supportforum. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

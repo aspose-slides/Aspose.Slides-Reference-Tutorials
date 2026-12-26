@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Java で段落の箇条書きをマスターする: プレゼンテーションを強化するための総合ガイド
 
 ## 導入
@@ -179,11 +174,3 @@ JavaでAspose.Slidesを使って段落の箇条書きを実装するのは簡単
 - [無料トライアルダウンロード](https://releases.aspose.com/slides/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

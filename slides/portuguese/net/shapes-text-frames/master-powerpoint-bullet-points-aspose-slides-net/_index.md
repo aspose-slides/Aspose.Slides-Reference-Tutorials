@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando os marcadores do PowerPoint: usando Aspose.Slides .NET
 
 Bem-vindo ao guia completo sobre como criar e personalizar marcadores no PowerPoint usando o Aspose.Slides para .NET. Seja você um desenvolvedor que automatiza a criação de apresentações ou um especialista em recursos avançados do PowerPoint, este tutorial é perfeito para você. Descubra como o Aspose.Slides pode transformar sua abordagem para lidar com marcadores em slides.
@@ -193,12 +188,3 @@ Pronto para aprimorar suas habilidades? Experimente diferentes estilos de marcad
    - Usar `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` onde `yourCharacterCode` é o código Unicode do símbolo desejado.
 3. **E se o caminho do meu diretório contiver espaços ou caracteres especiais?**
    - Coloque seu caminho entre aspas, por exemplo, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

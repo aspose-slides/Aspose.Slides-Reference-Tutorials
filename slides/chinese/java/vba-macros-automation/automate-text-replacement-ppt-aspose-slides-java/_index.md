@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 自动替换 PowerPoint 中的文本
 
 ## 介绍
@@ -191,11 +186,3 @@ A5：确保你处理 `Presentation` 对象正确并且文件路径正确。
 - **下载**： [最新发布](https://releases.aspose.com/slides/java/)
 - **购买**： [购买许可证](https://purchase.aspose.com/buy)
 - **免费试用**： [开始免费试用](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

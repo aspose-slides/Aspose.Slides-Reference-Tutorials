@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledningar för PowerPoint-mallar och -sidor för Aspose.Slides .NET
 
 Våra handledningar för sidmallar och mallar ger djupgående vägledning för att skapa konsekventa presentationsdesigner med Aspose.Slides i .NET. Dessa steg-för-steg-guider visar hur du skapar och ändrar bildmallar, implementerar anpassade layouter, designar återanvändbara mallar och bibehåller formateringskonsekvens i presentationer. Varje handledning innehåller detaljerade C#-kodexempel för mallbaserad presentationsgenerering, vilket hjälper dig att bygga applikationer som producerar professionellt designade bilder med konsekvent varumärkesbyggande och layouter.
@@ -68,11 +63,3 @@ Lär dig hur du programmatiskt hanterar bildlayouter i presentationer med Aspose
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

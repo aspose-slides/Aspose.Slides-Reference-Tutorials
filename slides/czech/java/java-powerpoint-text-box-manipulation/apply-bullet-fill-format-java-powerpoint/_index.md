@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní použití formátu výplně odrážkami v PowerPointu Java
 
 ## Zavedení
@@ -98,11 +92,3 @@ Můžete si prohlédnout podrobnou dokumentaci a příklady [zde](https://refere
 Ano, Aspose.Slides pro Javu nabízí API pro cloudové integrace.
 ### Mohu si před zakoupením vyzkoušet Aspose.Slides pro Javu?
 Ano, můžete začít s [bezplatná zkušební verze](https://releases.aspose.com/) aby zhodnotili jeho vlastnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

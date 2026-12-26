@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد خصائص شكل الحبر والوصول إليها في الشرائح باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -160,11 +155,3 @@ Console.WriteLine("Width of the Ink shape = {0}", inkShape.Width);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

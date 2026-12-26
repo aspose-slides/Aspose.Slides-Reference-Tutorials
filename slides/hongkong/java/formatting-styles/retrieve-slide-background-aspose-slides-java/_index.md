@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中擷取投影片背景
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Slides for Java 從 PowerPoint 簡報中擷取投影片背景值。無論您是自動執行報告、建立動態演示文稿，還是僅僅對以程式設計方式管理 PowerPoint 文件感到好奇，本教學都將幫助您掌握提取基本幻燈片資訊的方法。
@@ -162,11 +157,3 @@ if (effBackground.getFillFormat().getFillType() == FillType.Solid) {
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for Java 實現 PowerPoint 簡報的自動化和增強！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

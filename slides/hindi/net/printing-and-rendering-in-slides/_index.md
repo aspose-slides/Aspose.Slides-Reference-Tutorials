@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइडों में मुद्रण और रेंडरिंग
-
 
 ## परिचय:
 
@@ -49,11 +42,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 जानें कि .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से विशिष्ट स्लाइड कैसे प्रिंट करें। हमारी चरण-दर-चरण मार्गदर्शिका इंस्टॉलेशन, अनुकूलन और अपवादों को संभालने को कवर करती है, जो PowerPoint कार्यों को स्वचालित करने का एक सहज तरीका प्रदान करती है।
 ### [Aspose.Slides में डिजिटल हस्ताक्षर का समर्थन](./digital-signature-support/)
 Aspose.Slides for .NET का उपयोग करके डिजिटल हस्ताक्षरों के साथ प्रस्तुति सुरक्षा को बेहतर बनाएँ। PowerPoint में हस्ताक्षरों को चरण दर चरण जोड़ना और सत्यापित करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

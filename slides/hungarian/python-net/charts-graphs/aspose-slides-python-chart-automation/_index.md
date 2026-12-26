@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés automatizálása az Aspose.Slides segítségével Pythonban: Teljes körű útmutató
 
 ## Diagramelrendezés létrehozása és validálása Aspose.Slides for Python használatával
@@ -157,11 +152,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és validálhatsz d
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdd el felfedezni az Aspose.Slides Pythonhoz készült verzióját még ma, és emeld prezentációs készségeidet a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw format wypełnienia dla węzła kształtu SmartArt w Java
 
 ## Wstęp
@@ -73,11 +67,3 @@ Obszerne zasoby pomocy, obejmujące fora i dokumentację, można znaleźć na st
 Oczywiście! Aspose.Slides for Java oferuje szeroki zakres opcji dostosowywania, aby dostosować wygląd kształtów SmartArt zgodnie z Twoimi preferencjami.
 ### Czy Aspose.Slides for Java nadaje się zarówno dla początkujących, jak i doświadczonych programistów?
 Tak, Aspose.Slides for Java jest przeznaczony dla programistów o każdym poziomie umiejętności, oferując intuicyjne interfejsy API i kompleksową dokumentację ułatwiającą integrację i użytkowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

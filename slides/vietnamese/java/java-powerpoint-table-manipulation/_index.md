@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác bảng Java PowerPoint
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Tìm hiểu cách đặt hàng đầu tiên làm tiêu đề trong bảng PowerP
 Tìm hiểu cách định dạng văn bản bên trong bảng PowerPoint bằng Aspose.Slides for Java. Hướng dẫn từng bước với ví dụ mã dành cho nhà phát triển.
 ### [Tạo bảng chuẩn trong PowerPoint bằng Java](./create-standard-tables-powerpoint-java/)
 Tìm hiểu cách tạo bảng chuẩn trong PowerPoint bằng Java bằng Aspose.Slides. Làm theo hướng dẫn chi tiết từng bước của chúng tôi để có trải nghiệm liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie Bilderrahmen mit relativer Skalierung in Aspose.Slides .NET hinzu: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung

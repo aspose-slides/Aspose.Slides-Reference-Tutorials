@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εικόνες PowerPoint και εκπαιδευτικά βίντεο πολυμέσων για το Aspose.Slides Java
 
 Τα σεμινάριά μας για εικόνες και πολυμέσα σάς δείχνουν πώς να βελτιώσετε τις παρουσιάσεις PowerPoint με εμπλουτισμένα μέσα χρησιμοποιώντας το Aspose.Slides σε Java. Αυτοί οι πρακτικοί οδηγοί καθοδηγούν στην εισαγωγή και μορφοποίηση εικόνων, την προσθήκη ηχητικών και βίντεο κλιπ, τη δημιουργία άλμπουμ εικόνων και τη διαχείριση των ρυθμίσεων αναπαραγωγής πολυμέσων. Κάθε σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα Java για συνηθισμένα σενάρια πολυμέσων, βοηθώντας σας να δημιουργήσετε πιο ελκυστικές εφαρμογές παρουσίασης που συνδυάζουν αποτελεσματικά τις διαφάνειες με οπτικά και ηχητικά στοιχεία.
@@ -113,11 +108,3 @@
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 .NET 和 Aspose.Slides 自动化 PowerPoint 元数据：分步指南
 
 ## 介绍
@@ -177,11 +172,3 @@ UpdateByTemplate(dataDir + "doc3.ppt", template);
 - [免费试用版下载](https://releases.aspose.com/slides/net/)
 - [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

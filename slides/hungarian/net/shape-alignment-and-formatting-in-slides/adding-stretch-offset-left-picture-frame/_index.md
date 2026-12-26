@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyújtott eltolás hozzáadása balra PowerPointban az Aspose.Slide segítségével
 
 ## Bevezetés
@@ -93,11 +87,3 @@ A: Az Aspose.Slides rendszeresen frissül, hogy biztosítsa a kompatibilitást a
 A: Fedezze fel a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/) átfogó példákért és útmutatásért.
 ### K: Alkalmazhatok több nyújtási eltolást egyetlen alakzatra?
 V: Igen, több nyújtási eltolást kombinálhat összetett és testreszabott vizuális effektek eléréséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

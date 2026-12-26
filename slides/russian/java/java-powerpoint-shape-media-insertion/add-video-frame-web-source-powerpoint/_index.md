@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить видеокадр из веб-источника в PowerPoint
 
 ## Введение
@@ -92,11 +86,3 @@ pres.save("YOUR_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFormat.Pptx)
 Aspose.Slides поддерживает широкий спектр версий PowerPoint, обеспечивая совместимость с различными платформами.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за помощь, документацию и поддержку сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

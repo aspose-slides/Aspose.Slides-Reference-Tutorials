@@ -65,10 +65,6 @@ url: /zh-hant/java/animations-transitions/aspose-slides-java-presentation-automa
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 Java 程式化建立簡報：使用 Aspose.Slides 自動化 PowerPoint 轉場
 
 ## 介紹
@@ -269,12 +265,3 @@ A: 針對大量自動化，建議使用 **temporary license** 進行評估，或
 - [新增投影片轉場 – Aspose.Slides for Java 教學](/slides/java/animations-transitions/)
 - [如何在 Java 使用 Aspose.Slides 建立簡報轉場](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [如何在 Java 使用 Aspose.Slides 建立動畫 PowerPoint - 輕鬆載入與動畫簡報](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

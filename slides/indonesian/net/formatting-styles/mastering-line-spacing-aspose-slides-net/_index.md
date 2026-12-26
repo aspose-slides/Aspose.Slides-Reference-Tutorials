@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Spasi Baris dalam Slide PowerPoint dengan Aspose.Slides untuk .NET
 ## Perkenalan
 Tingkatkan keterbacaan presentasi PowerPoint Anda dengan menguasai penyesuaian spasi baris. Baik Anda membuat tayangan slide profesional atau presentasi edukasional, pemformatan teks yang tepat adalah kunci untuk meningkatkan kejelasan dan keterlibatan audiens. Tutorial ini memandu Anda menggunakan Aspose.Slides for .NET untuk menyesuaikan spasi baris dengan lancar.
@@ -137,11 +132,3 @@ Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides
 ## Sumber daya
 - **Dokumentasi**:Jelajahi dokumentasi API terperinci di [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Unduh**:Akses versi terbaru Aspose.Slides untuk .NET dari NuGet atau [Rilis Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

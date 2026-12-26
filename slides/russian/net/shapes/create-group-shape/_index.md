@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание групповых фигур в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET предоставляет комплексные API для создания и управления презентациями PowerPoint программным способом. В этом примере показано, как создать групповую фигуру, добавить в нее несколько прямоугольных фигур, правильно расположить фигуры, добавить рамку и сохранить презентацию. Групповые фигуры необходимы для организации связанных фигур, которые необходимо обрабатывать как единое целое, обеспечивая большую структуру и контроль над элементами презентации.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке
 
@@ -59,11 +47,3 @@ Aspose.Slides для .NET предоставляет комплексные API 
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

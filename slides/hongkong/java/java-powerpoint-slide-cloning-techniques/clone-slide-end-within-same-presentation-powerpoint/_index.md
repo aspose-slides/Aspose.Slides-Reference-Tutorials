@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在同一簡報中複製投影片至結尾
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Slides for Java 是一個付費函式庫，但您可以下載 [免費試�
 您可以從 [Aspose.Slides 支援論壇](https://forum。aspose.com/c/slides/11).
 ### 我可以使用 Aspose.Slides for Java 將簡報轉換為 PDF 嗎？
 是的，Aspose.Slides for Java 支援將簡報轉換為各種格式，包括 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

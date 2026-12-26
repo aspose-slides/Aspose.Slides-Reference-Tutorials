@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj przetwarzanie tekstu w slajdach za pomocą Aspose.Slides Java
 ## Wstęp
 Czy jesteś zmęczony ręczną edycją lub wyodrębnianiem tekstu ze slajdów? Automatyzacja tego procesu może zaoszczędzić czas i zmniejszyć liczbę błędów. Dzięki **Aspose.Slides dla Java**, możesz bez wysiłku ładować prezentacje, przetwarzać fragmenty tekstu w slajdach i wykonywać szereg manipulacji programowo. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides w Javie, aby zwiększyć swoją produktywność.
@@ -125,11 +120,3 @@ O: Tak, należy efektywnie zarządzać pamięcią i dostosowywać ustawienia JVM
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 Skorzystaj z tych zasobów, aby pogłębić swoją wiedzę i rozwinąć umiejętności korzystania z Aspose.Slides dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Grafik Özelleştirmede Ustalaşın: Adım Adım Kılavuzunuz
 
 ## giriiş
@@ -178,11 +173,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint grafikleri oluşturmak, ö
    - Kullanmak `pip install aspose.slides` onu çevrenize eklemek için.
 2. **Bu kütüphaneyi diğer grafik türleriyle birlikte kullanabilir miyim?**
    - Evet, Aspose.Slides çeşitli grafik türlerini destekler; daha fazla ayrıntı için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

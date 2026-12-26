@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tvorba prezentací v Javě pomocí Aspose.Slides: Komplexní průvodce
 
 **Vytvářejte, upravujte a ukládejte prezentace bez problémů pomocí Aspose.Slides pro Javu**
@@ -247,11 +242,3 @@ Pro optimální výkon zvažte následující:
 - Optimalizujte vykreslování tvarů a textu pro velké prezentace.
 
 Zajistěte, aby byl veškerý kód testován v různých prostředích z hlediska kompatibility.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

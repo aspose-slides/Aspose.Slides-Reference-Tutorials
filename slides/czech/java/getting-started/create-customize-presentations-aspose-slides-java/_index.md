@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a upravujte prezentace pomocí Aspose.Slides pro Javu: Průvodce pro začátečníky
 
 ## Zavedení
@@ -207,12 +202,3 @@ A5: Použijte `setTransitionType` metodu na snímcích pro aplikaci různých p�
 - **Dokumentace**: [Aspose.Slides pro referenční příručku Javy](https://reference.aspose.com/slides/java/)
 - **Stáhnout**: [Nejnovější verze](https://releases.aspose.com/slides/java/)
 - **Informace o licenci**: [Získejte licenci](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

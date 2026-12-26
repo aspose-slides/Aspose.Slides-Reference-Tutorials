@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramsorozat animálása PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -187,11 +182,3 @@ A4: Igen, az Aspose.Slides lehetővé teszi a szerveroldali feldolgozást, így 
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose Slides-t](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum - Diák](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la sustitución de fuentes en presentaciones Java con Aspose.Slides
 
 ## Introducción
@@ -180,11 +175,3 @@ A5: La prueba gratuita puede tener ciertas limitaciones de funcionalidad, como m
 - **Prueba gratuita**: [Empieza aquí](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Solicitar uno](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides for Java: Implementing Slide Manipulation
 
 ## Introduction
@@ -38,7 +33,6 @@ Before diving into code, let's cover what you need to set up your environment fo
 ### Required Libraries and Versions
 - **Aspose.Slides for Java**: Ensure you have version 25.4 or later, compatible with JDK16.
   
-
 ### Environment Setup Requirements
 - You should have a Java Development Kit (JDK) installed on your machine (preferably JDK16 to match the library's requirements).
 - An Integrated Development Environment (IDE) like IntelliJ IDEA or Eclipse can be beneficial.
@@ -198,12 +192,3 @@ Throughout this tutorial, we’ve explored the essentials of setting up Aspose.S
 - [Download](https://releases.aspose.com/slides/java/)
 - [Purchase License](https://purchase.aspose.com/buy)
 - [Free Trial](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

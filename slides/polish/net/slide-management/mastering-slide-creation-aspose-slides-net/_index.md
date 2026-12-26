@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia slajdów: dodawanie i dostosowywanie tekstu w slajdach .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -159,11 +154,3 @@ Eksperymentuj z różnymi elementami slajdów, takimi jak obrazy lub wykresy, ko
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).
 - **Pobierać:** Uzyskaj dostęp do najnowszej wersji z [Strona wydań](https://releases.aspose.com/slides/net/).
 - **Zakup i wersja próbna:** Dowiedz się więcej o opcjach licencjonowania i bezpłatnych wersjach próbnych na stronie [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

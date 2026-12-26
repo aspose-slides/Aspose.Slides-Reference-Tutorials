@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Controleer PowerPoint-wachtwoorden met Aspose.Slides voor Java
 
 ## Invoering
@@ -182,11 +177,3 @@ Klaar om te implementeren? Duik in de code en zie het in actie!
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Nu u over de kennis en middelen beschikt, kunt u deze oplossing in uw Java-projecten implementeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

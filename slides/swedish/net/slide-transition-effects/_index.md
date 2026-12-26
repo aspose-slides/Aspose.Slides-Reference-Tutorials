@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Övergångseffekter för bild
-
 
 ## Introduktion:
 
@@ -45,11 +38,3 @@ Lär dig hur du lägger till fantastiska övergångseffekter på dina presentati
 Lär dig hur man ställer in övergångsmorftyp på bilder med Aspose.Slides för .NET. Steg-för-steg-guide med kodexempel. Förbättra dina presentationer nu! 
 ### [Enkla bildövergångar](./simple-slide-transitions/)
 Lär dig hur du förbättrar dina PowerPoint-presentationer med enkla bildövergångar med Aspose.Slides för .NET. Steg-för-steg-guide med källkod. Engagera din publik med fängslande bilder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

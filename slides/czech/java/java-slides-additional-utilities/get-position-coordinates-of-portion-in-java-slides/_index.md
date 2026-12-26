@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání souřadnic pozice části v Java Slides
-
 
 ## Úvod do získávání souřadnic pozice části v Javě Slides
 
@@ -128,11 +121,3 @@ Ano, Aspose.Slides pro Javu podporuje různé formáty souborů PowerPointu, vč
 ### Jak mohu získat další podporu nebo pomoc s Aspose.Slides pro Javu?
 
 Další podporu a zdroje naleznete na webových stránkách Aspose. Nabízejí fóra, dokumentaci a prémiové možnosti podpory pro uživatele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

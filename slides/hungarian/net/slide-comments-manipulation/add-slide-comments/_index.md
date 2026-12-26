@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások hozzáadása a diához
-
 
 A prezentációkezelés világában a diákhoz fűzött megjegyzések lehetősége gyökeresen megváltoztathatja a játékszabályokat. A megjegyzések nemcsak az együttműködést javítják, hanem a diák tartalmának megértését és felülvizsgálatát is segítik. Az Aspose.Slides for .NET hatékony és sokoldalú könyvtárával könnyedén beilleszthet megjegyzéseket a prezentációs diáiba. Ebben a lépésről lépésre bemutatjuk, hogyan adhat hozzá megjegyzéseket egy diákhoz az Aspose.Slides for .NET használatával. Akár tapasztalt fejlesztő, akár újonc a .NET fejlesztés világában, ez az oktatóanyag minden szükséges információt biztosít.
 
@@ -112,11 +105,3 @@ Az Aspose.Slides for .NET integrálásához a .NET alkalmazásodba, tekintsd meg
 ### 5. Kipróbálhatom az Aspose.Slides for .NET-et a vásárlás előtt?
 
 Igen, kipróbálhatja az Aspose.Slides for .NET programot egy ingyenes próbaverzió segítségével. Látogassa meg a [Aspose.Slides ingyenes próbaverzió oldal](https://releases.aspose.com/) hogy elkezdhessük.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

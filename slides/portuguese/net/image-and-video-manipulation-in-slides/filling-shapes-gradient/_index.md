@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie gradientes impressionantes no PowerPoint com Aspose.Slides
 
 ## Introdução
@@ -81,11 +75,3 @@ R: Sim, você pode acessar um teste gratuito [aqui](https://releases.aspose.com/
 A: Procure assistência e interaja com a comunidade sobre [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### P: Posso comprar uma licença temporária para o Aspose.Slides para .NET?
 R: Certamente, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

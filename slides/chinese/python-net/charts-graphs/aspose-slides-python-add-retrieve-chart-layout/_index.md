@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：添加和检索图表布局
 
 视觉效果在演示文稿中吸引注意力和有效传达信息方面起着至关重要的作用。使用 Aspose.Slides for Python，您可以以编程方式将复杂的图表添加到幻灯片中，并无缝获取其布局尺寸。本教程将指导您使用 Aspose.Slides 添加和管理图表布局，让您轻松创建引人入胜的演示文稿。
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

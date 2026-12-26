@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas de fórmulas de celdas de datos de gráficos en Java
-
 
 ## Introducción a las fórmulas de celdas de datos de gráficos en Aspose.Slides para Java
 
@@ -130,11 +123,3 @@ Sí, puede utilizar varios tipos de fórmulas, incluidas operaciones matemática
 ### ¿Cómo cambio el tipo de gráfico?
 
 Puede cambiar el tipo de gráfico mediante el uso de `setChartType` método en el `IChart` objeto y especificando el deseado `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

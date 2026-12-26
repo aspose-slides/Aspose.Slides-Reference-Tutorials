@@ -64,11 +64,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握在 .NET 演示文稿中使用 Aspose.Slides for Java 的图表自定义
 
 ## 介绍
@@ -244,17 +239,8 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Set_GapWidth.pptx", SaveFormat.Pptx);
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何在 .NET 中使用 Aspose.Slides 创建基于百分比的堆积柱形图](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [使用 Aspose.Slides .NET 进行图表系列创建与操作的高级指南](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [使用 Aspose.Slides .NET 清除特定图表系列的数据点](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

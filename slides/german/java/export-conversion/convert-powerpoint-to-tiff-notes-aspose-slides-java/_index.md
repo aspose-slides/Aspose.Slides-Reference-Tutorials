@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint mit Notizen in TIFF mithilfe von Aspose.Slides in Java
 
 ## Einführung
@@ -112,11 +107,3 @@ try {
     // Speichern Sie die Präsentation im TIFF-Format mit benutzerdefinierten Optionen
     pres.save(dir + "TestNotes_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

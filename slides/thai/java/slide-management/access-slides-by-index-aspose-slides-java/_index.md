@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงสไลด์โดยใช้ดัชนีใน Java: คู่มือฉบับสมบูรณ์ในการใช้ Aspose.Slides
 
 ## วิธีการเข้าถึงสไลด์โดยใช้ดัชนีใน Java โดยใช้ Aspose.Slides
@@ -153,11 +148,3 @@ try {
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Java วันนี้และใช้ประโยชน์จากพลังของการจัดการการนำเสนอแบบโปรแกรม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

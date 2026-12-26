@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить надстрочный текст в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **Бесплатная пробная версия**: Протестируйте функции бесплатно, используя пробную версию, доступную на [Релизы](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Запросите временный доступ, если необходимо [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и ищите помощь по [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

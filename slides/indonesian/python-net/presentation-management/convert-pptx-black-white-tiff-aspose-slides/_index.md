@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah PowerPoint menjadi TIFF Hitam Putih Menggunakan Aspose.Slides untuk Python: Panduan Lengkap
 ## Perkenalan
 Kesulitan mengonversi presentasi PowerPoint yang berwarna-warni menjadi gambar TIFF hitam putih? Tutorial ini akan memandu Anda menggunakan pustaka Aspose.Slides yang canggih untuk Python. Baik tujuan Anda adalah menghemat ruang penyimpanan atau memenuhi persyaratan pencetakan tertentu, fitur ini dapat menjadi pengubah permainan.
@@ -104,11 +99,3 @@ Anda kini telah menguasai cara mengonversi file PowerPoint menjadi gambar TIFF h
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 Siap memulai perjalanan konversi Anda? Terapkan solusi ini hari ini dan rasakan manfaatnya secara langsung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

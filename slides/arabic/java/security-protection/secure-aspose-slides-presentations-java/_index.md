@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تأمين عروض Aspose.Slides التقديمية باستخدام الحماية ضد الكتابة باستخدام Java
 
 أهلاً بكم في هذا الدليل الشامل حول تأمين عروضكم التقديمية باستخدام مكتبة Aspose.Slides القوية في جافا! سنتناول اليوم إعداد المجلدات، وإنشاء كائنات العروض التقديمية، وتطبيق كلمات مرور للحماية من الكتابة، وحفظ عروضكم التقديمية بأمان. سواءً كنتم مطورين محترفين أو مبتدئين، سيزودكم هذا البرنامج التعليمي بالمهارات الأساسية لحماية المعلومات الحساسة في عروضكم التقديمية.
@@ -170,11 +165,3 @@ A1: إنها مكتبة قوية تسمح لك بإنشاء العروض الت�
 - **شراء الترخيص**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

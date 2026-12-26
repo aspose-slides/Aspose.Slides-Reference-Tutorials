@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So entfernen Sie Hyperlinks aus Folien mit Aspose.Slides .NET
-
 
 In der Welt professioneller Präsentationen ist es unerlässlich, dass Ihre Folien ordentlich und übersichtlich aussehen. Hyperlinks sind ein häufiges Element, das Folien oft überladen. Ob Hyperlinks zu Websites, Dokumenten oder anderen Folien in Ihrer Präsentation – für ein klareres und übersichtlicheres Erscheinungsbild möchten Sie diese möglicherweise entfernen. Mit Aspose.Slides für .NET gelingt Ihnen das ganz einfach. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch den Prozess zum Entfernen von Hyperlinks aus Folien mit Aspose.Slides für .NET.
 
@@ -92,11 +85,3 @@ Ja, Aspose.Slides für .NET bietet eine breite Palette an Funktionen, darunter d
 
 ### Ist technischer Support für Aspose.Slides für .NET verfügbar?
 Ja, Sie können technischen Support anfordern und sich mit der Aspose-Community austauschen auf der [Aspose-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

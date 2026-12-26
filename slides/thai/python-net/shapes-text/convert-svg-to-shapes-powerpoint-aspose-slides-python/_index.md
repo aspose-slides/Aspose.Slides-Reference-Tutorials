@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลงรูปภาพ SVG เป็นรูปร่างใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ A5: จำกัดการใช้หน่วยความจำด้ว�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีผ่านทาง [หน้าทดลองใช้งานฟรี](https://releases-aspose.com/slides/python-net/).
 - **ใบอนุญาตชั่วคราว**:สมัครขอเวลาเพิ่มเติมได้ทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาและรับความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

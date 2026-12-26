@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وتنسيق الجداول ذات الحدود في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -167,11 +162,3 @@ A5: نعم، يمكنك ضبط العرض الفردي باستخدام `border_
 - **شراء**:تأمين الترخيص من خلال [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: اختبار الميزات مع [رخصة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**:الحصول على مؤقت
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 存取和修改 PowerPoint 自訂屬性
 
 ## 介紹
@@ -175,11 +170,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/UpdatedProperties.pptx", SaveFormat.P
 - **文件**： [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)
 - **下載**：從取得最新版本 [Aspose.Slides 發布](https://releases.aspose.com/slides/java/)
 - **購買**：購買許可證 [Aspose 購買](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

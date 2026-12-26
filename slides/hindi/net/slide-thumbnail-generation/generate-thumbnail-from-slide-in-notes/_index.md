@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट्स में स्लाइड से थंबनेल उत्पन्न करें
-
 
 आधुनिक प्रस्तुतियों की दुनिया में, दृश्य सामग्री राजा है। प्रभावी संचार के लिए आकर्षक स्लाइड बनाना आवश्यक है। अपनी प्रस्तुतियों को बेहतर बनाने का एक तरीका स्लाइड से थंबनेल बनाना है, खासकर जब आप विशिष्ट विवरणों पर जोर देना चाहते हैं या एक सिंहावलोकन साझा करना चाहते हैं। Aspose.Slides for .NET एक शक्तिशाली उपकरण है जो आपको इसे सहजता से प्राप्त करने में मदद कर सकता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके प्रस्तुति के नोट्स अनुभाग में स्लाइड से थंबनेल बनाने की प्रक्रिया के बारे में बताएंगे।
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### मुझे Aspose.Slides for .NET के संबंध में समर्थन या अतिरिक्त सहायता कहां मिल सकती है?
 आप सहायता पा सकते हैं और Aspose समुदाय के साथ जुड़ सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'te Aspose.Slides for .NET ile Bir Grafik Serisini Nasıl Canlandırabilirsiniz
 
 ## giriiş
@@ -187,11 +182,3 @@ S5: Grafik nesnesi referanslarınızı doğrulayın ve tüm animasyonların uygu
 - **Ücretsiz Deneme**: [Aspose Slaytlarını deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum - Slaytlar](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

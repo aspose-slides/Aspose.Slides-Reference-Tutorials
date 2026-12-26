@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιστροφή κειμένου στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ presentation.save(dataDir + "RotateText_out.pptx", SaveFormat.Pptx);
 Για λεπτομερή τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/)Μπορείτε επίσης να λάβετε υποστήριξη από την κοινότητα στη διεύθυνση [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Slides;
 Μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/) για την αξιολόγηση του Aspose.Slides χωρίς περιορισμούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

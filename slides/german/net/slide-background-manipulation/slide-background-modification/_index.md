@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Änderung des Folienhintergrunds in Aspose.Slides
-
 
 Bei der Erstellung visuell ansprechender Präsentationen spielt der Hintergrund eine entscheidende Rolle. Mit Aspose.Slides für .NET können Sie Folienhintergründe ganz einfach anpassen. In diesem Tutorial erfahren Sie, wie Sie Folienhintergründe mit Aspose.Slides für .NET anpassen. 
 
@@ -131,12 +124,3 @@ Aspose.Slides für .NET bietet eine breite Palette an Funktionen, darunter die E
 ### 5. Kann ich Folienhintergründe für mehrere Folien einer Präsentation anpassen?
 
 Ja, Sie können die Folienhintergründe für jede Folie einer Präsentation mit Aspose.Slides für .NET ändern. Wählen Sie einfach die Folie aus, die Sie anpassen möchten, und befolgen Sie die Schritte in diesem Tutorial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

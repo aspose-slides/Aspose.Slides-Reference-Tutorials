@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea MathShapes in PowerPoint con Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -174,11 +169,3 @@ A5: Ottimizzare l'utilizzo delle risorse gestendo efficacemente la memoria e val
 - **Prova gratuita**: [Prove gratuite di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

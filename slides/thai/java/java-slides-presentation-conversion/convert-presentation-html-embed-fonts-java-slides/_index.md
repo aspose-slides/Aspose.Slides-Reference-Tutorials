@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงงานนำเสนอเป็น HTML ด้วยการฝังฟอนต์ทั้งหมดในสไลด์ Java
-
 
 ## บทนำสู่การแปลงงานนำเสนอเป็น HTML ด้วยการฝังฟอนต์ทั้งหมดในสไลด์ Java
 
@@ -116,11 +109,3 @@ finally
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 คุณสามารถเข้าถึงเอกสารและทรัพยากรที่ครอบคลุมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ [การอ้างอิง API ของ Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

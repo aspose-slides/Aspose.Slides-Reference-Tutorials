@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta intervallo dati in Java Slides
-
 
 ## Introduzione all'impostazione dell'intervallo di dati in Java Slides
 
@@ -105,11 +98,3 @@ Sì, Aspose.Slides per Java è adatto sia per uso personale che commerciale. Off
 ### Dove posso trovare ulteriore documentazione ed esempi per Aspose.Slides per Java?
 
 È possibile trovare un'ampia documentazione ed esempi per Aspose.Slides per Java sul sito web della documentazione di Aspose: [Riferimenti API di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

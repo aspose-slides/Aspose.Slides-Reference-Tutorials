@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose Kullanarak PowerPoint'te Taslak Şekiller Nasıl Oluşturulur. Slaytlar
 
 ## giriiş
@@ -156,11 +151,3 @@ Daha sonra slaytlarınızı daha ilgi çekici hale getirmek için animasyonlar v
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides ile ilgili anlayışınızı ve yeteneklerinizi derinleştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

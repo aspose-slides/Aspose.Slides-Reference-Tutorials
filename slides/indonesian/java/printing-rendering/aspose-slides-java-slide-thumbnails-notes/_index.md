@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Thumbnail Slide dengan Catatan Menggunakan Aspose.Slides Java
 ## Pencetakan & Rendering
 ### Panduan Langkah demi Langkah
@@ -159,11 +154,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menggu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih rinci saat Anda mulai menerapkan Aspose.Slides dalam proyek Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

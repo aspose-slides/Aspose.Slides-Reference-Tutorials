@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassade egenskaper i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -174,11 +169,3 @@ Redo att prova själv? Följ vår steg-för-steg-guide för att börja hantera a
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

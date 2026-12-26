@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hanterar teckensnitt i PowerPoint med hjälp av Aspose.Slides för .NET
 ## Guide för formatering och stilar
 
@@ -157,11 +152,3 @@ Redo att ta nästa steg? Implementera dessa tekniker i dina projekt och utforska
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Nu när du har alla verktyg och kunskaper kan du börja implementera Aspose.Slides i dina .NET-applikationer för att effektivisera typsnittshanteringen i PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

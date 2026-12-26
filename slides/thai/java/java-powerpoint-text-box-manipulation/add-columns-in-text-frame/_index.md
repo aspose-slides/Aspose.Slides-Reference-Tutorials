@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอลัมน์ใน Text Frame โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 เอกสารรายละเอียดมีให้ [ที่นี่](https://reference-aspose.com/slides/java/).
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 คุณสามารถขอความช่วยเหลือจากชุมชนได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare l'evidenziazione del testo in PowerPoint con Aspose.Slides: una guida Python
 
 ## Introduzione
@@ -157,11 +152,3 @@ A: Assicurarsi che le opzioni di ricerca siano impostate correttamente e che il 
 - **Prova gratuita**: [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto per Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

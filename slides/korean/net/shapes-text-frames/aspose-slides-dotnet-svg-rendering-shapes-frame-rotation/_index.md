@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 SVG로 모양 렌더링: 프레임 크기 및 회전 가이드
 
 ## 소개
@@ -160,11 +155,3 @@ Aspose.Slides의 더 많은 기능을 살펴보거나 프로젝트에 통합해 
 - [무료 체험판](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

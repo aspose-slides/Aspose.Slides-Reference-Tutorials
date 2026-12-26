@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование и анимация диаграмм в Aspose.Slides
-
 
 Создание убедительных презентаций с динамическими диаграммами и анимацией может значительно усилить воздействие вашего сообщения. Aspose.Slides для .NET позволяет вам достичь именно этого. В этом руководстве мы проведем вас через процесс анимации и форматирования диаграмм с помощью Aspose.Slides для .NET. Мы разобьем шаги на управляемые разделы, чтобы вы полностью усвоили концепцию.
 
@@ -179,13 +172,3 @@ Aspose.Slides для .NET предоставляет мощные инструм
 ### 5. Где я могу получить поддержку или задать вопросы по Aspose.Slides для .NET?
 
 Для получения поддержки и вопросов посетите форум Aspose.Slides по адресу [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

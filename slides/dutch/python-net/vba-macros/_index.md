@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA-macrobeheerhandleidingen voor Aspose.Slides Python
 
 Leer VBA-macroverwerking met onze gedetailleerde Aspose.Slides-tutorials voor Python-ontwikkelaars. Deze uitgebreide handleidingen laten zien hoe je VBA-projecten en macro's in PowerPoint-presentaties programmatisch kunt extraheren, bewaren, wijzigen en beheren. Elke tutorial bevat werkende Python-codevoorbeelden voor veelvoorkomende scenario's voor macrobeheer, waarmee je applicaties kunt bouwen die presentaties met automatiseringscode effectief kunnen verwerken en tegelijkertijd de juiste beveiligingsmaatregelen kunnen handhaven.
@@ -35,11 +30,3 @@ Leer hoe je VBA-macro's uit PowerPoint-presentaties verwijdert met Aspose.Slides
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

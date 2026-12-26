@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में आकृतियाँ कैसे बनाएँ और प्रारूपित करें
 
 **Aspose.Slides for Java के साथ मास्टर प्रेजेंटेशन ऑटोमेशन: कुशलतापूर्वक निर्देशिकाएँ बनाएँ, प्रेजेंटेशन को इंस्टेंटिएट करें, और व्यावसायिक रूप से स्वरूपित दीर्घवृत्त आकार जोड़ें**
@@ -213,11 +208,3 @@ Aspose.Slides का उपयोग करते समय, प्रदर्�
 - "Aspose.Slides for Java"
 - "जावा में निर्देशिकाएँ बनाएँ"
 - "Aspose.Slides के साथ आकृतियों को प्रारूपित करें"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

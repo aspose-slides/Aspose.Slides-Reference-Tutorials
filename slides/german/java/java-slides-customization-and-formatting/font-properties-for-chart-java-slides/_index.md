@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schrifteigenschaften für Diagramme in Java-Folien
-
 
 ## Einführung in die Schrifteigenschaften für Diagramme in Java-Folien
 
@@ -110,11 +103,3 @@ Ja, Sie können den Schriftstil ändern. Verwenden Sie `chart.getTextFormat().ge
 ### Wie passe ich die Schrifteigenschaften für bestimmte Diagrammelemente an?
 
 Um die Schrifteigenschaften für bestimmte Diagrammelemente wie Achsenbeschriftungen oder Legendentext anzupassen, können Sie auf diese Elemente zugreifen und ihre Schrifteigenschaften mit ähnlichen Methoden wie oben gezeigt festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

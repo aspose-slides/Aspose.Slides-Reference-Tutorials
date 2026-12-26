@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Java: gestire e ottimizzare le presentazioni PowerPoint
 
 ## Introduzione
@@ -213,11 +208,3 @@ Esplora funzionalità più avanzate immergendoti in [Documentazione di Aspose.Sl
 
 1. **D: Come gestisco le eccezioni quando lavoro con Aspose.Slides?**
    - A: Utilizzare i blocchi try-catch-finally per gestire le eccezioni e garantire che le risorse vengano eliminate correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

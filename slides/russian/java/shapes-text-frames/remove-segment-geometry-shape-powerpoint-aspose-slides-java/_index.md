@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить сегмент из геометрических фигур в PowerPoint с помощью Aspose.Slides для Java
 ## Введение
 Создание визуально привлекательных презентаций имеет важное значение, независимо от того, представляете ли вы идею или читаете лекцию. Но что происходит, когда формы на ваших слайдах требуют точной корректировки? Это руководство проведет вас через удаление определенных сегментов из геометрических фигур с помощью Aspose.Slides для Java. Идеально подходящая как для дизайнеров презентаций, так и для разработчиков программного обеспечения, эта функция обеспечивает детальный контроль над манипуляцией формами.
@@ -124,11 +119,3 @@ A: Конечно. Купите или получите временную ли�
 - **Бесплатная пробная версия**: [Бесплатные загрузки Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة حدود مستديرة إلى مخططات PowerPoint باستخدام Aspose.Slides .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -174,11 +169,3 @@ using (Presentation presentation = new Presentation())
 - **نسخة تجريبية مجانية**: [البدء](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

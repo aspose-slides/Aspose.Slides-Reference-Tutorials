@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de marco de texto efectivo en PowerPoint con Java
 
 ## Introducción
@@ -80,11 +74,3 @@ De hecho, Aspose.Slides para Java admite la exportación de presentaciones a for
 Sí, puedes aplicar animaciones a marcos de texto y otros elementos dentro de tus presentaciones de PowerPoint usando Aspose.Slides para Java.
 ### ¿Hay soporte técnico disponible para Aspose.Slides para Java?
 Sí, el soporte técnico para Aspose.Slides para Java está disponible a través de [foro](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szülő megjegyzések hozzáadása diához az Aspose.Slides használatával
-
 
 Szeretnéd interaktív funkciókkal gazdagítani PowerPoint prezentációidat? Az Aspose.Slides for .NET lehetővé teszi megjegyzések és válaszok beillesztését, dinamikus és lebilincselő élményt teremtve a közönséged számára. Ebben a lépésről lépésre bemutató útmutatóban bemutatjuk, hogyan adhatsz hozzá szülő megjegyzéseket a diákhoz az Aspose.Slides for .NET segítségével. Merüljünk el benne, és fedezzük fel ezt az izgalmas funkciót.
 
@@ -168,11 +161,3 @@ Az Aspose.Slides for .NET úgy lett kialakítva, hogy a PowerPoint számos verzi
 
 ### Vannak licencelési lehetőségek az Aspose.Slides for .NET-hez?
 Igen, az Aspose weboldalán megtekintheti a licencelési lehetőségeket, beleértve az ideiglenes licenceket is. [itt](https://purchase.aspose.com/buy) vagy próbálja ki az ingyenes próbaverziót [itt](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

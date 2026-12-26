@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 格式化椭圆形状教程
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides 确保与各种 PowerPoint 版本兼容，包括最新版本。请
 向社区寻求帮助 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
 ### 是否有直接购买 Aspose.Slides for .NET 的选项？
 是的，您可以直接购买图书馆 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

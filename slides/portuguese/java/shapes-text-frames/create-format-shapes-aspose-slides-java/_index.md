@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e formatar formas em Java usando Aspose.Slides
 
 **Domine a automação de apresentações com Aspose.Slides para Java: crie diretórios com eficiência, instancie apresentações e adicione formas de elipse com formato profissional**
@@ -213,11 +208,3 @@ Seguindo este tutorial, você aprendeu a configurar o Aspose.Slides para Java, c
 - "Aspose.Slides para Java"
 - "Criar diretórios em Java"
 - "Formatar formas com Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

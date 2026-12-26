@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos de funil no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -179,11 +174,3 @@ Parabéns por criar um gráfico de funil com o Aspose.Slides para Python! Você 
 - **Licença de compra**: [Comprar agora](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Comece com um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar acesso temporário](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

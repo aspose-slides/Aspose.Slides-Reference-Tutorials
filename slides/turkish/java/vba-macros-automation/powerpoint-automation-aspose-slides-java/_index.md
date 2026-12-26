@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını Otomatikleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ C: Evet, Aspose.Slides PDF, ODP ve daha fazlası dahil olmak üzere çeşitli su
 
 **S4: Sorunlarla karşılaşırsam nasıl yardım alabilirim?**
 A: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

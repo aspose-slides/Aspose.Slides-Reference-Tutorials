@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj tworzenie slajdów programu PowerPoint z tekstem cienia wewnętrznego za pomocą Aspose.Slides .NET
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji jest niezbędne, zwłaszcza gdy chcesz, aby Twoje slajdy się wyróżniały. Dodanie wyrafinowanych efektów tekstowych, takich jak cienie wewnętrzne, może znacznie poprawić atrakcyjność wizualną Twoich slajdów. Ten samouczek przeprowadzi Cię przez proces tworzenia slajdu programu PowerPoint przy użyciu Aspose.Slides dla .NET i stosowania imponującego efektu cienia wewnętrznego do tekstu.
@@ -152,11 +147,3 @@ A4: Oczywiście. Możesz tworzyć skrypty slajdów i dynamicznie stosować efekt
 
 **P5: Jak mogę zakupić licencję na funkcje rozszerzone?**
 A5: Odwiedź [strona zakupu](https://purchase.aspose.com/buy) aby zapoznać się z opcjami licencjonowania odpowiadającymi Twoim potrzebom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tự động hóa và macro VBA PowerPoint cho Aspose.Slides Java
 
 Tự động hóa bản trình bày chuyên nghiệp với hướng dẫn Aspose.Slides của chúng tôi về VBA và xử lý macro trong Java. Những hướng dẫn toàn diện này trình bày cách làm việc với các macro hiện có, triển khai tự động hóa bản trình bày, tạo chuỗi theo kịch bản và kiểm soát hành vi PowerPoint theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java chi tiết cho các tình huống tự động hóa phổ biến, giúp bạn xây dựng các ứng dụng có thể tận dụng tự động hóa PowerPoint hiện có đồng thời mở rộng khả năng vượt ra ngoài các giới hạn của PowerPoint gốc.
@@ -50,11 +45,3 @@ Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint với A
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

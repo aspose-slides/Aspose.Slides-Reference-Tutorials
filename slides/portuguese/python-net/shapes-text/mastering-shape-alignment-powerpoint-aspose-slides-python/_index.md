@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alinhamento de formas mestre no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -236,11 +231,3 @@ R: Sim, você pode alinhar formas verticalmente ou horizontalmente, individualme
 
 **Q3: Existe uma versão gratuita disponível?**
 R: O Aspose.Slides oferece uma licença de teste gratuita para explorar seus recursos. Para uso a longo prazo, é recomendável adquirir uma licença.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

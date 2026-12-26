@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να μορφοποιήσετε σχήματα σε Java χρησιμοποιώντας το Aspose.Slides
 
 **Master Automation Presentation με το Aspose.Slides για Java: Αποτελεσματική δημιουργία καταλόγων, δημιουργία παρουσιάσεων και προσθήκη επαγγελματικά μορφοποιημένων σχημάτων έλλειψης**
@@ -213,11 +208,3 @@ public class AddAndFormatEllipse {
 - "Aspose.Slides για Java"
 - "Δημιουργία καταλόγων σε Java"
 - "Μορφοποίηση σχημάτων με το Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

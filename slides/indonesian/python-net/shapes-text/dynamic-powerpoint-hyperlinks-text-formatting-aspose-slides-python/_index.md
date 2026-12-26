@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Hyperlink dan Memformat Teks di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -216,11 +211,3 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah menerapkan solusi in
    - Ya, Anda dapat menerapkan hyperlink ke berbagai elemen teks dalam PowerPoint menggunakan Aspose.Slides.
 3. **Apa saja masalah umum saat menyiapkan Aspose.Slides untuk Python?**
    - Pastikan Anda memiliki versi Python yang benar dan semua dependensi terinstal dengan benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

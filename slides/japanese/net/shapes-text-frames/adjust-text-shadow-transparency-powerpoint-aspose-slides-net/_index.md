@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint のテキストの影の透明度を調整する方法
 
 ## 導入
@@ -36,7 +31,6 @@
 - Visual Studio などの C# をサポートする開発環境。
 - プロジェクトのニーズに応じて、.NET Core または .NET Framework を選択します。
   
-
 ### 知識の前提条件
 - C# プログラミングとオブジェクト指向の原則に関する基本的な理解。
 - プログラムで PowerPoint ファイルを操作した経験があれば有利ですが、必須ではありません。
@@ -83,11 +77,3 @@ Aspose.Slides for .NET を使用して PowerPoint ファイルを読み込みま
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

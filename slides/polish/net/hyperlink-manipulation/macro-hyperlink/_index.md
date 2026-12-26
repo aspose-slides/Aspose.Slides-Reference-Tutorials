@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić makro hiperłącza kliknięcia w Aspose.Slides dla .NET
-
 
 W świecie nowoczesnego rozwoju oprogramowania tworzenie dynamicznych i interaktywnych prezentacji jest kluczowym aspektem. Aspose.Slides for .NET to potężna biblioteka, która umożliwia bezproblemową pracę z prezentacjami. Niezależnie od tego, czy tworzysz prezentację biznesową, czy edukacyjny pokaz slajdów, możliwość ustawiania kliknięć makro hiperłączy może znacznie poprawić wrażenia użytkownika. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces ustawiania kliknięcia makro hiperłącza za pomocą Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Tak, możesz dostosować wygląd Autokształtu, zmieniając jego właściwości,
 
 ### Gdzie mogę uzyskać pomoc lub wsparcie dotyczące Aspose.Slides dla .NET?
 Jeśli napotkasz problemy lub będziesz mieć pytania, możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

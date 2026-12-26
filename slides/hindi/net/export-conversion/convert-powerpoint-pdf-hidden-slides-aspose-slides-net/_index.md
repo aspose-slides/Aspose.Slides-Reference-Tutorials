@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ छिपी हुई स्लाइडों सहित PowerPoint को PDF में बदलें
 
 ## परिचय
@@ -153,11 +148,3 @@ PdfOptions को अनुकूलित करके और Aspose.Slides द
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही इस समाधान को लागू करने का प्रयास करें और अपनी प्रस्तुति प्रबंधन प्रक्रिया को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

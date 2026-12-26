@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte převod PowerPointu do animovaného GIFu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -139,11 +134,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Slides nebo integrace 
 - **Stáhnout:** [Vydání Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Nákup a licencování:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy), [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

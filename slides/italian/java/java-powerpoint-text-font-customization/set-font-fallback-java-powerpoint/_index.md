@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il fallback dei caratteri in Java PowerPoint
 
 ## Introduzione
@@ -61,11 +55,3 @@ Sì, Aspose.Slides per Java è compatibile con i più diffusi IDE Java come Inte
 Sì, le licenze temporanee per i prodotti Aspose possono essere ottenute da [Qui](https://purchase.aspose.com/temporary-license/).
 ### Dove posso trovare supporto per Aspose.Slides per Java?
 Per supporto relativo ad Aspose.Slides per Java, visitare il sito [Forum di Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

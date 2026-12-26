@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y configurar diapositivas con Aspose.Slides para .NET
 
 ## Introducción
@@ -209,11 +204,3 @@ En este tutorial, hemos explorado cómo crear y configurar diapositivas con Aspo
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 No dudes en contactarnos en el foro de Aspose si tienes más preguntas o te encuentras con algún desafío específico. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

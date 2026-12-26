@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट छाया पारदर्शिता को कैसे समायोजित करें
 
 ## परिचय
@@ -36,7 +31,6 @@
 - C# का समर्थन करने वाला विकास वातावरण, जैसे कि Visual Studio.
 - .NET कोर या .NET फ्रेमवर्क, आपकी परियोजना की आवश्यकताओं पर निर्भर करता है।
   
-
 ### ज्ञान पूर्वापेक्षाएँ
 - C# प्रोग्रामिंग और ऑब्जेक्ट-ओरिएंटेड सिद्धांतों की बुनियादी समझ।
 - पावरपॉइंट फाइलों के साथ प्रोग्रामेटिक रूप से काम करने का अनुभव लाभदायक है, लेकिन अनिवार्य नहीं है।
@@ -83,11 +77,3 @@ Aspose.Slides की सभी सुविधाओं तक पहुंच�
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

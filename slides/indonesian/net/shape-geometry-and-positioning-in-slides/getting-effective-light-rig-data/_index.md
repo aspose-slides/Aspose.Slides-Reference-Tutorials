@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Data Peralatan Ringan yang Efektif dengan Aspose.Slides
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/net/).
 Kunjungi forum dukungan [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides for .NET?
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

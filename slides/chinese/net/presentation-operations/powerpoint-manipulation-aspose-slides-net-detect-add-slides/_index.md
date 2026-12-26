@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 文件管理：检测格式并轻松添加幻灯片
 
 ## 介绍
@@ -198,11 +193,3 @@ Aspose.Slides for .NET 提供多种应用程序：
 - **支持：** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 有了这份全面的指南，您就能在项目中充分运用 Aspose.Slides for .NET。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

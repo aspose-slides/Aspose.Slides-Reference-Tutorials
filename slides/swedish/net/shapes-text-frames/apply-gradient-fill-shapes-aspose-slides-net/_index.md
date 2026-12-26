@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här använder du gradientfyllning på former med Aspose.Slides för .NET
 
 Att skapa visuellt tilltalande presentationer är avgörande i dagens digitala landskap. Oavsett om du förbereder bilder för affärsmöten eller utbildningsändamål kan du genom att lägga till gradientfyllningar ta dina PowerPoint-former från vanliga till extraordinära. Den här omfattande guiden guidar dig genom att använda Aspose.Slides för .NET för att tillämpa en gradientfyllning på en ellipsform i en PowerPoint-presentation.
@@ -156,11 +151,3 @@ Du har nu lärt dig hur du använder gradientfyllningar på former i PowerPoint-
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att skapa fantastiska presentationer idag genom att utnyttja kraften i Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

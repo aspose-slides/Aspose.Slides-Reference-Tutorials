@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische PieOfPie-diagrammen maken in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ Klaar om je presentatievaardigheden te verbeteren? Implementeer deze oplossingen
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip te verdiepen en je mogelijkheden met Aspose.Slides uit te breiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

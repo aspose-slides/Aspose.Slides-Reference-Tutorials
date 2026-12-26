@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera textramar för bild i Python: Bemästra Aspose.Slides för autoanpassning och anpassning
 
 ## Introduktion
@@ -172,11 +167,3 @@ Vi har utforskat hur Aspose.Slides för Python kan automatisera justeringar av t
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Få en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

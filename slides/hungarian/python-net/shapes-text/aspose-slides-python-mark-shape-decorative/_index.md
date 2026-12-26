@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok díszítőként való megjelölése az Aspose.Slides Pythonhoz programban: Átfogó útmutató
 
 prezentációk gyors tempójú világában kulcsfontosságú, hogy minden részlet felett kontroll alatt tudd tartani magad. Akár konferenciára, akár csapatmegbeszélésre készítesz diákat, a vizuálisan vonzó tartalom mindent megváltoztathat. A prezentációtervezés egyik gyakran figyelmen kívül hagyott, de hatékony funkciója bizonyos alakzatok megjelölése dekoratívként. Ez az oktatóanyag végigvezet az Aspose.Slides Pythonhoz való használatán, amellyel zökkenőmentesen hozhatsz létre és jelölhetsz meg alakzatokat dekoratívként, javítva a diák esztétikáját anélkül, hogy megváltoztatnád azok alapvető funkcióit.
@@ -138,11 +133,3 @@ Megtanultad, hogyan használhatod az Aspose.Slides Pythonhoz való használatát
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag átfogó képet adott az alakzatok díszítőelemként való megjelöléséről az Aspose.Slides for Python használatával. Próbáld ki, és nézd meg, hogyan teheted még jobbá a prezentációidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

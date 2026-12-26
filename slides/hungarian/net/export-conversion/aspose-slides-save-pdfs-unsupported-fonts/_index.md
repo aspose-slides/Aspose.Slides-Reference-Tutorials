@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nem támogatott betűtípusok kezelése prezentációk PDF formátumban történő mentésekor az Aspose.Slides .NET segítségével
 ## Bevezetés
 mai digitális világban a prezentációk kulcsfontosságúak az ötletek hatékony közvetítéséhez. Azonban gyakori kihívás merül fel a prezentációk PDF formátumba exportálásakor a nem támogatott betűtípusok miatt. Ezek a problémák formázási következetlenségekhez vezethetnek, amelyek befolyásolják a tartalom olvashatóságát. Ez az oktatóanyag bemutatja, hogyan lehet ezt a problémát az Aspose.Slides .NET használatával megoldani a következő használatával: `PdfOptions.RasterizeUnsupportedFontStyles` tulajdonság, biztosítva, hogy a nem támogatott betűtípusok bitképekként raszterezzenek a kapott PDF-ben.
@@ -120,11 +115,3 @@ Készen állsz a megoldás bevezetésére? Próbáld ki még ma a projektjeidben
 - **Ingyenes próbaverzió**: [Próbálja ki az ingyenes próbaverziót](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

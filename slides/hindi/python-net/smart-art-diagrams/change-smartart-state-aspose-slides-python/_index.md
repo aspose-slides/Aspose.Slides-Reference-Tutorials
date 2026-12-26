@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में स्मार्टआर्ट स्थिति कैसे बदलें
 
 ## परिचय
@@ -172,11 +167,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_state_out.pptx")
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

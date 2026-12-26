@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire du texte des nœuds SmartArt avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ Pour améliorer davantage votre application, envisagez d'explorer des fonctionna
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous êtes désormais équipé pour automatiser l'extraction de texte des nœuds SmartArt dans vos présentations PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

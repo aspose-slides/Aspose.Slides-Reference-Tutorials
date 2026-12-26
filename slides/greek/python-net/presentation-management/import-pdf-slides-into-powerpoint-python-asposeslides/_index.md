@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εισαγάγετε διαφάνειες PDF στο PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ with slides.Presentation() as pres:
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν χρήσιμος. Εάν έχετε περαιτέρω ερωτήσεις, μη διστάσετε να εξερευνήσετε τους πόρους ή να επικοινωνήσετε με την κοινότητα Aspose στο φόρουμ υποστήριξής τους. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

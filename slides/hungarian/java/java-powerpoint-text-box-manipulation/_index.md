@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint szövegdoboz-manipuláció
 
 ## Bevezetés
@@ -60,11 +54,3 @@ Tanuld meg, hogyan szabhatod testre a szövegkeretek elforgatási szögeit Java 
 Tanuld meg, hogyan alkalmazhatsz felsorolásjeles kitöltési formátumokat Java PowerPointban az Aspose.Slides for Java segítségével. Sajátítsd el a felsorolásjelek stílusát és tedd még vonzóbbá a prezentációidat.
 ### [Effektus szövegdoboz bekezdés Java PowerPointban](./effect-text-box-paragraph-java-powerpoint/)
 Ismerd meg, hogyan fokozhatod a PowerPoint prezentációidat dinamikus szövegeffektusokkal Java nyelven az Aspose.Slides segítségével a zökkenőmentes integráció és testreszabás érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

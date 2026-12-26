@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพขนาดย่อของสไลด์ด้วย Aspose.Slides สำหรับ .NET
-
 
 ในโลกของการนำเสนอแบบดิจิทัล การสร้างภาพสไลด์ขนาดย่อที่ดึงดูดใจและให้ข้อมูลถือเป็นส่วนสำคัญในการดึงดูดความสนใจของผู้ชม Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสร้างภาพสไลด์ขนาดย่อจากสไลด์ในแอปพลิเคชัน .NET ของคุณได้ ในคู่มือทีละขั้นตอนนี้ เราจะแสดงให้คุณเห็นว่าจะบรรลุเป้าหมายนี้ได้อย่างไรด้วย Aspose.Slides สำหรับ .NET
 
@@ -114,12 +107,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้กระบวนก
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้อย่างไรหากพบปัญหาหรือมีคำถาม?
 คุณสามารถขอความช่วยเหลือและเข้าร่วมการสนทนาบนฟอรัมสนับสนุนชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

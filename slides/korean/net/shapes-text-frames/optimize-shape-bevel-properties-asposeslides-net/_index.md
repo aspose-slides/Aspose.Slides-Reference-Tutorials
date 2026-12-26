@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 셰이프 베벨 속성을 검색하고 최적화하는 방법
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides의 추가 기능을 살펴보고 프레젠테이션을 더욱 맞�
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 여러분의 프로젝트에서 Aspose.Slides for .NET을 효과적으로 활용하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

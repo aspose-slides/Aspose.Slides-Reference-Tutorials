@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u automatisch reeksvulkleuren in grafieken instelt met Aspose.Slides voor Python
 
 ## Invoering
@@ -162,11 +157,3 @@ Probeer deze technieken eens uit en zie hoeveel tijd en moeite u kunt besparen!
 - **Gratis proefperiode**: [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke toegang aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

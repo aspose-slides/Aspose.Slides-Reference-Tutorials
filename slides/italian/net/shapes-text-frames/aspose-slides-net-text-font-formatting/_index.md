@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la formattazione del testo e dei caratteri nelle presentazioni utilizzando Aspose.Slides per .NET
 
 Nell'era digitale odierna, creare presentazioni visivamente accattivanti è fondamentale, che si tratti di riunioni di lavoro, lezioni educative o progetti personali. Un design efficace per una presentazione spesso dipende dalla capacità di formattare il testo all'interno di forme come rettangoli o cerchi. Questo tutorial ti guiderà nell'utilizzo di **Aspose.Slides per .NET** per arricchire le tue diapositive con testo e stili di carattere personalizzati.
@@ -204,11 +199,3 @@ Esplora ulteriormente sperimentando funzionalità aggiuntive come animazioni o i
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

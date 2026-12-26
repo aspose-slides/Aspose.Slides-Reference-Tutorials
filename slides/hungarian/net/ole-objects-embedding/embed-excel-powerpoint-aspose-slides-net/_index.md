@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel beágyazása PowerPointba az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan ágyazhatsz be OLE objektumkereteke
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 A bemutató elvégzésével jó úton haladsz a prezentációautomatizálás elsajátítása felé az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

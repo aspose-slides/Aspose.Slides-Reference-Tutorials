@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejlécek és láblécek hatékony kezelése az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

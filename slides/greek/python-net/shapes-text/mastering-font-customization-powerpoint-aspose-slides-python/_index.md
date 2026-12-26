@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμογή κύριας γραμματοσειράς σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 Ανακαλύψτε τη δύναμη της βελτίωσης των στυλ κειμένου της παρουσίασής σας χωρίς κόπο χρησιμοποιώντας τη βιβλιοθήκη Aspose.Slides για Python. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στον ορισμό ιδιοτήτων γραμματοσειράς μέσα σε σχήματα για να κάνετε τις διαφάνειές σας οπτικά ελκυστικές.
 
@@ -171,11 +166,3 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## Πόροι
 - [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Λήψη Aspose.Slides για Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

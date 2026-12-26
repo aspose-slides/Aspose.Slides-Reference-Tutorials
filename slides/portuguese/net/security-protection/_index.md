@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de segurança e proteção do PowerPoint para Aspose.Slides .NET
 
 Aprenda a proteger documentos do PowerPoint com nossos tutoriais abrangentes de segurança do Aspose.Slides para desenvolvedores .NET. Estes guias detalhados demonstram como implementar proteção por senha, aplicar assinaturas digitais, gerenciar a criptografia de documentos e controlar as permissões de edição programaticamente. Cada tutorial fornece exemplos práticos de código C# para cenários comuns de segurança, ajudando você a criar aplicativos que mantêm a confidencialidade e a integridade dos dados, ao mesmo tempo em que permitem a colaboração adequada no conteúdo da apresentação.
@@ -53,11 +48,3 @@ Aprenda a remover facilmente a proteção contra gravação de apresentações d
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

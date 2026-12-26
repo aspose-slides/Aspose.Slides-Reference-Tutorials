@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خط على شكل سهم إلى الشريحة
 
 ## مقدمة
@@ -82,11 +76,3 @@ pres.save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك إضافة نص إلى السطر عن طريق إنشاء TextFrame وتعيين خصائصه وفقًا لذلك.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم واستكشاف [التوثيق](https://reference.aspose.com/slides/java/) لمزيد من المعلومات التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

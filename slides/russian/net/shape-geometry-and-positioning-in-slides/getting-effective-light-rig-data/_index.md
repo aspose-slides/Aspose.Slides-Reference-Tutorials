@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение эффективных данных о световой установке с помощью Aspose.Slides
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides в первую очередь поддерживает языки
 Посетите форум поддержки [здесь](https://forum.aspose.com/c/slides/11).
 ### Могу ли я приобрести временную лицензию на Aspose.Slides для .NET?
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

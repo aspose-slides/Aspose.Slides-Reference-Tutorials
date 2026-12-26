@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalización de fuentes en tablas de datos de gráficos con Aspose.Slides para Python
 
 ## Introducción
@@ -182,11 +177,3 @@ Siguiendo este tutorial, aprendiste a personalizar las propiedades de fuente de 
 - **Prueba gratuita:** [Pruebas gratuitas de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

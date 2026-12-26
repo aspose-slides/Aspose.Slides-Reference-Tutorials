@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses dan Memanipulasi Bentuk SmartArt di PowerPoint dengan Aspose.Slides .NET
 
 Dalam dunia digital yang serba cepat saat ini, membuat presentasi yang dinamis dan menarik secara visual sangatlah penting. Jika Anda berurusan dengan file PowerPoint yang rumit yang menyertakan diagram SmartArt yang rumit, mengetahui cara mengakses dan memanipulasi bentuk-bentuk ini secara efektif dapat menghemat waktu Anda dan meningkatkan dampak presentasi Anda. Tutorial ini akan memandu Anda menggunakan Aspose.Slides for .NET untuk mengidentifikasi dan bekerja dengan bentuk SmartArt dalam presentasi Anda dengan lancar.
@@ -167,11 +162,3 @@ Jelajahi lebih jauh fungsi Aspose.Slides dengan memeriksa [dokumentasi](https://
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

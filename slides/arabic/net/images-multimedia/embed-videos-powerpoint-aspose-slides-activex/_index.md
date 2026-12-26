@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين مقاطع الفيديو في PowerPoint باستخدام Aspose.Slides وعناصر تحكم ActiveX: دليل خطوة بخطوة
 
 ## مقدمة
@@ -175,11 +170,3 @@ newPresentation.Save(dataDir + "LinkingVideoActiveXControl_out.pptx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية ديناميكية اليوم مع Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

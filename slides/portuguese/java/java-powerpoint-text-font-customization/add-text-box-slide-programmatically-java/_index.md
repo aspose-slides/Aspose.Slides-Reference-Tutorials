@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixa de texto no slide programaticamente com Java
 
 ## Introdução
@@ -75,11 +69,3 @@ Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/j
 Você pode obter um [licença temporária](https://purchase.aspose.com/temporary-license/) da Aspose.
 ### O Aspose.Slides suporta a conversão de apresentações para outros formatos?
 Sim, ele suporta vários formatos, incluindo PDF e imagens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

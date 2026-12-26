@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में ज्यामिति आकृतियों में महारत हासिल करें
 ## परिचय
 PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से बनाना और उनमें हेरफेर करना एक शक्तिशाली संपत्ति हो सकती है, खासकर जब प्रस्तुति निर्माण को स्वचालित करना या स्लाइड्स को अनुकूलित करना। Aspose.Slides for Java के साथ, जटिल आकृतियों को जोड़ना सहज और कुशल हो जाता है। यह ट्यूटोरियल आपको अपने Java अनुप्रयोगों में ज्यामिति आकृतियों को जोड़ने और संशोधित करने की प्रक्रिया के माध्यम से मार्गदर्शन करता है।
@@ -130,11 +125,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 **5. मैं Java के लिए Aspose.Slides के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?**
 मिलने जाना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) व्यापक गाइड और नमूना कोड के लिए.
 हमें उम्मीद है कि आपको यह ट्यूटोरियल उपयोगी लगा होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

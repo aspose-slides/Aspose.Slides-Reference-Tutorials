@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić dane binarne czcionki z programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Czy kiedykolwiek musiałeś wyodrębnić dane dotyczące czcionek bezpośrednio z prezentacji PowerPoint? Niezależnie od tego, czy chodzi o tworzenie niestandardowych projektów, czy zapewnienie spójności dokumentów, pobieranie binarnych danych dotyczących czcionek może być nieocenione. Ten samouczek wykorzystuje moc **Aspose.Slides dla .NET** aby z łatwością zrealizować to zadanie.
@@ -115,11 +110,3 @@ Następne kroki mogą obejmować eksplorację większej liczby funkcji Aspose.Sl
 - **Wsparcie**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij swoją podróż, aby wykorzystać pełen potencjał prezentacji z Aspose.Slides dla .NET. Spróbuj wdrożyć te techniki już dziś i odblokuj nowe możliwości w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

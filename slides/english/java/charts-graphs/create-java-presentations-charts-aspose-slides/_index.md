@@ -10,11 +10,6 @@ keywords:
 - Configure Presentation Data
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Chart to a Presentation Using Aspose.Slides for Java
 
 ## Introduction
@@ -272,11 +267,3 @@ For more advanced features and customization options, refer to the [Aspose.Slide
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y personalizar gráficos circulares en presentaciones .NET con Aspose.Slides
 
 ## Introducción
@@ -241,11 +236,3 @@ Ya aprendió a crear y personalizar gráficos circulares en presentaciones .NET 
 Para explorar más a fondo las capacidades de Aspose.Slides para .NET, considere profundizar en funciones adicionales como la creación de otros tipos de gráficos o la integración de elementos de diseño más complejos en sus diapositivas.
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание привлекательных презентаций с использованием маркеров изображений в Aspose.Slides Java
 
 ## Введение
@@ -221,11 +216,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 - «Создание увлекательных презентаций»
 - «Изображения-маркеры в диаграммах»
 - «Aspose.Slides для Java»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

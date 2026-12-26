@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة معالجة مخططات PowerPoint باستخدام Aspose.Slides في Python
 
 أطلق العنان لقوة إدارة المخططات الآلية في عروض PowerPoint التقديمية باستخدام Aspose.Slides للغة Python. سواءً كنت محلل بيانات أو مطورًا، سيوضح لك هذا الدليل كيفية الوصول إلى المخططات وتعديلها وتحسينها بكفاءة وسلاسة في ملفات PPTX.
@@ -188,11 +183,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_existing_chart_out.pptx", slides.export.
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ Python وقم بإحداث ثورة في قدرات معالجة المخططات الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

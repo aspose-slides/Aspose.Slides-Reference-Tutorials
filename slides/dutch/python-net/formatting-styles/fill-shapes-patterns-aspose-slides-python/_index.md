@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen vullen met patronen in Aspose.Slides voor Python
 
 Welkom bij onze complete gids over het verbeteren van presentaties door vormen te vullen met patronen met behulp van **Aspose.Slides voor Python**! Of je nu een ervaren ontwikkelaar bent of nieuw bent in presentatie-automatisering, deze tutorial leidt je door elke stap van het proces. Ontdek hoe je moeiteloos visueel aantrekkelijke dia's maakt.
@@ -151,11 +146,3 @@ We moedigen je aan om deze vaardigheden toe te passen in je volgende project en 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Verken deze bronnen om je kennis van Aspose.Slides voor Python te verdiepen en aarzel niet om lid te worden van de communityforums als je verdere hulp nodig hebt. Veel plezier met het maken van verbluffende presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

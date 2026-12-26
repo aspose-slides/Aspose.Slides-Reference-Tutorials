@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di cornici di oggetti OLE alla presentazione con Aspose.Slides
 
 ## Introduzione
@@ -92,11 +86,3 @@ R: Sì, Aspose.Slides supporta i formati di file PowerPoint più recenti, inclus
 R: Certamente, puoi regolare le dimensioni, la posizione e altre proprietà dell'OLE Object Frame in base alle tue preferenze.
 ### D: Dove posso chiedere assistenza se riscontro difficoltà durante l'implementazione?
 A: Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto e la guida della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

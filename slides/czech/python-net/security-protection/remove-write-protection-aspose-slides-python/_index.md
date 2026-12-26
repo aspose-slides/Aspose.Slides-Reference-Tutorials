@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odstranění ochrany proti zápisu z PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -147,11 +142,3 @@ Nyní máte dovednosti pro práci s ochranou proti zápisu v souborech PowerPoin
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**Získejte dočasnou licenci od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

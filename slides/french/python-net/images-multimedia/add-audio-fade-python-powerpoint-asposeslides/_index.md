@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Améliorez vos présentations PowerPoint : ajoutez un fondu audio en entrée/sortie avec Aspose.Slides pour Python
 
 ## Introduction
@@ -208,11 +203,3 @@ A5 : Utilisez Aspose.Slides avec des bibliothèques comme PyDub ou moviepy pour
 - **Télécharger:** [Obtenir Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Achat:** [Acheter une licence](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Commencez ici](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

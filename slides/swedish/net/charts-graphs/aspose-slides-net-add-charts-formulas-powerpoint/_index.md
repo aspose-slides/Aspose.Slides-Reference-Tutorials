@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Lägga till diagram och formler i PowerPoint-presentationer
 
 ## Introduktion
@@ -194,11 +189,3 @@ Du har nu utforskat hur du kan använda Aspose.Slides för .NET för att lägga 
   Ja, Aspose tillhandahåller liknande bibliotek för Java, C++, Python och mer.
 - **Var kan jag hitta fler resurser om hur man använder Aspose.Slides?**
   Besök [Aspose-dokumentation](https://docs.aspose.com/slides/net/) eller gå med i deras communityforum för stöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

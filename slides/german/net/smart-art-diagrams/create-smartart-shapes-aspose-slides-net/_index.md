@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie SmartArt-Formen in PowerPoint mit Aspose.Slides für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -98,11 +93,3 @@ Wir beginnen mit dem Einrichten eines Verzeichnisses, erstellen ein Präsentatio
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące nagłówków i stopek programu PowerPoint dla Aspose.Slides Python
 
 Nasze samouczki dotyczące nagłówków i stopek pokazują, jak wdrożyć spójny branding i informacje na slajdach za pomocą Aspose.Slides w Pythonie. Te kompleksowe przewodniki pokazują, jak programowo dodawać logo firmy, numery stron, informacje o dacie/godzinie i niestandardowe metadane do prezentacji. Każdy samouczek zawiera działające przykłady kodu Pythona dla typowych scenariuszy nagłówków i stopek, pomagając w tworzeniu aplikacji, które tworzą profesjonalnie oznakowane prezentacje ze spójnymi informacjami wyświetlanymi na wszystkich slajdach.
@@ -38,11 +33,3 @@ Dowiedz się, jak skutecznie zarządzać nagłówkami i stopkami w prezentacjach
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tweekleurige kleurverlopen toepassen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -156,11 +151,3 @@ Probeer deze stappen eens uit bij uw volgende project en ontdek hoe eenvoudig u 
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog aan uw reis om presentatie-automatisering onder de knie te krijgen met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

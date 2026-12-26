@@ -7,14 +7,7 @@ weight: 21
 url: /java/presentation-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploring Presentation Properties with Aspose.Slides
-
 
 In the ever-evolving world of digital communication, captivating presentations are a necessity. Whether you're a seasoned professional or just starting your journey into Java slides presentations, mastering the art of presentation properties is crucial. Fortunately, Aspose.Slides for Java provides a powerful set of tools and features to make your presentations shine.
 
@@ -65,11 +58,3 @@ Learn how to check presentation protection in Java slides using Aspose.Slides fo
 Optimize your Java Slide Show with Aspose.Slides. Create engaging presentations with customized settings. Explore step-by-step guides and FAQs.
 ### [Read-Only Recommended Properties in Java Slides](./read-only-recommended-properties-in-java-slides/)
 Learn how to enable Read-Only Recommended properties in Java PowerPoint presentations using Aspose.Slides for Java. Follow our step-by-step guide with source code examples for enhanced presentation security.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

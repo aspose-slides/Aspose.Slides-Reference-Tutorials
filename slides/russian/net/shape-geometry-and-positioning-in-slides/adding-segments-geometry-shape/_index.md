@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение визуальных эффектов — добавление сегментов с помощью Aspose.Slides в .NET
 
 ## Введение
@@ -80,11 +74,3 @@ Aspose.Slides для .NET позволяет разработчикам улуч
 Исследуйте [документация](https://reference.aspose.com/slides/net/) для получения подробных руководств и примеров.
 ### Могу ли я попробовать Aspose.Slides бесплатно перед покупкой?
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

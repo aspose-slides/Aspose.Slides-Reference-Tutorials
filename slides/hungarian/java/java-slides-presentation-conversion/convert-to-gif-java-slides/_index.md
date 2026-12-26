@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GIF-be konvertálás Java Slides-ben
-
 
 ## Bevezetés a GIF konvertáláshoz Java Slides-ben
 
@@ -119,11 +112,3 @@ Igen, az Aspose.Slides Java-hoz jól használható kötegelt konvertálási fela
 ### Hol férhetek hozzá az Aspose.Slides Java könyvtárhoz?
 
 Az Aspose.Slides Java-verzióját az Aspose weboldaláról töltheted le: [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

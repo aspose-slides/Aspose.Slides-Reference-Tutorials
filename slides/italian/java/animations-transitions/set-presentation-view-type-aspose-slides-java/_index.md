@@ -16,11 +16,6 @@ url: /it/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come modificare la visualizzazione del master delle diapositive in PowerPoint programmaticamente usando Aspose.Slides per Java
 
 ## Introduzione
@@ -192,11 +187,3 @@ R: Verifica che la costante del tipo di visualizzazione corrisponda alla modalit
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

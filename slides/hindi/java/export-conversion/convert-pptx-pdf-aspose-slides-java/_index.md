@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PPTX को PDF में बदलें
 
 ## Aspose.Slides Java का उपयोग करके PowerPoint प्रेजेंटेशन को PDF में कैसे प्रस्तुत करें
@@ -148,11 +143,3 @@ A5: हां, Aspose.Slides परिणामी PDF में उपस्थ
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप पावरपॉइंट प्रेजेंटेशन को PDF के रूप में प्रस्तुत करने के लिए Aspose.Slides Java को अपनी परियोजनाओं में कुशलतापूर्वक एकीकृत कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

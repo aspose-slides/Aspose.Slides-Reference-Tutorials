@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des licences mesurées
-
 
 ## Introduction
 
@@ -122,11 +115,3 @@ Pour acheter une licence, visitez la boutique Aspose à [ce lien](https://purcha
 
 ### Existe-t-il un forum de support et de discussion sur Aspose.Slides ?
 Oui, vous pouvez trouver du soutien et participer à des discussions sur le forum Aspose.Slides à l'adresse [ce lien](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

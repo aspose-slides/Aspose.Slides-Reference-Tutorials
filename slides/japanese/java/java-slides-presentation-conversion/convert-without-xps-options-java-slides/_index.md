@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでXPSオプションなしで変換する
-
 
 ## Aspose.Slides for Java で XPS オプションを使用せずに PowerPoint を XPS に変換する方法
 
@@ -101,11 +94,3 @@ PowerPointプレゼンテーションを変換する際にXPSオプションを�
 ### 変換プロセス中に例外を処理するにはどうすればよいですか?
 
 変換処理中に発生する可能性のあるエラーを適切に処理するために、例外処理を実装することができます。コードに示されているように、 `try` そして `finally` ブロックは、例外が発生した場合でも適切なリソースの処分を保証するために使用されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

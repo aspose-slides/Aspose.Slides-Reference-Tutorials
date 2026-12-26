@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Default di PowerPoint dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Anda bisa mendapatkan dukungan untuk Aspose.Slides untuk Java melalui [Forum Asp
 Ya, Anda dapat menjelajahi Aspose.Slides untuk Java melalui uji coba gratis yang tersedia di [rilis.aspose.com](https://releases.aspose.com/).
 ### Di mana saya bisa mendapatkan lisensi sementara untuk Aspose.Slides untuk Java?
 Anda dapat memperoleh lisensi sementara untuk Aspose.Slides untuk Java dari [halaman pembelian](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

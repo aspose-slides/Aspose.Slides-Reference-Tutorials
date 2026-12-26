@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 在 PowerPoint 中修剪和嵌入视频：完整指南
 
 ## 介绍
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 深入研究，探索各种可能性，并使用 Aspose.Slides for Python 增强您的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

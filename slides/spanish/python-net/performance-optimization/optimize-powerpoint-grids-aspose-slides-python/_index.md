@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimizar cuadrículas de PowerPoint con Aspose.Slides Python: guía paso a paso
 ## Introducción
 ¿Quieres liberarte de las limitaciones del espaciado predeterminado en las diapositivas de PowerPoint? Conseguir una cuadrícula óptima puede mejorar significativamente tus presentaciones, haciéndolas más impactantes y profesionales. Este tutorial te guiará en la optimización de las propiedades de la cuadrícula de diapositivas con Aspose.Slides para Python.
@@ -120,11 +115,3 @@ A estas alturas, ya deberías saber ajustar las propiedades de la cuadrícula de
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 ¡Aproveche estos recursos para mejorar su dominio de las presentaciones de PowerPoint con Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

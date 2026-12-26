@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε αντικείμενα OLE στο PowerPoint χρησιμοποιώντας Aspose.Slides και Java
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ try {
    - Επαληθεύστε ότι όλες οι ροές έχουν κλείσει σωστά και ότι τα δεδομένα έχουν εγγραφεί σωστά στο αντικείμενο OLE.
 4. **Υπάρχουν περιορισμοί στο μέγεθος των αρχείων που μπορώ να τροποποιήσω χρησιμοποιώντας αυτήν τη μέθοδο;**
    - Ενώ δεν υπάρχει αυστηρό όριο, βεβαιωθείτε ότι το σύστημά σας διαθέτει αρκετή μνήμη για λειτουργίες μεγάλων αρχείων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

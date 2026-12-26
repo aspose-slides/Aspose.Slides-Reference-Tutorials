@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus prezentációk létrehozása fürtözött oszlopdiagramokkal .NET-ben az Aspose.Slides használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ A készségeid folyamatos fejlesztéséhez:
    - A csomag projekthez való hozzáadásához használja a NuGet Package Managert vagy a .NET CLI-t, a telepítési részben részletesen leírtak szerint.
 3. **Használhatom az Aspose.Slides-t kereskedelmi alkalmazásokhoz?**
    - Igen, vásárolhat kereskedelmi célú licencet a következő címen: [Aspose vásárlási oldala](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 存取簡報投影片中的 OLE 物件框架
-
 
 ## 介紹
 
@@ -107,11 +100,3 @@ Aspose.Slides 支援多種 OLE 物件類型，包括嵌入式文件、電子表�
 在簡報領域，利用 OLE 物件框架的強大功能可以將您的內容提升到互動性和參與度的新高度。 Aspose.Slides for .NET 簡化了存取和操作 OLE 物件框架的過程，使您能夠無縫整合來自其他應用程式的內容並豐富您的簡報。透過遵循逐步指南並利用提供的代碼範例，您將解鎖動態和迷人幻燈片的無限可能性。
 
 使用 Aspose.Slides 釋放 OLE 物件框架的潛力，並將您的簡報轉變為吸引觀眾注意力的互動體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε σχόλια διαφανειών χρησιμοποιώντας το Aspose.Slides
-
 
 Στον κόσμο των δυναμικών και διαδραστικών παρουσιάσεων, η διαχείριση σχολίων μέσα στις διαφάνειές σας μπορεί να αποτελέσει κρίσιμο μέρος της διαδικασίας συνεργασίας. Το Aspose.Slides για .NET παρέχει μια ισχυρή και ευέλικτη λύση για την πρόσβαση και τον χειρισμό σχολίων διαφανειών, βελτιώνοντας τη ροή εργασίας της παρουσίασής σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα εμβαθύνουμε στη διαδικασία πρόσβασης σε σχόλια διαφανειών χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -120,11 +113,3 @@ foreach (var commentAuthor in presentation.CommentAuthors)
 
 ### Μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Slides για .NET;
 Ναι, μπορείτε να αγοράσετε μια άδεια χρήσης για το Aspose.Slides για .NET από [αυτός ο σύνδεσμος](https://purchase.aspose.com/buy) για να αξιοποιήσετε πλήρως τις δυνατότητες της βιβλιοθήκης στα έργα σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

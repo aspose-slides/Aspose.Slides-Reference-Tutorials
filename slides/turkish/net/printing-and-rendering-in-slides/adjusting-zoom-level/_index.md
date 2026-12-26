@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile Yakınlaştırma Düzeylerini Zahmetsizce Ayarlayın
 
 ## giriiş
@@ -68,11 +62,3 @@ Belgeleri ziyaret edin [Burada](https://reference.aspose.com/slides/net/) Aspose
 Herhangi bir soru veya sorun için Aspose.Slides forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11) Topluluk ve destek aramak.
 ### 5. Aspose.Slides for .NET'i nasıl satın alabilirim?
 Aspose.Slides for .NET'i satın almak için tıklayın [Burada](https://purchase.aspose.com/buy) lisanslama seçeneklerini keşfetmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

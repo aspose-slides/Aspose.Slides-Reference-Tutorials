@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tillämpar en gradientfyllning på former med hjälp av Aspose.Slides Java
 Att skapa visuellt tilltalande presentationer är viktigt, oavsett om du presenterar en idé eller visar upp ditt arbete. Ett sätt att förbättra dina PowerPoint-bilder är att använda gradientfyllningar på former. I den här handledningen går vi in på hur du kan använda Aspose.Slides för Java-biblioteket för att tillämpa en fantastisk gradientfyllning på en ellipsform i en PowerPoint-presentation.
 
@@ -168,11 +163,3 @@ A5: Nå ut genom [Aspose Supportforum](https://forum.aspose.com/c/slides/11) fö
 - **Dokumentation:** Läs mer om Aspose.Slides funktioner på [Aspose-dokumentation](https://reference.aspose.com/slides/java/).
 - **Ladda ner:** Hämta den senaste versionen från [Utgåvor](https://releases.aspose.com/slides/java/).
 - **Köp en licens:** Köp en licens för kommersiellt bruk på [Asposes köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

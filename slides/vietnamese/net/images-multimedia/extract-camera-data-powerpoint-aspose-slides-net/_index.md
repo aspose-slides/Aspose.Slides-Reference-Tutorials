@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc truy xuất dữ liệu camera hiệu quả trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các kỹ thuật
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides cho .NET và thay đổi cách bạn xử lý các bài thuyết trình PowerPoint ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

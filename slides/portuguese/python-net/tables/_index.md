@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de gerenciamento de tabelas do PowerPoint com Aspose.Slides para Python
 
 Descubra como manipular tabelas no PowerPoint com eficiência com nossos tutoriais completos de Python do Aspose.Slides. Estes guias passo a passo ensinam como criar tabelas, adicionar e formatar linhas e colunas, personalizar a aparência das células, mesclar células e preencher tabelas com dados. Cada tutorial fornece exemplos práticos de código Python para tarefas comuns de manipulação de tabelas, ajudando você a criar aplicativos mais eficientes que podem processar e apresentar dados tabulares de forma eficaz em apresentações do PowerPoint.
@@ -80,11 +75,3 @@ Aprenda a criar e gerenciar tabelas dinamicamente em apresentações do PowerPoi
 - [Baixe Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

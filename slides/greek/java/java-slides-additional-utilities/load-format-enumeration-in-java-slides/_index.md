@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση απαρίθμησης μορφής σε διαφάνειες Java
-
 
 ## Εισαγωγή στη φόρτωση μορφής παρουσίασης σε διαφάνειες Java
 
@@ -76,12 +69,3 @@ boolean isOldFormat = PresentationFactory.getInstance().getPresentationInfo(data
 ### Είναι το Aspose.Slides για Java κατάλληλο για εμπορικά έργα;
 
 Ναι, το Aspose.Slides για Java είναι κατάλληλο για εμπορικά έργα. Παρέχει ένα ισχυρό σύνολο λειτουργιών για εργασία με παρουσιάσεις PowerPoint σε εφαρμογές Java και χρησιμοποιείται ευρέως τόσο σε εμπορικά όσο και σε εταιρικά περιβάλλοντα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

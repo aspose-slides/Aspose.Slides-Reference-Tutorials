@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การทำงานอัตโนมัติของ PowerPoint ด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -232,11 +227,3 @@ Aspose.Slides สามารถใช้งานได้ในหลายส
 
 **คำถามที่ 5:** เป็นไปได้ไหมที่จะใช้ Aspose.Slides ในการเปลี่ยนสไลด์แบบอัตโนมัติใน Java?
 - **ก:** ใช่ คุณสามารถตั้งค่าและกำหนดโปรแกรมการเปลี่ยนสไลด์อัตโนมัติได้โดยใช้ฟีเจอร์ Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

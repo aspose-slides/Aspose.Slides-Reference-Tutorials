@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में कस्टम HTML हेडर और फ़ॉन्ट एम्बेडिंग
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Slides सुविधाओं को और अधिक जानन�
    - हां, Aspose .NET, C++, PHP, Python, Android, Node.js, आदि के लिए लाइब्रेरी प्रदान करता है।
 4. **यदि रूपांतरण के बाद मेरे फ़ॉन्ट सही ढंग से प्रदर्शित नहीं हो रहे हैं तो क्या होगा?**
    - सुनिश्चित करें कि फ़ॉन्ट फ़ाइलें सुलभ हों और उचित रूप से संदर्भित हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

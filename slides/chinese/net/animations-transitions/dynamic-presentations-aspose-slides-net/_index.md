@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握动态演示：自动创建幻灯片
 ## 介绍
 手动创建多张 PowerPoint 幻灯片有困难吗？ **Aspose.Slides for .NET** 提供了一个强大的解决方案，可以高效地自动执行此任务。本教程将指导您在 .NET 环境中设置 Aspose.Slides，并使用 C# 动态添加幻灯片。无论您是经验丰富的开发人员还是 .NET 新手，这些技能都能显著提高您的工作效率。
@@ -165,11 +160,3 @@ Aspose.Slides 可用于各种场景：
 - **购买**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用**： [免费试用 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

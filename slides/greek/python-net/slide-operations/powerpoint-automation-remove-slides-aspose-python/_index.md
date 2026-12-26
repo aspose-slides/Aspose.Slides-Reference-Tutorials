@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε την αφαίρεση διαφανειών PowerPoint με το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ current_presentation.save(output_directory + "modified-presentation.pptx", slide
 - Δωρεάν δοκιμή: [Ξεκινήστε εδώ](https://releases.aspose.com/slides/python-net/)
 - Προσωρινή Άδεια: [Αποκτήστε την άδειά σας](https://purchase.aspose.com/temporary-license/)
 - Φόρουμ υποστήριξης: [Κοινότητα Άσποζ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

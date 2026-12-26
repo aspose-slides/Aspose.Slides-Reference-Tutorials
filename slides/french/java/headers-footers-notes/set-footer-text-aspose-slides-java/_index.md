@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter un texte de pied de page dans une présentation avec Aspose.Slides pour Java
 
 Dans le contexte concurrentiel actuel, créer des présentations professionnelles est crucial. Un pied de page personnalisé peut enrichir votre présentation en fournissant des coordonnées ou des notes de session. Si vous utilisez Java pour automatiser ce processus avec Aspose.Slides, la configuration des pieds de page n'a jamais été aussi simple. Ce tutoriel vous guidera dans la mise en œuvre de la fonctionnalité « Définir le texte du pied de page » dans Aspose.Slides pour Java.
@@ -184,11 +179,3 @@ A5 : Explorez le programme complet [Documentation Aspose.Slides](https://referen
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous avez acquis ces connaissances, pourquoi ne pas commencer à configurer vos pieds de page de présentation dès aujourd'hui ? Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

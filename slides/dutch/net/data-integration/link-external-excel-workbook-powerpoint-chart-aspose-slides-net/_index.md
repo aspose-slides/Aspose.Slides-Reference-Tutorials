@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een externe Excel-werkmap koppelen aan een PowerPoint-grafiek met Aspose.Slides .NET
 
 ## Invoering
@@ -173,11 +168,3 @@ A4: Veelvoorkomende problemen zijn fouten in het bestandspad of het niet bijwerk
 
 **V5: Hoe ga ik om met grote Excel-bestanden met veel datasets gekoppeld aan een presentatie?**
 A5: Om de prestaties te optimaliseren, kunt u overwegen om uitgebreide datasets op te splitsen in meerdere werkmappen en alleen de benodigde bladen aan elke grafiek te koppelen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

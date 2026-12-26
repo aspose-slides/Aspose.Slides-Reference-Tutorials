@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniki klonowania slajdów programu PowerPoint w języku Java
 
 ##  Wstęp
@@ -57,11 +51,3 @@ Dowiedz się, jak klonować slajdy między prezentacjami w Javie za pomocą Aspo
 Klonuj slajdy w tej samej prezentacji za pomocą Aspose.Slides dla Java z naszym przewodnikiem. Idealne dla programistów, którzy chcą usprawnić manipulacje PowerPoint.
 ### [Klonuj slajd, aby zakończyć w tej samej prezentacji](./clone-slide-end-within-same-presentation-powerpoint/)
 Dowiedz się, jak klonować slajd na koniec prezentacji za pomocą Aspose.Slides for Java dzięki temu przewodnikowi krok po kroku. Idealne dla programistów Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

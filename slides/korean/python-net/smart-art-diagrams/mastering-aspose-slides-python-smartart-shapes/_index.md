@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 SmartArt에 액세스하고 조작하기
 
 ## 소개
@@ -171,11 +166,3 @@ SmartArt 도형을 조작하는 방법을 이해하면 다음과 같은 다양�
 - **지원 포럼:** [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 마스터하고 프레젠테이션 자동화의 모든 잠재력을 활용하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

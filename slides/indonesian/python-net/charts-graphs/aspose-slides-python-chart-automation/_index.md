@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Bagan dengan Aspose.Slides di Python: Panduan Lengkap
 
 ## Cara Membuat dan Memvalidasi Tata Letak Bagan Menggunakan Aspose.Slides untuk Python
@@ -157,11 +152,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan memvalidasi tata let
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah menjelajahi Aspose.Slides untuk Python hari ini dan tingkatkan keterampilan presentasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

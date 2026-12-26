@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中建立複合形狀
 ## 介紹
 設計複雜的簡報通常需要將多種幾何形狀組合成有凝聚力的設計。使用 Aspose.Slides for .NET，建立複合自訂形狀變得簡單。這個功能豐富的函式庫可讓您無縫合併不同的幾何路徑，非常適合為商業或學術簡報製作引人注目的投影片。
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 祝您編碼愉快，並希望您的演示與您的想法一樣充滿活力和吸引力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

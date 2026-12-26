@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình ảnh nhúng HTML trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi hình ảnh nhúng HTML trong Java Slides
 
@@ -133,12 +126,3 @@ Có, bạn có thể tùy chỉnh mẫu HTML bằng cách sửa đổi các tệ
 ### Tôi phải xử lý lỗi trong quá trình chuyển đổi như thế nào?
 
 Bạn có thể gói mã chuyển đổi trong khối try-catch để xử lý các trường hợp ngoại lệ có thể xảy ra trong quá trình chuyển đổi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

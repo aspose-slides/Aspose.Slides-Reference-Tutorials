@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص الخط في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -89,11 +83,3 @@ pres.save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على مزيد من الدعم والموارد لـ Aspose.Slides لـ Java؟
 يمكنك زيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11) للدعم والتوثيق [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

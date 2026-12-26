@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中新增超鏈接
 
 無論您是商務人士還是教育工作者，在當今的數位環境中，創建引人入勝且互動的簡報都至關重要。新增超連結可顯著增強互動性。使用 Aspose.Slides for Python，將超連結整合到您的 PowerPoint 投影片中非常簡單。本教學將指導您使用 Aspose.Slides: Python 在 PowerPoint 中為文字新增超連結。

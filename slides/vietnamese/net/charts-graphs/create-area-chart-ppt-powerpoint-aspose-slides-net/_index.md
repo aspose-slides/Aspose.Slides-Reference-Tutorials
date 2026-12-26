@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ diện tích trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A5: Phiên bản dùng thử cho phép bạn kiểm tra tất cả các tính n�
 - **Dùng thử miễn phí:** [Bắt đầu với Phiên bản miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

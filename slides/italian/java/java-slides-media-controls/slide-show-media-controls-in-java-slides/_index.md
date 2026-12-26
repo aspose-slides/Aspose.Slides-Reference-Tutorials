@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlli multimediali per presentazioni in Java Slides
-
 
 ## Introduzione ai controlli multimediali delle presentazioni in Java Slides
 
@@ -116,11 +109,3 @@ Per riprodurre automaticamente un video quando viene visualizzata una diapositiv
 ### Esiste un modo per aggiungere sottotitoli o didascalie ai video in Java Slides?
 
 Sì, puoi aggiungere sottotitoli o didascalie ai video in Java Slides inserendo cornici di testo o forme nella diapositiva contenente il video. Puoi quindi sincronizzare il testo con la riproduzione del video utilizzando le impostazioni di temporizzazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

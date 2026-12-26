@@ -47,10 +47,6 @@ url: /ko/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: Java로 PowerPoint에서 동적 주식 차트 만들기
 
 ## 소개

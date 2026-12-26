@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj ramkę audio w programie PowerPoint
 
 ## Wstęp
@@ -83,11 +77,3 @@ Tak, możesz tworzyć prezentacje programu PowerPoint z osadzonymi ramkami audio
 Aspose.Slides for Java oferuje rozbudowane opcje dostosowywania, pozwalające dostosować wygląd odtwarzacza audio do własnych preferencji.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Slides dla Java na ich stronie [strona internetowa](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

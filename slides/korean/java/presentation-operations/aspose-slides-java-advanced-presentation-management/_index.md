@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 고급 프레젠테이션 및 텍스트 관리 기술
 
 ## 소개
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **매개변수 및 메서드 목적:** 그만큼 `SaveFormat` 열거형은 PPTX나 PDF 등 프레젠테이션을 저장할 형식을 지정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

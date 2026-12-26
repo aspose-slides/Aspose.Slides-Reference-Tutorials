@@ -7,14 +7,7 @@ weight: 14
 url: /java/data-manipulation/chart-marker-options-data-point-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chart Marker Options on Data Point in Java Slides
-
 
 ## Introduction to Chart Marker Options on Data Point in Java Slides
 
@@ -162,11 +155,3 @@ Yes, you can customize various aspects of the chart, including titles, axes, dat
 ### Where can I access the Aspose.Slides for Java documentation and downloads?
 
 You can find the documentation at [here](https://reference.aspose.com/slides/java/) and download the library at [here](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

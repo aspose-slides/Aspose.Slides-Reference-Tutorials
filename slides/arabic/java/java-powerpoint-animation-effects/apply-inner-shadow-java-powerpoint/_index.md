@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الظل الداخلي في عروض PowerPoint التقديمية بلغة Java
 
 ## مقدمة
@@ -102,11 +96,3 @@ Aspose.Slides لجافا هي واجهة برمجة تطبيقات فعّالة 
 نعم، يمكنك تخصيص معلمات مختلفة لتأثير الظل، مثل نصف قطر التمويه، والاتجاه، والمسافة، واللون، لتناسب احتياجاتك.
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك الرجوع إلى [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

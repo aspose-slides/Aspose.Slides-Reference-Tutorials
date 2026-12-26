@@ -49,11 +49,6 @@ url: /ko/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 프레젠테이션 Aspose Slides 초기화 및 사용자 정의 오류 막대가 있는 버블 차트 생성 (Java)
 
 ## 소개
@@ -321,12 +316,3 @@ A: 네, 플랫폼에 구애받지 않으며 지원되는 JRE가 설치된 모든
 - [How to Create Bubble Charts in PowerPoint Using Aspose.Slides for Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Create chart in Java with Aspose.Slides – Add & Validate Charts](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

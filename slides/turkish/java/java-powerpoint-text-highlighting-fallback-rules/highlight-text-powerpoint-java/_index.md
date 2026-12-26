@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Metni Vurgulama
 
 ## giriiş
@@ -70,11 +64,3 @@ Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-
 Java için Aspose.Slides, sunumları PPTX, PPT, PDF ve daha fazlası dahil olmak üzere çeşitli formatlarda kaydetmeyi destekler.
 ### Aspose.Slides for Java, Java SE Development Kit ile uyumlu mudur?
 Evet, Aspose.Slides for Java, Java SE Development Kit ile uyumludur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

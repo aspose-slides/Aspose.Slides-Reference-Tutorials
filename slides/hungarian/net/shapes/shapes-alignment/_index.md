@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok igazítása és csoportosítása PowerPoint-bemutatókban
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók programozott létrehozásához és kezeléséhez. Ez a példa bemutatja, hogyan igazíthatók alakzatok a diákon belül, és hogyan dolgozható csoportosított alakzatokkal PowerPoint-bemutatókban. Megtanulod, hogyan helyezheted el a téglalapokat adott koordináták szerint, hogyan igazíthatod őket a diához vagy egymáshoz képest, és hogyan igazíthatod szelektíven az alakzatokat a csoportokon belül.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítse az Aspose.Slides for .NET programot az alábbi módszerek egyikével:
@@ -54,11 +43,3 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

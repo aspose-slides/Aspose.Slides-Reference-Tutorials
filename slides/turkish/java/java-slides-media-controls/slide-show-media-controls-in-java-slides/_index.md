@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Slayt Gösterisi Medya Kontrolleri
-
 
 ## Java Slaytlarında Slayt Gösterisi Medya Kontrollerine Giriş
 
@@ -116,11 +109,3 @@ Bir slayt görüntülendiğinde bir videonun otomatik olarak oynatılmasını sa
 ### Java Slaytlar'da videolara altyazı eklemenin bir yolu var mı?
 
 Evet, Java Slaytlar'da videolara altyazı veya açıklama ekleyebilirsiniz; bunun için videoyu içeren slayda metin çerçeveleri veya şekiller ekleyebilirsiniz. Daha sonra zamanlama ayarlarını kullanarak metni video oynatmayla senkronize edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

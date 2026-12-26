@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'i PDF'ye Aktarma: Kapsamlı Bir Uyumluluk Kılavuzu
 
 ## giriiş
@@ -168,11 +163,3 @@ Geliştirme sırasında yolların mutlak olduğundan emin olun ve yazım hatalar
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Belge işleme becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözümü bugün uygulamaya çalışın ve projenizin uyumluluk yeteneklerini nasıl artırabileceğini görün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

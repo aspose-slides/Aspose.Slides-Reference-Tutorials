@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel mit Python als OLE-Objekt in PowerPoint einbetten
 
 ## Einführung
@@ -162,11 +157,3 @@ A5: Aktualisieren Sie Ihre Excel-Quelldatei und führen Sie das Einbettungsskrip
 - **Herunterladen**: [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)
 - **Lizenz erwerben**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

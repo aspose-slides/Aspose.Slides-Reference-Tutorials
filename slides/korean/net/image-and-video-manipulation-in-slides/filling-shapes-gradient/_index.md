@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 멋진 그라디언트 만들기
 
 ## 소개
@@ -81,11 +75,3 @@ A: 네, 무료 체험판을 이용하실 수 있습니다. [여기](https://rele
 A: 도움을 요청하고 지역 사회에 참여하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### 질문: Aspose.Slides for .NET에 대한 임시 라이선스를 구매할 수 있나요?
 A: 물론, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

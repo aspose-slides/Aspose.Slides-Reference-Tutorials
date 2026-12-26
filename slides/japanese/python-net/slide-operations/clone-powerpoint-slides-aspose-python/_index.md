@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドを複製する
 
 ## Python で Aspose.Slides を使用して、あるプレゼンテーションから別のプレゼンテーションにスライドを複製する方法
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/slides/11)
 
 これらのテクニックを習得することで、プレゼンテーションを効率的かつ正確に管理する能力が向上します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

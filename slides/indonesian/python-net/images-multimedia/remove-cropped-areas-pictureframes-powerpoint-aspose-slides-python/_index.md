@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Area yang Dipotong dari PictureFrames di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Bermasalah dengan bagian yang terpotong yang tidak diinginkan dalam gambar PowerPoint? Tutorial ini memandu Anda untuk menghapus area tersebut menggunakan pustaka Aspose.Slides untuk Python. Dengan mengikuti proses langkah demi langkah ini, Anda akan meningkatkan kemampuan Anda untuk memanipulasi gambar dalam slide PowerPoint secara efektif.
@@ -111,11 +106,3 @@ A5: Gunakan alat debugging Python dan lihat dokumentasi Aspose untuk menyelesaik
 - [Lisensi Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

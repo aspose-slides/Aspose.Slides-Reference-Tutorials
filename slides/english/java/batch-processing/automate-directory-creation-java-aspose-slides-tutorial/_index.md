@@ -58,11 +58,6 @@ schemas:
       for API references, code samples, and best‑practice guides.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Directory Creation in Java Using Aspose.Slides: A Complete Guide
 
 ## Introduction
@@ -248,12 +243,3 @@ A: Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) f
 - [Java: Create Directory & Add Rectangle Shape Using Aspose.Slides | Comprehensive Guide](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Automate PowerPoint Presentations Using Aspose.Slides for Java: A Comprehensive Guide to Batch Processing](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Automate PowerPoint Tasks with Aspose.Slides for Java: A Complete Guide to Batch Processing PPTX Files](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

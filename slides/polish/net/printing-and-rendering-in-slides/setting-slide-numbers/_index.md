@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie numerów slajdów dla prezentacji przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -71,11 +65,3 @@ Odnieś się do [Strona licencjonowania Aspose.Slides](https://purchase.aspose.c
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać wsparcie społecznościowe lub zapoznać się z opcjami wsparcia premium.
 ### Czy mogę wypróbować Aspose.Slides przed zakupem?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

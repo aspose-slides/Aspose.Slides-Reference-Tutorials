@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Formen und Textrahmen in .NET mit Aspose.Slides an
 
 ## Einführung
@@ -140,11 +135,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfas
    
 2. **Wie speichere ich die Präsentation, nachdem ich Änderungen vorgenommen habe?**
    - Verwenden Sie `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

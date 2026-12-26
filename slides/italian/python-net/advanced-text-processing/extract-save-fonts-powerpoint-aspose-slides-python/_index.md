@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre e salvare i font dalle presentazioni di PowerPoint utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -163,11 +158,3 @@ Per maggiori informazioni e per scaricare l'ultima versione di Aspose.Slides per
 - [Ottieni supporto](https://forum.aspose.com/c/slides/11)
 
 Con queste risorse, sarai pronto per approfondire il mondo della manipolazione di PowerPoint usando Aspose.Slides per Python. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

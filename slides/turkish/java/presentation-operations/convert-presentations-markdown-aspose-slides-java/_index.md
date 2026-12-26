@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarını Markdown'a Dönüştürme
 
 ## giriiş
@@ -180,11 +175,3 @@ Uzmanlığınızı derinleştirmek için Aspose.Slides'ın ek özelliklerini ke�
 - **Geçici Lisans:** Kapsamlı değerlendirme için geçici lisans talebinde bulunun.
 
 Bu kılavuzu takip ederek artık Aspose.Slides Java'yı verimli ve çok yönlü sunum dönüşümü için kullanmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

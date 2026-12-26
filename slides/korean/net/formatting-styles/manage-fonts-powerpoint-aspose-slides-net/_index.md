@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 글꼴을 관리하는 방법
 ## 서식 및 스타일 가이드
 
@@ -157,11 +152,3 @@ Aspose.Slides 및 글꼴을 사용할 때:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 모든 도구와 지식을 갖추었으니 .NET 애플리케이션에서 Aspose.Slides를 구현하여 PowerPoint 프레젠테이션의 글꼴 관리를 간소화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

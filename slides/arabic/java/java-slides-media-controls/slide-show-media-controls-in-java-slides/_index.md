@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر التحكم في وسائط عرض الشرائح في شرائح Java
-
 
 ## مقدمة إلى عناصر التحكم في وسائط عرض الشرائح في شرائح Java
 
@@ -116,11 +109,3 @@ try {
 ### هل هناك طريقة لإضافة ترجمات أو تعليقات إلى مقاطع الفيديو في Java Slides؟
 
 نعم، يمكنك إضافة ترجمات أو تعليقات توضيحية إلى مقاطع الفيديو في شرائح جافا بإضافة إطارات نصية أو أشكال إلى الشريحة التي تحتوي على الفيديو. يمكنك بعد ذلك مزامنة النص مع تشغيل الفيديو باستخدام إعدادات التوقيت.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

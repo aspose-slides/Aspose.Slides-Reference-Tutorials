@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт фигур в формат SVG из презентации
-
 
 В современном цифровом мире презентации играют решающую роль в эффективной передаче информации. Однако иногда нам необходимо экспортировать определенные фигуры из наших презентаций в различные форматы для различных целей. Одним из таких форматов является SVG (масштабируемая векторная графика), известный своей масштабируемостью и адаптивностью. В этом руководстве мы проведем вас через процесс экспорта фигур в формат SVG из презентации с помощью Aspose.Slides для .NET.
 
@@ -91,11 +84,3 @@ using (Stream stream = new FileStream(outSvgFileName, FileMode.Create, FileAcces
 Теперь, когда вы узнали, как экспортировать фигуры в формат SVG, вы можете улучшить свои презентации и сделать их более универсальными для различных целей. Удачного кодирования!
 
 Более подробную информацию и расширенные функции см. [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

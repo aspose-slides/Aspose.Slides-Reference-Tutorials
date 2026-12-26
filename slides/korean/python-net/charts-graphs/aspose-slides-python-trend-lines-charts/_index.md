@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides 마스터하기: 프레젠테이션 차트에 추세선 추가하기
 
 ## 소개
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### 결론
 
 이 가이드를 따라 하면 Python용 Aspose.Slides를 사용하여 프레젠테이션 내 차트에 추세선을 만들고 사용자 지정하는 방법을 배우게 됩니다. 이러한 기법을 사용하면 데이터 기반 슬라이드의 시각적 매력과 분석적 깊이를 크게 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

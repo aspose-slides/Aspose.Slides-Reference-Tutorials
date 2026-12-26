@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides .NET: Truy cập và thao tác hiệu quả các slide trình bày
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử áp dụng các giải pháp
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác các khả năng của Aspose.Slides cho .NET và chuyển đổi cách bạn làm việc với các tệp trình bày trong ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

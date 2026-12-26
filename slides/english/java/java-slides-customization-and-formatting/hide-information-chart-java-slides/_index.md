@@ -7,14 +7,7 @@ weight: 13
 url: /java/customization-and-formatting/hide-information-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Information from Chart in Java Slides
-
 
 ## Introduction to Hide Information from Chart in Java Slides
 
@@ -180,11 +173,3 @@ Yes, you can change the chart type dynamically by creating a new chart of the de
 ### How can I change the chart's title and axis labels programmatically?
 
 You can set the title and labels of the chart and axes by accessing their respective properties and setting the desired text and formatting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

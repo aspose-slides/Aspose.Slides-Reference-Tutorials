@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ الشرائح في PowerPoint باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -164,11 +159,3 @@ using Aspose.Slides;
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يزودك هذا الدليل الشامل بالمعرفة والأدوات اللازمة لاستنساخ الشرائح بشكل فعال داخل العروض التقديمية باستخدام Aspose.Slides لـ .NET، مما يعزز إنتاجيتك وجودة العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 비밀번호로 PowerPoint 저장
 
 ## 소개
@@ -75,11 +69,3 @@ Aspose.Slides는 PPTX, PPT 등 다양한 PowerPoint 형식을 지원합니다. �
 네, Aspose에서 무료 평가판을 다운로드할 수 있습니다. [웹사이트](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 커뮤니티와 Aspose 지원 직원으로부터 기술 지원을 받으려면 Aspose.Slides 포럼을 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat zvuk z časových os snímků PowerPointu pomocí Aspose.Slides v Javě: Podrobný návod
 
 ## Zavedení
@@ -167,11 +162,3 @@ A5: Zvažte rozdělení úkolů a zpracování snímků v dávkách, abyste lép
 - **Nákup**Získejte licenci přímo na [Obchod Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte experimentovat s dočasnou licencí dostupnou na jejich webových stránkách.
 - **Fórum podpory**Připojte se ke komunitě a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

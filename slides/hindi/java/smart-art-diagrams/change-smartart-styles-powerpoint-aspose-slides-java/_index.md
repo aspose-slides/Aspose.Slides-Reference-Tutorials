@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में SmartArt शैलियाँ कैसे बदलें
 Aspose.Slides for Java का उपयोग करके SmartArt शैलियों को सहजता से बदलकर अपने PowerPoint प्रस्तुतियों को रूपांतरित करें। यह व्यापक मार्गदर्शिका आपको प्रक्रिया के माध्यम से ले जाएगी, जिससे आप आसानी से दृश्य अपील और व्यावसायिकता को बढ़ा सकेंगे।
 
@@ -164,11 +159,3 @@ Java के लिए Aspose.Slides का उपयोग करते सम�
 - **सहायता:** [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/slides/11) 
 
 इन सुविधाओं में महारत हासिल करके, आप Aspose.Slides for Java के साथ गतिशील और आकर्षक पावरपॉइंट प्रेजेंटेशन बनाने की राह पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

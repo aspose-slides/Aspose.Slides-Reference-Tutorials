@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Parolalarını Doğrulayın
 
 ## giriiş
@@ -182,11 +177,3 @@ Uygulamaya hazır mısınız? Koda dalın ve eylem halinde görün!
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Artık bilgi ve kaynaklara sahip olduğunuza göre, bu çözümü Java projelerinize uygulamayı deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

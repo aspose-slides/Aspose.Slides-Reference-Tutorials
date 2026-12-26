@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανάκτηση και εμφάνιση διτονικών χρωμάτων με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ print("Duotone effective color2: " + str(duotone_effective.color2))
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας φάνηκε χρήσιμο! Δοκιμάστε να εφαρμόσετε τη λύση για να δείτε πώς μπορεί να μεταμορφώσει τις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

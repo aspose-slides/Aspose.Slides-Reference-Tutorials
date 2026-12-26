@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Slides Python: Δημιουργήστε γραφήματα εξωτερικού βιβλίου εργασίας στο PowerPoint
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για πρόσβαση σε όλες τις λειτουργίες;**
    - Επίσκεψη [Σελίδα προσωρινής άδειας χρήσης της Aspose](https://purchase.aspose.com/temporary-license/) να ζητήσετε ένα, παρέχοντας επιπλέον χρόνο για την αξιολόγηση των δυνατοτήτων του προϊόντος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

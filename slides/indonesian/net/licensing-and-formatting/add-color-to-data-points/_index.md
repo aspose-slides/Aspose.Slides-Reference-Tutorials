@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pewarnaan Bagan dengan Aspose.Slides untuk .NET
-
 
 Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penambahan warna ke titik data dalam bagan menggunakan Aspose.Slides untuk .NET. Aspose.Slides adalah pustaka yang hebat untuk bekerja dengan presentasi PowerPoint dalam aplikasi .NET. Menambahkan warna ke titik data dalam bagan dapat membuat presentasi Anda lebih menarik secara visual dan lebih mudah dipahami.
 
@@ -39,7 +32,6 @@ Sebelum Anda dapat bekerja dengan Aspose.Slides untuk .NET, Anda perlu mengimpor
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 Dalam contoh ini, kita akan menambahkan warna ke titik data dalam bagan menggunakan jenis bagan Sunburst.
 
@@ -123,11 +115,3 @@ Menambahkan warna pada titik data dalam bagan merupakan cara yang ampuh untuk me
 
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Slides untuk .NET?
    Untuk dukungan dan diskusi, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

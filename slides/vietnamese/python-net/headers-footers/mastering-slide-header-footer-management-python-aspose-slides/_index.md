@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Đầu trang và Chân trang trong Bài thuyết trình Python với Aspose.Slides
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Thử nghiệm các tính năng khác của Aspose.Slides để tùy chỉnh th�
 ## Phần Câu hỏi thường gặp (H2)
 1. **Làm thế nào để thiết lập văn bản chân trang tùy chỉnh?**
    - Sử dụng `set_footer_and_child_footers_text` phương pháp với văn bản mong muốn của bạn làm tham số.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animace grafů v PowerPointu pomocí Aspose.Slides .NET: Komplexní průvodce
 
 Oživte své prezentace v PowerPointu efektivní animací řad grafů pomocí Aspose.Slides pro .NET. Tento podrobný návod vás provede procesem načítání prezentace, přístupu k jejím snímkům a aplikováním dynamických animací na datové body grafu.
@@ -172,11 +167,3 @@ Ano, podporuje osobní i komerční použití. Podrobnosti o licenci jsou k disp
 - **Zakoupit licenci**: [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

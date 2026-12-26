@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a ciambella con foro in Java Slides
-
 
 ## Introduzione al grafico a ciambella con foro in Java Slides
 
@@ -102,11 +95,3 @@ Sì, puoi aggiungere etichette ai segmenti del grafico a ciambella utilizzando `
 ### È possibile aggiungere un titolo al grafico?
 
 Certamente! Puoi aggiungere un titolo al grafico utilizzando `setTitle` metodo sul `IChart` oggetto e fornendo il testo del titolo desiderato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

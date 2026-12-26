@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形をパターンで塗りつぶす
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Slides for Javaは以下からダウンロードできます。 [ここ](
 はい、Aspose.Slides for Java を使用すると、既存の PowerPoint プレゼンテーションを開いて編集し、保存できます。
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

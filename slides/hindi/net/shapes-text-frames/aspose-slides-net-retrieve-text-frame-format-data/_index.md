@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Aspose.Slides .NET में महारत हासिल करना: PowerPoint में प्रभावी टेक्स्ट फ़्रेम प्रारूप डेटा को पुनः प्राप्त करना और प्रबंधित करना\n\n## परिचय\nक्या आप अपने PowerPoint स्लाइडों के भीतर टेक्स्ट फ़्रेम गुणों के निष्कर्षण और प्रबंधन को स्वचालित करना चाहते हैं? **.NET के लिए Aspose.Slides** यह कार्य सरल बनाता है। इस ट्यूटोरियल में
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

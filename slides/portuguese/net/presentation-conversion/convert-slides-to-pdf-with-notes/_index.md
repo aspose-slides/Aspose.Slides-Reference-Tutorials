@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converta slides em PDF com notas
-
 
 # Escreva um guia tutorial passo a passo sobre como converter slides em PDF com notas usando Aspose.Slides para .NET
 
@@ -106,11 +99,3 @@ Você pode encontrar suporte e discussões na comunidade em [https://forum.aspos
 Sim, você pode comprar uma licença temporária em [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Concluindo, usando o Aspose.Slides para .NET, você pode facilmente converter slides do PowerPoint para o formato PDF com as notas intactas. É uma ferramenta valiosa para profissionais que precisam compartilhar apresentações com colegas e clientes, garantindo que o contexto importante não seja perdido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

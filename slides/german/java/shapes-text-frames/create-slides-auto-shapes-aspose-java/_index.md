@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie PowerPoint-Folien mit AutoFormen mithilfe von Aspose.Slides für Java
 ## Einführung
 Die programmgesteuerte Erstellung dynamischer Präsentationen spart Zeit und verbessert die Konsistenz zwischen Projekten. Ob bei der Automatisierung von Berichten oder der spontanen Erstellung von Foliensätzen – die Beherrschung der Folienerstellung in Java ist von unschätzbarem Wert. Diese Anleitung führt Sie durch das Erstellen von Verzeichnissen, das Generieren von PowerPoint-Präsentationen, das Hinzufügen von AutoFormen, das Formatieren von Text mit Aufzählungszeichen und das Speichern Ihrer Arbeit mit Aspose.Slides für Java.
@@ -147,11 +142,3 @@ Für ausführlichere Informationen und Unterstützung:
 - **Kostenlose Testversion und temporäre Lizenz:** [Aspose Downloads](https://releases.aspose.com/slides/java/) und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Stellen Sie Fragen im Aspose-Forum](https://forum.aspose.com/c/slides/11)
 Experimentieren Sie mit diesen Techniken und finden Sie heraus, wie sie in Ihre Projekte passen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

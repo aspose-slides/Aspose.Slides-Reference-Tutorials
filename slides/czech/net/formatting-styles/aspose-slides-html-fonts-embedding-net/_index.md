@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání vlastních HTML záhlaví a písem do Aspose.Slides pro .NET
 
 ## Zavedení
@@ -162,11 +157,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu ke zlepšení prezentací dokumentů s Aspose.Slides a získejte plnou kontrolu nad tím, jak se váš obsah zobrazuje online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

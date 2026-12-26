@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αντικειμένου εικόνας SVG σε ομάδα σχημάτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή αντικειμένου εικόνας SVG σε ομάδα σχημάτων σε διαφάνειες Java
 
@@ -137,11 +130,3 @@ finally
 ### Μπορώ να προσαρμόσω την εμφάνιση των μετατρεπόμενων σχημάτων;
 
 Βεβαίως! Μπορείτε να προσαρμόσετε την εμφάνιση, το μέγεθος και τη θέση των μετατρεπόμενων σχημάτων σύμφωνα με τις απαιτήσεις σας. Το Aspose.Slides παρέχει εκτεταμένα API για χειρισμό σχημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

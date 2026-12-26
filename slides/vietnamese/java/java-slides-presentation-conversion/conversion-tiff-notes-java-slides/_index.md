@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang TIFF với Ghi chú trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi sang TIFF với Ghi chú trong Java Slides
 
@@ -96,11 +89,3 @@ Có, Aspose.Slides for Java yêu cầu giấy phép hợp lệ để sử dụng
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể khám phá tài liệu toàn diện và các ví dụ mã trên trang Tham chiếu API Aspose.Slides for Java [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

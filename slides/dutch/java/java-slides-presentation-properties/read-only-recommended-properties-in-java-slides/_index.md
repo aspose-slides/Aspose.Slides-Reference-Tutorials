@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alleen-lezen aanbevolen eigenschappen in Java-dia's
-
 
 ## Inleiding tot het inschakelen van aanbevolen alleen-lezen-eigenschappen in Java-dia's
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Vergeet niet te vervangen `"YourPassword"` met het door u gewenste wachtwoord.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

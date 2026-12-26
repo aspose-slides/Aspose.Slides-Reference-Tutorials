@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ स्लाइड्स में बुलेट पॉइंट्स को कस्टमाइज़ करें
 
 ## परिचय
@@ -208,11 +203,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **दस्तावेज़ीकरण:** [Aspose.Slides .NET संदर्भ](https://reference.aspose.com/slides/net/)
 - **डाउनलोड करना:** [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/net/)
 - **खरीदना:** [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

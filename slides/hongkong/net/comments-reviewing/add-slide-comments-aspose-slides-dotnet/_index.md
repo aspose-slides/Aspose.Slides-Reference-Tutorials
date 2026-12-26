@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中新增投影片註釋
 
 ## 介紹
@@ -181,11 +176,3 @@ IComment comment = author.Comments.AddComment(para, slide, DateTime.Now);
 - **購買選項**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**： [免費試用](https://releases.aspose.com/slides/net/)， [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**：在 [Aspose 支援論壇] 上與社群互動
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

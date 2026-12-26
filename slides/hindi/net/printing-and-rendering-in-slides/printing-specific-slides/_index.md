@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Aspose.Slides के साथ प्रस्तुति स्लाइड प्रिंट करें
 
 ## परिचय
@@ -67,11 +61,3 @@ Aspose.Slides for .NET के साथ प्रोग्रामेटिक 
 उत्तर: बिल्कुल! आप इसका निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### प्रश्न: मैं .NET के लिए Aspose.Slides कैसे खरीद सकता हूँ?
 उत्तर: आप लाइब्रेरी खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

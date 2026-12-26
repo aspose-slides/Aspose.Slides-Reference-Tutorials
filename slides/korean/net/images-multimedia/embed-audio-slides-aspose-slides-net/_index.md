@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Slides를 사용하여 슬라이드에 오디오 삽입: 단계별 가이드
 
 ## 소개
@@ -166,11 +161,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 프레젠테이션에 오디오를 내장하는 자동화 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

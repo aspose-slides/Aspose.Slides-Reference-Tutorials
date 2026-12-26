@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kéttónusú effektek alkalmazása képekre a PowerPointban
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Igen, az Aspose.Slides for Java kompatibilis az összes főbb IDE-vel, beleértv
 Igen, ingyenes próbaverziót kaphatsz a [Aspose.Slides ingyenes próbaverzió oldal](https://releases.aspose.com/).
 ### Hol találok további példákat és dokumentációt az Aspose.Slides for Java-hoz?
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Slides dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Görüntüleri ve Multimedya Eğitimleri
 
 Görüntü ve multimedya eğitimlerimiz, Python'da Aspose.Slides kullanarak PowerPoint sunumlarını nasıl geliştireceğinizi gösterir. Bu adım adım kılavuzlar, resim ekleme ve biçimlendirme, ses ve video içeriği ekleme, medya sıkıştırmayı yönetme ve oynatma ayarlarını programatik olarak kontrol etme konularını kapsar. Her eğitim, görsel öğeleri zengin multimedya içeriğiyle etkili bir şekilde birleştiren ilgi çekici sunumlar oluşturmanıza yardımcı olan yaygın medya entegrasyon senaryoları için eksiksiz Python kod örnekleri içerir.
@@ -122,11 +117,3 @@ Python için güçlü Aspose.Slides kütüphanesini kullanarak videoları soruns
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak miniaturen van PowerPoint-dia-notities met Aspose.Slides voor Java
 
 In de snelle digitale wereld van vandaag is het maken van visueel aantrekkelijke en informatieve presentaties cruciaal. Een vaak over het hoofd gezien, maar essentieel aspect van het verbeteren van presentatieslides is het effectief gebruiken van dia-aantekeningen als miniaturen. Deze tutorial laat zien hoe je Aspose.Slides voor Java kunt gebruiken om een miniatuurafbeelding te maken van de aantekeningen die bij een PowerPoint-dia horen.
@@ -158,11 +153,3 @@ A: Controleer de compatibiliteit in de Aspose.Slides-documentatie voor specifiek
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed op weg om uw presentaties te verbeteren met Aspose.Slides voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

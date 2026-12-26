@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PDF के रूप में प्रस्तुतियाँ सहेजते समय असमर्थित फ़ॉन्ट्स को कैसे संभालें
 ## परिचय
 आज के डिजिटल परिदृश्य में, विचारों को प्रभावी ढंग से संप्रेषित करने के लिए प्रस्तुतियाँ महत्वपूर्ण हैं। हालाँकि, असमर्थित फ़ॉन्ट शैलियों के कारण PDF प्रारूप में प्रस्तुतियाँ निर्यात करते समय एक आम चुनौती उत्पन्न होती है। ये समस्याएँ स्वरूपण असंगतियों को जन्म दे सकती हैं जो सामग्री पठनीयता को प्रभावित करती हैं। यह ट्यूटोरियल दर्शाता है कि Aspose.Slides .NET का उपयोग करके इस समस्या को कैसे हल किया जाए `PdfOptions.RasterizeUnsupportedFontStyles` प्रॉपर्टी को संशोधित करना, यह सुनिश्चित करना कि कोई भी असमर्थित फ़ॉन्ट परिणामी पीडीएफ में बिटमैप के रूप में रास्टराइज़ हो।
@@ -120,11 +115,3 @@ Aspose.Slides के साथ सुचारू प्रदर्शन स�
 - **मुफ्त परीक्षण**: [निःशुल्क मूल्यांकन संस्करण आज़माएँ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

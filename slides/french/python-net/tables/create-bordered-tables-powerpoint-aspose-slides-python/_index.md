@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et formater des tableaux bordés dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -167,11 +162,3 @@ A5 : Oui, vous pouvez définir des largeurs individuelles à l'aide de `border_t
 - **Achat**:Obtenez une licence via [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Testez les fonctionnalités avec un [Licence d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: Obtenir un permis temporaire
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

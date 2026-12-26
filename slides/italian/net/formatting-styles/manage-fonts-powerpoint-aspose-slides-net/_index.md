@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come gestire i font in PowerPoint utilizzando Aspose.Slides per .NET
 ## Guida alla formattazione e agli stili
 
@@ -157,11 +152,3 @@ Pronti a fare il passo successivo? Implementate queste tecniche nei vostri proge
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai tutti gli strumenti e le conoscenze, inizia a implementare Aspose.Slides nelle tue applicazioni .NET per semplificare la gestione dei font nelle presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

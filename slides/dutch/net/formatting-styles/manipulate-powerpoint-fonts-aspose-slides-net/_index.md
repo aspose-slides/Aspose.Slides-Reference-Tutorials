@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u PowerPoint-lettertype-eigenschappen kunt manipuleren met Aspose.Slides .NET
 
 ## Invoering
@@ -163,11 +158,3 @@ Experimenteer met verschillende lettertypes en kleuren om te zien wat het beste 
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides voor .NET en til uw presentatievaardigheden naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

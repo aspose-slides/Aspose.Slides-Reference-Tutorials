@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Şekiller Nasıl Gizlenir
 
 ## giriiş
@@ -179,11 +174,3 @@ Bir sonraki adım olarak, sunum iş akışlarınızı otomatikleştirmek ve iyil
 - **Ücretsiz Deneme:** [Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

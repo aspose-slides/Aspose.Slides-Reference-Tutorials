@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 跨部分克隆幻灯片：综合指南
 
 ## 介绍
@@ -156,11 +151,3 @@ A5：它支持多种格式，包括 PPTX、PDF 和 PNG 或 JPEG 等图像格式�
 - [免费试用和临时许可证](https://releases.aspose.com/slides/python-net/)
 
 如需进一步帮助，请访问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

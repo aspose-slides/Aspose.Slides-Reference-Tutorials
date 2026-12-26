@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и настройки диаграмм в PowerPoint с помощью Aspose.Slides Java
 ## Введение
 Создание визуально привлекательных диаграмм необходимо для эффективных презентаций данных. Однако ручное создание может занять много времени и привести к ошибкам. С помощью Aspose.Slides для Java автоматизируйте настройку диаграмм эффективно в слайдах PowerPoint. Это руководство проведет вас через создание, настройку и улучшение кластеризованных столбчатых диаграмм с помощью Aspose.Slides.
@@ -175,11 +170,3 @@ try {
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

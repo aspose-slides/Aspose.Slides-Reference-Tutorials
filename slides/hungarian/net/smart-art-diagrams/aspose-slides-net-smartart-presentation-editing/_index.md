@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: SmartArt-elemek kezelése PowerPoint-bemutatókban
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Megtanultad, hogyan kezelheted a SmartArt elemeket PowerPoint-bemutatókban az A
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el bevezetni ezeket a hatékony funkciókat még ma, hogy átalakítsa a PowerPoint-prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

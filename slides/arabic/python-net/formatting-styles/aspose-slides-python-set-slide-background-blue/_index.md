@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين خلفية شريحة PowerPoint إلى اللون الأزرق باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/background_solid_out.pptx", slides.export.SaveF
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/slides/python-net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

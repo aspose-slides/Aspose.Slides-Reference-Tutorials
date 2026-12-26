@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji ramką tekstową w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Czy kiedykolwiek stanąłeś przed wyzwaniem dostosowania ramek tekstowych w prezentacji PowerPoint programowo? Niezależnie od tego, czy automatyzujesz generowanie raportów, czy dostosowujesz szablony, manipulowanie prezentacjami może zaoszczędzić czas i zwiększyć wydajność. Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Slides dla .NET** aby załadować plik programu PowerPoint i płynnie dostosować właściwości ramki tekstowej.
@@ -120,11 +115,3 @@ Rozważ dokładniejsze zapoznanie się z narzędziem Aspose.Slides, aby odkryć 
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

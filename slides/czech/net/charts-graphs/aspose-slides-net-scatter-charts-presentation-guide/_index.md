@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání bodových grafů do prezentací pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -190,11 +185,3 @@ Tento kód uloží soubor prezentace do zadaného umístění.
 
 ## Závěr
 Nyní jste úspěšně přidali bodové grafy do svých prezentací pomocí Aspose.Slides pro .NET. Pokračujte v prozkoumávání dalších funkcí a úprav dostupných v knihovně, abyste si vylepšili dovednosti v oblasti vizualizace dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

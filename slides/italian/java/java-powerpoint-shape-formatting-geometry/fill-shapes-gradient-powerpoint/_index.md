@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riempire le forme con sfumatura in PowerPoint
 
 ## Introduzione
@@ -114,11 +108,3 @@ Le interruzioni di sfumatura sono punti specifici all'interno di una sfumatura c
 Per supporto, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Dove posso scaricare l'ultima versione di Aspose.Slides per Java?
 Puoi scaricare l'ultima versione da [Pagina di download di Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

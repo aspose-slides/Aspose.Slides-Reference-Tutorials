@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e aprimore gráficos do PowerPoint com Aspose.Slides para .NET: um guia completo
 
 ## Introdução
@@ -148,11 +143,3 @@ O Aspose.Slides para .NET oferece uma estrutura robusta para automatizar tarefas
 - **Teste grátis**: [Comece seu teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

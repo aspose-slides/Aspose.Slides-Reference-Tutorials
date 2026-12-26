@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save PPTX as Slide Master with Aspose.Slides for Python
 
 In the world of presentations, efficiency and control are paramount. Whether you're preparing a business proposal or an educational lecture, being able to manipulate slides programmatically can save time and ensure consistency. This tutorial will guide you through using Aspose.Slides for Python to save a PowerPoint presentation in Slide Master view. Perfect for developers looking to automate their slide management processes.
@@ -135,11 +130,3 @@ A: Engage with the community through the [Aspose Forum](https://forum.aspose.com
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Dive into the world of automated presentation management with Aspose.Slides for Python and transform how you handle your slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

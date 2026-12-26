@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET चार्ट में भरण रंग को उलटें: एक डेवलपर गाइड
 ## परिचय
 दृश्य रूप से आकर्षक प्रस्तुतियाँ बनाने के लिए अक्सर ऐसे चार्ट जोड़ने की आवश्यकता होती है जो डेटा अंतर्दृष्टि को प्रभावी ढंग से संप्रेषित करते हैं। यदि आप .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियाँ विकसित कर रहे हैं, तो यह मार्गदर्शिका आपको दिखाएगी कि कैसे एक बुनियादी चार्ट बनाया जाए और एक उलटा भरण रंग सुविधा लागू की जाए - आपके डेटासेट में नकारात्मक मानों को हाइलाइट करने के लिए एक शक्तिशाली उपकरण। यह ट्यूटोरियल उन डेवलपर्स के लिए डिज़ाइन किया गया है जो Aspose.Slides की मज़बूत सुविधाओं का लाभ उठाकर अपनी प्रस्तुतियों को बेहतर बनाना चाहते हैं।
@@ -141,11 +136,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/SetInvertFillColorChart_out.pptx", SaveFormat
 - **खरीदना**: सीधे लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: के माध्यम से सुविधाओं का परीक्षण करें [परीक्षण पृष्ठ](https://releases.aspose.com/slides/net/) या फिर अस्थायी लाइसेंस प्राप्त करें [लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

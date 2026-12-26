@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Khung Đối tượng OLE vào PowerPoint
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp nhiều tùy chọn để tùy ch�
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Slides cho Java ở đâu?
 Bạn có thể tìm kiếm sự hỗ trợ và trợ giúp từ diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

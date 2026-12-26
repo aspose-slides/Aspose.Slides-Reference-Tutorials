@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ Sunburst trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ Sunburst trong Java Slides với Aspose.Slides
 
@@ -176,11 +169,3 @@ Có, bạn có thể thêm nhiều điểm dữ liệu hơn vào biểu đồ b�
 ### Có thể tạo biểu đồ Sunburst tương tác bằng siêu liên kết không?
 
 Có, bạn có thể tạo biểu đồ Sunburst tương tác với siêu liên kết bằng cách thêm siêu liên kết vào các thành phần hoặc phân đoạn biểu đồ cụ thể. Tham khảo tài liệu Aspose.Slides để biết chi tiết về cách thêm siêu liên kết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

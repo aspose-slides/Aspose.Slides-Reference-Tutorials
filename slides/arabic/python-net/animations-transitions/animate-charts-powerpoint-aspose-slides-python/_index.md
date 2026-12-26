@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحريك الرسوم البيانية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 مرحبًا بك في الدليل الشامل حول إضافة الرسوم المتحركة الديناميكية إلى عناصر المخطط في عروض PowerPoint التقديمية باستخدام **Aspose.Slides لـ Python**سواء كنت محلل بيانات أو متخصصًا في الأعمال أو معلمًا، فإن إتقان هذه التقنية يمكن أن يحول شرائحك الثابتة إلى أدوات سرد قصصية جذابة.
@@ -192,11 +187,3 @@ A1: إنها مكتبة لإنشاء ملفات PowerPoint ومعالجتها ب
 - **منتدى الدعم**:للحصول على المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لإنشاء عروض PowerPoint متحركة رائعة باستخدام Aspose.Slides للغة بايثون. استمتع بالتحريك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

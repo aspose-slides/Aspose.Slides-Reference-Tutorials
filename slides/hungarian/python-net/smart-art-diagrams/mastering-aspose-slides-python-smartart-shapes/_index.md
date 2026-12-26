@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-ábrák elérése és kezelése Pythonban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ További kutatás céljából próbáljon meg további funkciókat megvalósíta
 - **Támogatási fórum:** [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az Aspose.Slides Python-alapú elsajátításába, és tárd fel a prezentációautomatizálás teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

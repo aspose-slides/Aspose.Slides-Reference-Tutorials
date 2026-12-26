@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Categorieën en elementen animeren in Java-dia's
-
 
 ## Inleiding tot het animeren van categorie-elementen in Java-dia's
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Sla ten slotte de gewijzigde presentatie met de geanimeerde grafiek op in een nieuw bestand. Vervang `"AnimatingCategoriesElements_out.pptx"` met de gewenste naam voor het uitvoerbestand.
 
-
 ## Volledige broncode voor het animeren van categorie-elementen in Java-dia's
 ```java
 // Het pad naar de documentenmap.
@@ -125,12 +117,3 @@ Ja, u kunt vergelijkbare animaties toepassen op andere soorten grafieken door de
 ### Hoe kan ik meer te weten komen over Aspose.Slides voor Java?
 
 Voor uitgebreide documentatie en aanvullende bronnen, bezoek de [Aspose.Slides voor Java API-referentie](https://reference.aspose.com/slides/java/)U kunt de bibliotheek ook downloaden van [hier](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

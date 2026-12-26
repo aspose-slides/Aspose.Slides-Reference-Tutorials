@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python の実装方法: PowerPoint で外部ブック グラフを作成する
 
 ## 導入
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **全機能にアクセスするための一時ライセンスを取得するにはどうすればよいですか?**
    - 訪問 [Aspose の一時ライセンスページ](https://purchase.aspose.com/temporary-license/) リクエストすることで、製品の機能を評価する追加の時間を確保できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

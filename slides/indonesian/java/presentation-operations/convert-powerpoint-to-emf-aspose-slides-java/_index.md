@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Slide PowerPoint ke Format EMF Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Jelajahi lebih banyak fitur Aspose.Slides, seperti mengonversi seluruh presentas
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Java dan tingkatkan kemampuan penanganan presentasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

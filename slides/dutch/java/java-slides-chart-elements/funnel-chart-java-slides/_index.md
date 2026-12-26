@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trechterdiagram in Java-dia's
-
 
 ## Inleiding tot trechterdiagrammen in Java Slides
 
@@ -152,11 +145,3 @@ U kunt fouten en uitzonderingen afhandelen met behulp van standaard Java-mechani
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Slides voor Java?
 
 Meer voorbeelden en gedetailleerde documentatie over het gebruik van Aspose.Slides voor Java vindt u in de [documentatie](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

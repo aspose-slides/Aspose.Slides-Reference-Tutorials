@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تدرجات لونية مذهلة في PowerPoint باستخدام Aspose.Slides
 
 ## مقدمة
@@ -81,11 +75,3 @@ pres.Save(dataDir + "EllipseShpGrad_out.pptx", SaveFormat.Pptx);
 أ: اطلب المساعدة وتواصل مع المجتمع بشأن [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### س: هل يمكنني شراء ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 ج: بالتأكيد يمكنك الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

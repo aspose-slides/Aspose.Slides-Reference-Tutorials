@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط شفافية النص في الظل باستخدام Java
 
 ## مقدمة
@@ -78,11 +72,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات Java
 يمكن العثور على وثائق Aspose.Slides لـ Java [هنا](https://reference.aspose.com/slides/java/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 للحصول على الدعم والتفاعل المجتمعي، قم بزيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

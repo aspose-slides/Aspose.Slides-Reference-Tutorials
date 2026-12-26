@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvoegen in presentaties uitvoeren
 
 ## Invoering
@@ -158,11 +152,3 @@ Voor ondersteuning en hulp kunt u terecht op de [Aspose.Slides forum](https://fo
 Zeker! U kunt een gratis proefversie van Aspose.Slides voor .NET gebruiken vanaf [hier](https://releases.aspose.com/).
 ## Conclusie
 In deze tutorial hebben we de interessante mogelijkheden van Aspose.Slides voor .NET voor het samenvoegen van documenten in presentaties onderzocht. Door de stapsgewijze handleiding te volgen, kunt u moeiteloos dynamische en gepersonaliseerde presentaties maken. Verbeter uw .NET-ontwikkelervaring met Aspose.Slides voor het naadloos genereren van presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình động với biểu đồ cột nhóm trong .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo bản t
    - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn, như được nêu chi tiết trong phần cài đặt.
 3. **Tôi có thể sử dụng Aspose.Slides cho các ứng dụng thương mại không?**
    - Có, bạn có thể mua giấy phép sử dụng thương mại từ [Trang mua hàng của Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

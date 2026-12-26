@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 주식 차트 마스터하기: 종합 가이드
 
 ## 소개
@@ -187,11 +182,3 @@ Aspose.Slides .NET을 사용하여 주식 차트를 마스터하면 역동적이
 - "Aspose.Slides .NET"
 - "주식 차트 생성"
 - "재무 보고 시각화"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

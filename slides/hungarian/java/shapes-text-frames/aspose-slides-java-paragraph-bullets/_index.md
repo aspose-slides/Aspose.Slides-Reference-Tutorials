@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bekezdésjelek elsajátítása Java nyelven az Aspose.Slides használatával: Átfogó útmutató a továbbfejlesztett prezentációkhoz
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbá
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形を非表示にする
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slidesは、.NET、Python、C++など、様々なプログラミング言
 はい、無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
 ### Aspose.Slides のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

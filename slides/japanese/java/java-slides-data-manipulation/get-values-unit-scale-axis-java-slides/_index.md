@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの軸から値と単位スケールを取得する
-
 
 ## Javaスライドで軸から値と単位スケールを取得する方法の紹介
 
@@ -130,11 +123,3 @@ Aspose.Slides for Java は、最新の Java バージョンをサポートする
 ### Aspose.Slides for Java に関するその他のリソースやドキュメントはどこで入手できますか?
 
 包括的なドキュメントと追加リソースについては、 [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/) Webサイト。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

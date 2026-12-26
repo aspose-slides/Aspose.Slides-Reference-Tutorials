@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan dan Melindungi File PPTX dengan Aman Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur-fitur lanjutan
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

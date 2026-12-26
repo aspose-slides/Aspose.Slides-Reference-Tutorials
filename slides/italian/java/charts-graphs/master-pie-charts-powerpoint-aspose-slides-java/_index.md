@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e personalizza grafici a torta in PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -189,11 +184,3 @@ A3: Ottimizzare la gestione dei dati e prendere in considerazione tecniche di ge
 
 **D4: È possibile esportare i grafici a torta in altri formati?**
 R4: Sì, Aspose.Slides supporta l'esportazione di grafici in vari formati di immagini e documenti per una maggiore compatibilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

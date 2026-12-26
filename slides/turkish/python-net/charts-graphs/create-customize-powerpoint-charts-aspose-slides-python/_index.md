@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Grafik Oluşturma ve Özelleştirmede Ustalaşma
 
 ## giriiş
@@ -207,11 +202,3 @@ Bu öğreticiyi takip ederek artık Aspose.Slides for Python kullanarak PowerPoi
 - "PowerPoint grafik özelleştirme"
 - "Python kullanarak PowerPoint'te grafikler oluşturun"
 - "Python sunum geliştirme"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

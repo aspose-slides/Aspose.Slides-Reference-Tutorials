@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A diagram adatcímkéjének tényleges pozíciójának lekérése Java diákban
-
 
 ## Bevezetés a diagram adatcímkéjének tényleges pozíciójának lekéréséhez Java diákban
 
@@ -165,11 +158,3 @@ A létrehozott prezentációt a következővel mentheti el: `save` metódus. Adj
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET-hez - OLE objektumadatok kinyerése oktatóanyag
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Fedezze fel az Aspose.Slides dokumentációját [itt](https://reference.aspose.c
 Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hogyan kaphatok támogatást az Aspose.Slides-szal kapcsolatos kérdésekkel kapcsolatban?
 Látogassa meg az Aspose.Slides támogatási fórumot [itt](https://forum.aspose.com/c/slides/11) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

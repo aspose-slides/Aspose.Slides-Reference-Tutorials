@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta positionskoordinater för en del i Java-bilder
-
 
 ## Introduktion till att hämta positionskoordinater för en del i Java Slides
 
@@ -128,11 +121,3 @@ Ja, Aspose.Slides för Java stöder olika PowerPoint-filformat, inklusive PPTX, 
 ### Hur kan jag få ytterligare support eller hjälp med Aspose.Slides för Java?
 
 Du kan få tillgång till ytterligare support och resurser på Asposes webbplats. De erbjuder forum, dokumentation och premiumsupportalternativ för användare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

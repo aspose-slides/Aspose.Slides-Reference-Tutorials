@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar y acceder a las propiedades de forma de tinta en diapositivas con Aspose.Slides para .NET
 
 ## Introducción
@@ -160,11 +155,3 @@ En este tutorial, exploramos cómo recuperar y acceder a las propiedades de form
 - [Versión de prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de la comunidad Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

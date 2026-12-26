@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為帶有嵌入字體的 HTML
-
 
 在當今數位時代，線上共享簡報和文件已成為一種常見的做法。然而，經常出現的一個挑戰是確保在將簡報轉換為 HTML 時正確顯示字體。本逐步教學將引導您完成使用 Aspose.Slides for .NET 將簡報轉換為帶有嵌入字體的 HTML 的過程，確保您的文件看起來符合您的預期。
 
@@ -128,12 +121,3 @@ pres.Save("pres.html", SaveFormat.Html, htmlOptionsEmbed);
 ### 5. 在哪裡可以找到更多有關 Aspose.Slides for .NET 的資源和支援？
 
 您可以存取豐富的資源，包括文檔， [Aspose.Slides for .NET API 參考](https://reference。aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

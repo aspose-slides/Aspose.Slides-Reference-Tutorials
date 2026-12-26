@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De verticale uitlijning van tekst in PowerPoint-tabellen beheersen met Aspose.Slides voor Python
 
 ## Invoering
@@ -162,11 +157,3 @@ Voor meer informatie kunt u de volgende links raadplegen:
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van overtuigende presentaties met Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

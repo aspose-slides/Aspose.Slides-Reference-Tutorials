@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-properties-management/modify-built-in-properties-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Built-in Properties in PowerPoint
 
 ## Introduction
@@ -73,11 +67,3 @@ Absolutely! You can create scripts or applications to automate property modifica
 While Aspose.Slides provides extensive functionality, some advanced features might have limitations depending on the PowerPoint format and version.
 ### Is technical support available for Aspose.Slides?
 Yes, you can seek assistance and participate in discussions on the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

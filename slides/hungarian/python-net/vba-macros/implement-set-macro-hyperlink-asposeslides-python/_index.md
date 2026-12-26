@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk Set Macro Hyperlink Click-et az Aspose.Slides-ban Python használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -162,11 +157,3 @@ A5: Az Aspose.Slides számos PowerPoint formátumot támogat, de mindig ellenőr
 - **Támogatás:** Kérdések esetén csatlakozzon a közösségi fórumhoz a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 Reméljük, hogy ez az útmutató segít abban, hogy prezentációidat interaktívabbá és hatékonyabbá tedd. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

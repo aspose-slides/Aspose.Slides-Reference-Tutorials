@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo usar Aspose.Slides para .NET para establecer una imagen como fondo de diapositiva de PowerPoint
 
 ## Introducción
@@ -179,11 +174,3 @@ Aprendió a configurar una imagen como fondo de diapositiva con Aspose.Slides pa
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

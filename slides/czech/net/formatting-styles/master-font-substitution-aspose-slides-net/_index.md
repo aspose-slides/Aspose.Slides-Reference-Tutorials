@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí nahrazování písem v prezentacích s Aspose.Slides .NET
 
 ## Zavedení
@@ -155,11 +150,3 @@ Navštivte [Dokumentace Aspose](https://reference.aspose.com/slides/net/) pro po
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí Aspose.Slides ještě dnes a zrevolucionizujte způsob, jakým zpracováváte prezentace na různých platformách!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

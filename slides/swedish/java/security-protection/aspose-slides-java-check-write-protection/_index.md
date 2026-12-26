@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide: Implementera skrivskyddskontroller för presentationer med Aspose.Slides Java
 
 ## Introduktion
@@ -171,12 +166,3 @@ Du har nu lärt dig hur du kontrollerar skrivskyddet för presentationer med Asp
    Du kan lägga till den som ett Maven- eller Gradle-beroende, eller ladda ner JAR-filerna direkt från deras versionssida.
 3. **Kan jag kontrollera lösenordsskyddet för öppnings- och sparåtgärder separat?**  
    Ja, använd `IPresentationInfo` för öppna lösenord och `IProtectionManager` för att hantera skrivskydd som rör sparning.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

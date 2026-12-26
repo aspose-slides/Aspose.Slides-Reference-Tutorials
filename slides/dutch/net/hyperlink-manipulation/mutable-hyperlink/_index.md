@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veranderlijke hyperlinkcreatie in Aspose.Slides voor .NET
-
 
 In de wereld van moderne softwareontwikkeling is het creëren van dynamische presentaties met interactieve hyperlinks cruciaal om uw publiek te boeien. Aspose.Slides voor .NET is een krachtige tool waarmee u PowerPoint-presentaties kunt bewerken en aanpassen, inclusief het maken van veranderlijke hyperlinks. In deze stapsgewijze handleiding leiden we u door het proces van het maken van veranderlijke hyperlinks met Aspose.Slides voor .NET. 
 
@@ -104,11 +97,3 @@ Absoluut. Aspose.Slides voor .NET biedt uitgebreide opties voor het aanpassen va
 
 ### 5. Is Aspose.Slides voor .NET geschikt voor het maken van interactieve e-learninginhoud?
 Ja, Aspose.Slides voor .NET is een veelzijdige tool waarmee u interactieve e-learninginhoud kunt maken, inclusief hyperlinks, quizzen en multimedia-elementen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

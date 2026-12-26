@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ hệ số tỷ lệ
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Bạn có thể tìm thấy hỗ trợ cho Aspose.Slides cho Java trên [Diễn 
 Bạn có thể mua Aspose.Slides cho Java từ [trang mua hàng](https://purchase.aspose.com/buy).
 ### Tôi có cần giấy phép tạm thời để sử dụng Aspose.Slides cho Java không?
 Có, bạn có thể xin giấy phép tạm thời từ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

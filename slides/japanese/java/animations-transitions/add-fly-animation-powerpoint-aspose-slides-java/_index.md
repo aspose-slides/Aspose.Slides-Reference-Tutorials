@@ -76,10 +76,6 @@ url: /ja/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用したフライ アニメーション PowerPoint の追加
 
 ## はじめに
@@ -261,10 +257,3 @@ A: ファイルアクセスとアニメーションコードを try‑catch ブ�
 - [動的 PowerPoint Java の作成 – Aspose.Slides アニメーションタイプガイド](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [アニメーション分析ツールの作成方法 - Aspose.Slides for Java を使用して PowerPoint アニメーション効果を取得](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Aspose.Slides for Java を使用して PowerPoint スライドのトランジションを設定する方法](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

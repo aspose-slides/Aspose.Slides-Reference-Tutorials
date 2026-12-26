@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python kullanarak PowerPoint'te Resim Çerçevesi Olarak Bir Görüntü Nasıl Eklenir
 
 ## giriiş
@@ -197,12 +192,3 @@ Aspose.Slides işlevleri hakkında daha fazla bilgi ve daha fazla keşif için:
 - **Satın almak**: [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

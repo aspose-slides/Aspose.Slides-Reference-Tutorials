@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-formaterings- och stylinghandledning för Aspose.Slides .NET
 
 Lär dig hur du skapar professionellt utformade PowerPoint-presentationer med våra Aspose.Slides .NET-formateringshandledningar. Dessa omfattande guider visar hur du tillämpar och hanterar presentationsteman, arbetar med färgscheman, implementerar konsekvent stil och kontrollerar layoutelement programmatiskt. Varje handledning innehåller praktiska C#-kodexempel som visar hur du skapar visuellt tilltalande bilder med konsekvent formatering som förbättrar informationspresentationen och bibehåller varumärkesidentiteten.
@@ -77,11 +72,3 @@ Lär dig hur du programmatiskt kommer åt och ändrar bildbakgrunder i PowerPoin
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

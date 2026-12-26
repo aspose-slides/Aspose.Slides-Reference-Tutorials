@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตคุณสมบัติการนำเสนอด้วยเทมเพลตใหม่
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides นำเสนอคุณลักษณะและความ
 แน่นอนว่า Aspose.Slides มีตัวเลือกการปรับแต่งคุณสมบัติการนำเสนออย่างครอบคลุม ช่วยให้คุณปรับแต่งให้ตรงตามความต้องการเฉพาะของคุณได้
 ### ฉันสามารถค้นหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถสำรวจเอกสาร Aspose.Slides เข้าร่วมฟอรัมชุมชน หรือติดต่อฝ่ายสนับสนุน Aspose เพื่อขอความช่วยเหลือหรือสอบถามข้อมูลต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

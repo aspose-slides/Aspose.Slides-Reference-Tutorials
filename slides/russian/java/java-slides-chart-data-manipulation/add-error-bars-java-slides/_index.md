@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить планки погрешностей в слайды Java
-
 
 ## Введение в добавление планок погрешностей в слайды Java с помощью Aspose.Slides
 
@@ -136,11 +129,3 @@ finally
 ### Где я могу найти более подробную информацию об Aspose.Slides для Java?
 
 Вы можете обратиться к [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) для получения подробной информации об использовании библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

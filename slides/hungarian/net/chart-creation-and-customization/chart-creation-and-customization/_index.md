@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram létrehozása és testreszabása az Aspose.Slides-ban
-
 
 ## Bevezetés
 
@@ -118,11 +111,3 @@ Látogassa meg az Aspose támogatási fórumot [itt](https://forum.aspose.com/) 
 
 ### Vásárolhatok ideiglenes licencet az Aspose.Slides for .NET-hez?
 Igen, ideiglenes licencet szerezhet be az Aspose weboldaláról. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

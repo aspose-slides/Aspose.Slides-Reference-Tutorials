@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير النص في عقدة SmartArt باستخدام Aspose.Slides لـ Java
 
 اكتشف كيفية تعديل النص بسهولة داخل عقدة معينة من رسم SmartArt في عرض تقديمي في PowerPoint باستخدام **Aspose.Slides لـ Java**.
@@ -173,11 +168,3 @@ presentation.save(dataDir + "/ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استفد من قوة Aspose.Slides for Java لرفع مهارات أتمتة PowerPoint الخاصة بك إلى مستويات جديدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

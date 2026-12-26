@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şekil Segmentlerini Kaldır - Aspose.Slides .NET Eğitimi
 
 ## giriiş
@@ -76,11 +70,3 @@ Try-catch bloklarını kullanarak uygun hata işlemeyi uygulayın.
 Hayır, değişiklikler kaydedildikten sonra geri alınamaz. Değişiklik yapmadan önce yedekleri kaydetmeyi düşünün.
 ### Ek destek veya yardımı nereden alabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği ve tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

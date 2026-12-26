@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 自動化 PowerPoint 簡報：使用 Aspose.Slides for Python 新增形狀和動畫
 
 ## 介紹
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 在本教學中，您學習如何使用 Aspose.Slides for Python 自動化 PowerPoint 簡報。現在您可以添加帶有文字的形狀、實現動畫效果以及使用自訂路徑動畫建立互動元素。為了進一步探索這些功能，請考慮嘗試不同的形狀類型和動畫效果。
 
 **後續步驟**：嘗試將這些技術應用到您自己的專案中，並在下面的評論中分享您的經驗！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

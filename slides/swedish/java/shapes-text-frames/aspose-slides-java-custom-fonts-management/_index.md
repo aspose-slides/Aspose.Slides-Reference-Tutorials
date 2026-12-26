@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassad typsnittshantering med Aspose.Slides Java
 
 ## Introduktion
@@ -157,11 +152,3 @@ I den här handledningen har du lärt dig hur du laddar, renderar och hanterar a
 - [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Genom att bemästra dessa tekniker kommer du att vara väl rustad för att skapa fantastiska presentationer med anpassade teckensnitt med Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าส่วนหัวและส่วนท้ายในสไลด์ Notes โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 คุณจำเป็นต้องตั้งค่าส่วนหัว ส่วนท้าย หมายเลขสไลด์ หรือวันที่และเวลาให้สม่ำเสมอในทุกสไลด์ในงานนำเสนอหรือไม่ ด้วย Aspose.Slides สำหรับ .NET งานนี้จึงราบรื่นไร้รอยสะดุด บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการกำหนดค่าส่วนหัวและส่วนท้ายของสไลด์บันทึกย่อหลักโดยใช้ C# ไม่ว่าจะเตรียมรายงานธุรกิจหรือสื่อการศึกษา การเชี่ยวชาญคุณสมบัติเหล่านี้จะช่วยประหยัดเวลาได้อย่างมาก
@@ -140,11 +135,3 @@ presentation.Save(dataDir + "testresult.pptx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมสำหรับการเจาะลึก Aspose.Slides สำหรับ .NET และปลดปล่อยศักยภาพทั้งหมดของมันในโครงการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

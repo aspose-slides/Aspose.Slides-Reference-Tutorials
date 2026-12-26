@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwenden Sie Bildaufzählungszeichen in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -176,11 +171,3 @@ Sie haben gelernt, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für .NE
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie mit der Implementierung dieser Techniken und bringen Sie Ihre Präsentationsfähigkeiten mit Aspose.Slides für .NET auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

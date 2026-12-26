@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में चार्ट ट्रेंड लाइनों का अन्वेषण
-
 
 डेटा विज़ुअलाइज़ेशन और प्रस्तुति की दुनिया में, चार्ट को शामिल करना जानकारी को प्रभावी ढंग से व्यक्त करने का एक शक्तिशाली तरीका हो सकता है। Aspose.Slides for .NET चार्ट के साथ काम करने के लिए टूल का एक सुविधा संपन्न सेट प्रदान करता है, जिसमें आपके चार्ट में ट्रेंड लाइन जोड़ने की क्षमता भी शामिल है। इस ट्यूटोरियल में, हम Aspose.Slides for .NET का उपयोग करके चरण-दर-चरण तरीके से चार्ट में ट्रेंड लाइन जोड़ने की प्रक्रिया में गहराई से उतरेंगे। 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NET एक बहुमुखी लाइब्रेरी 
 
 ### क्या मुझे Aspose.Slides for .NET के लिए अस्थायी लाइसेंस की आवश्यकता है?
 आप .NET के लिए Aspose.Slides हेतु अस्थायी लाइसेंस यहाँ से प्राप्त कर सकते हैं [इस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

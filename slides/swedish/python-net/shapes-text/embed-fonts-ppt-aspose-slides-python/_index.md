@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in teckensnitt i PowerPoint-presentationer med Aspose.Slides för Python
 
 ## Introduktion
@@ -146,11 +141,3 @@ A5: Funktionen för inbäddning av teckensnitt är specifik för Aspose.Slides; 
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Genom att utnyttja dessa resurser kan du förbättra dina färdigheter och utnyttja Aspose.Slides för Python till dess fulla potential. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

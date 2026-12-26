@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 슬라이드 복제 기술
 
 ##  소개
@@ -57,11 +51,3 @@ Aspose.Slides를 사용하여 Java에서 프레젠테이션 간에 슬라이드�
 Aspose.Slides for Java를 사용하여 동일한 프레젠테이션 내에서 슬라이드를 복제하는 방법에 대한 가이드를 참고하세요. PowerPoint 작업을 간소화하려는 개발자에게 적합합니다.
 ### [동일한 프레젠테이션 내에서 슬라이드를 끝까지 복제](./clone-slide-end-within-same-presentation-powerpoint/)
 Aspose.Slides for Java를 사용하여 프레젠테이션 끝에 슬라이드를 복제하는 방법을 단계별 가이드를 통해 알아보세요. Java 개발자에게 안성맞춤입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

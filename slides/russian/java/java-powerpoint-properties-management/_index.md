@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление свойствами Java PowerPoint
-
 
 ## Введение
 
@@ -46,11 +39,3 @@
 Узнайте, как изменять встроенные свойства в презентациях PowerPoint с помощью Aspose.Slides для Java. Улучшайте свои презентации программно.
 ### [Обновите свойства презентации с помощью нового шаблона](./update-presentation-properties-new-template/)
 Узнайте, как обновить свойства презентации с помощью Aspose.Slides для Java. Улучшите свои проекты Java с помощью бесшовного изменения метаданных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

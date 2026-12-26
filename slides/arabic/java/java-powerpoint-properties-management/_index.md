@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة خصائص Java PowerPoint
-
 
 ## مقدمة
 
@@ -46,11 +39,3 @@
 تعرّف على كيفية تعديل الخصائص المضمنة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. حسّن عروضك التقديمية برمجيًا.
 ### [تحديث خصائص العرض التقديمي باستخدام قالب جديد](./update-presentation-properties-new-template/)
 تعرّف على كيفية تحديث خصائص العرض التقديمي باستخدام Aspose.Slides لجافا. حسّن مشاريع جافا الخاصة بك مع تعديل سلس للبيانات الوصفية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

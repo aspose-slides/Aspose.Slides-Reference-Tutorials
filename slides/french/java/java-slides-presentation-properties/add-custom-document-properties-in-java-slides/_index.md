@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des propriétés de document personnalisées dans les diapositives Java
-
 
 ## Introduction à l'ajout de propriétés de document personnalisées dans les diapositives Java
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 Ce code affichera les noms et les valeurs de toutes les propriétés personnalisées dans la présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

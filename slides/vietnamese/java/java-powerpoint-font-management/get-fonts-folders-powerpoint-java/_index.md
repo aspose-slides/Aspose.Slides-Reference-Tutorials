@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy thư mục phông chữ trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -54,11 +48,3 @@ Có, bạn có thể xin giấy phép tạm thời cho mục đích đánh giá 
 Bạn có thể ghé thăm diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để tìm kiếm sự hỗ trợ từ cộng đồng hoặc nhóm hỗ trợ Aspose.
 ### Tôi có thể mua Aspose.Slides cho Java ở đâu?
 Bạn có thể mua Aspose.Slides cho Java từ trang web [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

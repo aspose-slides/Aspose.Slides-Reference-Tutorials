@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中转换为 Markdown
-
 
 ## 简介 在 Java 中转换为 Markdown 幻灯片
 
@@ -144,11 +137,3 @@ try {
 ### 在哪里可以找到更多文档和资源？
 
 您可以参考 Aspose.Slides for Java 文档 [Aspose.Slides for Java API 参考](https://reference.aspose.com/slides/java/) 以获取详细信息和其他示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

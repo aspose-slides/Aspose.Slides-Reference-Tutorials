@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlinks toevoegen en tekst opmaken in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -216,11 +211,3 @@ Klaar om je presentatie naar een hoger niveau te tillen? Probeer deze oplossinge
    - Ja, u kunt hyperlinks toepassen op verschillende tekstelementen in PowerPoint met behulp van Aspose.Slides.
 3. **Wat zijn enkele veelvoorkomende problemen bij het instellen van Aspose.Slides voor Python?**
    - Zorg ervoor dat u de juiste versie van Python hebt en dat alle afhankelijkheden correct zijn geïnstalleerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

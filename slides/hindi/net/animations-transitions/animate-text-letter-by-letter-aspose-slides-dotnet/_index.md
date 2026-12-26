@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में अक्षर द्वारा टेक्स्ट को एनिमेट करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides for .NET का उपयोग करके टेक्स्ट
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: यहां आवेदन करें: [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: मदद चाहिए? संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

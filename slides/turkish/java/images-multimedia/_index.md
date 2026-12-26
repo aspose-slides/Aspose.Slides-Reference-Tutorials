@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Görüntüleri ve Multimedya Eğitimleri
 
 Görüntü ve multimedya eğitimlerimiz, Java'da Aspose.Slides kullanarak PowerPoint sunumlarını zengin medya ile nasıl geliştireceğinizi gösterir. Bu pratik kılavuzlar, resim ekleme ve biçimlendirme, ses ve video klipleri ekleme, görüntü albümleri oluşturma ve medya oynatma ayarlarını yönetme konularında yol gösterir. Her eğitim, slaytları görsel ve işitsel öğelerle etkili bir şekilde birleştiren daha ilgi çekici sunum uygulamaları oluşturmanıza yardımcı olan yaygın multimedya senaryoları için ayrıntılı Java kod örnekleri içerir.
@@ -113,11 +108,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarına sorunsuz bir şekilde 
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

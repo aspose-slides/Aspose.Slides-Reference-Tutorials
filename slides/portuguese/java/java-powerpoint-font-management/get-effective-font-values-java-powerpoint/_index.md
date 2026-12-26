@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha valores de fonte eficazes no PowerPoint Java
 
 ## Introdução
@@ -70,11 +64,3 @@ Você pode implementar mecanismos de tratamento de erros, como blocos try-catch,
 Sim, o Aspose.Slides permite que você acesse valores de fonte de apresentações protegidas por senha, desde que você forneça as credenciais corretas.
 ### Há alguma limitação quanto às propriedades da fonte que podem ser recuperadas?
 O Aspose.Slides oferece amplos recursos para recuperação de propriedades de fontes, abrangendo a maioria dos aspectos comuns de formatação. No entanto, certos recursos avançados ou especializados de fontes podem não estar disponíveis por meio desse método.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

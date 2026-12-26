@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rechthoekige vorm maken en opmaken in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -202,11 +197,3 @@ A: Zorg ervoor dat de directorypaden geldig en schrijfbaar zijn. Gebruik `create
 
 **V: Zijn er beperkingen bij het gebruik van Aspose.Slides voor Java?**
 A: De bibliotheek beschikt over veel functies, maar raadpleeg altijd de meest recente documentatie voor eventuele gebruiksbeperkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

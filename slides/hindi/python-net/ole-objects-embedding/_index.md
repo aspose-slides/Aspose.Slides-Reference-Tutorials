@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint OLE ऑब्जेक्ट्स और एम्बेडेड कंटेंट ट्यूटोरियल
 
 हमारे OLE ऑब्जेक्ट ट्यूटोरियल प्रदर्शित करते हैं कि Aspose.Slides for Python का उपयोग करके PowerPoint प्रस्तुतियों में एम्बेडेड सामग्री के साथ कैसे काम किया जाए। ये व्यापक गाइड एम्बेडेड ऑब्जेक्ट के रूप में एक्सेल स्प्रेडशीट, वर्ड दस्तावेज़ और अन्य फ़ाइल प्रकारों को सम्मिलित करना, लिंक की गई फ़ाइलों को प्रबंधित करना और ऑब्जेक्ट व्यवहार को प्रोग्रामेटिक रूप से नियंत्रित करना शामिल करते हैं। प्रत्येक ट्यूटोरियल में सामान्य एम्बेडिंग परिदृश्यों के लिए व्यावहारिक पायथन कोड उदाहरण शामिल हैं, जो आपको समृद्ध प्रस्तुतियाँ बनाने में मदद करते हैं जो कई स्रोतों से सामग्री को सहजता से एकीकृत करते हैं।
@@ -47,11 +42,3 @@
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

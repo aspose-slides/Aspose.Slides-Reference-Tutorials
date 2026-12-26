@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Tablolarında Ana Metin Hizalaması
 
 ## giriiş
@@ -178,11 +173,3 @@ Bunu projelerinizde uygulamaya hazır mısınız? Aşağıdaki kaynaklara göz a
 - **Destek Forumu**: [Aspose Topluluk Yardımı](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint tablolarındaki metin hizalamasını ustalıkla yapma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

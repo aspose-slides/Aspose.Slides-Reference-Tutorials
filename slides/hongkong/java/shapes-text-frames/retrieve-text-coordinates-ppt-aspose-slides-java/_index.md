@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 擷取 PowerPoint 投影片中的文字部分座標
 
 ## 介紹
@@ -146,11 +141,3 @@ if (presentation != null) presentation.dispose();
 - **下載：** 從以下位置取得庫 [Aspose.Slides 發布](https://releases.aspose.com/slides/java/)
 - **購買和授權：** 了解有關購買和許可的更多信息 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用：** 開始免費試用 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat animační efekt „Fly“ k odstavcům pomocí Aspose.Slides .NET
 ## Zavedení
 Vytváření poutavých prezentací je klíčové, ať už prezentujete nápad nebo přednášíte hlavní projev. Jedním ze způsobů, jak zaujmout publikum, je použití dynamických animací, jako je efekt „Fly“ v PowerPointu. Tento tutoriál vás provede přidáním této animace do konkrétních odstavců ve vašich snímcích pomocí Aspose.Slides pro .NET.
@@ -126,11 +121,3 @@ Chcete-li se dále seznámit s funkcemi Aspose.Slides, zvažte tyto zdroje:
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a maximalizovali potenciál Aspose.Slides ve svých projektech. Přejeme vám příjemnou animaci!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /zh-hant/java/animations-transitions/retrieve-powerpoint-animations-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides Java 提取 PowerPoint 動畫效果
 
 ## 簡介
@@ -264,10 +260,3 @@ A: 確認函式庫版本、確保簡報路徑正確，並參考 Aspose.Slides �
 - [建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表加入動畫 – 步驟指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [精通 Aspose.Slides Java 的 PowerPoint 自動化：步驟指南](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

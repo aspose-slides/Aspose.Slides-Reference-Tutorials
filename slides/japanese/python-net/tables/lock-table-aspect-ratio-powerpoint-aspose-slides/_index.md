@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って PowerPoint の表の縦横比を固定する方法
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides を他の Python ベースの自動化ツールと統合して、�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Python を使ってプレゼンテーションを強化し始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

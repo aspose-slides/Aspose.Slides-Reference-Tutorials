@@ -59,11 +59,6 @@ url: /ja/java/batch-processing/aspose-slides-java-powerpoint-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX を PDF に変換し、Aspose Slides for Java を使用してプログラムで PowerPoint を作成する
 
 ## はじめに
@@ -272,12 +267,3 @@ A: 処理が完了したら、`Presentation` インスタンスの `dispose()` �
 - [Aspose.Slides for Java を使用して PowerPoint を PDF に変換する方法](/slides/java/export-conversion/aspose-slides-java-pptx-to-pdf-conversion/)  
 - [Aspose.Slides for Java で PowerPoint タスクを自動化する：PPTX ファイルのバッチ処理完全ガイド](/slides/java/batch-processing/aspose-slides-java-automation-guide/)  
 - [Aspose.Slides for Java を使用して非表示スライドを含む PPTX を PDF に変換する](/slides/java/export-conversion/convert-pptx-to-pdf-hidden-slides-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

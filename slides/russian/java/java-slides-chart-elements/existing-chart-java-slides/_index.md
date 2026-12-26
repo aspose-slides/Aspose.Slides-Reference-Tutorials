@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Существующая диаграмма в Java Slides
-
 
 ## Введение в существующие диаграммы в слайдах Java с использованием Aspose.Slides для Java
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### Есть ли способ удалить серию из диаграммы?
 
 Да, вы можете удалить ряд из диаграммы, используя `chart.getChartData().getSeries().removeAt(index)` метод, где `index` — индекс серии, которую вы хотите удалить.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

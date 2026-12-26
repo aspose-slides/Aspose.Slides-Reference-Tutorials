@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sudut Rotasi Kustom untuk Bingkai Teks di Java PowerPoint
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Dokumentasi terperinci untuk Aspose.Slides untuk Java tersedia [Di Sini](https:/
 Ya, Aspose.Slides dirancang untuk menangani persyaratan tingkat perusahaan untuk membuat dan mengelola presentasi PowerPoint.
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Untuk dukungan teknis dan interaksi komunitas, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

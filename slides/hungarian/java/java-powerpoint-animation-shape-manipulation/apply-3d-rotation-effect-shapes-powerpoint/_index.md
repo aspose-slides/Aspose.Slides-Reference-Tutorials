@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D forgatási effektus alkalmazása alakzatokra a PowerPointban
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) vagy egy [ide
 Meglátogathatod a [támogató fórum](https://forum.aspose.com/c/slides/11) segítségért és bármilyen probléma megbeszéléséért.
 ### Használhatom az Aspose.Slides-t Java-ban kereskedelmi projektekben?
 Igen, de licencet kell vásárolnia. Vásárolhat egyet a következő helyről: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

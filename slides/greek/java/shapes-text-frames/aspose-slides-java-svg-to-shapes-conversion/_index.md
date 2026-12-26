@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή SVG σε σχήματα στο Aspose.Slides Java: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Θέλετε να βελτιώσετε τις παρουσιάσεις σας ενσωματώνοντας εικόνες SVG ως ομάδα επεξεργάσιμων σχημάτων; Με το Aspose.Slides για Java, μπορείτε εύκολα να μετατρέψετε σύνθετα γραφικά SVG σε ευέλικτες ομάδες σχημάτων. Αυτός ο οδηγός θα σας καθοδηγήσει στη μετατροπή εικόνων SVG σε συλλογές σχήματος σε εφαρμογές παρουσίασης που βασίζονται σε Java.
@@ -146,11 +141,3 @@ for (int i = 0; i < slide.getShapes().size(); i++) {
 - **Δωρεάν δοκιμή:** [Δοκιμάστε τη Δωρεάν Έκδοση](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

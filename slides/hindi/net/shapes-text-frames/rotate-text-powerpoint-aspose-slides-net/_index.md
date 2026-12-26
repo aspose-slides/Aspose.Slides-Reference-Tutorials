@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट को कैसे घुमाएँ
 
 ## परिचय
@@ -199,11 +194,3 @@ A5: गहन मार्गदर्शन और सहायता के �
 - **सहायता**: [सामुदायिक सहायता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides का उपयोग करके अपनी समझ को गहरा करने और अपनी प्रस्तुतियों को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

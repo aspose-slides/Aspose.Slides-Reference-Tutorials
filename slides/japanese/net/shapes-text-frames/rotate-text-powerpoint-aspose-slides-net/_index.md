@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でテキストを回転する方法
 
 ## 導入
@@ -199,11 +194,3 @@ A5: 詳細なガイドとサポートについては、包括的なドキュメ�
 - **サポート**： [コミュニティサポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides を使った理解を深め、プレゼンテーションの質を高めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

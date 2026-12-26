@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa anpassade stjärnformer i PowerPoint med hjälp av Aspose.Slides för Java
 ## Introduktion
 Att skapa visuellt tilltalande PowerPoint-presentationer innebär ofta anpassade former som fångar uppmärksamhet och effektivt förmedlar ditt budskap. Om du vill införliva unika stjärnformade banor i dina bilder med hjälp av Java, kommer den här handledningen att guida dig genom processen med det kraftfulla Aspose.Slides-biblioteket.
@@ -164,11 +159,3 @@ A3: Gå igenom bilderna med hjälp av `pres.getSlides()` och tillämpa samma log
 
 **F4: Hur kan jag ändra färgen på stjärnformen?**
 A4: Använd Aspose.Slides fyllningsformatinställningar för att anpassa färger och stilar efter att du har skapat formen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

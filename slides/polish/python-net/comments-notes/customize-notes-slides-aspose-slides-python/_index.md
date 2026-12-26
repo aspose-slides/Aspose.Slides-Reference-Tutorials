@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj slajdy notatek programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -193,11 +188,3 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij swoją podróż, aby tworzyć bardziej profesjonalne i dostosowane prezentacje z Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

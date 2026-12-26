@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modification de l'arrière-plan des diapositives dans Aspose.Slides
-
 
 Pour créer des présentations visuellement captivantes, l'arrière-plan joue un rôle crucial. Aspose.Slides pour .NET vous permet de personnaliser facilement l'arrière-plan des diapositives. Dans ce tutoriel, nous allons découvrir comment modifier l'arrière-plan des diapositives avec Aspose.Slides pour .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides pour .NET offre un large éventail de fonctionnalités, notamment 
 ### 5. Puis-je personnaliser les arrière-plans des diapositives pour plusieurs diapositives dans une présentation ?
 
 Oui, vous pouvez modifier l'arrière-plan de n'importe quelle diapositive d'une présentation avec Aspose.Slides pour .NET. Il vous suffit de cibler la diapositive à personnaliser et de suivre les étapes décrites dans ce tutoriel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

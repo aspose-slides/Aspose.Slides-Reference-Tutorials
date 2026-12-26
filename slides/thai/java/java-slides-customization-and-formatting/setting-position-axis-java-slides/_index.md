@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าตำแหน่งแกนใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่าตำแหน่งแกนใน Aspose.Slides สำหรับ Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 เท่านี้ก็เสร็จสิ้นสำหรับบทช่วยสอนนี้ คุณได้เรียนรู้วิธีกำหนดตำแหน่งแกนในแผนภูมิโดยใช้ Aspose.Slides สำหรับ Java แล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

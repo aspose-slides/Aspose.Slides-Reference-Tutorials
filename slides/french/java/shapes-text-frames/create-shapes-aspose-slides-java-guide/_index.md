@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des formes avec Aspose.Slides pour Java : Guide complet pour la conception de présentations personnalisées
 
 ## Introduction
@@ -194,11 +189,3 @@ Les formes personnalisées dans les présentations peuvent servir à diverses fi
 1. **Contenu éducatif**: Améliorez les supports d’apprentissage avec des diagrammes et des organigrammes.
 2. **Rapports d'activité**:Créez des diapositives attrayantes avec des graphiques et des visualisations de données uniques.
 3. **Narration créative**:Utilisez des formes personnalisées pour illustrer des histoires ou des concepts de manière dynamique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

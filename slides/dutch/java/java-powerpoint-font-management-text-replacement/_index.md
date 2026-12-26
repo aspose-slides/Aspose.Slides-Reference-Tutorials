@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-lettertypebeheer en tekstvervanging
 
 ## Invoering
@@ -43,11 +37,3 @@ Beheer moeiteloos ingesloten lettertypen in Java PowerPoint-presentaties met Asp
 Vervang moeiteloos lettertypen in PowerPoint-presentaties met behulp van Java met Aspose.Slides. Volg onze gedetailleerde handleiding voor een naadloze lettertypeovergang.
 ### [Tekst in PowerPoint vervangen met Java](./replace-text-powerpoint-java/)
 Leer hoe je tekst in PowerPoint-presentaties vervangt met Aspose.Slides voor Java. Volg deze stapsgewijze handleiding om je presentatie-updates te automatiseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

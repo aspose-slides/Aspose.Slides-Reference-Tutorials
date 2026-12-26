@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció HTML-be konvertálása az eredeti betűtípusok megőrzésével Java diákban
-
 
 ## Bevezetés a prezentációk HTML-be konvertálásához az eredeti betűtípusok megőrzésével Java diákban
 
@@ -119,11 +112,3 @@ Ez a kódpélda PPTX fájlokhoz készült. Ha régebbi PPT fájlokat kell konver
 ### Hogyan tudom tovább testreszabni a HTML kimenetet?
 
 Felfedezheted a `HtmlOptions` osztály a HTML-kimenet különböző aspektusainak testreszabásához, például a dia méretének, a képminőségnek és egyebeknek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

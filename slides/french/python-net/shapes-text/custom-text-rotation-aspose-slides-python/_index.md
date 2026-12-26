@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment faire pivoter des blocs de texte dans PowerPoint avec Aspose.Slides pour Python : guide étape par étape
 
 ## Introduction
@@ -202,11 +197,3 @@ Explorez des manipulations de graphiques plus avancées ou d'autres fonctionnali
 - [Version d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

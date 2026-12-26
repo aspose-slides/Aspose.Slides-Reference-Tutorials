@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava tvarů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -204,11 +199,3 @@ Zkuste aplikovat to, co jste se naučili, na skutečný projekt nebo si pomocí 
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Nákup a licencování**Navštivte [Nákup Aspose](https://purchase.aspose.com/buy) pro možnosti licencování.
 - **Fórum podpory**Zapojte se do diskusí nebo se zeptejte na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

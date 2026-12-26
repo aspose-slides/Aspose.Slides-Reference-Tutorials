@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y personalizar gráficos circulares en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ Ya dominas los fundamentos de la creación y configuración de gráficos circula
    - Usar `IsColorVaried` en el `ParentSeriesGroup` para permitir colores de corte variados.
 3. **¿Qué pasa si mi presentación es lenta cuando manejo muchos gráficos?**
    - Optimice reduciendo la complejidad de los datos y reutilizando los objetos del gráfico siempre que sea posible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

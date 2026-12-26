@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में PPTX टेबल बनाएं: एक व्यापक गाइड
 
 ## परिचय
@@ -198,11 +193,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 ## निष्कर्ष
 
 अब आप सीख चुके हैं कि पायथन के लिए Aspose.Slides का उपयोग करके PPTX टेबल कैसे बनाएं और कस्टमाइज़ करें। यह शक्तिशाली लाइब्रेरी आपके प्रेजेंटेशन डिज़ाइन पर व्यापक नियंत्रण प्रदान करती है, जिससे आप जटिल कार्यों को कुशलतापूर्वक स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

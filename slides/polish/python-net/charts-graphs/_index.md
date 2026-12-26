@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki tworzenia wykresów i grafów w programie PowerPoint za pomocą Aspose.Slides Python
 
 Opanuj wizualizację danych w programie PowerPoint dzięki naszym kompleksowym samouczkom dotyczącym wykresów Aspose.Slides dla języka Python. Te praktyczne przewodniki pokazują, jak tworzyć różne typy wykresów, dostosowywać elementy wykresów, formatować komponenty wizualne i pracować z dynamicznymi źródłami danych. Każdy samouczek zawiera szczegółowe przykłady kodu Pythona do implementacji profesjonalnie wyglądających wykresów, które skutecznie wizualizują dane, zwiększając możliwości analityczne aplikacji Python opartych na programie PowerPoint.
@@ -251,11 +246,3 @@ Dowiedz się, jak skutecznie pobierać źródła danych wykresów z prezentacji 
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

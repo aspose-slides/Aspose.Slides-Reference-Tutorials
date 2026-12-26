@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for .NET 中調整圖表系列重疊
 
 ## 介紹
@@ -175,11 +170,3 @@ presentation.Save(dataDir + "SetChartSeriesOverlap.pptx", SaveFormat.Pptx);
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本綜合指南可以幫助您使用 Aspose.Slides for .NET 有效地管理簡報中的圖表系列重疊。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

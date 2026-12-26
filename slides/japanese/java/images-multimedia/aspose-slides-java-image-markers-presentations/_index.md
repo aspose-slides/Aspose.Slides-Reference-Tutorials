@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で画像マーカーを使った魅力的なプレゼンテーションを作成する
 
 ## 導入
@@ -221,11 +216,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 - 「魅力的なプレゼンテーションの作成」
 - 「チャート内の画像マーカー」
 - 「Aspose.Slides for Java」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

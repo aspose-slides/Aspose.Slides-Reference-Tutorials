@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.SlidesとPythonを使ってPowerPointにVBAマクロを追加する方法
 
 ## 導入
@@ -200,11 +195,3 @@ Aspose.Slides for Python を使用して PowerPoint プレゼンテーション�
 - **購入**ライセンスオプションを調べる [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**機能を無料でお試しください [Aspose 無料トライアル](https://releases。aspose.com/slides/python-net/).
 - **一時ライセンス**Aspose Web サイトで一時ライセンスを申請します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

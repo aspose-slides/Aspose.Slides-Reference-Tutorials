@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में सूत्रों की गणना करें
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में सूत्रों की गणना करने का परिचय
 
@@ -122,12 +115,3 @@ try {
 ### मैं कार्यपुस्तिका में सूत्रों की गणना कैसे करूँ?
 
 आप किसी कार्यपुस्तिका में सूत्रों की गणना कर सकते हैं `calculateFormulas` की विधि `IChartDataWorkbook` Aspose.Slides में.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

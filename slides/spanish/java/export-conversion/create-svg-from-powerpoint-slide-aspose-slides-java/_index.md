@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo convertir diapositivas de PowerPoint a SVG con Aspose.Slides para Java
 
 ## Introducción
@@ -191,11 +186,3 @@ A4: Los problemas comunes incluyen especificaciones de ruta incorrectas o la ges
 
 **Q5: ¿Cómo puedo garantizar un alto rendimiento con Aspose.Slides?**
 A5: Utilice prácticas de gestión de memoria eficientes, como eliminar objetos cuando haya terminado y utilizar secuencias almacenadas en búfer para operaciones con archivos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 存取和操作簡報中的 SmartArt 形狀
 ## 介紹
 您是否希望使用 Java 以程式設計方式操作和存取 PowerPoint 簡報中的 SmartArt 形狀？使用正確的工具，您可以輕鬆識別這些圖形元素並與之交互，從而增強投影片的功能和美感。本指南將示範如何利用 Aspose.Slides for Java 有效地完成此任務。
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **免費試用：** https://releases.aspose.com/slides/java/
 - **臨時執照：** https://purchase.aspose.com/temporary-license/
 - **支持：** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

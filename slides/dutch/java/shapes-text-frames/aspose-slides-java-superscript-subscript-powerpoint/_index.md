@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Superscript en subscript-tekst in PowerPoint onder de knie krijgen met Aspose.Slides voor Java
 
 ## Invoering
@@ -219,12 +214,3 @@ Klaar om je presentaties naar een hoger niveau te tillen? Implementeer deze tech
 ## Aanvullende bronnen
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/java/)
 - [Handleiding voor het installeren van de Java-ontwikkelomgeving](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

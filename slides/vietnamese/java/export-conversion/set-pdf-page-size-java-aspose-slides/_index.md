@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập kích thước trang PDF cho bài thuyết trình bằng Aspose.Slides cho Java
 ## Giới thiệu
 Bạn có muốn tùy chỉnh kích thước trang của PDF được xuất từ bản trình bày của mình bằng Java không? Cho dù bạn đang chuẩn bị slide để in hay chia sẻ chúng dưới dạng kỹ thuật số, việc thiết lập kích thước trang phù hợp là rất quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Java để thiết lập kích thước trang khi xuất bản trình bày sang PDF. Bằng cách thành thạo kỹ năng này, bạn sẽ đảm bảo các bản trình bày của mình đáp ứng các yêu cầu định dạng cụ thể một cách liền mạch.
@@ -107,11 +102,3 @@ A3: Thường xuyên cập nhật lên phiên bản mới nhất, quản lý gi�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/java/)
 Khám phá các tài nguyên này để mở rộng kiến thức và khả năng của bạn với Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

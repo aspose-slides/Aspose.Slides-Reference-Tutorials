@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Güvenli PowerPoint Sunumları: Aspose.Slides ile Dizin Yönetimi ve Parola Şifreleme
 
 ## giriiş
@@ -223,11 +218,3 @@ Denemeye hazır mısınız? Sunumlarınızı bugün güvenceye alın!
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

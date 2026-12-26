@@ -60,10 +60,6 @@ url: /tr/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose Slides grafiğine özel çizgiler ekleme
 
 ## Giriş
@@ -249,11 +245,3 @@ C5: Deneme sürümü filigran ekleyebilir ve bazı premium özellikleri sınırl
 - [Grafik Trend Çizgileri Oluşturma ve Özelleştirme Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Grafik Verilerini Düzenleme: Kapsamlı Kılavuz](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint'te Grafik Eksen Başlıklarını Döndürme: Adım Adım Kılavuz](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

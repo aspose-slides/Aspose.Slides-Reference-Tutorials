@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf benutzerdefinierte PowerPoint-Eigenschaften und deren Änderung mit Aspose.Slides für Java
 
 ## Einführung
@@ -175,11 +170,3 @@ Zur weiteren Erkundung und Unterstützung:
 - **Dokumentation**: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/java/)
 - **Kaufen**: Kaufen Sie eine Lizenz bei [Aspose Kauf](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

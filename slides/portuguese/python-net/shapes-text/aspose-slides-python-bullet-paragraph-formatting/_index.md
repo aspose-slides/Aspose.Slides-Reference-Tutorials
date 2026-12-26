@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides Python: Aprimore seus slides com recuo de marcadores e formatação de parágrafos
 
 ## Introdução
@@ -203,11 +198,3 @@ Próximos passos? Experimente integrar essas habilidades aos seus projetos ou ex
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para criar apresentações impressionantes com o Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

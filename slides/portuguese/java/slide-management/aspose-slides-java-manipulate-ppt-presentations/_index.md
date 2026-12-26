@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Slides para Java: automatize a manipulação do PowerPoint e a edição do SmartArt
 
 ## Introdução
@@ -256,11 +251,3 @@ Este código extrai texto de cada forma dentro do SmartArt.
 ## Conclusão
 
 Seguindo este guia, você pode automatizar com eficácia a manipulação do PowerPoint usando o Aspose.Slides para Java. Isso inclui carregar apresentações, acessar slides e formas específicas, manipular elementos SmartArt e extrair dados de texto. Esses recursos são essenciais para desenvolvedores que buscam otimizar seu fluxo de trabalho com o gerenciamento automatizado de apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

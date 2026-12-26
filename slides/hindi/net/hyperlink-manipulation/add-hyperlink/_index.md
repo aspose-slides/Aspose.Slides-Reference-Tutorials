@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके .NET में स्लाइड्स में हाइपरलिंक जोड़ना
-
 
 डिजिटल प्रस्तुतियों की दुनिया में, अन्तरक्रियाशीलता महत्वपूर्ण है। अपनी स्लाइड्स में हाइपरलिंक जोड़ने से आपकी प्रस्तुति अधिक आकर्षक और जानकारीपूर्ण बन सकती है। Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों को बनाने, संशोधित करने और हेरफेर करने की अनुमति देती है। इस ट्यूटोरियल में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके अपनी स्लाइड्स में हाइपरलिंक कैसे जोड़ें। 
 
@@ -114,11 +107,3 @@ Aspose.Slides एक्शन बटन, मल्टीमीडिया त�
 ### 5. क्या Aspose.Slides अन्य प्रोग्रामिंग भाषाओं के लिए उपलब्ध है?
 
 हां, Aspose.Slides जावा और पायथन सहित विभिन्न प्रोग्रामिंग भाषाओं के लिए उपलब्ध है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

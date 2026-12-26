@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất SVG chuyên nghiệp với Aspose.Slides cho .NET: Hướng dẫn định dạng hình dạng và văn bản
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ A: Hãy chú ý đến các phông chữ bị thiếu và đảm bảo tất c�
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình SVG của bạn với Aspose.Slides ngay hôm nay và nâng cao chất lượng các dự án thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

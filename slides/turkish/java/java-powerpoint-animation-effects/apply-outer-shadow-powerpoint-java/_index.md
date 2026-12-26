@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Dış Gölge Uygulama
 
 ## giriiş
@@ -129,11 +123,3 @@ Evet, efektleri yalnızca şekillere değil, şekillerin içindeki tek tek metin
 
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Şuraya başvurabilirsiniz: [belgeleme](https://reference.aspose.com/slides/java/) Ayrıntılı API referansları için ve keşfedin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği ve tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

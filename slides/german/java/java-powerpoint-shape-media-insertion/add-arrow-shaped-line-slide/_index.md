@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pfeilförmige Linie zur Folie hinzufügen
 
 ## Einführung
@@ -82,11 +76,3 @@ Aspose.Slides unterstützt verschiedene PowerPoint-Formate und gewährleistet so
 Ja, Sie können der Zeile Text hinzufügen, indem Sie einen TextFrame erstellen und seine Eigenschaften entsprechend festlegen.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung und erkunden Sie die [Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Informationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

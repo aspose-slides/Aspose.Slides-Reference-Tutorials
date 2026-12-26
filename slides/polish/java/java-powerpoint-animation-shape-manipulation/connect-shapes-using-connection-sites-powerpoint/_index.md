@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie kształtów za pomocą miejsc połączeń w programie PowerPoint
 
 ## Wstęp
@@ -78,11 +72,3 @@ Tak, możesz uzyskać wsparcie na forach społeczności Aspose [Tutaj](https://f
 Tak, tymczasowe licencje są dostępne do celów testowych i ewaluacyjnych. Możesz uzyskać jedną [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę nabyć licencję na Aspose.Slides dla Java?
 Licencję można zakupić na stronie internetowej Aspose [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

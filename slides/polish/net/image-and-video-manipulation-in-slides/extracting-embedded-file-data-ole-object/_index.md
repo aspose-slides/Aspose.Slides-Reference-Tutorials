@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides dla .NET — samouczek wyodrębniania danych obiektów OLE
 
 ## Wstęp
@@ -89,11 +83,3 @@ Przeglądaj dokumentację Aspose.Slides [Tutaj](https://reference.aspose.com/sli
 Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą zapytań związanych z Aspose.Slides?
 Odwiedź forum pomocy technicznej Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

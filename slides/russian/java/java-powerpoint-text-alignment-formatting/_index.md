@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание и форматирование текста Java PowerPoint
 
 ## Введение
@@ -53,11 +47,3 @@
 Узнайте, как извлекать текст из узлов SmartArt в презентациях Java PowerPoint с помощью Aspose.Slides. Простое пошаговое руководство для разработчиков.
 ### [Выделение текста с помощью регулярных выражений в Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Узнайте, как выделить текст в PowerPoint, используя шаблоны регулярных выражений с Aspose.Slides для Java. Улучшайте свои презентации динамически.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

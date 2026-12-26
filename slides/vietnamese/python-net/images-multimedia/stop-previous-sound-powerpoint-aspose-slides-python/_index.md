@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách dừng âm thanh trước đó trong hoạt ảnh PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Bây giờ bạn có thể nâng cao trải nghiệm âm thanh trong các bài t
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy triển khai giải pháp này ngay hôm nay để kiểm soát hiệu ứng chuyển tiếp âm thanh trên PowerPoint của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer Outer Shadow dans PowerPoint avec Java
 
 ## Introduction
@@ -129,11 +123,3 @@ Oui, vous pouvez appliquer des effets non seulement aux formes, mais également 
 
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Slides ?
 Vous pouvez vous référer à la [documentation](https://reference.aspose.com/slides/java/) pour des références API détaillées et explorer le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

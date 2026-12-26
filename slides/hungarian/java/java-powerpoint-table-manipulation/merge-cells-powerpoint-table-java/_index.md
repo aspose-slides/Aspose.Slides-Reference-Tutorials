@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyesítése PowerPoint táblázatban Java-val
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Igen, ingyenes próbaverziót kaphatsz az Aspose.Slides for Java alkalmazásból
 A dokumentációt megtalálod [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatást kaphatsz az Aspose.Slides közösségi fórumon. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

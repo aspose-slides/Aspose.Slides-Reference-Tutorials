@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona former i presentationsbilder med Aspose.Slides
-
 
 ## Introduktion
 
@@ -105,11 +98,3 @@ Klonade former behåller sina interaktioner och hyperlänkar från källformen. 
 ## Slutsats
 
 Att frigöra kraften i att klona former i presentationsbilder med Aspose.Slides öppnar upp en värld av kreativa möjligheter för både innehållsskapare och utvecklare. Den här guiden har guidat dig genom processen, från installation till avancerad anpassning, och ger dig de verktyg du behöver för att få dina presentationer att sticka ut. Med Aspose.Slides kan du effektivisera ditt arbetsflöde och förverkliga dina presentationsvisioner utan ansträngning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

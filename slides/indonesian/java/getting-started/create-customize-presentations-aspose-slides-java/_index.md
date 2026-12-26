@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Presentasi Menggunakan Aspose.Slides untuk Java: Panduan untuk Pemula
 
 ## Perkenalan
@@ -207,12 +202,3 @@ A5: Gunakan `setTransitionType` metode pada slide untuk menerapkan efek transisi
 - **Dokumentasi**: [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Versi Terbaru](https://releases.aspose.com/slides/java/)
 - **Informasi Lisensi**: [Dapatkan Lisensi](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

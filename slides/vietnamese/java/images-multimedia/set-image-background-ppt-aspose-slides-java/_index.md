@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đặt hình ảnh làm nền trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A: Ghé thăm [Trang giấy phép tạm thời của Aspose](https://purchase.as
 - **Ủng hộ:** [Tham gia diễn đàn cộng đồng để được trợ giúp](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, giờ đây bạn đã có thể nâng cao bài thuyết trình PowerPoint của mình bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

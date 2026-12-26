@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용한 Java 문서 보호
 
 끊임없이 변화하는 디지털 문서 환경에서 콘텐츠의 보안과 무결성을 유지하는 것은 매우 중요합니다. Java Slides 문서도 예외는 아니며, Aspose.Slides for Java가 바로 이러한 문제를 해결해 드립니다. 이 종합 가이드에서는 Aspose.Slides for Java를 사용하여 문서를 보호하는 데 필요한 필수 튜토리얼을 안내해 드립니다.
@@ -42,11 +36,3 @@ Aspose.Slides for Java는 Java Slides 문서의 보안을 강화할 수 있는 �
 ## Java Slides 문서 보호 튜토리얼
 ### [Java Slides에서 쓰기 보호 해제](./remove-write-protection-in-java-slides/)
 Aspose.Slides for Java를 사용하여 Java Slides 프레젠테이션의 쓰기 보호를 해제하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

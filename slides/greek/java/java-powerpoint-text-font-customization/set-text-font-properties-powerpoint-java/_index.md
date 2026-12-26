@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ιδιοτήτων γραμματοσειράς κειμένου στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ if (presentation != null) {
 Ναι, το Aspose.Slides επιτρέπει την εξαγωγή παρουσιάσεων σε διάφορες μορφές, συμπεριλαμβανομένου του PDF.
 ### Πού μπορώ να βρω περισσότερη βοήθεια και υποστήριξη για το Aspose.Slides;
 Επίσκεψη [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και καθοδήγηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere punti elenco immagine in Aspose.Slides per Java: una guida completa
 
 ## Introduzione
@@ -221,11 +216,3 @@ Utilizzare regolarmente `System.gc()` dopo aver elaborato presentazioni di grand
 - **Documentazione:** [Riferimento ad Aspose.Slides per Java](https://reference.aspose.com/slides/java/)
 - **Scaricamento:** [Ultime uscite](https://releases.aspose.com/slides/java/)
 - **Acquistare:** Acquista una licenza completa [Qui](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

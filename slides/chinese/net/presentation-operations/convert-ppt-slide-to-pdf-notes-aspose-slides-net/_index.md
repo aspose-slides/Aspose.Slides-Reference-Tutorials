@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将 PPT 幻灯片转换为带注释的 PDF
 
 ## 掌握演示操作：使用 Aspose.Slides 无缝转换幻灯片
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 遵循本指南，您将能够使用 Aspose.Slides for .NET 轻松处理演示文稿。深入了解该库的功能，彻底改变您管理和共享演示文稿内容的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

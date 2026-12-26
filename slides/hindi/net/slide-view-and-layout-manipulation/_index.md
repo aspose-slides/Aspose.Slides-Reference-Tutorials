@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड दृश्य और लेआउट हेरफेर
-
 
 ## परिचय
 
@@ -37,11 +30,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint में 
 Aspose.Slides for .NET का उपयोग करके PowerPoint स्लाइड्स से वीडियो लिंक करना सीखें। इस चरण-दर-चरण मार्गदर्शिका में लिंक किए गए वीडियो के साथ इंटरैक्टिव और आकर्षक प्रस्तुतियाँ बनाने के लिए स्रोत कोड और युक्तियाँ शामिल हैं।
 ### [प्रस्तुति में ActiveX नियंत्रण प्रबंधित करें](./manage-activex-control/)
 जानें कि Aspose.Slides for .NET का उपयोग करके ActiveX नियंत्रणों के साथ PowerPoint प्रस्तुतियों को कैसे बेहतर बनाया जाए। हमारी चरण-दर-चरण मार्गदर्शिका में प्रविष्टि, हेरफेर, अनुकूलन, ईवेंट हैंडलिंग, और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

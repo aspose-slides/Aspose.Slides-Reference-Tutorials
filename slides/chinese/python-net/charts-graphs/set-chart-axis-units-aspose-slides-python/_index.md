@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中设置图表轴单位
 
 ## 介绍
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for Python，您可以使用自定义图表轴单位来增强您的 PowerPoint 演示文稿，确保您的数据既易于访问又专业。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเส้นรูปลูกศรลงในสไลด์การนำเสนอโดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถทดลองใช้ Aspose.Slides ได้ฟรี ดาวน์โหลดเลย [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้อย่างไร
 เยี่ยมชมชุมชน [ฟอรั่ม](https://forum.aspose.com/c/slides/11) สำหรับความช่วยเหลือหรือข้อสงสัยใด ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

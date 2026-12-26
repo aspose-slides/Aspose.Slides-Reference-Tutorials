@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Renderen met gradiëntstijl in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -158,11 +153,3 @@ In deze tutorial heb je geleerd hoe je PowerPoint-dia's met verloopstijlen kunt 
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

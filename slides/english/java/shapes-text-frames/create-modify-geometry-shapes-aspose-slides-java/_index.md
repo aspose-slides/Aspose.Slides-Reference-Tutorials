@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Geometry Shapes in Java with Aspose.Slides
 ## Introduction
 Creating and manipulating PowerPoint presentations programmatically can be a powerful asset, especially when automating presentation generation or customizing slides. With Aspose.Slides for Java, adding complex shapes becomes seamless and efficient. This tutorial guides you through the process of adding and modifying geometry shapes in your Java applications.
@@ -135,11 +130,3 @@ Consider processing slides in batches and utilize memory-efficient practices as 
 **5. Where can I find more examples of using Aspose.Slides for Java?**
 Visit [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and sample code.
 We hope you found this tutorial helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte animace v PowerPointu s Aspose.Slides pro Python: Snadné načítání a extrahování
 
 ## Zavedení
@@ -154,11 +149,3 @@ Pro další zkoumání zvažte integraci této funkce s dalšími nástroji nebo
 - **Dokumentace**Podrobné reference API naleznete na [Dokumentace Aspose](https://reference.aspose.com/slides/python-net/).
 - **Stáhnout**Získejte bezplatnou zkušební verzi na [Vydává Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Nákup a licencování**Chcete-li zakoupit nebo získat dočasnou licenci, přejděte na [Obchod Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

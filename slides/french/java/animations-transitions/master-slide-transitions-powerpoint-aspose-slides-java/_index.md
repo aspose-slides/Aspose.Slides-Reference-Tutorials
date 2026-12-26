@@ -80,10 +80,6 @@ url: /fr/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PowerPoint avec des transitions à l'aide d'Aspose.Slides pour Java
 ## Guide étape par étape
 
@@ -272,11 +268,3 @@ Assurez‑vous que l'index de la diapositive existe (par ex., évitez d'accéder
 - [Comment définir des transitions dans les diapositives PowerPoint à l'aide d'Aspose.Slides pour Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Maîtriser les animations avancées de diapositives en Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [bibliothèque java powerpoint : transitions de diapositives avec Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

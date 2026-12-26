@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv PowerPoint-formatverifiering med Aspose.Slides för Java
 
 ## Introduktion
@@ -168,11 +163,3 @@ den här handledningen har du lärt dig hur du effektivt verifierar presentation
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här omfattande guiden är du nu rustad att hantera presentationsformat mer effektivt i dina Java-projekt med Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

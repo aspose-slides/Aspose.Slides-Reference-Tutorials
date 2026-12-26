@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с гиперссылками
-
 
 ## Введение:
 
@@ -35,11 +28,3 @@
 Узнайте, как эффективно управлять гиперссылками в презентациях с помощью Aspose.Slides для .NET. Автоматизируйте задачи, создавайте интерактивные меню и повышайте вовлеченность пользователей.
 ### [Создание изменяемой гиперссылки](./mutable-hyperlink/)
 Научитесь создавать изменяемые гиперссылки с помощью Aspose.Slides для .NET. Пошаговое руководство с исходным кодом для динамических презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

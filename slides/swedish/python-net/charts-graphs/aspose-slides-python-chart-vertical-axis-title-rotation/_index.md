@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ställer in ett diagrams vertikala axeltitelrotation i Aspose.Slides för Python
 
 ## Introduktion
@@ -117,11 +112,3 @@ def main():
         # Spara presentationen
         pres.save("YOUR_OUTPUT_DIRECTORY/charts_setting_rotation_angle_out.pptx
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

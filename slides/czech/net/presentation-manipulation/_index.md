@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s prezentací
 
 oblasti zpracování prezentací v PowerPointu se Aspose.Slides pro .NET jeví jako výkonný nástroj pro manipulaci s prezentacemi. Tato kolekce tutoriálů poskytuje komplexní návod, jak využít možnosti Aspose.Slides k programovému zpracování a vylepšování prezentací. Od vytváření, úprav a uspořádání snímků až po správu textu, obrázků a multimediálních prvků, tyto tutoriály nabízejí podrobný návod do světa dynamického generování a přizpůsobení prezentací. Ať už automatizujete prezentační úkoly, generujete sestavy nebo vytváříte interaktivní prezentace, tyto tutoriály vývojářům poskytnou znalosti pro efektivní používání Aspose.Slides.
@@ -59,11 +53,3 @@ Naučte se, jak exportovat prezentace PowerPointu do HTML s CSS soubory pomocí 
 Naučte se, jak provádět konverzi SVG pro prezentace pomocí Aspose.Slides pro .NET. Tato komplexní příručka obsahuje podrobné pokyny, příklady zdrojového kódu a různé možnosti konverze SVG.
 ### [Formátování SVG v prezentacích](./formatting-svgs-in-presentations/)
 Optimalizujte své prezentace pomocí úžasných SVG souborů pomocí Aspose.Slides pro .NET. Naučte se krok za krokem, jak formátovat SVG soubory pro působivé vizuály. Posuňte svou prezentaci na vyšší úroveň ještě dnes! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용한 효과적인 데이터 시각화를 위한 마스터 차트 시리즈 생성 및 조작
 
 ## 소개
@@ -152,11 +147,3 @@ Aspose.Slides .NET을 사용하여 차트 시리즈를 추가하고 조작하는
 - **무료 체험**: 시험판으로 시작하세요 [여기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: 다음에서 하나를 얻으세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: 토론에 참여하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

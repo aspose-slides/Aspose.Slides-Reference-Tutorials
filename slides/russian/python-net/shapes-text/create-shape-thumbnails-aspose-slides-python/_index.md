@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание миниатюр фигур с помощью Aspose.Slides для Python
 
 ## Как создать миниатюру фигуры с помощью Aspose.Slides для Python
@@ -163,11 +158,3 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свое путешествие с Aspose.Slides для Python уже сегодня и откройте для себя новые возможности управления презентациями PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

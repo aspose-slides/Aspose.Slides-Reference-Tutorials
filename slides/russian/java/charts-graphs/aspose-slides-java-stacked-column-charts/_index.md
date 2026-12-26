@@ -50,11 +50,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency: Столбчатая диаграмма с накоплением в Java
 
 ## Введение
@@ -353,17 +348,8 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 **Тестировано с:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как создать сгруппированную столбчатую диаграмму в Java с Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Как задать форматы чисел в точках данных диаграммы с помощью Aspose.Slides for Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Как добавить и настроить диаграммы в презентациях с помощью Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

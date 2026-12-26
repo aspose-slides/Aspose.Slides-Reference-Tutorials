@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のグラフ凡例をカスタマイズする方法
 
 ## 導入
@@ -140,11 +135,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_legend_custom_options_out.pp
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python を使用して、よりダイナミックで視覚的に魅力的なプレゼンテーションを作成する旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

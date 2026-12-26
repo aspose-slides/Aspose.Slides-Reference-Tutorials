@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie eine Miniaturansicht einer PowerPoint-Folie mit Java und Aspose.Slides
 
 ## Einführung
@@ -168,11 +163,3 @@ A4: Aspose.Slides funktioniert hauptsächlich mit Folienformaten wie PPTX. Für 
 
 **F5: Was passiert, wenn ich auf eine `MemoryLeakException` bei der Verarbeitung großer Dateien?**
 A5: Stellen Sie sicher, dass Sie alle Ressourcen ordnungsgemäß entsorgen, und ziehen Sie in Erwägung, die Ihrer JVM zugewiesene Heap-Größe zu erhöhen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

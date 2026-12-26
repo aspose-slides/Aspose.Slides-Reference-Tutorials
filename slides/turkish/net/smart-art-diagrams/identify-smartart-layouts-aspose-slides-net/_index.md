@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te SmartArt Düzenlerini Tanımlama ve Erişme
 
 ## giriiş
@@ -176,11 +171,3 @@ Aspose.Slides'ın özelliklerini daha fazla keşfetmek için kapsamlı belgeleri
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Projelerinizde Aspose.Slides for .NET'i daha iyi anlamak ve uygulamanızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

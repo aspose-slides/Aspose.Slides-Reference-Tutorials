@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在同一演示文稿中克隆幻灯片至结尾
 
 ## 介绍
@@ -72,11 +66,3 @@ Aspose.Slides for Java 是一个付费库，但您可以下载 [免费试用](ht
 您可以从 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
 ### 我可以使用 Aspose.Slides for Java 将演示文稿转换为 PDF 吗？
 是的，Aspose.Slides for Java 支持将演示文稿转换为各种格式，包括 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

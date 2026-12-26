@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # उन्नत प्रस्तुतियों के लिए Aspose.Slides .NET के साथ स्लाइड निर्माण और ज़ूम फ़्रेम में महारत हासिल करें
 
 ## परिचय
@@ -189,11 +184,3 @@ Presentation pres = new Presentation();
 - [खरीदना](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление линий в форме стрелок к определенным слайдам с помощью Aspose.Slides
 
 ## Введение
@@ -84,11 +78,3 @@ A: Да, вы можете получить доступ к бесплатной
 A: Вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
 ### В: Где я могу приобрести Aspose.Slides для .NET?
 A: Вы можете купить Aspose.Slides [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

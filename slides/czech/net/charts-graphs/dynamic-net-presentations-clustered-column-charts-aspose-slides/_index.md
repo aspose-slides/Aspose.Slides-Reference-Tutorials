@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte dynamické prezentace s klastrovanými sloupcovými grafy v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -192,11 +187,3 @@ Chcete-li si i nadále zlepšovat dovednosti:
    - Pomocí Správce balíčků NuGet nebo rozhraní .NET CLI přidejte balíček do projektu, jak je podrobně popsáno v části instalace.
 3. **Mohu Aspose.Slides použít pro komerční aplikace?**
    - Ano, licenci pro komerční použití si můžete zakoupit od [Nákupní stránka Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

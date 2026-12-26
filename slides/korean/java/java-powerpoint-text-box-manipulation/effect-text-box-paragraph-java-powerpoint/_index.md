@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 텍스트 상자 단락 효과
 
 ## 소개
@@ -68,11 +62,3 @@ Java용 Aspose.Slides는 Java 6 이상을 지원합니다.
 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java는 .pptx 이외의 PowerPoint 파일 형식을 지원합니까?
 네, .ppt, .pptx, .pptm 등 다양한 PowerPoint 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

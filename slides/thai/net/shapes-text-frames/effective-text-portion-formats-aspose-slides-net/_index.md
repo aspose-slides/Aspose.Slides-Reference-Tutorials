@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้รูปแบบข้อความและส่วนต่างๆ ใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 ## รูปทรงและกรอบข้อความ
 **URL ปัจจุบัน:** การเรียนรู้รูปแบบข้อความส่วนสไลด์ Aspose บนเครือข่าย
@@ -146,11 +141,3 @@ Aspose.Slides รองรับรูปแบบต่างๆ เช่น P
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ .NET และควบคุมการนำเสนอ PowerPoint อย่างเต็มรูปแบบด้วยโปรแกรม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

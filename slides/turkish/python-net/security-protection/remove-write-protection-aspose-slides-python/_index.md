@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides'ı Kullanarak PowerPoint'ten Yazma Korumasını Kaldırma
 
 ## giriiş
@@ -147,11 +142,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint dosyalarında yazma koruma
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Konuyla ilgili yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

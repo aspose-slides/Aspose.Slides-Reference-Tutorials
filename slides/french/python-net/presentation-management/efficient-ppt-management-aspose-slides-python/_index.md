@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les grandes présentations PowerPoint : Aspose.Slides pour Python
 
 ## Introduction
@@ -160,11 +155,3 @@ A1 : Oui, avec des options de gestion des blobs correctement configurées, Aspo
 
 **Q2 : Ai-je besoin d’une licence payante pour utiliser ces fonctionnalités ?**
 A2 : Un essai gratuit vous permet de bénéficier de toutes les fonctionnalités. Pour une utilisation prolongée, pensez à l'acheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

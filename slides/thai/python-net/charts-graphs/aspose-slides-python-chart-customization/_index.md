@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับแต่งแผนภูมิอย่างเชี่ยวชาญด้วย Aspose.Slides สำหรับ Python: การซ่อนข้อมูลและการจัดรูปแบบซีรีส์
 
 ## การแนะนำ
@@ -207,11 +202,3 @@ def customize_series_style():
 - **เพิ่มประสิทธิภาพทรัพยากร**:ให้แน่ใจว่าโค้ดของคุณมีประสิทธิภาพในการจัดการชุดข้อมูลขนาดใหญ่โดยไม่มีปัญหาด้านประสิทธิภาพ
 - **การจัดการข้อผิดพลาด**:นำการจัดการข้อผิดพลาดมาใช้เพื่อจัดการปัญหาที่อาจเกิดขึ้นกับการเข้าถึงไฟล์หรือการจัดการข้อมูล
 - **ความสามารถในการปรับขนาด**ออกแบบสคริปต์ของคุณให้ปรับขนาดได้ตามความต้องการในอนาคต เช่น การปรับแต่งแผนภูมิเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

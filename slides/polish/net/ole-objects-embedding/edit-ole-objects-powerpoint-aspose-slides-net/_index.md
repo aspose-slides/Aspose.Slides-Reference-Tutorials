@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Edycja obiektów OLE w programie PowerPoint za pomocą Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -200,11 +195,3 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspo
 - [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Forum społeczności](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

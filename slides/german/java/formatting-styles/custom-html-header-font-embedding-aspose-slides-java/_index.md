@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte HTML-Header und Schriftarteinbettung in Java mit Aspose.Slides
 
 ## Einführung
@@ -184,11 +179,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfas
    - Ja, Aspose bietet Bibliotheken für .NET, C++, PHP, Python, Android, Node.js und mehr.
 4. **Was ist, wenn meine Schriftarten nach der Konvertierung nicht richtig angezeigt werden?**
    - Stellen Sie sicher, dass die Schriftdateien zugänglich sind und ordnungsgemäß referenziert werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

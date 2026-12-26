@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 將簡報儲存為帶有自訂字體的 HTML
 
 ## 介紹
@@ -154,11 +149,3 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for .NET 之旅，自信地改變您管理簡報轉換的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

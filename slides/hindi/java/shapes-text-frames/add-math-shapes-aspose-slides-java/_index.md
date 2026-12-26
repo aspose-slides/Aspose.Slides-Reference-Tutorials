@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रस्तुतियों को बेहतर बनाना: Java के लिए Aspose.Slides के साथ स्लाइड्स में गणितीय आकृतियाँ जोड़ना
 
 ## परिचय
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **दस्तावेज़ीकरण:** [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना:** [जावा के लिए Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

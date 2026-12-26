@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση γραφημάτων ιδιοτήτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στη Διαχείριση Ιδιοτήτων και Γραφημάτων σε Διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -206,11 +199,3 @@ presentation.save(dataDir + "Rotation3D_out.pptx", SaveFormat.Pptx);
 ### Ποιες άλλες ιδιότητες 3D μπορώ να προσαρμόσω;
 
 Μπορείτε να εξερευνήσετε άλλες τρισδιάστατες ιδιότητες του γραφήματος, όπως το βάθος, την προοπτική και τον φωτισμό, ανατρέχοντας στην τεκμηρίωση του Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

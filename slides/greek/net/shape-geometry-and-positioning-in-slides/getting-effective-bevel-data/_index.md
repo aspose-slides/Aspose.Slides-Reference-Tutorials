@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκαλύπτοντας τη Μαγεία της Αποτελεσματικής Ανάκτησης Δεδομένων Bevel σε Διαφάνειες
 
 ## Εισαγωγή
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 Ναι, μπορείτε να αγοράσετε το Aspose.Slides για .NET [εδώ](https://purchase.aspose.com/buy) για να ξεκλειδώσετε τα premium χαρακτηριστικά του για εμπορικά έργα.
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα κατά την υλοποίηση;
 Ζητήστε βοήθεια από την κοινότητα Aspose.Slides for .NET στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για άμεσες και χρήσιμες λύσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

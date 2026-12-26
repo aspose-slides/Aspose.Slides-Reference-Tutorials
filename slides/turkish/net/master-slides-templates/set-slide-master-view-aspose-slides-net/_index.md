@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET kullanarak PPTX'te Slayt Ana Görünümü Nasıl Ayarlanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -155,11 +150,3 @@ Olası hataları zarif bir şekilde yönetmek için kodunuzu try-catch blokları
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek artık projelerinizde Aspose.Slides for .NET'in gücünden yararlanmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

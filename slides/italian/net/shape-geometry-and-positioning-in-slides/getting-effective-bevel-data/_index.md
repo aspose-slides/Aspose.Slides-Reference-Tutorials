@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Svelare la magia dell'efficace recupero dei dati di smussatura nelle diapositive
 
 ## Introduzione
@@ -77,11 +71,3 @@ Acquisisci una licenza temporanea da [Qui](https://purchase.aspose.com/temporary
 Sì, puoi acquistare Aspose.Slides per .NET [Qui](https://purchase.aspose.com/buy) per sbloccare le sue funzionalità premium per progetti commerciali.
 ### Cosa succede se riscontro problemi durante l'implementazione?
 Richiedi assistenza alla community Aspose.Slides per .NET su [forum di supporto](https://forum.aspose.com/c/slides/11) per soluzioni rapide e utili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

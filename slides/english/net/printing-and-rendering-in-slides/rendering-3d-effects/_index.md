@@ -7,12 +7,6 @@ weight: 13
 url: /net/printing-and-rendering-in-slides/rendering-3d-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering 3D Effects - Aspose.Slides Tutorial
 
 ## Introduction
@@ -85,11 +79,3 @@ Explore the Aspose.Slides documentation [here](https://reference.aspose.com/slid
 Yes, you can download a free trial version of Aspose.Slides [here](https://releases.aspose.com/).
 ### How can I get support if I encounter issues?
 Visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) for community support and assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

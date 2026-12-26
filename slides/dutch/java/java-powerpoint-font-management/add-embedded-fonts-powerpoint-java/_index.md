@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten lettertypen toevoegen in PowerPoint met behulp van Java
 
 ## Invoering
@@ -77,11 +71,3 @@ Ja, het insluiten van lettertypen kan de bestandsgrootte van de presentatie iets
 Aspose.Slides voor Java ondersteunt het insluiten van TrueType-lettertypen, die een breed scala aan lettertypen omvatten die vaak in presentaties worden gebruikt.
 ### Kan ik lettertypen programmatisch insluiten met Aspose.Slides voor Java?
 Ja, zoals in deze tutorial wordt gedemonstreerd, kunt u lettertypen programmatisch insluiten met behulp van de Aspose.Slides voor Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

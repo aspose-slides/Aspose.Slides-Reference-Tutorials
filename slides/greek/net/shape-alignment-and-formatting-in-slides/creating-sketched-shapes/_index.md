@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε εκπληκτικά σκιαγραφημένα σχήματα με το Aspose.Slides
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 Για να αγοράσετε το Aspose.Slides για .NET, επισκεφθείτε τη διεύθυνση [σελίδα αγοράς](https://purchase.aspose.com/buy).
 ### 5. Προσφέρετε προσωρινές άδειες;
 Ναι, διατίθενται προσωρινές άδειες [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

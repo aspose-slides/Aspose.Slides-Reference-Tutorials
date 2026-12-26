@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Bağlantı Sitelerini kullanarak Şekilleri Bağlayın
 
 ## giriiş
@@ -78,11 +72,3 @@ Evet, Aspose topluluk forumlarından destek alabilirsiniz [Burada](https://forum
 Evet, test ve değerlendirme amaçları için geçici lisanslar mevcuttur. Bir tane alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java lisansını nereden satın alabilirim?
 Lisansı Aspose web sitesinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

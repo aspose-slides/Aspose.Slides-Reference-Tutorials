@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e formatta grafici nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -211,11 +206,3 @@ L'utilizzo di Aspose.Slides per aggiungere e formattare grafici nelle presentazi
 3. **Presentazioni del progetto:** Utilizzare grafici per illustrare in modo efficace i progressi e i risultati del progetto.
 
 Seguendo questa guida, puoi sfruttare Aspose.Slides per Python per creare presentazioni d'impatto che si distinguono.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Dominando el zoom de resumen en .NET
 
 ## Introducción
@@ -87,11 +81,3 @@ Aspose.Slides se actualiza periódicamente para garantizar la compatibilidad con
 A partir de la última versión, no existen limitaciones estrictas en la cantidad de secciones que puedes agregar a una presentación.
 ### ¿Hay una versión de prueba disponible para Aspose.Slides?
 Sí, puedes explorar las características de Aspose.Slides descargando el [versión de prueba gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

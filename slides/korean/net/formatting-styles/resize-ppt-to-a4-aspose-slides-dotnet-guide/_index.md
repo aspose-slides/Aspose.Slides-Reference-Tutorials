@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint를 A4 크기로 조정하기: 단계별 가이드
 
 ## 소개
@@ -183,11 +178,3 @@ Aspose.Slides를 사용하는 동안 성능을 최적화하려면 다음 팁을 
 
 5. **이것을 다른 시스템과 어떻게 통합할 수 있나요?**
    - .NET의 상호 운용성 기능이나 REST API를 사용하여 외부 서비스에 연결합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

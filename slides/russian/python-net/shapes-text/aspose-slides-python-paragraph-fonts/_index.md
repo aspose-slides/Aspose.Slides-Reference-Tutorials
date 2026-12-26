@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение свойств шрифта абзаца в PowerPoint с помощью Aspose.Slides для Python
 
 Улучшите свои презентации PowerPoint, динамически настраивая шрифты абзацев с помощью Python. Это руководство проведет вас через управление свойствами шрифтов абзацев в слайдах PowerPoint с использованием мощной библиотеки Aspose.Slides, что позволит вам без усилий создавать визуально привлекательные и профессионально оформленные презентации.
@@ -190,11 +185,3 @@ A: Хотя в этом примере изменяются определенн
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Теперь, когда вы завершили это руководство, начните экспериментировать с Aspose.Slides, чтобы оживить содержимое вашей презентации!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

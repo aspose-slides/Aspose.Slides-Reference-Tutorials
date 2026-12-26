@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Python : Améliorez vos diapositives avec l'indentation des puces et la mise en forme des paragraphes
 
 ## Introduction
@@ -203,11 +198,3 @@ Prochaines étapes ? Essayez d'intégrer ces compétences à vos projets ou exp
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans la création de présentations époustouflantes avec Aspose.Slides !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

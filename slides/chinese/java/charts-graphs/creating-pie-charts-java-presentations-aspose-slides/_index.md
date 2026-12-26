@@ -73,11 +73,6 @@ url: /zh/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 演示文稿中使用 Aspose.Slides 创建饼图
 
 ## 介绍
@@ -259,12 +254,3 @@ A: 将 Aspose.Slides 与数据源（例如 SQL 查询）集成，在运行时重
 - [如何在演示文稿中使用 Aspose.Slides for Java 添加和配置图表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [在 Java 演示文稿中使用 Aspose.Slides 创建和自定义图表](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [如何使用 Aspose.Slides Java 创建和配置演示文稿：分步指南](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

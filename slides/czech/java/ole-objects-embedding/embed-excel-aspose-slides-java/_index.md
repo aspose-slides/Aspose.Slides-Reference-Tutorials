@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání souborů Excel do prezentací PowerPointu pomocí Aspose.Slides pro Javu
 
 dnešním světě zaměřeném na data je efektivní integrace tabulek do prezentací klíčová. Tato příručka vám ukáže, jak vkládat soubory Microsoft Excel jako objekty OLE (Object Linking and Embedding) pomocí výkonné knihovny Aspose.Slides pro Javu.
@@ -191,11 +186,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně vkládat soubory 
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si Aspose.Slides
 - **Dočasná licence**Získejte dočasnou licenci zde: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Připojte se ke komunitě a získejte pomoc na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

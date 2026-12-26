@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera media från PowerPoint till HTML med Aspose.Slides för .NET: En komplett guide
 
 ## Introduktion
@@ -180,11 +175,3 @@ För mer information och support:
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Nu när du är utrustad med denna kunskap kan du börja exportera media från dina PowerPoint-presentationer till HTML med självförtroende!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

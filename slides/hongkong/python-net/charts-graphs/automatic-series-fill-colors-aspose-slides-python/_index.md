@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 自動設定圖表中的系列填滿顏色
 
 ## 介紹
@@ -162,11 +157,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_automatic_series_fill_color_
 - **免費試用**： [免費試用 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**： [申請臨時訪問權限](https://purchase.aspose.com/temporary-license/)
 - **支援**：訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

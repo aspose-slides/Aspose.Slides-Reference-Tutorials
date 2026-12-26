@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fyll former med mönster i Aspose.Slides för Python
 
 Välkommen till vår kompletta guide om hur du förbättrar presentationer genom att fylla former med mönster med hjälp av **Aspose.Slides för Python**Oavsett om du är en erfaren utvecklare eller nybörjare på presentationsautomation, kommer den här handledningen att guida dig genom varje steg i processen. Upptäck hur du enkelt skapar visuellt tilltalande bilder.
@@ -151,11 +146,3 @@ Vi uppmuntrar dig att tillämpa dessa färdigheter i ditt nästa projekt och se 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Slides för Python, och tveka inte att gå med i communityforumen om du behöver ytterligare hjälp. Njut av att skapa fantastiska presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

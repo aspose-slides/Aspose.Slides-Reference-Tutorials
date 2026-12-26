@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ξεκλειδώστε αρχεία PPT που προστατεύονται με κωδικό πρόσβασης με το Aspose.Slides σε Python: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -145,11 +140,3 @@ license.set_license("Aspose.Total.lic")
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο ολοκληρωμένος οδηγός παρέχει όλα όσα χρειάζεστε για να αξιοποιήσετε αποτελεσματικά το Aspose.Slides για Python, καθιστώντας ευκολότερο από ποτέ τον χειρισμό παρουσιάσεων που προστατεύονται με κωδικό πρόσβασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

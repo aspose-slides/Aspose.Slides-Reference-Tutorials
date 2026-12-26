@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดลงใน SmartArt ใน Java PowerPoint
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 ใช่ Aspose.Slides สำหรับ Java นำเสนอชุดคุณลักษณะที่ครอบคลุมสำหรับการจัดการ PowerPoint รวมถึงการสร้างสไลด์ การทำแอนิเมชัน และการจัดการรูปร่าง
 ### ฉันสามารถขอความช่วยเหลือหรือการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนชุมชนหรือสำรวจเอกสารเพื่อดูคำแนะนำโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

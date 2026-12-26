@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące formatowania i stylizacji programu PowerPoint dla Aspose.Slides .NET
 
 Dowiedz się, jak tworzyć profesjonalnie stylizowane prezentacje PowerPoint dzięki naszym samouczkom formatowania Aspose.Slides .NET. Te kompleksowe przewodniki pokazują, jak stosować i zarządzać motywami prezentacji, pracować ze schematami kolorów, wdrażać spójny styl i programowo kontrolować elementy układu. Każdy samouczek zawiera praktyczne przykłady kodu C#, które pokazują, jak tworzyć atrakcyjne wizualnie slajdy ze spójnym formatowaniem, które wzbogacają prezentację informacji i zachowują tożsamość marki.
@@ -77,11 +72,3 @@ Dowiedz się, jak programowo uzyskiwać dostęp i modyfikować tła slajdów w p
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

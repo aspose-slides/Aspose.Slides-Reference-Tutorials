@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penyematan Header dan Font HTML Kustom di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pertimbangkan untuk mempe
    - Ya, Aspose menyediakan pustaka untuk .NET, C++, PHP, Python, Android, Node.js, dan banyak lagi.
 4. **Bagaimana jika font saya tidak ditampilkan dengan benar setelah konversi?**
    - Pastikan berkas font dapat diakses dan memiliki referensi yang benar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

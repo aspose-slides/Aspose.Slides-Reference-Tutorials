@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come abbinare e clonare le dimensioni delle diapositive utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -183,11 +178,3 @@ R5: Sì, Aspose.Slides supporta diversi formati, tra cui PDF, ODP e altri. Consu
 - **Prova gratuita**: [Prova Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni accesso temporaneo](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

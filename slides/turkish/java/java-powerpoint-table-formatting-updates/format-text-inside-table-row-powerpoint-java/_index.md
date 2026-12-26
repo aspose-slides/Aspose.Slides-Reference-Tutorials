@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Tablo Satırının İçindeki Metni Biçimlendirme
 
 ## giriiş
@@ -93,11 +87,3 @@ Aspose topluluğundan destek almak için şu adresi ziyaret edebilirsiniz: [dest
 Evet, lisansı şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java hangi dosya formatlarını destekler?
 Java için Aspose.Slides, PPT, PPTX, ODP ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

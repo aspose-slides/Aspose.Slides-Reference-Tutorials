@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать градиентный фон в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -145,11 +140,3 @@ pres.Save(outputDir + "/ContentBG_Grad_out.pptx");
 - **Покупка и бесплатная пробная версия:** [Купите или попробуйте Aspose.Slides бесплатно](https://purchase.aspose.com/buy)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose для слайдов](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

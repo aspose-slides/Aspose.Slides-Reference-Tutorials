@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के साथ PowerPoint में Excel को OLE ऑब्जेक्ट के रूप में एम्बेड करें
 
 ## परिचय
@@ -162,11 +157,3 @@ A5: अपनी स्रोत Excel फ़ाइल को अपडेट �
 - **डाउनलोड करना**: [Aspose.Slides डाउनलोड](https://releases.aspose.com/slides/python-net/)
 - **खरीद लाइसेंस**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [नि: शुल्क आज़माइश करें](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

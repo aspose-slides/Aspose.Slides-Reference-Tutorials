@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुतियों को पासवर्ड-संरक्षित पीडीएफ में बदलें
-
 
 आज के डिजिटल युग में, अपनी संवेदनशील प्रस्तुतियों को सुरक्षित रखना सबसे महत्वपूर्ण है। अपनी PowerPoint प्रस्तुतियों की गोपनीयता सुनिश्चित करने का एक प्रभावी तरीका उन्हें पासवर्ड-संरक्षित PDF में परिवर्तित करना है। Aspose.Slides for .NET के साथ, आप इसे सहजता से प्राप्त कर सकते हैं। इस व्यापक गाइड में, हम आपको Aspose.Slides for .NET API का उपयोग करके प्रस्तुतियों को पासवर्ड-संरक्षित PDF में परिवर्तित करने की प्रक्रिया से अवगत कराएँगे। इस ट्यूटोरियल के अंत तक, आपके पास अपनी प्रस्तुतियों को आसानी से सुरक्षित रखने के लिए ज्ञान और उपकरण होंगे।
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### मैं Aspose.Slides for .NET API दस्तावेज़ कहां से प्राप्त कर सकता हूं?
 
 आप .NET के लिए Aspose.Slides के दस्तावेज़ों तक यहां पहुंच सकते हैं [यहाँ](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PowerPoint Sunumlarında SmartArt'ı Yükleme ve Gezinme
 
 ## giriiş
@@ -159,11 +154,3 @@ Becerilerinizi daha da geliştirmek için:
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

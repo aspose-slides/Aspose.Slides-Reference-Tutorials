@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inverti se negativo per singole serie in Java Slides
-
 
 ## Introduzione a Inverti se negativo per singole serie in Java Slides
 
@@ -139,11 +132,3 @@ Sì, è possibile personalizzare l'aspetto dei punti dati invertiti. Aspose.Slid
 ### Dove posso accedere alla documentazione di Aspose.Slides per Java?
 
 È possibile accedere alla documentazione per Aspose.Slides per Java all'indirizzo [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

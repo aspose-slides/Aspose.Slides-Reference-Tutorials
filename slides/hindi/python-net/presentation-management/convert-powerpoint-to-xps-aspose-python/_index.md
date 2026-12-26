@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint को XPS में बदलें
 
 Python में शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके PowerPoint प्रेजेंटेशन को XPS दस्तावेज़ में बदलने के बारे में इस व्यापक गाइड में आपका स्वागत है। चाहे आप अपनी प्रस्तुतियों को उच्च निष्ठा के साथ संरक्षित करना चाहते हों या वर्कफ़्लो को सुव्यवस्थित करना चाहते हों, यह समाधान आपके लिए एकदम सही है।
@@ -132,11 +127,3 @@ Aspose.Slides की अन्य क्षमताओं का अन्व�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides की शक्ति को अपनाएं और अपने दस्तावेज़ प्रबंधन को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

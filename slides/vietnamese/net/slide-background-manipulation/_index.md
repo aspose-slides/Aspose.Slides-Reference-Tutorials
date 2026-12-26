@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác nền slide bằng Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -45,11 +38,3 @@ Tìm hiểu cách đặt hình ảnh làm nền slide bằng Aspose.Slides cho .
 Tìm hiểu cách thành thạo việc thiết lập nền slide bằng Aspose.Slides trong hướng dẫn từng bước này. Nâng tầm bài thuyết trình của bạn lên một tầm cao mới với hình ảnh hấp dẫn.
 ### [Thay đổi nền Slide bình thường](./change-slide-background-normal/)
 Tìm hiểu cách thay đổi nền slide thông thường để thu hút khán giả. Thực hiện theo hướng dẫn toàn diện này bằng Aspose.Slides cho .NET, bao gồm hướng dẫn từng bước và ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

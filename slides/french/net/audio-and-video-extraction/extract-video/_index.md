@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire une vidéo d'une diapositive avec Aspose.Slides pour .NET
-
 
 Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de travailler avec des présentations PowerPoint dans un environnement .NET. Elle offre notamment la possibilité d'extraire des vidéos des diapositives. Dans ce guide étape par étape, nous vous montrerons comment extraire une vidéo d'une diapositive PowerPoint avec Aspose.Slides pour .NET.
 
@@ -118,11 +111,3 @@ Vous pouvez demander une licence temporaire auprès de [ce lien](https://purchas
 
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour .NET ?
 Vous pouvez trouver du soutien sur le [Forum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

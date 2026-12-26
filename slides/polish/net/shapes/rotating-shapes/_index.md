@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i obracanie kształtów prostokątnych w programie PowerPoint
 
 Aspose.Slides for .NET to potężne API, które pozwala deweloperom tworzyć, modyfikować i konwertować prezentacje PowerPoint bez konieczności instalowania programu Microsoft PowerPoint. Ten przykład pokazuje, jak utworzyć prezentację z obróconym prostokątnym kształtem, prezentując możliwości manipulacji kształtem biblioteki.
@@ -19,11 +13,6 @@ Dzięki Aspose.Slides możesz programowo dodawać różne kształty do slajdów 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -45,11 +34,3 @@ Dzięki Aspose.Slides możesz programowo dodawać różne kształty do slajdów 
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

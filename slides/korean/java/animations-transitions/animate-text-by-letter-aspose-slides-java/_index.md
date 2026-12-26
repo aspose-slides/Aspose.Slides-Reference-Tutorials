@@ -53,10 +53,6 @@ url: /ko/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Slides를 사용한 문자별 텍스트 애니메이션
 
 오늘날 빠르게 변화하는 비즈니스 환경에서 눈길을 끄는 프레젠테이션을 만드는 것은 필수이며, **텍스트를 애니메이션하는 방법**을 효과적으로 활용하면 슬라이드가 돋보입니다. 이 튜토리얼에서는 문자별로 텍스트를 애니메이션하는 방법을 알아보게 되며, 각 문자가 순차적으로 나타나 프레젠테이션에 세련되고 전문적인 느낌을 줍니다.
@@ -268,10 +264,3 @@ A: 코드 예시와 같이 `presentation.save("output.pptx", SaveFormat.Pptx);`�
 - [Aspose Slides Maven Dependency – Java로 PowerPoint 애니메이션](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Aspose.Slides for Java를 사용한 애니메이션 포함 PowerPoint 저장](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - Java에서 고급 슬라이드 애니메이션 마스터](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho các hình dạng PowerPoint động
 ## Tạo và định dạng Slide trong Python: Hướng dẫn toàn diện
 ### Giới thiệu
@@ -152,11 +147,3 @@ Làm chủ việc tạo và định dạng hình dạng bằng Aspose.Slides for
    - Có, sử dụng `FillType.GRADIENT` thay thế `FILL_TYPE.SOLID`.
 3. **Nếu hình dạng của tôi chồng lên nhau thì sao?**
    - Điều chỉnh vị trí hình dạng hoặc thứ tự lớp bằng thuộc tính z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

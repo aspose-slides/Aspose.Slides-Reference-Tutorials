@@ -64,11 +64,6 @@ url: /ja/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した PowerPoint チャート レイアウトの作成
 
 プロフェッショナルでデータストーリーに合った **create PowerPoint chart** を手動で作成するのは時間がかかります。**Aspose.Slides for Java** を使用すれば、プログラムでチャートのレイアウトを生成および検証でき、大規模なスライドデッキ全体で一貫性を保証します。このチュートリアルでは、ライブラリの設定からクラスター化された縦棒グラフの追加、レイアウトの検証、そして微調整のためにプロット領域の寸法を取得するまでの全工程を解説します。
@@ -252,11 +247,3 @@ A: 公式の Aspose.Slides ドキュメントには豊富なサンプルと API 
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint にクラスター化縦棒グラフを追加する方法](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Aspose.Slides for Java で PowerPoint のチャートにアニメーションを付ける方法 – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

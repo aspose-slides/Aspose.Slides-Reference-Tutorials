@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in ZIP-filer i PowerPoint med Aspose.Slides Java
 
 dagens datadrivna värld kan sömlös integrering av filer i presentationer effektivisera arbetsflöden och förbättra samarbetet. Den här omfattande guiden guidar dig genom processen att bädda in en ZIP-fil som ett OLE-objekt i en PowerPoint-bild med hjälp av Aspose.Slides för Java – ett kraftfullt bibliotek som erbjuder omfattande funktioner för att hantera PowerPoint-filer i Java-applikationer.
@@ -205,12 +200,3 @@ Se till att rätt filsökväg och MIME-typ används och kontrollera om det finns
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license)
 - [Utforska funktioner](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

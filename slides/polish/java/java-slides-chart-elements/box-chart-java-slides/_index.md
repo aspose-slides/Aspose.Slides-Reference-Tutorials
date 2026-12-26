@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres pudełkowy w slajdach Java
-
 
 ## Wprowadzenie do wykresu pudełkowego w Aspose.Slides dla Java
 
@@ -156,11 +149,3 @@ Tak, możesz dodać wiele serii danych do wykresu pudełkowego, tworząc dodatko
 ### Co oznacza QuartileMethodType.Exclusive?
 
 Ten `QuartileMethodType.Exclusive` ustawienie określa, że obliczenia kwartyli powinny być wykonywane przy użyciu metody wyłącznej. Możesz wybrać różne metody obliczania kwartyli w zależności od danych i wymagań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

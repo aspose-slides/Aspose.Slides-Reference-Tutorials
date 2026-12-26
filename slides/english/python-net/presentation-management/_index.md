@@ -5,11 +5,6 @@ weight: 2
 url: "/python-net/presentation-management/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Presentation Management Tutorials with Aspose.Slides for Python
 
 Our presentation management tutorials provide comprehensive guidance for handling PowerPoint files programmatically in Python. Follow these step-by-step guides to learn how to create new presentations, open existing files from various sources, save in different formats, and convert between popular presentation types. These practical tutorials include complete code examples for file conversion, presentation properties management, and optimization techniques to build robust PowerPoint processing applications in Python.
@@ -164,11 +159,3 @@ Learn how to resize PowerPoint slides to A4 size using Aspose.Slides for Python,
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

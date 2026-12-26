@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 기하 도형에 세그먼트 추가
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Slides for Java는 유료 라이브러리이지만 다운로드할 수 �
 사각형, 타원, 선, 사용자 정의 기하학적 모양 등 다양한 모양을 추가할 수 있습니다.
 ### Java용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 개발자에게 질문을 하고 도움을 받을 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint megnyitása Java-ban az Aspose.Slides használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Nagy fájlok esetén érdemes a diákat egyenként feldolgozni és az erőforrá
 - **Támogatás:** [Aspose Fórum - Diák kategória](https://forum.aspose.com/c/slides/11)
 
 Ez az útmutató átfogó áttekintést nyújt az Aspose.Slides Java használatáról PowerPoint-bemutatók megnyitásához és kezeléséhez. Ezzel a tudással felkészülhet arra, hogy hatékonyan integrálja a prezentációkezelést Java-alkalmazásaiba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

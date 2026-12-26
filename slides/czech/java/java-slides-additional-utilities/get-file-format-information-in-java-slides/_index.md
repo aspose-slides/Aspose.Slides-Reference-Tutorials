@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání informací o formátu souboru v Java Slides
-
 
 ## Úvod do získávání informací o formátu souboru v Javě Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides pro Javu je komerční knihovna, která ale nabízí bezplatnou zk
 ### Jak mohu kontaktovat podporu Aspose a požádat o pomoc?
 
 Podporu Aspose můžete kontaktovat prostřednictvím jejich webových stránek. Poskytují specializované kanály podpory, které vám pomohou s jakýmikoli dotazy nebo problémy, se kterými se můžete setkat při používání jejich produktů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren naar PDF met verborgen dia's in Java Slides
-
 
 ## Inleiding tot het converteren van een PowerPoint-presentatie naar PDF met verborgen dia's met Aspose.Slides voor Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Hoe download ik Aspose.Slides voor Java?
 
 U kunt Aspose.Slides voor Java downloaden van de Aspose-website. Bezoek de [Aspose.Slides voor Java downloadpagina](https://releases.aspose.com/slides/java/) om de nieuwste versie te krijgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

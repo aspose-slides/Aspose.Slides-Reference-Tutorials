@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj slajd do dokładnej lokalizacji w innej prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -102,11 +95,3 @@ Tak, Aspose.Slides umożliwia programowe manipulowanie zawartością slajdów, o
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.Slides?
 
 Pełną dokumentację i przykłady dotyczące Aspose.Slides dla platformy .NET można znaleźć w dokumentacji: [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

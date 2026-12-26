@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapande av masterpresentationer i Java: Aspose.Slides-handledning för att lägga till och anpassa bilder
 
 Att skapa professionella presentationer kan vara utmanande, men med rätt verktyg som Aspose.Slides för Java blir det smidigt. Den här guiden beskriver hur man lägger till bilder, anpassar bakgrunder, infogar textrutor, använder zoomramar och sparar sitt arbete effektivt.
@@ -235,11 +230,3 @@ Aspose.Slides för Java är mångsidigt och kan användas i olika scenarier:
 
 ## Slutsats
 Genom att följa den här guiden kan du effektivt använda Aspose.Slides för Java för att effektivisera skapandet av presentationer. Oavsett om du lägger till bilder, anpassar layouter eller integrerar i större system, ökar dessa tekniker produktiviteten och säkerställer professionella resultat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

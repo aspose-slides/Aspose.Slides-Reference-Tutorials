@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτίωση γραφημάτων PowerPoint με στρογγυλεμένα περιγράμματα στο Aspose.Slides
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ presentation.save(
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να βελτιώνετε τις παρουσιάσεις PowerPoint σας με το Aspose.Slides για Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

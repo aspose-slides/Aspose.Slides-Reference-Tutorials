@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 슬라이드 뷰 및 레이아웃 조작
 
-
 소프트웨어 개발 분야에서는 PowerPoint 프레젠테이션을 프로그래밍 방식으로 제작하고 조작하는 것이 일반적인 요구 사항입니다. Aspose.Slides for .NET은 개발자가 PowerPoint 파일을 원활하게 작업할 수 있도록 강력한 툴킷을 제공합니다. 프레젠테이션 작업에서 중요한 측면 중 하나는 슬라이드 뷰와 레이아웃 조작입니다. 이 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드 뷰와 레이아웃을 관리하는 과정을 단계별 지침과 코드 예제를 통해 자세히 살펴보겠습니다.
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -140,12 +132,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ## 결론
 
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업하는 과정을 간소화합니다. 이 가이드에서는 슬라이드 뷰 및 레이아웃 조작의 기본 단계를 살펴보았습니다. 프레젠테이션 로딩부터 슬라이드 콘텐츠 사용자 지정까지, Aspose.Slides는 개발자가 역동적이고 매력적인 프레젠테이션을 손쉽게 제작할 수 있는 강력한 툴킷을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

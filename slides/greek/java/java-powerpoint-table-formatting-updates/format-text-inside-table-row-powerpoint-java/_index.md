@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση κειμένου μέσα σε γραμμή πίνακα στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ if (presentation != null) presentation.dispose();
 Ναι, μπορείτε να αγοράσετε μια άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
 ### Ποιες μορφές αρχείων υποστηρίζει το Aspose.Slides για Java;
 Το Aspose.Slides για Java υποστηρίζει μια ποικιλία μορφών, όπως PPT, PPTX, ODP και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

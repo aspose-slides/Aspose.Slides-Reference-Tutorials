@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren met aangepaste grootte in Java-dia's
-
 
 ## Inleiding tot converteren met aangepaste grootte in Java-dia's
 
@@ -145,11 +138,3 @@ Absoluut! Je kunt een aangepaste afbeeldingsgrootte instellen met behulp van de 
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor Java?
 
 Voor gedetailleerde documentatie en aanvullende informatie over Aspose.Slides voor Java kunt u de documentatie raadplegen: [Aspose.Slides voor Java API-referentie](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

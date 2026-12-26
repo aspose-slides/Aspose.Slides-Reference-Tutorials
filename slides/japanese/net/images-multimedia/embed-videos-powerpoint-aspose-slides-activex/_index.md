@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と ActiveX コントロールを使用して PowerPoint にビデオを埋め込む: ステップバイステップ ガイド
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Slides 使用時のパフォーマンスを最適化します。
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使用して、今すぐダイナミックなプレゼンテーションの作成を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

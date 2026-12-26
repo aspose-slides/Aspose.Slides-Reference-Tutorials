@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص مخططات PowerPoint باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -178,11 +173,3 @@ def save_presentation():
    - يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.
 2. **هل يمكنني استخدام هذه المكتبة مع أنواع أخرى من المخططات؟**
    - نعم، يدعم Aspose.Slides أنواعًا مختلفة من المخططات؛ راجع الوثائق للحصول على مزيد من التفاصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

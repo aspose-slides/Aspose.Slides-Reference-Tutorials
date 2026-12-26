@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ الشرائح في عروض Java التقديمية باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -167,11 +162,3 @@ destPres.save(dataDir + "/CloneSlideToEnd_out.pptx", com.aspose.slides.SaveForma
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides for Java وقم بتعزيز إدارة العرض التقديمي الخاص بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

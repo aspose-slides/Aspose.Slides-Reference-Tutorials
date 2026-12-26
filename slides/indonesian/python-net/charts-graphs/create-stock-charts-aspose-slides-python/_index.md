@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Grafik Saham dengan Aspose.Slides di Python
 
 Dalam dunia yang digerakkan oleh data saat ini, memvisualisasikan informasi keuangan sangat penting untuk membuat keputusan yang tepat. Baik Anda menyajikan peluang investasi atau menganalisis tren pasar, diagram saham menyediakan cara yang jelas dan ringkas untuk merepresentasikan kumpulan data yang kompleks. Panduan langkah demi langkah ini akan membantu Anda membuat diagram saham menggunakan pustaka Aspose.Slides yang canggih dalam bahasa Python.
@@ -162,11 +157,3 @@ Membuat grafik saham menggunakan Aspose.Slides untuk Python adalah cara yang mud
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

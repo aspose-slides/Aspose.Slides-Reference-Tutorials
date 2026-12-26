@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj zamianę tekstu w programie PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -191,11 +186,3 @@ A5: Upewnij się, że pozbywasz się `Presentation` obiekt i że ścieżki do pl
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Zakup**: [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'e Ses Ekleme ve Kesme
 
 ## giriiş
@@ -149,11 +144,3 @@ Sonraki adımlar arasında Aspose.Slides'ın video kareleri ekleme veya slayt ge
   - Geçici Lisans: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides Python ile dinamik, multimedya açısından zengin sunumlar oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

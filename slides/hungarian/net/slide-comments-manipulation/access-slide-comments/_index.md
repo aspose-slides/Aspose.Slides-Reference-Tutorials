@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diahozzászólás elérése az Aspose.Slides használatával
-
 
 dinamikus és interaktív prezentációk világában a diákon belüli megjegyzések kezelése kulcsfontosságú része lehet az együttműködési folyamatnak. Az Aspose.Slides for .NET robusztus és sokoldalú megoldást kínál a diákhoz fűzött megjegyzések eléréséhez és kezeléséhez, javítva a prezentációs munkafolyamatot. Ebben a lépésről lépésre szóló útmutatóban részletesen bemutatjuk, hogyan lehet elérni a diákhoz fűzött megjegyzéseket az Aspose.Slides for .NET segítségével.
 
@@ -120,11 +113,3 @@ A dokumentációt a következő címen érheti el: [reference.aspose.com/slides/
 
 ### Vásárolhatok licencet az Aspose.Slides for .NET-hez?
 Igen, vásárolhat Aspose.Slides for .NET licencet a következő címen: [ez a link](https://purchase.aspose.com/buy) hogy kiaknázd a könyvtárban rejlő összes lehetőséget a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

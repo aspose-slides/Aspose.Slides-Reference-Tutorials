@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accesso al testo alternativo delle forme in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -164,11 +159,3 @@ Pronto a mettere a frutto le tue nuove competenze? Implementa questa soluzione n
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio per automatizzare e migliorare le tue presentazioni con Aspose.Slides e sentiti libero di contattare la community per ricevere supporto o condividere le tue storie di successo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

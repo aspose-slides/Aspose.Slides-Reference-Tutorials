@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gráficos de burbujas dinámicos en .NET con Aspose.Slides: una guía completa
 
 ## Introducción
@@ -150,11 +145,3 @@ Siguiendo este tutorial, aprendiste a ajustar dinámicamente el tamaño de las b
 - **Foro de soporte**: [Únete a la comunidad](https://forum.aspose.com/c/slides/11)
 
 ¡Sumérjase en la creación de gráficos dinámicos con Aspose.Slides y descubra nuevas posibilidades en visualización de datos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

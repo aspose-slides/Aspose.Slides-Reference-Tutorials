@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Teks Prompt Kustom ke Slide PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Siap untuk menyederhanakan alur kerja PowerPoint Anda? Cobalah menerapkan solusi
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial su come nascondere le forme in PowerPoint con Aspose.Slides .NET
 
 ## Introduzione
@@ -81,11 +75,3 @@ Esplora la documentazione [Qui](https://reference.aspose.com/slides/net/) per in
 Sì, puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/) a scopo di test.
 ### Come posso ottenere il supporto della community per Aspose.Slides?
 Unisciti alla community Aspose.Slides su [foro](https://forum.aspose.com/c/slides/11) per discussioni e assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

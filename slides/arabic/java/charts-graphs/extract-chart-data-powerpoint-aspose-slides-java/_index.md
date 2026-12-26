@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج بيانات الرسم البياني من عروض PowerPoint باستخدام Aspose.Slides Java
 
 **قم بإتقان استخراج بيانات المخططات مباشرةً من عروض PowerPoint باستخدام Aspose.Slides Java لتحسين تحليل البيانات وإعداد التقارير عنها.**
@@ -203,11 +198,3 @@ try {
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 انغمس في عالم استخراج البيانات باستخدام Aspose.Slides Java وقم بتغيير طريقة تفاعلك مع عروض PowerPoint الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

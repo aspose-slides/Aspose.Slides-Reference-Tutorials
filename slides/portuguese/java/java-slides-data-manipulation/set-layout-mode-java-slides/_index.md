@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir modo de layout em slides Java
-
 
 ## Introdução ao Modo de Layout de Conjunto em Slides Java
 
@@ -103,11 +96,3 @@ Sim, você pode personalizar a posição e o tamanho do gráfico dentro do slide
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para Java?
 
 Você pode encontrar mais informações sobre Aspose.Slides para Java em [documentação](https://reference.aspose.com/slides/java/). Inclui referências detalhadas de API e exemplos para ajudar você a trabalhar com slides e gráficos de forma eficaz em Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

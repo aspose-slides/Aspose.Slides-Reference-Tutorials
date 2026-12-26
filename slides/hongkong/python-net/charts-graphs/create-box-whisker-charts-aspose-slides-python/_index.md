@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中建立箱線圖
 
 ## 如何使用 Aspose.Slides for Python 建立箱線圖
@@ -221,11 +216,3 @@ def setup_presentation():
 - **簡化資料輸入：** 在產生圖表之前，請確保您的資料集乾淨且結構良好，以避免在視覺化過程中出現錯誤。
 - **優化圖表自訂：** 明智地使用 Aspose.Slides 的自訂選項來增強圖表的可讀性，而不會因過多的元素而使簡報超載。
 - **自動執行重複任務：** 利用 Python 腳本自動執行重複性任務（例如資料格式化和圖表生成），從而節省時間並減少錯誤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des cartes PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -221,11 +216,3 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet et exploit
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Version d'essai gratuite](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

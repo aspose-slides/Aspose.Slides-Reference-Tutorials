@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте цветные изображения в черно-белые TIFF с помощью Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -148,11 +143,3 @@ using (Presentation presentation = new Presentation(presentationName))
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides для .NET и откройте для себя мощные возможности обработки изображений для своих приложений уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan Bentuk di Aspose.Slides .NET: Teknik Presentasi Dinamis
 
 ## Perkenalan
@@ -208,11 +203,3 @@ A5: Konsultasi [Forum dukungan Aspose](https://forum.aspose.com/c/slides/11) unt
 - **Pembelian**: [Beli Lisensi](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Sekarang](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Daftar di sini](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：在 PowerPoint 投影片中創造令人驚嘆的漸層背景
 
 ## 介紹
@@ -176,11 +171,3 @@ if (pres != null) pres.dispose();
 - **臨時執照：** https://purchase.aspose.com/temporary-license/
 
 我們希望本教學能幫助您創建更具吸引力和更專業的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

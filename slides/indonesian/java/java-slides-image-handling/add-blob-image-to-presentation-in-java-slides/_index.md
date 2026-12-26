@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar Blob ke Presentasi di Java Slides
-
 
 ## Pengantar untuk Menambahkan Gambar Blob ke Presentasi di Java Slides
 
@@ -141,11 +134,3 @@ Anda dapat menyesuaikan posisi dan ukuran gambar Blob yang ditambahkan dengan me
 ### Apakah Aspose.Slides cocok untuk tugas otomatisasi PowerPoint tingkat lanjut?
 
 Tentu saja! Aspose.Slides menawarkan kemampuan canggih untuk otomatisasi PowerPoint, termasuk pembuatan slide, modifikasi, dan ekstraksi data. Ini adalah alat yang hebat untuk menyederhanakan tugas-tugas terkait PowerPoint Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에 내장 글꼴 추가
 
 ## 소개
@@ -77,11 +71,3 @@ PowerPoint 프레젠테이션에 내장 글꼴을 추가하면 다양한 기기�
 Java용 Aspose.Slides는 TrueType 글꼴을 내장하는 기능을 지원하는데, 이는 프레젠테이션에서 일반적으로 사용되는 다양한 글꼴을 포함합니다.
 ### Java용 Aspose.Slides를 사용하여 프로그래밍 방식으로 글꼴을 포함할 수 있나요?
 네, 이 튜토리얼에서 보여주듯이 Aspose.Slides for Java API를 사용하여 프로그래밍 방식으로 글꼴을 내장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

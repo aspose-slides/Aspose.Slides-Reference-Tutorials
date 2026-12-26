@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ kích thước tùy chỉnh trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A: Có, bằng cách duy trì tỷ lệ khung hình và chọn kích thước ph
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với một [dùng thử miễn phí](https://releases.aspose.com/slides/java/).
 - **Giấy phép tạm thời**: Nộp đơn xin gia hạn quyền truy cập thông qua [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

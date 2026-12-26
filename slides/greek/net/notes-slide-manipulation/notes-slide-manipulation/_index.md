@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός διαφανειών σημειώσεων με χρήση του Aspose.Slides
-
 
 Στη σημερινή ψηφιακή εποχή, η δημιουργία ελκυστικών παρουσιάσεων είναι μια απαραίτητη δεξιότητα. Το Aspose.Slides για .NET είναι ένα ισχυρό εργαλείο που σας επιτρέπει να χειρίζεστε και να προσαρμόζετε εύκολα τις διαφάνειες της παρουσίασής σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε σε ορισμένες βασικές εργασίες χρησιμοποιώντας το Aspose.Slides για .NET. Θα καλύψουμε τον τρόπο διαχείρισης της κεφαλίδας και του υποσέλιδου σε διαφάνειες σημειώσεων, την αφαίρεση σημειώσεων σε συγκεκριμένες διαφάνειες και την αφαίρεση σημειώσεων από όλες τις διαφάνειες.
 
@@ -173,12 +166,3 @@ presentation.Save(dataDir + "RemoveNotesFromAllSlides_out.pptx", SaveFormat.Pptx
 ### Μπορώ να χειριστώ άλλες πτυχές των παρουσιάσεων PowerPoint με το Aspose.Slides για .NET;
 
 Ναι, το Aspose.Slides για .NET προσφέρει ένα ευρύ φάσμα λειτουργιών για τον χειρισμό παρουσιάσεων PowerPoint, όπως διαφάνειες, σχήματα, κείμενο και πολλά άλλα. Εξερευνήστε την τεκμηρίωση για λεπτομέρειες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření organizačních diagramů pomocí Aspose.Slides pro .NET: Komplexní průvodce
 Ruční vytváření organizačního schématu může být těžkopádné, zejména u velkých týmů nebo složitých struktur. **Aspose.Slides pro .NET**, můžete tento proces efektivně a přesně automatizovat. Tato příručka vás provede vytvořením základního organizačního schématu pomocí Aspose.Slides pro .NET.
 
@@ -135,11 +130,3 @@ Pro podrobnější informace si prohlédněte tyto zdroje:
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni to vyzkoušet? Začněte nastavením prostředí a integrací Aspose.Slides do svého dalšího projektu pro bezproblémové vytváření organizačních schémat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

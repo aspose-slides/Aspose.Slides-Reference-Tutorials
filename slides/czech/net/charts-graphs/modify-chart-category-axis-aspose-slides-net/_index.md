@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit osu kategorií grafu v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -111,11 +106,3 @@ Nakonec uložte prezentaci s upraveným grafem do nového souboru.
     // Uložit aktualizovanou prezentaci
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

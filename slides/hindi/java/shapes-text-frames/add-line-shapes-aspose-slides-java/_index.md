@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके पावरपॉइंट स्लाइड में लाइन आकार कैसे जोड़ें
 
 शक्तिशाली Aspose.Slides for Java लाइब्रेरी का उपयोग करके लाइन आकार जोड़कर अपने PowerPoint प्रस्तुतियों को बेहतर बनाने के बारे में हमारी चरण-दर-चरण मार्गदर्शिका में आपका स्वागत है। चाहे आप प्रस्तुति निर्माण को स्वचालित कर रहे हों या प्रोग्रामेटिक रूप से स्लाइड को कस्टमाइज़ कर रहे हों, स्लाइड तत्व हेरफेर में महारत हासिल करना महत्वपूर्ण है। इस ट्यूटोरियल में, हम आपको दिखाएंगे कि आसानी से अपने PowerPoint स्लाइड में एक सरल लाइन आकार कैसे जोड़ें।
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanfaatkan Kekuatan Manipulasi dan Konversi Presentasi
 
 Selamat datang di koleksi lengkap tutorial Aspose.Slides untuk .NET, tempat Anda akan menemukan seni manipulasi presentasi, konversi, dan pemrosesan PowerPoint. Tutorial ini berfungsi sebagai panduan Anda untuk menguasai kemampuan Aspose.Slides, yang memungkinkan Anda menavigasi berbagai aspek pembuatan, penyesuaian, dan transformasi presentasi dengan lancar. Baik Anda ingin mengotomatiskan tugas PowerPoint, mengonversi presentasi ke format yang berbeda, atau menyempurnakan slide dengan multimedia, tutorial ini menyediakan petunjuk langkah demi langkah untuk memberdayakan perjalanan pengembangan Anda.
@@ -22,113 +16,18 @@ Jelajahi dunia konversi presentasi dengan Aspose.Slides untuk .NET. Pelajari car
 ## Manipulasi Presentasi: Mengungkap Keajaiban Presentasi Dinamis
 Bebaskan kreativitas dan efisiensi Anda dalam manipulasi presentasi menggunakan Aspose.Slides untuk .NET. Jelajahi tutorial yang memandu Anda melalui proses pembuatan, modifikasi, dan penyempurnaan presentasi PowerPoint secara dinamis melalui program. Dari mengelola tata letak dan konten slide hingga menggabungkan animasi dan multimedia, tutorial ini membekali Anda dengan keterampilan untuk membuat presentasi yang menarik dan interaktif yang memikat audiens Anda.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Menguasai Tabel di PowerPoint dengan Aspose.Slides untuk .NET](./tables/)
 Pelajari cara membuat, memformat, dan mengelola tabel di PowerPoint dengan panduan terperinci kami. Sempurnakan presentasi Anda dengan data dan visual yang terorganisasi.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Menambahkan Gambar ke Sel Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Membuat dan Memformat Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Membuat Tabel Standar di PowerPoint dengan Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Mengatur Transparansi Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="Membuat Tabel Tanpa Batas dalam Presentasi PowerPoint" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="Membuat Tabel dengan Teks Vertikal dalam Presentasi PowerPoint" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Kategori Bentuk PowerPoint Penting](./shapes/)
 Pelajari cara membuat dan memanipulasi diagram yang hebat dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tutorial lengkap untuk pengembang dari semua tingkat keterampilan.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Membuat Bentuk Garis Kustom di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Menambahkan Gambar ke Slide PowerPoint dengan Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Membuat Efek Teks Animasi di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Membuat Bentuk Grup di PowerPoint dengan Aspose.Slides untuk .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Membuat Bingkai Zoom di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Membuat Bentuk Elips Isian Gradien di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Membuat Bentuk dengan Isian Gambar Berubin di PowerPoint menggunakan Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="Membuat Bentuk Persegi Panjang dengan Pemformatan Garis Kustom di PowerPoint" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Membuat Bentuk Elips di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="Menambahkan Segmen ke GeometryShape dalam Presentasi PowerPoint" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Memodifikasi Jalur Geometri dalam Bentuk PowerPoint dengan Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="Membuat dan Memutar Bentuk Persegi Panjang di PowerPoint" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="Menyelaraskan dan Mengelompokkan Bentuk dalam Presentasi PowerPoint" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Membuat Latar Belakang Gambar Berubin di PowerPoint dengan Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Pembuatan Bagan Utama dengan Aspose.Slides untuk .NET](./charts/)
 Pelajari cara membuat dan memanipulasi diagram yang hebat dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Tutorial lengkap untuk pengembang dari semua tingkat keterampilan.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Menyesuaikan Warna Titik Data Bagan di PowerPoint dengan Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Penanda Gambar Kustom dalam Bagan Garis PowerPoint dengan Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Menambahkan Garis Tren ke Bagan PowerPoint Menggunakan Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Memodifikasi Bagan di PowerPoint dengan Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Membuat Bagan Kolom Berkelompok dengan Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Membuat Bagan Kolom Kustom dengan Aspose.Slides untuk .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Membuat Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Membuat Bagan Peta Pohon di PowerPoint menggunakan Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Panduan Lengkap tentang Pemformatan dan Penataan Gaya](./text/)
 Pelajari cara menambahkan, memformat, dan menata teks dalam presentasi PowerPoint. Kuasai perataan teks, font, dan efek untuk membuat slide yang memukau.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Membuat Kolom Teks di PowerPoint dengan Aspose.Slides untuk .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Animasikan Teks Berdasarkan Huruf di PowerPoint dengan Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Membuat Presentasi PowerPoint dengan TextBox di Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Membuat Teks dengan Efek Bayangan Dalam di PowerPoint di Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Memutar Judul dan Label Bagan di PowerPoint dengan Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="Membuat Presentasi PowerPoint dengan Teks Berformat" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Membuat Kotak Teks Berformat di PowerPoint dengan Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Membuat Poin-Poin Bertingkat di PowerPoint dengan Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="Membuat Poin-Poin Khusus dalam Presentasi PowerPoint" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Memusatkan Teks di Slide PowerPoint dengan Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Membuat Teks Vertikal di PowerPoint Menggunakan Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Menambahkan Teks dengan Efek Bayangan di PowerPoint dengan Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Slides untuk Tutorial .NET
 ### [Memulai](./getting-started/)
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET dengan tutorial lengkap kami untuk memulai. Pelajari cara memasang, mengatur lisensi, dan membuat presentasi pertama Anda secara terprogram. Sempurna untuk pengembang yang baru mengenal otomatisasi PowerPoint!
@@ -216,11 +115,3 @@ Bekerja dengan makro PowerPoint VBA dan mengotomatiskan tugas presentasi menggun
 Kelola properti dan metadata dokumen di PowerPoint dengan Aspose.Slides for .NET. Pelajari cara membaca, menulis, dan memanfaatkan metadata presentasi untuk manajemen dokumen yang lebih baik.
 ### [Pemrosesan Batch](./batch-processing/)
 Proses beberapa file PowerPoint secara efisien dengan Aspose.Slides for .NET. Tutorial kami menunjukkan konversi massal, alur kerja otomatisasi, dan teknik pemrosesan presentasi bervolume tinggi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

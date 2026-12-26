@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit dynamické grafy PieOfPie v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Jste připraveni vylepšit své prezentační dovednosti? Implementujte tato ře
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a rozšířili své schopnosti s Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

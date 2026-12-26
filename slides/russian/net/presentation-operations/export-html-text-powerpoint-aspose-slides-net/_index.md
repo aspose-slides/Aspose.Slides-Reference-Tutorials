@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать HTML-текст из слайдов PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -168,11 +163,3 @@ A: Проверьте форматирование и стиль текста в
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы улучшить свое понимание и возможности с Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

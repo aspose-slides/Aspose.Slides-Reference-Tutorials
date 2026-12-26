@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till layoutbilder till presentation
-
 
 I dagens digitala tidsålder är det en viktig färdighet att göra en slagkraftig presentation. En välstrukturerad och visuellt tilltalande presentation kan förmedla ditt budskap effektivt. Aspose.Slides för .NET är ett kraftfullt verktyg som kan hjälpa dig att skapa fantastiska presentationer på nolltid. I den här steg-för-steg-guiden kommer vi att utforska hur du använder Aspose.Slides för .NET för att lägga till layoutbilder i din presentation. Vi kommer att dela upp processen i lättförståeliga steg, så att du förstår koncepten ordentligt. Nu sätter vi igång!
 
@@ -112,11 +105,3 @@ Du kan få en tillfällig licens genom att besöka [den här länken](https://pu
 
 ### Var kan jag få support eller söka hjälp med Aspose.Slides för .NET?
 Om du har några frågor eller behöver hjälp kan du besöka Aspose.Slides för .NET-forumet på [Aspose Community Forum](https://forum.aspose.com/)Communityn är aktiv och hjälpsam med att svara på användarnas frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

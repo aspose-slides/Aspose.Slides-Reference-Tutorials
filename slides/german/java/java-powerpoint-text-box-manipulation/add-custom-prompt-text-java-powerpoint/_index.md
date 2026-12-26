@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierten Eingabeaufforderungstext in Java PowerPoint hinzufügen
 
 ## Einführung
@@ -79,11 +73,3 @@ Besuchen Sie die [Aspose.Slides für Java-Dokumentation](https://reference.aspos
 Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um alle Funktionen von Aspose.Slides zu testen.
 ### Unterstützt Aspose.Slides für Java das Hinzufügen benutzerdefinierter Animationen zu Folien?
 Ja, Aspose.Slides bietet APIs zur programmgesteuerten Verwaltung von Folienanimationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

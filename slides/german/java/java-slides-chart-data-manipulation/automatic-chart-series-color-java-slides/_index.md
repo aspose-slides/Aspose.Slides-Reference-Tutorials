@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Diagrammreihenfarbe in Java-Folien
-
 
 ## Einführung in die automatische Diagrammreihenfarbe in Aspose.Slides für Java
 
@@ -198,11 +191,3 @@ Ja, Sie können Diagramm, Reihen und Beschriftungen nach Bedarf weiter formatier
 ### Wo finde ich weitere Informationen zur Arbeit mit Aspose.Slides für Java?
 
 Weitere Informationen und eine ausführliche Dokumentation zu Aspose.Slides für Java finden Sie in der Referenzdokumentation [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

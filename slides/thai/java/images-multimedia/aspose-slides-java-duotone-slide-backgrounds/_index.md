@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: เพิ่มและปรับแต่งพื้นหลังสไลด์ด้วยเอฟเฟกต์ดูโอโทน
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## บทสรุป
 หากทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีปรับปรุงการนำเสนอของคุณโดยใช้ Aspose.Slides สำหรับ Java ตอนนี้คุณสามารถเพิ่มรูปภาพที่กำหนดเองเป็นพื้นหลังสไลด์และใช้เอฟเฟกต์ดูโอโทนที่มีสไตล์เพื่อสร้างสไลด์ที่ดึงดูดสายตา ทดลองใช้สีและรูปภาพต่างๆ เพื่อค้นหาการผสมผสานที่สมบูรณ์แบบสำหรับการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

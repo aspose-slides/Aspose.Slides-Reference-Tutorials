@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés elsajátítása PowerPointban az Aspose.Slides Pythonhoz használatával
 
 ## Bevezetés
@@ -32,7 +27,6 @@ Mielőtt elkezdenénk, győződjünk meg arról, hogy a következőkkel rendelke
 ### Kötelező könyvtárak
 - **Aspose.Slides Pythonhoz**: A bemutató követéséhez 22.10-es vagy újabb verzióra lesz szükséged.
   
-
 ### Környezeti beállítási követelmények
 - Python fejlesztői környezet (3.7-es vagy újabb verzió ajánlott).
 - Python programozás alapjainak ismerete.
@@ -112,11 +106,3 @@ A diagram módosítása után mentse el a prezentációt:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

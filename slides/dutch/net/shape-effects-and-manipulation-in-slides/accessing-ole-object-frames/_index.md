@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot OLE-objectframes in presentatieslides met Aspose.Slides
-
 
 ## Invoering
 
@@ -107,11 +100,3 @@ Ja, u kunt interacties en gedragingen van OLE-objecten binnen uw presentatieslid
 In de wereld van presentaties kan de mogelijkheid om de kracht van OLE-objectframes te benutten uw content naar een nieuw niveau van interactiviteit en betrokkenheid tillen. Aspose.Slides voor .NET vereenvoudigt het proces van het openen en bewerken van OLE-objectframes, waardoor u naadloos content uit andere applicaties kunt integreren en uw presentaties kunt verrijken. Door de stapsgewijze handleiding te volgen en de meegeleverde codevoorbeelden te gebruiken, ontsluit u een wereld aan mogelijkheden voor dynamische en boeiende dia's.
 
 Benut het potentieel van OLE-objectkaders met Aspose.Slides en transformeer uw presentaties in interactieve ervaringen die de aandacht van uw publiek vasthouden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

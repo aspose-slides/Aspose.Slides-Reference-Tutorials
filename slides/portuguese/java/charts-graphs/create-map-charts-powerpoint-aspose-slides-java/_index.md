@@ -12,11 +12,6 @@ url: /pt/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Criar Gráficos de Mapa no PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -225,11 +220,3 @@ R: Use `presentation.getProtectionManager().setPassword("yourPassword");` antes 
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Font Fallback in Präsentationen mit Aspose.Slides für Python
 ## Einführung
 Beim Erstellen von Präsentationen ist es wichtig, dass Ihr Text in verschiedenen Sprachen und Zeichensätzen korrekt angezeigt wird. Dies kann eine Herausforderung darstellen, wenn bestimmte Schriftarten bestimmte Unicode-Bereiche nicht unterstützen. Mit **Aspose.Slides für Python**können Sie Schriftart-Fallbackregeln effektiv verwalten, um die visuelle Integrität Ihrer Folien unabhängig von den verwendeten Zeichen aufrechtzuerhalten.
@@ -106,11 +101,3 @@ Bereit zum Ausprobieren? Setzen Sie diese Schritte in Ihrem nächsten Projekt um
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdź kształt na slajdzie
 
 ## Wstęp
@@ -92,11 +86,3 @@ Tak, Aspose.Slides obsługuje różne formaty plików, w tym .ppt, .pptx, .odp i
 Tak, możesz otrzymać bezpłatną wersję próbną [Strona z bezpłatną wersją próbną Aspose](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides?
 Wsparcie znajdziesz na [Forum slajdów Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

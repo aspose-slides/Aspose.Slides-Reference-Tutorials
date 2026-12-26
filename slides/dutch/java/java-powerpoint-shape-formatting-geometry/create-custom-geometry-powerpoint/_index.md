@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste geometrie maken in PowerPoint
 
 ## Invoering
@@ -114,11 +108,3 @@ Aspose.Slides voor Java biedt een gratis proefperiode. Voor uitgebreid gebruik m
 Er zijn geen speciale instellingen nodig, het enige dat u moet doen, is JDK installeren en de Aspose.Slides-bibliotheek in uw project opnemen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning krijgen van de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar bordas de células à tabela no PowerPoint Java
 
 ## Introdução
@@ -104,11 +98,3 @@ Com certeza! Você pode inserir imagens em células de tabela usando o Aspose.Sl
 Sim, você pode automatizar o processo percorrendo os slides e aplicando a lógica de criação de tabela a cada slide.
 ### Quais formatos de arquivo o Aspose.Slides suporta?
 O Aspose.Slides suporta vários formatos, incluindo PPT, PPTX, PDF e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

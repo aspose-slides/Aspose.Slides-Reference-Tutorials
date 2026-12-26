@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 이모티콘과 특수 문자 렌더링
 
 ## 소개
@@ -59,11 +53,3 @@ Aspose.Slides는 사용자 지정 이모지를 포함한 다양한 이모지를 
 Aspose.Slides 커뮤니티에 가입하세요 [법정](https://forum.aspose.com/c/slides/11) 도움과 토론을 위해.
 ### 영구 라이선스 없이 Aspose.Slides를 사용할 수 있나요?
 네, 임시면허를 취득하세요 [여기](https://purchase.aspose.com/temporary-license/) 단기간 사용용.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

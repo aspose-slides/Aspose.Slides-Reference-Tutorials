@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة أقسام PowerPoint بكفاءة باستخدام Aspose.Slides في Python
 
 اكتشف كيفية إدارة الأقسام في عروض PowerPoint التقديمية بسهولة باستخدام Aspose.Slides للغة بايثون. يغطي هذا الدليل المفصل تحميل الأقسام، وإعادة ترتيبها، وإزالتها، وإضافتها، وإعادة تسميتها، وحفظ عرضك التقديمي بفعالية.
@@ -156,11 +151,3 @@ A2: استخدم كتل المحاولة باستثناء للقبض والإد�
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع مقاطع PowerPoint باستخدام Aspose.Slides في Python. جرّب تطبيق هذه الحلول في مشاريعك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

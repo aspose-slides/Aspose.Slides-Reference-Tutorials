@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi không có tùy chọn XPS trong Java Slides
-
 
 ## Giới thiệu Chuyển đổi PowerPoint sang XPS mà không cần tùy chọn XPS trong Aspose.Slides cho Java
 
@@ -101,11 +94,3 @@ Có, Aspose.Slides for Java cung cấp nhiều định dạng đầu ra khác nh
 ### Tôi có thể xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?
 
 Bạn có thể triển khai xử lý ngoại lệ để xử lý nhẹ nhàng mọi lỗi có thể xảy ra trong quá trình chuyển đổi. Như được hiển thị trong mã, `try` Và `finally` khối được sử dụng để đảm bảo phân bổ tài nguyên hợp lý ngay cả khi xảy ra ngoại lệ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

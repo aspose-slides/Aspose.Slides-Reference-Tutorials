@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felső indexű szöveg hozzáadása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Igen, alsó indexes szöveget, félkövér vagy dőlt stílusokat és még sok m
 - **Ingyenes próbaverzió**: Tesztelje ingyenesen a funkciókat a következő címen elérhető próbaverzióval: [Kiadások](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**Szükség esetén ideiglenes hozzáférést kérhet a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

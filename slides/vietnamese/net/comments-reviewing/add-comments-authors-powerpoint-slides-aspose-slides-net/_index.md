@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm bình luận và tác giả vào slide PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -87,11 +82,3 @@ Tạo một đối tượng tác giả bằng cách sử dụng `CommentAuthors.
 // Thêm tác giả cho các bình luận
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

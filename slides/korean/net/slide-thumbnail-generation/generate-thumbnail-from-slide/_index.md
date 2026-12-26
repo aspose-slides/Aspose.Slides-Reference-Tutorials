@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 슬라이드 썸네일 생성
-
 
 디지털 프레젠테이션에서 매력적이고 유익한 슬라이드 썸네일을 만드는 것은 청중의 관심을 사로잡는 데 필수적인 요소입니다. Aspose.Slides for .NET은 .NET 애플리케이션에서 슬라이드를 썸네일로 생성할 수 있는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 썸네일을 생성하는 방법을 보여줍니다.
 
@@ -114,12 +107,3 @@ Aspose.Slides for .NET을 사용하면 .NET 애플리케이션에서 슬라이�
 
 ### .NET용 Aspose.Slides에 대한 문제가 발생하거나 질문이 있는 경우 어떻게 지원을 받을 수 있나요?
 Aspose 커뮤니티 지원 포럼에서 도움을 요청하고 토론에 참여할 수 있습니다. [여기](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

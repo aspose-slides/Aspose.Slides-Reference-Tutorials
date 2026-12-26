@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET kullanarak PowerPoint'ten Gömülü Videolar Nasıl Çıkarılır
 ## giriiş
 Bir PowerPoint sunumuna gömülü videoları çıkarmanız gerekti mi hiç? İçeriği yeniden kullanmak veya arşivlemek için olsun, bu medya dosyalarını çıkarmak zamandan tasarruf sağlayabilir ve değerli bilgileri koruyabilir. Bu kapsamlı kılavuzda, Aspose.Slides for .NET kullanarak PowerPoint sunumlarından gömülü videoları nasıl verimli bir şekilde çıkaracağınızı inceleyeceğiz.
@@ -133,11 +128,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarından gömü
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

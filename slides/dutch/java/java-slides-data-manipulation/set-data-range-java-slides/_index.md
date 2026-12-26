@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensbereik instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van een gegevensbereik in Java-dia's
 
@@ -105,11 +98,3 @@ Je hebt toegang tot specifieke dia's en vormen in een presentatie met de Aspose.
 ### Waar kan ik meer documentatie en voorbeelden vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.Slides voor Java vindt u op de Aspose-documentatiewebsite: [Aspose.Slides voor Java API-referenties](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

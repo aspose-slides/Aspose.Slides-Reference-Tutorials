@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET PowerPoint Manipülasyonunda Ustalaşma
 
 ## giriiş
@@ -202,11 +197,3 @@ A2: Evet, Aspose.Slides, PPT ve PPTX dahil olmak üzere çok çeşitli PowerPoin
 
 **S3: Aspose.Slides'ın .NET'te yaygın kullanım durumları nelerdir?**
 C3: Yaygın kullanım örnekleri arasında rapor oluşturmayı otomatikleştirme, sunum şablonları oluşturma, slaytları veritabanlarından gelen verilerle güncelleme ve sunumları SmartArt ve diğer görsel öğelerle geliştirme yer alır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

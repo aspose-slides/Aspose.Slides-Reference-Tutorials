@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai ngôn ngữ văn bản mặc định trong bài thuyết trình Java bằng Aspose.Slides
 
 ## Giới thiệu
@@ -186,12 +181,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái liên hệ nếu có bất kỳ câu hỏi nào hoặc chia sẻ kinh nghiệm sử dụng Aspose.Slides của bạn trong phần bình luận bên dưới. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

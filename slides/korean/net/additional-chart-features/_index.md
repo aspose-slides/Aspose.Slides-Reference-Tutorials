@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 추가 차트 기능
-
 
 ## 소개
 
@@ -40,11 +33,3 @@ Aspose.Slides for .NET을 사용하여 차트 데이터를 효율적으로 추�
 Aspose.Slides for .NET을 사용하여 차트에서 통합 문서를 복구하는 방법을 알아보세요. 차트 데이터를 추출하고 프로그래밍 방식으로 Excel 통합 문서를 만들어 보세요.
 ### [특정 차트 시리즈 데이터 포인트 지우기](./clear-specific-chart-series-data-points-data/)
 Aspose.Slides for .NET에서 특정 차트 데이터 포인트를 지우는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

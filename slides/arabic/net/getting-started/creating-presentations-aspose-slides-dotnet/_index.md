@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عروض تقديمية باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -149,11 +144,3 @@ presentation.Save(filePath, Aspose.Slides.Export.SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون مجهزًا بشكل جيد لإتقان Aspose.Slides لـ .NET وتعزيز قدرات أتمتة العرض التقديمي لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

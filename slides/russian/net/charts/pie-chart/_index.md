@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание круговой диаграммы в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET — это мощная библиотека, которая позволяет разработчикам легко создавать, редактировать и управлять презентациями PowerPoint. В этом руководстве вы узнаете, как создать настраиваемую круговую диаграмму в PowerPoint с помощью Aspose.Slides for .NET. Руководство охватывает все: от инициализации презентации до добавления точек данных, форматирования меток и сохранения финальной презентации. Следуя этому пошаговому руководству, вы сможете создавать визуально привлекательные диаграммы PowerPoint в кратчайшие сроки. Для получения подробной документации,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 Чтобы начать работу с Aspose.Slides для .NET, выполните следующие действия:
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET — это мощная библиотека, котор�
 ## Ресурсы
 [Документация Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Справочник API Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

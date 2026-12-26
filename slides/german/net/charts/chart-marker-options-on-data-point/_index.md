@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Bildmarkierungen in PowerPoint-Liniendiagrammen mit Aspose.Slides
 
 Aspose.Slides für .NET bietet umfassende Funktionen zur programmgesteuerten Erstellung funktionsreicher PowerPoint-Präsentationen. Dieses Beispiel zeigt, wie Sie ein Liniendiagramm mit benutzerdefinierten Bildmarkierungen erstellen. So können Sie die Datenvisualisierung mit Marken- oder aussagekräftigen Bildern anstelle von Standardmarkierungen verbessern. Die Bibliothek bietet volle Kontrolle über Diagrammelemente und ermöglicht Entwicklern die Erstellung professioneller Präsentationen mit minimalem Aufwand.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanweisungen
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Weitere Ressourcen
 - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

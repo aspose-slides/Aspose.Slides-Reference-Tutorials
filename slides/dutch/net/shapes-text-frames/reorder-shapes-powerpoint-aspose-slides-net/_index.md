@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen opnieuw ordenen in PowerPoint met Aspose.Slides voor .NET
 ## Invoering
 Verbeter uw PowerPoint-presentaties door vormen dynamisch opnieuw te ordenen met Aspose.Slides voor .NET, een krachtige bibliotheek voor het programmatisch beheren van presentatiebestanden.
@@ -123,11 +118,3 @@ Ontdek nog meer door te experimenteren met andere vormmanipulatietechnieken of d
 - **Gratis proefperiode:** [Probeer Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 設定投影片大小：完整指南
 
 ## 介紹
@@ -175,11 +170,3 @@ auxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/Set_Size&Type_out.pptx", SaveForma
 - **下載**： [Aspose.Slides for .NET 最新版本](https://releases.aspose.com/slides/net/)
 - **購買和許可**： [購買或取得臨時許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [從免費評估開始](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

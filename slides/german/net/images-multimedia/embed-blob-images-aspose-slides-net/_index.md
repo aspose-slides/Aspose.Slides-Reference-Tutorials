@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betten Sie Blob-Bilder mit Aspose.Slides .NET in PowerPoint ein
 
 ## Einführung
@@ -179,11 +174,3 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, um di
 - **Dokumentation**: [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)
 - **Herunterladen**: [Aspose.Slides für .NET-Releases](https://releases.aspose.com/slides/net/)
 - **Kaufen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

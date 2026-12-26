@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Behärska formatering av tabellceller i PowerPoint
 
 ## Så här ställer du in teckensnittshöjd, textjustering och vertikal typ i tabellceller med Aspose.Slides för Java
@@ -213,11 +208,3 @@ Redo att omsätta dessa tekniker i praktiken? Börja med att tillämpa dem på d
 
 1. **Hur ändrar jag teckenstorleken för all text i en tabellcell?**
    - Använda `PortionFormat.setFontHeight()` för att ställa in önskad teckenhöjd för alla celler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

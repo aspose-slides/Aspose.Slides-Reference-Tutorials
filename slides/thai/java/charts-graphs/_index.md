@@ -7,11 +7,6 @@ url: /th/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทแนะนำการสร้างแผนภูมิและกราฟ PowerPoint สำหรับ Aspose.Slides Java
 
 ในคู่มือนี้คุณจะ **create dynamic chart java** งานนำเสนอด้วย Aspose.Slides ไม่ว่าคุณจะต้องการเพิ่มแผนภูมิวงกลมแบบง่ายหรือสร้างการแสดงผลข้อมูลที่ซับซ้อนและขับเคลื่อนด้วยข้อมูล คำแนะนำเหล่านี้จะพาคุณผ่านทุกขั้นตอน เมื่อจบซีรีส์นี้คุณจะสามารถ **add pie chart java** ตัวอย่าง ปรับแต่งสไตล์ และเชื่อมต่อแผนภูมิกับแหล่งข้อมูลแบบเรียลไทม์—ทั้งหมดจากโค้ด Java
@@ -152,11 +147,3 @@ A: Aspose.Slides รองรับ PPTX, PDF, XPS, HTML และรูปแ�
 **อัปเดตล่าสุด:** 2026-02-09  
 **ทดสอบด้วย:** Aspose.Slides for Java 24.12  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

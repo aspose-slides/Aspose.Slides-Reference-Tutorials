@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve tekstkaderopmaakgegevens in Java PowerPoint
 
 ## Invoering
@@ -80,11 +74,3 @@ Aspose.Slides voor Java ondersteunt het exporteren van presentaties naar populai
 Ja, u kunt animaties toepassen op tekstkaders en andere elementen in uw PowerPoint-presentaties met Aspose.Slides voor Java.
 ### Is er technische ondersteuning beschikbaar voor Aspose.Slides voor Java?
 Ja, technische ondersteuning voor Aspose.Slides voor Java is beschikbaar via de [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

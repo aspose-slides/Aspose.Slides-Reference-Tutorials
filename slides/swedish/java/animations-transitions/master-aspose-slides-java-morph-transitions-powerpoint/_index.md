@@ -70,10 +70,6 @@ url: /sv/java/animations-transitions/master-aspose-slides-java-morph-transitions
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du lägger till morph‑övergång med Aspose.Slides för Java
 
 ## Introduktion
@@ -269,10 +265,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Hur man skapar PowerPoint‑övergångar med Aspose.Slides för Java | Steg‑för‑steg‑guide](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [Skapa dynamisk Powerpoint Java – Aspose.Slides‑animations‑typer‑guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Skapa presentation programatiskt i Java – Automatisera PowerPoint‑övergångar med Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

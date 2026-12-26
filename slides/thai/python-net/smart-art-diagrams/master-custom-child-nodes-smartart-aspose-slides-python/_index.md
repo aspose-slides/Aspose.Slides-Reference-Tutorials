@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ SmartArt Custom Child Nodes ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ในสภาพแวดล้อมทางธุรกิจและการศึกษาที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างกราฟิกที่ดึงดูดสายตาและมีโครงสร้างที่ดีถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ไม่ว่าคุณจะเป็นมืออาชีพในองค์กรหรือผู้สอน การเชี่ยวชาญเครื่องมือต่างๆ เช่น PowerPoint จะช่วยยกระดับทักษะการนำเสนอของคุณได้อย่างมาก การจัดการโหนดย่อยภายในกราฟิก SmartArt อาจเป็นเรื่องท้าทายและใช้เวลานาน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อลดความซับซ้อนของกระบวนการนี้ ทำให้สามารถปรับแต่ง SmartArt ได้อย่างราบรื่น
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณก็พร้อมที่จะเรียนรู้การจัดการ SmartArt ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

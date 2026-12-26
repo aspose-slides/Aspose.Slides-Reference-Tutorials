@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de modelos de PowerPoint e relatórios para Aspose.Slides Python
 
 Aprenda a criar soluções de relatórios poderosas com nossos tutoriais de modelos Aspose.Slides para Python. Estes guias detalhados demonstram como criar e usar modelos do PowerPoint, implementar vinculação de dados, gerar apresentações dinâmicas e criar sistemas de relatórios automatizados programaticamente. Cada tutorial inclui exemplos de código Python práticos para cenários comuns de relatórios, ajudando você a criar sistemas flexíveis de geração de documentos que produzem relatórios do PowerPoint consistentes e com aparência profissional a partir dos dados do seu aplicativo.
@@ -26,11 +21,3 @@ Aprenda a usar o Aspose.Slides para Python para automatizar a criação de slide
 - [Baixe Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

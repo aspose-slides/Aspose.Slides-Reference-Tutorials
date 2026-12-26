@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανοίξετε παρουσιάσεις που προστατεύονται με κωδικό πρόσβασης σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Για περισσότερες συμβουλές και κόλπα σχετικά με τη χρήση του Aspose.Slides, μείνετε συντονισμένοι στο ιστολόγιό μας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

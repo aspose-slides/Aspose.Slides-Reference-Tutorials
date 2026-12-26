@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μορφοποίηση Κύριας Κειμένου σε Πίνακες PowerPoint με Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\result.pptx", SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να μορφοποιείτε κείμενο σε στήλες πίνακα χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

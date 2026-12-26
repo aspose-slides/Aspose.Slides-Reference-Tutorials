@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation d'images et de vidéos dans les diapositives
-
 
 ## Introduction à la manipulation d'images et de vidéos dans Aspose.Slides
 
@@ -34,7 +27,6 @@ Tout au long de ce tutoriel, nous explorerons les subtilités de la manipulation
 - Animation et transition : Plongez dans le monde des animations et des transitions et découvrez comment les images et les vidéos peuvent être utilisées pour créer des séquences visuelles captivantes.
 
 À la fin de ce tutoriel, vous maîtriserez les bases d'Aspose.Slides pour manipuler des images et des vidéos dans vos présentations, améliorant ainsi l'attrait visuel et l'engagement de votre contenu. Que vous soyez un développeur souhaitant améliorer ses présentations professionnelles ou un enseignant à la recherche de méthodes innovantes pour transmettre des concepts, ce tutoriel vous permettra d'exploiter pleinement le potentiel du multimédia dans les diapositives.
-
 
 ## Tutoriels sur la manipulation d'images et de vidéos dans les diapositives
 ### [Création d'une miniature avec des limites pour une forme dans Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Découvrez comment améliorer vos diapositives de présentation en ajoutant des 
 Découvrez comment extraire des données de fichiers incorporés à partir d'objets OLE dans des présentations PowerPoint avec Aspose.Slides pour .NET. Suivez ce guide étape par étape avec le code source pour récupérer et traiter facilement les données incorporées.
 ### [Remplissage de formes avec un dégradé dans les diapositives de présentation avec Aspose.Slides](./filling-shapes-gradient/)
 Découvrez comment agrémenter vos diapositives de présentation de dégradés captivants grâce à Aspose.Slides pour .NET. Suivez ce guide étape par étape avec le code source complet pour remplir des formes avec des dégradés, du linéaire au radial, et ajouter profondeur et dimension.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

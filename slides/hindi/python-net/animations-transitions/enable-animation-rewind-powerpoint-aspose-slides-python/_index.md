@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में एनिमेशन रिवाइंड को कैसे सक्षम करें
 
 ## पायथन के लिए Aspose.Slides में महारत हासिल करना: पावरपॉइंट स्लाइड्स पर एनिमेशन रिवाइंड सक्षम करना
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # संशोधित प्रस्तुति सहेजें\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ प्रेजेंटेशन में प्रयुक्त फ़ॉन्ट निर्दिष्ट करें
 
 ## परिचय
@@ -79,11 +73,3 @@ try {
 Aspose.Slides कस्टम फ़ॉन्ट्स की संख्या पर सख्त सीमाएं नहीं लगाता है; हालाँकि, प्रदर्शन संबंधी निहितार्थों पर विचार करें।
 ### क्या मैं अपने एप्लिकेशन में फ़ॉन्ट्स को एम्बेड किए बिना रनटाइम पर गतिशील रूप से लोड कर सकता हूं?
 हां, आप बाहरी स्रोतों या मेमोरी से फ़ॉन्ट लोड कर सकते हैं जैसा कि इस ट्यूटोरियल में दिखाया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

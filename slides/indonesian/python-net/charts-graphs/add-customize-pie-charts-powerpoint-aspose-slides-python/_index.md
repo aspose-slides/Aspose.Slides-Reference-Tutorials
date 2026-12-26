@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan dan Menyesuaikan Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -207,11 +202,3 @@ Untuk melangkah lebih jauh, jelajahi kemungkinan pengintegrasian sumber data din
 - "Aspose.Slides untuk Python"
 - "Diagram pai PowerPoint"
 - "otomatiskan bagan PowerPoint dengan Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

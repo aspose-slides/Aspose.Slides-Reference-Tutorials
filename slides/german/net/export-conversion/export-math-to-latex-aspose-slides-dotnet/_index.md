@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportieren Sie mathematische Ausdrücke mit Aspose.Slides für .NET nach LaTeX
 
 ## Einführung
@@ -165,11 +160,3 @@ Sie haben gelernt, wie Sie mathematische Absätze mit Aspose.Slides für .NET in
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Meisterung mathematischer Präsentationen mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

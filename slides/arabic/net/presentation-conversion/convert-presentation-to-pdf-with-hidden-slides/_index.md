@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى PDF باستخدام الشرائح المخفية
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -103,11 +96,3 @@ class Program
 ### هل هناك أي وثائق لـ Aspose.Slides لـ .NET؟
 
 نعم، يمكنك العثور على الوثائق وأمثلة الاستخدام لـ Aspose.Slides لـ .NET على [هنا](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

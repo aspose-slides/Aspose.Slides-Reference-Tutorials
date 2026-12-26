@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide pada Posisi Tertentu di PowerPoint
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Anda dapat memperoleh lisensi sementara dari [Situs web Aspose](https://purchase
 Aspose.Slides menawarkan fitur-fitur yang tangguh, dokumentasi yang luas, dan dukungan yang sangat baik, menjadikannya pilihan yang disukai untuk manipulasi PowerPoint.
 ### Di mana saya dapat menemukan lebih banyak tutorial tentang Aspose.Slides?
 Lihat di sini [dokumentasi](https://reference.aspose.com/slides/java/) untuk tutorial dan contoh yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

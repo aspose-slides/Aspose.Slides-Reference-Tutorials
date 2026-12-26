@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Bentuk Persegi Panjang yang Diisi dengan Gambar di PowerPoint Menggunakan Aspose.Slides untuk .NET
 Membuat presentasi PowerPoint yang menarik secara visual sangat penting dalam lanskap digital saat ini, di mana menarik perhatian audiens dapat memengaruhi efektivitas pesan Anda secara signifikan. Baik Anda sedang mempersiapkan rapat bisnis atau kuliah pendidikan, menambahkan grafik seperti bentuk yang diisi gambar ke slide dapat membuatnya lebih menarik dan berkesan. Tutorial ini akan memandu Anda menambahkan bentuk persegi panjang yang diisi dengan gambar menggunakan Aspose.Slides untuk .NET.
 
@@ -136,11 +131,3 @@ Ya, dengan mengatur `TileOffsetX`Bahasa Indonesia: `TileOffsetY`, dan properti u
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/net/)
 
 Untuk dukungan lebih lanjut, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

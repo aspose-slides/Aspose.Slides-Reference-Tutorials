@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Data File Tertanam dari Objek OLE di PowerPoint
-
 
 ## Perkenalan
 Dalam bidang pemrograman Java, mengekstrak data file tertanam dari objek OLE (Object Linking and Embedding) dalam presentasi PowerPoint merupakan tugas yang sering muncul, khususnya dalam aplikasi manajemen dokumen atau ekstraksi data. Aspose.Slides untuk Java menawarkan solusi yang tangguh untuk menangani presentasi PowerPoint secara terprogram. Dalam tutorial ini, kita akan menjelajahi cara mengekstrak data file tertanam dari objek OLE menggunakan Aspose.Slides untuk Java.
@@ -95,11 +88,3 @@ Ya, lisensi yang valid diperlukan untuk penggunaan Aspose.Slides secara komersia
 Tentu saja, Aspose.Slides menyediakan API komprehensif untuk mengotomatiskan tugas-tugas seperti mengekstraksi data file yang tertanam, yang memungkinkan pemrosesan dokumen yang efisien dan ramping.
 ### Di mana saya dapat menemukan bantuan atau dukungan lebih lanjut untuk Aspose.Slides?
 Untuk pertanyaan, bantuan teknis, atau dukungan komunitas, Anda dapat mengunjungi forum Aspose.Slides atau merujuk ke dokumentasi [Aspose.Slide](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

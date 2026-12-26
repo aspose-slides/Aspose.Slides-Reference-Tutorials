@@ -7,12 +7,6 @@ weight: 23
 url: /java/java-powerpoint-text-font-customization/add-hyperlink-text-box-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Hyperlink to Text Box in PowerPoint using Java
 
 ## Introduction
@@ -84,11 +78,3 @@ You can get support from the Aspose community [here](https://forum.aspose.com/c/
 Yes, temporary licenses are available for purchase [here](https://purchase.aspose.com/temporary-license/).
 ### Is Aspose.Slides compatible with other Java libraries?
 Aspose.Slides integrates well with various Java libraries for comprehensive PowerPoint manipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

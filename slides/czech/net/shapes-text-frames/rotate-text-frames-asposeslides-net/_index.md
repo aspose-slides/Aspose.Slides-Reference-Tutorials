@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otáčení textových rámečků v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -154,11 +149,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně otáčet text v P
 - **Bezplatná zkušební verze:** [Začněte s bezplatnou zkušební verzí Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose pro prezentace](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

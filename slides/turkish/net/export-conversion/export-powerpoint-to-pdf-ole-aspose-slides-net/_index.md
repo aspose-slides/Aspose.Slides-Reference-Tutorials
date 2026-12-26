@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Gömülü OLE Verileriyle PowerPoint Sunumları PDF'ye Nasıl Aktarılır
 
 ## giriiş
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // Yazı tiplerinin PDF'ye gömülmesini sağl
 // Sunumu OLE verileriyle PDF olarak kaydedin.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

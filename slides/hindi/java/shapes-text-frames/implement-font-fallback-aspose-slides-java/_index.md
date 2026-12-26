@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में फ़ॉन्ट फ़ॉलबैक लागू करना
 ## परिचय
 यह सुनिश्चित करना कि आपकी प्रस्तुति सही फ़ॉन्ट प्रदर्शित करे, खासकर जब कई भाषाओं और लिपियों से निपटना हो, चुनौतीपूर्ण हो सकता है। Aspose.Slides for Java फ़ॉन्ट फ़ॉलबैक नियमों को सहजता से प्रबंधित करने के लिए मज़बूत समाधान प्रदान करता है, जिससे आपको विभिन्न सिस्टम और डिवाइस में विज़ुअल अखंडता बनाए रखने में मदद मिलती है।
@@ -117,11 +112,3 @@ A5: व्यावसायिक अनुप्रयोगों के ल�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/).
 - **खरीद और परीक्षण**: लाइसेंसिंग विकल्पों के बारे में अधिक जानें [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy) और निःशुल्क परीक्षण के साथ शुरुआत करें।
 - **सहायता**: प्रश्नों के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

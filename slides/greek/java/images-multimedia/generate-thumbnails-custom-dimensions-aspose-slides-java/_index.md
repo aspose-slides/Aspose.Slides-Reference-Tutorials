@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε μικρογραφίες προσαρμοσμένων διαστάσεων σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ if (pres != null) pres.dispose();
 - **Δωρεάν δοκιμή**: Δοκιμή χαρακτηριστικών με ένα [δωρεάν δοκιμή](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για εκτεταμένη πρόσβαση μέσω [προσωρινές άδειες](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις και λάβετε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

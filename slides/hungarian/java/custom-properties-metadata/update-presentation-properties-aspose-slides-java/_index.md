@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentáció tulajdonságainak frissítése Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Az Aspose.Slides használatakor az optimális teljesítmény biztosítása érde
 ## Következtetés
 
 Az útmutató követésével hatékonyan frissítheti a prezentációk tulajdonságait az Aspose.Slides Java használatával. Akár néhány prezentációt kezel, akár nagy kötegeket kezel, ez az eszköz leegyszerűsíti a folyamatot, időt takarít meg és biztosítja a dokumentumok egységességét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

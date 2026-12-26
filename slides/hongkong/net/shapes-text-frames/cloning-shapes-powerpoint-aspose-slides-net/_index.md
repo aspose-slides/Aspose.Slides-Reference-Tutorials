@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中掌握形狀複製：開發人員指南
 
 ## 介紹
@@ -193,11 +188,3 @@ srcPres.Save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 現在您已經掌握了這些知識，請繼續像專業人士一樣開始在 PowerPoint 簡報中克隆形狀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

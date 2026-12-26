@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση σχολίων διαφανειών στο Aspose.Slides
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ System.Diagnostics.Process.Start(resultPath);
 Α: Μπορείτε να λάβετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Ε: Πού μπορώ να αναζητήσω βοήθεια και υποστήριξη για το Aspose.Slides;
 Α: Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για την υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

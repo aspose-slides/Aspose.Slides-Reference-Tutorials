@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में बेवल प्रभाव में महारत हासिल करना - चरण दर चरण ट्यूटोरियल
 
 ## परिचय
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 हालांकि यह सामान्य नहीं है, लेकिन आप समान प्रभाव प्राप्त करने के लिए कई आकृतियों को एक साथ रखकर या बेवल गुणों में हेरफेर करके प्रयोग कर सकते हैं।
 ### 5. क्या Aspose.Slides में अन्य 3D प्रभाव उपलब्ध हैं?
 बिल्कुल! Aspose.Slides आपके प्रस्तुतिकरण तत्वों में गहराई और यथार्थवाद जोड़ने के लिए विभिन्न प्रकार के 3D प्रभाव प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

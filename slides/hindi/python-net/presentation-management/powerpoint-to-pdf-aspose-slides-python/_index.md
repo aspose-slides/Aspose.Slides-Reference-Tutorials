@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट को पीडीएफ में बदलने में महारत हासिल करें
 
 डिजिटल युग में, Microsoft PowerPoint प्रस्तुतियों को पोर्टेबल डॉक्यूमेंट फ़ॉर्मेट (PDF) जैसे सार्वभौमिक रूप से सुलभ फ़ॉर्मेट में परिवर्तित करना जानकारी को कुशलतापूर्वक साझा करने के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको .pptx फ़ाइलों को संगत PDF में बदलने के लिए Aspose.Slides for Python का उपयोग करने के बारे में मार्गदर्शन करेगा - विशेष रूप से, PDF/A-1a, PDF/A-1b और PDF/UA जैसे मानकों के अनुपालन को सुनिश्चित करना। ये मानक अभिलेखीय उद्देश्यों और पहुँच के लिए आवश्यक हैं।
@@ -191,11 +186,3 @@ presentation.save(output_path_ua, slides.export.SaveFormat.PDF, class_pdf_option
 - मुफ्त परीक्षण: [Aspose स्लाइड्स निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [स्लाइड्स के लिए एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

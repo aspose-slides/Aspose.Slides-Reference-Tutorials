@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides .NET: Manipulera SmartArt i PowerPoint-presentationer
 
 ## Introduktion
@@ -173,11 +168,3 @@ Du har lärt dig hur du manipulerar SmartArt i PowerPoint-presentationer med Asp
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja implementera dessa kraftfulla funktioner idag för att förändra hur du hanterar PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

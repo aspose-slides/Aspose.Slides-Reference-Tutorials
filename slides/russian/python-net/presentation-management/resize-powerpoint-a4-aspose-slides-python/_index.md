@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изменение размера слайдов PowerPoint до формата A4 с помощью Aspose.Slides в Python: подробное руководство
 
 ## Введение
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## Ресурсы
 - **Документация**: Изучите подробные руководства на [Документация Aspose](https://reference.aspose.com/slides/python-net/)
 - **Скачать Aspose.Slides**: Получите последнюю версию с сайта [Сайт Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarze nadrzędne do slajdu za pomocą Aspose.Slides
-
 
 Czy chcesz ulepszyć swoje prezentacje PowerPoint za pomocą interaktywnych funkcji? Aspose.Slides dla .NET pozwala na dodawanie komentarzy i odpowiedzi, tworząc dynamiczne i angażujące doświadczenie dla odbiorców. W tym samouczku krok po kroku pokażemy, jak dodawać komentarze nadrzędne do slajdów za pomocą Aspose.Slides dla .NET. Zanurzmy się i odkryjmy tę ekscytującą funkcję.
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET został zaprojektowany do współpracy z szeroką gamą w
 
 ### Czy są dostępne jakieś opcje licencjonowania dla Aspose.Slides dla .NET?
 Tak, możesz zapoznać się z opcjami licencjonowania, w tym licencjami tymczasowymi, na stronie internetowej Aspose [Tutaj](https://purchase.aspose.com/buy) lub wypróbuj bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

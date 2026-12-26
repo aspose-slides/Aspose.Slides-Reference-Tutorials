@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างการนำเสนออัตโนมัติด้วย Aspose.Slides: ตั้งค่าภาษาข้อความและเพิ่มรูปร่าง
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ license.SetLicense("your-license-file.lic");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

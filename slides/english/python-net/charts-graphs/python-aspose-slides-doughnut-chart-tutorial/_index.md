@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Doughnut Charts in Python Using Aspose.Slides: A Step-by-Step Guide
 
 In the realm of data visualization, effectively presenting information can significantly impact understanding and decision-making. Whether you're crafting a business presentation or analyzing complex datasets, charts are essential tools. Among various chart types, doughnut charts provide an appealing way to represent proportional data with an intuitive center hole. This step-by-step guide will walk you through creating a doughnut chart in Python using Aspose.Slides—a powerful library for manipulating presentations.
@@ -184,11 +179,3 @@ By following this guide, you've learned how to create dynamic doughnut charts us
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://releases.aspose.com/slides/python-net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

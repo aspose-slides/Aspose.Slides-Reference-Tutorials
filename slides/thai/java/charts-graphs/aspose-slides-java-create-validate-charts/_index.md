@@ -61,11 +61,6 @@ url: /th/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิคอลัมน์แบบกลุ่มใน Java ด้วย Aspose.Slides
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การแสดงข้อมูลผ่านแผนภูมิเป็นสิ่งสำคัญเพื่อเปลี่ยนตัวเลขดิบให้เป็นข้อมูลเชิงลึกที่ชัดเจน หากคุณต้องการ **add clustered column chart** ไปยังชุดสไลด์ PowerPoint อย่างโปรแกรมมิ่ง Aspose.Slides for Java ให้ API ที่สะอาดและจัดการเต็มรูปแบบที่ช่วยให้คุณสร้าง กำหนดค่า และตรวจสอบแผนภูมิได้โดยไม่ต้องเปิด PowerPoint ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงาน แอปการศึกษา หรือแดชบอร์ดแบบเรียลไทม์ บทเรียนนี้จะพาคุณผ่านทุกขั้นตอน—from การตั้งค่าห้องสมุดจนถึงการบันทึกงานนำเสนอขั้นสุดท้าย.
@@ -248,17 +243,8 @@ A: เวอร์ชัน Java เป็นแบบข้ามแพลต�
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างแผนภูมิใน Java ด้วย Aspose.Slides: คู่มือเชิงลึก](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [สร้างและตรวจสอบเค้าโครงแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java | คู่มือ SEO-Optimized](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [วิธีเพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอด้วย Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

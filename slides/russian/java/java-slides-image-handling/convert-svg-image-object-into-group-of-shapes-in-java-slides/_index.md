@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование объекта изображения SVG в группу фигур в слайдах Java
-
 
 ## Введение в преобразование объекта изображения SVG в группу фигур в слайдах Java
 
@@ -137,11 +130,3 @@ finally
 ### Могу ли я настроить внешний вид преобразованных фигур?
 
 Конечно! Вы можете настроить внешний вид, размер и расположение преобразованных фигур в соответствии с вашими требованиями. Aspose.Slides предоставляет обширные API для манипуляции фигурами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

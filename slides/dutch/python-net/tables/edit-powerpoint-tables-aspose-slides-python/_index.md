@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rij en kolom uit een PowerPoint-tabel verwijderen met Aspose.Slides in Python
 
 ## Invoering
@@ -165,11 +160,3 @@ Je hebt nu geleerd hoe je specifieke rijen en kolommen uit tabellen in PowerPoin
 - **Ondersteuningsforum**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
 
 Begin vandaag nog met het automatiseren van de bewerkingen van PowerPoint-presentaties door gebruik te maken van Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

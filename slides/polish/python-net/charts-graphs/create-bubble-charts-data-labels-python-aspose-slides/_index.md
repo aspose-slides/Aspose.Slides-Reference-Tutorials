@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy bąbelkowe z etykietami danych w Pythonie przy użyciu Aspose.Slides
 ## Wstęp
 Wizualizacja danych jest niezbędna do skutecznego przekazywania spostrzeżeń i trendów. Ręczne dodawanie etykiet danych może być uciążliwe i podatne na błędy. Ten samouczek pokazuje, jak zautomatyzować ten proces za pomocą Aspose.Slides dla Pythona, umożliwiając tworzenie wykresów bąbelkowych z automatycznym etykietowaniem danych z wartości komórek w prezentacjach.
@@ -133,11 +128,3 @@ A: Złóż wniosek za pośrednictwem [strona zakupu](https://purchase.aspose.com
 A: Obsługuje różne wykresy, w tym bąbelkowe, słupkowe, liniowe i inne.
 **P5: Jak zaktualizować istniejące etykiety danych na wykresie?**
 A: Modyfikuj `value_from_cell` właściwość wskazująca na nowe wartości komórek, jak pokazano powyżej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

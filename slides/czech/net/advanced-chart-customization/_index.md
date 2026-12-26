@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé přizpůsobení grafů
-
 
 ## Zavedení
 
@@ -41,11 +34,3 @@ Naučte se, jak vylepšit vizualizace dat pomocí Aspose.Slides pro .NET. Prozko
 Naučte se, jak vytvářet trendové čáry grafů pomocí Aspose.Slides pro .NET. Vylepšete vizualizace dat pomocí podrobných pokynů a příkladů kódu.
 ### [Entity grafu a formátování](./chart-entities/)
 Naučte se vytvářet a formátovat dynamické grafy v PowerPointu pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

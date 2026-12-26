@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Regex 以及 Python 在 PowerPoint 中自动突出显示文本
 
 ## 介绍
@@ -156,11 +151,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_highlight_regex_out.pptx", slides.
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 踏上自动化 PowerPoint 演示的旅程，并利用 Aspose.Slides Python 充分利用您的时间！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

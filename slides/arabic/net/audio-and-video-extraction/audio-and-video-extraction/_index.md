@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان استخراج الصوت والفيديو باستخدام Aspose.Slides لـ .NET
-
 
 ## مقدمة
 
@@ -143,12 +136,3 @@ foreach (ISlide slide in pres.Slides)
 
 ### ما هي المهام الأخرى التي يمكنني تنفيذها باستخدام Aspose.Slides لـ .NET؟
 يوفر Aspose.Slides لـ .NET مجموعة واسعة من الميزات، بما في ذلك إنشاء عروض PowerPoint التقديمية وتعديلها وتحويلها. يمكنك الاطلاع على الوثائق لمزيد من التفاصيل: [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

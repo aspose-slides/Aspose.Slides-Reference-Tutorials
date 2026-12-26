@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les graphiques et diagrammes PowerPoint pour Aspose.Slides .NET
 
 Apprenez à créer des visualisations de données percutantes grâce à nos tutoriels graphiques .NET Aspose.Slides. Ces guides détaillés expliquent comment créer différents types de graphiques, personnaliser leurs éléments, mettre en forme des composants visuels et se connecter à des sources de données dynamiques. Chaque tutoriel inclut des exemples de code C# fonctionnels qui montrent comment implémenter des graphiques professionnels pour visualiser efficacement vos données et améliorer les capacités analytiques de vos applications .NET basées sur PowerPoint.
@@ -266,11 +261,3 @@ Apprenez à permuter les lignes et les colonnes dans les graphiques avec Aspose.
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

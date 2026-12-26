@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Slide Cloning in PowerPoint PPTX with Aspose.Slides & Python
 
 ## Introduction
@@ -158,11 +153,3 @@ Ready to take the next step? Try implementing these techniques in your projects 
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey with Aspose.Slides for Python and transform the way you handle PowerPoint presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

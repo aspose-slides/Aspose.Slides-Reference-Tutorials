@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a linee con indicatori in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -211,11 +206,3 @@ Pronti a implementare queste soluzioni? Provate a creare una presentazione oggi 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando Aspose.Slides per Python, potrai creare presentazioni accattivanti e informative con facilità. Buona creazione di grafici!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

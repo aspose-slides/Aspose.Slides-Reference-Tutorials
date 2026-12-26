@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Slayt Arka Planı Nasıl Ayarlanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -136,11 +131,3 @@ Artık Aspose.Slides for .NET kullanarak ana slayt arka planını ayarlama konus
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Artık bu bilgiye sahip olduğunuza göre, bu teknikleri bir sonraki sunum projenize uygulayabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

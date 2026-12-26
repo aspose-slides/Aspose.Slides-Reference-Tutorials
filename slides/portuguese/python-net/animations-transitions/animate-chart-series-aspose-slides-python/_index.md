@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como animar séries de gráficos no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -171,11 +166,3 @@ Explore outros recursos do Aspose.Slides para personalizar ainda mais suas apres
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Comece a aprimorar suas apresentações hoje mesmo com o Aspose.Slides para Python e dê vida aos seus dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

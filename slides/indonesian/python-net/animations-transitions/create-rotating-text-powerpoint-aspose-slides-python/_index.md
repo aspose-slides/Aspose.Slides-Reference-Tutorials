@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Teks Berputar di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -163,11 +158,3 @@ A: Bentuk yang besar dapat memengaruhi kinerja, jadi optimalkan ukuran sesuai ke
 - **Forum Dukungan:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan sumber daya ini untuk memperdalam pemahaman dan penguasaan Anda terhadap Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

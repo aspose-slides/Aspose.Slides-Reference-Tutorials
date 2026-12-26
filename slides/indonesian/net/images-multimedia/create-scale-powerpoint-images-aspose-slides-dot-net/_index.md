@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengubah Skala Gambar PowerPoint Menggunakan Aspose.Slides .NET
 
 **Perkenalan**
@@ -31,7 +26,6 @@ Sebelum memulai, pastikan Anda telah menyiapkan semuanya dengan benar:
 ### Pustaka dan Versi yang Diperlukan
 - **Aspose.Slides untuk .NET**: Pustaka inti untuk memanipulasi file PowerPoint. Pastikan versi 22.10 atau yang lebih baru telah terinstal.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - **Lingkungan Pengembangan**: Gunakan lingkungan pengembangan .NET seperti Visual Studio (2019 atau lebih baru).
 
@@ -167,11 +161,3 @@ Kami telah membahas pembuatan dan penskalaan gambar slide dengan Aspose.Slides .
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

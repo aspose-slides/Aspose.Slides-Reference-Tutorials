@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Çoklu Paragraflar
 
 ## giriiş
@@ -121,11 +115,3 @@ Aspose.Slides çeşitli PowerPoint formatlarını destekleyerek farklı sürüml
 Evet, ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Gerektiğinde teknik destek nasıl alabilirim?
 Aspose.Slides topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

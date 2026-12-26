@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してセクション間でスライドを複製する方法：包括的なガイド
 
 ## 導入
@@ -156,11 +151,3 @@ A5: PPTX、PDF、PNG や JPEG などの画像形式を含む複数の形式を�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
 
 さらに詳しいサポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

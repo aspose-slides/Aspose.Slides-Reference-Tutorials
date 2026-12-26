@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ khoảng cách dòng trong slide PowerPoint với Aspose.Slides cho .NET
 ## Giới thiệu
 Cải thiện khả năng đọc của bài thuyết trình PowerPoint của bạn bằng cách thành thạo việc điều chỉnh khoảng cách dòng. Cho dù bạn đang tạo một bản trình chiếu chuyên nghiệp hay một bài thuyết trình giáo dục, định dạng văn bản phù hợp là chìa khóa để cải thiện độ rõ ràng và sự tương tác của khán giả. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides cho .NET để điều chỉnh khoảng cách dòng một cách liền mạch.
@@ -137,11 +132,3 @@ Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slide
 ## Tài nguyên
 - **Tài liệu**: Khám phá tài liệu API chi tiết tại [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Tải về**: Truy cập phiên bản mới nhất của Aspose.Slides cho .NET từ NuGet hoặc [Aspose phát hành](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

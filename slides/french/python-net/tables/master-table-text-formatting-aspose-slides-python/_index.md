@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la mise en forme des tableaux et du texte dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -240,11 +235,3 @@ Les prochaines étapes incluent l’expérimentation de différentes disposition
 
 2. **Puis-je formater du texte dans des formes ?**
    - Oui, vous pouvez ajouter et styliser du texte sous différentes formes pour souligner des points importants.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

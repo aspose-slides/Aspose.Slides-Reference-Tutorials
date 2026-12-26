@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте потрясающие динамические пузырьковые диаграммы в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -171,11 +166,3 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы теперь готовы создавать убедительные динамические пузырьковые диаграммы, которые улучшат ваши презентации данных. Удачного вам построения диаграмм!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

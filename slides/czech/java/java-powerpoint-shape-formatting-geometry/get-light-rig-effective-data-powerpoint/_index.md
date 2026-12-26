@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte efektivní data o lehkých soupravách v PowerPointu
 
 ## Zavedení
@@ -74,11 +68,3 @@ Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/tempor
 Dokumentace je k dispozici na adrese [tento odkaz](https://reference.aspose.com/slides/java/).
 ### Jak získám podporu pro Aspose.Slides?
 Podporu můžete získat na fóru podpory Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

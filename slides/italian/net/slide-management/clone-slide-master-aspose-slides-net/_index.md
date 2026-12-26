@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come clonare una diapositiva e il suo master in un'altra presentazione utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -189,11 +184,3 @@ Sentiti libero di applicare questa soluzione ai tuoi progetti e scopri come migl
 - [Prova gratuita](https://releases.aspose.com/slides/net/)
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

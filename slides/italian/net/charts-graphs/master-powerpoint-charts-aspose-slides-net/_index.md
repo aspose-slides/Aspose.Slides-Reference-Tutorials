@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i grafici di PowerPoint con Aspose.Slides .NET
 
 ## Introduzione
@@ -276,11 +271,3 @@ class Program
 ## Conclusione
 
 Seguendo questa guida completa, puoi padroneggiare la creazione e la personalizzazione dei grafici di PowerPoint utilizzando **Aspose.Slides per .NET**In questo tutorial sono stati trattati tutti gli argomenti, dalla configurazione dell'ambiente al miglioramento degli elementi visivi dei grafici, fino al salvataggio della presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bireysel Sunum Slaytları Nasıl Dönüştürülür
-
 
 ## .NET için Aspose.Slides'ın Tanıtımı
 
@@ -149,11 +142,3 @@ Evet, Aspose.Slides for .NET dokümantasyon sayfasında ayrıntılı dokümantas
 ### Aspose.Slides'ı kullanarak slayt düzenlerini özelleştirebilir miyim?
 
 Evet, Aspose.Slides for .NET'i kullanarak slayt düzenlerini özelleştirebilir, şekiller, resimler ekleyebilir ve animasyonlar uygulayabilirsiniz; böylece sunumlarınız üzerinde tam kontrole sahip olursunuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animazione ed effetti Java PowerPoint
 
 ## Introduzione
@@ -43,11 +37,3 @@ Scopri come applicare facilmente effetti di ombra esterna nelle presentazioni Ja
 Scopri come applicare effetti di ombra interna alle forme nelle presentazioni PowerPoint in Java utilizzando Aspose.Slides. Migliora le tue diapositive con questa guida passo passo.
 ### [Applicare l'ombra esterna in PowerPoint con Java](./apply-outer-shadow-powerpoint-java/)
 Scopri come applicare l'effetto ombra esterna in PowerPoint usando Java con Aspose.Slides. Arricchisci le tue presentazioni con profondità e impatto visivo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

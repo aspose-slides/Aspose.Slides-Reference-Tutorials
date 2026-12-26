@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة شكل خط إلى شرائح PowerPoint باستخدام Aspose.Slides لـ Python
 
 ### مقدمة
@@ -149,11 +144,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_plain_line_out.pptx", slides.export.
 - **منتدى الدعم**: https://forum.aspose.com/c/slides/11
 
 باستخدام Aspose.Slides للغة بايثون، يمكنك أتمتة عروض PowerPoint التقديمية وتحسينها بفعالية. ابدأ بدمج هذه التقنيات في سير عملك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

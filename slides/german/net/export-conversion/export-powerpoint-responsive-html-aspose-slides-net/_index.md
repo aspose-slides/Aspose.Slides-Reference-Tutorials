@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportieren Sie PowerPoint mit Aspose.Slides für .NET in Responsive HTML: Ein umfassender Leitfaden
 
 ## Einführung
@@ -141,11 +136,3 @@ A: Schauen Sie in der Dokumentation oder in Foren wie [Aspose Support Forum](htt
 - **Kaufen**: Lizenzierungsoptionen finden Sie unter [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion von [Aspose Downloads](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz für den Zugriff auf alle Funktionen an unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

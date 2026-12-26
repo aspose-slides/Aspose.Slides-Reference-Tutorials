@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centralizar texto em slides do PowerPoint com Aspose.Slides para .NET
 
 Este tutorial demonstra como centralizar texto programaticamente em slides de apresentações do PowerPoint usando o Aspose.Slides para .NET. O exemplo mostra como carregar uma apresentação existente, acessar quadros de texto dentro de formas, modificar o conteúdo do texto e aplicar alinhamento central a parágrafos. Isso é útil para criar apresentações com formatação consistente ou para automatizar o processo de alinhamento de texto em vários slides.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 
 1. Instalar via Gerenciador de Pacotes NuGet:
@@ -48,11 +37,3 @@ Este tutorial demonstra como centralizar texto programaticamente em slides de ap
 
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsunk el hiperhivatkozásokat a diákról az Aspose.Slides .NET segítségével
-
 
 A professzionális prezentációk világában elengedhetetlen, hogy a diák rendezett és rendezett megjelenésűek legyenek. Az egyik gyakori elem, ami gyakran eltorzítja a diákat, a hiperhivatkozások. Akár webhelyekre, dokumentumokra vagy a prezentáció más diákra mutató hiperhivatkozásokkal van dolgod, érdemes lehet eltávolítani őket a tisztább és fókuszáltabb megjelenés érdekében. Az Aspose.Slides for .NET segítségével ezt a feladatot könnyedén elvégezheted. Ebben a lépésről lépésre bemutató útmutatóban végigvezetünk a hiperhivatkozások diákról való eltávolításának folyamatán az Aspose.Slides for .NET segítségével.
 
@@ -92,11 +85,3 @@ Igen, az Aspose.Slides for .NET számos funkciót kínál, beleértve a diák l�
 
 ### Elérhető technikai támogatás az Aspose.Slides for .NET-hez?
 Igen, kérhet technikai támogatást és kapcsolatba léphet az Aspose közösséggel a következő oldalon: [Aspose fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

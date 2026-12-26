@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение пользовательского связывания шрифтов при конвертации HTML с помощью Aspose.Slides Java
 
 ## Введение
@@ -181,11 +176,3 @@ A5: Убедитесь, что сервер, на котором размеще�
 - **Поддерживать**: Присоединяйтесь к обсуждению в Aspose's [форум поддержки](https://forum.aspose.com/c/slides/11) для запросов или помощи в устранении неполадок.
 
 Выполнив эти шаги, вы сможете легко конвертировать презентации с пользовательскими ссылками на шрифты с помощью Aspose.Slides Java, гарантируя, что ваши файлы будут выглядеть великолепно, независимо от того, где они просматриваются.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

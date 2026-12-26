@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessar e manipular nós filhos do SmartArt no Aspose.Slides .NET | Guia e tutorial
 
 ## Como acessar programaticamente um nó filho específico do SmartArt usando Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Certifique-se de que o índice esteja dentro dos limites, verificando o tama
 - **Fórum de suporte:** [Suporte para Slides Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você poderá acessar e manipular com eficiência nós filhos do SmartArt em suas apresentações usando o Aspose.Slides .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

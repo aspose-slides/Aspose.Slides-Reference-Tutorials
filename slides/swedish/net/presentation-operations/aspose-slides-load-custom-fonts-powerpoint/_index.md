@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här laddar du en PowerPoint-presentation med anpassade teckensnittsinställningar med Aspose.Slides för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ Genom att följa den här guiden har du lärt dig hur du laddar PowerPoint-prese
 - **Gratis provperiod**: [30-dagars gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

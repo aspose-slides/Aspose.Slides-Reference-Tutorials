@@ -65,11 +65,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A diagram testreszabásának elsajátítása .NET prezentációkban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -252,17 +247,8 @@ Most már egy teljes, vég‑től‑végig útmutatóval rendelkezel arról, hog
 **Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre százalékos alapú halmozott oszlopdiagramokat .NET-ben az Aspose.Slides használatával](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Diagram sorozatok létrehozása és manipulálása az Aspose.Slides .NET segítségével a hatékony adatvizualizációért](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Specifikus diagram sorozat adatpontok törlése az Aspose.Slides .NET segítségével](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

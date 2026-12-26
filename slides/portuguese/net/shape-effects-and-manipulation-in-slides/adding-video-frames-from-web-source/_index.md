@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de incorporação de quadros de vídeo com Aspose.Slides para .NET
 
 ## Introdução
@@ -83,11 +77,3 @@ O Aspose.Slides é atualizado regularmente para manter a compatibilidade com as 
 Sim, você pode incorporar vários vídeos adicionando quadros de vídeo adicionais a um slide.
 ### Onde posso encontrar suporte para dúvidas relacionadas ao Aspose.Slides?
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio e discussões da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

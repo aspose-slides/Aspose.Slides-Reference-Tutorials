@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e salve PowerPoint com Aspose.Slides em Python
 
 ## Dominando o Aspose.Slides para Python: Crie e salve apresentações do PowerPoint diretamente em um fluxo
@@ -162,11 +157,3 @@ Incentivamos você a experimentar a implementação discutida neste guia e desco
 - **Download**: [Obtenha o Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)
 - **Compra e teste gratuito**: [Adquira sua licença](https://purchase.aspose.com/buy) e comece com um [teste gratuito](https://releases.aspose.com/slides/python-net/).
 - **Apoiar**:Para obter mais assistência, junte-se ao [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

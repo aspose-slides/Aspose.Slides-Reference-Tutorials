@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering PowerPoint Automation med Aspose.Slides .NET: Skapa och spara presentationer
 
 ## Introduktion
@@ -156,11 +151,3 @@ A5: Ja, du kan komma åt communityforum och officiella supportkanaler via [Aspos
 - **Stöd**För eventuella frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra PowerPoint-automation med Aspose.Slides för .NET och höj dina presentationsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /nl/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: dynamische aandelenkaarten maken in PowerPoint met Java
 
 ## Inleiding
@@ -414,11 +410,3 @@ A: De nieuwste versie is altijd beschikbaar onder `com.aspose:aspose-slides:25.4
 - [aspose slides maven afhankelijkheid: grafieken toevoegen en configureren in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint-grafiek maken Java – presentaties met grafieken opslaan met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [PowerPoint-grafieken maken en opmaken Aspose Slides Java](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

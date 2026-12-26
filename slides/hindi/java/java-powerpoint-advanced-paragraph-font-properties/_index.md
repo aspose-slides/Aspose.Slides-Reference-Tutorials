@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट उन्नत पैराग्राफ और फ़ॉन्ट गुण
 
 ## परिचय
@@ -43,11 +37,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint स्ल�
 इस विस्तृत, चरण-दर-चरण ट्यूटोरियल के साथ Aspose.Slides for Java का उपयोग करके PowerPoint में भाग आयत प्राप्त करना सीखें। Java डेवलपर्स के लिए बिल्कुल सही।
 ### [जावा पावरपॉइंट में फ़ॉलबैक फ़ॉन्ट के साथ रेंडर करें](./render-with-fallback-font-java-powerpoint/)
 Aspose.Slides का उपयोग करके Java PowerPoint प्रस्तुतियों में फ़ॉलबैक फ़ॉन्ट के साथ टेक्स्ट रेंडर करना सीखें। निर्बाध कार्यान्वयन के लिए इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

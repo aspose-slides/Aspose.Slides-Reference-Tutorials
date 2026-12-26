@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка данных диаграммы из рабочей книги в слайдах Java
-
 
 ## Введение в установку данных диаграммы из рабочей книги в слайдах Java
 
@@ -150,11 +143,3 @@ Aspose.Slides для Java поддерживает различные типы �
 ### Где я могу найти больше примеров и ресурсов по работе с Aspose.Slides для Java?
 
 Дополнительные примеры и ресурсы можно изучить на сайте [Сайт Aspose](https://www.aspose.com/). Кроме того, документация Aspose.Slides для Java содержит исчерпывающее руководство по работе с библиотекой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

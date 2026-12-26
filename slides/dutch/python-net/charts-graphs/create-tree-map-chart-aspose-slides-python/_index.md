@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak en pas TreeMap-grafieken aan met Aspose.Slides voor Python
 
 ## Invoering
@@ -179,11 +174,3 @@ A5: Absoluut! Gebruik lussen om programmatisch meerdere grafieken te genereren e
 ## Bronnen
 - **Documentatie:** Bezoek de [Aspose.Slides-documentatie](https://docs.aspose.com/slides/python/) voor gedetailleerde informatie over alle functies.
 - **Gemeenschapsforum:** Neem deel aan discussies of stel vragen in de [Aspose Community Forum](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

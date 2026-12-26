@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in diagramdata från arbetsbok i Java-presentationer
-
 
 ## Introduktion till att ställa in diagramdata från arbetsbok i Java-presentationer
 
@@ -150,11 +143,3 @@ Ja, du kan uppdatera diagramdata dynamiskt i en presentation genom att ändra de
 ### Var kan jag hitta fler exempel och resurser för att arbeta med Aspose.Slides för Java?
 
 Du kan utforska ytterligare exempel och resurser på [Asposes webbplats](https://www.aspose.com/)Dessutom ger dokumentationen för Aspose.Slides för Java omfattande vägledning om hur man arbetar med biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

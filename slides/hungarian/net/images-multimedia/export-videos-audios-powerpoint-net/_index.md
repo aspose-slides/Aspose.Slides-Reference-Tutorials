@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videók és hanganyagok exportálása PowerPoint prezentációkból az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Készen állsz a média kinyerésére PowerPoint prezentációkból? Próbáld k
    - Robusztus API kiterjedt dokumentációval.
 2. **Ki tudok nyerni más típusú médiatartalmakat a prezentációkból?**
    - Ez az oktatóanyag jelenleg videókra és hanganyagokra összpontosít. Az Aspose.Slides azonban különféle médiatípusok kinyerését is támogatja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

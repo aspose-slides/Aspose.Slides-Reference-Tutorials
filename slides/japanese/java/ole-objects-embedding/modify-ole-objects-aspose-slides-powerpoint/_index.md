@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Java を使用して PowerPoint の OLE オブジェクトを変更する方法
 
 ## 導入
@@ -176,11 +171,3 @@ PowerPoint で OLE オブジェクトを変更することが非常に重要に�
    - すべてのストリームが適切に閉じられており、データが OLE オブジェクトに正しく書き込まれていることを確認します。
 4. **この方法で変更できるファイルのサイズに制限はありますか?**
    - 厳密な制限はありませんが、大きなファイルの操作に十分なメモリがシステムにあることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

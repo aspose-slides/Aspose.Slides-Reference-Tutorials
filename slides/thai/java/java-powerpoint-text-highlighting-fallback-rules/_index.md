@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเน้นข้อความและกฎสำรองใน Java PowerPoint
-
 
 ## การแนะนำ
 
@@ -34,11 +27,3 @@
 เรียนรู้วิธีเน้นข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java สร้างระบบอัตโนมัติและปรับปรุงการนำเสนอได้อย่างง่ายดายด้วยคู่มือโดยละเอียดของเรา
 ### [คอลเลกชันกฎสำรองใน Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 เรียนรู้วิธีจัดการกฎการสำรองแบบอักษรในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java เพิ่มความเข้ากันได้ระหว่างอุปกรณ์ต่างๆ ได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export videí a zvukových souborů z prezentací v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ Jste připraveni začít extrahovat média z prezentací v PowerPointu? Vyzkouš
    - Robustní API s rozsáhlou dokumentací.
 2. **Mohu z prezentací extrahovat jiné typy médií?**
    - Tento tutoriál se v současné době zaměřuje na videa a audio. Aspose.Slides však podporuje extrakci různých typů médií.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

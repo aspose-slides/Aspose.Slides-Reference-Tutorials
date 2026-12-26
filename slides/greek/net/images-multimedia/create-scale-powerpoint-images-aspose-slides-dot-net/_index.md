@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να κλιμακώσετε εικόνες PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 **Εισαγωγή**
@@ -31,7 +26,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
 - **Aspose.Slides για .NET**: Η βασική βιβλιοθήκη για τον χειρισμό αρχείων PowerPoint. Βεβαιωθείτε ότι είναι εγκατεστημένη η έκδοση 22.10 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - **Περιβάλλον Ανάπτυξης**Χρησιμοποιήστε ένα περιβάλλον ανάπτυξης .NET όπως το Visual Studio (2019 ή νεότερη έκδοση).
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

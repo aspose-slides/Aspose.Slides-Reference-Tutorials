@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengecualikan Font Default dari Konversi HTML Menggunakan Aspose.Slides untuk Java
 ## Perkenalan
 Saat mengonversi presentasi ke HTML, mempertahankan font kustom Anda sangat penting karena pengaturan font default. Panduan ini menunjukkan bagaimana Aspose.Slides untuk Java dapat membantu Anda mengecualikan pengaturan default ini dan memastikan tipografi yang konsisten di berbagai platform.
@@ -123,11 +118,3 @@ Bereksperimenlah dengan pengecualian font yang berbeda dan lihat bagaimana penge
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 읽기 전용으로 저장
-
 
 ## Aspose.Slides for Java를 사용하여 Java 슬라이드에서 읽기 전용으로 저장 소개
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### 읽기 전용 비밀번호를 설정한 후에 변경할 수 있나요?
 
 네, 읽기 전용 비밀번호를 설정한 후 변경할 수 있습니다. `setReadProtection(String newPassword)` 새로운 암호로 읽기 전용 보호 암호를 업데이트하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

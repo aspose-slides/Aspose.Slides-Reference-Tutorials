@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين حجم صفحة PDF للعروض التقديمية باستخدام Aspose.Slides لـ Java
 ## مقدمة
 هل ترغب في تخصيص حجم صفحة ملف PDF مُصدَّر من عرضك التقديمي باستخدام جافا؟ سواء كنت تُحضِّر شرائحك للطباعة أو تُشاركها رقميًا، فإن تحديد حجم الصفحة المناسب أمرٌ بالغ الأهمية. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لجافا لضبط حجم الصفحة عند تصدير عرض تقديمي إلى PDF. بإتقان هذه المهارة، ستضمن أن عروضك التقديمية تُلبي متطلبات التنسيق المُحددة بسلاسة.
@@ -107,11 +102,3 @@ A3: التحديث بانتظام إلى الإصدار الأحدث وإدار�
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/java/)
 استكشف هذه الموارد لتوسيع معرفتك وقدراتك مع Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

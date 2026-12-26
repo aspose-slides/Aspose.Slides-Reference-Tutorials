@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tar bort hyperlänkar från en PowerPoint-presentation med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -169,11 +164,3 @@ A5: Ja, du kan loopa igenom kataloger och tillämpa samma logik på varje fil pr
 - **Supportforum:** Delta i diskussioner och få hjälp på [Aspose-forum](https://forum.aspose.com/c/slides/11).
 
 Att implementera Aspose.Slides för att hantera PowerPoint-filer kan avsevärt förbättra dina dokumenthanteringsmöjligheter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

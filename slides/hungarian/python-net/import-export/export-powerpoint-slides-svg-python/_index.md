@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák exportálása SVG-be Python használatával
 ## Bevezetés
 PowerPoint diákat szeretne programozottan, kiváló minőségű SVG fájlokká konvertálni? Akár fejlesztőként automatizált jelentéskészítő eszközöket fejleszt, akár méretezhető vektorgrafikára van szüksége prezentációihoz, az Aspose.Slides for Python az ideális megoldás. Ez az átfogó útmutató bemutatja, hogyan exportálhatja a prezentációs diákat SVG formátumba az Aspose.Slides segítségével, amely egy hatékony könyvtár a PowerPoint fájlok Pythonban történő kezeléséhez.
@@ -130,11 +125,3 @@ Készen állsz arra, hogy továbbfejlesszd a tudásodat? Merülj el további dok
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

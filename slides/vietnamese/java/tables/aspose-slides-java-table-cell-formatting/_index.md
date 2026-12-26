@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Định dạng ô bảng chính trong PowerPoint
 
 ## Cách thiết lập chiều cao phông chữ, căn chỉnh văn bản và kiểu dọc cho ô trong bảng bằng Aspose.Slides cho Java
@@ -213,11 +208,3 @@ Sẵn sàng áp dụng những kỹ thuật này vào thực tế chưa? Hãy b�
 
 1. **Làm thế nào để thay đổi kích thước phông chữ cho toàn bộ văn bản trong một ô bảng?**
    - Sử dụng `PortionFormat.setFontHeight()` để thiết lập chiều cao phông chữ mong muốn trên tất cả các ô.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

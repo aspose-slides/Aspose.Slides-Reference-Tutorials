@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में सापेक्ष स्केल ऊंचाई चित्र फ़्रेम जोड़ें
 
 ## परिचय
@@ -76,11 +70,3 @@ presentation.save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx",
 हां, Aspose.Slides for Java विभिन्न छवि प्रारूपों का समर्थन करता है, जिनमें PNG, GIF, BMP, आदि शामिल हैं।
 ### क्या Aspose.Slides उपयोगकर्ताओं के लिए कोई सामुदायिक मंच या सहायता चैनल उपलब्ध है?
 हां, आप लाइब्रेरी से संबंधित किसी भी प्रश्न, चर्चा या सहायता के लिए Aspose.Slides फोरम पर जा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

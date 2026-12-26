@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中设置表示语言和形状文本
 
 ## 介绍
@@ -77,11 +71,3 @@ pres.dispose();
 提供详细文档 [这里](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java 有哪些支持选项？
 您可以访问 Aspose.Slides 论坛 [这里](https://forum.aspose.com/c/slides/11) 寻求社区支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

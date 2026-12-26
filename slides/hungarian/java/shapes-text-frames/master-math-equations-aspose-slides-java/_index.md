@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai egyenletek elsajátítása prezentációkban: Teljes körű útmutató az Aspose.Slides Java használatához
 
 ## Bevezetés
@@ -204,11 +199,3 @@ Készen állsz, hogy elkezdjed? Látogass el a [Aspose.Slides Java dokumentáci�
 5. **Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk szerkesztése közben?**
    
    Hatékonyan kezelje az erőforrásokat, és a fel nem használt tárgyakat haladéktalanul ártalmatlanítsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在演示文稿中插入其他幻灯片
-
 
 ## 在演示文稿中插入附加幻灯片的介绍
 
@@ -115,11 +108,3 @@ presentation.Save("path_to_modified_presentation.pptx", SaveFormat.Pptx);
 ### 在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？
 
 有关详细文档和示例，请参阅 [Aspose.Slides for .NET 文档](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

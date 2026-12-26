@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan ágyazhatunk be és vághatunk hangot .NET prezentációkba az Aspose.Slides használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Az Aspose közösségi fórum kiváló forrás. Látogassa meg a [támogató fó
 - **Ingyenes próbaverzió**: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Ez az átfogó útmutató felkészíti Önt arra, hogy az Aspose.Slides segítségével integráljon hangot .NET alkalmazásaiba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

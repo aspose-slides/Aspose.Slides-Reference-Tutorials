@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트에 애니메이션을 적용하는 방법
 
 PowerPoint 프레젠테이션의 차트 요소에 동적 애니메이션을 추가하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. **Python용 Aspose.Slides**데이터 분석가, 비즈니스 전문가, 교육자 등 어떤 직종이든 이 기술을 익히면 정적인 슬라이드를 매력적인 스토리텔링 도구로 탈바꿈시킬 수 있습니다.
@@ -192,11 +187,3 @@ A5: 무료 체험판은 제공되지만, 장기간 사용하려면 라이선스�
 - **지원 포럼**: 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
 
 이 종합 가이드를 따라 하면 이제 Python용 Aspose.Slides를 사용하여 멋진 애니메이션 파워포인트 프레젠테이션을 만들 수 있습니다. 즐거운 애니메이션 제작 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare la scala dell'asse del grafico utilizzando TimeUnitType in Aspose.Slides .NET per la visualizzazione di dati basata sul tempo
 
 ## Introduzione
@@ -154,11 +149,3 @@ Sperimenta con diversi `TimeUnitType` valori ed esplora le funzionalità aggiunt
 - **Prova gratuita:** [Licenza temporanea](https://purchase.aspose.com/temporary-license/) 
 
 Ora che hai acquisito una solida conoscenza su come impostare le scale degli assi dei grafici utilizzando TimeUnitType in Aspose.Slides per .NET, vai avanti e implementa queste conoscenze nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

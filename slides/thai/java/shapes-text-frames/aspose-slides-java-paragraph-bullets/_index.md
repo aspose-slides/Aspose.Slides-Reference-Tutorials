@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้จุดนำหน้าในย่อหน้าใน Java โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์สำหรับการนำเสนอที่มีประสิทธิภาพยิ่งขึ้น
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ txtFrm.getParagraphs().add(para2);
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

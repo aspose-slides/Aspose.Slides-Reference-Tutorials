@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een box-and-whiskerdiagram maken in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ Zorg ervoor dat uw `dataDir` pad nauwkeurig en toegankelijk is vanuit de uitvoer
 - **Aankoop:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Ontvang een gratis tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

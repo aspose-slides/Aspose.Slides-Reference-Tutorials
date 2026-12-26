@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verknüpfen von PowerPoint-Diagrammen mit Excel mit Aspose.Slides für Python
 
 ## Einführung
@@ -169,11 +164,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python eine
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit der Leistungsfähigkeit von Aspose.Slides für Python optimieren Sie Ihren Workflow und erstellen datenbasierte Präsentationen, die sich von der Masse abheben. Setzen Sie diese Lösung in Ihrem nächsten Projekt ein und erleben Sie, wie sie Ihre Präsentationsmöglichkeiten optimiert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：使用雙色調效果新增和設定幻燈片背景
 
 ## 介紹
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## 結論
 透過遵循本指南，您將了解如何使用 Aspose.Slides for Java 增強您的簡報。現在您可以添加自訂圖像作為幻燈片背景，並應用時尚的雙色調效果來創建視覺上引人注目的幻燈片。嘗試不同的顏色和圖像來找到適合您簡報的完美組合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

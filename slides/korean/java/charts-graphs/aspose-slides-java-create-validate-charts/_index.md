@@ -61,11 +61,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides를 사용하여 클러스터형 열 차트 추가하기
 
 오늘날 데이터 중심의 세상에서 차트를 통한 시각화는 원시 데이터를 명확한 인사이트로 전환하는 데 필수적입니다. 프로그램matically **클러스터형 열 차트**를 PowerPoint 데크에 **추가**해야 한다면, Aspose.Slides for Java는 PowerPoint을 열지 않고도 차트를 생성, 구성 및 검증할 수 있는 깔끔하고 완전 관리되는 API를 제공합니다. 보고 엔진, 교육 앱 또는 실시간 대시보드를 구축하든, 이 튜토리얼은 라이브러리 설정부터 최종 프레젠테이션 저장까지 모든 단계를 안내합니다.
@@ -250,17 +245,8 @@ A: Java 버전은 크로스 플랫폼이며 Windows, Linux, macOS에서 실행�
 **테스트 환경:** Aspose.Slides for Java 25.4  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Create and Validate Chart Layouts in PowerPoint Using Aspose.Slides for Java | SEO-Optimized Guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

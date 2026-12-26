@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar rektangulära koordinater från text i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -179,11 +174,3 @@ Försök att implementera den här lösningen i din nästa presentationsbearbetn
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köp och gratis provperiod**Få tillgång till fler resurser genom [Aspose-köp](https://purchase.aspose.com/buy) eller börja med en gratis provperiod på [Aspose-nedladdningar](https://releases.aspose.com/slides/python-net/).
 - **Stöd**Gå med i gemenskapen för stöd på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

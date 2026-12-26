@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 SmartArt에서 차트 레이아웃 유형 구성
 
 ## 소개
@@ -63,11 +57,3 @@ Java를 사용하여 SmartArt에서 차트 레이아웃 유형을 구성하는 �
 네, Aspose.Slides의 무료 체험판을 이용해 구매 결정을 내리기 전에 기능을 체험해 보실 수 있습니다.
 ### Aspose.Slides 관련 질문에 대한 지원은 어디에서 받을 수 있나요?
 Aspose.Slides에 대한 지원이나 질문이 있으시면 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

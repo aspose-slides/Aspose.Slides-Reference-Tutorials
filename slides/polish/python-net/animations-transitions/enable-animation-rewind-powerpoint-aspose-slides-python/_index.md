@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak włączyć przewijanie animacji w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Opanowanie Aspose.Slides dla języka Python: włączanie funkcji przewijania animacji w slajdach programu PowerPoint
@@ -112,11 +107,3 @@ Zapisz zmiany w nowym pliku.
 ```python
 # Zapisz zmodyfikowaną prezentację\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

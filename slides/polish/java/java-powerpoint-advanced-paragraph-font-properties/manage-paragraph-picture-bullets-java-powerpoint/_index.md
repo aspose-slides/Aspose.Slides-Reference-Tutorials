@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie punktami akapitów w programie Java PowerPoint
 
 ## Wstęp
@@ -112,11 +106,3 @@ Aspose.Slides dla Java wymaga licencji dla pełnej funkcjonalności. Możesz uzy
 Tak, możesz dodać wiele akapitów z różnymi stylami punktowania do jednego Autokształtu, tworząc i konfigurując każdy akapit osobno.
 ### Gdzie mogę znaleźć więcej przykładów i pomoc?
 Więcej przykładów znajdziesz w [dokumentacja](https://reference.aspose.com/slides/java/) i uzyskaj wsparcie od społeczności Aspose na [fora](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a exportovat matematické výrazy jako MathML pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -210,11 +205,3 @@ Ujistěte se, že jsou všechny závislosti správně nastaveny, a pokud narazí
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer vídeos incrustados de presentaciones de PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -173,11 +168,3 @@ Explore otras funciones de Aspose.Slides para automatizar aún más las tareas d
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Esta guía completa te proporciona los conocimientos necesarios para gestionar eficazmente el contenido de vídeo incrustado en presentaciones de PowerPoint con Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

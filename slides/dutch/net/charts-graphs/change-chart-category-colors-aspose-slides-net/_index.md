@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wijzig de kleuren van grafiekcategorieÃ«n in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ U zou nu vertrouwd moeten zijn met het wijzigen van kleuren in grafiekcategorieÃ
 - [Gratis proeftoegang](https://releases.aspose.com/slides/net/)
 - [Informatie over tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

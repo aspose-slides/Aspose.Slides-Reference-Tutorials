@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Ustalaştırma: Slayt Manipülasyonunu Uygulama
 
 ## giriiş
@@ -33,7 +28,6 @@ Kodlara dalmadan önce, Aspose.Slides for Java'yı kullanmak için ortamınızı
 ### Gerekli Kütüphaneler ve Sürümler
 - **Java için Aspose.Slides**: JDK16 ile uyumlu 25.4 veya üzeri bir sürüme sahip olduğunuzdan emin olun.
   
-
 ### Çevre Kurulum Gereksinimleri
 - Makinenizde bir Java Geliştirme Kiti (JDK) yüklü olmalıdır (tercihen kütüphanenin gereksinimlerini karşılamak için JDK16).
 - IntelliJ IDEA veya Eclipse gibi Entegre Geliştirme Ortamı (IDE) faydalı olabilir.
@@ -193,12 +187,3 @@ Bu eğitim boyunca, Java için Aspose.Slides'ı kurmanın temellerini inceledik 
 - [İndirmek](https://releases.aspose.com/slides/java/)
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

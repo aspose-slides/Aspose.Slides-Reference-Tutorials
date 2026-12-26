@@ -89,10 +89,6 @@ url: /ja/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用してクラスター化された縦棒グラフを作成し、トレンドラインを追加する方法
 
 魅力的なプレゼンテーションを作成するには、まずデータを明確に可視化することから始まります。このガイドでは、**clustered column chart**オブジェクトを作成し、強力な Aspose.Slides for Java API を使用して、指数、線形、対数、移動平均、多項式、べき乗のさまざまなトレンドラインでそれらを強化します。
@@ -273,11 +269,3 @@ A: はい、購入した Aspose.Slides ライセンスは評価制限を解除�
 - [aspose slides maven dependency: Aspose.Slides for Java を使用したプレゼンテーションへのチャート追加と設定](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

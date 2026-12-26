@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatiseren: vormen in dia's lokaliseren en manipuleren met Aspose.Slides voor Python
 
 ## Invoering
@@ -174,12 +169,3 @@ Om verder te ontdekken wat Aspose.Slides te bieden heeft, kunt u overwegen om u 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial is ontworpen om je op weg te helpen met het automatiseren van PowerPoint-presentaties met Python. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

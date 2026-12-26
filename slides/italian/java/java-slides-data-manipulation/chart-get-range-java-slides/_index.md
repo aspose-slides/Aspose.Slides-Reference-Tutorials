@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni intervallo grafico in Java Slides
-
 
 ## Introduzione a Chart Get Range in Java Slides
 
@@ -106,12 +99,3 @@ Sì, puoi personalizzare l'aspetto dei grafici, ad esempio cambiando colori, fon
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.Slides per Java?
 
 Puoi trovare documentazione e risorse complete per Aspose.Slides per Java sul sito: [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

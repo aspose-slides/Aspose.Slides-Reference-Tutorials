@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd z innej prezentacji do określonej pozycji
-
 
 ## Wprowadzenie do klonowania slajdów z różnych prezentacji do określonej pozycji
 
@@ -145,11 +138,3 @@ Oczywiście, możesz modyfikować zawartość, formatowanie i właściwości skl
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla .NET?
 
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe informacje, przykłady i odwołania do interfejsu API dotyczące Aspose.Slides dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man aktiverar animeringsåterspolning i PowerPoint med Aspose.Slides för Python
 
 ## Mastering Aspose.Slides för Python: Aktivera animering bakåt på PowerPoint-bilder
@@ -112,11 +107,3 @@ Spara dina ändringar i en ny fil.
 ```python
 # Spara den ändrade presentationen\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

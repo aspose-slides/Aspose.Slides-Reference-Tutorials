@@ -63,11 +63,6 @@ url: /zh/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Slides for Presentations 创建环形图
 
 ## 介绍
@@ -232,11 +227,3 @@ A: 可以。从数据库或 REST API 获取数据，更新 `ChartData` 集合，
 
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：一步步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [如何在 Java 中使用 Aspose.Slides 创建图表：全面指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

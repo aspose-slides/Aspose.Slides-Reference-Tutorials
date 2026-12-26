@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ OLE ऑब्जेक्ट एम्बेड करने की गाइड
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Slides for .NET का उपयोग करके अपनी प्�
 निश्चित रूप से। आपके पास OLE ऑब्जेक्ट्स पर पूर्ण प्रोग्रामेटिक नियंत्रण है, जिससे आप आवश्यकतानुसार उनके गुणों और उपस्थिति को संशोधित कर सकते हैं।
 ### क्या एम्बेडेड OLE ऑब्जेक्ट्स के आकार पर कोई सीमाएं हैं?
 हालांकि आकार की सीमाएं हैं, लेकिन वे आम तौर पर उदार हैं। इष्टतम प्रदर्शन सुनिश्चित करने के लिए अपने विशिष्ट उपयोग के मामले के साथ परीक्षण करने की अनुशंसा की जाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

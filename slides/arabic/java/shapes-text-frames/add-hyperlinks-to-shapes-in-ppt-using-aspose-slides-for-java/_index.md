@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة ارتباطات تشعبية إلى الأشكال في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -205,11 +200,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. نتمنى لك برمجةً وعرضًا ممتعًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

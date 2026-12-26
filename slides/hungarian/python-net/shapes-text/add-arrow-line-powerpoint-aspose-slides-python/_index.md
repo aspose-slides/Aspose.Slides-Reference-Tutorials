@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nyílvonal hozzáadása PowerPointhoz az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

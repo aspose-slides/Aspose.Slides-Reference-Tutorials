@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG beszúrása PowerPoint prezentációkba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Fedezd fel a témát az Aspose.Slides kiterjedt dokumentációjának áttekinté
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kísérletezz ezekkel az erőforrásokkal, hogy teljes mértékben kihasználhasd az Aspose.Slides for .NET erejét a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

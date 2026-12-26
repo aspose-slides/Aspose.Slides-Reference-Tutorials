@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 비디오 캡션 추가 및 제거: 포괄적인 가이드
 
 오늘날의 디지털 시대에는 프레젠테이션에서 청중의 관심을 사로잡는 것이 그 어느 때보다 중요합니다. 슬라이드의 비디오에 자막을 추가하면 참여도와 접근성을 크게 높일 수 있습니다. 개발자든 프레젠테이션 디자이너든 Aspose.Slides for .NET을 활용한 비디오 자막 관리 기술을 완벽하게 익히는 것은 필수적입니다.
@@ -192,11 +187,3 @@ A5: Aspose.Slides는 대용량 파일을 효율적으로 처리하지만, 성능
 - **라이센스 구매**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

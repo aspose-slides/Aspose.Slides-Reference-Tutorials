@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi chế độ xem Slide Notes sang PDF trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi chế độ xem Slide Notes sang PDF trong Java Slides
 
@@ -114,11 +107,3 @@ Có, Aspose.Slides yêu cầu giấy phép hợp lệ để sử dụng thương
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện về Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

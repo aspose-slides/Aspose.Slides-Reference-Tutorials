@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 项目要点：使用 Aspose.Slides .NET
 
 欢迎阅读使用 Aspose.Slides for .NET 在 PowerPoint 中创建和自定义项目符号的综合指南。无论您是自动化演示文稿创建开发人员，还是想掌握 PowerPoint 的高级功能，本教程都是为您量身定制的。探索 Aspose.Slides 如何改变您在幻灯片中处理项目符号的方式。
@@ -193,12 +188,3 @@ if (!isExists)
    - 使用 `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` 在哪里 `yourCharacterCode` 是您想要的符号的 Unicode 代码。
 3. **如果我的目录路径包含空格或特殊字符怎么办？**
    - 将路径括在引号中，例如， `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

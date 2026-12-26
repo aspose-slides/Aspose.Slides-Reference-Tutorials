@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des formes de lignes personnalisées dans PowerPoint avec Aspose.Slides
 
 Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer et manipuler des présentations PowerPoint par programmation. Cet exemple montre comment créer une forme de ligne personnalisée avec différentes options de formatage, notamment le style de ligne, la largeur, le motif de tirets, les pointes de flèche et la couleur.
@@ -19,11 +13,6 @@ Avec Aspose.Slides, vous pouvez facilement ajouter des lignes de qualité profes
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -44,11 +33,3 @@ Avec Aspose.Slides, vous pouvez facilement ajouter des lignes de qualité profes
 
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

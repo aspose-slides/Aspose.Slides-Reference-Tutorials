@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 애니메이션 자동화: 쉽게 로드하고 추출
 
 ## 소개
@@ -154,11 +149,3 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - **선적 서류 비치**: 자세한 API 참조는 다음을 방문하세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 - **다운로드**: 무료 체험판을 받으세요 [Aspose Slides Python Net 출시](https://releases.aspose.com/slides/python-net/).
 - **구매 및 라이센스**: 임시 라이센스를 구매하거나 취득하려면 다음으로 이동하세요. [애스포즈 스토어](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití efektů vnějšího stínu v PowerPointu v Javě
 
 ## Zavedení
@@ -122,11 +116,3 @@ Ano, Aspose.Slides pro Javu můžete použít s jakýmkoli Java IDE, jako je Int
 Dočasné povolení můžete získat od [Webové stránky Aspose](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides?
 Další příklady a podrobnou dokumentaci naleznete na [Stránka s dokumentací k Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

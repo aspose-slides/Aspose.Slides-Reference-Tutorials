@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรียนรู้ภาพอย่างเชี่ยวชาญ - การเพิ่มเซกเมนต์ด้วย Aspose.Slides ใน .NET
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้นักพัฒน
 สำรวจ [เอกสารประกอบ](https://reference.aspose.com/slides/net/) สำหรับคำแนะนำและตัวอย่างที่ครอบคลุม
 ### ฉันสามารถทดลองใช้ Aspose.Slides ฟรีก่อนซื้อได้หรือไม่?
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

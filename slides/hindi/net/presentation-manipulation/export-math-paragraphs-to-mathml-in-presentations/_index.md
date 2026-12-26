@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुतियों में गणितीय पैराग्राफ़ को MathML में निर्यात करें
-
 
 आधुनिक प्रस्तुतियों की दुनिया में, गणितीय सामग्री अक्सर जटिल विचारों और डेटा को व्यक्त करने में महत्वपूर्ण भूमिका निभाती है। यदि आप .NET के लिए Aspose.Slides के साथ काम कर रहे हैं, तो आप भाग्यशाली हैं! यह ट्यूटोरियल आपको MathML में गणितीय पैराग्राफ़ निर्यात करने की प्रक्रिया के माध्यम से मार्गदर्शन करेगा, जिससे आप अपनी प्रस्तुतियों में गणितीय सामग्री को सहजता से एकीकृत कर सकेंगे। तो, चलिए MathML और Aspose.Slides की दुनिया में गोता लगाते हैं।
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 हां, आप .NET के लिए Aspose.Slides का उपयोग करके आसानी से MathML सामग्री को अपनी मौजूदा प्रस्तुतियों में एकीकृत कर सकते हैं।
 
 अब जब आपने Aspose.Slides for .NET के साथ गणित पैराग्राफ़ को MathML में निर्यात करना सीख लिया है, तो आप गणितीय सामग्री के साथ गतिशील और आकर्षक प्रस्तुतियाँ बनाने के लिए तैयार हैं। प्रस्तुतीकरण का आनंद लें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

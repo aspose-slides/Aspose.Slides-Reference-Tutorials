@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erişim Sunum Özellikleri
 
 ## giriiş
@@ -72,11 +66,3 @@ Evet, Aspose.Slides'ın işlevlerini, web sitesinde sunulan ücretsiz denemeden 
 Herhangi bir soru veya yardım için şu adresi ziyaret edebilirsiniz: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11)Uzmanların ve topluluğun yardıma hazır olduğu bir yer.
 ### Aspose.Slides için geçici lisans alabilir miyim?
 Evet, değerlendirme veya test amaçları için geçici lisanslar mevcuttur. Geçici bir lisansı şuradan edinebilirsiniz: [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

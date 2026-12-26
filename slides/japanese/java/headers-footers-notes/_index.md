@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 向け PowerPoint ヘッダー、フッター、ノートのチュートリアル
 
 ヘッダー、フッター、ノートをJavaで詳細に解説するAspose.Slidesチュートリアルで、プレゼンテーションのメタデータをマスターしましょう。これらの実践的なガイドでは、ヘッダーとフッターの設定、スライド番号の管理、そして包括的なスピーカーノートのプログラムによる実装など、プロフェッショナルなプレゼンテーションを作成する方法を紹介します。各チュートリアルには、複数のスライドに一貫した補足コンテンツを実装する方法を示すJavaコード例が含まれており、聴衆とプレゼンターの両方にとって必要なコンテキスト情報をすべてプレゼンテーションに盛り込むことができます。
@@ -47,11 +42,3 @@ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション�
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

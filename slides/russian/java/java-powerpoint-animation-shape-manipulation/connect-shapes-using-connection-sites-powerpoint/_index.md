@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Соединяйте фигуры с помощью узлов соединения в PowerPoint
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Slides для Java — это коммерческая библиотек
 Да, временные лицензии доступны для тестирования и оценки. Вы можете получить одну [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу приобрести лицензию на Aspose.Slides для Java?
 Вы можете приобрести лицензию на сайте Aspose. [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

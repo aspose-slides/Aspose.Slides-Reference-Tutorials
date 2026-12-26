@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # กำหนดค่าโหมด Zip64 สำหรับการนำเสนอ PowerPoint ขนาดใหญ่ด้วย Aspose.Slides Java
 
 การจัดการงานนำเสนอ PowerPoint ขนาดใหญ่อาจเป็นเรื่องท้าทายเนื่องจากข้อจำกัดด้านขนาดไฟล์ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการกำหนดค่าโหมด Zip64 ในไฟล์ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Java เพื่อให้แน่ใจว่าสามารถจัดการงานนำเสนอขนาดใหญ่ได้อย่างราบรื่น
@@ -140,11 +135,3 @@ A: ใช้บล็อก try-catch อย่างมีประสิทธ
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ทดลองใช้ Aspose.Slides และปลดล็อกศักยภาพทั้งหมดของการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

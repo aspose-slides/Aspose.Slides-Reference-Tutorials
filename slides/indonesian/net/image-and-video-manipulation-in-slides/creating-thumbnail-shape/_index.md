@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Thumbnail Bentuk PowerPoint - Aspose.Slides .NET
 
 ## Perkenalan
@@ -65,11 +59,3 @@ A: Anda dapat menerapkan mekanisme penanganan kesalahan menggunakan blok try-cat
 A: Aspose.Slides menyediakan fleksibilitas untuk membuat gambar mini untuk berbagai bentuk, termasuk kotak teks, gambar, dan banyak lagi.
 ### T: Dapatkah saya menyesuaikan ukuran dan resolusi gambar mini yang dihasilkan?
 A: Ya, Anda dapat menyesuaikan parameter saat memanggil `GetThumbnail` metode untuk mengontrol ukuran dan resolusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u opmerkingen aan PowerPoint-dia's kunt toevoegen en weergeven met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -80,11 +75,3 @@ Definieer wie de opmerking toevoegt en waar deze op de dia wordt weergegeven:
 # Voeg een commentaarauteur toe
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

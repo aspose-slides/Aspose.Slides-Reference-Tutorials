@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides에서 텍스트 열을 구성하는 방법: 단계별 가이드
 
 ## 소개
@@ -217,11 +212,3 @@ Aspose.Slides를 사용할 때 다음 팁을 염두에 두세요.
 - **무료 체험:** 로 시작하다 [Aspose 무료 체험](https://releases.aspose.com/slides/java/) 기능을 테스트해 보세요.
 - **임시 면허:** 확장된 테스트 기능을 통해 얻으세요 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티 또는 Aspose 지원팀에 문의하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

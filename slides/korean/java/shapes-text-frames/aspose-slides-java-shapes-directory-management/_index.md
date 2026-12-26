@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 프레젠테이션 제작 마스터링: 모양 추가 및 디렉토리 관리
 
 Aspose.Slides for Java 활용에 대한 종합 가이드에 오신 것을 환영합니다! 프로그래밍 방식으로 프레젠테이션을 만들거나 디렉터리를 효율적으로 관리하는 데 어려움을 겪고 있다면, 이 튜토리얼을 통해 디렉터리를 원활하게 처리하면서 슬라이드에 줄임표와 같은 도형을 추가하는 방법을 알아보세요. 이 가이드를 마치면 Aspose.Slides Java를 사용하여 프레젠테이션 제작 워크플로를 향상시키는 방법을 익힐 수 있습니다.
@@ -214,11 +209,3 @@ Aspose.Slides Java 사용을 최적화하는 것이 중요합니다.
 이 튜토리얼에서는 디렉터리가 없는 경우 디렉터리를 생성하고 Aspose.Slides for Java를 사용하여 프레젠테이션 슬라이드에 타원 모양을 추가하는 방법을 익혔습니다. 이러한 기술은 프레젠테이션 자동화 및 관리 방식을 크게 향상시킬 수 있습니다. 
 
 다음 단계는 무엇일까요? 이러한 기능을 더 큰 프로젝트에 통합해 보거나 Aspose.Slides for Java의 고급 기능을 살펴보는 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

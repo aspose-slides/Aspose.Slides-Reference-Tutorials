@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć notatki ze wszystkich slajdów za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -173,11 +168,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie, ab
 - **Zakup**:Aby uzyskać licencję komercyjną, odwiedź stronę [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Zacznij od wersji próbnej, aby ocenić funkcje [Wydania slajdów Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj bezpłatną tymczasową licencję od [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

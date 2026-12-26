@@ -61,11 +61,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique en aires en Java dans les présentations avec Aspose.Slides
 
 ## Introduction
@@ -317,17 +312,8 @@ Dans ce guide, vous savez maintenant comment **java create area chart**, lire le
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer un graphique en Java avec Aspose.Slides – Maîtriser la création et la validation de graphiques](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Enregistrer des présentations avec des graphiques en utilisant Aspose.Slides pour Java : guide complet](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Créer des graphiques dynamiques dans les présentations Java : liaison à des classeurs externes avec Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

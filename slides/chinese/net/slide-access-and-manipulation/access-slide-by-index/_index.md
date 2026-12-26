@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按顺序索引访问幻灯片
-
 
 ## 按顺序索引访问幻灯片简介
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NET 提供丰富的功能，包括从零开始创建演示文
 ### 如何了解有关使用 Aspose.Slides 进行 PowerPoint 自动化的更多信息？
 
 要了解有关使用 Aspose.Slides 进行 PowerPoint 自动化的更多信息，您可以浏览其提供的详细文档和代码示例 [文档](https://reference.aspose.com/slides/net/) 页。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

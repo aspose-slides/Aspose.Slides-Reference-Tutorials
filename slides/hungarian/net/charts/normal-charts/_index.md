@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni oszlopdiagramok létrehozása az Aspose.Slides segítségével
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók programozott létrehozásához és kezeléséhez. Ez a példa bemutatja, hogyan hozhat létre professzionálisan formázott oszlopdiagramot testreszabott adatpontokkal, adatsorszínekkel és adatfeliratokkal. Az Aspose.Slides segítségével automatizálhatja az adatvizualizációkat tartalmazó üzleti prezentációk létrehozását anélkül, hogy a Microsoft PowerPointot telepítenie kellene a rendszerére.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -49,11 +38,3 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
 ## Erőforrás
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

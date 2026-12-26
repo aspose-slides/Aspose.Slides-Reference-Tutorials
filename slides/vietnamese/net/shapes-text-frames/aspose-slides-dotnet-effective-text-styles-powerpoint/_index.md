@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các kiểu văn bản hiệu quả trong PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Sẵn sàng đưa kỹ năng quản lý bài thuyết trình của bạn lên m�
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

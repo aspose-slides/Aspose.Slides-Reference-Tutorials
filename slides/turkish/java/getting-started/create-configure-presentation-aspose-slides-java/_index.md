@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Bir Sunum Nasıl Oluşturulur ve Yapılandırılır
 
 Dinamik sunumları programatik olarak oluşturmak, özellikle grafikler gibi veri görselleştirmeleriyle uğraşırken iş akışlarını kolaylaştırabilir. Bu eğitimde, görsel olarak çekici ve bilgilendirici sunum oluşturma otomasyonunu etkinleştirerek Java için Aspose.Slides kullanarak sunumları nasıl oluşturacağınızı ve yapılandıracağınızı öğreneceksiniz.
@@ -194,11 +189,3 @@ C5: Tüm kaynakların uygun şekilde atıldığından emin olun ve kaydetme yön
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงเป็น PDF ด้วย Progress Update ใน Java Slides
-
 
 ## บทนำสู่การแปลง PowerPoint เป็น PDF พร้อมการอัปเดตความคืบหน้าใน Java โดยใช้ Aspose.Slides สำหรับ Java
 
@@ -126,12 +119,3 @@ class ExportProgressHandler implements IProgressCallback
 ### ฉันจะปรับแต่งตัวเลือกการแปลง PDF ได้อย่างไร?
 
 คุณสามารถปรับแต่งตัวเลือกการแปลง PDF ได้โดยการแก้ไข `PdfOptions` วัตถุก่อนที่จะเรียกใช้ `presentation.save` วิธีการนี้ รวมถึงการตั้งค่าคุณสมบัติ เช่น ขนาดหน้า คุณภาพ และอื่นๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

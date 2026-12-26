@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать круговую диаграмму в PowerPoint с помощью Aspose.Slides для Python
 
 Создание визуально привлекательных диаграмм, таких как круговая диаграмма, может значительно улучшить ваши презентации PowerPoint, сделав сложную информацию более усвояемой. Это руководство проведет вас через создание круговой диаграммы с помощью Aspose.Slides для Python.
@@ -152,11 +147,3 @@ A: Да, просмотрите ваши наборы данных и испол
 - **Скачать**: Получите последнюю версию с сайта [Релизы](https://releases.aspose.com/slides/python-net/).
 - **Покупка и бесплатная пробная версия**: Доступ к вариантам лицензии на [Покупка Aspose](https://purchase.aspose.com/buy) или попробуйте [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/).
 - **Поддерживать**: Присоединяйтесь к обсуждению [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

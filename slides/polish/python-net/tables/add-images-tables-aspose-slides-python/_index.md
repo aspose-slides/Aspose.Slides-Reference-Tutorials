@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie obrazów do tabel programu PowerPoint za pomocą Aspose.Slides i Pythona
 ## Wstęp
 Ulepsz swoje prezentacje PowerPoint, integrując obrazy w komórkach tabeli za pomocą Aspose.Slides dla Pythona. Ten samouczek przeprowadzi Cię przez dodawanie obrazu w komórce tabeli na slajdzie PowerPoint, umożliwiając tworzenie dynamicznych i wizualnie atrakcyjnych slajdów.
@@ -132,11 +127,3 @@ Opanowałeś dodawanie obrazów do komórek tabeli w programie PowerPoint za pom
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

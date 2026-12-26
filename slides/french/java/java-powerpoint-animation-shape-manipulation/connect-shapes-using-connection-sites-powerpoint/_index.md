@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Connecter des formes à l'aide de sites de connexion dans PowerPoint
 
 ## Introduction
@@ -78,11 +72,3 @@ Oui, vous pouvez obtenir de l'aide sur les forums de la communauté Aspose. [ici
 Oui, des licences temporaires sont disponibles à des fins de test et d'évaluation. Vous pouvez en obtenir une. [ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je acheter une licence pour Aspose.Slides pour Java ?
 Vous pouvez acheter une licence sur le site Web d'Aspose [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

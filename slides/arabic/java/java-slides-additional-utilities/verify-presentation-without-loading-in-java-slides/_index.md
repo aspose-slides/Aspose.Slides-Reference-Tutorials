@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من العرض التقديمي دون تحميله في شرائح Java
-
 
 ## مقدمة للتحقق من العرض التقديمي دون تحميله في شرائح Java
 
@@ -88,11 +81,3 @@ int format = PresentationFactory.getInstance().getPresentationInfo(dataDir + "He
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك الوصول إلى الوثائق والموارد الشاملة لـ Aspose.Slides for Java على [هنا](https://reference.aspose.com/slides/java/)ستساعدك هذه الوثائق في إتقان واجهة برمجة التطبيقات (API) ووظائفها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và Hiển thị Dữ liệu Biểu đồ Sử dụng Aspose.Slides .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -149,11 +144,3 @@ Trong suốt hướng dẫn này, bạn đã học cách tải và hiển thị 
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thực hiện các bước và tài nguyên này, bạn đang trên đường thành thạo việc thao tác biểu đồ trong các bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

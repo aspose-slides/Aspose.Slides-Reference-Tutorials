@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中设置反转填充颜色图表
-
 
 ## Java 幻灯片中设置反转填充颜色图表的介绍
 
@@ -161,11 +154,3 @@ if (pres != null) pres.dispose();
 ### 我可以以不同的格式保存图表吗？
 
 是的，您可以使用 Aspose.Slides for Java 将图表保存为不同的格式。在提供的代码示例中，我们将演示文稿保存为 PPTX 文件。您可以使用不同的 `SaveFormat` 根据您的要求，可以选择将其保存为其他格式，如 PDF、PNG 或 SVG。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

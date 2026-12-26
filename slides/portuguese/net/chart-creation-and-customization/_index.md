@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação e personalização de gráficos
-
 
 ## Introdução:
 
@@ -35,11 +28,3 @@ Aprenda a comparar slides em apresentações usando o Aspose.Slides para .NET. G
 Aprenda a usar o Aspose.Slides para .NET para criar apresentações dinâmicas do PowerPoint com marcadores de posição base.
 ### [Gerenciar cabeçalho e rodapé em slides](./header-footer-manager/)
 Aprenda a gerenciar cabeçalhos e rodapés em slides usando o Aspose.Slides para .NET. Personalize suas apresentações com facilidade e precisão.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

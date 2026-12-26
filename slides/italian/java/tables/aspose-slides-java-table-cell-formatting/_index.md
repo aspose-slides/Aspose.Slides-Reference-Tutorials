@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: formattazione delle celle della tabella master in PowerPoint
 
 ## Come impostare l'altezza del carattere, l'allineamento del testo e il tipo verticale delle celle di una tabella utilizzando Aspose.Slides per Java
@@ -213,11 +208,3 @@ Pronti a mettere in pratica queste tecniche? Iniziate applicandole al vostro pro
 
 1. **Come faccio a modificare la dimensione del carattere per tutto il testo in una cella di una tabella?**
    - Utilizzo `PortionFormat.setFontHeight()` per impostare l'altezza desiderata del carattere in tutte le celle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

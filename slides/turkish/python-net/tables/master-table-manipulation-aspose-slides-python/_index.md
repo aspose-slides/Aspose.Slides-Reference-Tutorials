@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python ile PowerPoint'te Tablo Düzenlemede Ustalaşma
 
 ## giriiş
@@ -140,11 +135,3 @@ Son olarak, değiştirdiğiniz sununuzu belirtilen dizine kaydedin.
 # Sunumu kaydet
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

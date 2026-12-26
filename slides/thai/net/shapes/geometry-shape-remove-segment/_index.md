@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนเส้นทางเรขาคณิตในรูปทรง PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบความสามารถอันทรงพลังสำหรับการปรับเปลี่ยนการนำเสนอ PowerPoint ด้วยโปรแกรม รวมถึงการจัดการรูปร่างขั้นสูง ตัวอย่างนี้สาธิตวิธีการสร้างรูปร่างที่กำหนดเองโดยปรับเปลี่ยนเส้นทางเรขาคณิตของรูปร่างที่มีอยู่ โดยเฉพาะการลบส่วนต่างๆ ออกจากรูปหัวใจเพื่อสร้างรูปแบบเฉพาะ
@@ -19,11 +13,6 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -52,11 +41,3 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 ## แหล่งข้อมูลเอกสาร
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

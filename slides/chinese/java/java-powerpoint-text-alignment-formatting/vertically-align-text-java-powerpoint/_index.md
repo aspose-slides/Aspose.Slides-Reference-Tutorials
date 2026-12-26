@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中垂直对齐文本
 
 ## 介绍
@@ -99,11 +93,3 @@ Aspose.Slides 支持生成与所有主要版本的 Microsoft PowerPoint 兼容�
 访问 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 提供全面的指南、API 参考和代码示例。
 ### 如何获得 Aspose.Slides 的支持？
 如需技术援助和社区支持，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで別のプレゼンテーションをテンプレートとして使用してプレゼンテーションのプロパティを更新する
-
 
 ## Javaスライドで別のプレゼンテーションをテンプレートとして使用してプレゼンテーションのプロパティを更新する方法の紹介
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### 更新できるプレゼンテーションの種類に制限はありますか?
 
 いいえ、PPTX、ODP、PPT など、さまざまな形式のプレゼンテーションのプロパティを更新できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

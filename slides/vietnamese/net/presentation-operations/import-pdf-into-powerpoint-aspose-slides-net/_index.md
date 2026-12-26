@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhập PDF vào PowerPoint bằng Aspose.Slides cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách nhập tài liệu PDF vào bản trình bày PowerPoint một cách liền mạch với Aspose.Slides for .NET. Cho dù bạn muốn tạo bản trình bày động từ các tài liệu hiện có hay hợp lý hóa quy trình làm việc của mình, hướng dẫn này được thiết kế để trở thành nguồn tài nguyên hữu ích của bạn.

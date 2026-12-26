@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение эффектов пост-анимации в PowerPoint с помощью Aspose.Slides
 
 ## Введение
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Aspose.Slides поддерживает различные форматы, включая PPTX, PPT, PDF и др. Полный список смотрите в документации.
 ### Где я могу получить поддержку или задать вопросы, связанные с Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки и взаимодействия с сообществом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

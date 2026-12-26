@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw etykiety danych Znak procentowy w slajdach Java
-
 
 ## Wprowadzenie do ustawiania etykiet danych Znak procentowy w Aspose.Slides dla Java
 
@@ -184,12 +177,3 @@ Tak, możesz dostosować rozmiar czcionki etykiet danych, ustawiając `setFontHe
 ### Jak mogę dodać więcej serii do wykresu?
 
 Możesz dodać dodatkowe serie do wykresu, używając `add` metoda na `IChartSeriesCollection` obiekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

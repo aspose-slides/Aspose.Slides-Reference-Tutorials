@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать отдельные слайды презентации
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -149,11 +142,3 @@ Aspose.Slides для .NET предлагает широкий спектр до�
 ### Могу ли я настраивать макеты слайдов с помощью Aspose.Slides?
 
 Да, вы можете настраивать макеты слайдов, добавлять фигуры, изображения и применять анимацию с помощью Aspose.Slides для .NET, что дает вам полный контроль над презентациями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

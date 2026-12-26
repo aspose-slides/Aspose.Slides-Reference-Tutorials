@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python kullanarak PowerPoint'teki Metinden Dikdörtgen Koordinatlar Nasıl Çıkarılır
 
 ## giriiş
@@ -179,11 +174,3 @@ Bu çözümü bir sonraki sunum işleme görevinizde uygulamayı deneyin!
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Satın Al ve Ücretsiz Deneme**: Daha fazla kaynağa erişim sağlayın [Aspose Satın Alma](https://purchase.aspose.com/buy) veya ücretsiz denemeye başlayın [Aspose İndirmeleri](https://releases.aspose.com/slides/python-net/).
 - **Destek**: Destek için topluluğa katılın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

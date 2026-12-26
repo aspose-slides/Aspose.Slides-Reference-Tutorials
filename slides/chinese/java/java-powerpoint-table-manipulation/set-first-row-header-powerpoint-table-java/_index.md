@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 将 PowerPoint 表格中的第一行设置为标题
 
 ## 介绍
@@ -84,11 +78,3 @@ Aspose.Slides for Java 是一个强大的库，可以通过编程方式处理 Po
 提供详细文档 [这里](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides for Java 的支持？
 您可以获得社区支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स पर टिप्पणियाँ कैसे जोड़ें और प्रदर्शित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -80,11 +75,3 @@ with slides.Presentation() as presentation:
 # टिप्पणी लेखक जोड़ें
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

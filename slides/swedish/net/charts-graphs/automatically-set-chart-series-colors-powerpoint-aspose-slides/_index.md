@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera färger för diagramserier i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -191,11 +186,3 @@ I den här handledningen lärde du dig hur du automatiserar färgläggningen av 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du nu rustad för att skapa färgglada och professionella diagram i PowerPoint-presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

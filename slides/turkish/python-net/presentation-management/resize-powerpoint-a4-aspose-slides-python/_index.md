@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ı Python'da Kullanarak PowerPoint Slaytlarını A4 Boyutuna Yeniden Boyutlandırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -192,11 +187,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint slaytl
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/)
 - **Aspose.Slides'ı indirin**: En son sürümü şu adresten edinin: [Aspose'un web sitesi](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

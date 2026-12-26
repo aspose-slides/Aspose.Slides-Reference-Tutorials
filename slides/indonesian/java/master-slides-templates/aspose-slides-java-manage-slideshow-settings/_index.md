@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides untuk Java: Kelola Pengaturan dan Template Slideshow Secara Efisien
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan kiat-kiat berikut untuk kinerja
 
 ## Kesimpulan
 Dalam tutorial ini, Anda telah mempelajari cara mengelola pengaturan tayangan slide secara efektif menggunakan Aspose.Slides untuk Java. Mulai dari mengonfigurasi pengaturan waktu dan warna pena hingga mengkloning slide dan mengatur rentang tampilan tertentu, teknik ini memberdayakan pengembang untuk meningkatkan kualitas dan otomatisasi presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

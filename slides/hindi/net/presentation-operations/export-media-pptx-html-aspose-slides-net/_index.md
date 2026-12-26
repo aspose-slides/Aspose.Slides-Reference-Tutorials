@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint से HTML में मीडिया निर्यात करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -180,11 +175,3 @@ Aspose.Slides for .NET के साथ PowerPoint प्रस्तुति�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और आत्मविश्वास के साथ अपने पावरपॉइंट प्रस्तुतियों से मीडिया को HTML में निर्यात करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

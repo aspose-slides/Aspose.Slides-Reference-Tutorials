@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中添加箭头形线条
 
 ## 介绍
@@ -84,11 +78,3 @@ Aspose.Slides for Java 支持与各种版本的 PowerPoint 兼容，确保与您
 文档： [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)
 下载： [Aspose.Slides for Java 下载](https://releases.aspose.com/slides/java/)
 支持： [Aspose.Slides for Java 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides في Python: إنشاء مخططات ثلاثية الأبعاد وتخصيصها للعروض التقديمية الديناميكية
 
 ## مقدمة
@@ -206,11 +201,3 @@ def set_series_overlap_and_save(presentation):
 ## قسم الأسئلة الشائعة
 1. **كيف أقوم بتثبيت Aspose.Slides لـ Python؟**
    - يستخدم `pip install aspose.slides` لإضافته إلى بيئتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

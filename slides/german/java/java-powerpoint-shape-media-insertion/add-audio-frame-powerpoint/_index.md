@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audio-Frame in PowerPoint hinzufügen
 
 ## Einführung
@@ -83,11 +77,3 @@ Ja, Sie können PowerPoint-Präsentationen mit eingebetteten Audioframes erstell
 Aspose.Slides für Java bietet umfangreiche Anpassungsoptionen, mit denen Sie das Erscheinungsbild des Audioplayers an Ihre Vorlieben anpassen können.
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können auf eine kostenlose Testversion von Aspose.Slides für Java zugreifen von deren [Webseite](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi trạng thái SmartArt trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp API để tạo bố cục SmartAr
 Có, Aspose.Slides hỗ trợ nhiều định dạng tệp, bao gồm PPTX, PPT, PDF, v.v.
 ### Có diễn đàn cộng đồng nào mà tôi có thể nhận trợ giúp về các câu hỏi liên quan đến Aspose.Slides không?
 Có, bạn có thể truy cập diễn đàn Aspose.Slides tại [đây](https://forum.aspose.com/c/slides/11) để được hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

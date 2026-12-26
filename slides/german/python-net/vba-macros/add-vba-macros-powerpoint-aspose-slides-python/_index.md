@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides und Python VBA-Makros zu PowerPoint hinzu
 
 ## Einführung
@@ -200,11 +195,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Techniken in Ihrem näch
 - **Kaufen**: Entdecken Sie Lizenzierungsoptionen auf der [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Testen Sie die Funktionen kostenlos unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/slides/python-net/).
 - **Temporäre Lizenz**: Beantragen Sie eine temporäre Lizenz auf der Aspose-Website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

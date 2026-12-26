@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να μορφοποιήσετε ένα ορθογώνιο σχήμα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 ## Εισαγωγή
 Έχετε ποτέ χρειαστεί να προσθέσετε γρήγορα προσαρμοσμένα σχήματα στις παρουσιάσεις του PowerPoint σας, αλλά δυσκολεύεστε με την έλλειψη αυτοματισμού; Αν έχετε κουραστεί να μορφοποιείτε χειροκίνητα ορθογώνια σε κάθε διαφάνεια, τότε αυτό το σεμινάριο είναι εδώ για να σας σώσει την κατάσταση. Αξιοποιώντας το "Aspose.Slides for Python", θα αυτοματοποιήσουμε την προσθήκη και τη διαμόρφωση ενός ορθογωνίου σχήματος σε λίγες μόνο γραμμές κώδικα. Μέχρι το τέλος αυτού του οδηγού, θα είστε εξοικειωμένοι με:
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint でスライドを特定のセクションに複製する
 
 ## 導入
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 試用版にはいくつかの制限があります。すべての機能をご利用になるには、有料版のご購入をご検討ください。 [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 ### より詳細なドキュメントはどこで見つかりますか?
 詳細な資料は、 [Aspose.Slides ドキュメントページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

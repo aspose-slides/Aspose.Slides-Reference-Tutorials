@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Presentasi PowerPoint dengan Tabel Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari lebih dalam fitur
 - **Dukungan dan Forum**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menyederhanakan pembuatan presentasi dengan Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

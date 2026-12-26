@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：创建动态演示文稿
 
 ## 介绍
@@ -175,11 +170,3 @@ public class SavePresentation {
 - **文档**：深入了解 [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - **下载**：从获取最新版本 [Aspose.Slides for Java 发布](https://releases.aspose.com/slides/java/)
 - **购买**：探索购买选项 [Aspose 购买](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

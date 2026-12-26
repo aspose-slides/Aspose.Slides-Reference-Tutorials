@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 的 PowerPoint 圖像和多媒體教學
 
 我們的圖像和多媒體教學向您展示如何使用 Java 中的 Aspose.Slides 透過富媒體增強 PowerPoint 簡報。這些實用指南介紹如何插入和格式化圖片、添加音訊和視訊剪輯、建立影像相簿以及管理媒體播放設定。每個教程都包含常見多媒體場景的詳細 Java 程式碼範例，幫助您建立更具吸引力的簡報應用程序，有效地將幻燈片與視覺和音訊元素結合。
@@ -113,11 +108,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

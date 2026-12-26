@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 이미지 형식을 사용하여 프레젠테이션을 TIFF로 변환
-
 
 ## Aspose.Slides for .NET을 사용하여 프레젠테이션을 사용자 지정 이미지 형식으로 TIFF로 변환
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET은 .NET 애플리케이션에서 PowerPoint 프레젠테�
 ### .NET용 Aspose.Slides는 TIFF 외에 다른 출력 형식을 지원합니까?
 
 네, Aspose.Slides for .NET은 TIFF 외에도 PDF, JPEG, PNG, GIF 등 다양한 출력 형식을 지원하여 프레젠테이션을 변환할 수 있습니다. 따라서 특정 사용 사례에 가장 적합한 형식을 유연하게 선택할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

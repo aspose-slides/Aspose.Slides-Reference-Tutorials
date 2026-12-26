@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la manipulación de tablas en presentaciones Java con Aspose.Slides
 
 ## Introducción
@@ -208,11 +203,3 @@ En este tutorial, aprendiste a aprovechar **Aspose.Slides para Java** Crear y mo
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Con esta guía, estarás bien preparado para empezar a mejorar tus presentaciones con Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

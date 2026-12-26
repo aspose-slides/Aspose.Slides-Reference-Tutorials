@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Bingkai Foto dengan Skala Relatif di Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan

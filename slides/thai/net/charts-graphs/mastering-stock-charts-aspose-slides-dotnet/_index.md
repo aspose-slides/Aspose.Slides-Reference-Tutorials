@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้แผนภูมิหุ้นอย่างเชี่ยวชาญด้วย Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ closeSeries.DataPoints.AddDataPointForStockSeries(wb.GetCell(0, 3, 4, 50));
 - "Aspose.สไลด์ .NET"
 - “การสร้างแผนภูมิหุ้น”
 - “การแสดงภาพรายงานทางการเงิน”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

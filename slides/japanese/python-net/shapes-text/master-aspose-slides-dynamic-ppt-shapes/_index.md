@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ダイナミックなPowerPoint図形を作成するためのマスターAspose.Slides
 ## Pythonでスライドを作成し、スタイルを設定する：包括的なガイド
 ### 導入
@@ -152,11 +147,3 @@ Aspose.Slides for Python を使って図形の作成とスタイル設定をマ�
    - はい、使います `FillType.GRADIENT` の代わりに `FILL_TYPE。SOLID`.
 3. **図形が重なり合った場合はどうなりますか?**
    - z-order プロパティを使用して、図形の位置またはレイヤーの順序を調整します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

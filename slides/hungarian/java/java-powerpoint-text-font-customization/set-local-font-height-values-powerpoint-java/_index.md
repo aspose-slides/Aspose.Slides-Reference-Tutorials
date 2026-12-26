@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyi betűmagasság-értékek beállítása PowerPointban Java használatával
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Igen, kérhetsz ingyenes próbaverziót [itt](https://releases.aspose.com/).
 Támogatásért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### Hol vásárolhatok Aspose.Slides licencet Java-hoz?
 Licenc vásárlása lehetséges [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

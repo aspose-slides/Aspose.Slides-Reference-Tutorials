@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření miniatury s faktorem měřítka pro tvar v Aspose.Slides
 
 ## Zavedení
@@ -63,11 +57,3 @@ Dočasnou licenci pro Aspose.Slides můžete získat na adrese [tento odkaz](htt
 V případě jakýchkoli dotazů nebo potřeby pomoci neváhejte navštívit fórum podpory Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
 ### Q5: Mohu si zakoupit Aspose.Slides pro .NET?
 Jistě! Chcete-li zakoupit Aspose.Slides pro .NET, navštivte prosím stránku nákupu. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

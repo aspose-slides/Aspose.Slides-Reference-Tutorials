@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajustar la transparencia de la sombra del texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -150,11 +145,3 @@ Explore más experimentando con otros efectos en Aspose.Slides o integrando esta
 - **Licencia temporal**Consigue uno aquí: [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 Esta guía te ayuda a mejorar tus presentaciones de PowerPoint eficazmente con Aspose.Slides para Python. ¡Disfruta creando imágenes impactantes fácilmente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

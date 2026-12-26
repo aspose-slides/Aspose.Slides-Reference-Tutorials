@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa bubbeldiagram i PowerPoint med hjälp av Python och Aspose.Slides
 
 ## Introduktion

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt'ta Belirli Bir Konuma Düğümler Ekleyin
 
 ## giriiş
@@ -78,11 +72,3 @@ Evet, düğümlerin boyutunu, rengini ve stilini de içeren görünümünü öze
 Evet, Aspose.Slides .NET ve Python da dahil olmak üzere birden fazla programlama dili için kütüphaneler sağlar.
 ### Aspose.Slides için deneme sürümü mevcut mu?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

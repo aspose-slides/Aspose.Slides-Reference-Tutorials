@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come identificare e gestire le celle unite nelle tabelle di PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -143,11 +138,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzio
 - **Acquistare:** https://purchase.aspose.com/buy
 - **Prova gratuita:** https://releases.aspose.com/slides/python-net/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

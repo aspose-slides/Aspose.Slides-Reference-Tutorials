@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Tải xuống tệp JAR từ [trang tải xuống](https://releases.aspose.com/s
 Có, Aspose.Slides for Java được thiết kế để xử lý hiệu quả các bài thuyết trình lớn và phức tạp.
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết và ví dụ trên [Trang tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

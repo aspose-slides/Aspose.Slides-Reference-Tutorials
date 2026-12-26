@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire i punti elenco delle immagini dei paragrafi in Java PowerPoint
 
 ## Introduzione
@@ -112,11 +106,3 @@ Aspose.Slides per Java richiede una licenza per la piena funzionalità. È possi
 Sì, è possibile aggiungere più paragrafi con stili di elenco puntato diversi a una singola forma creando e configurando ogni paragrafo singolarmente.
 ### Dove posso trovare altri esempi e supporto?
 Puoi trovare altri esempi nel [documentazione](https://reference.aspose.com/slides/java/) e ricevi supporto dalla comunità Aspose su [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

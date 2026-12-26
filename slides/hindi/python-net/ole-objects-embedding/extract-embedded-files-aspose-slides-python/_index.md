@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint में OLE ऑब्जेक्ट्स से एम्बेडेड फ़ाइलों को कैसे निकालें
 
 ## परिचय
@@ -189,11 +184,3 @@ Aspose.Slides डिक्रिप्शन को संभाल नहीं
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

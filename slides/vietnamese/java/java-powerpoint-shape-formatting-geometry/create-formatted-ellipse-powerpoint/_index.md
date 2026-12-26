@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình elip có định dạng trong PowerPoint
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Có, Aspose.Slides là một sản phẩm thương mại và bạn cần có gi�
 Bạn có thể tìm thấy tài liệu chi tiết về Aspose.Slides cho Java [trang tài liệu](https://reference.aspose.com/slides/java/).
 ### Có hỗ trợ cho Aspose.Slides không?
 Có, Aspose cung cấp hỗ trợ thông qua [diễn đàn](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

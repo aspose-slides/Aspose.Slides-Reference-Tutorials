@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Customize PowerPoint Notes Slides with Aspose.Slides for Python
 
 ## Introduction
@@ -198,11 +193,3 @@ Ready to take your presentations to the next level? Try implementing these solut
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to create more professional and customized presentations with Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

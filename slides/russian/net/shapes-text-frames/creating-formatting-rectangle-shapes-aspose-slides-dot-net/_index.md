@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и отформатировать прямоугольную фигуру в PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Создание визуально привлекательных презентаций может значительно усилить воздействие вашего сообщения, независимо от того, представляете ли вы бизнес-презентацию или сложные данные. Один из способов сделать ваши слайды выделяющимися — это включить пользовательские формы с точным форматированием, например, прямоугольники, которые привлекают внимание своим цветом и стилем границ.
@@ -131,11 +126,3 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните автоматизировать создание и форматирование PowerPoint с помощью Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

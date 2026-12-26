@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác bảng trong PowerPoint với Aspose.Slides và Python
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Cuối cùng, lưu bản trình bày đã chỉnh sửa của bạn vào một t
 # Lưu bài thuyết trình
 presentation.save("YOUR_OUTPUT_DIRECTORY/tables_clone_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

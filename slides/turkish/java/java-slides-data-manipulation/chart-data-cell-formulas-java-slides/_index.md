@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Veri Hücresi Formülleri
-
 
 ## Java için Aspose.Slides'da Grafik Veri Hücresi Formüllerine Giriş
 
@@ -130,11 +123,3 @@ Evet, veri hücresi formüllerinde matematiksel işlemler, fonksiyonlar ve diğe
 ### Grafik türünü nasıl değiştirebilirim?
 
 Grafik türünü değiştirmek için şunu kullanabilirsiniz: `setChartType` yöntem üzerinde `IChart` nesne ve istenileni belirterek `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

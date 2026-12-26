@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าการนำเสนอสไลด์โชว์ใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าการนำเสนอสไลด์ใน Java Slides
 
@@ -154,11 +147,3 @@ try {
 ### ฉันจะปรับแต่งการตั้งค่าสไลด์โชว์เพิ่มเติมได้อย่างไร
 
 คุณสามารถสำรวจการตั้งค่าสไลด์โชว์เพิ่มเติมที่ Aspose.Slides สำหรับ Java จัดเตรียมไว้เพื่อปรับแต่งประสบการณ์การนำเสนอสไลด์ให้เหมาะกับความต้องการของคุณ โปรดดูเอกสารประกอบที่ [ที่นี่](https://reference.aspose.com/slides/java/) สำหรับข้อมูลโดยละเอียดเกี่ยวกับตัวเลือกและการกำหนดค่าที่มีอยู่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

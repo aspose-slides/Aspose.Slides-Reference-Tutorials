@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 원형 차트를 만드는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ Aspose.Slides를 사용할 때 성능 최적화를 위해 다음 팁을 고려�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 Aspose.Slides를 활용한 프레젠테이션을 더욱 풍성하게 만드는 데 도움이 되기를 바랍니다. 이 기능들을 직접 구현하고 그 가능성을 탐구해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

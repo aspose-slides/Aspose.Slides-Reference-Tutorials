@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ρύθμιση παραμέτρων λειτουργίας Zip64 για μεγάλες παρουσιάσεις PowerPoint με το Aspose.Slides Java
 
 Η διαχείριση μεγάλων παρουσιάσεων PowerPoint μπορεί να είναι δύσκολη λόγω περιορισμών στο μέγεθος των αρχείων. Αυτό το σεμινάριο σας καθοδηγεί στη διαμόρφωση της λειτουργίας Zip64 στα αρχεία PowerPoint σας χρησιμοποιώντας το Aspose.Slides για Java, εξασφαλίζοντας απρόσκοπτο χειρισμό ακόμη και των μεγαλύτερων παρουσιάσεων.
@@ -140,11 +135,3 @@ try {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Πειραματιστείτε με το Aspose.Slides και αξιοποιήστε πλήρως τις δυνατότητες των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

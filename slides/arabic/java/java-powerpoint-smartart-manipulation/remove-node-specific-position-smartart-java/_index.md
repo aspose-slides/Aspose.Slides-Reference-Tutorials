@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة العقدة في موضع محدد في SmartArt
 
 ## مقدمة
@@ -70,11 +64,3 @@ Aspose.Slides لجافا هي مكتبة تجارية، ولكن يمكنك اس
 لشراء Aspose.Slides لـ Java، تفضل بزيارة صفحة الشراء [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على وثائق مفصلة لـ Aspose.Slides لـ Java؟
 يمكنك الوصول إلى الوثائق الشاملة [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beberapa Paragraf dalam PowerPoint Java
 
 ## Perkenalan
@@ -121,11 +115,3 @@ Aspose.Slides mendukung berbagai format PowerPoint, memastikan kompatibilitas di
 Ya, Anda dapat mengunduh versi uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan teknis jika diperlukan?
 Anda bisa mendapatkan dukungan dari komunitas Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

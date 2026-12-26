@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till hyperlänk till textruta i PowerPoint med Java
 
 ## Introduktion
@@ -84,11 +78,3 @@ Du kan få stöd från Aspose-communityn [här](https://forum.aspose.com/c/slide
 Ja, tillfälliga licenser finns att köpa [här](https://purchase.aspose.com/temporary-license/).
 ### Är Aspose.Slides kompatibelt med andra Java-bibliotek?
 Aspose.Slides integreras väl med olika Java-bibliotek för omfattande PowerPoint-hantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como excluir áreas de imagem cortadas no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -160,11 +155,3 @@ Agora você aprendeu a excluir com eficiência áreas de imagem cortadas de apre
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Sinta-se à vontade para explorar esses recursos e tirar dúvidas no fórum de suporte caso encontre alguma dificuldade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

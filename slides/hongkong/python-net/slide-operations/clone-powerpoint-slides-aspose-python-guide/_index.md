@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 複製 PowerPoint 投影片：完整指南
 
 ## 介紹
@@ -171,11 +166,3 @@ def insert_cloned_slide（目標，來源，索引）：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 
 
 遵循本指南，您可以在簡報管理任務中充分發揮 Aspose.Slides for Python 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint のテキストフレームをマスターする
 
 ## Aspose.Slides .NET を使用して PowerPoint でテキスト フレームを作成および構成する
@@ -150,11 +145,3 @@ A: 未使用のオブジェクトを破棄したり、パフォーマンス設�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for .NET を使用して、洗練された自動化された PowerPoint プレゼンテーションを作成する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

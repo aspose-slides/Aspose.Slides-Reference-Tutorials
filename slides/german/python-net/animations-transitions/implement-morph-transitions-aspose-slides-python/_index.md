@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren von Morph-Übergängen in PowerPoint-Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -166,11 +161,3 @@ A5: Speichern Sie Präsentationen regelmäßig, verwalten Sie den Speicher effiz
 - **Support-Forum**: [Aspose Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um die vollen Möglichkeiten von Aspose.Slides für Python zu erkunden und Ihre PowerPoint-Präsentationen auf das nächste Level zu heben. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

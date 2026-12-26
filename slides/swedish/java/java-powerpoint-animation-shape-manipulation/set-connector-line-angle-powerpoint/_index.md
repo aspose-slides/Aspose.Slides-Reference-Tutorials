@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in kopplingslinjens vinkel i PowerPoint
 
 ## Introduktion
@@ -88,11 +82,3 @@ Aspose.Slides strävar efter att stödja de flesta PowerPoint-funktioner. För s
 Absolut! Aspose.Slides erbjuder omfattande alternativ för att anpassa kopplingslinjer, inklusive stilar, tjocklek och slutpunkter, vilket gör att du kan skapa visuellt tilltalande presentationer.
 ### Var kan jag hitta support för Aspose.Slides-relaterade frågor?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för hjälp med eventuella frågor eller problem som du stöter på under din utvecklingsprocess.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

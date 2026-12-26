@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan klónozhatunk egy diát egy fő diával az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak, p�
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval a funkciók tesztelését a következő címen: [Aspose letöltések](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozzon a közösségi fórumhoz kérdésekért és beszélgetésekért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มรูปภาพลงในตาราง PowerPoint โดยใช้ Aspose.Slides และ Python
 ## การแนะนำ
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการรวมรูปภาพภายในเซลล์ตารางโดยใช้ Aspose.Slides สำหรับ Python บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มรูปภาพภายในเซลล์ตารางในสไลด์ PowerPoint ช่วยให้คุณสร้างสไลด์ที่มีชีวิตชีวาและน่าสนใจ
@@ -132,11 +127,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/tables_add_image_to_cell_out.pptx', sli
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

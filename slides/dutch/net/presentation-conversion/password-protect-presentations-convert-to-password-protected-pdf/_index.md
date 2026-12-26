@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentaties converteren naar wachtwoordbeveiligde PDF
-
 
 In het digitale tijdperk van vandaag is het beveiligen van uw vertrouwelijke presentaties van het grootste belang. Een effectieve manier om de vertrouwelijkheid van uw PowerPoint-presentaties te waarborgen, is door ze te converteren naar wachtwoordbeveiligde pdf's. Met Aspose.Slides voor .NET kunt u dit naadloos bereiken. In deze uitgebreide handleiding leiden we u door het proces van het converteren van presentaties naar wachtwoordbeveiligde pdf's met behulp van de Aspose.Slides voor .NET API. Aan het einde van deze tutorial beschikt u over de kennis en tools om uw presentaties eenvoudig te beveiligen.
 
@@ -85,11 +78,3 @@ Ja, met een wachtwoord beveiligde pdf's bieden een hogere mate van beveiliging o
 ### Waar kan ik de Aspose.Slides voor .NET API-documentatie vinden?
 
 U kunt de documentatie voor Aspose.Slides voor .NET raadplegen op [hier](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

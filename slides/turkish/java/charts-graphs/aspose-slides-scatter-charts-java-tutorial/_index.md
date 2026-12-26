@@ -46,11 +46,6 @@ url: /tr/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose ile Dağılım Grafiğini Özelleştirme
 
 Bu öğreticide **grafiği nasıl özelleştireceğinizi** keşfedeceksiniz — özellikle bir dağılım grafiğini — güçlü Aspose.Slides for Java kütüphanesini kullanarak. Proje kurulumunu, bir dağılım grafiği oluşturmayı, seri tiplerini ve işaretçileri ayarlamayı ve sonunda sunumu kaydetmeyi adım adım göstereceğiz. Sonunda, programlı olarak profesyonel görünümlü dağılım grafiklerini oluşturabilecek ve her görsel detayı markanıza veya raporlama ihtiyaçlarınıza göre özelleştirebileceksiniz.
@@ -230,17 +225,8 @@ C: Aspose.Slides animasyon efektlerini destekler. `chart.getTimeline().getMainSe
 **Test Edilen:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Create and Customize PowerPoint Charts in Java Using Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [How to Create Bubble Chart in PowerPoint Using Aspose.Slides for Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Create and Customize Charts with Trend Lines in Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

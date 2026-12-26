@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中自訂圖表字體
 ## 掌握簡報設計
 
@@ -140,11 +135,3 @@ pres.Save(outputPath, SaveFormat.Pptx);
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 現在您已經掌握了使用 Aspose.Slides for .NET 在 PowerPoint 中自訂圖表字體的知識，現在是時候應用這些技能並建立引人注目的簡報了！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

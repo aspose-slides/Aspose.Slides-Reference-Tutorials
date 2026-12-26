@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Etkileşimli Yakınlaştırma Çerçeveleri Oluşturun
 
 ## giriiş
@@ -191,11 +186,3 @@ Artık, Python için Aspose.Slides kullanarak yakınlaştırma karelerinin nası
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides) - Yardım alın ve deneyimlerinizi paylaşın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

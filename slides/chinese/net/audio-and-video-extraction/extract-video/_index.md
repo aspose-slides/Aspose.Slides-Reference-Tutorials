@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for .NET 从幻灯片中提取视频
-
 
 Aspose.Slides for .NET 是一个功能强大的库，允许您在 .NET 环境中处理 PowerPoint 演示文稿。它提供的实用功能之一是能够从幻灯片中提取视频。在本分步指南中，我们将向您展示如何使用 Aspose.Slides for .NET 从 PowerPoint 幻灯片中提取视频。
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET 是一个库，它使 .NET 应用程序能够处理 Power
 
 ### 在哪里可以获得 Aspose.Slides for .NET 的支持？
 您可以在 [Aspose.Slides论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

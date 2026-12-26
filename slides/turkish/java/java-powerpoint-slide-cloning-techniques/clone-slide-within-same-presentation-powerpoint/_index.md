@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aynı Sunumda Klon Slayt
 
 ## giriiş
@@ -75,11 +69,3 @@ Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümüne erişmek için ş
 Java için Aspose.Slides'ın belgeleri şu adreste mevcuttur: [Aspose web sitesi](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java'yı nasıl satın alabilirim?
 Java için Aspose.Slides'ı şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

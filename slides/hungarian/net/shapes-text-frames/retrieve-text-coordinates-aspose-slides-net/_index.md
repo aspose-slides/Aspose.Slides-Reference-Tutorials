@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegrész koordinátáinak lekérése az Aspose.Slides .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -170,11 +165,3 @@ V5: Bár az Aspose.Slides robusztus, a nagyon nagy fájlok további optimalizál
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el megvalósítani ezeket a megoldásokat a projektjeiben, és fedezze fel az Aspose.Slides for .NET teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

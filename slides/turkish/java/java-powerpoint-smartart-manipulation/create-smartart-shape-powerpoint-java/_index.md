@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te SmartArt Şekli Oluşturma
 
 ## giriiş
@@ -71,11 +65,3 @@ Evet, Aspose.Slides topluluk forumunu ziyaret edebilirsiniz [Burada](https://for
 ### Satın almadan önce Aspose.Slides for Java'yı deneyebilir miyim?
 Elbette! Java için Aspose.Slides'ın yeteneklerini, ücretsiz deneme sürümünü indirerek keşfedebilirsiniz. [Burada](https://releases.aspose.com/).
 Aspose.Slides ile Java kullanarak dinamik PowerPoint sunumları oluşturun. Gelişmiş görseller için SmartArt şekillerini programatik olarak eklemeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してグラフ データを読み込み、表示する: 包括的なガイド
 
 ## 導入
@@ -149,11 +144,3 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらの手順とリソースを実践することで、Aspose.Slides for .NET を使用した PowerPoint プレゼンテーションでのグラフ操作を習得できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

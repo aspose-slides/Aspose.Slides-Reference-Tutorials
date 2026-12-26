@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania komentarzami w programie PowerPoint za pomocą Aspose.Slides Java
 
 **Efektywne dodawanie i usuwanie komentarzy nadrzędnych w prezentacjach PowerPoint za pomocą Aspose.Slides Java**
@@ -191,11 +186,3 @@ Ten samouczek poprowadził Cię przez dodawanie i usuwanie komentarzy nadrzędny
    - Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) Aby uzyskać wsparcie społeczności lub skontaktować się z działem obsługi klienta, aby uzyskać dalszą pomoc.
 
 ## Zasoby
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

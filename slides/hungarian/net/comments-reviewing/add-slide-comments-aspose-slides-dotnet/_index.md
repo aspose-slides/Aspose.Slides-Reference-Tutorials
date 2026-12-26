@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá diákhoz megjegyzéseket PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Fedezzen fel további forrásokat az Aspose.Slides for .NET ismeretének fejlesz
 - **Vásárlási lehetőségek**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Próbálja ki ingyen](https://releases.aspose.com/slides/net/), [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: Lépj kapcsolatba a közösséggel az [Aspose Support Forums]-on
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

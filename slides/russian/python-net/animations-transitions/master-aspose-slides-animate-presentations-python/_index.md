@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Slides: анимация презентаций PowerPoint на Python
 
 ## Введение
@@ -173,11 +168,3 @@ Aspose.Slides предназначен не только для загрузки
 ### Следующие шаги
 - Экспериментируйте, добавляя анимацию и эффекты к слайдам.
 - Изучите дополнительные возможности Aspose.Slides для улучшения ваших презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

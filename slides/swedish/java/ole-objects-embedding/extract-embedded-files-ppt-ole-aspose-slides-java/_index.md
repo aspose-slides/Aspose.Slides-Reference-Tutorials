@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar inbäddade filer från PowerPoint OLE-objekt med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -177,11 +172,3 @@ A: Även om en gratis provperiod är tillgänglig kräver långvarig användning
 - **Stöd och gemenskap**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11). 
 
 Ge dig ut på din resa idag för att frigöra presentationers fulla potential med Aspose.Slides för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ořezávání a vkládání videí v PowerPointu pomocí Aspose.Slides v Pythonu: Kompletní průvodce
 
 ## Zavedení
@@ -158,11 +153,3 @@ Nyní máte znalosti o ořezávání a vkládání videí do slidů PowerPointu 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ponořte se do toho, prozkoumejte možnosti a vylepšete své prezentace s Aspose.Slides pro Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

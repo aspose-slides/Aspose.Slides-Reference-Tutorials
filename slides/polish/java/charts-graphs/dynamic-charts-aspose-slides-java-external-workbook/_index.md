@@ -66,11 +66,6 @@ url: /pl/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykres w prezentacjach Java przy użyciu Aspose.Slides: łączenie z zewnętrznymi skoroszytami
 
 ## Wprowadzenie
@@ -233,12 +228,3 @@ A5: Zdecydowanie. API działa w trybie head‑less, więc możesz generować lub
 - [Jak utworzyć wykres w Javie z Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides dla Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animowanie wykresów w PowerPoint przy użyciu Aspose.Slides dla Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

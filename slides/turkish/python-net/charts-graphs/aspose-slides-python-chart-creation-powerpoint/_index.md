@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Grafik Oluşturmada Ustalaşma
 
 ## giriiş
@@ -32,7 +27,6 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 ### Gerekli Kütüphaneler
 - **Python için Aspose.Slides**: Bu eğitimi takip edebilmek için 22.10 veya üzeri bir sürüme ihtiyacınız olacak.
   
-
 ### Çevre Kurulum Gereksinimleri
 - Bir Python geliştirme ortamı (3.7+ sürümü önerilir).
 - Python programlamanın temel bilgisi.
@@ -112,11 +106,3 @@ Tablonuzda değişiklik yaptıktan sonra sunumunuzu kaydedin:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

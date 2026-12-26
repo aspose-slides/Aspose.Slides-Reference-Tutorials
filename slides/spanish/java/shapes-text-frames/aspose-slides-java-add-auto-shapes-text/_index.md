@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Cómo añadir autoformas y texto a diapositivas de PowerPoint
 
 ## Introducción
@@ -198,11 +193,3 @@ Explore funciones más avanzadas de Aspose.Slides, como animaciones y transicion
 - **Prueba gratuita:** [Prueba gratuita de Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

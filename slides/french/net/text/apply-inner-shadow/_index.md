@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des présentations PowerPoint avec TextBox dans Aspose.Slides pour .NET
 
 Aspose.Slides pour .NET est une API puissante qui permet aux développeurs de créer, modifier et convertir des présentations PowerPoint sans utiliser Microsoft PowerPoint. Cet exemple montre comment créer une présentation avec une zone de texte personnalisée, appliquer une mise en forme et l'enregistrer au format PPTX.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -42,11 +31,3 @@ Aspose.Slides pour .NET est une API puissante qui permet aux développeurs de cr
 
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

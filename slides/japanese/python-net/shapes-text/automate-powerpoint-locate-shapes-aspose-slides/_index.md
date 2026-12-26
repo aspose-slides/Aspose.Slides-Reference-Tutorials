@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint の自動化: Aspose.Slides for Python を使用してスライド内の図形を検索および操作する
 
 ## 導入
@@ -174,12 +169,3 @@ Aspose.Slides の機能をさらに詳しくご検討いただくには、より
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルは、Python を使って PowerPoint プレゼンテーションを自動化する方法を学ぶためのものです。コーディングを楽しんでください！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

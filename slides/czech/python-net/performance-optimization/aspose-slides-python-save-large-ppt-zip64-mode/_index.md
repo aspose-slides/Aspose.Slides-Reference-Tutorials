@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat velké prezentace v PowerPointu v Pythonu pomocí režimu Aspose.Slides ZIP64
 
 ## Zavedení
@@ -160,11 +155,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - **Podpora:** Zapojte se do diskuse a vyhledejte pomoc [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Využijte sílu Aspose.Slides ve svých projektech v Pythonu ještě dnes a transformujte způsob, jakým pracujete s prezentacemi v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

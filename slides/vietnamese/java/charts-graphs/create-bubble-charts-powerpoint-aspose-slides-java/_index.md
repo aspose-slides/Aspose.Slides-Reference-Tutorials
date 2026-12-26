@@ -72,10 +72,6 @@ url: /vi/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ bong bóng PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -252,11 +248,3 @@ A: Chắc chắn. Bạn có thể tùy chỉnh màu sắc, phông chữ, viền 
 - [Cách Thêm Biểu Đồ vào PowerPoint Sử dụng Aspose.Slides cho Java: Hướng Dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java tạo biểu đồ PowerPoint bằng Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Tạo Biểu Đồ PowerPoint Java – Lưu Bản Trình Bày với Biểu Đồ Sử dụng Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

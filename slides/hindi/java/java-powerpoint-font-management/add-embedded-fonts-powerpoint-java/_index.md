@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में एम्बेडेड फ़ॉन्ट जोड़ें
 
 ## परिचय
@@ -77,11 +71,3 @@ presentation.save(dataDir + "AddEmbeddedFont_out.pptx", SaveFormat.Pptx);
 Aspose.Slides for Java ट्रूटाइप फ़ॉन्ट्स को एम्बेड करने का समर्थन करता है, जो प्रस्तुतियों में आमतौर पर उपयोग किए जाने वाले फ़ॉन्ट्स की एक विस्तृत श्रृंखला को कवर करता है।
 ### क्या मैं Aspose.Slides for Java का उपयोग करके प्रोग्रामेटिक रूप से फ़ॉन्ट एम्बेड कर सकता हूँ?
 हां, जैसा कि इस ट्यूटोरियल में दिखाया गया है, आप Aspose.Slides for Java API का उपयोग करके प्रोग्रामेटिक रूप से फ़ॉन्ट एम्बेड कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

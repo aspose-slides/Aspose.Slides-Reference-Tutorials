@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-vormen maken en animeren met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -34,7 +29,6 @@ Voordat u begint, moet u ervoor zorgen dat u aan de volgende vereisten voldoet:
 ### Vereisten voor omgevingsinstellingen
 - Een ontwikkelomgeving met .NET geïnstalleerd (bijvoorbeeld Visual Studio).
   
-
 ### Kennisvereisten
 - Basiskennis van C# en vertrouwdheid met objectgeoriënteerd programmeren.
 - Het is handig als u enige kennis heeft van het werken met presentaties in PowerPoint.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Sla de presentatie op in een opgegeven pad in PPTX-formaat
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la formattazione del testo nelle tabelle di PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -167,11 +162,3 @@ Scopri altre funzionalità di Aspose.Slides consultando la sua documentazione co
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Fai il primo passo verso la progettazione di presentazioni professionali con Aspose.Slides e porta le tue diapositive di PowerPoint a nuovi livelli!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

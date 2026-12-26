@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównanie tekstu w pionie w programie Java PowerPoint
 
 ## Wstęp
@@ -99,11 +93,3 @@ Aspose.Slides umożliwia generowanie prezentacji zgodnych ze wszystkimi główny
 Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) gdzie znajdziesz kompleksowe przewodniki, odniesienia do interfejsów API i przykłady kodu.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides?
 Aby uzyskać pomoc techniczną i wsparcie społeczności, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

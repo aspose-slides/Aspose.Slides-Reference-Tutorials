@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides för Python: Lägg till och hämta diagramlayout
 
 Visuella element spelar en avgörande roll för att fånga uppmärksamhet och effektivt förmedla information i presentationer. Med Aspose.Slides för Python kan du programmatiskt lägga till sofistikerade diagram i dina bilder och smidigt hämta deras layoutdimensioner. Den här handledningen guidar dig genom att lägga till och hantera diagramlayouter med Aspose.Slides, så att du enkelt kan skapa engagerande presentationer.
@@ -156,11 +151,3 @@ Redo att testa att implementera den här lösningen i dina projekt? Utforska res
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

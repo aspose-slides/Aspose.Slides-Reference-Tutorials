@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceda a los metadatos de una presentación sin contraseña usando Aspose.Slides para .NET
 
 ## Introducción
@@ -158,11 +153,3 @@ Acceder a los metadatos de una presentación sin contraseña con Aspose.Slides p
 - **Prueba gratuita**: [Obtenga su prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de diapositivas de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

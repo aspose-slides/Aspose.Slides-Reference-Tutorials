@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie eine benutzerdefinierte CLSID in PowerPoint mit Aspose.Slides für Java fest
 
 ## Einführung
@@ -148,11 +143,3 @@ A: Überprüfen Sie beim Speichern von Dateien Ihren Dateipfad und Ihre Berechti
 - **Kostenlose Testversion**: [Erste Schritte](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

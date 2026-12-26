@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propojení videa pomocí ovládacího prvku ActiveX v PowerPointu
 
 Propojení videa pomocí ovládacího prvku ActiveX v prezentaci pomocí Aspose.Slides pro .NET
@@ -88,11 +82,3 @@ Velikost propojeného videa může ovlivnit celkovou velikost a výkon vaší pr
 Podle kroků uvedených v této příručce můžete snadno propojit video pomocí ovládacího prvku ActiveX v prezentaci s využitím Aspose.Slides pro .NET. Tato funkce vám umožňuje vytvářet poutavé a interaktivní prezentace, které bezproblémově zahrnují multimediální obsah.
 
 Pro více informací a pokročilé možnosti se můžete podívat na [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

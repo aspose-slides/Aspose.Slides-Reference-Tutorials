@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Bentuk Geometri di Java dengan Aspose.Slides
 ## Perkenalan
 Membuat dan memanipulasi presentasi PowerPoint secara terprogram dapat menjadi aset yang hebat, terutama saat mengotomatiskan pembuatan presentasi atau menyesuaikan slide. Dengan Aspose.Slides untuk Java, menambahkan bentuk yang rumit menjadi mudah dan efisien. Tutorial ini memandu Anda melalui proses menambahkan dan memodifikasi bentuk geometri dalam aplikasi Java Anda.
@@ -130,11 +125,3 @@ Pertimbangkan untuk memproses slide secara berkelompok dan manfaatkan praktik he
 **5. Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**
 Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
 Kami harap tutorial ini bermanfaat bagi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

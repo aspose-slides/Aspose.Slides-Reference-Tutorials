@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 中的 Aspose.Slides 从 PowerPoint 幻灯片中提取视频
 
 ## 介绍
@@ -153,11 +148,3 @@ for shape in presentation.slides[0].shapes:
 - **免费试用**： [免费试用 Aspose](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

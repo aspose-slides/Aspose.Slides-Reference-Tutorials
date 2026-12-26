@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie osadzonymi czcionkami w programie Java PowerPoint
 
 ## Wstęp
@@ -112,11 +106,3 @@ Aspose.Slides dla Java jest kompatybilny z JDK 8 i nowszymi wersjami.
 Zarządzanie osadzonymi czcionkami gwarantuje, że prezentacje będą wyglądać spójnie na różnych urządzeniach i platformach, a także pomaga zmniejszyć rozmiar pliku poprzez usunięcie niepotrzebnych czcionek.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla Java?
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

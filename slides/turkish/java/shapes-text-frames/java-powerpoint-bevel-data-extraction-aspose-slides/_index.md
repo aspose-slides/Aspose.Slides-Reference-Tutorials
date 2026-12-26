@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint Manipülasyonunda Ustalaşma: Aspose.Slides ile Şekil Eğim Verilerini Çıkarma
 
 ## giriiş
@@ -31,7 +26,6 @@ PowerPoint sunumlarıyla çalışırken, eğim özellikleri gibi belirli şekil 
 Bu özelliği uygulamak için şunlara ihtiyacınız olacak:
 - **Java için Aspose.Slides**: PowerPoint dosyalarını yönetmek için özel olarak tasarlanmış güçlü bir kütüphane. Bu eğitimde kullanılan sürüm `25.4` bir ile `jdk16` sınıflandırıcı.
   
-
 ### Çevre Kurulum Gereksinimleri
 
 Makinenizde aşağıdaki ayarların olduğundan emin olun:
@@ -190,11 +184,3 @@ A: Güçlü olsa da, belirli karmaşık efektler veya özel animasyonlar tam ola
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

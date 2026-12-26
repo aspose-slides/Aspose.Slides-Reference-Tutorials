@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PPTX में टेक्स्ट को केंद्र में संरेखित करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -186,11 +181,3 @@ Aspose.Slides के साथ कार्य करते समय मेम�
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ स्लाइड प्रस्तुतियों में महारत हासिल करने की अपनी यात्रा शुरू करें, और अपनी उत्पादकता को बढ़ते हुए देखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

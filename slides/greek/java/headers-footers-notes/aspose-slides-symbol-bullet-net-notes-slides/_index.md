@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε στυλ κουκκίδων συμβόλων σε διαφάνειες σημειώσεων .NET χρησιμοποιώντας το Aspose.Slides για Java
 
 ### Εισαγωγή
@@ -164,11 +159,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα στο [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

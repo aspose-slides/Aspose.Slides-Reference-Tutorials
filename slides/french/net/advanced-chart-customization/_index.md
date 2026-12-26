@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation avancée des graphiques
-
 
 ## Introduction
 
@@ -41,11 +34,3 @@ Apprenez à améliorer vos visualisations de données avec Aspose.Slides pour .N
 Apprenez à créer des courbes de tendance graphiques avec Aspose.Slides pour .NET. Améliorez vos visualisations de données grâce à des instructions étape par étape et des exemples de code.
 ### [Entités et formatage du graphique](./chart-entities/)
 Apprenez à créer et à mettre en forme des graphiques dynamiques dans PowerPoint avec Aspose.Slides pour .NET. Guide étape par étape avec code source.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

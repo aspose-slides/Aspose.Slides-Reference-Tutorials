@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade stycke- och teckensnittsegenskaper i Java PowerPoint
 
 ## Introduktion
@@ -43,11 +37,3 @@ Lär dig hur du lägger till anpassade bildpunkter i PowerPoint-bilder med Aspos
 Lär dig hur du får delrektangeln i PowerPoint med Aspose.Slides för Java med den här detaljerade steg-för-steg-handledningen. Perfekt för Java-utvecklare.
 ### [Rendera med reservteckensnitt i Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Lär dig hur du renderar text med reservteckensnitt i Java PowerPoint-presentationer med hjälp av Aspose.Slides. Följ den här steg-för-steg-guiden för en smidig implementering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

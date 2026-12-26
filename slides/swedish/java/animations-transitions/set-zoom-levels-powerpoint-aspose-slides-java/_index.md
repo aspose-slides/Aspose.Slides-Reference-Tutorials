@@ -66,10 +66,6 @@ url: /sv/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in bildzoom i PowerPoint med Aspose.Slides för Java – guide
 
 ## Introduktion
@@ -255,10 +251,3 @@ Utforska dessa resurser för att fördjupa din förståelse och förbättra dina
 - [Hur man ändrar bildmastervy i PowerPoint programatiskt med Aspose.Slides för Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Skapa miniatyrbilder av PowerPoint‑bildanteckningar med Aspose.Slides för Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Hur man konverterar en PowerPoint‑bild till PDF med anteckningar med Aspose.Slides för Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

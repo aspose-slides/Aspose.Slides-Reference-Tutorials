@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Kommentaren und Überprüfungsfunktionen für Aspose.Slides .NET
 
 Unsere Tutorials zu Kommentaren und Überprüfungen zeigen Ihnen, wie Sie mit Aspose.Slides für .NET kollaborative Funktionen in PowerPoint-Dokumenten implementieren. Diese Schritt-für-Schritt-Anleitungen behandeln das Erstellen und Verwalten von Kommentaren, die Implementierung von Überprüfungs-Workflows, die Steuerung der Kommentarsichtbarkeit und die programmgesteuerte Arbeit mit Markup-Funktionen. Jedes Tutorial enthält praktische C#-Codebeispiele, die zeigen, wie Sie Ihre Präsentationen mit kollaborativen Anmerkungsfunktionen verbessern und so Team-Überprüfungsprozesse unterstützen.
@@ -41,11 +36,3 @@ Erfahren Sie, wie Sie Präsentationskommentare mit Aspose.Slides für .NET nahtl
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

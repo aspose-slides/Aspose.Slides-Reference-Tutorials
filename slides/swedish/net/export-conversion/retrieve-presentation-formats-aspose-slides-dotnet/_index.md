@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du presentationsfilformat med Aspose.Slides för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -183,11 +178,3 @@ Du har nu lärt dig hur du använder Aspose.Slides för .NET för att hämta fil
 - **Stöd**: [Aspose Forum - Bilder](https://forum.aspose.com/c/slides/11) 
 
 Ge dig ut på din resa med Aspose.Slides och frigör potentialen hos automatiserad presentationshantering i .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

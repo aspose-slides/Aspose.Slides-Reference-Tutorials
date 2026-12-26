@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompresuj czcionki PowerPoint za pomocą Aspose.Slides Java, aby uzyskać mniejsze rozmiary plików
 
 ## Wstęp
@@ -167,11 +162,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak kompresować osa
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Gotowy do wdrożenia tego rozwiązania w swoich prezentacjach? Zanurz się w Aspose.Slides for Java i odkryj pełen potencjał automatycznej kompresji czcionek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

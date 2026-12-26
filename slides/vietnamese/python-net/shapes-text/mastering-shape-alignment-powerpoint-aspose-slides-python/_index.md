@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Căn chỉnh hình dạng chính trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -236,11 +231,3 @@ A: Có, bạn có thể căn chỉnh các hình dạng theo chiều dọc hoặc
 
 **Câu hỏi 3: Có phiên bản miễn phí không?**
 A: Aspose.Slides cung cấp giấy phép dùng thử miễn phí để khám phá các tính năng của nó. Để sử dụng lâu dài, nên mua giấy phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

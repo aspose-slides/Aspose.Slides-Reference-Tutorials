@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les polices en gras dans les graphiques PowerPoint avec Aspose.Slides Java : un guide complet
 
 ## Introduction
@@ -129,11 +124,3 @@ Enfin, enregistrez votre présentation avec les modifications appliquées.
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

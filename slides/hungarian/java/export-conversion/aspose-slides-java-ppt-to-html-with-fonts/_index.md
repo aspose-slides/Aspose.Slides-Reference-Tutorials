@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PPT-t HTML-be beágyazott betűtípusokkal az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -182,11 +177,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a projektjeidben még ma
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás és próba**: Vásárlási lehetőségek elérése és ingyenes próbaverzió indítása a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/).
 - **Támogatási fórum**Csatlakozz az Aspose közösséghez kérdésekért és támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

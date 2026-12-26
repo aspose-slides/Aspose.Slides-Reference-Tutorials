@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python 開発者向け Aspose.Slides を使用した PowerPoint の箇条書きの塗りつぶし書式抽出の習得
 
 ## 導入
@@ -171,11 +166,3 @@ A4: もちろんです。Aspose.Slides では、必要に応じて箇条書き�
 
 **Q5: この方法で処理できるスライドの数に制限はありますか?**
 A5: 実際の制限は、特に大規模なプレゼンテーションの場合、システム メモリとパフォーマンスによって異なります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

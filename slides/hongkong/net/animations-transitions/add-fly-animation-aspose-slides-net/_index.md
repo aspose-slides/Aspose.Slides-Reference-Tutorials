@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 為段落加上「飛行」動畫效果
 ## 介紹
 無論您是在提出想法還是發表主題演講，創建引人入勝的簡報都至關重要。吸引觀眾的一種方法是使用動態動畫，例如 PowerPoint 中的「飛行」效果。本教學將指導您使用 Aspose.Slides for .NET 將此動畫新增至投影片中的特定段落。
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您的理解並最大限度地發揮 Aspose.Slides 在您的專案中的潛力。祝動畫製作愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

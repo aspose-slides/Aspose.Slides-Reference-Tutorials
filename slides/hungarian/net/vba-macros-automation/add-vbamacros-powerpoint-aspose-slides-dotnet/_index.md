@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA makrók hozzáadása PowerPointhoz az Aspose.Slides .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Az útmutató követésével megtanultad, hogyan adhatsz hozzá VBA-makrókat eg
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az útmutató felkészít arra, hogyan integrálhatsz hatékonyan VBA-makrókat PowerPoint-bemutatókba az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

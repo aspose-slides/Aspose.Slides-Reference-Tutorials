@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spridda diagram i Java-presentationer
-
 
 ## Introduktion till spridda diagram i Aspose.Slides för Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Utforska gärna fler anpassningsalternativ i dokumentationen för Aspose.Slides för Java.
 
 Kom ihåg att byta ut `"Your Document Directory"` med den faktiska sökvägen där du vill spara presentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص تسميات مخططات PowerPoint باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -170,11 +165,3 @@ using Aspose.Slides.Charts;
 - **يدعم**:للحصول على مساعدة إضافية، انضم إلى المناقشات في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
 
 ابدأ رحلتك لإنشاء عروض تقديمية ديناميكية وجذابة بصريًا اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

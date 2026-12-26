@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 为段落添加“飞行”动画效果
 ## 介绍
 无论您是在推销创意还是发表主题演讲，创建引人入胜的演示文稿都至关重要。吸引观众的一种方法是使用动态动画，例如 PowerPoint 中的“飞翔”效果。本教程将指导您使用 Aspose.Slides for .NET 将此动画添加到幻灯片中的特定段落。
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **支持论坛**： [提出问题](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您的理解，并在您的项目中最大限度地发挥 Aspose.Slides 的潜力。祝您动画制作愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in bakgrund för huvudbild med Aspose.Slides för Java
 
 ## Introduktion
@@ -170,11 +165,3 @@ Redo att höja din presentationsförmåga? Börja implementera dessa steg idag!
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa Aspose.Slides [här](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens:** Ansök om en tillfällig licens från [Aspose-licensiering](https://purchase.aspose.com/temporary-license/).
 - **Supportforum:** Gå med i gemenskapen för stöd på [Aspose-stöd](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

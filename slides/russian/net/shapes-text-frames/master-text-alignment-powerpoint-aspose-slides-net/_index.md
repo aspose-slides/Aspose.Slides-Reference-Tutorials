@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер выравнивания текста в таблицах PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 - **Форум поддержки**: [Помощь сообществу Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы уже на пути к освоению выравнивания текста в таблицах PowerPoint с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

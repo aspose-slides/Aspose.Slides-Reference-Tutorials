@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java プレゼンテーションでのフォント置換の習得
 
 ## 導入
@@ -180,11 +175,3 @@ A5: 無料トライアルでは、透かしの追加やファイルサイズの�
 - **無料トライアル**： [ここから始めましょう](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [リクエスト1](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

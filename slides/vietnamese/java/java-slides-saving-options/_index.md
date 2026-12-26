@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn lưu Java Slides
-
-
 
 Trong thế giới thuyết trình động, Java đã nổi lên như một ngôn ngữ đa năng, cung cấp vô số công cụ và thư viện để nâng cao trình chiếu của bạn. Khi nói đến việc quản lý và tùy chỉnh slide, Aspose.Slides for Java nổi bật như một giải pháp mạnh mẽ. Trong bài viết này, chúng ta sẽ đi sâu vào lĩnh vực thú vị của các tùy chọn lưu Java Slides bằng Aspose.Slides for Java.
 
@@ -54,11 +46,3 @@ Tìm hiểu cách thiết lập các kiểu xem được xác định trước t
 Tìm hiểu cách lưu bản trình bày PowerPoint dưới dạng chỉ đọc trong Java bằng Aspose.Slides. Bảo vệ nội dung của bạn bằng hướng dẫn từng bước và ví dụ về mã.
 ### [Lưu Thuộc tính trong Java Slides](./save-properties-in-java-slides/)
 Tối ưu hóa bài thuyết trình PowerPoint của bạn với Aspose.Slides for Java. Tìm hiểu cách thiết lập thuộc tính, vô hiệu hóa mã hóa, thêm bảo vệ bằng mật khẩu và lưu dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

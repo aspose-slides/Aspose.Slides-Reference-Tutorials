@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be nyelvet PowerPoint alakzatokban az Aspose.Slides for .NET használatával
 
 digitális prezentációk világában kihívást jelenthet biztosítani, hogy a tartalom különböző nyelveken is hozzáférhető és helyesen formázott legyen. Az Aspose.Slides for .NET segítségével könnyedén beállíthatja a nyelvi attribútumokat a PowerPoint diák alakzatain belüli szöveghez. Ez a funkció különösen hasznos többnyelvű dokumentumok készítésekor vagy a globális kommunikáció egységességének biztosításakor.
@@ -108,11 +103,3 @@ Végül mentse el a prezentációt a megadott elérési útra:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

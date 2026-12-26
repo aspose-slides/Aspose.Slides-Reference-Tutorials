@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでメディアファイルを含むプレゼンテーション全体をHTMLに変換する
-
 
 ## Javaスライドでメディアファイルを含むプレゼンテーション全体をHTMLに変換する方法の紹介
 
@@ -133,11 +126,3 @@ Aspose.Slides for Javaをインストールするには、ダウンロードペ�
 ### 変換された HTML プレゼンテーションにアクセスするにはどうすればよいでしょうか?
 
 変換が完了したら、指定されたファイルを見つけてHTMLプレゼンテーションにアクセスできます。 `htmlDocumentFileName` 変数。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

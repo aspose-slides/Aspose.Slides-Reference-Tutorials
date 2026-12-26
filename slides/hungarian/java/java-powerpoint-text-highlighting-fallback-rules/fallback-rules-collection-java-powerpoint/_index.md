@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalék szabályok gyűjteménye Java PowerPointban
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Igen, letölthetsz egy ingyenes próbaverziót [itt](https://releases.aspose.com
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides-hoz Java-ban?
 Támogatásért látogassa meg az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide vào Phần được chỉ định trong Bài thuyết trình
-
 
 Trong thế giới thuyết trình động, Aspose.Slides for .NET là công cụ đáng tin cậy dành cho các nhà phát triển. Cho dù bạn đang tạo các trình chiếu hấp dẫn hay tự động hóa thao tác slide, Aspose.Slides for .NET đều cung cấp một nền tảng mạnh mẽ để hợp lý hóa các dự án thuyết trình của bạn. Trong hướng dẫn này, chúng ta sẽ đi sâu vào quy trình sao chép các slide trong một phần được chỉ định của bản trình bày. Hướng dẫn từng bước này sẽ giúp bạn hiểu các điều kiện tiên quyết, nhập không gian tên và nắm vững quy trình.
 
@@ -117,11 +110,3 @@ Nếu bạn cần giấy phép tạm thời cho một dự án cụ thể, hãy 
 ### 5. Tôi có thể tìm kiếm sự trợ giúp và hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 
 Đối với bất kỳ câu hỏi hoặc vấn đề nào, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Slides cho .NET](https://forum.aspose.com/). Cộng đồng và các chuyên gia ở đó có thể hỗ trợ bạn giải đáp thắc mắc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

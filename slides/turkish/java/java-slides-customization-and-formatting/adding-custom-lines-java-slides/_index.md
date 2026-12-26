@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Özel Satırların Eklenmesi
-
 
 ## Java Slaytlarında Özel Satır Eklemeye Giriş
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Çizgi kalınlığını 2 noktaya ayarlay�
 ### Bir slayda birden fazla satır eklemek mümkün müdür?
 
 Evet, bu eğitimde belirtilen adımları tekrarlayarak bir slayda birden fazla satır ekleyebilirsiniz. Her satır bağımsız olarak özelleştirilebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

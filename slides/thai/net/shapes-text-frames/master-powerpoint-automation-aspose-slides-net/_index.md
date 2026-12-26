@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง PowerPoint อัตโนมัติด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ Aspose.Slides สำหรับ .NET สามารถบูรณาการ
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการทำงานอัตโนมัติของ PowerPoint ด้วย Aspose.Slides .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

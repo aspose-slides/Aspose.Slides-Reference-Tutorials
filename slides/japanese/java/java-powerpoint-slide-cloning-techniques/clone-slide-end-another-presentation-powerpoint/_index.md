@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 別のプレゼンテーションの最後にスライドを複製する
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slides for Javaは商用製品ですが、無料トライアル版をダ�
 いいえ、ライブラリをダウンロードしたら、使用するためにインターネット接続は必要ありません。
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 Asposeコミュニティフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

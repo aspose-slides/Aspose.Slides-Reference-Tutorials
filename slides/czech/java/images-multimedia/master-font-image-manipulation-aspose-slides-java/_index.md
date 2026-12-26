@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s písmy a obrázky v PowerPointu s Aspose.Slides pro Javu
 
 V dnešní digitální době je vytváření vizuálně poutavých prezentací klíčové pro efektivní komunikaci. Jednou z častých výzev je práce s nedostupnými fonty nebo efektivní extrakce obrázků ze slajdů. Tento tutoriál vás provede nahrazováním fontů a extrakcí obrázků pomocí **Aspose.Slides pro Javu**, čímž zajistíte, že vaše prezentace budou profesionální a propracované.
@@ -185,11 +180,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně nahrazovat písma
 - [Stáhnout](https://releases.aspose.com/slides/java/)
 - [Nákup](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

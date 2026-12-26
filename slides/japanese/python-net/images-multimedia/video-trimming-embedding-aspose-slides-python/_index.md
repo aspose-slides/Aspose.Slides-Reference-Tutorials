@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用して PowerPoint でビデオをトリミングして埋め込む: 完全ガイド
 
 ## 導入
@@ -158,11 +153,3 @@ Aspose.Slides for Python を使用して、ビデオをトリミングして Pow
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python をぜひ活用し、可能性を探り、プレゼンテーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

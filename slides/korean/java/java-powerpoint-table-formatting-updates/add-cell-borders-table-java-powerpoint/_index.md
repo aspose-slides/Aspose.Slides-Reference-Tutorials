@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 표에 셀 테두리 추가
 
 ## 소개
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 네, 슬라이드를 반복하면서 각 슬라이드에 표 생성 논리를 적용하여 프로세스를 자동화할 수 있습니다.
 ### Aspose.Slides는 어떤 파일 형식을 지원하나요?
 Aspose.Slides는 PPT, PPTX, PDF 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

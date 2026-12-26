@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar ke Slide PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan canggih untuk membuat dan memodifikasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara memuat gambar eksternal dan menambahkannya ke slide presentasi sebagai bingkai gambar - persyaratan umum saat membuat laporan, membuat templat, atau membangun presentasi secara dinamis dari sumber data.
@@ -19,11 +13,6 @@ Kode di bawah ini menangani semuanya mulai dari membuat presentasi baru hingga m
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET menggunakan salah satu metode berikut:
@@ -41,11 +30,3 @@ Kode di bawah ini menangani semuanya mulai dari membuat presentasi baru hingga m
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

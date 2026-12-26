@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Düzen Modunu Ayarlama
-
 
 ## Java Slaytlarında Düzen Modunu Ayarlamaya Giriş
 
@@ -103,11 +96,3 @@ Evet, slayt içindeki grafiğin konumunu ve boyutunu, `setX`, `setY`, `setWidth`
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Java için Aspose.Slides hakkında daha fazla bilgiyi şu adreste bulabilirsiniz: [belgeleme](https://reference.aspose.com/slides/java/)Java'da slaytlar ve grafiklerle etkili bir şekilde çalışmanıza yardımcı olacak ayrıntılı API referansları ve örnekler içerir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

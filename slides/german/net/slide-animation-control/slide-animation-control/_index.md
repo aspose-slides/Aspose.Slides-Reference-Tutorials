@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master-Folienanimationen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -85,11 +79,3 @@ Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) fü
 Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo kann ich Aspose.Slides für .NET kaufen?
 Kaufen Sie die Bibliothek [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

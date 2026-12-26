@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPT إلى PPTX في Python باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -113,11 +108,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_ppt_out.pptx", slide
 - **التوثيق**:استكشف الأدلة التفصيلية في [توثيق شرائح Aspose](https://reference.aspose.com/slides/python-net/).
 - **تحميل**:احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/slides/python-net/).
 - **الشراء والترخيص**:يمكن العثور على مزيد من المعلومات حول شراء أو الحصول على ترخيص مؤقت على [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

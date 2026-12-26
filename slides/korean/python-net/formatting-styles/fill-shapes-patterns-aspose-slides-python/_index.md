@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides에서 패턴으로 모양 채우기
 
 패턴을 사용하여 모양을 채워 프레젠테이션을 향상시키는 방법에 대한 완전한 가이드에 오신 것을 환영합니다. **Python용 Aspose.Slides**! 숙련된 개발자든 프레젠테이션 자동화를 처음 접하는 분이든, 이 튜토리얼을 통해 프로세스의 각 단계를 안내해 드립니다. 시각적으로 매력적인 슬라이드를 손쉽게 만드는 방법을 알아보세요.
@@ -151,11 +146,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 얻으려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 자료를 살펴보며 Python용 Aspose.Slides에 대한 이해를 높이고, 추가 도움이 필요하면 커뮤니티 포럼에 참여하세요. 멋진 프레젠테이션을 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

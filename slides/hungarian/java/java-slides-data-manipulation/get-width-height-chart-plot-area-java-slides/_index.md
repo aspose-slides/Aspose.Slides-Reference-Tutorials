@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szélesség és magasság lekérése a diagramterületről Java diákban
-
 
 ## Bevezetés
 
@@ -117,12 +110,3 @@ Igen, az Aspose.Slides for Java egy hatékony könyvtár PowerPoint-feladatok au
 ### Hogyan tudhatok meg többet az Aspose.Slides Java-hoz készült verziójáról?
 
 Bőséges dokumentációt és példákat találsz az Aspose.Slides for Java dokumentációs oldalán. [itt](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

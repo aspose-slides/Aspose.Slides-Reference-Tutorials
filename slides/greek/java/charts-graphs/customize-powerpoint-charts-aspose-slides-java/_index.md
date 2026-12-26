@@ -63,10 +63,6 @@ url: /el/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε προσαρμοσμένες γραμμές σε ένα γράφημα Aspose Slides σε Java
 
 ## Εισαγωγή
@@ -251,10 +247,3 @@ A5: Η δοκιμαστική άδεια μπορεί να προσθέσει υ
 - [Δημιουργία προσαρμοσμένων γραμμών τάσης σε γραφήματα Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Πώς να επεξεργαστείτε δεδομένα γραφήματος PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Πώς να περιστρέψετε τους τίτλους αξόνων γραφήματος στο PowerPoint χρησιμοποιώντας Aspose.Slides για Java: Οδηγός βήμα-βήμα](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Python 将图表轴比例设置为“无”
 ## 介绍
 创建美观的图表通常需要微调其轴刻度。本教程演示了如何将横轴主单位刻度设置为 `NONE` 使用 Python 中的 Aspose.Slides 制作图表，非常适合在演示文稿中自定义数据可视化。
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

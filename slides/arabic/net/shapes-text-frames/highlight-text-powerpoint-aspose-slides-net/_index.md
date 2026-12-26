@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تمييز النص في PowerPoint باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -139,11 +134,3 @@ textFrame.HighlightText("title", new Color(173, 216, 230)); // اللون الأ
 - **نسخة تجريبية مجانية**:جرب الميزات عن طريق التنزيل من [موقع الإصدارات](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:تأمين ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات على [منتديات أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

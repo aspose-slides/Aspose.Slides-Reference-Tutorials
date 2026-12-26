@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Efek After-Animation di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -191,11 +186,3 @@ A1: Instal melalui pip menggunakan `pip install aspose.slides`.
 
 **Q2: Dapatkah saya mengubah efek animasi pada semua slide sekaligus?**
 A2: Ya, Anda dapat menerapkan perubahan pada beberapa slide dengan mengulangi setiap slide dalam presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं को कुशलतापूर्वक अपडेट करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल .NET में Aspose.Slides का उपयोग करके PowerPoint तालिकाओं को अद्यतन करने के लिए एक व्यापक गाइड प्रदान करता है, जिससे यह सुनिश्चित होता है कि आप अपनी प्रस्तुति सामग्री को कुशलतापूर्वक प्रबंधित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -82,11 +82,6 @@ url: /it/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungi grafico a torta PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -241,17 +236,8 @@ A: Consulta la documentazione ufficiale [Aspose.Slides Documentation](https://re
 **Testato con:** Aspose.Slides per Java 25.4 (classificatore JDK 16)  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come aggiungere grafici a PowerPoint usando Aspose.Slides per Java: Guida passo passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animare grafici PowerPoint usando Aspose.Slides per Java – Guida passo passo](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Creare e convalidare layout di grafici in PowerPoint usando Aspose.Slides per Java | Guida SEO ottimizzata](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

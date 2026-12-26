@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Originele lettertypen behouden - Presentatie naar HTML converteren
-
 
 In deze uitgebreide handleiding leiden we je door het proces van het behouden van originele lettertypen bij het converteren van een presentatie naar HTML met Aspose.Slides voor .NET. We voorzien je van de benodigde C#-broncode en leggen elke stap in detail uit. Aan het einde van deze tutorial kun je ervoor zorgen dat de lettertypen in je geconverteerde HTML-document trouw blijven aan de originele presentatie.
 
@@ -106,12 +99,3 @@ Aspose.Slides voor .NET richt zich voornamelijk op PowerPoint-presentaties. Voor
 ### V5: Waar kan ik aanvullende informatie en ondersteuning krijgen?
 
 Meer documentatie, tutorials en ondersteuning vindt u op de Aspose-website. Bezoek [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde informatie.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

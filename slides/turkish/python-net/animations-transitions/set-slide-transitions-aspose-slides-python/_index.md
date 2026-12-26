@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ile Aspose.Slides Kullanarak Slayt Geçiş Efektleri Nasıl Ayarlanır
 
 ## giriiş
@@ -148,11 +143,3 @@ A: Ortamınızın doğru şekilde ayarlandığından emin olun ve ayrıntılı s
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट पाई चार्ट बनाएं
 
 **वर्ग:** चार्ट और ग्राफ़
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - "पायथन के लिए Aspose.Slides"
 - "पावरपॉइंट पाई चार्ट"
 - "पायथन पावरपॉइंट चार्ट"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

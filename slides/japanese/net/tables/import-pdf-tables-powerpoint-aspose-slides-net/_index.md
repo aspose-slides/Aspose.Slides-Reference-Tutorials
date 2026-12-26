@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PDF テーブルを PowerPoint に効率的にインポートする
 
 ## 導入
@@ -159,11 +154,3 @@ Aspose.Slides for .NET を使用して、表を含むPDFをPowerPointにイン�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ PDF から PowerPoint への変換を自動化し、生産性の向上を直接体験してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

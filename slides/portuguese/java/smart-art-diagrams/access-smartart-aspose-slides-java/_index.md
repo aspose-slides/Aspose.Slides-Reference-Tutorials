@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como acessar e manipular formas SmartArt em uma apresentação usando Aspose.Slides para Java
 ## Introdução
 Deseja manipular e acessar formas SmartArt em suas apresentações do PowerPoint programaticamente usando Java? Com as ferramentas certas, você pode identificar e interagir facilmente com esses elementos gráficos, aprimorando a funcionalidade e o apelo estético dos seus slides. Este guia demonstrará como utilizar o Aspose.Slides para Java para realizar essa tarefa com eficiência.
@@ -140,11 +135,3 @@ Os próximos passos podem incluir explorar mais recursos oferecidos pelo Aspose.
 - **Teste gratuito:** https://releases.aspose.com/slides/java/
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
 - **Apoiar:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ căn chỉnh văn bản theo chiều dọc trong bảng PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ A5: Luôn quản lý tài nguyên hiệu quả và tận dụng diễn đàn c�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình hấp dẫn với Aspose.Slides for Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

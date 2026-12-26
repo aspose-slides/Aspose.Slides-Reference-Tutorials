@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc chỉnh sửa khung văn bản trong PowerPoint với Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn đã bao giờ phải đối mặt với thách thức điều chỉnh khung văn bản trong bản trình bày PowerPoint theo chương trình chưa? Cho dù tự động tạo báo cáo hay tùy chỉnh mẫu, thao tác bản trình bày có thể tiết kiệm thời gian và nâng cao hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho .NET** để tải tệp PowerPoint và điều chỉnh thuộc tính khung văn bản một cách liền mạch.
@@ -120,11 +115,3 @@ Hãy cân nhắc tìm hiểu sâu hơn về Aspose.Slides để khám phá nhi�
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

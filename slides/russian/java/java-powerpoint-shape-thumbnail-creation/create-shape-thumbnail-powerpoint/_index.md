@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать миниатюру фигуры в PowerPoint
 
 ## Введение
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 Конечно! Вы можете загрузить бесплатную пробную версию Aspose.Slides с [здесь](https://releases.aspose.com/) для оценки его характеристик и возможностей.
 ### Где я могу найти поддержку Aspose.Slides?
 Если у вас есть вопросы или вам нужна помощь с Aspose.Slides, вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за поддержку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

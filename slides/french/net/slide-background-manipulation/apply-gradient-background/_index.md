@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer un arrière-plan dégradé à une diapositive
-
 
 Dans le monde de la conception de présentations, créer des diapositives visuellement percutantes est essentiel pour captiver votre public. Une solution consiste à appliquer un arrière-plan dégradé à vos diapositives. Aspose.Slides pour .NET simplifie cette tâche et vous permet de créer des présentations professionnelles. Dans ce guide étape par étape, nous vous expliquerons comment appliquer un arrière-plan dégradé à une diapositive avec Aspose.Slides pour .NET.
 
@@ -107,12 +100,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](h
 
 ### Quelles autres fonctionnalités Aspose.Slides pour .NET offre-t-il pour la conception de présentations ?
 Aspose.Slides pour .NET offre une large gamme de fonctionnalités, notamment la création, l'édition et la manipulation de diapositives, la gestion de graphiques et de tableaux et l'exportation vers divers formats.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

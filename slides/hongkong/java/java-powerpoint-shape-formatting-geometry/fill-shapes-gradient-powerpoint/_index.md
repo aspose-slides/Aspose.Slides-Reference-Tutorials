@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中使用漸層填滿形狀
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Slides for Java 是一個強大的 API，用於以程式設計方式建�
 如需支持，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
 ### 在哪裡可以下載最新版本的 Aspose.Slides for Java？
 您可以從 [Aspose.Slides下載頁面](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

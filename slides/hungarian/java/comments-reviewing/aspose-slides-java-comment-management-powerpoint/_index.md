@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A hozzászóláskezelés elsajátítása PowerPointban az Aspose.Slides Java segítségével
 
 **Szülő megjegyzések hatékony hozzáadása és eltávolítása PowerPoint-bemutatókban az Aspose.Slides Java használatával**
@@ -191,11 +186,3 @@ Ez az oktatóanyag végigvezetett a PowerPoint-bemutatókban a szülőmegjegyzé
    - Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy további segítségért forduljon az ügyfélszolgálatukhoz.
 
 ## Erőforrás
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

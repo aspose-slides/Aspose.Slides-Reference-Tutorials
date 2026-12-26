@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng hình ảnh Blob vào PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Aspose.Slides cho các bản phát hành .NET](https://releases.aspose.com/slides/net/)
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

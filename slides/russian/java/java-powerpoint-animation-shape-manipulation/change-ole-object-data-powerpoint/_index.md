@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение данных объекта OLE в PowerPoint
 
 ## Введение
@@ -108,11 +102,3 @@ if (ole != null) {
 Да, вы можете получить [бесплатная пробная версия](https://releases.aspose.com/) для тестирования возможностей Aspose.Slides.
 ### Где я могу найти документацию по Aspose.Slides?
 Подробную документацию вы можете найти на [Страница документации Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rumus Sel Data Bagan di Slide Java
-
 
 ## Pengenalan Rumus Sel Data Bagan di Aspose.Slides untuk Java
 
@@ -130,11 +123,3 @@ Ya, Anda dapat menggunakan berbagai jenis rumus, termasuk operasi matematika, fu
 ### Bagaimana cara mengubah jenis grafik?
 
 Anda dapat mengubah jenis grafik dengan menggunakan `setChartType` metode pada `IChart` objek dan menentukan yang diinginkan `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

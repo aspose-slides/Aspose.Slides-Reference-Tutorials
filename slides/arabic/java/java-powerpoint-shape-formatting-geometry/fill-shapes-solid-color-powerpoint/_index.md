@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء الأشكال بلون ثابت في PowerPoint
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Slides for Java هي مكتبة فعّالة للعمل مع عروض Pow
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [موقع Aspose](https://releases.aspose.com/).
 ### أين يمكنني العثور على مزيد من الوثائق والدعم؟
 تتوفر وثائق مفصلة على [موقع Aspose](https://reference.aspose.com/slides/java/)ويمكنك طلب الدعم على [منتديات Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

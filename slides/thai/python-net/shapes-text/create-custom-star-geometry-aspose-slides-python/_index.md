@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างเรขาคณิตดาวแบบกำหนดเองใน Python โดยใช้ Aspose.Slides สำหรับการนำเสนอ
 
 ## การแนะนำ
@@ -203,11 +198,3 @@ def create_presentation_with_custom_shape():
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 พร้อมที่จะลองสร้างรูปทรงเรขาคณิตแบบกำหนดเองในงานนำเสนอของคุณหรือยัง เริ่มต้นวันนี้ด้วย Aspose.Slides สำหรับ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

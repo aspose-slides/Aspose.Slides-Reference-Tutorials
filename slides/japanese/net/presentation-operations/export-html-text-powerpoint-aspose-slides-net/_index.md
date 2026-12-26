@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint スライドから HTML テキストをエクスポートする方法
 
 ## 導入
@@ -168,11 +163,3 @@ A: 元のプレゼンテーションのテキストの書式とスタイル設�
 - **サポートフォーラム**： [質問する](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides の理解と活用方法を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

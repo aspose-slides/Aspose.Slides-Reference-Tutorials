@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bingkai Audio ke Slide Presentasi menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -71,11 +65,3 @@ Ya, Anda dapat menjelajahi fitur Aspose.Slides untuk .NET dengan [uji coba grati
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mencari bantuan dan terlibat dengan masyarakat.
 ### Bagaimana cara membeli Aspose.Slides untuk .NET?
 Anda dapat membeli perpustakaan dari [Toko Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

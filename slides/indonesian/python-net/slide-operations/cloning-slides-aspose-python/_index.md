@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengkloning Slide di Seluruh Bagian Menggunakan Aspose.Slides untuk Python: Panduan Lengkap
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A5: Mendukung berbagai format termasuk PPTX, PDF, dan format gambar seperti PNG 
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
 
 Untuk bantuan lebih lanjut, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

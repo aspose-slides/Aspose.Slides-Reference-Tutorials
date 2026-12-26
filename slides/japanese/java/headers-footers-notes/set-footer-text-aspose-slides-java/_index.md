@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーションにフッターテキストを実装する方法
 
 今日の競争の激しいビジネス環境において、プロフェッショナルなプレゼンテーションを作成することは不可欠です。ブランド化されたフッターは、連絡先情報やセッションノートなどを掲載することで、プレゼンテーションの質を高めることができます。Javaを使用してAspose.Slidesでこのプロセスを自動化すれば、フッターの設定はかつてないほど簡単になります。このチュートリアルでは、Aspose.Slides for Javaの「フッターテキストの設定」機能を実装する方法を説明します。
@@ -184,11 +179,3 @@ A5: 包括的な [Aspose.Slides ドキュメント](https://reference。aspose.c
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 ここまでの知識を身に付けたので、今日からプレゼンテーションのフッターの設定を始めてみませんか？コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

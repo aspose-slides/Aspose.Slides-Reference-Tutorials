@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ صورة نقطية مخصصة في SmartArt باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استغل قوة Aspose.Slides لـ .NET لإنشاء عروض تقديمية مميزة وإيصال رسالتك بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

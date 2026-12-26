@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PPTX en HTML5 avec animations à l'aide d'Aspose.Slides en Java
 
 ## Introduction
@@ -174,11 +169,3 @@ Prêt à l'essayer ? Lancez-vous et transformez vos présentations dès aujourd'
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Explorez ces ressources pour poursuivre votre apprentissage d'Aspose.Slides et de Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

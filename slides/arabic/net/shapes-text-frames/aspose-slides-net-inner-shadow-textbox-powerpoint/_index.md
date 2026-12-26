@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مربع نص بظل داخلي باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -174,11 +169,3 @@ class Program
 - **منتدى الدعم**: [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإنشاء عروض تقديمية رائعة بتأثيرات بصرية مُحسّنة باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

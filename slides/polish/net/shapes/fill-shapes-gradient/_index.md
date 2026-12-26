@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kształtów eliptycznych wypełnionych gradientem w programie PowerPoint za pomocą Aspose.Slides
 
 Ten przykład pokazuje, jak programowo utworzyć prezentację PowerPoint zawierającą kształt elipsy z niestandardowym efektem wypełnienia gradientowego. Kod tworzy nową prezentację, dodaje elipsę do pierwszego slajdu i stosuje liniowe wypełnienie gradientowe z czerwonymi i fioletowymi punktami koloru. Aspose.Slides dla .NET zapewnia kompleksowe API do tworzenia i manipulowania prezentacjami PowerPoint z precyzyjną kontrolą nad kształtami, formatowaniem i efektami.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla .NET, korzystając z jednej z poniższych metod:
@@ -39,11 +28,3 @@ Ten przykład pokazuje, jak programowo utworzyć prezentację PowerPoint zawiera
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

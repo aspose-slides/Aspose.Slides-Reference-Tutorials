@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázott ellipszis létrehozása PowerPointban
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Igen, az Aspose.Slides egy kereskedelmi termék, és a teljes funkcionalitás el
 Részletes dokumentációt az Aspose.Slides for Java oldalon találsz. [dokumentációs oldal](https://reference.aspose.com/slides/java/).
 ### Van támogatás az Aspose.Slides-hez?
 Igen, az Aspose támogatást nyújt a következőn keresztül: [fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

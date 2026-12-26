@@ -62,10 +62,6 @@ url: /cs/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vlastní čáry do grafu Aspose Slides v Javě
 
 ## Úvod
@@ -249,11 +245,3 @@ A5: Zkušební verze může přidávat vodotisky a omezovat některé prémiové
 - [Vytvořit přizpůsobené trendové čáry grafů Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Jak upravit data grafu PowerPoint pomocí Aspose.Slides pro Java: Kompletní průvodce](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Jak otočit názvy os grafu v PowerPointu pomocí Aspose.Slides pro Java: Krok za krokem](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

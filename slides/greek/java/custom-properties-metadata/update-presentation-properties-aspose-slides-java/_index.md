@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενημερώσετε τις ιδιότητες παρουσίασης χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -209,11 +204,3 @@ public class InitializeAsposeSlides {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να ενημερώσετε αποτελεσματικά τις ιδιότητες παρουσίασης χρησιμοποιώντας το Aspose.Slides Java. Είτε διαχειρίζεστε λίγες παρουσιάσεις είτε χειρίζεστε μεγάλες παρτίδες, αυτό το εργαλείο βελτιστοποιεί τη διαδικασία, εξοικονομώντας χρόνο και διασφαλίζοντας συνέπεια σε όλα τα έγγραφά σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

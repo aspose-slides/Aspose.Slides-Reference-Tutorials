@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta effektiva värden från tabeller i PowerPoint med Java
 
 ## Introduktion
@@ -69,11 +63,3 @@ Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.
 Besök communitysupportforumet [här](https://forum.aspose.com/c/slides/11) för hjälp.
 ### Kan jag köpa en tillfällig licens för Aspose.Slides för Java?
 Ja, du kan köpa en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

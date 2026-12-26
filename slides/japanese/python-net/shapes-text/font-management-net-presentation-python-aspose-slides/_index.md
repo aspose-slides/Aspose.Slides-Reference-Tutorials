@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python と Aspose.Slides を使用した .NET プレゼンテーションのフォント管理
 ## 導入
 Pythonを使って.NET PowerPointプレゼンテーションのフォント管理をマスターしたいですか？プレゼンテーションを一から作成する場合でも、既存のプレゼンテーションを強化する場合でも、効果的なフォント管理はコンテンツの印象を大きく変える可能性があります。このチュートリアルでは、PowerPointファイルの操作を簡素化する強力なライブラリであるAspose.Slides for Pythonを使って、.NETプレゼンテーションのフォント管理を解説します。
@@ -142,11 +137,3 @@ Aspose.Slides for Python を使った .NET プレゼンテーションのフォ�
 - **ドキュメント**： [Aspose.Slides Python リファレンス](https://reference.aspose.com/slides/python-net/)
 - **ダウンロード**： [Aspose.Slides リリース](https://releases.aspose.com/slides/python-net/)
 - **購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te 3B Oluşturma
 
 ## giriiş
@@ -80,11 +74,3 @@ Kesinlikle! Aspose.Slides, 3D şekiller de dahil olmak üzere PowerPoint sunumla
 Aspose.Slides gelişmiş 3D render özellikleri sunsa da, özellikle karmaşık sahneler veya büyük sunumlarla çalışırken performans etkilerini göz önünde bulundurmak önemlidir.
 ### Aspose.Slides için ek kaynakları ve desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) yardım, dokümantasyon ve toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

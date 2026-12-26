@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ställer in bildstorlekar med Aspose.Slides för Python
 
 Vill du programmatiskt anpassa bildstorlekarna i dina PowerPoint-presentationer med Python? Den här omfattande guiden guidar dig genom hur du ställer in bildstorlekar i PowerPoint-filer med Aspose.Slides för Python. Genom att följa den här handledningen kan du skräddarsy dina presentationslayouter exakt efter dina behov.
@@ -141,11 +136,3 @@ Den här handledningen behandlade hur man ställer in bildstorlekar i PowerPoint
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/python-net/)
 
 Utforska dessa resurser för att ytterligare förbättra dina färdigheter inom presentationsautomation med Aspose.Slides för Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez l'extraction des identifiants de formes PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -162,11 +157,3 @@ Prêt à approfondir le sujet ? Essayez d'appliquer ces solutions à vos propre
 - [Essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

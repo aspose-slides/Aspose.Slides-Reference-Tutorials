@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 줄 간격 관리
 
 ## 소개
@@ -70,11 +64,3 @@ Aspose.Slides는 PowerPoint 프레젠테이션의 이전 형식(.ppt)과 최신 
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 기술 지원이 필요하면 Aspose.Slides를 방문하세요. [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

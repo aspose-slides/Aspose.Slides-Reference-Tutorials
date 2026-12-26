@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd na końcu innej prezentacji w określonym miejscu
 
 ## Wstęp
@@ -83,11 +77,3 @@ Tak, Aspose.Slides for Java obsługuje klonowanie slajdów pomiędzy prezentacja
 W przypadku dużych prezentacji należy zadbać o efektywne zarządzanie pamięcią, odpowiednio usuwając prezentacje i rozważając użycie zaawansowanych funkcji Aspose ułatwiających obsługę dużych plików.
 ### Czy mogę dostosować sklonowane slajdy?
 Oczywiście. Po klonowaniu możesz manipulować slajdami za pomocą rozbudowanego API Aspose.Slides for Java, aby dopasować je do swoich potrzeb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

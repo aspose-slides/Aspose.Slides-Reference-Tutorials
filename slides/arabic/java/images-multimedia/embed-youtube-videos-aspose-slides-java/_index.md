@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين مقاطع فيديو YouTube في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في عصرنا الرقمي، يُمكن لدمج عناصر الوسائط المتعددة، مثل مقاطع الفيديو، في العروض التقديمية أن يُعزز تفاعل الجمهور وفهمهم بشكل كبير. إذا كنت ترغب في دمج مقاطع فيديو YouTube بسلاسة في شرائح PowerPoint باستخدام Aspose.Slides لـ Java، فهذا البرنامج التعليمي الشامل مُصمم خصيصًا لك.
@@ -158,11 +153,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFor
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/java/)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتحسين عروضك التقديمية بمحتوى فيديو ديناميكي باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

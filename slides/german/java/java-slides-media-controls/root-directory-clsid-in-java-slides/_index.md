@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stammverzeichnis ClsId in Java-Folien
-
 
 ## Einführung in das Festlegen der ClsId des Stammverzeichnisses in Aspose.Slides für Java
 
@@ -115,11 +108,3 @@ Nein, die ClsId des Stammverzeichnisses wird normalerweise auf Präsentationsebe
 ### Gibt es Einschränkungen hinsichtlich der CLSIDs, die ich verwenden kann?
 
 Die verwendbaren CLSIDs werden in der Regel durch die auf dem System installierten Anwendungen bestimmt. Verwenden Sie CLSIDs gültiger Anwendungen, die Hyperlinks verarbeiten können. Beachten Sie, dass die Verwendung einer ungültigen CLSID zu unerwartetem Verhalten führen kann.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

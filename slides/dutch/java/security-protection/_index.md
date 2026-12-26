@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-beveiligings- en beschermingstutorials voor Aspose.Slides Java
 
 Leer PowerPoint-documenten beveiligen met onze uitgebreide Aspose.Slides-beveiligingstutorials voor Java-ontwikkelaars. Deze gedetailleerde handleidingen laten zien hoe u wachtwoordbeveiliging implementeert, digitale handtekeningen toepast, documentversleuteling beheert en bewerkingsrechten programmatisch beheert. Elke tutorial biedt werkende Java-codevoorbeelden voor veelvoorkomende beveiligingsscenario's, waarmee u applicaties kunt bouwen die de vertrouwelijkheid en integriteit van gegevens behouden en tegelijkertijd de juiste samenwerking aan presentatie-inhoud ondersteunen.
@@ -50,11 +45,3 @@ Leer hoe je kunt controleren of je met een wachtwoord een PowerPoint-presentatie
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

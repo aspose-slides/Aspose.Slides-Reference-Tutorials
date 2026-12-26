@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός δεδομένων γραφήματος από βιβλίο εργασίας σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Ορισμός Δεδομένων Γραφήματος από Βιβλίο Εργασίας σε Διαφάνειες Java
 
@@ -150,11 +143,3 @@ try {
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και πόρους για την εργασία με το Aspose.Slides για Java;
 
 Μπορείτε να εξερευνήσετε επιπλέον παραδείγματα και πόρους στο [Ιστότοπος Aspose](https://www.aspose.com/)Επιπλέον, η τεκμηρίωση του Aspose.Slides για Java παρέχει ολοκληρωμένες οδηγίες σχετικά με την εργασία με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

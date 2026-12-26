@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن الشكل في الشريحة
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح للمطورين بإن
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides؟
 يمكنك العثور على الدعم على [منتدى Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

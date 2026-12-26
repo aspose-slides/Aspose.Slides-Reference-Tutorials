@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en textruta i PowerPoint-bilder med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -178,11 +173,3 @@ Redo att testa det? Implementera dessa steg i ditt nästa projekt för att se hu
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra dina färdigheter med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

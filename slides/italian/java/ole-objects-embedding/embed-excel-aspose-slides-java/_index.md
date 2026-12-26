@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora file Excel nelle diapositive di PowerPoint utilizzando Aspose.Slides per Java
 
 Nell'attuale mondo incentrato sui dati, integrare efficacemente i fogli di calcolo nelle presentazioni è fondamentale. Questa guida vi mostrerà come incorporare file Microsoft Excel come oggetti OLE (Object Linking and Embedding) utilizzando la potente libreria Aspose.Slides per Java.
@@ -191,11 +186,3 @@ Seguendo questa guida, hai imparato come incorporare efficacemente file Excel co
 - **Prova gratuita**: Inizia con una prova gratuita per testare Aspose.Slides
 - **Licenza temporanea**: Ottieni una licenza temporanea qui: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Unisciti alla comunità per ricevere aiuto su [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

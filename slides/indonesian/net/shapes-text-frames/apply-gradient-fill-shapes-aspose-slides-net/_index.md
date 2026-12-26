@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Gradient Fill ke Bentuk Menggunakan Aspose.Slides untuk .NET
 
 Membuat presentasi yang menarik secara visual sangat penting dalam lanskap digital saat ini. Baik Anda sedang mempersiapkan slide untuk rapat bisnis atau tujuan pendidikan, menambahkan isian gradien dapat mengubah bentuk PowerPoint Anda dari biasa menjadi luar biasa. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Slides for .NET untuk menerapkan isian gradien ke bentuk elips dalam presentasi PowerPoint.
@@ -156,11 +151,3 @@ Anda kini telah mempelajari cara menerapkan isian gradien ke bentuk dalam presen
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang menakjubkan hari ini dengan memanfaatkan kekuatan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu TIFF s výchozí velikostí
-
 
 ## Zavedení
 
@@ -94,11 +87,3 @@ Rozhodně! Aspose.Slides pro .NET nabízí širokou škálu možností pro přiz
 ### Kde najdu více informací o Aspose.Slides pro .NET?
 
 Pro úplnou dokumentaci a příklady navštivte [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

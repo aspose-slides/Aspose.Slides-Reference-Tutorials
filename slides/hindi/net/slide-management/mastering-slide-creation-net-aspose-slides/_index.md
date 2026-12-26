@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में स्लाइड निर्माण में निपुणता प्राप्त करें
 
 ## परिचय
@@ -250,11 +245,3 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 
 3. **क्या C# के अलावा अन्य प्रोग्रामिंग भाषाओं के लिए भी समर्थन है?**  
    यद्यपि Aspose.Slides को मुख्य रूप से C# के साथ उपयोग के लिए डिज़ाइन किया गया है, लेकिन इसे VB.NET जैसी अन्य समर्थित भाषाओं का उपयोग करके परियोजनाओं में एकीकृत किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

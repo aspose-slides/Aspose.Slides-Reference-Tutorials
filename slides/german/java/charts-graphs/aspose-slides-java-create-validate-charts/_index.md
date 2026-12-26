@@ -63,11 +63,6 @@ url: /de/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man ein gruppiertes Säulendiagramm in Java mit Aspose.Slides hinzufügt
 
 In der heutigen datengetriebenen Welt ist die Visualisierung von Informationen mittels Diagrammen entscheidend, um rohe Zahlen in klare Erkenntnisse zu verwandeln. Wenn Sie programmgesteuert ein **grouped column chart** zu einem PowerPoint‑Deck hinzufügen müssen, bietet Aspose.Slides für Java eine saubere, vollständig verwaltete API, mit der Sie Diagramme erstellen, konfigurieren und validieren können, ohne PowerPoint zu öffnen. Egal, ob Sie eine Reporting‑Engine, eine Bildungs‑App oder ein Echtzeit‑Dashboard bauen, führt Sie dieses Tutorial durch jeden Schritt – von der Bibliotheks‑Einrichtung bis zum Speichern der finalen Präsentation.
@@ -250,17 +245,8 @@ A: Die Java‑Version ist plattformübergreifend und läuft unter Windows, Linux
 **Getestet mit:** Aspose.Slides für Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Diagramme in Java mit Aspose.Slides erstellt: Ein umfassender Leitfaden](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Diagrammlayouts in PowerPoint mit Aspose.Slides für Java erstellen und validieren | SEO‑optimierter Leitfaden](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Wie man Diagramme in Präsentationen mit Aspose.Slides für Java hinzufügt und konfiguriert](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

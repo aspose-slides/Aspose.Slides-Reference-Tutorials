@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spreidingsdiagrammen toevoegen aan presentaties met Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -190,11 +185,3 @@ Met deze code wordt uw presentatiebestand op een opgegeven locatie opgeslagen.
 
 ## Conclusie
 hebt nu succesvol spreidingsdiagrammen aan uw presentaties toegevoegd met Aspose.Slides voor .NET. Ontdek de extra functies en aanpassingen in de bibliotheek om uw vaardigheden in datavisualisatie te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

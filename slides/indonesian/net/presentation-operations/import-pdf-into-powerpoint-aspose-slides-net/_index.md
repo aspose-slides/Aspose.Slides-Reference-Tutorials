@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengimpor PDF ke PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 Selamat datang di panduan lengkap tentang cara mengimpor dokumen PDF ke presentasi PowerPoint dengan mudah menggunakan Aspose.Slides for .NET. Baik Anda ingin membuat presentasi dinamis dari dokumen yang ada atau menyederhanakan alur kerja, tutorial ini dirancang untuk menjadi sumber daya andalan Anda.

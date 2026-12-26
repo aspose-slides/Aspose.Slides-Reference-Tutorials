@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výkonné animace grafů s Aspose.Slides pro .NET
-
 
 Ve světě prezentací mohou animace oživit váš obsah, zejména při práci s grafy. Aspose.Slides pro .NET nabízí řadu výkonných funkcí, které vám umožní vytvářet úžasné animace pro vaše grafy. V tomto podrobném návodu vás provedeme procesem animace prvků kategorií v grafu pomocí Aspose.Slides pro .NET.
 
@@ -131,12 +124,3 @@ Můžete získat dočasnou licenci pro Aspose.Slides pro .NET [zde](https://purc
 
 ### 5. Existuje komunitní fórum pro podporu Aspose.Slides pro .NET?
 Ano, pro Aspose.Slides pro .NET najdete podpůrné komunitní fórum. [zde](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中对形状应用 3D 旋转效果
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Slides for Java 是一个强大的 API，可以以编程方式创建、�
 您可以访问 [支持论坛](https://forum.aspose.com/c/slides/11) 寻求帮助并讨论任何问题。
 ### 我可以在商业项目中使用 Aspose.Slides for Java 吗？
 是的，但您需要购买许可证。您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

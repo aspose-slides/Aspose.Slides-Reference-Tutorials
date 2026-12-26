@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte nahrazování písma v PowerPointu pomocí Aspose.Slides pro Python
 ## Jak nahradit písma v souborech PowerPointu pomocí Aspose.Slides pro Python
 ### Zavedení
@@ -122,11 +117,3 @@ Zkuste experimentovat s dalšími funkcemi Aspose.Slides a dále si vylepšete s
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
 Prozkoumejte tyto zdroje a prohloubejte své znalosti a schopnosti s Aspose.Slides pro Python. Pokud narazíte na problémy, [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) je skvělé místo, kde vyhledat pomoc. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastní úhel natočení pro textový rámeček v Javě PowerPoint
 
 ## Zavedení
@@ -72,11 +66,3 @@ Podrobná dokumentace k Aspose.Slides pro Javu je k dispozici. [zde](https://ref
 Ano, Aspose.Slides je navržen tak, aby zvládal požadavky podniků na vytváření a správu prezentací v PowerPointu.
 ### Jak získám podporu pro Aspose.Slides pro Javu?
 Pro technickou podporu a interakci s komunitou navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

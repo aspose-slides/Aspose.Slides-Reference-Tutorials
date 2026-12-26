@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرداد إحداثيات أجزاء النص في شرائح PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -146,11 +141,3 @@ if (presentation != null) presentation.dispose();
 - **تحميل:** احصل على المكتبة من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **الشراء والترخيص:** تعرف على المزيد حول الشراء والترخيص في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** ابدأ تجربة مجانية مع [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

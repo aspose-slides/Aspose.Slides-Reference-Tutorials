@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مع ملاحظة إلى TIFF في شرائح Java
-
 
 ## مقدمة لتحويل الملاحظات إلى TIFF في شرائح Java
 
@@ -119,11 +112,3 @@ finally
 ### هل هناك أي اعتبارات ترخيص لاستخدام Aspose.Slides لـ Java في مشروعي؟
 
 نعم، يتطلب Aspose.Slides لجافا ترخيصًا صالحًا للاستخدام التجاري. يمكنك الاطلاع على تفاصيل الترخيص على موقع Aspose الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

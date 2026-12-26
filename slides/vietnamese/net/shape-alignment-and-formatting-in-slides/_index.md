@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh và định dạng hình dạng trong Slide
-
 
 ## Giới thiệu
 
@@ -52,11 +45,3 @@ Tìm hiểu cách tạo slide thuyết trình hấp dẫn với các hình dạn
 Tìm hiểu cách thêm độ lệch kéo dài sang bên trái cho khung hình trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với ví dụ mã nguồn đầy đủ.
 ### [Thay thế Tiêu đề Hình ảnh của Khung Đối tượng OLE trong Slide Trình bày](./substituting-picture-title-ole-object-frame/)
 Tìm hiểu cách thay thế tiêu đề hình ảnh của khung đối tượng OLE trong slide thuyết trình bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với mã nguồn đầy đủ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

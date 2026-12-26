@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Java : créer de superbes arrière-plans dégradés dans les diapositives PowerPoint
 
 ## Introduction
@@ -176,11 +171,3 @@ Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) 
 - **Licence temporaire :** https://purchase.aspose.com/temporary-license/
 
 Nous espérons que ce tutoriel vous permettra de créer des présentations plus attrayantes et professionnelles. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションを HTML に変換しながらノートをレンダリングする
-
 
 今日のデジタル時代において、プレゼンテーションをHTML形式に変換することはもはや当たり前の要件となっています。これにより、プレゼンテーションをWeb上で簡単に共有し、より多くのユーザーに公開できるようになります。Aspose.Slides for .NETは、このプロセスを簡素化する強力なツールです。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使用してプレゼンテーションをHTMLに変換する手順を解説します。
 
@@ -87,12 +80,3 @@ Aspose.Slides for .NETをプロジェクトで使用するには、Asposeから�
 問題が発生した場合や質問がある場合は、 [Aspose.Slides フォーラム](https://forum。aspose.com/).
 
 以下の手順に従うだけで、Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションを HTML に簡単に変換できます。プレゼンテーションをオンラインでより多くのユーザーと共有しましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides باستخدام بايثون: تحسين شرائحك باستخدام المسافة البادئة للنقاط وتنسيق الفقرات
 
 ## مقدمة
@@ -203,11 +198,3 @@ Aspose.Slides متعدد الاستخدامات بشكل لا يصدق. إليك
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية مذهلة مع Aspose.Slides اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập màu tô tự động cho chuỗi trong Java Slides
-
 
 ## Giới thiệu về Set Automatic Series Fill Color trong Java Slides
 
@@ -134,11 +127,3 @@ Có, Aspose.Slides for Java cung cấp nhiều tính năng, bao gồm thao tác 
 ### Tôi có thể tìm thêm tài liệu và nguồn lực ở đâu?
 
 Bạn có thể truy cập tài liệu toàn diện về Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

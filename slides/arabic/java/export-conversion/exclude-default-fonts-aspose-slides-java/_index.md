@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استبعاد الخطوط الافتراضية من تحويل HTML باستخدام Aspose.Slides لـ Java
 ## مقدمة
 عند تحويل العروض التقديمية إلى HTML، يُعد الحفاظ على خطوطك المخصصة أمرًا بالغ الأهمية نظرًا لإعدادات الخطوط الافتراضية. يوضح هذا الدليل كيف يُمكن لبرنامج Aspose.Slides لـ Java مساعدتك في استبعاد هذه الإعدادات الافتراضية وضمان تناسق الطباعة عبر مختلف المنصات.
@@ -123,11 +118,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

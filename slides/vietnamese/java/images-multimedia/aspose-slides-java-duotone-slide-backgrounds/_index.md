@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Thêm và định dạng nền slide với hiệu ứng Duotone
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, bạn đã học được cách cải thiện bài thuyết trình của mình bằng Aspose.Slides for Java. Bây giờ bạn có thể thêm hình ảnh tùy chỉnh làm nền slide và áp dụng hiệu ứng hai tông màu thời trang để tạo slide hấp dẫn về mặt thị giác. Thử nghiệm với nhiều màu sắc và hình ảnh khác nhau để tìm ra sự kết hợp hoàn hảo cho bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

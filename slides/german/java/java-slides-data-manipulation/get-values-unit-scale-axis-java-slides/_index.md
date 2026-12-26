@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werte und Einheitenskala von der Achse in Java-Folien abrufen
-
 
 ## Einführung in das Abrufen von Werten und Einheitenskalen von Achsen in Java-Folien
 
@@ -130,11 +123,3 @@ Ja, Sie können Aspose.Slides für Java in kommerziellen Projekten verwenden. Es
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Umfassende Dokumentation und zusätzliche Ressourcen finden Sie auf der [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) Webseite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

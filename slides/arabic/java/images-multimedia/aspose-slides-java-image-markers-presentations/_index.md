@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عروض تقديمية جذابة باستخدام علامات الصور في Aspose.Slides Java
 
 ## مقدمة
@@ -221,11 +216,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 - "إنشاء عروض تقديمية جذابة"
 - "علامات الصور في المخططات البيانية"
 - "Aspose.Slides لـ Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

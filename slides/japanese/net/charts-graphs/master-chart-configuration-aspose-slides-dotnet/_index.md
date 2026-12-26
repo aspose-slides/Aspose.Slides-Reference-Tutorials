@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した .NET でのチャート構成の習得
 
 ## 導入
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - 「Aspose.Slides for .NET」
 - 「.NET でのチャート構成」
 - 「Aspose.Slides チャートのカスタマイズ」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

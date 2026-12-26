@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 외부 글꼴을 로드하는 방법: 단계별 가이드
 
 ## 소개
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## 결론
 이제 Aspose.Slides for Java에 외부 글꼴을 로드하여 프레젠테이션의 시각적 효과를 높이는 방법을 알아보았습니다. 다음 단계를 따라 하면 사용자 지정 글꼴을 원활하게 통합하여 문서에 전문적인 느낌을 더할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

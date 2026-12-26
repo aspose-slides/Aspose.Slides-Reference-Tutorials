@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generieren Sie benutzerdefinierte Dimensionsvorschaubilder in Java mit Aspose.Slides
 
 ## Einführung
@@ -171,11 +166,3 @@ A: Ja, indem Sie das Seitenverhältnis beibehalten und geeignete Abmessungen aus
 - **Kostenlose Testversion**: Testen Sie Funktionen mit einem [kostenlose Testversion](https://releases.aspose.com/slides/java/).
 - **Temporäre Lizenz**: Beantragen Sie einen erweiterten Zugang über [temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe auf der [Aspose-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

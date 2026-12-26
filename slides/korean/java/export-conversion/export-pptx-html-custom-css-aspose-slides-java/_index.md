@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 사용자 정의 CSS를 포함한 PowerPoint 프레젠테이션을 HTML로 내보내는 방법
 
 오늘날 디지털 세상에서 프레젠테이션을 공유할 때 플랫폼 간 호환성을 유지하는 것은 매우 중요합니다. PowerPoint 파일을 HTML로 변환하면 온라인 접근성이 향상됩니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 사용자 지정 CSS 스타일을 적용하여 PPTX 파일을 HTML로 내보내는 방법을 안내합니다.
@@ -160,11 +155,3 @@ JVM 설정을 적절히 구성하고 코드 내에서 효율적인 리소스 관
 - **구입**: Aspose.Slides 기능에 대한 전체 액세스를 위해 라이선스를 구매하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 평가판으로 Aspose.Slides를 사용해 보거나 임시 라이선스를 요청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 질문과 커뮤니티 지원을 원하시면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

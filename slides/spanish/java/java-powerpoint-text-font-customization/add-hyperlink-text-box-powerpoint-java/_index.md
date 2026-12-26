@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar hipervínculo a un cuadro de texto en PowerPoint usando Java
 
 ## Introducción
@@ -84,11 +78,3 @@ Puede obtener soporte de la comunidad Aspose [aquí](https://forum.aspose.com/c/
 Sí, se pueden comprar licencias temporales. [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Aspose.Slides es compatible con otras bibliotecas de Java?
 Aspose.Slides se integra bien con varias bibliotecas Java para una manipulación integral de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

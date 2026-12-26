@@ -48,11 +48,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven 依存関係: Java の積み上げ縦棒グラフ
 
 ## はじめに
@@ -351,17 +346,8 @@ A: Yes. The library is pure Java and runs on any OS with a compatible JRE.
 **テスト対象:** Aspose.Slides 25.4 (jdk16 classifier)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Java で Aspose.Slides を使用したクラスター縦棒グラフの作成方法](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Aspose.Slides for Java を使用したチャートデータポイントの数値形式設定方法](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Aspose.Slides for Java を使用したプレゼンテーションへのチャート追加と設定方法](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

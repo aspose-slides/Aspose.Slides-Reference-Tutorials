@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa ligatur v prezentacích v Javě pomocí Aspose.Slides
 
 Vítejte v našem komplexním průvodci správou ligatur v prezentacích v Javě pomocí **Aspose.Slides**Ať už jste zkušený vývojář, nebo teprve začínáte, tento tutoriál vás provede inicializací a úpravou prezentací pomocí nastavení ligatur. Zjistěte, jak tyto funkce využít pro vylepšené prezentační výstupy.
@@ -178,12 +173,3 @@ Dodržováním tohoto průvodce jste se naučili, jak spravovat ligatury v preze
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když jste zvládli práci s ligaturami ve svých prezentacích, proč si tyto dovednosti nevyzkoušet? Prozkoumejte více o tom, co Aspose.Slides nabízí, a posuňte svou prezentaci na vyšší úroveň!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

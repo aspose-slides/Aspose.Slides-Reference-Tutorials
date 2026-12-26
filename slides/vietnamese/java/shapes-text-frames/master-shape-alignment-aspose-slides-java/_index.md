@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ căn chỉnh hình dạng trong bài thuyết trình PowerPoint với Aspose.Slides cho Java
 Tạo các bài thuyết trình hấp dẫn về mặt thị giác là rất quan trọng để giao tiếp hiệu quả. Một thách thức phổ biến là căn chỉnh chính xác các hình dạng để đảm bảo các slide trông chuyên nghiệp và có tổ chức. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides for Java để tạo và căn chỉnh các hình dạng trong các bài thuyết trình PowerPoint một cách hiệu quả.
 
@@ -195,11 +190,3 @@ Bằng cách làm chủ căn chỉnh hình dạng với Aspose.Slides for Java, 
 - "căn chỉnh hình dạng PowerPoint"
 - "Hướng dẫn sử dụng Java Aspose.Slides"
 - "Thư viện trình bày Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

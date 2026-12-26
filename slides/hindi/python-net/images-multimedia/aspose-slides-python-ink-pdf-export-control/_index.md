@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पीडीएफ निर्यात में इंक नियंत्रण में महारत हासिल करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides for Python के साथ इंक कंट्रोल मे
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इन सुविधाओं के साथ प्रयोग करें और पायथन के लिए Aspose.Slides द्वारा प्रदान की गई अन्य क्षमताओं का पता लगाएं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

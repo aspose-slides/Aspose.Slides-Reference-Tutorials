@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'ten OLE Nesneleri Nasıl Çıkarılır
 
 ## giriiş
@@ -185,11 +180,3 @@ Sonraki adımlar olarak, gelişmiş sunum yönetimi için Aspose.Slides'ın daha
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek, artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarından OLE nesnelerini verimli bir şekilde yönetme ve çıkarma konusunda donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare grafici a bolle con etichette dati in Python utilizzando Aspose.Slides
 ## Introduzione
 La visualizzazione dei dati è essenziale per comunicare efficacemente insight e tendenze. L'aggiunta manuale di etichette ai dati può essere macchinosa e soggetta a errori. Questo tutorial illustra come automatizzare questo processo utilizzando Aspose.Slides per Python, consentendo di creare grafici a bolle con etichettatura automatica dei dati a partire dai valori delle celle nelle presentazioni.
@@ -133,11 +128,3 @@ A: Applicare tramite il [pagina di acquisto](https://purchase.aspose.com/tempora
 R: Supporta vari tipi di grafici, tra cui grafici a bolle, a barre, a linee e altro ancora.
 **D5: Come posso aggiornare le etichette dati esistenti in un grafico?**
 A: Modificare il `value_from_cell` proprietà per puntare ai nuovi valori delle celle come dimostrato sopra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

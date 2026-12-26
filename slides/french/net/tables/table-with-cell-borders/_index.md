@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des tableaux sans bordures dans les présentations PowerPoint
 
 Aspose.Slides pour .NET est une bibliothèque puissante qui permet aux développeurs de créer, manipuler et convertir des présentations PowerPoint par programmation. Cet exemple montre comment créer un tableau dans une présentation et personnaliser son apparence en supprimant toutes les bordures des cellules.
@@ -19,11 +13,6 @@ Le code crée une nouvelle présentation avec un tableau sur la première diapos
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -46,11 +35,3 @@ Le code crée une nouvelle présentation avec un tableau sur la première diapos
 
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

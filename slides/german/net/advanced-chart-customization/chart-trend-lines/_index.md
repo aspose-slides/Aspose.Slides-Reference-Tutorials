@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkunden von Diagramm-Trendlinien in Aspose.Slides für .NET
-
 
 In der Welt der Datenvisualisierung und -präsentation kann die Einbindung von Diagrammen eine wirkungsvolle Möglichkeit zur effektiven Informationsvermittlung sein. Aspose.Slides für .NET bietet umfangreiche Tools für die Arbeit mit Diagrammen, darunter die Möglichkeit, Trendlinien hinzuzufügen. In diesem Tutorial erfahren Sie Schritt für Schritt, wie Sie mit Aspose.Slides für .NET Trendlinien zu einem Diagramm hinzufügen. 
 
@@ -153,11 +146,3 @@ Um Aspose.Slides für .NET zu kaufen, besuchen Sie die Kaufseite [Hier](https://
 
 ### Benötige ich eine temporäre Lizenz für Aspose.Slides für .NET?
 Sie können eine temporäre Lizenz für Aspose.Slides für .NET erhalten von [dieser Link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

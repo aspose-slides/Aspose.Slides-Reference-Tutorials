@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatigazítás elsajátítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Abszolút! Az Aspose.Slides metódusokat kínál az alakzatok egyenletes eloszt�
 Az Aspose.Slides for .NET elsősorban Windows alkalmazásokhoz készült, de az Aspose Java és más platformokhoz is biztosít könyvtárakat.
 ### Hogyan kaphatok további segítséget vagy támogatást?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

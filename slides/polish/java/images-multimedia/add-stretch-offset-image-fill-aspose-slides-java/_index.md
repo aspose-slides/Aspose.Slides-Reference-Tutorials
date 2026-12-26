@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać rozciągnięte przesunięcie wypełnienia obrazem w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -173,11 +168,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ poeksperymentowanie z innymi fun
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, będziesz przygotowany do tworzenia potężnych prezentacji z dynamicznymi wypełnieniami obrazów przy użyciu Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

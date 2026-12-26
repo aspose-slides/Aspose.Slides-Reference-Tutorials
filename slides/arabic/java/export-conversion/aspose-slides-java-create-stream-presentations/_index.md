@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء العروض التقديمية وبثها باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -167,11 +162,3 @@ if (presentation != null) presentation.dispose();
 ## موارد
 لمزيد من الاستكشاف والدعم:
 - **التوثيق:** [مرجع Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

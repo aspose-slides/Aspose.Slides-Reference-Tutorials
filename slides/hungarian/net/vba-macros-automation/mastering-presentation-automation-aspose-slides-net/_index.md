@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációautomatizálás elsajátítása az Aspose.Slides for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -189,11 +184,3 @@ V3: Természetesen! A diákon belüli alakzatokra animációs effektusokat hozha
 
 **4. kérdés: Integrálhatom az Aspose.Slides-t egy webes alkalmazásba?**
 A4: Igen, az Aspose.Slides kompatibilis az ASP.NET alkalmazásokkal, így robusztus integrációt tesz lehetővé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

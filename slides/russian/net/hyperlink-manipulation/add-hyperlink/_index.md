@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление гиперссылок на слайды в .NET с помощью Aspose.Slides
-
 
 В мире цифровых презентаций интерактивность является ключевым фактором. Добавление гиперссылок на слайды может сделать вашу презентацию более интересной и информативной. Aspose.Slides для .NET — это мощная библиотека, которая позволяет вам создавать, изменять и манипулировать презентациями PowerPoint программным способом. В этом уроке мы покажем вам, как добавлять гиперссылки на слайды с помощью Aspose.Slides для .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides предлагает широкий спектр интеракт�
 ### 5. Доступен ли Aspose.Slides для других языков программирования?
 
 Да, Aspose.Slides доступен для различных языков программирования, включая Java и Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

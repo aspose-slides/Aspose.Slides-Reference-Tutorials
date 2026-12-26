@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vyplňování tvarů vzory v Aspose.Slides pro Python
 
 Vítejte v našem kompletním průvodci vylepšením prezentací vyplňováním tvarů vzory pomocí **Aspose.Slides pro Python**Ať už jste zkušený vývojář nebo nováček v automatizaci prezentací, tento tutoriál vás provede každým krokem procesu. Zjistěte, jak bez námahy vytvářet vizuálně poutavé slajdy.
@@ -151,11 +146,3 @@ Doporučujeme vám, abyste tyto dovednosti uplatnili ve svém dalším projektu 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Slides pro Python. Pokud potřebujete další pomoc, neváhejte se připojit k komunitním fórům. Užijte si vytváření úžasných prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 中複製投影片：完整指南
 
 ## 介紹
@@ -164,11 +159,3 @@ using Aspose.Slides;
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/slides/11)
 
 本綜合指南為您提供使用 Aspose.Slides for .NET 有效地複製簡報中的投影片的知識和工具，從而提高您的工作效率和簡報品質。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

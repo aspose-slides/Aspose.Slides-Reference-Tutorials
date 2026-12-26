@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uzyskiwanie dostępu do alternatywnego tekstu kształtu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -164,11 +159,3 @@ Gotowy, aby wykorzystać swoje nowe umiejętności? Wdróż to rozwiązanie w sw
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z automatyzacją i ulepszaniem swoich prezentacji dzięki Aspose.Slides. Możesz też zwrócić się do społeczności po wsparcie lub podzielić się swoimi historiami sukcesu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

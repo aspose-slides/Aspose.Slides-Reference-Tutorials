@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση δημιουργίας γραφημάτων με το Aspose.Slides σε Python: Ένας πλήρης οδηγός
 
 ## Πώς να δημιουργήσετε και να επικυρώσετε μια διάταξη γραφήματος χρησιμοποιώντας το Aspose.Slides για Python
@@ -157,11 +152,3 @@
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εξερευνάτε το Aspose.Slides για Python σήμερα και ανεβάστε τις δεξιότητές σας στις παρουσιάσεις στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

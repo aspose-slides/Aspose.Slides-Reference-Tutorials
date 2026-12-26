@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsommingstekenopmaak effectief toepassen in Java PowerPoint
 
 ## Invoering
@@ -98,11 +92,3 @@ U kunt gedetailleerde documentatie en voorbeelden bekijken [hier](https://refere
 Ja, Aspose.Slides voor Java biedt API's voor cloudgebaseerde integraties.
 ### Kan ik Aspose.Slides voor Java uitproberen voordat ik het koop?
 Ja, je kunt beginnen met een [gratis proefperiode](https://releases.aspose.com/) om de kenmerken ervan te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

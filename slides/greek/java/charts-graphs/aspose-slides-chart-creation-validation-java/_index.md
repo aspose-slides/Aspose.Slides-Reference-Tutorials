@@ -60,11 +60,6 @@ url: /el/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε γράφημα με το Aspose.Slides for Java
 
 Δημιουργώντας επαγγελματικές παρουσιάσεις με δυναμικά γραφήματα είναι ουσιώδες για όποιον χρειάζεται γρήγορη, αποτελεσματική οπτικοποίηση δεδομένων — είτε είστε προγραμματιστής που αυτοματοποιεί τη δημιουργία αναφορών είτε αναλυτής που παρουσιάζει σύνθετα σύνολα δεδομένων. Σε αυτό το σεμινάριο θα μάθετε **πώς να δημιουργήσετε αντικείμενα γραφήματος**, να προσθέσετε ένα συγκεντρωτικό γράφημα στήλης σε μια διαφάνεια PowerPoint και να επικυρώσετε τη διάταξη χρησιμοποιώντας το Aspose.Slides for Java.
@@ -276,12 +271,3 @@ class GetChartDimensions {
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Create Animated PowerPoint Java – Animate PowerPoint Charts with Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [How to create clustered column chart in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e aggiungere un grafico a colonne raggruppate nelle presentazioni utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -146,11 +141,3 @@ Pronti a provarlo? Iniziate con gli snippet di codice forniti e adattateli alle 
 - **Prova gratuita:** [Prova Aspose.Slides per .NET](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

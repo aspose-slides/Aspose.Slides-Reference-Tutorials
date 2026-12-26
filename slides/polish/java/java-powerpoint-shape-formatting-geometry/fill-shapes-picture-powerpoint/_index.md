@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnianie kształtów obrazem w programie PowerPoint
 
 ## Wstęp
@@ -88,11 +82,3 @@ Możesz zmienić rozmiar obrazu w obrębie kształtu, dostosowując wymiary kszt
 Aspose.Slides for Java obsługuje szeroką gamę formatów obrazów, w tym m.in. JPEG, PNG, GIF, BMP i TIFF.
 ### Czy mogę stosować efekty do wypełnionych kształtów?
 Tak, Aspose.Slides for Java udostępnia kompleksowe interfejsy API umożliwiające stosowanie różnych efektów, takich jak cienie, odbicia i obroty 3D, do wypełnionych kształtów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

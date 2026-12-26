@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPT σε TIFF με προσαρμοσμένες μορφές pixel χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ A5: Παρόλο που δεν υπάρχει ρητό όριο, η απόδοσ
 - **Λήψη**: [Λήψεις Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Αγορά**: [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

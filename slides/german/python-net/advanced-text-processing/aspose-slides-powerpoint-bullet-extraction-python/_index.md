@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Extraktion von Aufzählungszeichenformaten in PowerPoint mit Aspose.Slides für Python-Entwickler
 
 ## Einführung
@@ -171,11 +166,3 @@ A4: Absolut. Aspose.Slides ermöglicht das Festlegen und Aktualisieren von Aufz�
 
 **F5: Gibt es eine Begrenzung für die Anzahl der Objektträger, die ich mit dieser Methode verarbeiten kann?**
 A5: Die praktische Grenze hängt vom Systemspeicher und der Leistung ab, insbesondere bei sehr großen Präsentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

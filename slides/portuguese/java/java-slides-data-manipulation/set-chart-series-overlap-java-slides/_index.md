@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir sobreposição de séries de gráficos em slides Java
-
 
 ## Introdução à sobreposição de séries de gráficos de conjuntos em slides Java
 
@@ -118,11 +111,3 @@ Com certeza! O Aspose.Slides para Java fornece APIs para criar apresentações d
 ### Onde posso encontrar mais recursos e exemplos para Aspose.Slides para Java?
 
 Para documentação e exemplos abrangentes, visite a página de referência do Aspose.Slides para Java: [Referência da API Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

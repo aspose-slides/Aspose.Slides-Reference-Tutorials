@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить неиспользуемый мастер макета в Java Slides
-
 
 ## Введение в удаление неиспользуемого мастера макета в Java Slides
 
@@ -131,11 +124,3 @@ Aspose.Slides для Java можно установить, загрузив би
 ### Где я могу получить доступ к исходному коду, использованному в этой статье?
 
 Вы можете найти исходный код, используемый в этой статье, в фрагментах кода, предоставленных в каждом шаге. Просто скопируйте и вставьте код в свой проект Java, чтобы реализовать удаление неиспользуемых мастеров макета в ваших презентациях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

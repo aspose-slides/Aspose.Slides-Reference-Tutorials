@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εισαγάγετε μια εικόνα σε ένα κελί πίνακα χρησιμοποιώντας το Aspose.Slides για .NET (Εκπαιδευτικό σεμινάριο C#)
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ presentation.Save(outputDir + "Image_In_TableCell_out.pptx", SaveFormat.Pptx); /
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры визуализации в PowerPoint
 
 ## Введение
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 Конечно! Aspose.Slides позволяет вам устанавливать пользовательские фоны для слайдов перед их рендерингом.
 ### Есть ли способ отображать слайды непосредственно в PDF-документе?
 Да, Aspose.Slides предоставляет функционал для прямого преобразования презентаций PowerPoint в файлы PDF с высокой точностью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

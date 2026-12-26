@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för avbrott i Java Slides
 
 # Introduktion till stöd för Interrupt i Java Slides med Aspose.Slides för Java
@@ -141,11 +135,3 @@ Avbrottshantering är särskilt användbar i scenarier där du behöver bearbeta
 ### Var kan jag få tillgång till fler resurser och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation, handledningar och exempel för Aspose.Slides för Java på [Asposes webbplats](https://reference.aspose.com/slides/java/)Du kan dessutom kontakta Asposes supportteam för hjälp med ditt specifika användningsfall.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

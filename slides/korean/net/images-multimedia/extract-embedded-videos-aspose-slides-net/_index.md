@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 내장 비디오를 추출하는 방법
 ## 소개
 PowerPoint 프레젠테이션에 포함된 비디오를 추출해야 했던 적이 있으신가요? 콘텐츠 재활용이나 보관을 위해 이러한 미디어 파일을 추출하면 시간을 절약하고 귀중한 정보를 보존할 수 있습니다. 이 종합 가이드에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 포함된 비디오를 효율적으로 추출하는 방법을 살펴보겠습니다.
@@ -133,11 +128,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 팁을 고려
 - [무료 체험](https://releases.aspose.com/slides/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

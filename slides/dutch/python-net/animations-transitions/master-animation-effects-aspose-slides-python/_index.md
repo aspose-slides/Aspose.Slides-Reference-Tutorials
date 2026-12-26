@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animatie-effecten in Python onder de knie krijgen met Aspose.Slides
 
 ## Invoering
@@ -153,11 +148,3 @@ Ontdek geavanceerdere functies zoals aangepaste animaties of integreer Aspose.Sl
 - [Informatie over gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentiegegevens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser les grilles PowerPoint avec Aspose.Slides Python : guide étape par étape
 ## Introduction
 Vous souhaitez vous libérer des contraintes d'espacement par défaut dans vos diapositives PowerPoint ? Optimiser les propriétés de la grille peut considérablement améliorer vos présentations, les rendant plus percutantes et professionnelles. Ce tutoriel vous guidera dans l'optimisation des propriétés de la grille des diapositives avec Aspose.Slides pour Python.
@@ -120,11 +115,3 @@ Prêt à essayer ? Mettez en pratique ces techniques et constatez la transforma
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 Profitez de ces ressources pour améliorer votre maîtrise des présentations PowerPoint avec Aspose.Slides Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

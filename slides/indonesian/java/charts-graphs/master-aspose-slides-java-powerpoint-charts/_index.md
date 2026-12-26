@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Membuat dan Meningkatkan Presentasi PowerPoint
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Sepanjang tutorial ini, Anda telah mempelajari cara membuat presentasi PowerPoin
 - Jelajahi otomatisasi pembuatan slide untuk laporan berulang atau dasbor.
 
 Siap untuk membawa permainan presentasi Anda ke tingkat berikutnya?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

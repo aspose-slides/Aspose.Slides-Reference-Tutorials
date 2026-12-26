@@ -56,10 +56,6 @@ url: /fr/java/animations-transitions/animate-text-by-letter-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animer le texte par lettre en Java avec Aspose.Slides
 
 Créer des présentations accrocheuses est essentiel dans l'environnement commercial actuel en évolution rapide, et **comment animer le texte** efficacement peut faire ressortir vos diapositives. Dans ce tutoriel, vous découvrirez comment animer le texte par lettre afin que chaque caractère apparaisse l'un après l'autre, donnant à vos présentations un aspect soigné et professionnel.
@@ -270,10 +266,3 @@ R : Appelez `presentation.save("output.pptx", SaveFormat.Pptx);` comme indiqu�
 - [Aspose Slides Maven Dependency – Animate PowerPoint with Java](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Save PowerPoint with Animation Using Aspose.Slides for Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

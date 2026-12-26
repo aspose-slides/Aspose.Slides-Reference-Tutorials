@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ पावरपॉइंट एनिमेशन में महारत हासिल करें
 
 ## परिचय
@@ -74,11 +68,3 @@ Aspose.Slides PowerPoint के विभिन्न संस्करणो�
 मिलने जाना [यहाँ](https://purchase.aspose.com/temporary-license/) अस्थायी लाइसेंस प्राप्त करने के बारे में जानकारी के लिए कृपया यहां क्लिक करें।
 ### क्या आपको सहायता चाहिए या आपके पास और प्रश्न हैं?
 Aspose.Slides समुदाय के साथ जुड़ें [सहयता मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET'te Çizilmiş Şekiller Oluşturma: Adım Adım Kılavuz
 
 ## giriiş
@@ -195,11 +190,3 @@ Benzersiz çizilmiş şekiller oluşturmaya başlamaya hazır mısınız? Bu ç�
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklardan yararlanarak becerilerinizi daha da geliştirebilir ve Aspose.Slides for .NET'in tüm potansiyelini keşfedebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

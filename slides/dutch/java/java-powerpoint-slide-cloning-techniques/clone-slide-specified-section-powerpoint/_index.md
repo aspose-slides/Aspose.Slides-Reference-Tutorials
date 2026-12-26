@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen in een opgegeven sectie in PowerPoint
 
 ## Invoering
@@ -84,11 +78,3 @@ U kunt een gratis proefversie downloaden van de [Aspose.Slides gratis proefpagin
 De proefversie heeft enkele beperkingen. Voor volledige functionaliteit kunt u overwegen een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 Gedetailleerde documentatie is beschikbaar op de [Aspose.Slides documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

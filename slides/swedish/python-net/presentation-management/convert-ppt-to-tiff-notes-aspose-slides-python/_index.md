@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PPT till TIFF inklusive bildanteckningar med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -145,11 +140,3 @@ Genom att följa den här guiden har du framgångsrikt lärt dig hur man konvert
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

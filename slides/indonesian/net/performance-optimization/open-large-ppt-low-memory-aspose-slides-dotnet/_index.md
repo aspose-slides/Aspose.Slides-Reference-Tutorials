@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuka Presentasi PowerPoint yang Besar Secara Efisien Menggunakan Aspose.Slides untuk .NET: Solusi Memori Rendah
 ## Perkenalan
 Membuka presentasi PowerPoint yang sangat besar dapat menjadi tantangan karena konsumsi memori yang tinggi, yang menyebabkan sistem melambat atau macet. Tutorial ini menunjukkan cara menangani presentasi besar secara efisien menggunakan Aspose.Slides for .NET dengan memanfaatkan konfigurasi tertentu yang meminimalkan penggunaan memori.
@@ -128,11 +123,3 @@ A5. Ya, Anda dapat memperoleh dukungan melalui forum komunitas Aspose atau mengh
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Menerapkan manajemen memori yang efisien untuk presentasi besar dapat meningkatkan kinerja aplikasi Anda secara signifikan, terutama di lingkungan yang membutuhkan banyak sumber daya. Dengan Aspose.Slides untuk .NET, Anda memiliki alat yang hebat untuk mencapai hal itu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /ko/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 차트에 애니메이션 추가하기 (Aspose.Slides for Java 사용)
 
 ## 소개
@@ -310,10 +306,3 @@ A: 반환된 `IEffect` 객체의 `Timing` 속성을 설정합니다. 예: `effec
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하는 방법: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [동적 PowerPoint Java 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint를 GIF로 변환하는 방법: 단계별 가이드](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

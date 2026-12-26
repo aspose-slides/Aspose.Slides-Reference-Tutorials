@@ -67,10 +67,6 @@ url: /zh-hant/java/animations-transitions/master-aspose-slides-java-morph-transi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for Java 添加 Morph 轉場
 
 ## 簡介
@@ -265,10 +261,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [如何使用 Aspose.Slides for Java 建立 PowerPoint 轉場 | 步驟指南](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [以程式方式在 Java 建立簡報 - 使用 Aspose.Slides 自動化 PowerPoint 轉場](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

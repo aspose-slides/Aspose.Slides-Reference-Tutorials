@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة الصور المبلطة إلى الشرائح باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -186,11 +181,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11) 
 
 جرب Aspose.Slides for Java اليوم وارتقِ بمستوى عرضك التقديمي إلى مستوى أعلى!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz jako tylko do odczytu w slajdach Java
-
 
 ## Wprowadzenie do zapisywania jako tylko do odczytu w slajdach Java przy użyciu Aspose.Slides dla Java
 
@@ -135,11 +128,3 @@ Jeśli zapomnisz hasła zabezpieczającego przed zapisem, nie ma wbudowanego spo
 ### Czy mogę zmienić hasło tylko do odczytu po jego ustawieniu?
 
 Tak, możesz zmienić hasło tylko do odczytu po jego ustawieniu. Użyj `setReadProtection(String newPassword)` metodę z nowym hasłem w celu aktualizacji hasła zabezpieczającego tylko do odczytu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Định dạng Bố cục trong Java Slides
-
 
 ## Giới thiệu về Định dạng Bố cục Access trong Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Truy cập hình dạng �
 ```
 
 Sau đó bạn có thể sử dụng `IFillFormat` Và `ILineFormat` phương pháp như đã trình bày trong các câu trả lời trước để sửa đổi định dạng đường và tô của hình dạng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

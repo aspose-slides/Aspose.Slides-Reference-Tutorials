@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握投影片動畫
 
 ## 介紹
@@ -85,11 +79,3 @@ pres.Save(dataDir + "SampleTransition_out.pptx", SaveFormat.Pptx);
 您可以從 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪裡購買 Aspose.Slides for .NET？
 購買圖書館 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

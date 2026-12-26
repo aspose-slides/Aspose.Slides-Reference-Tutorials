@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování SVG v prezentacích
-
 
 Chcete vylepšit své prezentace poutavými SVG tvary? Aspose.Slides pro .NET může být vaším dokonalým nástrojem pro dosažení tohoto cíle. V tomto komplexním tutoriálu vás provedeme procesem formátování SVG tvarů v prezentacích pomocí Aspose.Slides pro .NET. Postupujte podle poskytnutého zdrojového kódu a proměňte své prezentace ve vizuálně přitažlivá mistrovská díla.
 
@@ -123,12 +116,3 @@ Můžete navštívit fórum komunity Aspose (odkaz uvedený výše), kde můžet
 Chcete-li vytvořit vizuálně poutavé prezentace, zaměřte se na konzistenci designu, používejte vysoce kvalitní grafiku a udržujte obsah stručný a poutavý. Experimentujte s různými možnostmi formátování, jak je ukázáno v tomto tutoriálu.
 
 A teď se pusťte do toho a použijte tyto techniky k vytvoření úžasných prezentací, které zaujmou vaše publikum!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى تنسيق PDF
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -115,11 +108,3 @@ presentation.Save(outputPdf, SaveFormat.Pdf, pdfOptions);
 ### هل هناك نسخة تجريبية متاحة؟
 
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides لـ .NET من [هنا](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

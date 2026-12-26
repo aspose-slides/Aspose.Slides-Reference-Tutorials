@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in teckensnitt i HTML med Aspose.Slides för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,11 +162,3 @@ Se till att din undantagslista är korrekt konfigurerad och tillgänglig i din p
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

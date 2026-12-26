@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje znaczników wykresu w punkcie danych w slajdach Java
-
 
 ## Wprowadzenie do opcji znaczników wykresu w punkcie danych w slajdach Java
 
@@ -162,11 +155,3 @@ Tak, możesz dostosować różne aspekty wykresu, w tym tytuły, osie, etykiety 
 ### Gdzie mogę uzyskać dostęp do dokumentacji Aspose.Slides for Java i pobrać pliki?
 
 Dokumentację znajdziesz pod adresem [Tutaj](https://reference.aspose.com/slides/java/) i pobierz bibliotekę na [Tutaj](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

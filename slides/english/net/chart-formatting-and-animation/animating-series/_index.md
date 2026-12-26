@@ -7,14 +7,7 @@ weight: 12
 url: /net/chart-formatting-and-animation/animating-series/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animate Chart Series with Aspose.Slides for .NET
-
 
 Are you looking to add some pizzazz to your presentations with animated charts? Aspose.Slides for .NET is here to make your charts come to life. In this step-by-step guide, we'll show you how to animate series in a chart using Aspose.Slides for .NET. But before we dive into the action, let's cover the prerequisites.
 
@@ -31,7 +24,6 @@ Ensure you have the Aspose.Slides for .NET library installed. If you haven't alr
 Prepare a PowerPoint presentation (PPTX) with an existing chart that you want to animate.
 
 Now that we have the prerequisites covered, let's break down the process into a series of steps to animate the chart series.
-
 
 ## Step 1: Import Necessary Namespaces
 
@@ -117,11 +109,3 @@ Yes, you can try the library with a free trial from the [Aspose.Slides for .NET 
 
 ### Where can I purchase a license for Aspose.Slides for .NET?
 You can acquire a license for Aspose.Slides for .NET from the purchase page [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

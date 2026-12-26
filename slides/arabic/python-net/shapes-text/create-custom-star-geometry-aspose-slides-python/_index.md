@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء هندسة نجمية مخصصة في Python باستخدام Aspose.Slides للعروض التقديمية
 
 ## مقدمة
@@ -203,11 +198,3 @@ def create_presentation_with_custom_shape():
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد لتجربة إنشاء أشكال هندسية مخصصة في عروضك التقديمية؟ ابدأ اليوم باستخدام Aspose.Slides للغة بايثون!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

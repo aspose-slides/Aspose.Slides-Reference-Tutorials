@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση γραμματοσειρών Java PowerPoint και αντικατάσταση κειμένου
 
 ## Εισαγωγή
@@ -43,11 +37,3 @@
 Αντικαταστήστε εύκολα γραμματοσειρές σε παρουσιάσεις PowerPoint χρησιμοποιώντας Java με το Aspose.Slides. Ακολουθήστε τον λεπτομερή οδηγό μας για μια απρόσκοπτη διαδικασία μετάβασης γραμματοσειρών.
 ### [Αντικατάσταση κειμένου στο PowerPoint χρησιμοποιώντας Java](./replace-text-powerpoint-java/)
 Μάθετε πώς να αντικαθιστάτε κείμενο σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα για να αυτοματοποιήσετε τις ενημερώσεις των παρουσιάσεών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

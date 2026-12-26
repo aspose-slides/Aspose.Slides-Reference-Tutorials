@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie tekstu wewnątrz kolumny tabeli w programie PowerPoint przy użyciu języka Java
 
 ## Wstęp
@@ -96,11 +90,3 @@ Oczywiście! Aspose.Slides pozwala na rozbudowane opcje formatowania, w tym styl
 Darmową wersję próbną możesz pobrać ze strony [Strona z bezpłatną wersją próbną](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Sprawdź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby zobaczyć szczegółowe przykłady i wskazówki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

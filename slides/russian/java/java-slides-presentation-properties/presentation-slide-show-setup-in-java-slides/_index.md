@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка показа слайдов презентации в Java Slides
-
 
 ## Введение в настройку показа слайдов презентаций в Java Slides
 
@@ -154,11 +147,3 @@ try {
 ### Как можно дополнительно настроить параметры слайд-шоу?
 
 Вы можете изучить дополнительные настройки слайд-шоу, предоставляемые Aspose.Slides для Java, чтобы адаптировать слайд-шоу под свои нужды. Обратитесь к документации по адресу [здесь](https://reference.aspose.com/slides/java/) для получения подробной информации о доступных опциях и конфигурациях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do PDF včetně skrytých snímků pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -153,11 +148,3 @@ Prozkoumejte dále přizpůsobením PdfOptions a experimentováním s dalšími 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Vyzkoušejte implementovat toto řešení ještě dnes a zefektivnite proces správy vašich prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

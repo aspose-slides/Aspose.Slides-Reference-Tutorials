@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt hình ảnh làm nền cho slide bằng Aspose.Slides
-
 
 Trong thế giới thiết kế và tự động hóa bản trình bày, Aspose.Slides for .NET là một công cụ mạnh mẽ và đa năng cho phép các nhà phát triển dễ dàng thao tác các bản trình bày PowerPoint. Cho dù bạn đang xây dựng các báo cáo tùy chỉnh, tạo các bản trình bày tuyệt đẹp hay tự động tạo slide, Aspose.Slides for .NET là một tài sản có giá trị. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách đặt hình ảnh làm nền slide bằng thư viện đáng chú ý này.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET chủ yếu được thiết kế cho môi trường Wind
 ### 5. Aspose.Slides for .NET có cung cấp phiên bản dùng thử không?
 
 Có, bạn có thể dùng thử miễn phí Aspose.Slides cho .NET từ trang web tại [liên kết này](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

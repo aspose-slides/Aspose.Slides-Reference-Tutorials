@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java でレイアウトスライドの書式設定をマスターする
 
 ## 導入
@@ -144,11 +139,3 @@ A5: 訪問 [Aspose.Slides ドキュメント](https://reference。aspose.com/sli
 - **サポート**： [コミュニティフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides のスキルをさらに強化し、その強力な機能を最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

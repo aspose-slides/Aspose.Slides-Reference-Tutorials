@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nagyméretű PowerPoint-bemutatók elsajátítása: Aspose.Slides Pythonhoz
 
 ## Bevezetés
@@ -160,11 +155,3 @@ V1: Igen, a megfelelő Blob-kezelési beállítások konfigurálásával az Aspo
 
 **2. kérdés: Szükségem van fizetős licencre ezen funkciók használatához?**
 A2: Az ingyenes próbaverzió teljes funkcionalitást biztosít. Hosszabb távú használathoz érdemes megvásárolni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

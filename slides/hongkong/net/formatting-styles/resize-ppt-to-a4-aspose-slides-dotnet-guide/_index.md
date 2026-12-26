@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PowerPoint 調整為 A4 尺寸：逐步指南
 
 ## 介紹
@@ -183,11 +178,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 
 5. **我如何將其與其他系統整合？**
    - 使用 .NET 的互通性功能或 REST API 連接外部服務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

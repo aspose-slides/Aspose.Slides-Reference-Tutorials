@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片过渡效果
-
 
 ## 介绍：
 
@@ -45,11 +38,3 @@
 学习如何使用 Aspose.Slides for .NET 在幻灯片上设置过渡变形类型。包含代码示例的分步指南。立即提升您的演示文稿！ 
 ### [简单的幻灯片切换](./simple-slide-transitions/)
 学习如何使用 Aspose.Slides for .NET 通过简单的幻灯片切换功能增强您的 PowerPoint 演示文稿。包含源代码的分步指南。用引人入胜的视觉效果吸引您的观众！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

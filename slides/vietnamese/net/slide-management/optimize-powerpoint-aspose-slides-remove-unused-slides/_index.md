@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa các slide Master và Layout không sử dụng trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Hãy khám phá thêm các tính năng trong thư viện Aspose.Slides để nâ
 - **Diễn đàn hỗ trợ:** [Tham gia cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Sẵn sàng tối ưu hóa bài thuyết trình PowerPoint của bạn? Hãy bắt đầu bằng cách triển khai các giải pháp này với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

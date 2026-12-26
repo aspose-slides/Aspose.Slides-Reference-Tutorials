@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेबल में सेल बॉर्डर जोड़ें
 
 ## परिचय
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 हां, आप स्लाइडों के माध्यम से लूपिंग करके और प्रत्येक स्लाइड पर तालिका निर्माण तर्क लागू करके प्रक्रिया को स्वचालित कर सकते हैं।
 ### Aspose.Slides किस फ़ाइल स्वरूप का समर्थन करता है?
 Aspose.Slides PPT, PPTX, PDF, आदि सहित विभिन्न प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

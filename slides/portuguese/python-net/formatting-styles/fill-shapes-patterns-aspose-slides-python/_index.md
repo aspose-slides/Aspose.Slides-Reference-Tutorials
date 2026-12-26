@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Preencher formas com padrões no Aspose.Slides para Python
 
 Bem-vindo ao nosso guia completo sobre como aprimorar apresentações preenchendo formas com padrões usando **Aspose.Slides para Python**Seja você um desenvolvedor experiente ou iniciante em automação de apresentações, este tutorial o guiará por cada etapa do processo. Descubra como criar slides visualmente atraentes sem esforço.
@@ -151,11 +146,3 @@ Incentivamos você a aplicar essas habilidades em seu próximo projeto e ver o q
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Explore estes recursos para aprofundar seu conhecimento sobre o Aspose.Slides para Python e não hesite em participar dos fóruns da comunidade se precisar de mais ajuda. Divirta-se criando apresentações incríveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

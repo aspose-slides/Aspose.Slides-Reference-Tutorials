@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 연결 사이트를 사용하여 도형 연결
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Slides for Java는 상용 라이브러리이지만, 무료 평가판을 �
 네, 테스트 및 평가 목적으로 임시 면허를 발급받을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java 라이선스는 어디에서 구매할 수 있나요?
 Aspose 웹사이트에서 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

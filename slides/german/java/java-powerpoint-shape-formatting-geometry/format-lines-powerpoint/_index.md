@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linien in PowerPoint formatieren
 
 ## Einführung
@@ -95,11 +89,3 @@ Ja, Aspose.Slides für Java unterstützt eine große Bandbreite an Formen und Si
 Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases.aspose.com/).
 ### Wo finde ich ausführlichere Dokumentation?
 Eine ausführliche Dokumentation finden Sie auf der [Dokumentationsseite](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Sunum Slaytlarındaki OLE Nesne Çerçevelerine Erişim
-
 
 ## giriiş
 
@@ -107,11 +100,3 @@ Evet, Aspose.Slides'ı kullanarak sunum slaytlarınızdaki OLE nesnelerinin etki
 Sunum dünyasında, OLE nesne çerçevelerinin gücünden yararlanma yeteneği, içeriğinizi etkileşim ve etkileşim açısından yeni zirvelere taşıyabilir. .NET için Aspose.Slides, OLE nesne çerçevelerine erişme ve bunları düzenleme sürecini basitleştirerek, diğer uygulamalardan içerikleri sorunsuz bir şekilde entegre etmenizi ve sunumlarınızı zenginleştirmenizi sağlar. Adım adım kılavuzu izleyerek ve sağlanan kod örneklerini kullanarak, dinamik ve ilgi çekici slaytlar için bir olasılıklar dünyasının kilidini açacaksınız.
 
 Aspose.Slides ile OLE nesne çerçevelerinin potansiyelini ortaya çıkarın ve sunumlarınızı izleyicilerinizin dikkatini çeken etkileşimli deneyimlere dönüştürün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

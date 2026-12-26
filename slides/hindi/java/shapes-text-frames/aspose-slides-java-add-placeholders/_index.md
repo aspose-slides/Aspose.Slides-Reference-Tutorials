@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा स्लाइड्स में प्लेसहोल्डर्स जोड़ें: डेवलपर्स के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -187,11 +182,3 @@ A5: अप्रयुक्त ऑब्जेक्ट्स को हटा�
 ## संसाधन
 - **प्रलेखन**: [Aspose.Slides जावा दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना**: [Java के लिए Aspose.Slides प्राप्त करें](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

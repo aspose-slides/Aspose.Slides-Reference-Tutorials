@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassade numrerade punktlistor i PowerPoint med hjälp av Aspose.Slides för Java
 
 Att skapa engagerande och välorganiserade PowerPoint-presentationer är viktigt, särskilt när man arbetar med komplex data eller detaljerade instruktioner. En kraftfull funktion som kan förbättra dina bilders tydlighet och professionalism är anpassade numrerade punktlistor. Den här handledningen guidar dig genom implementeringen av denna funktion med Aspose.Slides för Java.
@@ -199,11 +194,3 @@ A: Vanliga problem inkluderar felaktig styckeformatering eller fel vid åtkomst 
 - **Gratis provperiod**: [Aspose Gratis Provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ خيار الرجوع إلى الخطوط في العروض التقديمية باستخدام Aspose.Slides لـ Python
 ## مقدمة
 عند إنشاء العروض التقديمية، من الضروري التأكد من عرض النص بشكل صحيح عبر مختلف اللغات ومجموعات الأحرف. قد يكون هذا صعبًا عندما لا تدعم بعض الخطوط نطاقات Unicode محددة. مع **Aspose.Slides لـ Python**يمكنك إدارة قواعد الرجوع إلى الخطوط بشكل فعال للحفاظ على سلامة المظهر المرئي لشرائحك بغض النظر عن الأحرف المستخدمة.
@@ -106,11 +101,3 @@ with slides.Presentation() as presentation:
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést jednotlivé snímky prezentace
-
 
 ## Představení Aspose.Slides pro .NET
 
@@ -149,11 +142,3 @@ Ano, podrobnou dokumentaci a příklady kódu naleznete na stránce s dokumentac
 ### Mohu si přizpůsobit rozvržení snímků pomocí Aspose.Slides?
 
 Ano, pomocí Aspose.Slides pro .NET si můžete přizpůsobit rozvržení snímků, přidat tvary, obrázky a aplikovat animace, což vám dává plnou kontrolu nad vašimi prezentacemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

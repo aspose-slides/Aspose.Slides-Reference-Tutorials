@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie kształtów geometrycznych w Javie z Aspose.Slides
 ## Wstęp
 Tworzenie i manipulowanie prezentacjami PowerPoint programowo może być potężnym atutem, szczególnie podczas automatyzacji generowania prezentacji lub dostosowywania slajdów. Dzięki Aspose.Slides for Java dodawanie złożonych kształtów staje się płynne i wydajne. Ten samouczek przeprowadzi Cię przez proces dodawania i modyfikowania kształtów geometrycznych w aplikacjach Java.
@@ -130,11 +125,3 @@ Rozważ przetwarzanie slajdów w partiach i wykorzystaj praktyki oszczędzania p
 **5. Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides dla Java?**
 Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykładowy kod.
 Mamy nadzieję, że ten samouczek był dla Ciebie pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

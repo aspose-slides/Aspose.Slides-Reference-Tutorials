@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-afbeeldingsobject converteren naar een groep vormen in Java-dia's
-
 
 ## Inleiding tot het converteren van SVG-afbeeldingsobjecten naar groepen vormen in Java-dia's
 
@@ -137,11 +130,3 @@ Ja, Aspose.Slides vereist een geldige licentie voor commercieel gebruik. U kunt 
 ### Kan ik het uiterlijk van de geconverteerde vormen aanpassen?
 
 Zeker! U kunt het uiterlijk, de grootte en de positie van de geconverteerde vormen naar wens aanpassen. Aspose.Slides biedt uitgebreide API's voor vormmanipulatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

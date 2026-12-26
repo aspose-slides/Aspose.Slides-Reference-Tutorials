@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So generieren Sie mit Aspose.Slides in Python eine Miniaturansicht aus Foliennotizen
 
 ## Einführung
@@ -148,11 +143,3 @@ Die nächsten Schritte könnten das Erkunden weiterer Funktionen von Aspose.Slid
 - [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz für Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

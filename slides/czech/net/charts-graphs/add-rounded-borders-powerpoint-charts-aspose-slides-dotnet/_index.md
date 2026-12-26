@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat zaoblené okraje do grafů PowerPointu pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto techniky ve svém dalším pr
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

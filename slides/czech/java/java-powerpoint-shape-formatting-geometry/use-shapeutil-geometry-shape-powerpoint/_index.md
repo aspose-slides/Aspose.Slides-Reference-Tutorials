@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití ShapeUtil pro geometrické tvary v PowerPointu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Aspose.Slides nabízí bezplatnou zkušební verzi, kterou si můžete stáhnout
 Ten/Ta/To `ShapeUtil` Třída v Aspose.Slides poskytuje užitečné metody pro práci s tvary, jako je například převod grafických cest na geometrické cesty.
 ### Kde mohu získat podporu pro Aspose.Slides?
 Podporu můžete získat od [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

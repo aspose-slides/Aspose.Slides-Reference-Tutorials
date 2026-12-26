@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace úpravy SmartArt v PowerPointu pomocí Aspose.Slides .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -194,11 +189,3 @@ Jste připraveni posunout své dovednosti v automatizaci PowerPointu na další 
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu budete dobře vybaveni k vylepšení svých možností správy prezentací pomocí Aspose.Slides .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

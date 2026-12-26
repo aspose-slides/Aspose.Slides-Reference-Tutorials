@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avslöjar magin med effektiv avfasad dataåterhämtning i Slides
 
 ## Introduktion
@@ -77,11 +71,3 @@ Skaffa en tillfällig licens från [här](https://purchase.aspose.com/temporary-
 Ja, du kan köpa Aspose.Slides för .NET [här](https://purchase.aspose.com/buy) för att låsa upp dess premiumfunktioner för kommersiella projekt.
 ### Vad händer om jag stöter på problem under implementeringen?
 Sök hjälp från Aspose.Slides för .NET-communityn på [supportforum](https://forum.aspose.com/c/slides/11) för snabba och hjälpsamma lösningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

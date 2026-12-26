@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar datos de un libro de trabajo desde la caché de gráficos en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -149,11 +144,3 @@ Siguiendo esta guía, ha aprendido a recuperar datos de libros de trabajo de las
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 글꼴 관리
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션에서 글꼴을
 Aspose.Slides for Java를 사용하여 Java PowerPoint 프레젠테이션의 텍스트 프레임 서식을 지정하는 방법을 배워보세요. 슬라이드의 시각적인 매력을 손쉽게 향상시켜 보세요.
 ### [Java PowerPoint에서 효과적인 텍스트 스타일 데이터](./effective-text-style-data-java-powerpoint/)
 Aspose.Slides for Java를 사용하여 Java PowerPoint 프레젠테이션의 텍스트 스타일을 완벽하게 조정하세요. 인상적인 콘텐츠를 제작하기 위해 서식을 동적으로 사용자 정의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

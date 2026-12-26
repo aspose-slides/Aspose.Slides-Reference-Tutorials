@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de gráficos en diapositivas de Java
-
 
 ¿Listo para descubrir el poder de los gráficos dinámicos en tus diapositivas de Java? Con Aspose.Slides para Java, puedes crear gráficos atractivos sin esfuerzo. Esta guía completa te guiará por los pasos esenciales, desde la instalación hasta la creación perfecta de gráficos.
 
@@ -43,11 +36,3 @@ Aprenda a crear gráficos de dispersión en Java con Aspose.Slides. Guía paso a
 Aprenda a personalizar gráficos en Java Slides con Aspose.Slides para Java. Explore las opciones de gráficos secundarios y mejore sus presentaciones.
 ### [Gráfico de mapa de árbol en diapositivas de Java](./tree-map-chart-java-slides/)
 Cree gráficos de mapa de árbol en Java Slides con Aspose.Slides para Java. Guía paso a paso con código fuente para visualizar datos jerárquicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

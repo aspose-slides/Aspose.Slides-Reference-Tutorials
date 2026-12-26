@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint में फ़ॉन्ट प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -181,11 +176,3 @@ A5: हाँ, मदद लें [Aspose फ़ोरम](https://forum.aspose
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides Java का उपयोग करके गतिशील और आकर्षक पावरपॉइंट प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

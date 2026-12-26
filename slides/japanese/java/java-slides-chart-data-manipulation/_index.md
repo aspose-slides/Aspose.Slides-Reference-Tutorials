@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドチャートデータ操作
 
 Javaベースのスライドプレゼンテーションを次のレベルに引き上げる準備はできていますか？Aspose.Slides for Javaを使えば、チャートデータを簡単に操作し、視覚的に美しく、洞察力に富んだ、聴衆を魅了するプレゼンテーションを作成できます。この記事では、Aspose.SlidesがJava開発者にデータドリブンなチャート作成をどのように支援するのかを探ります。
@@ -62,11 +56,3 @@ Aspose.Slides for Javaを使用して、Javaスライドで標準グラフを作
 Aspose.Slidesのステップバイステップのチュートリアルで、Java Slidesで魅力的な組織図を作成する方法を学びましょう。組織構造を簡単にカスタマイズし、視覚化できます。
 ### [Javaスライドの円グラフ](./pie-chart-java-slides/)
 Aspose.Slides for Javaを使用して、PowerPointプレゼンテーションで魅力的な円グラフを作成する方法を学びましょう。Java開発者向けのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

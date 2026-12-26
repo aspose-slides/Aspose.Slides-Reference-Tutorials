@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-smartart-manipulation/add-nodes-specific-position-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Nodes at Specific Position in SmartArt using Java
 
 ## Introduction
@@ -78,11 +72,3 @@ Yes, you can customize the appearance of nodes, including their size, color, and
 Yes, Aspose.Slides provides libraries for multiple programming languages, including .NET and Python.
 ### Is there a trial version available for Aspose.Slides?
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

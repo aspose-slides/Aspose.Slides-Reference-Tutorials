@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và thêm biểu đồ hình tròn vào bài thuyết trình bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Việc tạo ra các bài thuyết trình hấp dẫn thường liên quan đến nhiều thứ hơn là chỉ văn bản; các yếu tố trực quan như biểu đồ có thể tăng cường đáng kể tác động của việc kể chuyện dữ liệu của bạn. Nếu bạn đang muốn thêm biểu đồ hình tròn động vào bài thuyết trình PowerPoint của mình theo chương trình, **Aspose.Slides cho .NET** là một công cụ mạnh mẽ giúp cho nhiệm vụ này trở nên liền mạch và hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn cách thêm biểu đồ hình tròn vào slide thuyết trình và cấu hình nó với các nguồn dữ liệu bên ngoài.
@@ -130,11 +125,3 @@ Khám phá thêm bằng cách tùy chỉnh kiểu biểu đồ, thêm nhiều lo
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 Hãy bắt đầu tích hợp Aspose.Slides vào dự án của bạn ngay hôm nay để nâng cao và tự động hóa các bài thuyết trình PowerPoint của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

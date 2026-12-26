@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các nút vào SmartArt trong Java PowerPoint
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Hoàn toàn có thể lặp lại các slide và thêm các nút SmartArt khi c�
 Có, Aspose.Slides for Java cung cấp một bộ tính năng toàn diện để thao tác trên PowerPoint, bao gồm tạo slide, hoạt ảnh và quản lý hình dạng.
 ### Tôi có thể tìm kiếm sự hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc tìm hiểu tài liệu để biết hướng dẫn chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

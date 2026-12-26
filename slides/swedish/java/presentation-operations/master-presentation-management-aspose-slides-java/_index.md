@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra presentationshantering i Java med Aspose.Slides
 
 ## Introduktion
@@ -169,11 +164,3 @@ Genom att bemästra dessa funktioner kan du förbättra dina Java-applikationer 
 ## Resurser
 - **Dokumentation:** [Aspose.Slides Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner:** [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

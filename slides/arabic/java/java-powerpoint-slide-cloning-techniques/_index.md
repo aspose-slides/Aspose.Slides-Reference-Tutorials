@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات استنساخ شرائح PowerPoint باستخدام Java
 
 ##  مقدمة
@@ -57,11 +51,3 @@
 استنسخ الشرائح داخل العرض التقديمي نفسه باستخدام Aspose.Slides لجافا مع دليلنا. مثالي للمطورين الذين يرغبون في تبسيط عمليات PowerPoint.
 ### [استنساخ الشريحة إلى النهاية ضمن نفس العرض التقديمي](./clone-slide-end-within-same-presentation-powerpoint/)
 تعرّف على كيفية استنساخ شريحة إلى نهاية عرض تقديمي باستخدام Aspose.Slides لجافا من خلال هذا الدليل المفصل. مثالي لمطوري جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

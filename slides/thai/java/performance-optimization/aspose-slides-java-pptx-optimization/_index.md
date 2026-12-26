@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพไฟล์ PPTX โดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์สำหรับการเพิ่มประสิทธิภาพการทำงาน
 
 **จัดการการนำเสนอ PowerPoint ของคุณอย่างมีประสิทธิภาพใน Java ด้วย Aspose.Slides**
@@ -179,11 +174,3 @@ try {
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gelişmiş Etkileşim için Aspose.Slides Kullanarak .NET Slaytlarında Metne Köprüler Nasıl Eklenir
 
 ## giriiş
@@ -153,11 +148,3 @@ A: URL'yi doğrulayın ve doğru biçimlendirildiğinden emin olun. Varsa ağ er
 - **Destek:** [Aspose Forum'a katılın](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuz, hiper bağlantıları etkili bir şekilde eklemek için iyi donanımlı olmanızı sağlayarak sunumlarınızı daha dinamik ve becerikli hale getirir. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

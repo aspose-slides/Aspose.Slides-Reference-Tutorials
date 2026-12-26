@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slayt Grafik Oluşturma
-
 
 Java slaytlarınızdaki dinamik grafiklerin gücünü açığa çıkarmaya hazır mısınız? Aspose.Slides for Java ile, büyüleyici grafikleri zahmetsizce oluşturabilirsiniz. Bu kapsamlı kılavuz, kurulumdan grafik mükemmelliğine kadar temel adımlarda size yol gösterecektir.
 
@@ -43,11 +36,3 @@ Aspose.Slides kullanarak Java'da Dağılım Grafikleri oluşturmayı öğrenin. 
 Java Slaytlarında grafikleri Aspose.Slides for Java kullanarak nasıl özelleştireceğinizi öğrenin. İkinci çizim seçeneklerini keşfedin ve sunumlarınızı geliştirin.
 ### [Java Slaytlarında Ağaç Haritası Grafiği](./tree-map-chart-java-slides/)
 Java için Aspose.Slides kullanarak Java Slaytlarında Ağaç Haritası Grafikleri Oluşturun. Hiyerarşik verileri görselleştirmek için kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

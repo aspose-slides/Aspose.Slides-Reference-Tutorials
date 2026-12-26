@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 管理 PowerPoint 頁首和頁尾
 
 ## 介紹
@@ -181,11 +176,3 @@ A5：使用 Python 腳本以程式設計方式修改演示文稿，並根據需�
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以使用 Aspose.Slides for Python 有效管理簡報元素並輕鬆建立專業投影片。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

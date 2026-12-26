@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione dei font nelle diapositive di PowerPoint con Aspose.Slides per Python
 Scopri la potenza di migliorare gli stili di testo delle tue presentazioni senza sforzo utilizzando la libreria Aspose.Slides per Python. Questa guida completa ti guiderà nell'impostazione delle proprietà dei font nelle forme per rendere le tue diapositive visivamente accattivanti.
 
@@ -171,11 +166,3 @@ Prova a mettere in pratica ciò che hai imparato personalizzando una presentazio
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Scarica Aspose.Slides per Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

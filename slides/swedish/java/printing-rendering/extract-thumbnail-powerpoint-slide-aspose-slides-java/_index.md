@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar en PowerPoint-bildminiatyr med hjälp av Java och Aspose.Slides
 
 ## Introduktion
@@ -168,11 +163,3 @@ A4: Aspose.Slides fungerar främst med bildformat som PPTX. För PDF-filer kan d
 
 **F5: Vad händer om jag stöter på en `MemoryLeakException` när man bearbetar stora filer?**
 A5: Se till att du kasserar alla resurser på rätt sätt och överväg att öka heap-storleken som allokeras till din JVM.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

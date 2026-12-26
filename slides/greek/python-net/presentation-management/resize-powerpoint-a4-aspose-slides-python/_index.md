@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αλλαγή μεγέθους διαφανειών PowerPoint σε A4 χρησιμοποιώντας το Aspose.Slides σε Python: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς στο [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/python-net/)
 - **Λήψη Aspose.Slides**: Αποκτήστε την τελευταία έκδοση από [Ιστότοπος του Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

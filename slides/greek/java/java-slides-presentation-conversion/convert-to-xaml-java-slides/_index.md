@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε XAML σε Java Slides
-
 
 ## Εισαγωγή Μετατροπή σε XAML σε διαφάνειες Java
 
@@ -169,11 +162,3 @@ static class NewXamlSaver implements IXamlOutputSaver
 ### Υπάρχουν άλλες μορφές εξόδου που υποστηρίζονται από το Aspose.Slides;
 
 Ναι, το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα μορφών εξόδου, όπως PDF, HTML, εικόνες και άλλα. Μπορείτε να εξερευνήσετε αυτές τις επιλογές στην τεκμηρίωση του API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した .NET PowerPoint 操作の習得
 
 ## 導入
@@ -202,11 +197,3 @@ A2: はい、Aspose.Slides は PPT や PPTX を含む幅広い PowerPoint ファ
 
 **Q3: .NET での Aspose.Slides の一般的な使用例は何ですか?**
 A3: 一般的な使用例には、レポート生成の自動化、プレゼンテーション テンプレートの作成、データベースのデータを使用したスライドの更新、SmartArt やその他の視覚要素を使用したプレゼンテーションの強化などがあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

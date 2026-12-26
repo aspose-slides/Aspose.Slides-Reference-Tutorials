@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stosować wypełnienie gradientowe do kształtów za pomocą Aspose.Slides dla .NET
 
 Tworzenie wizualnie atrakcyjnych prezentacji jest kluczowe w dzisiejszym cyfrowym krajobrazie. Niezależnie od tego, czy przygotowujesz slajdy na spotkania biznesowe, czy do celów edukacyjnych, dodawanie wypełnień gradientowych może podnieść Twoje kształty PowerPoint ze zwykłych na niezwykłe. Ten kompleksowy przewodnik przeprowadzi Cię przez używanie Aspose.Slides dla .NET, aby zastosować wypełnienie gradientowe do kształtu elipsy w prezentacji PowerPoint.
@@ -156,11 +151,3 @@ Teraz wiesz, jak stosować wypełnienia gradientowe do kształtów w prezentacja
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem zachwycających prezentacji już dziś, wykorzystując potencjał Aspose.Slides dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

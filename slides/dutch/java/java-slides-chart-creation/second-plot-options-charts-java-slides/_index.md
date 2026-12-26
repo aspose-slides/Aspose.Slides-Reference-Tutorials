@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tweede plotopties voor grafieken in Java-dia's
-
 
 ## Inleiding tot tweede plotopties voor grafieken in Java-dia's
 
@@ -101,11 +94,3 @@ De `PieSplitBy` De eigenschap bepaalt hoe het cirkeldiagram wordt gesplitst. U k
 ### Hoe stel ik de positie van de splitsing in een cirkeldiagram in?
 
 U kunt de positie van de splitsing in een cirkeldiagram instellen met behulp van de `setPieSplitPosition` methode. Pas de waarde aan om de gewenste positie op te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

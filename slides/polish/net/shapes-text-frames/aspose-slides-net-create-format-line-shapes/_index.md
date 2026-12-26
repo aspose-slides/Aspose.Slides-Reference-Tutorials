@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i formatować kształty linii w Aspose.Slides .NET: przewodnik krok po kroku
 
 W dzisiejszym cyfrowym świecie tworzenie wizualnie angażujących prezentacji jest kluczowe. Niezależnie od tego, czy jesteś profesjonalistą biznesowym, nauczycielem czy projektantem, generowanie dynamicznych slajdów z niestandardowym formatowaniem może znacznie ulepszyć Twój przekaz. Dzięki Aspose.Slides dla .NET dodawanie i stylizowanie kształtów linii w prezentacjach staje się bezwysiłkowe. Ten przewodnik przeprowadzi Cię przez każdy krok, aby zapewnić Ci praktyczne doświadczenie z tą potężną biblioteką.
@@ -189,11 +184,3 @@ Następne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji As
 
 3. **Jak skutecznie zarządzać dużymi prezentacjami?**
    - Aby zoptymalizować wydajność, stosuj wydajne struktury danych, przetwarzanie wsadowe i usuwaj obiekty po użyciu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

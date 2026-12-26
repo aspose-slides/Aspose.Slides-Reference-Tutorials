@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Nasıl Kullanılır: Excel Hücre Değerleri PPT Grafik Etiketleri Olarak
 
 ## giriiş
@@ -150,11 +145,3 @@ Bir sonraki adım olarak, sunumlarınızı daha da geliştirmek için Aspose.Sli
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/net/)
 
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bugün Aspose.Slides for .NET'e dalın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

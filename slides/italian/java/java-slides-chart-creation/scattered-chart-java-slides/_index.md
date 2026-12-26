@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico sparso in Java Slides
-
 
 ## Introduzione ai grafici sparsi in Aspose.Slides per Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Sentiti libero di esplorare ulteriori opzioni di personalizzazione nella documentazione di Aspose.Slides per Java.
 
 Ricordati di sostituire `"Your Document Directory"` con il percorso effettivo in cui desideri salvare la presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

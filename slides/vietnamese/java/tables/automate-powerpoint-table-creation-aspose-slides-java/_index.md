@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo bảng trong PowerPoint bằng Aspose.Slides cho Java
 
 Trong môi trường làm việc bận rộn ngày nay, việc tạo ra các slide hấp dẫn về mặt thị giác và được tổ chức tốt là điều cần thiết. Với **Aspose.Slides cho Java**, bạn có thể tự động hóa việc tạo và định dạng bảng trong bài thuyết trình PowerPoint, giúp tiết kiệm thời gian và nâng cao chất lượng bài thuyết trình.
@@ -176,11 +171,3 @@ A4: Các bài thuyết trình lớn có thể tiêu tốn nhiều bộ nhớ. T�
 
 **Câu hỏi 5: Làm thế nào để áp dụng định dạng có điều kiện cho các ô bảng trong PowerPoint bằng Aspose.Slides?**
 A5: Mặc dù không có hỗ trợ trực tiếp cho định dạng có điều kiện như Excel, bạn có thể sử dụng logic trong mã của mình để định dạng ô dựa trên điều kiện bằng cách thay đổi kiểu hoặc màu theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

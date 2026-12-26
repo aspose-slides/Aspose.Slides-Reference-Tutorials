@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Videos mit Java und Aspose.Slides in PowerPoint-Folien ein: Eine umfassende Anleitung
 
 ## Einführung
@@ -162,11 +157,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie die [Aspose-Dokume
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

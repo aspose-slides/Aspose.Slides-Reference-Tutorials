@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中添加 OLE 对象框
 
 ## 介绍
@@ -88,11 +82,3 @@ Aspose.Slides 与多种 PowerPoint 版本兼容，确保无缝集成。
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
 ### 在哪里可以找到对 Aspose.Slides for Java 的支持？
 您可以从 Aspose.Slides 论坛寻求支持和帮助 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

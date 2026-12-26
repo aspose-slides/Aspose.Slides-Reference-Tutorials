@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunum Manipülasyonu ve Dönüşümünün Gücünü Serbest Bırakma
 
 .NET için Aspose.Slides öğreticilerinin kapsamlı koleksiyonuna hoş geldiniz. Burada sunum düzenleme, dönüştürme ve PowerPoint işleme sanatını keşfedeceksiniz. Bu öğreticiler, Aspose.Slides'ın yeteneklerinde ustalaşmanız için rehberiniz olarak hizmet eder ve sunum oluşturma, özelleştirme ve dönüştürmenin çeşitli yönlerinde sorunsuz bir şekilde gezinmenizi sağlar. İster PowerPoint görevlerini otomatikleştirmek, ister sunumları farklı biçimlere dönüştürmek veya slaytları multimedya ile geliştirmek isteyin, bu öğreticiler geliştirme yolculuğunuzu güçlendirmek için adım adım talimatlar sağlar.
@@ -22,113 +16,18 @@ Aspose.Slides for .NET ile sunum dönüştürme dünyasına dalın. PowerPoint s
 ## Sunum Manipülasyonu: Dinamik Sunumların Büyüsünü Açığa Çıkarmak
 Aspose.Slides for .NET kullanarak sunum düzenlemede yaratıcılığınızı ve verimliliğinizi serbest bırakın. PowerPoint sunumlarını programatik olarak dinamik bir şekilde oluşturma, değiştirme ve geliştirme sürecinde size yol gösteren öğreticileri keşfedin. Slayt düzenlerini ve içerikleri yönetmekten animasyonlar ve multimedya eklemeye kadar, bu öğreticiler sizi izleyicilerinizi büyüleyen ilgi çekici ve etkileşimli sunumlar hazırlama becerileriyle donatır.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Slides for .NET ile PowerPoint'te Tabloları Yönetme](./tables/)
 Ayrıntılı kılavuzumuzla PowerPoint'te tabloların nasıl oluşturulacağını, biçimlendirileceğini ve yönetileceğini öğrenin. Sunumlarınızı düzenli veriler ve görsellerle geliştirin.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Aspose.Slides ile PowerPoint'te Tablo Hücrelerine Resim Ekleme" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Aspose.Slides ile PowerPoint'te Tablolar Oluşturun ve Biçimlendirin" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Aspose.Slides ile PowerPoint'te Standartlaştırılmış Tablolar Oluşturun" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Aspose.Slides ile PowerPoint'te Tablo Şeffaflığını Ayarlama" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="PowerPoint Sunumlarında Kenarlıksız Tablolar Oluşturma" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="PowerPoint Sunumlarında Dikey Metinli Tablolar Oluşturma" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Temel PowerPoint Şekil Kategorileri](./shapes/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarında güçlü grafiklerin nasıl oluşturulacağını ve düzenleneceğini öğrenin. Her beceri düzeyindeki geliştiriciler için eksiksiz eğitimler.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Aspose.Slides ile PowerPoint'te Özel Çizgi Şekilleri Oluşturma" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Aspose.Slides ile PowerPoint Slaytlarına Resim Ekleme" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Aspose.Slides ile PowerPoint'te Animasyonlu Metin Efektleri Oluşturma" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Aspose.Slides for .NET ile PowerPoint'te Grup Şekilleri Oluşturun" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Aspose.Slides ile PowerPoint'te Yakınlaştırma Çerçeveleri Oluşturma" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Aspose.Slides ile PowerPoint'te Gradient Dolu Elips Şekilleri Oluşturma" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Aspose.Slides kullanarak PowerPoint'te Döşenmiş Görüntü Doldurma ile Şekiller Oluşturma" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="PowerPoint'te Özel Satır Biçimlendirmesiyle Dikdörtgen Şekli Oluşturma" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Aspose.Slides ile PowerPoint'te Eliptik Şekiller Oluşturma" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="PowerPoint Sunumlarında GeometryShape'e Segmentler Ekleme" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Aspose.Slides ile PowerPoint Şekillerindeki Geometri Yollarını Değiştirin" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="PowerPoint'te Dikdörtgen Şekilleri Oluşturma ve Döndürme" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="PowerPoint Sunumlarında Şekilleri Hizalama ve Gruplama" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Aspose.Slides ile PowerPoint'te Döşeli Görüntü Arka Planları Oluşturun" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Slides for .NET ile Ana Grafik Oluşturma](./charts/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarında güçlü grafiklerin nasıl oluşturulacağını ve düzenleneceğini öğrenin. Her beceri düzeyindeki geliştiriciler için eksiksiz eğitimler.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Aspose.Slides ile PowerPoint'te Grafik Veri Noktası Renklerini Özelleştirin" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Aspose.Slides ile PowerPoint Çizgi Grafiklerinde Özel Görüntü İşaretleyicileri" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Aspose.Slides Kullanarak PowerPoint Grafiklerine Trend Çizgileri Ekleyin" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Aspose.Slides ile PowerPoint'te Grafikleri Değiştirme" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Aspose.Slides ile Kümelenmiş Sütun Grafikleri Oluşturma" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Aspose.Slides for .NET ile Özel Sütun Grafikleri Oluşturma" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Aspose.Slides Kullanarak PowerPoint'te Pasta Grafiği Oluşturma" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Aspose.Slides kullanarak PowerPoint'te bir Treemap Grafiği Oluşturun" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Biçimlendirme ve Stil Oluşturma İçin Kapsamlı Kılavuz](./text/)
 PowerPoint sunumlarında metin eklemeyi, biçimlendirmeyi ve stil vermeyi öğrenin. Etkili slaytlar oluşturmak için metin hizalaması, yazı tipleri ve efektler konusunda uzmanlaşın.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Aspose.Slides for .NET ile PowerPoint'te Metin Sütunları Oluşturma" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Aspose.Slides ile PowerPoint'te Harflere Göre Metni Canlandırın" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Aspose.Slides'ta TextBox ile PowerPoint Sunumları Oluşturun" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Aspose.Slides'ta PowerPoint'te İç Gölge Efektleriyle Metin Oluşturma" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="PowerPoint'te Aspose.Slides ile Dönen Grafik Başlıkları ve Etiketleri" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="Biçimlendirilmiş Metinle PowerPoint Sunumları Oluşturma" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Aspose.Slides ile PowerPoint'te Biçimlendirilmiş Metin Kutuları Oluşturma" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Aspose.Slides ile PowerPoint'te Çok Düzeyli Madde İşaretleri Oluşturma" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="PowerPoint Sunumlarında Özel Madde İşaretleri Oluşturma" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Aspose.Slides ile PowerPoint Slaytlarında Metni Ortaya Koyma" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Aspose.Slides Kullanarak PowerPoint'te Dikey Metin Oluşturma" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Aspose.Slides ile PowerPoint'te Gölge Efektli Metin Ekleme" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Slides .NET Eğitimleri
 ### [Başlarken](./getting-started/)
 .NET için Aspose.Slides yolculuğunuza kapsamlı başlangıç eğitimlerimizle başlayın. Nasıl yükleyeceğinizi, lisanslamayı nasıl ayarlayacağınızı ve ilk sunumlarınızı programatik olarak nasıl oluşturacağınızı öğrenin. PowerPoint otomasyonuna yeni başlayan geliştiriciler için mükemmel!
@@ -216,11 +115,3 @@ PowerPoint VBA makrolarıyla çalışın ve Aspose.Slides for .NET kullanarak su
 Aspose.Slides for .NET ile PowerPoint'te belge özelliklerini ve meta verilerini yönetin. Gelişmiş belge yönetimi için sunum meta verilerini okumayı, yazmayı ve kullanmayı öğrenin.
 ### [Toplu İşleme](./batch-processing/)
 Aspose.Slides for .NET ile birden fazla PowerPoint dosyasını verimli bir şekilde işleyin. Eğitimlerimiz toplu dönüştürme, otomasyon iş akışları ve yüksek hacimli sunum işleme tekniklerini gösterir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

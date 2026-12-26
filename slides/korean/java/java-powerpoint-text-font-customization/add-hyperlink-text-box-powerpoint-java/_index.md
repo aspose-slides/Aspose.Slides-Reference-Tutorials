@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 상자에 하이퍼링크 추가
 
 ## 소개
@@ -84,11 +78,3 @@ Aspose 커뮤니티에서 지원을 받을 수 있습니다. [여기](https://fo
 네, 임시 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides는 다른 Java 라이브러리와 호환됩니까?
 Aspose.Slides는 포괄적인 PowerPoint 조작을 위해 다양한 Java 라이브러리와 잘 통합됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

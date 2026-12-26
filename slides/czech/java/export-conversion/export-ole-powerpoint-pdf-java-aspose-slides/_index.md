@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export objektů OLE z PowerPointu do PDF pomocí Aspose.Slides v Javě
 
 V dnešní digitální době je efektivní správa a konverze dokumentů nezbytná pro firmy a profesionály. Tento tutoriál ukazuje, jak toho můžete využít **Aspose.Slides pro Javu** exportovat objekty OLE (propojování a vkládání objektů) ze souborů PowerPoint (PPTX) do PDF se zachováním vložených dat.
@@ -161,11 +156,3 @@ Další kroky by mohly zahrnovat integraci této funkce do větší aplikace neb
 - **Zakoupit licenci**Prozkoumejte možnosti nákupu na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci prostřednictvím [Dočasný odkaz na licenci](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Pro další dotazy navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

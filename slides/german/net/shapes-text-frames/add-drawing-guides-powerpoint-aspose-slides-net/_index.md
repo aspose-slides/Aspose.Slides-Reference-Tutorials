@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anleitung zum Hinzufügen von Zeichenhilfslinien in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -158,11 +153,3 @@ A: Ja, es unterstützt verschiedene Formate wie PDF und Bilder für Konvertierun
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die Kunst des Hinzufügens von Zeichenhilfslinien in PowerPoint mit Aspose.Slides für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

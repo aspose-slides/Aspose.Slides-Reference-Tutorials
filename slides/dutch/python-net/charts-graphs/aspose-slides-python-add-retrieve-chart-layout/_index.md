@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Python onder de knie krijgen: grafieklay-out toevoegen en ophalen
 
 Visuele elementen spelen een cruciale rol bij het trekken van de aandacht en het effectief overbrengen van informatie in presentaties. Met Aspose.Slides voor Python kunt u programmatisch geavanceerde grafieken aan uw dia's toevoegen en de lay-outafmetingen ervan naadloos ophalen. Deze tutorial begeleidt u bij het toevoegen en beheren van grafieklay-outs met Aspose.Slides, zodat u moeiteloos boeiende presentaties kunt maken.
@@ -156,11 +151,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Duik in de onderstaand
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

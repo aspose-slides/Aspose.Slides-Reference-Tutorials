@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace konfigurace roztečí mřížky v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -166,11 +161,3 @@ Pro další čtení a nástroje:
 - **Fórum podpory:** Získejte přístup k pomoci a řešením z komunity.
 
 Tento tutoriál si klade za cíl co nejvíce usnadnit konfigurování prezentací v PowerPointu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

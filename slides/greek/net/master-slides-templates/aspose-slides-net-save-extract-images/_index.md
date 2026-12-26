@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη Διαχείριση Παρουσιάσεων με το Aspose.Slides για .NET: Αποθήκευση και Εξαγωγή Εικόνων από Αρχεία PowerPoint
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ foreach (IPPImage img in slide.Images)
 - **Υποστήριξη**Για επιπλέον βοήθεια, επικοινωνήστε μέσω του [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides σήμερα και φέρτε επανάσταση στον τρόπο που διαχειρίζεστε τις παρουσιάσεις!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

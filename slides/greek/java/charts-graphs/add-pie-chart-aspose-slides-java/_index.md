@@ -37,11 +37,6 @@ url: /el/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Προσθέσετε ένα Γράφημα Πίτας σε Παρουσίαση Χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -240,12 +235,3 @@ A: Ναι, το Maven artifact `aspose-slides` περιέχει ολόκληρη
 - [Πώς να Προσαρμόσετε Τα Χρώματα Γραφήματος Πίτας σε Java με Aspose.Slides – Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Δημιουργία Γραφήματος Πίτας-Πίτας σε Java με Aspose.Slides: Ένας Εκτενής Οδηγός](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Κινούμενα Γραφήματα PowerPoint Χρησιμοποιώντας Aspose.Slides για Java – Ένας Οδηγός Βήμα‑Βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

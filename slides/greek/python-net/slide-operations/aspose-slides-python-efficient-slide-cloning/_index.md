@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε αποτελεσματικά τις διαφάνειες του PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ### Εισαγωγή
@@ -169,11 +164,3 @@ YOUR_OUTPUT_DIRECTORY = 'YOUR_OUTPUT_DIRECTORY/'
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να κλωνοποιήσετε αποτελεσματικά τις διαφάνειες χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

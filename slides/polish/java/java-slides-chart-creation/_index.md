@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wykresów slajdów Java
-
 
 Czy jesteś gotowy, aby odblokować moc dynamicznych wykresów w swoich slajdach Java? Dzięki Aspose.Slides for Java możesz bez wysiłku tworzyć fascynujące wykresy. Ten kompleksowy przewodnik przeprowadzi Cię przez niezbędne kroki, od instalacji po perfekcję wykresu.
 
@@ -43,11 +36,3 @@ Dowiedz się, jak tworzyć wykresy punktowe w Javie przy użyciu Aspose.Slides. 
 Dowiedz się, jak dostosowywać wykresy w Java Slides przy użyciu Aspose.Slides for Java. Poznaj opcje drugiego wykresu i ulepsz swoje prezentacje.
 ### [Wykres mapy drzewa w slajdach Java](./tree-map-chart-java-slides/)
 Utwórz wykresy map drzew w slajdach Java przy użyciu Aspose.Slides dla Java. Przewodnik krok po kroku z kodem źródłowym do wizualizacji danych hierarchicznych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

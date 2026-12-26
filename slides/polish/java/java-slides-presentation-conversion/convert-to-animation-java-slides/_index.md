@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj na animację w slajdach Java
-
 
 # Wprowadzenie do konwersji na animację w slajdach Java z Aspose.Slides dla Java
 
@@ -138,12 +131,3 @@ Tak, możesz dostosować format pliku eksportowanych ramek. W naszym przykładzi
 ### Gdzie mogę znaleźć więcej materiałów i dokumentacji dla Aspose.Slides dla Java?
 
 Obszerną dokumentację i zasoby dotyczące Aspose.Slides dla języka Java można znaleźć na stronie [Aspose.Slides dla Java API Reference](https://reference.aspose.com/slides/java/) strona.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

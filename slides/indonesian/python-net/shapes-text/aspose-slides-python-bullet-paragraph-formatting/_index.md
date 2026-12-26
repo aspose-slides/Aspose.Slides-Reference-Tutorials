@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Python: Sempurnakan Slide Anda dengan Indentasi Poin dan Pemformatan Paragraf
 
 ## Perkenalan
@@ -203,11 +198,3 @@ Langkah selanjutnya? Cobalah mengintegrasikan keterampilan ini ke dalam proyek A
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang menakjubkan dengan Aspose.Slides hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

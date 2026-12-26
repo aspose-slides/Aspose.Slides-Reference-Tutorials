@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar encabezados y pies de página de PowerPoint con Aspose.Slides en Python
 
 ## Introducción
@@ -181,11 +176,3 @@ A5: Utilice scripts de Python para modificar presentaciones mediante programaci�
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, podrás gestionar eficazmente los elementos de una presentación con Aspose.Slides para Python y crear diapositivas profesionales fácilmente. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

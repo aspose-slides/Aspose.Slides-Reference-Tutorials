@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 바이너리 글꼴 데이터를 추출하는 방법
 ## 소개
 PowerPoint 프레젠테이션에서 직접 글꼴 데이터를 추출해야 했던 적이 있으신가요? 사용자 지정 디자인을 만들거나 문서 전체의 일관성을 유지하려는 경우, 바이너리 글꼴 데이터를 가져오는 것은 매우 중요합니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides** 이 작업을 쉽게 달성할 수 있습니다.
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **지원하다**: [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 프레젠테이션의 잠재력을 최대한 활용하는 여정을 시작하세요. 오늘 바로 이 기술들을 구현하고 애플리케이션에서 새로운 기능을 활용해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

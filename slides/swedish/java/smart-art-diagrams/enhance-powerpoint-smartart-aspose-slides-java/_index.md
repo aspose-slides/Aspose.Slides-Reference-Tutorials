@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra PowerPoint SmartArt-diagram med Aspose.Slides för Java: En omfattande guide
 
 ## Introduktion
@@ -172,11 +167,3 @@ Genom att följa den här guiden har du lärt dig att skapa och anpassa SmartArt
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

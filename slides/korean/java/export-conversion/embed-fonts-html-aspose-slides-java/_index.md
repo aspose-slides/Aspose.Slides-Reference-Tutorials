@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 HTML에 글꼴을 포함하는 방법: 단계별 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ Aspose.Slides의 추가 기능을 살펴보고 다양한 형식의 글꼴을 내
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

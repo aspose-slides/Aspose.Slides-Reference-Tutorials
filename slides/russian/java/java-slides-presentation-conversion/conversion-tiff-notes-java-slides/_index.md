@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование в TIFF с примечаниями в Java Slides
-
 
 ## Введение в преобразование в TIFF с примечаниями в Java Slides
 
@@ -96,11 +89,3 @@ finally
 ### Где я могу найти дополнительную документацию и примеры для Aspose.Slides для Java?
 
 Вы можете изучить подробную документацию и примеры кода на странице справочной информации по API Aspose.Slides для Java. [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,12 +60,6 @@ url: /zh-hant/java/batch-processing/aspose-slides-java-automate-presentation-man
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven：建立 PPTX Java 檔案 – 指南
 
 ## 簡介
@@ -270,17 +264,8 @@ tpptxPresentation.save(
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Aspose.Slides for Java：精通 Java 應用程式中的簡報建立與投影片管理](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
 - [使用 Aspose.Slides 在 Java 中自動化簡報儲存：逐步指南](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 自動化 PowerPoint 任務：批次處理 PPTX 檔案的完整指南](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

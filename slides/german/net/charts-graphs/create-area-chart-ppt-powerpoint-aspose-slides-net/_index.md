@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Flächendiagramm in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -153,11 +148,3 @@ A5: Mit der Testversion können Sie alle Funktionen testen, Ihre Ausgabedateien 
 - **Kostenlose Testversion:** [Beginnen Sie mit der kostenlosen Version](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose.Slides Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

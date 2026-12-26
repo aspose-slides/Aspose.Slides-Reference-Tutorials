@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat vložená videa z PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Potřebovali jste někdy extrahovat videa vložená do prezentace v PowerPointu? Ať už jde o opětovné použití obsahu nebo archivaci, extrakce těchto mediálních souborů může ušetřit čas a zachovat cenné informace. V této komplexní příručce se podíváme na to, jak efektivně extrahovat vložená videa z prezentací v PowerPointu pomocí Aspose.Slides pro .NET.
@@ -133,11 +128,3 @@ V tomto tutoriálu jste se naučili, jak extrahovat vložená videa z prezentac�
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

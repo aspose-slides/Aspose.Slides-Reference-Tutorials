@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में स्मार्टआर्ट आकृति बनाएँ
 
 ## परिचय
@@ -71,11 +65,3 @@ pres.save(dataDir + "SimpleSmartArt_out.pptx", SaveFormat.Pptx);
 ### क्या मैं खरीदारी करने से पहले Aspose.Slides for Java आज़मा सकता हूँ?
 ज़रूर! आप एक निःशुल्क परीक्षण डाउनलोड करके Aspose.Slides for Java की क्षमताओं का पता लगा सकते हैं [यहाँ](https://releases.aspose.com/).
 Aspose.Slides के साथ Java का उपयोग करके गतिशील PowerPoint प्रस्तुतियाँ बनाएँ। बेहतर दृश्यों के लिए प्रोग्रामेटिक रूप से SmartArt आकृतियाँ जोड़ना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

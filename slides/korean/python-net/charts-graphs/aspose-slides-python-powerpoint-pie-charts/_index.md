@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 파이 차트 만들기
 
 **범주:** 차트 및 그래프
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - "Python용 Aspose.Slides"
 - "파워포인트 파이 차트"
 - "파이썬 파워포인트 차트"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

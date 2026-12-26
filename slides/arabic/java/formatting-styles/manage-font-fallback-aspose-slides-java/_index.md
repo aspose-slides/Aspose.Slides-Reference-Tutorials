@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة خطوط النسخ الاحتياطي في Java باستخدام Aspose.Slides: دليل كامل
 
 ## مقدمة
@@ -186,11 +181,3 @@ finally {
 
 **س: أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Slides؟**
 أ: استكشف [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) للحصول على أدلة شاملة وعينات التعليمات البرمجية والبرامج التعليمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint में चार्ट डेटा बिंदु रंग अनुकूलित करें
 
 Aspose.Slides for .NET प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों को बनाने और उनमें हेरफेर करने के लिए शक्तिशाली क्षमताएँ प्रदान करता है। यह उदाहरण दर्शाता है कि चार्ट के साथ प्रस्तुति कैसे बनाई जाए, डेटा पॉइंट का रंग कैसे बदला जाए और परिणाम को PowerPoint फ़ाइल के रूप में कैसे सहेजा जाए। अलग-अलग डेटा पॉइंट को कस्टमाइज़ करके, आप अपने चार्ट में विशिष्ट जानकारी को हाइलाइट करके अधिक प्रभावशाली प्रस्तुतियाँ बना सकते हैं।
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. निम्न विधियों में से किसी एक का उपयोग करके .NET के लिए Aspose.Slides स्थापित करें:
@@ -54,11 +43,3 @@ Aspose.Slides for .NET प्रोग्रामेटिक रूप से 
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

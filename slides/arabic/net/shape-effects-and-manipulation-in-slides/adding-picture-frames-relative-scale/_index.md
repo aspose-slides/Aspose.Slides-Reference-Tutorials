@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دورة تعليمية حول إضافة إطارات الصور باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -72,11 +66,3 @@ presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx",
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لطلب المساعدة من المجتمع وخبراء Aspose.
 ### أين يمكنني شراء Aspose.Slides لـ .NET؟
 يمكنك شراء Aspose.Slides لـ .NET من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

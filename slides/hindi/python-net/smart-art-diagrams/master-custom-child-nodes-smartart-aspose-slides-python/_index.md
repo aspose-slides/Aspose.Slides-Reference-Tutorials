@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट कस्टम चाइल्ड नोड्स में महारत हासिल करना
 
 आज के तेज़-तर्रार व्यावसायिक और शैक्षणिक वातावरण में, प्रभावी संचार के लिए आकर्षक और अच्छी तरह से संरचित ग्राफ़िक्स बनाना आवश्यक है। चाहे आप कॉर्पोरेट पेशेवर हों या शिक्षक, PowerPoint जैसे टूल में महारत हासिल करना आपके प्रेजेंटेशन कौशल को काफ़ी हद तक बढ़ा सकता है। SmartArt ग्राफ़िक्स के भीतर चाइल्ड नोड्स में हेरफेर करना चुनौतीपूर्ण और समय लेने वाला हो सकता है। यह ट्यूटोरियल आपको इस प्रक्रिया को सरल बनाने के लिए Python के लिए Aspose.Slides का उपयोग करने के बारे में मार्गदर्शन करेगा, जिससे SmartArt का सहज अनुकूलन संभव होगा।
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप Aspose.Slides for Python का उपयोग करके PowerPoint में SmartArt हेरफेर में महारत हासिल करने के अपने रास्ते पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

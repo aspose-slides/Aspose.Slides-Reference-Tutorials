@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk le az előző hangot PowerPoint animációkban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -146,11 +141,3 @@ Mostantól még jobb hangélményt nyújthat PowerPoint-bemutatóiban. Fedezze f
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Vezesd be ezt a megoldást még ma, hogy kézbe vehesd az irányítást a PowerPoint hangátmenetei felett!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

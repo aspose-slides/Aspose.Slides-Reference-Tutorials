@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí kompozitních geometrických tvarů v prezentacích
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, můžete vyzkoušet Aspose.Slides pro .NET s [bezplatná zkušební verze](
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za podporu a pomoc komunity.
 ### Otázka: Mohu si zakoupit dočasnou licenci?
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

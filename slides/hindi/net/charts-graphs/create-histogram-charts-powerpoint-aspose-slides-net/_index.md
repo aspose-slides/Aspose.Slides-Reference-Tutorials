@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में हिस्टोग्राम चार्ट बनाएं
 ## परिचय
 प्रस्तुतियों में डेटा का दृश्य प्रतिनिधित्व बनाना आवश्यक है, और हिस्टोग्राम आवृत्ति वितरण प्रदर्शित करने के लिए उत्कृष्ट उपकरण हैं। PowerPoint में इन चार्ट को मैन्युअल रूप से बनाना समय लेने वाला हो सकता है। यह ट्यूटोरियल लाभ उठाता है **.NET के लिए Aspose.Slides**, एक शक्तिशाली लाइब्रेरी जो पावरपॉइंट प्रेजेंटेशन में हिस्टोग्राम चार्ट के निर्माण को स्वचालित करती है। अपने वर्कफ़्लो में Aspose.Slides को एकीकृत करके, आप समय बचाएंगे और अपनी प्रेजेंटेशन गुणवत्ता को बढ़ाएंगे।
@@ -129,11 +124,3 @@ Aspose निःशुल्क परीक्षण, मूल्यांक�
 - **मुफ्त परीक्षण**के माध्यम से एक नि: शुल्क परीक्षण के साथ शुरू करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: इसके माध्यम से विस्तारित मूल्यांकन के लिए एक अस्थायी लाइसेंस प्राप्त करें [जोड़ना](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: अन्य डेवलपर्स के साथ जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

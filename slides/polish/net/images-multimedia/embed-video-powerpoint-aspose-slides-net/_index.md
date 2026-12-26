@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzić wideo w slajdzie programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -183,11 +178,3 @@ Dalsze informacje i zasoby:
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Opanowanie tych kroków sprawi, że będziesz dobrze wyposażony do tworzenia dynamicznych i bogatych w multimedia prezentacji przy użyciu Aspose.Slides dla .NET. Zacznij eksperymentować już dziś i zobacz, jaką różnicę może to zrobić w sposobie prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

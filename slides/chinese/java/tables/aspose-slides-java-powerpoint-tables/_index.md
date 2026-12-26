@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中创建和自定义表格
 
 在当今快节奏的数字环境中，快速创建动态演示文稿对于各行各业的专业人士至关重要。添加表格可以显著提高商业报告和教育演示文稿中数据的清晰度。然而，在 PowerPoint 中手动插入和格式化表格可能非常耗时。本教程利用 Aspose.Slides for Java 自动创建和自定义 PowerPoint 演示文稿中的表格，从而节省您宝贵的时间和精力。
@@ -199,11 +194,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 - “Aspose.Slides for Java”
 - “创建 PowerPoint 表格”
 - “以编程方式自定义 PowerPoint 演示文稿”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

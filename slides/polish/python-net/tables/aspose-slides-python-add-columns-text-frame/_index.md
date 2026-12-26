@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kolumny w ramce tekstowej za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -157,11 +152,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak dodawać kolumny w ramkach teks
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Życzymy udanej prezentacji i zachęcamy do eksperymentowania z Aspose.Slides, aby udoskonalić swoje prezentacje PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint jegyzetek diák testreszabása az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Készen állsz arra, hogy prezentációidat a következő szintre emeld? Próbá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az utadba, hogy professzionálisabb és személyre szabottabb prezentációkat készíthess az Aspose.Slides Pythonhoz segítségével. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Penyimpanan Presentasi dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -120,11 +115,3 @@ try {
     // Simpan presentasi ke direktori tertentu dengan format yang diinginkan
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

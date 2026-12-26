@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tải và Xuất bản trình bày sang HTML
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý các tệp trình bày hiệu quả là rất quan trọng đối với các doanh nghiệp và cá nhân phụ thuộc vào việc chia sẻ nội dung động. Cho dù cập nhật sổ tay hướng dẫn đào tạo hay phân phối quảng cáo tiếp thị, khả năng tải và xuất bản trình bày liền mạch có thể tiết kiệm thời gian và tăng năng suất. Trong hướng dẫn này, chúng ta sẽ khám phá cách bạn có thể tận dụng Aspose.Slides for Java để chuyển đổi các tệp trình bày hiện có thành HTML—một định dạng linh hoạt mở ra những hướng đi mới cho việc phân phối nội dung.
@@ -206,11 +201,3 @@ Việc xuất nội dung trình bày, đặc biệt là văn bản, sang HTML c�
 ## Cân nhắc về hiệu suất
 
 - **Quản lý bộ nhớ:** Sử dụng `dispose()` siêng năng giải phóng tài nguyên và ngăn ngừa rò rỉ bộ nhớ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

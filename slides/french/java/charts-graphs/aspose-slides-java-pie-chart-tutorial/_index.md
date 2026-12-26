@@ -70,11 +70,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter Excel à PowerPoint : Présentation dynamique avec un diagramme circulaire utilisant Aspose.Slides pour Java
 
 Dans l’environnement actuel axé sur les données, **ajoutez Excel à PowerPoint** rapidement et de manière fiable afin que votre audience puisse voir les chiffres sous forme visuelle. Ce tutoriel vous guide à travers la génération d’un PowerPoint depuis Excel, la création d’un diagramme circulaire avec Java, et la configuration de la plage de données du graphique — le tout avec Aspose.Slides pour Java. À la fin, vous disposerez d’une présentation prête à l’emploi qui récupère les données en direct depuis un classeur Excel.
@@ -302,17 +297,8 @@ R : Oui – après avoir récupéré la série, vous pouvez définir `series.g
 **Testé avec :** Aspose.Slides 25.4 pour Java (JDK 16) & Aspose.Cells 25.4  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment mettre à jour la plage de données d’un graphique PowerPoint en utilisant Aspose.Slides pour Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Comment ajouter un diagramme circulaire PowerPoint avec Aspose.Slides pour Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Comment ajouter des graphiques à PowerPoint en utilisant Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

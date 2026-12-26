@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione efficiente dei collegamenti ipertestuali nelle presentazioni Java con Aspose.Slides
 
 ## Introduzione
@@ -130,11 +125,3 @@ A: Scorrere tutte le forme e le porzioni di testo per estrarre i dati dei colleg
 - **Prova gratuita:** https://releases.aspose.com/slides/java/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 - **Supporto:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

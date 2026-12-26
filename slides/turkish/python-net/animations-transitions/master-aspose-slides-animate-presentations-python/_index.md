@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: Python'da PowerPoint Sunumlarını Canlandırın
 
 ## giriiş
@@ -173,11 +168,3 @@ Artık Aspose.Slides for Python'ı etkili bir şekilde kullanmak için gereken b
 ### Sonraki Adımlar
 - Slaytlarınıza animasyonlar ve efektler ekleyerek deneyler yapın.
 - Sunumlarınızı geliştirmek için Aspose.Slides'ın diğer yeteneklerini keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

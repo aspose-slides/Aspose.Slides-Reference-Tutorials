@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir clique de hiperlink de macro no Aspose.Slides para .NET
-
 
 No mundo do desenvolvimento de software moderno, criar apresentações dinâmicas e interativas é um aspecto fundamental. O Aspose.Slides para .NET é uma biblioteca poderosa que permite trabalhar com apresentações de forma integrada. Seja para criar uma apresentação empresarial ou um slideshow educacional, a capacidade de definir cliques em hiperlinks de macro pode aprimorar significativamente a experiência do usuário. Neste guia passo a passo, mostraremos o processo de configuração de cliques em hiperlinks de macro usando o Aspose.Slides para .NET. 
 
@@ -114,11 +107,3 @@ Sim, você pode personalizar a aparência da AutoForma ajustando suas propriedad
 
 ### Onde posso obter ajuda ou suporte para o Aspose.Slides para .NET?
 Se você encontrar problemas ou tiver dúvidas, pode buscar ajuda no fórum de suporte do Aspose [aqui](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

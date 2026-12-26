@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение математических уравнений в презентациях: полное руководство по использованию Aspose.Slides Java
 
 ## Введение
@@ -204,11 +199,3 @@ The `toLatex()` Метод преобразует ваш математичес�
 5. **Как оптимизировать производительность при работе с большими презентациями?**
    
    Эффективно управляйте ресурсами и оперативно избавляйтесь от неиспользуемых объектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

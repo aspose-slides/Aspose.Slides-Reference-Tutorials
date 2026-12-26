@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание форматированных текстовых полей в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET — это мощный API, позволяющий разработчикам создавать, изменять и конвертировать презентации Microsoft PowerPoint без необходимости установки Microsoft Office. В этом примере показано, как создать презентацию с отформатированным текстовым полем, применяя пользовательские стили шрифтов, размеры и цвета для улучшения визуальной привлекательности.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides для .NET — это мощный API, позволяющий р
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
 - [Бесплатный форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

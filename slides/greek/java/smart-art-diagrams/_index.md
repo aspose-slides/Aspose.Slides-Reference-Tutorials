@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο PowerPoint SmartArt και διαγραμμάτων για το Aspose.Slides Java
 
 Κατακτήστε το SmartArt και τη δημιουργία διαγραμμάτων με τα ολοκληρωμένα εκπαιδευτικά μας βοηθήματα Aspose.Slides για προγραμματιστές Java. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να δημιουργείτε διάφορους τύπους SmartArt, να προσαρμόζετε κόμβους και συνδέσεις, να εφαρμόζετε οργανογράμματα και να προγραμματίζετε σύνθετες οπτικές ιεραρχίες. Κάθε εκπαιδευτικό βοήθημα παρέχει πρακτικά παραδείγματα κώδικα Java για εργασία με διαφορετικές διατάξεις διαγραμμάτων, βοηθώντας σας να δημιουργείτε παρουσιάσεις με σαφείς, επαγγελματικές οπτικές σχέσεις και διαδικασίες που βελτιώνουν τη σαφήνεια των πληροφοριών.
@@ -83,11 +78,3 @@
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

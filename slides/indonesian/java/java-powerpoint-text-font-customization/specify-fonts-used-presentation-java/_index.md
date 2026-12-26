@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Font yang Digunakan dalam Presentasi dengan Java
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Ya, Anda dapat menentukan font pada berbagai level termasuk level slide, bentuk,
 Aspose.Slides tidak memberlakukan batasan ketat pada jumlah font kustom; namun, pertimbangkan implikasi kinerja.
 ### Bisakah saya memuat font secara dinamis saat runtime tanpa menanamkannya dalam aplikasi saya?
 Ya, Anda dapat memuat font dari sumber eksternal atau memori seperti yang ditunjukkan dalam tutorial ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

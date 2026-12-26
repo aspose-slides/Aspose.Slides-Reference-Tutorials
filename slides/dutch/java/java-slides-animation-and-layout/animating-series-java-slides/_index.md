@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Series animeren in Java-dia's
-
 
 ## Inleiding tot het animeren van series in Aspose.Slides voor Java
 
@@ -133,11 +126,3 @@ Je kunt de lus in stap 3 uitbreiden om animaties toe te voegen voor alle reeksen
 ### Hoe kan ik de animatieduur en -vertraging aanpassen?
 
 U kunt de animatieduur en -vertraging aanpassen door eigenschappen voor de animatie-effecten in te stellen. Raadpleeg de documentatie van Aspose.Slides voor Java voor meer informatie over de beschikbare aanpassingsopties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

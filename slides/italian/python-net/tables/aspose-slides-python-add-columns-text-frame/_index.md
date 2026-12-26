@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere colonne in una cornice di testo utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -157,11 +152,3 @@ A questo punto, dovresti avere una solida conoscenza di come aggiungere colonne 
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Buona presentazione e sentitevi liberi di sperimentare Aspose.Slides per migliorare le vostre presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

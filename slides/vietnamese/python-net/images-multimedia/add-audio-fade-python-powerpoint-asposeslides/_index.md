@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cải thiện bài thuyết trình PowerPoint: Thêm hiệu ứng âm thanh mờ dần vào/ra bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ A5: Sử dụng Aspose.Slides cùng với các thư viện như PyDub hoặc mov
 - **Tải xuống:** [Nhận Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Mua:** [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu tại đây](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

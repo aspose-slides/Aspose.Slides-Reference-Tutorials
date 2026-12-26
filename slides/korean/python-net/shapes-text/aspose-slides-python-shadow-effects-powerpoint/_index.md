@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 도형에 그림자 효과 추가
 ## 소개
 Python과 강력한 Aspose.Slides 라이브러리를 사용하여 도형에 시각적으로 매력적인 그림자 효과를 추가하여 PowerPoint 프레젠테이션을 더욱 돋보이게 하세요. 이 튜토리얼에서는 프로그래밍 방식으로 동적 그림자를 적용하여 심미성과 참여도를 모두 향상시키는 방법을 안내합니다.
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

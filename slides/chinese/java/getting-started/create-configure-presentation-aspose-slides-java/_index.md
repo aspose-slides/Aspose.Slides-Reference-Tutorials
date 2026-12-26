@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 创建和配置演示文稿
 
 以编程方式创建动态演示文稿可以简化工作流程，尤其是在处理图表等数据可视化时。在本教程中，您将学习如何使用 Aspose.Slides for Java 创建和配置演示文稿，从而实现自动生成视觉吸引力强且信息丰富的演示文稿。
@@ -194,11 +189,3 @@ A5：确保所有资源都得到妥善处置，并检查保存方法中的兼容
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/slides/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose.Slides 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

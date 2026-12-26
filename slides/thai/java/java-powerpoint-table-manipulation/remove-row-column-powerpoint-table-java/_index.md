@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวหรือคอลัมน์ในตาราง PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -82,11 +76,3 @@ Aspose.Slides ให้การสนับสนุนที่ครอบค
 ใช่ Aspose.Slides ถูกใช้กันอย่างแพร่หลายในสภาพแวดล้อมขององค์กรสำหรับงานอัตโนมัติของ PowerPoint เนื่องจากคุณสมบัติและประสิทธิภาพที่แข็งแกร่ง
 ### ฉันสามารถทดลองใช้ Aspose.Slides ก่อนซื้อได้หรือไม่?
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีของ Aspose.Slides ได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握幻灯片过渡类型
 
 欢迎阅读这份关于如何使用 Aspose.Slides for Python 增强 PowerPoint 演示文稿的全面指南！本教程将指导您应用各种幻灯片切换效果，让您的幻灯片更具动感和吸引力。
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # 保存演示文稿
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uložit PPTX jako předlohu snímků pomocí Aspose.Slides pro Python
 
 Ve světě prezentací jsou efektivita a kontrola prvořadé. Ať už připravujete obchodní návrh nebo vzdělávací přednášku, schopnost programově manipulovat se snímky vám může ušetřit čas a zajistit konzistenci. Tento tutoriál vás provede používáním Aspose.Slides pro Python k uložení prezentace v PowerPointu v zobrazení Předloha snímků. Ideální pro vývojáře, kteří chtějí automatizovat své procesy správy snímků.
@@ -130,11 +125,3 @@ A: Zapojte se do komunity prostřednictvím [Fórum Aspose](https://forum.aspose
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do světa automatizované správy prezentací s Aspose.Slides pro Python a transformujte způsob, jakým pracujete se svými snímky. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

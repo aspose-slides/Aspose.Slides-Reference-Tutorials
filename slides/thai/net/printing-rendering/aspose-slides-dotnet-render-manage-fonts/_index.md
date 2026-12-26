@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีใช้ Aspose.Slides สำหรับ .NET เพื่อเรนเดอร์และจัดการสไลด์ PowerPoint
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ foreach (IFontData fontData in embeddedFonts)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะทดลองใช้และรวมโซลูชันเหล่านี้เข้ากับโครงการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

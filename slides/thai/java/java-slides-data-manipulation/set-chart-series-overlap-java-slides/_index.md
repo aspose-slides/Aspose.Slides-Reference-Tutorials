@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าการทับซ้อนของชุดแผนภูมิในสไลด์ Java
-
 
 ## การแนะนำการทับซ้อนของชุดแผนภูมิในสไลด์ Java
 
@@ -118,11 +111,3 @@ Aspose.Slides สำหรับ Java มีตัวเลือกการป
 ### ฉันสามารถหาทรัพยากรและตัวอย่างเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 สำหรับเอกสารและตัวอย่างที่ครอบคลุม โปรดไปที่หน้าอ้างอิง Aspose.Slides สำหรับ Java: [เอกสารอ้างอิง API ของ Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

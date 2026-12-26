@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปทรงทางเรขาคณิตและตำแหน่งในสไลด์โดยใช้ Aspose.Slides
-
 
 ## การแนะนำ
 
@@ -59,11 +52,3 @@
 เรียนรู้วิธีปรับปรุงสไลด์การนำเสนอของคุณด้วยข้อมูลมุมเอียงที่มีประสิทธิภาพโดยใช้ Aspose.Slides คำแนะนำที่ครอบคลุมพร้อมคำแนะนำทีละขั้นตอนและโค้ดตัวอย่าง
 ### [การซ่อนรูปร่างในสไลด์การนำเสนอด้วย Aspose.Slides](./hiding-shapes/)
 เรียนรู้วิธีซ่อนรูปร่างในสไลด์การนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ คำถามที่พบบ่อย และแนวทางปฏิบัติที่ดีที่สุดสำหรับการนำเสนอแบบไดนามิก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides — podsumowanie masteringu Zooms in .NET
 
 ## Wstęp
@@ -87,11 +81,3 @@ Oczywiście! Możesz dodać hiperłącza do swoich slajdów, a one będą płynn
 W najnowszej wersji nie ma już ścisłych ograniczeń co do liczby sekcji, jakie można dodać do prezentacji.
 ### Czy jest dostępna wersja próbna Aspose.Slides?
 Tak, możesz zapoznać się z funkcjami Aspose.Slides, pobierając [bezpłatna wersja próbna](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

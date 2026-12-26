@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและการสตรีมงานนำเสนอด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ A: แน่นอน คุณสามารถสตรีมการนำ�
 ## ทรัพยากร
 เพื่อการสำรวจและการสนับสนุนเพิ่มเติม:
 - **เอกสารประกอบ:** [อ้างอิง Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

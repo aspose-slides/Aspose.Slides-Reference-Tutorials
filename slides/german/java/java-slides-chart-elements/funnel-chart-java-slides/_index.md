@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trichterdiagramm in Java-Folien
-
 
 ## Einführung in Trichterdiagramme in Java-Folien
 
@@ -152,11 +145,3 @@ Sie können Fehler und Ausnahmen mithilfe der standardmäßigen Ausnahmebehandlu
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Slides für Java?
 
 Weitere Beispiele und eine ausführliche Dokumentation zur Verwendung von Aspose.Slides für Java finden Sie im [Dokumentation](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

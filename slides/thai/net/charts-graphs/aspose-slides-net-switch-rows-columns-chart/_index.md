@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สลับแถวและคอลัมน์ในแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ A5: คุณสามารถขอความช่วยเหลือไ�
 - **การซื้อและใบอนุญาตทดลองใช้งาน:** ข้อมูลที่มีอยู่เกี่ยวกับ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/net/).
 
 คู่มือที่ครอบคลุมนี้น่าจะช่วยให้คุณสลับแถวและคอลัมน์ในแผนภูมิได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET และช่วยเพิ่มความสามารถในการนำเสนอข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

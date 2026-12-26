@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Presentasi Menarik dengan Aspose.Slides.NET: Panduan Lengkap
 
 ## Perkenalan
@@ -211,11 +206,3 @@ Siap membuat tayangan slide yang menarik? Mulailah menerapkan teknik ini hari in
 - **Mendukung:** Bergabunglah dalam diskusi dan dapatkan bantuan mengenai [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Mulailah perjalanan Anda untuk membuat presentasi dinamis menggunakan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

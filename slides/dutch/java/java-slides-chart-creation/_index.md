@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides-grafiek maken
-
 
 Ben je klaar om de kracht van dynamische grafieken in je Java-dia's te benutten? Met Aspose.Slides voor Java maak je moeiteloos boeiende grafieken. Deze uitgebreide handleiding leidt je door de essentiële stappen, van installatie tot het perfectioneren van je grafiek.
 
@@ -43,11 +36,3 @@ Leer hoe u spreidingsdiagrammen maakt in Java met Aspose.Slides. Stapsgewijze ha
 Leer hoe je grafieken in Java Slides kunt aanpassen met Aspose.Slides voor Java. Ontdek de opties voor een tweede plot en verbeter je presentaties.
 ### [Boomdiagram in Java-dia's](./tree-map-chart-java-slides/)
 Maak boomdiagrammen in Java Slides met Aspose.Slides voor Java. Stapsgewijze handleiding met broncode voor het visualiseren van hiërarchische gegevens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิหลายหมวดหมู่ใน Java Slides
-
 
 ## การแนะนำแผนภูมิหลายหมวดหมู่ใน Java สไลด์ด้วย Aspose.Slides
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### ฉันจะเพิ่มชื่อเรื่องลงในแผนภูมิได้อย่างไร
 
 คุณสามารถเพิ่มชื่อเรื่องให้กับแผนภูมิได้โดยใช้ `ch.getChartTitle().getTextFrame().setText("Chart Title");` วิธี.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

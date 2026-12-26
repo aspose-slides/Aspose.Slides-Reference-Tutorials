@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Tạo và tùy chỉnh Slide trình bày của bạn
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ A: Hoàn toàn đúng. Aspose.Slides có thể được tích hợp liền mạc
 - **Tải về**: [Bản phát hành Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Mua**: [Mua giấy phép Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

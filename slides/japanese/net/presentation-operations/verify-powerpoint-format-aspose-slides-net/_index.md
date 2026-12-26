@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して、読み込まずに PowerPoint 形式を検証する方法
 
 ## 導入
@@ -167,11 +162,3 @@ Aspose.Slides for .NET を使って、ファイル全体を読み込むことな
 - **無料トライアル**無料トライアルをご利用ください [Aspose ダウンロード](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**延長テストのための一時ライセンスを取得する [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問や問題がある場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

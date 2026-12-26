@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте обновления верхнего и нижнего колонтитула в презентациях с помощью Aspose.Slides для Python
 
 ## Введение
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **Бесплатная пробная версия и временная лицензия:** [Получите бесплатную пробную версию или временную лицензию](https://releases.aspose.com/slides/python-net/)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и применение Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

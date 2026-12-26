@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: Prezentációs diák létrehozása és testreszabása
 
 ## Bevezetés
@@ -183,11 +178,3 @@ V: Teljesen egyetértek. Az Aspose.Slides zökkenőmentesen integrálható adate
 - **Letöltés**: [Aspose Slides kiadások](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás**: [Aspose licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

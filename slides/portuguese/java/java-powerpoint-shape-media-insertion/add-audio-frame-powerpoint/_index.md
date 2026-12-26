@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quadro de áudio no PowerPoint
 
 ## Introdução
@@ -83,11 +77,3 @@ Sim, você pode criar apresentações do PowerPoint com quadros de áudio incorp
 O Aspose.Slides para Java oferece amplas opções de personalização, permitindo que você adapte a aparência do reprodutor de áudio às suas preferências.
 ### Existe uma versão de teste disponível para o Aspose.Slides para Java?
 Sim, você pode acessar uma avaliação gratuita do Aspose.Slides para Java em seu [site](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

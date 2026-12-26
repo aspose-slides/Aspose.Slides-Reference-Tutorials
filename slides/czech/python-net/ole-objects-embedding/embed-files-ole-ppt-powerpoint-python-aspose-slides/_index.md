@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vkládat soubory jako objekty OLE v PowerPointu pomocí Pythonu a Aspose.Slides
 
 ## Zavedení
@@ -84,11 +79,3 @@ Přečtěte si binární obsah souboru, který chcete vložit. To zahrnuje otev�
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

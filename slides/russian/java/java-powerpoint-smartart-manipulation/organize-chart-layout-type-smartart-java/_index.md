@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Организация типа макета диаграммы в SmartArt с использованием Java
 
 ## Введение
@@ -63,11 +57,3 @@ presentation.save(dataDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Pptx)
 Да, вы можете получить доступ к бесплатной пробной версии Aspose.Slides, чтобы изучить ее возможности, прежде чем принять решение о покупке.
 ### Куда я могу обратиться за поддержкой по вопросам, связанным с Aspose.Slides?
 Если вам нужна помощь или у вас есть вопросы относительно Aspose.Slides, вы можете посетить форум поддержки. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

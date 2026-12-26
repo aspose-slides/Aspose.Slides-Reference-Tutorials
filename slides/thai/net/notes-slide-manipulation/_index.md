@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการสไลด์โน้ต
 
 ## การแนะนำ
@@ -47,11 +41,3 @@
 เรียนรู้วิธีลบโน้ตออกจากสไลด์เฉพาะในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราพร้อมโค้ดต้นฉบับที่สมบูรณ์เพื่อจัดการสไลด์ของคุณผ่านโปรแกรมได้อย่างราบรื่น
 ### [ลบบันทึกจากสไลด์ทั้งหมด](./remove-notes-from-all-slides/)
 เรียนรู้วิธีลบโน้ตออกจากสไลด์ทั้งหมดในงานนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้ซึ่งมีตัวอย่างโค้ดต้นฉบับครบถ้วนเพื่อให้บรรลุเป้าหมายของคุณได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

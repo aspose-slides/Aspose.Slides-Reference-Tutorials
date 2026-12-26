@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ स्लाइड पृष्ठभूमि में महारत हासिल करना
 Aspose.Slides for Python का उपयोग करके स्लाइड बैकग्राउंड वैल्यू तक पहुँचने और उसमें हेरफेर करने का तरीका सीखकर PowerPoint प्रेजेंटेशन की क्षमता को अनलॉक करें। यह व्यापक ट्यूटोरियल आपको इस सुविधा को प्रभावी ढंग से लागू करने के लिए आवश्यक प्रत्येक चरण के माध्यम से मार्गदर्शन करता है, जिससे यह सुनिश्चित होता है कि आपकी प्रस्तुति सबसे अलग दिखे।
 
@@ -150,11 +145,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

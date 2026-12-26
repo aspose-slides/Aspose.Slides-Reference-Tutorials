@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gambar PowerPoint dan Tutorial Multimedia untuk Aspose.Slides Java
 
 Tutorial gambar dan multimedia kami menunjukkan kepada Anda cara menyempurnakan presentasi PowerPoint dengan media kaya menggunakan Aspose.Slides di Java. Panduan praktis ini membahas cara memasukkan dan memformat gambar, menambahkan klip audio dan video, membuat album gambar, dan mengelola pengaturan pemutaran media. Setiap tutorial menyertakan contoh kode Java terperinci untuk skenario multimedia umum, yang membantu Anda membangun aplikasi presentasi yang lebih menarik yang secara efektif menggabungkan slide dengan elemen visual dan audio.
@@ -113,11 +108,3 @@ Pelajari cara menambahkan dan memangkas video dengan mudah dalam presentasi Powe
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

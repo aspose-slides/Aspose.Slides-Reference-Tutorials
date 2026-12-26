@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Folienübergangseffekte mit Aspose.Slides und Python fest
 
 ## Einführung
@@ -148,11 +143,3 @@ A: Stellen Sie sicher, dass Ihre Umgebung richtig eingerichtet ist, und lesen Si
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

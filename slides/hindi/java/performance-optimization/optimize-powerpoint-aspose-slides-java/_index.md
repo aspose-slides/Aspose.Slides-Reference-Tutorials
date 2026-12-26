@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint प्रस्तुतियों को अनुकूलित करें
 
 ## जावा के लिए Aspose.Slides का उपयोग करके अप्रयुक्त मास्टर और लेआउट स्लाइड्स को हटाकर फ़ाइल का आकार कैसे कम करें और प्रदर्शन में सुधार करें
@@ -173,11 +168,3 @@ try {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड के साथ, अब आप जावा में Aspose.Slides का उपयोग करके अपने पावरपॉइंट प्रेजेंटेशन को अनुकूलित करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

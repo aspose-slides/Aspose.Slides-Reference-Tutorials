@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: प्रस्तुतियों में आकृतियाँ जोड़ना और छिपाना
 
 क्या आप गतिशील आकृतियाँ जोड़कर या प्रोग्रामेटिक रूप से उनकी दृश्यता को नियंत्रित करके अपने PowerPoint प्रस्तुतियों को बेहतर बनाना चाहते हैं? यह ट्यूटोरियल आपको Aspose.Slides for Java का उपयोग करने के बारे में बताता है, जो PowerPoint फ़ाइलों को आसानी से बनाने और उनमें हेरफेर करने के लिए डिज़ाइन की गई एक मज़बूत लाइब्रेरी है। चाहे आप स्लाइड निर्माण को स्वचालित कर रहे हों या सामग्री दृश्यता को अनुकूलित कर रहे हों, इन कौशलों में महारत हासिल करने से आपका वर्कफ़्लो काफ़ी हद तक सुव्यवस्थित हो सकता है।
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for Java में महारत हासिल करने की अपनी यात्रा शुरू करें, और प्रस्तुति सामग्री को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

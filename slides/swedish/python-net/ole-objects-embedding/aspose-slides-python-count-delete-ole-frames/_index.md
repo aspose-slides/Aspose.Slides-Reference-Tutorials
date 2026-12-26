@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Räkna och ta bort OLE-objektramar med Aspose.Slides för Python
 
 I det moderna digitala landskapet är effektiv presentationshantering avgörande. Den här handledningen lär dig hur du använder **Aspose.Slides för Python** att räkna och ta bort OLE-ramar (Object Linking and Embedding) i PowerPoint-presentationer, vilket optimerar både innehållskvalitet och filprestanda.
@@ -149,11 +144,3 @@ Nästa steg? Försök att integrera dessa funktioner i en större automatiserad 
 - [Ladda ner Aspose.Slides för Python](https://releases.aspose.com/slides/python-net/)
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 마커가 있는 선형 차트를 만드는 방법
 
 ## 소개
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 활용하면 매력적이고 유익한 프레젠테이션을 쉽게 만들 수 있습니다. 즐거운 차트 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

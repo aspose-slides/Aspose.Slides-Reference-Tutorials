@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 向け PowerPoint のセキュリティと保護に関するチュートリアル
 
 Java開発者向けの包括的なAspose.Slidesセキュリティチュートリアルで、PowerPointドキュメントのセキュリティ保護方法を習得しましょう。これらの詳細なガイドでは、パスワード保護の実装、デジタル署名の適用、ドキュメントの暗号化の管理、プログラムによる編集権限の制御方法を説明します。各チュートリアルでは、一般的なセキュリティシナリオに対応したJavaコード例が提供されており、データの機密性と整合性を維持しながら、プレゼンテーションコンテンツでの適切なコラボレーションをサポートするアプリケーションの構築に役立ちます。
@@ -50,11 +45,3 @@ Aspose.Slides for Javaを使って、パスワードでPowerPointプレゼンテ
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

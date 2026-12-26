@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير النص في PowerPoint باستخدام Aspose.Slides لـ Java: دليل شامل
 ## مقدمة
 هل ترغب في إضافة لمسة إبداعية إلى عروض PowerPoint التقديمية؟ يُمكن لتدوير النص أن يجعل شرائحك أكثر جاذبية وجاذبية بصريًا، خاصةً عند الحاجة إلى إدراج المزيد من المعلومات في مساحة محدودة أو إبراز أقسام محددة. في هذا البرنامج التعليمي، سنرشدك خلال عملية تدوير النص في PowerPoint باستخدام Aspose.Slides لـ Java.
@@ -171,11 +166,3 @@ A5: يمكن تشغيل التطبيقات على أي منصة تدعم Java، 
 - **نسخة تجريبية مجانية:** [جرب الآن](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة:** [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 프레젠테이션 속성 자동화
 
 ## 소개
@@ -156,11 +151,3 @@ A: 여기서는 다루지 않지만 Python의 스레딩이나 멀티프로세싱
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 따라 하면 Python용 Aspose.Slides를 사용하여 프레젠테이션 속성 업데이트를 효과적으로 관리하고 자동화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

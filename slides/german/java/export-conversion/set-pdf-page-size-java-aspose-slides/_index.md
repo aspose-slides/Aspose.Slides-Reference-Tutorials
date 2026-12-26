@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die PDF-Seitengröße für Präsentationen mit Aspose.Slides für Java fest
 ## Einführung
 Möchten Sie die Seitengröße einer aus Ihrer Präsentation exportierten PDF-Datei mit Java anpassen? Egal, ob Sie Folien für den Druck vorbereiten oder digital teilen, die richtige Seitengröße ist entscheidend. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Java zum Festlegen der Seitengröße beim Exportieren einer Präsentation als PDF. Mit dieser Fähigkeit stellen Sie sicher, dass Ihre Präsentationen die spezifischen Formatierungsanforderungen nahtlos erfüllen.
@@ -107,11 +102,3 @@ A3: Führen Sie regelmäßig Updates auf die neueste Version durch, verwalten Si
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/java/)
 Entdecken Sie diese Ressourcen, um Ihr Wissen und Ihre Fähigkeiten mit Aspose.Slides für Java zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamiska bubbeldiagram i .NET med Aspose.Slides: En komplett guide
 
 ## Introduktion
@@ -150,11 +145,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Implementera dessa
 - **Supportforum**: [Gå med i gemenskapen](https://forum.aspose.com/c/slides/11)
 
 Dyk ner i dynamisk diagramskapande med Aspose.Slides och lås upp nya möjligheter inom datavisualisering idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

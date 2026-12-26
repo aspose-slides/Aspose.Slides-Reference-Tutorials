@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके प्रेजेंटेशन स्लाइड्स में तीर के आकार की रेखाएँ जोड़ना
 
 ## परिचय
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 हां, आप Aspose.Slides का निःशुल्क परीक्षण कर सकते हैं। इसे डाउनलोड करें [यहाँ](https://releases.aspose.com/).
 ### मैं Aspose.Slides के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 समुदाय पर जाएँ [मंच](https://forum.aspose.com/c/slides/11) किसी भी सहायता या प्रश्न के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

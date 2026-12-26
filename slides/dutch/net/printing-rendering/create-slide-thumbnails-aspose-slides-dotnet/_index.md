@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak eenvoudig PowerPoint-diaminiaturen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -173,11 +168,3 @@ A5: Ja, voor volledige toegang tot de functies na de proefperiode is een geldige
 - **Aankoop**: Voor licentiebehoeften, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Ontdek de proefopties op [Aspose-releases](https://releases.aspose.com/slides/net/) en een tijdelijke licentie verkrijgen via [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

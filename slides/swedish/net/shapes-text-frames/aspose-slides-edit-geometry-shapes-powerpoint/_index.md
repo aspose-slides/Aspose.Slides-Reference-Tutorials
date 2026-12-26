@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra geometrisk formredigering i PowerPoint med Aspose.Slides för .NET | C# handledning
 
 ## Introduktion
@@ -213,11 +208,3 @@ A: Även om Aspose.Slides stöder en mängd olika former, kan vissa anpassade el
 - **Gratis provperiod**: [Få en gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Samhällsstöd**: [Aspose Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

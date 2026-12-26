@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indexkép létrehozása diából a Jegyzetekben
-
 
 modern prezentációk világában a vizuális tartalom a király. A vonzó diák létrehozása elengedhetetlen a hatékony kommunikációhoz. A prezentációk fejlesztésének egyik módja a diákból készült miniatűrök létrehozása, különösen akkor, ha konkrét részleteket szeretne hangsúlyozni, vagy egy áttekintést szeretne megosztani. Az Aspose.Slides for .NET egy hatékony eszköz, amely segíthet ebben zökkenőmentesen. Ebben a lépésről lépésre szóló útmutatóban végigvezetjük Önt a prezentáció jegyzetrészében található diákból készült miniatűrök létrehozásának folyamatán az Aspose.Slides for .NET használatával.
 
@@ -122,11 +115,3 @@ Abszolút! Az Aspose.Slides for .NET lehetőségeket kínál a bélyegképek meg
 
 ### Hol kaphatok támogatást vagy további segítséget az Aspose.Slides for .NET-tel kapcsolatban?
 Segítséget találhatsz és kapcsolatba léphetsz az Aspose közösséggel a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

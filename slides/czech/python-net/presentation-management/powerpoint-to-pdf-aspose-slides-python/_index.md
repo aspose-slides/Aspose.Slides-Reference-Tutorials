@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí převodu PowerPointu do PDF pomocí Aspose.Slides pro Python
 
 V digitální éře je pro efektivní sdílení informací zásadní převod prezentací Microsoft PowerPoint do univerzálně dostupného formátu, jako je Portable Document Format (PDF). Tento tutoriál vás provede používáním Aspose.Slides pro Python k převodu souborů .pptx do kompatibilních PDF – konkrétně s ohledem na zajištění souladu se standardy, jako jsou PDF/A-1a, PDF/A-1b a PDF/UA. Tyto standardy jsou nezbytné pro archivní účely a přístupnost.
@@ -191,11 +186,3 @@ Díky tomuto tutoriálu jste se naučili, jak převádět prezentace v PowerPoin
 - Bezplatná zkušební verze: [Bezplatné zkušební verze Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - Dočasná licence: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - Podpora: [Fórum Aspose pro prezentace](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

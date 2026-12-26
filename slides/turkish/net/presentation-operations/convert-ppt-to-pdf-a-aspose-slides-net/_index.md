@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT'yi Aspose.Slides for .NET Kullanarak PDF/A-1a, PDF/A-1b ve PDF/UA'ya Dönüştürme
 
 ## giriiş
@@ -166,11 +161,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarını PDF/A-1
 - **Belgeler:** [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - **Aspose.Slides'ı indirin:** [Kütüphaneyi edinin](https://downloads.aspose.com/slides/net)
 - **Destek Forumu:** [Sorular Sorun](https://forum.aspose.com/c/slides/15) ve toplumdan destek alın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

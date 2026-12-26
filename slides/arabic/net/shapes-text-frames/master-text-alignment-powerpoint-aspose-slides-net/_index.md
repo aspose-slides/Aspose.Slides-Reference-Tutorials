@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # محاذاة النص الرئيسية في جداول PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 - **منتدى الدعم**: [مساعدة مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان محاذاة النص في جداول PowerPoint باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

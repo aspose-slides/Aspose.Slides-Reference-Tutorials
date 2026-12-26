@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τεχνικές κλωνοποίησης διαφανειών Java PowerPoint
 
 ##  Εισαγωγή
@@ -57,11 +51,3 @@
 Κλωνοποιήστε διαφάνειες μέσα στην ίδια παρουσίαση χρησιμοποιώντας το Aspose.Slides για Java με τον οδηγό μας. Ιδανικό για προγραμματιστές που θέλουν να βελτιστοποιήσουν τους χειρισμούς του PowerPoint.
 ### [Κλωνοποίηση διαφάνειας στο τέλος της ίδιας παρουσίασης](./clone-slide-end-within-same-presentation-powerpoint/)
 Μάθετε πώς να κλωνοποιήσετε μια διαφάνεια στο τέλος μιας παρουσίασης χρησιμοποιώντας το Aspose.Slides για Java με αυτόν τον οδηγό βήμα προς βήμα. Ιδανικό για προγραμματιστές Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

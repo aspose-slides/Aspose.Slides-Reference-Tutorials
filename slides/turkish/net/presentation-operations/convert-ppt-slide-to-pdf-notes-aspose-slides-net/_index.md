@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PPT Slaytını Notlarla PDF'ye Dönüştürme
 
 ## Ana Sunum İşlemleri: Slaytları Aspose.Slides ile Sorunsuz Şekilde Dönüştürün
@@ -175,11 +170,3 @@ Bir sonraki adımı atmaya hazır mısınız? Belgelerimize dalarak ve diğer ö
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu izleyerek, Aspose.Slides for .NET kullanarak sunumları kolaylıkla idare edebilecek donanıma sahip oldunuz. Kütüphanenin yeteneklerini daha derinlemesine inceleyin ve sunum içeriğinizi yönetme ve paylaşma şeklinizi dönüştürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /zh/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 保存带转场的 PowerPoint
 ## 分步指南
 
@@ -258,10 +254,3 @@ A: 确保幻灯片索引存在（例如，仅有两张幻灯片时避免访问�
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 幻灯片中设置转场](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - 掌握 Java 中的高级幻灯片动画](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint 库：使用 Aspose.Slides 的幻灯片转场](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

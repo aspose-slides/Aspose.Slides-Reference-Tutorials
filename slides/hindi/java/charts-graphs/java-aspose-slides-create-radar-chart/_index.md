@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में रडार चार्ट बनाएं
 
 ## परिचय
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## निष्कर्ष
 
 इस गाइड का पालन करके, आपने सीखा है कि Aspose.Slides का उपयोग करके जावा में रडार चार्ट कैसे बनाएं और कस्टमाइज़ करें। यह शक्तिशाली लाइब्रेरी आपके अनुप्रयोगों के भीतर व्यापक अनुकूलन और एकीकरण की अनुमति देती है, जिससे यह उन डेवलपर्स के लिए एक उत्कृष्ट विकल्प बन जाता है जो अपनी प्रस्तुति क्षमताओं को बढ़ाना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

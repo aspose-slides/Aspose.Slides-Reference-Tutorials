@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 從 PowerPoint 簡報匯出視訊和音訊
 
 ## 介紹
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - 具有豐富文件的強大 API。
 2. **我可以從簡報中提取其他類型的媒體嗎？**
    - 目前本教學主要關注視訊和音訊。但是，Aspose.Slides 支援提取各種媒體類型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /hi/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java के साथ फ्लाई एनीमेशन PowerPoint जोड़ें
 
 ## परिचय
@@ -274,10 +270,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationEffectinParagraph.pptx", SaveF
 - [डायनामिक Powerpoint Java बनाएं – Aspose.Slides एनीमेशन टाइप्स गाइड](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [एनीमेशन एनालिसिस टूल कैसे बनाएं - Aspose.Slides for Java का उपयोग करके PowerPoint एनीमेशन इफ़ेक्ट्स प्राप्त करें](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड्स में ट्रांज़िशन कैसे सेट करें](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

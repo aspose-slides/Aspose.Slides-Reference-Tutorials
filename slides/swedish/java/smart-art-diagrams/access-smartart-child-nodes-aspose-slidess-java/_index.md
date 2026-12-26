@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till SmartArt-undernoder med Aspose.Slides för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -176,11 +171,3 @@ A5: Ja, den stöder en mängd olika PowerPoint-format från olika versioner, vil
 ## Resurser
 - **Dokumentation**: [Aspose.Slides för Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner**: [Senaste utgåvorna](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

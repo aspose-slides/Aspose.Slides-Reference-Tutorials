@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencapai Kesesuaian PDF/A dan PDF/UA dengan Aspose.Slides
-
 
 ## Perkenalan
 
@@ -135,11 +128,3 @@ Untuk memastikan aksesibilitas dalam dokumen PDF/UA, Anda dapat memanfaatkan fit
 ### Apakah kepatuhan PDF/UA diperlukan untuk semua dokumen?
 
 Kepatuhan terhadap PDF/UA khususnya penting untuk dokumen yang dimaksudkan agar dapat diakses oleh pengguna penyandang disabilitas. Namun, perlunya kepatuhan terhadap PDF/UA bergantung pada persyaratan khusus audiens target Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบพื้นที่รูปภาพที่ถูกครอบตัดใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้และถามคำถามในฟอรัมสนับสนุนหากคุณพบปัญหาใดๆ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

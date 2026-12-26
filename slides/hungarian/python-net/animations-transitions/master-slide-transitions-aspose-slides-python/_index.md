@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaátmenetek elsajátítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -202,11 +197,3 @@ Készen állsz arra, hogy a prezentációs játékodat a következő szintre eme
 - **Ingyenes próbaverzió:** [Aspose.Slides ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum Támogatás]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

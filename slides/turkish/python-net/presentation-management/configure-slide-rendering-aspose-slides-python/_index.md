@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da Slayt Oluşturma Seçenekleri Nasıl Yapılandırılır
 
 ## giriiş
@@ -166,11 +161,3 @@ Slayt geçişleri veya animasyonlar gibi Aspose.Slides'ın diğer özelliklerini
 - **Lisans Satın Al**: [Aspose Ürünlerini Satın Alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose'u Ücretsiz Deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

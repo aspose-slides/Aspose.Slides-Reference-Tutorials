@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การอนุญาตและการจัดรูปแบบ
-
 
 ## การแนะนำ
 
@@ -39,11 +32,3 @@
 เรียนรู้วิธีการปรับปรุงภาพแผนภูมิด้วย Aspose.Slides สำหรับ .NET เพิ่มสีแบบไดนามิกให้กับจุดข้อมูลเพื่อการนำเสนอที่มีประสิทธิภาพยิ่งขึ้น
 ### [เพิ่มแถบข้อผิดพลาดที่กำหนดเองลงในแผนภูมิ](./add-custom-error/)
 เรียนรู้วิธีการเพิ่มแถบข้อผิดพลาดแบบกำหนดเองลงในแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET สร้าง สไตล์ และปรับแต่งแถบข้อผิดพลาดเพื่อการแสดงข้อมูลที่แม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

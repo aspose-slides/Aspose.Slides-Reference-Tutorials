@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Buku Kerja Eksternal di Slide Java
-
 
 ## Pengantar untuk Mengatur Buku Kerja Eksternal di Slide Java
 
@@ -127,11 +120,3 @@ Aspose.Slides untuk Java diperbarui secara berkala untuk memastikan kompatibilit
 ### Dapatkah saya menambahkan beberapa bagan yang merujuk ke buku kerja eksternal yang sama?
 
 Ya, Anda dapat menambahkan beberapa bagan ke presentasi Anda, yang semuanya merujuk ke buku kerja eksternal yang sama. Cukup ulangi langkah-langkah yang diuraikan dalam tutorial ini untuk setiap bagan yang ingin Anda buat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

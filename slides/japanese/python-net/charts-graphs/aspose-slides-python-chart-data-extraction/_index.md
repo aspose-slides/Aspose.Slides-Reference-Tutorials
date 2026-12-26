@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint グラフのデータ抽出を自動化する
 
 ## 導入
@@ -176,11 +171,3 @@ A5: プレゼンテーションの構造を確認し、すべての依存関係�
 - **無料トライアル**無料トライアルから始めて、機能をお試しください。
 - **一時ライセンス**すべての機能のロックを解除するには、一時ライセンスを取得します。
 - **サポート**サポートとディスカッションについては、Aspose コミュニティ フォーラムにアクセスしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat tvar čáry do snímku v PowerPointu pomocí Aspose.Slides pro Javu
 
 Vítejte v našem podrobném návodu, jak vylepšit vaše prezentace v PowerPointu přidáním čárových tvarů pomocí výkonné knihovny Aspose.Slides pro Javu. Ať už automatizujete vytváření prezentací nebo programově upravujete snímky, zvládnutí manipulace s prvky snímku je klíčové. V tomto tutoriálu vám ukážeme, jak snadno přidat jednoduchý čárový tvar do snímků v PowerPointu.
@@ -179,11 +174,3 @@ Nyní jste se naučili, jak vylepšit prezentace v PowerPointu přidáním čár
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

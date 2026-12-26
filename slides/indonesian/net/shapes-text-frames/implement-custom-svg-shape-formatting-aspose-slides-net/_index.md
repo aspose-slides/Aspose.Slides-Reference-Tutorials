@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pemformatan Bentuk SVG Kustom di Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -96,11 +91,3 @@ public void FormatShape(ISvgShape svgShape, IShape shape)
     // Tetapkan ID unik berdasarkan indeksnya
     svgShape.Id = string.Format("shape-{0}\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

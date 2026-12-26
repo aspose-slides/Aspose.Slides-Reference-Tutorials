@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PowerPoint में बबल चार्ट बनाएं और अनुकूलित करें
 
 ## परिचय

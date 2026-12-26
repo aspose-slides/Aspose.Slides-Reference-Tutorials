@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نقاط متعددة المستويات في Java PowerPoint
 
 ## مقدمة
@@ -117,11 +111,3 @@ pres.save(dataDir + "MultilevelBullet.pptx", SaveFormat.Pptx);
 نعم، يوفر Aspose.Slides واجهات برمجة التطبيقات لأتمتة إنشاء عروض PowerPoint وتعديلها ومعالجتها.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على الدعم من مجتمع Aspose.Slides والخبراء في [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

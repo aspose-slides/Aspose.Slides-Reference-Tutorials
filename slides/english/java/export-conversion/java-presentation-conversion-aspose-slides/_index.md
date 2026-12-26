@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java Presentation Conversion with Aspose.Slides
 ## Introduction
 In today's fast-paced digital environment, managing presentation files efficiently is crucial for both businesses and individuals. Whether you're converting presentations to different formats or optimizing resource usage, the right tools can make all the difference. This comprehensive guide will walk you through using **Aspose.Slides for Java** to initialize a presentation object from a file and save it in another format—streamlining your workflow while ensuring optimal resource management.
@@ -126,11 +121,3 @@ You've now mastered the essentials of converting presentations using Aspose.Slid
 - [Free Trial](https://releases.aspose.com/slides/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

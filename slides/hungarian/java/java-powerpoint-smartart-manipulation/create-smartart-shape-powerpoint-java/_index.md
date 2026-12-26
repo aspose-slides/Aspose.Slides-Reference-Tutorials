@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt alakzat létrehozása PowerPointban Java használatával
 
 ## Bevezetés
@@ -71,11 +65,3 @@ Igen, meglátogathatod az Aspose.Slides közösségi fórumot [itt](https://foru
 ### Kipróbálhatom az Aspose.Slides-t Java-ban vásárlás előtt?
 Természetesen! Az Aspose.Slides for Java képességeit ingyenes próbaverzió letöltésével fedezheti fel innen: [itt](https://releases.aspose.com/).
 Dinamikus PowerPoint-bemutatókat hozhat létre Java használatával az Aspose.Slides segítségével. Tanulja meg, hogyan adhat hozzá SmartArt-alakzatokat programozottan a vizuális élmény javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie PowerPoint-Dateien mit Aspose.Slides in Python benutzerdefinierte Eigenschaften hinzu
 ## Einführung
 Die Verwaltung von PowerPoint-Präsentationen, die detaillierte, benutzerdefinierte Metadaten erfordern – wie etwa Angaben zum Autor oder zur Versionsverfolgung – kann eine Herausforderung sein. **Aspose.Slides für Python** vereinfacht dies, indem benutzerdefinierte Dokumenteigenschaften nahtlos in Ihre PowerPoint-Dateien eingefügt werden können. Mit dieser leistungsstarken Bibliothek können Sie Präsentationsverwaltungsaufgaben problemlos automatisieren und anpassen.
@@ -122,11 +117,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihrem nächsten Projekt zu implementiere
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyesuaikan Font Bagan di PowerPoint dengan Aspose.Slides untuk .NET
 ## Desain Presentasi Master
 
@@ -140,11 +135,3 @@ Menyesuaikan font bagan dalam presentasi PowerPoint menggunakan Aspose.Slides fo
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang Anda telah dibekali dengan pengetahuan untuk menyesuaikan font bagan di PowerPoint menggunakan Aspose.Slides for .NET, saatnya menerapkan keterampilan ini dan membuat presentasi yang menarik!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

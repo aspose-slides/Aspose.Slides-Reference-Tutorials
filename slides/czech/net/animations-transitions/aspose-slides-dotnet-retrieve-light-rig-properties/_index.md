@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst vlastnosti světelné rig v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -136,11 +131,3 @@ Jste připraveni vylepšit své prezentace? Vyzkoušejte tyto funkce implementov
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Ponořte se hlouběji do Aspose.Slides a odemkněte plný potenciál svých prezentací v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

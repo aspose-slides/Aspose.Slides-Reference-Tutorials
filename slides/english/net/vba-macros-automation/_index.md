@@ -5,11 +5,6 @@ weight: 21
 url: "/net/vba-macros-automation/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA Macros and Automation Tutorials for Aspose.Slides .NET
 
 Master presentation automation with our Aspose.Slides tutorials for VBA and macro handling in .NET. These comprehensive guides demonstrate how to work with existing macros, implement presentation automation, create scripted sequences, and programmatically control PowerPoint behavior. Each tutorial includes detailed C# code examples for common automation scenarios, helping you build applications that can leverage existing PowerPoint automation while expanding capabilities beyond native PowerPoint limitations.
@@ -50,11 +45,3 @@ Learn how to programmatically set macro hyperlinks on shapes in PowerPoint using
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

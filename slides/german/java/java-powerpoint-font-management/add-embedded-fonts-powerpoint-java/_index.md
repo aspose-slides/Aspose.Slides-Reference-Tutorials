@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie eingebettete Schriftarten in PowerPoint mit Java hinzu
 
 ## Einführung
@@ -77,11 +71,3 @@ Ja, das Einbetten von Schriftarten kann die Dateigröße der Präsentation leich
 Aspose.Slides für Java unterstützt das Einbetten von TrueType-Schriftarten, die eine breite Palette häufig in Präsentationen verwendeter Schriftarten abdecken.
 ### Kann ich Schriftarten programmgesteuert mit Aspose.Slides für Java einbetten?
 Ja, wie in diesem Tutorial gezeigt, können Sie Schriftarten programmgesteuert mithilfe der Aspose.Slides für Java-API einbetten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng hình chữ nhật trong PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 Bạn đã bao giờ thấy mình cần nhanh chóng thêm các hình dạng tùy chỉnh vào bản trình bày PowerPoint nhưng lại gặp khó khăn vì thiếu tính năng tự động hóa chưa? Nếu bạn đã chán việc định dạng thủ công các hình chữ nhật theo từng slide, thì hướng dẫn này sẽ giúp bạn giải quyết vấn đề này. Tận dụng "Aspose.Slides for Python", chúng tôi sẽ tự động thêm và tạo kiểu cho hình chữ nhật chỉ trong vài dòng mã. Đến cuối hướng dẫn này, bạn sẽ thành thạo:
@@ -90,11 +85,3 @@ Tiếp theo, chúng ta sẽ áp dụng định dạng cho hình chữ nhật, ba
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

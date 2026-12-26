@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh biểu đồ nâng cao
-
 
 ## Giới thiệu
 
@@ -41,11 +34,3 @@ Tìm hiểu cách nâng cao khả năng trực quan hóa dữ liệu của bạn
 Tìm hiểu cách tạo đường xu hướng biểu đồ bằng Aspose.Slides cho .NET. Nâng cao khả năng trực quan hóa dữ liệu với hướng dẫn từng bước và ví dụ về mã.
 ### [Các thực thể biểu đồ và định dạng](./chart-entities/)
 Học cách tạo và định dạng biểu đồ động trong PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước có mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

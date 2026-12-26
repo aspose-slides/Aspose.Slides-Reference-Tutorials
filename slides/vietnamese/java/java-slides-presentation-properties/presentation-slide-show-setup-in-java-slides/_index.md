@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trình chiếu Slide trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Trình chiếu Slide trong Java Slides
 
@@ -154,11 +147,3 @@ Có, bạn có thể thêm các slide bổ sung vào bài thuyết trình của 
 ### Tôi có thể tùy chỉnh thêm cài đặt trình chiếu như thế nào?
 
 Bạn có thể khám phá các thiết lập trình chiếu bổ sung do Aspose.Slides for Java cung cấp để tùy chỉnh trải nghiệm trình chiếu theo nhu cầu của bạn. Tham khảo tài liệu tại [đây](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết về các tùy chọn và cấu hình có sẵn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

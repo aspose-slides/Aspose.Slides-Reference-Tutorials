@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint 図形とテキスト操作チュートリアル
 
 図形とテキストのチュートリアルでは、PowerPointプレゼンテーションの視覚要素をPythonで操作するための詳細なガイダンスを提供しています。これらの実践的なガイドに沿って、様々な図形の作成、書式設定、配置、図形内へのテキストの追加とスタイル設定、テキストボックスの操作、高度なテキスト書式設定の実装方法を習得できます。これらのチュートリアルには、一般的な図形とテキストの操作に関する完全なPythonコードサンプルが含まれており、プレゼンテーションのコンテンツを個々の視覚要素に至るまで正確に制御できるアプリケーションの構築に役立ちます。
@@ -257,11 +252,3 @@ Aspose.Slides Python を使用して、PowerPoint 図形内のテキストの言
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

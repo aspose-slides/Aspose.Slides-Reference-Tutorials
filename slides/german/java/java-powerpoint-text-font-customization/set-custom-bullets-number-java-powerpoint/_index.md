@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierte Aufzählungszeichen in Java PowerPoint festlegen
 
 ## Einführung
@@ -90,11 +84,3 @@ Besuchen [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) für techni
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
 ### Wo kann ich Aspose.Slides kaufen?
 Sie können Aspose.Slides kaufen bei [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

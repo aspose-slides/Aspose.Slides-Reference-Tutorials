@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja polem tekstowym w programie Java PowerPoint
 
 ## Wstęp
@@ -60,11 +54,3 @@ Dowiedz się, jak dostosować kąty obrotu ramek tekstowych w programie Java Pow
 Dowiedz się, jak stosować formaty wypełniania punktorów w programie Java PowerPoint przy użyciu Aspose.Slides dla języka Java. Opanuj style punktorów i ulepsz swoje prezentacje.
 ### [Efekt pola tekstowego akapitu w programie Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Dowiedz się, jak wzbogacić prezentacje PowerPoint w języku Java o dynamiczne efekty tekstowe przy użyciu Aspose.Slides, co pozwala na bezproblemową integrację i dostosowywanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

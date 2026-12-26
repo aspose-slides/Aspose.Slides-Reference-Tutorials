@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить цвет ряда диаграмм в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Освоив Aspose.Slides, вы будете хорошо подготовлены к созданию динамичных и визуально привлекательных презентаций, соответствующих вашим конкретным потребностям. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

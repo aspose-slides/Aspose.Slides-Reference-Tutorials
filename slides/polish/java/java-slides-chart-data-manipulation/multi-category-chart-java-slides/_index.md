@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres wielokategoriowy w slajdach Java
-
 
 ## Wprowadzenie do wykresu wielokategoriowego w Java Slides z Aspose.Slides
 
@@ -165,11 +158,3 @@ Aby zmienić typ wykresu, zamień `ChartType.ClusteredColumn` z żądanym typem 
 ### Jak mogę dodać tytuł do wykresu?
 
 Możesz dodać tytuł do wykresu, używając `ch.getChartTitle().getTextFrame().setText("Chart Title");` metoda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

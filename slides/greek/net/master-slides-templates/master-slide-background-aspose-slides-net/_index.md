@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε φόντο κύριας διαφάνειας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ pres.Save(outputDir + "SetSlideBackgroundMaster_out.pptx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Τώρα που είστε εξοπλισμένοι με αυτές τις γνώσεις, προχωρήστε και εφαρμόστε αυτές τις τεχνικές στο επόμενο έργο παρουσίασής σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

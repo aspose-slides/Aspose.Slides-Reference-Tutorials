@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση παρουσιάσεων με τον προεπιλεγμένο εκτυπωτή στο Aspose.Slides
 
 ## Εισαγωγή
@@ -59,11 +53,3 @@ presentation.Print();
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για δοκιμή και αξιολόγηση.
 ### Πώς μπορώ να ζητήσω βοήθεια ή να συνδεθώ με την κοινότητα Aspose.Slides;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για να κάνετε ερωτήσεις, να μοιράζεστε πληροφορίες και να επικοινωνείτε με άλλους προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

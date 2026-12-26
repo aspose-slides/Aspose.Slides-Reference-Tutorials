@@ -60,11 +60,6 @@ url: /ar/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء الأدلة في جافا باستخدام Aspose.Slides: دليل كامل
 
 ## مقدمة
@@ -250,12 +245,3 @@ public class CreateDirectory {
 - [جافا: إنشاء دليل وإضافة شكل مستطيل باستخدام Aspose.Slides | دليل شامل](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [أتمتة عروض PowerPoint باستخدام Aspose.Slides لجافا: دليل شامل للمعالجة الدفعية](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [أتمتة مهام PowerPoint باستخدام Aspose.Slides لجافا: دليل كامل للمعالجة الدفعية لملفات PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

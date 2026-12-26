@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides에서 슬라이드 크기 및 배율 맞춤 마스터하기
 ## 소개
 프레젠테이션 콘텐츠를 특정 슬라이드 크기에 맞추는 데 어려움을 겪고 계신가요? Aspose.Slides for Java를 사용하면 슬라이드 크기를 쉽게 설정하고 "Scale Fit" 기능을 사용하여 콘텐츠가 완벽하게 맞도록 할 수 있습니다. 이 종합 가이드에서는 프레젠테이션에서 이러한 설정을 효과적으로 구현하는 방법을 보여줍니다.
@@ -128,11 +123,3 @@ A5: 네, Aspose.Slides와 종속성을 사용하여 프로젝트를 올바르게
 - **구매 옵션**: 중단 없는 액세스를 위해 라이센스 구매를 고려하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 평가판 및 라이센스**: 무료 체험판으로 시작하거나 다음을 통해 임시 라이센스를 요청하세요. [Aspose 무료 체험판](https://releases.aspose.com/slides/java/) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원 커뮤니티**: 토론에 참여하고 도움을 구하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 複製簡報投影片中的形狀
-
 
 ## 介紹
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## 結論
 
 使用 Aspose.Slides 解鎖簡報投影片中克隆形狀的功能，為內容創作者和開發人員開闢了一個充滿創意可能性的世界。本指南將引導您從安裝到高級自訂的整個過程，為您提供使您的簡報脫穎而出所需的工具。使用 Aspose.Slides，您可以簡化工作流程並毫不費力地將您的簡報願景變為現實。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het verwijderen van PowerPoint-dia's met Aspose.Slides in Python
 
 ## Invoering
@@ -136,11 +131,3 @@ Je zou nu een goed begrip moeten hebben van hoe je dia's kunt verwijderen met be
 - Gratis proefperiode: [Begin hier](https://releases.aspose.com/slides/python-net/)
 - Tijdelijke licentie: [Haal uw licentie](https://purchase.aspose.com/temporary-license/)
 - Ondersteuningsforum: [Aspose-gemeenschap](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

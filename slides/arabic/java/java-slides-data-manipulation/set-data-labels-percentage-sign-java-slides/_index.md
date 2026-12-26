@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نسب تسميات البيانات تسجيل الدخول إلى شرائح Java
-
 
 ## مقدمة لتعيين نسب تسميات البيانات تسجيل الدخول إلى Aspose.Slides لـ Java
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### كيف يمكنني إضافة المزيد من السلاسل إلى الرسم البياني؟
 
 يمكنك إضافة سلسلة إضافية إلى الرسم البياني باستخدام `add` الطريقة على `IChartSeriesCollection` هدف.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 将外部工作簿设置为图表数据源
 ## 介绍
 在演示文稿中创建视觉吸引力十足的图表对于有效传达数据驱动的见解至关重要。将图表数据与演示文稿文件分开管理可能非常繁琐。使用 Aspose.Slides for .NET，您可以链接外部工作簿作为图表的数据源，从而简化工作流程并保持数据井然有序。本教程将指导您使用 Aspose.Slides .NET 实现“从外部工作簿设置图表数据”功能。
@@ -143,11 +138,3 @@ public class Feature_SetExternalWorkbook {
 - [免费试用评估](https://releases.aspose.com/slides/net/)
 - [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

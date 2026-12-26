@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisch aanpassen van tekstkader instellen in Java PowerPoint
 
 ## Invoering
@@ -94,11 +88,3 @@ Ja, u kunt een gratis proefversie van Aspose.Slides voor Java krijgen van [hier]
 Gedetailleerde documentatie voor Aspose.Slides voor Java vindt u hier [hier](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt community- en professionele ondersteuning voor Aspose.Slides voor Java krijgen van [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

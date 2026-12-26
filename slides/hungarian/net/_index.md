@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A prezentációmanipuláció és -konverzió erejének felszabadítása
 
 Üdvözlünk az Aspose.Slides for .NET oktatóanyagok átfogó gyűjteményében, ahol felfedezheted a prezentációk manipulálásának, konvertálásának és a PowerPoint feldolgozásának művészetét. Ezek az oktatóanyagok útmutatóként szolgálnak az Aspose.Slides képességeinek elsajátításához, lehetővé téve, hogy zökkenőmentesen eligazodj a prezentációk létrehozásának, testreszabásának és átalakításának különböző aspektusaiban. Akár PowerPoint-feladatok automatizálására, akár prezentációk különböző formátumokba konvertálására, akár diák multimédiás eszközökkel való kiegészítésére törekszel, ezek az oktatóanyagok lépésről lépésre bemutatják a fejlesztési folyamatodat.
@@ -22,113 +16,18 @@ Merülj el a prezentációk konvertálásának világában az Aspose.Slides for 
 ## Prezentációmanipuláció: A dinamikus prezentációk varázsának feltárása
 Engedd szabadjára kreativitásodat és hatékonyságodat a prezentációk kezelésében az Aspose.Slides for .NET segítségével. Fedezz fel oktatóanyagokat, amelyek végigvezetnek a PowerPoint-prezentációk dinamikus, programozott létrehozásának, módosításának és fejlesztésének folyamatán. A diaelrendezések és a tartalom kezelésétől az animációk és multimédia beépítéséig ezek az oktatóanyagok felvértezik azzal a készséggel, hogy lebilincselő és interaktív prezentációkat készíts, amelyek lenyűgözik a közönségedet.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Táblázatok elsajátítása PowerPointban az Aspose.Slides for .NET segítségével](./tables/)
 Tanuld meg, hogyan hozhatsz létre, formázhatsz és kezelhetsz táblázatokat PowerPointban részletes útmutatónkkal. Dobd fel prezentációidat rendezett adatokkal és vizuális elemekkel.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Képek hozzáadása táblázatcellákhoz PowerPointban az Aspose.Slides segítségével" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Táblázatok létrehozása és formázása PowerPointban az Aspose.Slides segítségével" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Szabványosított táblázatok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Táblázat átlátszóságának beállítása PowerPointban az Aspose.Slides segítségével" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="Szegély nélküli táblázatok létrehozása PowerPoint-bemutatókban" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="Függőleges szöveggel ellátott táblázatok létrehozása PowerPoint-bemutatókban" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Alapvető PowerPoint alakzatkategóriák](./shapes/)
 Tanuld meg, hogyan hozhatsz létre és kezelhetsz hatékony diagramokat PowerPoint-bemutatókban az Aspose.Slides for .NET segítségével. Teljes körű oktatóanyagok minden képzettségi szintű fejlesztő számára.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Egyéni vonalalakzatok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Képek hozzáadása PowerPoint diákhoz az Aspose.Slides segítségével" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Animált szövegeffektek létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Csoportos alakzatok létrehozása PowerPointban az Aspose.Slides for .NET segítségével" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Zoom keretek létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Színátmenettel kitöltött ellipszis alakzatok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Alakzatok létrehozása csempézett képkitöltéssel PowerPointban az Aspose.Slides használatával" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="Téglalap alakú alakzat létrehozása egyéni vonalformázással PowerPointban" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Ellipszis alakzatok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="Szegmensek hozzáadása a GeometryShape elemhez PowerPoint-bemutatókban" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Geometriai útvonalak módosítása PowerPoint alakzatokban az Aspose.Slides segítségével" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="Téglalap alakú alakzatok létrehozása és forgatása PowerPointban" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="Alakzatok igazítása és csoportosítása PowerPoint-bemutatókban" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Csempézett képhátterek létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Mesterdiagram létrehozása az Aspose.Slides for .NET segítségével](./charts/)
 Tanuld meg, hogyan hozhatsz létre és kezelhetsz hatékony diagramokat PowerPoint-bemutatókban az Aspose.Slides for .NET segítségével. Teljes körű oktatóanyagok minden képzettségi szintű fejlesztő számára.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Diagram adatpontjainak színeinek testreszabása PowerPointban az Aspose.Slides segítségével" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Egyéni képjelölők PowerPoint vonaldiagramokban az Aspose.Slides segítségével" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Trendvonalak hozzáadása PowerPoint-diagramokhoz az Aspose.Slides használatával" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Diagramok módosítása PowerPointban az Aspose.Slides segítségével" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Fürtözött oszlopdiagramok létrehozása az Aspose.Slides segítségével" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Egyéni oszlopdiagramok létrehozása az Aspose.Slides for .NET segítségével" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Kördiagram létrehozása PowerPointban az Aspose.Slides használatával" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Fatérkép-diagram létrehozása PowerPointban az Aspose.Slides használatával" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Átfogó útmutató a formázáshoz és a stílusokhoz](./text/)
 Ismerd meg, hogyan adhatsz hozzá, formázhatsz és stílusozhatsz szöveget PowerPoint-bemutatókban. Sajátítsd el a szöveg igazítását, a betűtípusokat és az effektusokat a hatásos diák létrehozásához.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Szöveges oszlopok létrehozása PowerPointban az Aspose.Slides for .NET segítségével" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Szöveg animálása betűnként PowerPointban az Aspose.Slides segítségével" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="PowerPoint prezentációk készítése TextBox segítségével az Aspose.Slides-ben" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Belső árnyékeffektusokkal ellátott szöveg létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Diagramcímek és címkék forgatása PowerPointban az Aspose.Slides segítségével" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="PowerPoint-bemutatók létrehozása formázott szöveggel" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Formázott szövegdobozok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Többszintű felsorolásjelek létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="Egyéni felsoroláspontok létrehozása PowerPoint-bemutatókban" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Szöveg középre igazítása PowerPoint diákban az Aspose.Slides segítségével" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Függőleges szöveg létrehozása PowerPointban az Aspose.Slides használatával" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Árnyékeffektusokkal ellátott szöveg hozzáadása PowerPointban az Aspose.Slides segítségével" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Slides .NET-hez oktatóanyagok
 ### [Első lépések](./getting-started/)
 Kezdje el az Aspose.Slides for .NET használatát átfogó első lépések útmutatóinkkal. Ismerje meg, hogyan telepítheti, állíthatja be a licencelést, és hogyan készítheti el első prezentációit programozottan. Tökéletes a PowerPoint automatizálásában újonc fejlesztők számára!
@@ -216,11 +115,3 @@ Dolgozzon PowerPoint VBA makrókkal és automatizálja a prezentációs feladato
 Kezelje a dokumentumok tulajdonságait és metaadatait PowerPointban az Aspose.Slides for .NET segítségével. Tanulja meg, hogyan kell olvasni, írni és felhasználni a prezentációk metaadatait a jobb dokumentumkezelés érdekében.
 ### [Kötegelt feldolgozás](./batch-processing/)
 Több PowerPoint fájl hatékony feldolgozása az Aspose.Slides for .NET segítségével. Oktatóanyagaink bemutatják a tömeges konverziót, az automatizálási munkafolyamatokat és a nagy volumenű prezentációk feldolgozási technikáit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

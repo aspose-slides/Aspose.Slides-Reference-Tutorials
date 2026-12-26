@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mettre à jour efficacement les tableaux PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ Dans ce tutoriel, vous avez appris à mettre à jour efficacement des tableaux P
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce didacticiel fournit un guide complet sur la mise à jour des tableaux PowerPoint à l'aide d'Aspose.Slides dans .NET, vous garantissant ainsi de pouvoir gérer efficacement le contenu de votre présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

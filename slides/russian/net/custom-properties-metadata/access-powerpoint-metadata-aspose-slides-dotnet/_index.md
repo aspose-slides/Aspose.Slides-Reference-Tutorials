@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к метаданным PowerPoint с помощью Aspose.Slides для .NET: руководство разработчика
 
 ## Введение
@@ -159,11 +154,3 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь изучать эти ресурсы и расширять возможности обработки презентаций с помощью Aspose.Slides для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

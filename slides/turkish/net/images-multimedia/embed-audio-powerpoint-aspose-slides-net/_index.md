@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Slaytlarına Ses Nasıl Eklenir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -176,11 +171,3 @@ Becerilerinizi daha da ileri götürmek için, diğer multimedya öğeleriyle de
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek artık projelerinizde Aspose.Slides for .NET'i kullanabilir ve sürükleyici PowerPoint sunumları oluşturabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

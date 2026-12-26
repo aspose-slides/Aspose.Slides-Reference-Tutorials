@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание динамических презентаций с кластеризованными столбчатыми диаграммами в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - Используйте диспетчер пакетов NuGet или .NET CLI для добавления пакета в свой проект, как подробно описано в разделе «Установка».
 3. **Могу ли я использовать Aspose.Slides для коммерческих приложений?**
    - Да, вы можете приобрести лицензию для коммерческого использования у [Страница покупки Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

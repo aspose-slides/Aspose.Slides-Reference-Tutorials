@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hiệu quả hình ảnh lớn dưới dạng Blob trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -134,11 +129,3 @@ A5: Bạn có thể kết nối nó với cơ sở dữ liệu hoặc nền tả
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chuyên sâu và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

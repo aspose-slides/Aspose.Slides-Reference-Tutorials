@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าสีพื้นหลังสไลด์โดยใช้ Aspose.Slides Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A5: ใช่ ทำซ้ำในสไลด์โดยใช้ `pres.getSl
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 การฝึกฝนเทคนิคเหล่านี้จะช่วยให้คุณใช้ Aspose.Slides Java เพื่อการทำงานอัตโนมัติและปรับแต่งงานนำเสนอได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

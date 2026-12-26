@@ -37,11 +37,6 @@ url: /es/java/animations-transitions/extract-audio-slide-transitions-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer audio de PowerPoint de transiciones usando Aspose Slides
 
 Si necesitas **extraer audio PowerPoint** de las transiciones de diapositivas, estás en el lugar correcto. En este tutorial recorreremos los pasos exactos para obtener el sonido que está adjunto a una transición usando Aspose Slides para Java. Al final, podrás recuperar programáticamente esos bytes de audio y reutilizarlos en cualquier aplicación Java.
@@ -208,12 +203,3 @@ Ahora tienes un método completo y listo para producción para **extraer audio P
 - [Extraer audio de hipervínculos de PowerPoint usando Aspose.Slides para Java: Guía completa](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [Cómo extraer audio de líneas de tiempo de PowerPoint usando Aspose.Slides Java: Guía paso a paso](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [Agregar transiciones de diapositivas – Tutoriales de Aspose.Slides para Java](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alignement et mise en forme des formes dans les diapositives
-
 
 ## Introduction
 
@@ -52,11 +45,3 @@ Apprenez à créer des diapositives de présentation captivantes avec des formes
 Découvrez comment ajouter un décalage d'étirement à gauche pour un cadre photo dans PowerPoint avec Aspose.Slides pour .NET. Guide étape par étape avec un exemple de code source complet.
 ### [Remplacement du titre de l'image du cadre d'objet OLE dans les diapositives de présentation](./substituting-picture-title-ole-object-frame/)
 Apprenez à remplacer les titres d'images des cadres d'objets OLE dans les diapositives de présentation avec Aspose.Slides pour .NET. Guide étape par étape avec code source complet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

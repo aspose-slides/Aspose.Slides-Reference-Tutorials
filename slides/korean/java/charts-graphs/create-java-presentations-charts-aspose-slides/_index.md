@@ -11,11 +11,6 @@ url: /ko/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가하는 방법
 
 ## 소개
@@ -273,11 +268,3 @@ A: 예. JDBC로 데이터를 가져온 후 워크북 셀을 프로그래밍 방�
 **마지막 업데이트:** 2026-03-20  
 **테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

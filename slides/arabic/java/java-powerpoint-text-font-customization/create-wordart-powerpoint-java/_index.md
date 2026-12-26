@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء WordArt في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -93,11 +87,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على المساعدة من المجتمع والخبراء في منتديات Aspose [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák diagramelemei
-
 
 Készen állsz arra, hogy prezentációs készségeidet a következő szintre emeld? Merülj el a Java diákon használható dinamikus diagramok világában az Aspose.Slides for Java segítségével. Ebben az átfogó útmutatóban végigvezetünk mindenen, amit tudnod kell a diagramelemek elsajátításához és ahhoz, hogy prezentációid valóban kiemelkedőek legyenek.
 
@@ -66,11 +59,3 @@ Fedezd fel az Aspose.Slides Java-verzióját lépésről lépésre bemutató okt
 Készítsen lenyűgöző térképdiagramokat PowerPoint prezentációkban az Aspose.Slides segítségével Java-ban. Lépésről lépésre útmutató és forráskód Java-fejlesztőknek.
 ### [Sunburst diagram Java diákban](./sunburst-chart-java-slides/)
 Készítsen lenyűgöző Sunburst diagramokat Java diákban az Aspose.Slides segítségével. Tanulja meg a diagramkészítést és az adatkezelést lépésről lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

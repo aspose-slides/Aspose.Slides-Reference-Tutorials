@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA makrók beágyazása PowerPointba az Aspose.Slides for Java használatával
 
 mai gyors tempójú üzleti környezetben az ismétlődő feladatok automatizálása jelentősen növelheti a termelékenységet és időt takaríthat meg. Ennek egyik hatékony módja a Visual Basic for Applications (VBA) makrók beágyazása a PowerPoint diákba az Aspose.Slides for Java segítségével. Ez az oktatóanyag végigvezeti Önt egy prezentációs objektum létrehozásának, VBA projektek hozzáadásán, a szükséges hivatkozásokkal való konfigurálásukon, valamint a végső, makróbarát prezentáció PPTM formátumban történő mentésén.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

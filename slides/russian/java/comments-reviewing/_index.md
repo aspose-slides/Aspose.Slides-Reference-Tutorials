@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Комментарии PowerPoint и обзор функций Учебники для Aspose.Slides Java
 
 Наши руководства по комментариям и рецензированию покажут вам, как реализовать функции совместной работы в документах PowerPoint с помощью Aspose.Slides для Java. Эти пошаговые руководства охватывают создание и управление комментариями, реализацию рабочих процессов рецензирования, управление видимостью комментариев и программную работу с функциями разметки. Каждое руководство включает практические примеры кода Java, которые демонстрируют, как улучшить ваши презентации с помощью возможностей совместной аннотации для поддержки процессов рецензирования в команде.
@@ -32,11 +27,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

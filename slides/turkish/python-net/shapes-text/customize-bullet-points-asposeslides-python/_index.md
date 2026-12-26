@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanarak Sunumlardaki Madde İşaretleri Nasıl Özelleştirilir
 
 ## giriiş
@@ -208,11 +203,3 @@ C4: Python ortamınızın kurulumunu doğrulayın, tüm bağımlılıkların yü
 
 **S5: Aspose.Slides'ı ücretsiz denemede kullanmanın herhangi bir sınırlaması var mı?**
 C5: Ücretsiz deneme bazı özellikleri sınırlayabilir; tam işlevsellik için geçici bir lisans edinmeyi düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

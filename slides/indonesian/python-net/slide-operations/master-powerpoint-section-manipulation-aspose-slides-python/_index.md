@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Bagian PowerPoint yang Efisien Menggunakan Aspose.Slides di Python
 
 Temukan cara mengelola bagian-bagian dalam presentasi PowerPoint dengan mudah menggunakan Aspose.Slides untuk Python. Panduan terperinci ini mencakup pemuatan, penataan ulang, penghapusan, penambahan, penggantian nama bagian, dan penyimpanan presentasi Anda secara efektif.
@@ -156,11 +151,3 @@ A5: Pastikan indeks bagian direferensikan dengan benar. Lakukan debug dengan men
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan siap menangani bagian PowerPoint menggunakan Aspose.Slides dengan Python. Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

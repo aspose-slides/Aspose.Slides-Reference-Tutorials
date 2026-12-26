@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan Buku Kerja Excel Eksternal ke Bagan PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -173,11 +168,3 @@ A4: Masalah umum meliputi kesalahan jalur file atau data yang tidak diperbarui. 
 
 **Q5: Bagaimana cara menangani file Excel berukuran besar dengan banyak kumpulan data yang ditautkan ke presentasi?**
 A5: Untuk pengoptimalan kinerja, pertimbangkan untuk membagi kumpulan data yang luas ke dalam beberapa buku kerja dan hanya menautkan lembar yang diperlukan ke setiap bagan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

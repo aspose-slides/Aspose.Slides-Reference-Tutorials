@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận giá trị hiệu quả của bảng trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -69,11 +63,3 @@ Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đ
 Truy cập diễn đàn hỗ trợ cộng đồng [đây](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Slides for Java không?
 Có, bạn có thể mua giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

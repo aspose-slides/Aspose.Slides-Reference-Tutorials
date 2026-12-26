@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการการนำเสนอใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ Aspose.Slides Java สามารถเปลี่ยนเกมได้ใ�
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสารอ้างอิง Java ของ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด:** [การเปิดตัว Aspose.Slides](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

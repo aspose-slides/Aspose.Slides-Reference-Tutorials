@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'adattamento automatico della cornice di testo in Java PowerPoint
 
 ## Introduzione
@@ -94,11 +88,3 @@ Sì, puoi ottenere una prova gratuita di Aspose.Slides per Java da [Qui](https:/
 Puoi trovare la documentazione dettagliata per Aspose.Slides per Java [Qui](https://reference.aspose.com/slides/java/).
 ### Come posso ottenere supporto per Aspose.Slides per Java?
 Puoi ottenere supporto professionale e comunitario per Aspose.Slides per Java da [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till diagram i bilder med Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -214,11 +209,3 @@ För vidare utforskning och stöd:
 - **Dokumentation**: [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/)
 - **Köpa**: [Aspose-köp](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

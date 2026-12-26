@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in PDF-sidstorlek med Aspose.Slides i Python: En utvecklarguide
 
 ## Introduktion
@@ -170,11 +165,3 @@ Redo att börja exportera dina presentationer som ett proffs? Testa det!
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Implementera den här lösningen idag och förbättra dina möjligheter att hantera presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

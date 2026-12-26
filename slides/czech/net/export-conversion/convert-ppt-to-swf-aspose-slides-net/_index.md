@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentace PowerPointu (PPT) do formátu SWF pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -188,11 +183,3 @@ Jste připraveni posunout své dovednosti dále? Prozkoumejte další funkce v [
 - **Bezplatná zkušební verze:** Vyzkoušejte Aspose.Slides s bezplatnou zkušební verzí [zde](https://releases.aspose.com/slides/net/).
 - **Dočasná licence:** Požádejte o to [zde](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** V případě dotazů navštivte [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αντικατάσταση γραμματοσειρών σε παρουσιάσεις Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ A5: Η δωρεάν δοκιμαστική περίοδος ενδέχεται �
 - **Δωρεάν δοκιμή**: [Ξεκινήστε εδώ](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτημα για ένα](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

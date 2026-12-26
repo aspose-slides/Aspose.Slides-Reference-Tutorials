@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonfigurasi Tampilan Normal Presentasi Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Anda telah menguasai konfigurasi Normal View State di Aspose.Slides untuk presen
 - **Pembelian**:Untuk pembelian lisensi, kunjungi [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**: Mulailah dengan uji coba di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/java/).
 - **Mendukung**: Bergabunglah dengan [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar formas de estrelas personalizadas em apresentações .NET usando Aspose.Slides
 
 Incorporar formas únicas, como estrelas, pode transformar seus slides de apresentação comuns em extraordinários. Este tutorial guia você na criação e no salvamento de geometrias personalizadas em formato de estrela usando o Aspose.Slides para .NET, tornando suas apresentações mais envolventes e visualmente atraentes.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

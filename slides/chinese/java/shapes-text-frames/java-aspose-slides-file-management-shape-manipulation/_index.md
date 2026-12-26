@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的文件管理和形状操作
 
 ## 介绍
@@ -212,11 +207,3 @@ Aspose.Slides 允许您轻松地以编程方式创建、编辑和操作 PowerPoi
 
 **Q3：如果我忘记处理 Aspose.Slides 中的 Presentation 对象会发生什么？**
 忘记处理可能会导致内存泄漏和资源使用效率低下，从而影响应用程序性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

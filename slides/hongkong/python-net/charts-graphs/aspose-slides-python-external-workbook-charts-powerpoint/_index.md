@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何實作 Aspose.Slides Python：在 PowerPoint 中建立外部工作簿圖表
 
 ## 介紹
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **如何獲得全功能存取的臨時許可證？**
    - 訪問 [Aspose 的臨時許可證頁面](https://purchase.aspose.com/temporary-license/) 要求一個，提供額外的時間來評估產品的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

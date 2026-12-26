@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Thêm các đường hình mũi tên vào Slide PowerPoint
 
 ## Giới thiệu
@@ -175,12 +170,3 @@ A5: Tải xuống bản phát hành mới nhất từ [Aspose.Slides cho bản p
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - **Mua:** [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí của Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में मैक्रो हाइपरलिंक क्लिक कैसे सेट करें?
-
 
 आधुनिक सॉफ्टवेयर विकास की दुनिया में, गतिशील और इंटरैक्टिव प्रस्तुतियाँ बनाना एक महत्वपूर्ण पहलू है। Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको सहज तरीके से प्रस्तुतियों के साथ काम करने की अनुमति देती है। चाहे आप कोई व्यावसायिक प्रस्तुति बना रहे हों या कोई शैक्षणिक स्लाइड शो, मैक्रो हाइपरलिंक क्लिक सेट करने की क्षमता उपयोगकर्ता अनुभव को बहुत बढ़ा सकती है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके मैक्रो हाइपरलिंक क्लिक सेट करने की प्रक्रिया के बारे में बताएँगे। 
 
@@ -114,11 +107,3 @@ Aspose.Slides for .NET आपको मैक्रोज़ के साथ �
 
 ### मैं Aspose.Slides for .NET के लिए सहायता या समर्थन कहां से प्राप्त कर सकता हूं?
 यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं, तो आप Aspose सहायता फ़ोरम पर सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

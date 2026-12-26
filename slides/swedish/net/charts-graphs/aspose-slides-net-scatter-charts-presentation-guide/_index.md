@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till punktdiagram i presentationer med Aspose.Slides .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -190,11 +185,3 @@ Den här koden sparar din presentationsfil på en angiven plats.
 
 ## Slutsats
 Du har nu lagt till punktdiagram i dina presentationer med Aspose.Slides för .NET. Fortsätt utforska ytterligare funktioner och anpassningar som finns i biblioteket för att förbättra dina datavisualiseringsfärdigheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

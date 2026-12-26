@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ पावरपॉइंट चार्ट को एनिमेट करना सीखें: एक डेवलपर गाइड
 ## परिचय
 गतिशील और आकर्षक प्रस्तुतिकरण बनाना महत्वपूर्ण है, खासकर जब पावरपॉइंट फ़ाइलों में प्रोग्रामेटिक रूप से चार्ट को एनिमेट किया जाता है। **.NET के लिए Aspose.Slides**, आप अपने .NET अनुप्रयोगों से सीधे चार्ट श्रेणियों में एनिमेशन को सहजता से एकीकृत कर सकते हैं। यह ट्यूटोरियल आपको चार्ट एनिमेशन पर ध्यान केंद्रित करते हुए पावरपॉइंट प्रस्तुतियों को लोड करने, हेरफेर करने, एनिमेट करने और सहेजने के लिए Aspose.Slides का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -161,11 +156,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 - **Aspose.Slides डाउनलोड करें**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/net/).
 - **लाइसेंस खरीदें**: व्यावसायिक उपयोग के लिए, यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: यहां निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

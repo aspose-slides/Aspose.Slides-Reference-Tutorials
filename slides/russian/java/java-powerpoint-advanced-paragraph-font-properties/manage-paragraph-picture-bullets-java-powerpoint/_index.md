@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление маркерами абзацев и изображений в Java PowerPoint
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Slides for Java требует лицензию для полной фу�
 Да, вы можете добавить несколько абзацев с разными стилями маркеров в одну автофигуру, создав и настроив каждый абзац по отдельности.
 ### Где я могу найти больше примеров и поддержки?
 Больше примеров вы можете найти в [документация](https://reference.aspose.com/slides/java/) и получите поддержку от сообщества Aspose на [форумы](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

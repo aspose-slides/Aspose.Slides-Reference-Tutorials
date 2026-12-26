@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ı Python'da Kullanarak PowerPoint Şekillerini SVG'ye Nasıl Aktarırım
 
 ## giriiş
@@ -164,11 +159,3 @@ Aspose.Slides'ı Python'da kullanarak PowerPoint şekillerini SVG'ye nasıl akta
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/python-net/)
 
 Daha fazla yardım için katılın [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11) diğer geliştiricilerle bağlantı kurmak için. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

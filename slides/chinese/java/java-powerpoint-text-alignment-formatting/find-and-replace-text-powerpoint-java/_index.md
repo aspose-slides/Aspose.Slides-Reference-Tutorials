@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中查找和替换文本
 
 ## 介绍
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 是的，Aspose.Slides 支持各种 PowerPoint 文件格式，包括 PPT、PPTX 等。
 ### 我可以在购买之前试用 Aspose.Slides for Java 吗？
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Führungslinienfarbe in Java-Folien
-
 
 ## Einführung in die Führungslinienfarbe in Aspose.Slides für Java
 
@@ -124,11 +117,3 @@ Technischen Support für Aspose.Slides für Java erhalten Sie im Aspose-Supportf
 ### Kann ich Aspose.Slides für Java mit anderen Java-Bibliotheken und -Frameworks verwenden?
 
 Ja, Sie können Aspose.Slides für Java je nach Bedarf in andere Java-Bibliotheken und Frameworks integrieren. Aspose.Slides bietet APIs für die Arbeit mit verschiedenen PowerPoint-Funktionen und ermöglicht so die Kombination mit anderen Tools und Technologien zur Erstellung leistungsstarker Anwendungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formatera tabeller och text i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -240,11 +235,3 @@ Nästa steg inkluderar att experimentera med olika tabelllayouter, formstilar oc
 
 2. **Kan jag formatera text i former?**
    - Ja, du kan lägga till och formatera text i olika former för att betona viktiga punkter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

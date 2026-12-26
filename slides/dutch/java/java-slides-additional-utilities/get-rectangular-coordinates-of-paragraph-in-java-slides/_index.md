@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechthoekige coördinaten van een alinea in Java-dia's verkrijgen
-
 
 ## Inleiding tot het ophalen van rechthoekige coördinaten van een alinea in Aspose.Slides voor Java
 
@@ -120,11 +113,3 @@ Meer codevoorbeelden en gedetailleerde documentatie voor Aspose.Slides voor Java
 ### Heb ik een licentie nodig om Aspose.Slides voor Java te gebruiken?
 
 Ja, u hebt doorgaans een geldige licentie nodig om Aspose.Slides voor Java in een productieomgeving te gebruiken. U kunt een licentie verkrijgen via de Aspose-website. Mogelijk bieden ze echter een proefversie aan voor test- en evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

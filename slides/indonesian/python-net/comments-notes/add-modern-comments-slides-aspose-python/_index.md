@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Komentar Modern di Slide PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Jelajahi fitur tambahan Aspose.Slides, seperti menambahkan elemen multimedia ata
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang, lanjutkan dan terapkan teknik ini untuk menyempurnakan presentasi Anda dengan kemampuan memberi komentar yang modern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

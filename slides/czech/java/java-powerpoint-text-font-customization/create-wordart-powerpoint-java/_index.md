@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte WordArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -93,11 +87,3 @@ Aspose.Slides je rozhodně navržen pro škálovatelnost a výkon, takže je ide
 Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Jak mohu získat technickou podporu pro Aspose.Slides pro Javu?
 Pomoc od komunity a odborníků můžete získat na fórech Aspose. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

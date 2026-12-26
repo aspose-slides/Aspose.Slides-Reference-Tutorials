@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ट्यूटोरियल के साथ प्रस्तुति पंक्तियों को प्रारूपित करें
 
 ## परिचय
@@ -83,11 +77,3 @@ Aspose.Slides for .NET प्रेजेंटेशन तत्वों क�
 आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [Aspose.Slides अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 ### प्रश्न 5: मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 आप यह उत्पाद यहाँ से खरीद सकते हैं [Aspose.Slides खरीदें](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

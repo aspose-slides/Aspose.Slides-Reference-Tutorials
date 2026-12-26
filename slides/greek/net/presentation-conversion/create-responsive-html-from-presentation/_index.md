@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML με δυνατότητα απόκρισης από παρουσίαση
-
 
 Η δημιουργία responsive HTML από μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για .NET είναι μια πολύτιμη δεξιότητα για προγραμματιστές που θέλουν να μετατρέψουν παρουσιάσεις PowerPoint σε μορφές φιλικές προς το web. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε βήμα προς βήμα στη διαδικασία, χρησιμοποιώντας τον παρεχόμενο πηγαίο κώδικα.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 Μπορείτε να συμμετάσχετε στο φόρουμ της κοινότητας Aspose για υποστήριξη και συζητήσεις [εδώ](https://forum.aspose.com/).
 
 Τώρα που έχετε τις γνώσεις για να μετατρέψετε παρουσιάσεις σε responsive HTML, προχωρήστε και κάντε το περιεχόμενό σας προσβάσιμο σε ένα ευρύτερο κοινό. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

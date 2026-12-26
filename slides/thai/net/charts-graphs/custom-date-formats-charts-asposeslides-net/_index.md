@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีปรับแต่งรูปแบบวันที่บนแกนหมวดหมู่ในแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -254,11 +249,3 @@ A3: ใช่ คุณสามารถรวมเข้ากับระบ
 - “ปรับแต่งรูปแบบวันที่ในแผนภูมิ”
 - "Aspose.Slides สำหรับ .NET"
 - “บทช่วยสอนการปรับแต่งแผนภูมิ”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

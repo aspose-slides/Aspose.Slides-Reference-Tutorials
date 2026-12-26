@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildåtkomst och manipulation
 
 ## Introduktion:
@@ -52,11 +46,3 @@ Lär dig hur du justerar bildpositioner i presentationer med Aspose.Slides för 
 Lär dig hur du raderar PowerPoint-bilder steg för steg med Aspose.Slides för .NET. Vår guide ger tydliga instruktioner och komplett källkod som hjälper dig att programmatiskt ta bort bilder efter deras sekventiella index.
 ### [Ta bort bild via referens](./remove-slide-using-reference/)
 Lär dig hur du tar bort bilder programmatiskt i PowerPoint-presentationer med Aspose.Slides för .NET. Förenkla presentationshantering med den här steg-för-steg-guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

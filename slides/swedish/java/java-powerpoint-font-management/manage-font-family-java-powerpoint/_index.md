@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera teckensnittsfamilj i Java PowerPoint
 
 ## Introduktion
@@ -74,11 +68,3 @@ Ja, Aspose.Slides låter dig bädda in anpassade teckensnitt i dina presentation
 Ja, Aspose.Slides tillhandahåller API:er för att skapa, modifiera och manipulera PowerPoint-presentationer helt och hållet via kod.
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan ladda ner en gratis testversion av Aspose.Slides för Java från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

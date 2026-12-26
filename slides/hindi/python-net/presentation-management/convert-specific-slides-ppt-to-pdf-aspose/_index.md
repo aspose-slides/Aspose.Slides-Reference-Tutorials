@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके विशिष्ट पावरपॉइंट स्लाइड्स को पीडीएफ में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय

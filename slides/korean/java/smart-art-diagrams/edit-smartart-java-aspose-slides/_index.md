@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 SmartArt 편집: 포괄적인 가이드
 
 ## 소개
@@ -215,11 +210,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음이 필요합�
 - **다운로드:** [Java용 Aspose.Slides 받기](https://releases.aspose.com/slides/java/)
 - **구입:** [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **라이센스 취득:** [Aspose 라이선스 옵션](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

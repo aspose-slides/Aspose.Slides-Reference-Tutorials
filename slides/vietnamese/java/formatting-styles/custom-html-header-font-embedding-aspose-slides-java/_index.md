@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng tiêu đề HTML và phông chữ tùy chỉnh trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
    - Có, Aspose cung cấp các thư viện cho .NET, C++, PHP, Python, Android, Node.js, v.v.
 4. **Nếu phông chữ của tôi không hiển thị chính xác sau khi chuyển đổi thì sao?**
    - Đảm bảo rằng các tệp phông chữ có thể truy cập được và được tham chiếu đúng cách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

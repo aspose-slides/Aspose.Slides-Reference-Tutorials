@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa slide bằng Aspose.Slides cho Python: Hướng dẫn toàn diện
 
 Chào mừng bạn đến với hướng dẫn chi tiết của chúng tôi về **sử dụng Aspose.Slides cho Python** để xóa các slide khỏi bản trình bày theo chương trình bằng cách tham chiếu. Cho dù bạn đang tự động hóa quản lý slide PowerPoint hay tích hợp với các hệ thống khác, tính năng này là không thể thiếu.
@@ -152,11 +147,3 @@ Trong hướng dẫn này, bạn đã học cách xóa một slide khỏi bản 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc thành thạo việc xóa slide bằng Aspose.Slides cho Python. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

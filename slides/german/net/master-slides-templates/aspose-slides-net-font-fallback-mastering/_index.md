@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Font-Fallback in Präsentationen mit Aspose.Slides für .NET meistern
 
 ## Einführung
@@ -204,11 +199,3 @@ Bereit, das Gelernte anzuwenden? Tauchen Sie tiefer ein, indem Sie mit komplexer
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken und verbessern Sie Ihre Präsentationsfähigkeiten mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

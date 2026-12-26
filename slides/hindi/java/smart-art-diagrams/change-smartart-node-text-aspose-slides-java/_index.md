@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके स्मार्टआर्ट नोड में टेक्स्ट कैसे बदलें
 
 जानें कि PowerPoint प्रस्तुति में स्मार्टआर्ट ग्राफ़िक के किसी विशिष्ट नोड के भीतर टेक्स्ट को आसानी से कैसे संशोधित किया जाए **जावा के लिए Aspose.Slides**.
@@ -173,11 +168,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपने पावरपॉइंट स्वचालन कौशल को नई ऊंचाइयों पर ले जाने के लिए Aspose.Slides for Java की शक्ति का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

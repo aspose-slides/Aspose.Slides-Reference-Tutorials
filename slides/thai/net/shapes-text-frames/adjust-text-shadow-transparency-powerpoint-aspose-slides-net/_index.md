@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีปรับความโปร่งใสของเงาข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -36,7 +31,6 @@
 - สภาพแวดล้อมการพัฒนาที่รองรับ C# เช่น Visual Studio
 - .NET Core หรือ .NET Framework ขึ้นอยู่กับความต้องการของโครงการของคุณ
   
-
 ### ข้อกำหนดเบื้องต้นของความรู้
 - ความเข้าใจพื้นฐานเกี่ยวกับการเขียนโปรแกรม C# และหลักการเชิงวัตถุ
 - ประสบการณ์การทำงานกับไฟล์ PowerPoint ด้วยโปรแกรมนั้นเป็นประโยชน์แต่ไม่ใช่สิ่งบังคับ
@@ -83,11 +77,3 @@ Install-Package Aspose.Slides
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

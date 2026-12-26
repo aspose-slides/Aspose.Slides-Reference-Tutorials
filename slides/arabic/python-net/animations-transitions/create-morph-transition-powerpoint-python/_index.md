@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء انتقال مورف في PowerPoint باستخدام Aspose.Slides لـ Python
 ## مقدمة
 هل ترغب في إضافة انتقالات ديناميكية إلى عروض PowerPoint التقديمية؟ يُتيح انتقال "Morph"، الذي قدمته مايكروسوفت، تحريك التغييرات بين الشرائح بسلاسة، مما يجعله مثاليًا لإنشاء عروض تقديمية جذابة واحترافية. سيرشدك هذا البرنامج التعليمي إلى كيفية تطبيق هذه الميزة باستخدام مكتبة Aspose.Slides القوية مع بايثون.
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # احفظ العرض التقديمي في دليل الإخراج المحدد.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

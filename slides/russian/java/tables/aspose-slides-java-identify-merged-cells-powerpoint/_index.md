@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как определить объединенные ячейки в таблицах PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы оценить возможности [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/).
 - **Временная лицензия**: Запросите временную лицензию для расширенной оценки от [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям сообщества или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

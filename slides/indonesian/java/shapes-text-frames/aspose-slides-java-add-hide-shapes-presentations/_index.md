@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Menambahkan dan Menyembunyikan Bentuk dalam Presentasi
 
 Ingin menyempurnakan presentasi PowerPoint Anda dengan menambahkan bentuk dinamis atau mengendalikan visibilitasnya secara terprogram? Tutorial ini memandu Anda menggunakan Aspose.Slides untuk Java, pustaka tangguh yang dirancang untuk membuat dan memanipulasi file PowerPoint dengan mudah. Baik Anda mengotomatiskan pembuatan slide atau menyesuaikan visibilitas konten, menguasai keterampilan ini dapat memperlancar alur kerja Anda secara signifikan.
@@ -189,11 +184,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda hari ini!
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Slides untuk Java hari ini, dan ubah cara Anda menangani konten presentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de caixa de texto do PowerPoint em Java
 
 ## Introdução
@@ -60,11 +54,3 @@ Aprenda a personalizar ângulos de rotação para quadros de texto no PowerPoint
 Aprenda a aplicar formatos de preenchimento com marcadores no PowerPoint Java usando o Aspose.Slides para Java. Domine os estilos de marcadores e aprimore suas apresentações.
 ### [Parágrafo de caixa de texto de efeito no PowerPoint Java](./effect-text-box-paragraph-java-powerpoint/)
 Aprenda a aprimorar apresentações do PowerPoint em Java com efeitos de texto dinâmicos usando o Aspose.Slides para integração e personalização perfeitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

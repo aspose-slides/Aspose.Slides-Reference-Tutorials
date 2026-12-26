@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e formatar um retângulo no PowerPoint usando o Aspose.Slides para .NET
 ## Introdução
 Criar apresentações visualmente atraentes pode aumentar significativamente o impacto da sua mensagem, seja para fazer um pitch de negócios ou apresentar dados complexos. Uma maneira de destacar seus slides é incorporar formatos personalizados com formatação precisa — como retângulos que chamam a atenção pela cor e pelo estilo das bordas.
@@ -131,11 +126,3 @@ Experimente usar cores e estilos de borda diferentes para ver como eles podem me
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para automatizar a criação e formatação do PowerPoint com o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

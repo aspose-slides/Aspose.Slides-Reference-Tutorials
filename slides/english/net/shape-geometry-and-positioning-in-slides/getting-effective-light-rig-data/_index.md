@@ -7,12 +7,6 @@ weight: 19
 url: /net/shape-geometry-and-positioning-in-slides/getting-effective-light-rig-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Effective Light Rig Data with Aspose.Slides
 
 ## Introduction
@@ -72,11 +66,3 @@ The documentation is available [here](https://reference.aspose.com/slides/net/).
 Visit the support forum [here](https://forum.aspose.com/c/slides/11).
 ### Can I purchase a temporary license for Aspose.Slides for .NET?
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie katalogami i dodawanie kształtów obrazów w prezentacjach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -174,11 +169,3 @@ Gotowy na udoskonalenie swoich aplikacji? Spróbuj wdrożyć te rozwiązania ju�
 - **Wsparcie:** Uzyskaj dostęp do wsparcia społeczności na [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek ma na celu wyposażenie Cię w praktyczne umiejętności zarządzania katalogami i ulepszania prezentacji przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

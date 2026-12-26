@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة PowerPoint: تحديد الأشكال في الشرائح ومعالجتها باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -174,12 +169,3 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 صُمم هذا البرنامج التعليمي لمساعدتك على البدء بأتمتة عروض PowerPoint التقديمية باستخدام بايثون. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

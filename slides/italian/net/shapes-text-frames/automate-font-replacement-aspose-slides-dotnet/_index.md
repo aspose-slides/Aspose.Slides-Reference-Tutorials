@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza la sostituzione dei caratteri in PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ A5: Assolutamente! Visita [Forum di supporto Aspose](https://forum.aspose.com/c/
 - **Prova gratuita**: Prova Aspose.Slides con una prova gratuita di 30 giorni [Qui](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Acquisisci una licenza temporanea per test estesi [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Ottieni aiuto dalla comunità Aspose su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

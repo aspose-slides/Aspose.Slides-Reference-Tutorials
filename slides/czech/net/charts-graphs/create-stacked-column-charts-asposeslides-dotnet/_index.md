@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit procentuálně založený skládaný sloupcový graf pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -186,11 +181,3 @@ A2: Podporuje různé grafy, jako jsou koláčové, sloupcové, sloupcové, čá
 
 **Q3: Jak mohu začít s Aspose.Slides pro .NET?**
 A3: Nainstalujte knihovnu pomocí NuGet nebo .NET CLI, jak je popsáno výše. Vytvořte si první graf podle naší dokumentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

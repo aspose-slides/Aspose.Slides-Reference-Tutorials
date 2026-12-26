@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng giấy phép đo lường
-
 
 ## Giới thiệu
 
@@ -122,11 +115,3 @@ Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của As
 
 ### Có diễn đàn nào hỗ trợ và thảo luận về Aspose.Slides không?
 Có, bạn có thể tìm thấy sự hỗ trợ và tham gia thảo luận trên diễn đàn Aspose.Slides tại [liên kết này](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

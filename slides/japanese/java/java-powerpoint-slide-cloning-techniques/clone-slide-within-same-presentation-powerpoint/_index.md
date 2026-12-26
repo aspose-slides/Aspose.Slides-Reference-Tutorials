@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 同じプレゼンテーション内でスライドを複製する
 
 ## 導入
@@ -75,11 +69,3 @@ Aspose.Slides for Javaの最新バージョンは、以下からダウンロー�
 Aspose.Slides for Javaのドキュメントは、 [Aspose ウェブサイト](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java を購入するにはどうすればよいですか?
 Aspose.Slides for Javaは、 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

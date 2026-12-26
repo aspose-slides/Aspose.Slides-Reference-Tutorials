@@ -69,11 +69,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 將 Excel 加入 PowerPoint：使用 Aspose.Slides for Java 的動態簡報與圓餅圖
 
 在當今資料驅動的環境中，**將 Excel 加入 PowerPoint** 必須快速且可靠，讓觀眾能以視覺化方式看到數字。本教學將帶您一步步從 Excel 產生 PowerPoint、使用 Java 建立圓餅圖，並設定圖表資料範圍——全部透過 Aspose.Slides for Java 完成。完成後，您將擁有一個即時從 Excel 活頁簿抓取資料的可直接使用的簡報。
@@ -301,16 +296,8 @@ A: 支援——取得系列後，可使用 `series.getDataPoints().get_Item(i).g
 **測試環境：** Aspose.Slides 25.4 for Java (JDK 16) 與 Aspose.Cells 25.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Slides for Java 更新 PowerPoint 圖表資料範圍](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)  
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中加入圓餅圖](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)  
 - [使用 Aspose.Slides for Java 為 PowerPoint 加入圖表的逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

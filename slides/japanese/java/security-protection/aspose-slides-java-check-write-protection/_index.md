@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 包括的なガイド: Aspose.Slides Java を使用してプレゼンテーションの書き込み保護チェックを実装する
 
 ## 導入
@@ -171,12 +166,3 @@ Aspose.Slides for Javaを使用してプレゼンテーションの書き込み�
    Maven または Gradle の依存関係として追加することも、リリース ページから JAR ファイルを直接ダウンロードすることもできます。
 3. **開くアクションと保存アクションでパスワード保護を個別に確認できますか?**  
    はい、使います `IPresentationInfo` 公開パスワードと `IProtectionManager` 保存関連の書き込み保護を管理します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

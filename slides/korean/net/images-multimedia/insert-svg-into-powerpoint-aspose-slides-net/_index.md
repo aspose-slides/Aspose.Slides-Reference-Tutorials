@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 SVG를 삽입하는 방법
 
 ## 소개
@@ -145,11 +140,3 @@ Aspose.Slides의 광범위한 문서를 살펴보고 슬라이드 전환이나 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 사용하여 프로젝트에서 Aspose.Slides for .NET의 기능을 최대한 활용해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

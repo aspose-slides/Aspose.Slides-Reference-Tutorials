@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i dostosowywać wykresy kołowe w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -192,11 +187,3 @@ Opanowałeś już podstawy tworzenia i konfigurowania wykresów kołowych w prog
    - Używać `IsColorVaried` na `ParentSeriesGroup` aby umożliwić różnorodność kolorów plasterków.
 3. **Co zrobić, gdy prezentacja jest powolna przy obsłudze wielu wykresów?**
    - Zoptymalizuj dane, redukując ich złożoność i wykorzystując ponownie obiekty wykresu, gdzie to możliwe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

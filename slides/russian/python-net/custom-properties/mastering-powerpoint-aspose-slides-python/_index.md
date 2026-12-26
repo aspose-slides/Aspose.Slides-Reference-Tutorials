@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять пользовательские свойства в файлы PowerPoint с помощью Aspose.Slides в Python
 ## Введение
 Управление презентациями PowerPoint, требующими подробных, настраиваемых метаданных, таких как сведения об авторстве или отслеживание версий, может оказаться сложной задачей. **Aspose.Slides для Python** упрощает это, позволяя бесшовно добавлять пользовательские свойства документа в файлы PowerPoint. Используя эту мощную библиотеку, вы можете с легкостью автоматизировать и настраивать задачи управления презентациями.
@@ -122,11 +117,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/props_add_custom_document_properties_ou
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

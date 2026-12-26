@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте всю презентацию в HTML с помощью медиафайлов в Java Slides
-
 
 ## Введение в преобразование всей презентации в HTML с помощью медиафайлов в Java Slides
 
@@ -133,11 +126,3 @@ finally
 ### Как получить доступ к преобразованной HTML-презентации?
 
 После завершения преобразования вы можете получить доступ к HTML-презентации, найдя файл, указанный в `htmlDocumentFileName` переменная.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で SmartArt レイアウトを識別してアクセスする方法
 
 ## 導入
@@ -176,11 +171,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、豊富なドキュ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して理解を深め、Aspose.Slides for .NET のプロジェクトへの実装を強化しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή κειμένου από παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ A5: Αυτή η λειτουργία καθορίζει εάν το εξαγόμ
 - **Λήψη**: [Aspose.Slides για εκδόσεις Java](https://releases.aspose.com/slides/java/)
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε μια δωρεάν δοκιμή](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

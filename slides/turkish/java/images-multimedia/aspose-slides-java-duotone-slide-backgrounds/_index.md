@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Duotone Efektleriyle Slayt Arka Planlarını Ekleme ve Şekillendirme
 
 ## giriiş
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Çözüm
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak sunumlarınızı nasıl geliştireceğinizi öğrendiniz. Artık slayt arka planları olarak özel resimler ekleyebilir ve görsel olarak ilgi çekici slaytlar oluşturmak için şık çift tonlu efektler uygulayabilirsiniz. Sunumlarınız için mükemmel kombinasyonu bulmak için farklı renkler ve resimlerle denemeler yapın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

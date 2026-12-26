@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εσοχής παραγράφου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ pres.save(dataDir + "IndentedPresentation.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από το φόρουμ της κοινότητας [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

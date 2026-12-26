@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides'ı Ustalaştırma: .NET'te SmartArt Düğüm Erişimi
 
 ## giriiş
@@ -177,11 +172,3 @@ Aspose.Slides for .NET kullanarak sunumları nasıl yükleyeceğinizi ve gezece�
 - **Destek**: [Slaytlar için Aspose Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum otomasyon yeteneklerinizi bir üst seviyeye taşımak için Aspose.Slides for .NET'in gücünü hemen benimseyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

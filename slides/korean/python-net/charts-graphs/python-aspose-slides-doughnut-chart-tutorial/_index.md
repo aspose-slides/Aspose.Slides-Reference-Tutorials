@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 도넛 차트를 만드는 방법: 단계별 가이드
 
 데이터 시각화 분야에서 정보를 효과적으로 표현하는 것은 정보의 이해와 의사 결정에 큰 영향을 미칠 수 있습니다. 비즈니스 프레젠테이션을 제작하든 복잡한 데이터 세트를 분석하든 차트는 필수적인 도구입니다. 다양한 차트 유형 중에서도 도넛 차트는 직관적인 중앙 구멍을 통해 비례 데이터를 표현하는 매력적인 방법을 제공합니다. 이 단계별 가이드는 프레젠테이션을 조작하는 강력한 라이브러리인 Aspose.Slides를 사용하여 Python에서 도넛 차트를 만드는 방법을 안내합니다.
@@ -179,11 +174,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
 - [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

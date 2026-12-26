@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare le unità degli assi del grafico in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -142,11 +137,3 @@ Sperimenta diversi tipi e configurazioni di grafici per migliorare ulteriormente
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando Aspose.Slides per Python, puoi migliorare le tue presentazioni PowerPoint con unità di misura personalizzate per gli assi dei grafici, garantendo che i tuoi dati siano accessibili e professionali. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين رأس HTML مخصص وخط في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -184,11 +179,3 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
    - نعم، توفر Aspose مكتبات لـ .NET، وC++، وPHP، وPython، وAndroid، وNode.js، والمزيد.
 4. **ماذا لو لم يتم عرض الخطوط الخاصة بي بشكل صحيح بعد التحويل؟**
    - تأكد من إمكانية الوصول إلى ملفات الخطوط والإشارة إليها بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

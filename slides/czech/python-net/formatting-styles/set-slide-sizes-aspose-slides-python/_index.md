@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit velikosti snímků pomocí Aspose.Slides pro Python
 
 Chcete programově přizpůsobit velikost snímků vašich prezentací v PowerPointu pomocí Pythonu? Tato komplexní příručka vás provede nastavením velikostí snímků v souborech PowerPointu pomocí Aspose.Slides pro Python. Dodržováním tohoto tutoriálu budete moci přizpůsobit rozvržení prezentací přesně vašim potřebám.
@@ -141,11 +136,3 @@ Tento tutoriál se zabýval nastavením velikostí snímků v PowerPointu pomoc�
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
 
 Prozkoumejte tyto zdroje a dále si vylepšete své dovednosti v automatizaci prezentací s Aspose.Slides pro Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

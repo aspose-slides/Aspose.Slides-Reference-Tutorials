@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Améliorez vos applications Java avec Aspose.Slides : créez et personnalisez des présentations
 ## Introduction
 Dans le monde numérique actuel, en constante évolution, des présentations efficaces sont essentielles pour transmettre des idées de manière claire et engageante. Que vous soyez un professionnel préparant un pitch ou un enseignant concevant des cours interactifs, créer des présentations dynamiques est essentiel. **Aspose.Slides pour Java**, les développeurs peuvent exploiter des fonctionnalités puissantes pour automatiser la création et la manipulation de présentations directement dans leurs applications Java.
@@ -202,11 +197,3 @@ Aspose.Slides pour Java peut être utilisé dans diverses applications du monde 
 - Développer des outils pédagogiques interactifs avec des diapositives zoomables.
 - Créer des argumentaires de vente dynamiques qui s'adaptent à différents publics.
 En maîtrisant ces fonctionnalités, les développeurs peuvent améliorer considérablement les capacités de présentation de leur application.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 調整 PowerPoint 中的形狀
 ## 掌握您的 PowerPoint 自訂技能！
 在當今的數位環境中，創建具有影響力的 PowerPoint 簡報對於專業人士和學者來說都至關重要。自訂矩形和箭頭等形狀可以顯著增強投影片的視覺吸引力。然而，手動調整這些元素可能很繁瑣。本指南將教您如何使用 Aspose.Slides for Java 輕鬆調整 PowerPoint 簡報中的矩形和箭頭形狀，簡化自訂流程以獲得專業效果。
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### 後續步驟
 - 嘗試其他形狀類型和調整。
 - 將 Aspose.Slides 功能整合到更大的專案或系統中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

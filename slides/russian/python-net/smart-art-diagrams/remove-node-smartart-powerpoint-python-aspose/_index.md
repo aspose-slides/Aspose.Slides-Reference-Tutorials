@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить узел из SmartArt в PowerPoint с помощью Python и Aspose.Slides
 
 В современном быстро меняющемся цифровом мире создание эффективных презентаций необходимо для четкой коммуникации. Поддержание этих презентаций может быть сложной задачей, особенно когда требуются точные корректировки, такие как удаление определенных узлов из графики SmartArt. В этом руководстве вы узнаете, как использовать Aspose.Slides для Python для удаления определенного дочернего узла из объекта SmartArt в слайдах PowerPoint.
@@ -138,11 +133,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_remove_node_pos_out.pptx", slides.exp
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к оптимизации презентаций PowerPoint с помощью Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

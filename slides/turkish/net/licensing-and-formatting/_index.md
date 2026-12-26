@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisanslama ve Biçimlendirme
-
 
 ## giriiş
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET ile Ölçülü Lisanslamayı nasıl verimli bir şekilde 
 Aspose.Slides for .NET ile grafik görsellerini nasıl geliştireceğinizi öğrenin. Daha etkili sunumlar için veri noktalarına dinamik renkler ekleyin.
 ### [Grafiğe Özel Hata Çubukları Ekle](./add-custom-error/)
 Aspose.Slides for .NET kullanarak grafiklere özel hata çubuklarının nasıl ekleneceğini öğrenin. Doğru veri görselleştirmesi için hata çubukları oluşturun, biçimlendirin ve özelleştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

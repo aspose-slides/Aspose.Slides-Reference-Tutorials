@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 PowerPoint 차트 마스터하기
 
 ## 소개
@@ -276,11 +271,3 @@ class Program
 ## 결론
 
 이 포괄적인 가이드를 따르면 PowerPoint 차트를 만들고 사용자 지정하는 방법을 익힐 수 있습니다. **.NET용 Aspose.Slides**이 튜토리얼에서는 환경 설정부터 차트 시각적 요소 향상, 프레젠테이션 저장까지 모든 것을 다루었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

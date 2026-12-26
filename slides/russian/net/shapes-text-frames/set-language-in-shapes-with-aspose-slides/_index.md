@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать язык в фигурах PowerPoint с помощью Aspose.Slides для .NET
 
 В мире цифровых презентаций обеспечение доступности и правильного форматирования вашего контента на разных языках может быть сложной задачей. С Aspose.Slides для .NET вы можете без усилий устанавливать языковые атрибуты для текста в фигурах на слайдах PowerPoint. Эта функция особенно полезна при подготовке многоязычных документов или обеспечении согласованности в глобальных коммуникациях.
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

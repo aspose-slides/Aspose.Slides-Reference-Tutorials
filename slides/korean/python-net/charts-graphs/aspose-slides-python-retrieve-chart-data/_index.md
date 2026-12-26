@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint에서 차트 데이터 추출
 
 ## 소개
@@ -184,11 +179,3 @@ data += "FAQ가 업데이트되었습니다."
 이 종합 가이드는 Aspose.Slides for Python의 강력한 기능을 활용하여 차트 데이터를 효율적으로 관리하고 추출하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
 
 data += "콘텐츠 최적화."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

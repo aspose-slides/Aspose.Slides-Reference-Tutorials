@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโคลนสไลด์ระหว่างการนำเสนออย่างมีประสิทธิภาพด้วย Aspose.Slides Java API
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ destPres.save("YOUR_OUTPUT_DIRECTORY/Aspose_CloneToEnd_out.pptx", SaveFormat.Ppt
 - [ซื้อการสมัครรับ Aspose.Slides](https://purchase.aspose.com/buy)
 - [ข้อมูลการทดลองใช้ฟรีและใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

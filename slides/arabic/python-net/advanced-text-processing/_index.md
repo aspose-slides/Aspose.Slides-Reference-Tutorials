@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس معالجة النصوص المتقدمة في PowerPoint لـ Aspose.Slides Python
 
 أتقن عمليات النصوص المعقدة مع دروسنا التعليمية لبايثون على Aspose.Slides لمعالجة النصوص المتقدمة. توضح لك هذه الأدلة التفصيلية كيفية تطبيق وظائف البحث والاستبدال، واستخراج محتوى النص، وتحليله، وأتمتة معالجة النصوص في جميع العروض التقديمية. يتضمن كل درس أمثلة عملية على أكواد بايثون توضح كيفية معالجة وتحويل المحتوى النصي بفعالية في عروض PowerPoint التقديمية، مما يساعدك على بناء حلول فعّالة لأتمتة المستندات.
@@ -62,11 +57,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

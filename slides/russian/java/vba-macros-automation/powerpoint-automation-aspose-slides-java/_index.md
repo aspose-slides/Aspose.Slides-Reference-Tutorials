@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация презентаций PowerPoint с помощью Aspose.Slides для Java: подробное руководство
 
 ## Введение
@@ -187,11 +182,3 @@ A: Да, Aspose.Slides поддерживает различные формат�
 
 **В4: Как мне получить помощь, если у меня возникнут проблемы?**
 А: Посетите [Форум поддержки Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

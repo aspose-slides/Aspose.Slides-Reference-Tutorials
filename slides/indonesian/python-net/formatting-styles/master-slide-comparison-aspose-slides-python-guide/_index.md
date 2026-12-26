@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Perbandingan Master Slide dalam Python Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai perbandingan slide hari ini dan sederhanakan tugas manajemen PowerPoint Anda seperti belum pernah sebelumnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

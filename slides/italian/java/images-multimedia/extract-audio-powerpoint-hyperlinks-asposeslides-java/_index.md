@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre l'audio dai collegamenti ipertestuali di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -164,11 +159,3 @@ Sentitevi liberi di sperimentare questa soluzione e di adattarla alle vostre esi
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio con Aspose.Slides per Java e scopri tutte le potenzialità della gestione programmatica delle presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

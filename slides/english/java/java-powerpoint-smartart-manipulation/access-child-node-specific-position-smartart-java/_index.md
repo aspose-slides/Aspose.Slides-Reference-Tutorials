@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-smartart-manipulation/access-child-node-specific-position-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Child Node at Specific Position in SmartArt
 
 ## Introduction
@@ -106,11 +100,3 @@ Aspose.Slides supports various SmartArt layouts such as List, Process, Cycle, Hi
 You can get support from the [Aspose community forum](https://forum.aspose.com/c/slides/11) or refer to the extensive [documentation](https://reference.aspose.com/slides/java/).
 ### Can I buy a full license for Aspose.Slides for Java?
 Yes, you can purchase a full license from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

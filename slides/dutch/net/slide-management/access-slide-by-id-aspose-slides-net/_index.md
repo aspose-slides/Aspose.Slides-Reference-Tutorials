@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot dia's op ID in PowerPoint met Aspose.Slides voor .NET: een uitgebreide implementatiehandleiding
 
 ## Invoering
@@ -152,11 +147,3 @@ Overweeg om andere functies van Aspose.Slides te verkennen om uw presentatiebehe
 - **Gratis proefperiode**: [Download hier](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

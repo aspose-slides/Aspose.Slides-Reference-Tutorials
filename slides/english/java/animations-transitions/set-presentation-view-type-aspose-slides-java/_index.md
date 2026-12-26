@@ -12,11 +12,6 @@ keywords:
 - Java presentation view settings
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Change Slide Master View in PowerPoint Programmatically Using Aspose.Slides for Java
 
 ## Introduction
@@ -205,11 +200,3 @@ A: Verify that the view type constant matches the desired mode and that no other
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

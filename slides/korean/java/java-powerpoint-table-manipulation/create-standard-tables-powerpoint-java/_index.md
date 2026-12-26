@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 표준 표 만들기
 
 ## 소개
@@ -109,11 +103,3 @@ Java용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그
 라이센스는 다음에서 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java는 모든 PowerPoint 형식을 지원합니까?
 네, Aspose.Slides for Java는 PPT, PPTX, PPS 등 모든 주요 PowerPoint 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

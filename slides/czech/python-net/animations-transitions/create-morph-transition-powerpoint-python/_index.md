@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit morfingový přechod v PowerPointu pomocí Aspose.Slides pro Python
 ## Zavedení
 Chcete do svých prezentací v PowerPointu přidat dynamické přechody? Přechod „Morph“, který zavedla společnost Microsoft, bezproblémově animuje změny mezi snímky – ideální pro vytváření poutavých a profesionálních prezentací. Tento tutoriál vás provede implementací této funkce pomocí výkonné knihovny Aspose.Slides v Pythonu.
@@ -82,11 +77,3 @@ Uložte si práci:
     # Uložte prezentaci do zadaného výstupního adresáře.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

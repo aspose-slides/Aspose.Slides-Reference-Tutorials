@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PowerPoint do PDF pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -152,11 +147,3 @@ Prozkoumejte další funkce Aspose.Slides, jako je manipulace se snímky nebo p�
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 tímto průvodcem jste na dobré cestě k zvládnutí konverzí prezentací pomocí Aspose.Slides v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

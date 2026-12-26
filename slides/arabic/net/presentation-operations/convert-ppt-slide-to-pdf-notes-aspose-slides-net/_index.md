@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شريحة PPT إلى PDF مع الملاحظات باستخدام Aspose.Slides لـ .NET
 
 ## إتقان عمليات العرض التقديمي: تحويل الشرائح بسلاسة باستخدام Aspose.Slides
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، أصبحتَ جاهزًا لإدارة العروض التقديمية بسهولة باستخدام Aspose.Slides لـ .NET. تعرّف على إمكانيات المكتبة وطوّر طريقة إدارة محتوى عرضك التقديمي ومشاركته!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 사용자 지정 PowerPoint 차트 만들기
 
 ## 소개
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **상업용 프로젝트에서 Aspose.Slides를 사용할 때 어떤 라이선스 옵션이 있나요?**
    - 무료 체험판이나 임시 라이선스로 시작한 후, 상업적 용도로 사용하려면 정식 라이선스를 구매할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

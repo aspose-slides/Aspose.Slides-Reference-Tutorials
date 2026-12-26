@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de categorie-as van een grafiek in PowerPoint kunt wijzigen met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -160,11 +155,3 @@ Probeer deze wijzigingen eens door te voeren in uw volgende PowerPoint-project e
 - **Koop een licentie:** [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Begin hier](https://releases.aspose.com/slides/python-net/) / [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

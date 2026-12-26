@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تأمين ملفات PDF باستخدام Aspose.Slides لـ Java: دليل أذونات الوصول
 
 ## مقدمة
@@ -164,11 +159,3 @@ try {
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [جرب Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 
 ابدأ في تأمين ملفات PDF الخاصة بك بثقة باستخدام Aspose.Slides for Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

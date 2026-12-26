@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική διαχείριση καταλόγων και προσθήκη σχημάτων εικόνας σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **Υποστήριξη:** Αποκτήστε πρόσβαση στην υποστήριξη της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο στοχεύει να σας εξοπλίσει με πρακτικές δεξιότητες για τη διαχείριση καταλόγων και τη βελτίωση παρουσιάσεων χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

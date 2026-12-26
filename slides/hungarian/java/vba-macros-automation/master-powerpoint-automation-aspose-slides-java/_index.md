@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatizálási mesterképzés Aspose.Slides Java-val
 
 ## Bevezetés
@@ -232,11 +227,3 @@ Próbálja ki ezeket a technikákat egy valós projektben, vagy fedezzen fel hal
 
 **5. kérdés:** Lehetséges automatizálni a diaátmeneteket az Aspose.Slides Java segítségével?
 - **V:** Igen, programozottan is beállíthatja és automatizálhatja a diaátmeneteket az Aspose.Slides funkcióival.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

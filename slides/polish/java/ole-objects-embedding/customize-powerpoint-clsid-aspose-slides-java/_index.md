@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić niestandardowy CLSID w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -148,11 +143,3 @@ A: Podczas zapisywania plików należy sprawdzić ścieżkę do pliku i uprawnie
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

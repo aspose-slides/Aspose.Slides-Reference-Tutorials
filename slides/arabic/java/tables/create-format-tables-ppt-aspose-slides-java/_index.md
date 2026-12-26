@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء جدول وتنسيقه في PowerPoint باستخدام Aspose.Slides لـ Java
 إنشاء الجداول في عروض PowerPoint التقديمية مهارة أساسية لتنظيم البيانات بوضوح وفعالية. بفضل قوة Aspose.Slides لجافا، يمكنك أتمتة هذه العملية برمجيًا، مما يوفر الوقت ويضمن الاتساق في عروضك التقديمية. سيرشدك هذا الدليل التفصيلي خطوة بخطوة خلال إنشاء جدول، وتخصيص حدوده، وحفظه كملف PPTX باستخدام Aspose.Slides.
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية:** [تنزيل النسخة التجريبية المجانية من Aspose](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

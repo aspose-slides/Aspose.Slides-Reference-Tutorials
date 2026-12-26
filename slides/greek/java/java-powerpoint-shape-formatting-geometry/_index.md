@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση Σχήματος και Γεωμετρία σε Java PowerPoint
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@
 Μάθετε πώς να ανακτάτε δεδομένα που είναι αποτελεσματικά από την κλίση σχήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τις παρουσιάσεις σας με εκπληκτικά οπτικά εφέ.
 ### [Απόκρυψη σχημάτων στο PowerPoint](./hide-shapes-powerpoint/)
 Μάθετε πώς να αποκρύπτετε σχήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java με τον λεπτομερή οδηγό μας βήμα προς βήμα. Ιδανικό για προγραμματιστές Java όλων των επιπέδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

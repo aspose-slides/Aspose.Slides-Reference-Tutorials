@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片自定义和格式化
-
 
 在本文中，我们将深入探讨如何使用 Aspose.Slides for Java 定制和格式化 Java 幻灯片。无论您是经验丰富的开发人员，还是 Java 演示文稿新手，我们的教程列表都能帮助您充分发挥 Aspose.Slides 的潜力。|
 
@@ -57,11 +50,3 @@ Aspose.Slides for Java 是一个强大且功能丰富的库，可帮助 Java 开
 使用 Aspose.Slides for Java 增强您的图表。学习如何在 Java 幻灯片中设置位置轴、创建精美的演示文稿以及轻松自定义图表布局。
 ### [在 Java Slides 中设置旋转角度](./setting-rotation-angle-java-slides/)
 使用 Aspose.Slides for Java 优化您的 Java 幻灯片。学习如何设置文本元素的旋转角度。提供包含源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

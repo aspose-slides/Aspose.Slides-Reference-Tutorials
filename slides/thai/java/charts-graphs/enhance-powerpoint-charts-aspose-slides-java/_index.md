@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับปรุงแผนภูมิ PowerPoint: การปรับแต่งแบบอักษรและแกนด้วย Aspose.Slides สำหรับ Java
 
 การสร้างแผนภูมิที่ดึงดูดสายตาถือเป็นสิ่งสำคัญเมื่อต้องนำเสนอข้อมูล แต่สิ่งที่สำคัญพอๆ กันก็คือแผนภูมิจะต้องสามารถอ่านได้และถ่ายทอดข้อความที่ต้องการได้อย่างถูกต้อง **Aspose.Slides สำหรับ Java**คุณสามารถปรับแต่งแผนภูมิในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยปรับขนาดแบบอักษรของคำอธิบายและกำหนดค่าแกน บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการปรับปรุงความสวยงามของแผนภูมิโดยใช้คุณลักษณะเหล่านี้
@@ -184,11 +179,3 @@ try {
 - ฟอรั่มการสนับสนุน: [การสนับสนุน Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 เราขอแนะนำให้คุณทดลองใช้ฟีเจอร์เหล่านี้และสำรวจการปรับปรุงเพิ่มเติมที่ Aspose.Slides สำหรับ Java นำเสนอ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

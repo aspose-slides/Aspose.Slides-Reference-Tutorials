@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على صورة الرسم البياني في شرائح Java
-
 
 ## مقدمة للحصول على صورة الرسم البياني في شرائح Java
 
@@ -100,11 +93,3 @@ finally
 ### هل يمكنني حفظ صورة الرسم البياني بتنسيق مختلف؟
 
 بالتأكيد! يمكنك حفظ صورة الرسم البياني بتنسيقات مختلفة، مثل JPEG أو GIF، بتحديد امتداد الملف المناسب في `ImageIO.write` طريقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

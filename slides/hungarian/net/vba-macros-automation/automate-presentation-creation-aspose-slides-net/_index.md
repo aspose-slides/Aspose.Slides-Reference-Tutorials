@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bemutatók létrehozásának automatizálása az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -191,11 +186,3 @@ következő lépések közé tartozik a különböző sablonokkal és adatkészl
    - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak PowerPoint-bemutatókkal anélkül, hogy telepíteniük kellene a Microsoft Office-t.
 2. **Hogyan szerezhetek licencet az Aspose.Slides-hoz?**
    - Látogatás [vásároljon az aspose.com oldalon](https://purchase.aspose.com/buy) ha további információt szeretne kapni a próbalicenc megvásárlásáról vagy igényléséről.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

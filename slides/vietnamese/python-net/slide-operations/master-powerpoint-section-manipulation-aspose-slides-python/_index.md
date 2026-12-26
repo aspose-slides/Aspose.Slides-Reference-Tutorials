@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý phần PowerPoint hiệu quả bằng Aspose.Slides trong Python
 
 Khám phá cách quản lý các phần trong bài thuyết trình PowerPoint một cách dễ dàng bằng Aspose.Slides for Python. Hướng dẫn chi tiết này bao gồm việc tải, sắp xếp lại, xóa, thêm, đổi tên các phần và lưu bài thuyết trình của bạn một cách hiệu quả.
@@ -156,11 +151,3 @@ A5: Đảm bảo các chỉ mục phần được tham chiếu chính xác. Gỡ
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn đã được trang bị đầy đủ để xử lý các phần PowerPoint bằng Aspose.Slides trong Python. Hãy thử triển khai các giải pháp này vào dự án của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

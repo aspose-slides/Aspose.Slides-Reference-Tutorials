@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的文字框架操作
 ## 介紹
 您是否曾面臨過以程式設計方式調整 PowerPoint 簡報中的文字框架的挑戰？無論是自動產生報告還是自訂模板，操作簡報都可以節省時間並提高效率。本教程將指導您使用 **Aspose.Slides for .NET** 載入 PowerPoint 檔案並無縫調整文字方塊屬性。
@@ -120,11 +115,3 @@ shape2.TextFrame.TextFrameFormat.KeepTextFlat = true;
 - **免費試用**： [開始免費試用](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

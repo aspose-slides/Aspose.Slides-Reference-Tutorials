@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy và tối ưu hóa các thuộc tính vát hình dạng bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Khám phá các tính năng bổ sung của Aspose.Slides để tùy chỉnh th�
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn sử dụng Aspose.Slides for .NET hiệu quả trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

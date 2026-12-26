@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء المخططات وتخصيصها
-
 
 ## مقدمة:
 
@@ -35,11 +28,3 @@
 تعرف على كيفية استخدام Aspose.Slides لـ .NET لإنشاء عروض تقديمية ديناميكية في PowerPoint مع عناصر نائبة أساسية.
 ### [إدارة الرأس والتذييل في الشرائح](./header-footer-manager/)
 تعلّم كيفية إدارة رؤوس وتذييلات الشرائح باستخدام Aspose.Slides لـ .NET. خصّص عروضك التقديمية بسهولة ودقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

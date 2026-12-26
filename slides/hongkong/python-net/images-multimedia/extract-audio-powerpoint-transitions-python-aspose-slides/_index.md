@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 從 PowerPoint 幻燈片過渡中提取音頻
 
 ## 介紹
@@ -174,11 +169,3 @@ Aspose.Slides支援各種多媒體元素；請查看他們的文件以了解更�
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11) 
 
 立即踏上 Aspose.Slides 之旅，釋放 Python 中 PowerPoint 簡報的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

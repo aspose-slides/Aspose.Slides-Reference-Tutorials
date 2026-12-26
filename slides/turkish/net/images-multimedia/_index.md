@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Görüntüleri ve Multimedya Eğitimleri
 
 Görüntü ve multimedya eğitimlerimiz, .NET'te Aspose.Slides kullanarak zengin medya ile PowerPoint sunumlarını nasıl geliştireceğinizi gösterir. Bu pratik kılavuzlar, resim ekleme ve biçimlendirme, ses ve video klipleri ekleme, görüntü albümleri oluşturma ve medya oynatma ayarlarını yönetme konularında yol gösterir. Her eğitim, slaytları görsel ve işitsel öğelerle etkili bir şekilde birleştiren daha ilgi çekici sunum uygulamaları oluşturmanıza yardımcı olan yaygın multimedya senaryoları için ayrıntılı C# kod örnekleri içerir.
@@ -131,11 +126,3 @@ Aspose.Slides for .NET kullanarak SVG dosyalarını EMF formatına verimli bir �
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

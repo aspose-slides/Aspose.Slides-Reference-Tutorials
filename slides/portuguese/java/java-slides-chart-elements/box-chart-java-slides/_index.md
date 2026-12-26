@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de caixa em slides Java
-
 
 ## Introdução ao Box Chart no Aspose.Slides para Java
 
@@ -156,11 +149,3 @@ Sim, você pode adicionar várias séries de dados ao gráfico de caixa criando 
 ### O que significa QuartileMethodType.Exclusive?
 
 O `QuartileMethodType.Exclusive` configuração especifica que os cálculos de quartis devem ser feitos usando o método exclusivo. Você pode escolher diferentes métodos de cálculo de quartis dependendo dos seus dados e requisitos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

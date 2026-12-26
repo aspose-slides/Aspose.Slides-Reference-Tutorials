@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzaj niestandardowymi właściwościami dokumentu w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 ## Wstęp
 Ulepsz swoje prezentacje PowerPoint, dodając, uzyskując dostęp i usuwając niestandardowe właściwości dokumentu za pomocą Aspose.Slides for Java. Ten samouczek przeprowadzi Cię przez bezproblemowy proces zarządzania metadanymi prezentacji w celu dostosowania treści do konkretnych potrzeb biznesowych.
@@ -144,11 +139,3 @@ Następne kroki? Eksperymentuj z integracją tych technik w swoich projektach lu
 - **Bezpłatna wersja próbna:** [Aspose.Slides Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

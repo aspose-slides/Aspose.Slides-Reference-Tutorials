@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint OLE Nesnelerinden Gömülü Dosyalar Nasıl Çıkarılır
 
 ## giriiş
@@ -177,11 +172,3 @@ A: Ücretsiz deneme mevcut olsa da, uzun vadeli kullanım için bir lisans satı
 - **Destek ve Topluluk**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11). 
 
 Aspose.Slides for Java ile sunumlarınızın tüm potansiyelini ortaya çıkarmak için bugün yolculuğunuza başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

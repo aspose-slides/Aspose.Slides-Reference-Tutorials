@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PowerPoint dans un fichier
 
 ## Introduction
@@ -72,11 +66,3 @@ Absolument ! Aspose.Slides pour Java offre une prise en charge complète de l'e
 Oui, vous pouvez ajouter dynamiquement des animations, des transitions et d’autres effets visuels aux diapositives à l’aide des riches fonctionnalités fournies par Aspose.Slides pour Java.
 ### Où puis-je obtenir de l’aide ou du support si je rencontre des problèmes avec Aspose.Slides pour Java ?
 Si vous avez des questions ou rencontrez des problèmes lors de l'utilisation d'Aspose.Slides pour Java, vous pouvez demander de l'aide sur les forums communautaires. [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

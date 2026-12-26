@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa ghi chú khỏi một slide cụ thể bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -138,11 +133,3 @@ A: Aspose.Slides không cung cấp chức năng xem trước trực tiếp. Hãy
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides cho .NET ngay hôm nay và thay đổi cách bạn quản lý các bài thuyết trình PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

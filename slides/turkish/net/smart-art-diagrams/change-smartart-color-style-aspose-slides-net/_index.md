@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak SmartArt Şekil Renk Stilini Nasıl Değiştirirsiniz
 
 ## giriiş
@@ -170,11 +165,3 @@ A3: Şunu kullanın: `SmartArtColorType` önceden tanımlanmış temalar için n
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 PowerPoint sunumlarınızı Aspose.Slides ile bugünden itibaren zenginleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้และดึงไฮเปอร์ลิงก์มาโครใน Aspose.Slides สำหรับ Java
 
 ในยุคปัจจุบันของการนำเสนอแบบดิจิทัล การเพิ่มองค์ประกอบไดนามิก เช่น ไฮเปอร์ลิงก์มาโคร สามารถเปลี่ยนสไลด์ของคุณให้กลายเป็นเครื่องมือแบบโต้ตอบได้ คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้งานและการดึงฟังก์ชันไฮเปอร์ลิงก์มาโครโดยใช้ Aspose.Slides สำหรับ Java ซึ่งเป็นไลบรารีอันทรงพลังที่ช่วยเพิ่มศักยภาพในการนำเสนอของคุณ
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **ตัวเลือกการซื้อ**:สำรวจตัวเลือกการซื้อที่นี่: [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**: เริ่มทดลองใช้งานฟรีหรือรับใบอนุญาตชั่วคราวได้ที่: [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/) - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมฟอรั่มชุมชนเพื่อรับการสนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

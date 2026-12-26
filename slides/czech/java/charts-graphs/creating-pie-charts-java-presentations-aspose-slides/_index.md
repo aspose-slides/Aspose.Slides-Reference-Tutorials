@@ -75,11 +75,6 @@ url: /cs/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit koláčové grafy v Java prezentacích pomocí Aspose.Slides
 
 ## Úvod
@@ -259,12 +254,3 @@ A: Integrujte Aspose.Slides s datovým zdrojem (např. SQL dotaz) a při běhu z
 - [Jak přidat a nakonfigurovat grafy v prezentacích pomocí Aspose.Slides pro Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Vytvořit a přizpůsobit grafy v Java prezentacích pomocí Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Jak vytvořit a nakonfigurovat prezentace s Aspose.Slides Java: krok za krokem](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

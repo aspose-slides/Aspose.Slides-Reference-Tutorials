@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Folienmasteransicht in PPTX mit Aspose.Slides .NET fest: Eine umfassende Anleitung
 
 ## Einführung
@@ -155,11 +150,3 @@ Umfassen Sie Ihren Code in Try-Catch-Blöcken, um potenzielle Fehler elegant zu 
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, können Sie die Leistungsfähigkeit von Aspose.Slides für .NET in Ihren Projekten nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

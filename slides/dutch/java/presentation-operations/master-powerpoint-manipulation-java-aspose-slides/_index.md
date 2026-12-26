@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-automatisering in Java onder de knie krijgen met Aspose.Slides
 
 Het programmatisch automatiseren van PowerPoint-presentaties kan taken zoals het genereren van rapporten of het direct creëren van dynamische presentaties stroomlijnen. In deze uitgebreide handleiding leggen we uit hoe je SmartArt-knooppunten kunt laden, doorlopen en bewerken en presentaties kunt opslaan met Aspose.Slides voor Java – een krachtige bibliotheek die speciaal is ontworpen om PowerPoint-bestanden eenvoudig te verwerken.
@@ -214,11 +209,3 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Probeer de oplossing eens u
 
 5. **Kan Aspose.Slides worden geïntegreerd in bestaande applicaties?**  
    Ja, het kan eenvoudig worden geïntegreerd met diverse Java-applicaties, waardoor de automatiseringsmogelijkheden van PowerPoint worden uitgebreid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

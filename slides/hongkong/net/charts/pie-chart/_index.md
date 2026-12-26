@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中建立圓餅圖
 
 Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員無縫地建立、編輯和操作 PowerPoint 簡報。在本教學中，您將學習如何使用 Aspose.Slides for .NET 在 PowerPoint 中建立自訂圓餅圖。該指南涵蓋了從初始化簡報到新增資料點、格式化標籤和保存最終簡報的所有內容。透過遵循本逐步指南，您將能夠立即建立具有視覺吸引力的 PowerPoint 圖表。如需詳細文檔，
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 若要開始使用 Aspose.Slides for .NET，請依照下列步驟操作：
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，可讓開發人員無
 ## 資源
 [Aspose.Slides文檔](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API 參考](https://reference。aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

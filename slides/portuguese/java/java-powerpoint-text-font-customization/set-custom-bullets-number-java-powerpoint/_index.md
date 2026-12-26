@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir número de marcadores personalizados no PowerPoint Java
 
 ## Introdução
@@ -90,11 +84,3 @@ Visita [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para assist�
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
 ### Onde posso comprar o Aspose.Slides?
 Você pode comprar Aspose.Slides em [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके ऑटोशेप्स के साथ पावरपॉइंट स्लाइड बनाएं
 ## परिचय
 प्रोग्रामेटिक रूप से गतिशील प्रस्तुतियाँ बनाना समय की बचत कर सकता है और परियोजनाओं में एकरूपता को बढ़ा सकता है। चाहे रिपोर्ट को स्वचालित करना हो या ऑन-द-फ्लाई स्लाइड डेक बनाना हो, जावा में स्लाइड निर्माण में महारत हासिल करना अमूल्य है। यह गाइड आपको निर्देशिकाएँ बनाने, पावरपॉइंट प्रस्तुतियाँ बनाने, ऑटोशेप जोड़ने, बुलेट के साथ टेक्स्ट को फ़ॉर्मेट करने और जावा के लिए Aspose.Slides का उपयोग करके अपने काम को सहेजने के बारे में बताता है।
@@ -147,11 +142,3 @@ Aspose.Slides for Java सिर्फ प्रस्तुतियाँ ब�
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [Aspose डाउनलोड](https://releases.aspose.com/slides/java/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose फ़ोरम पर प्रश्न पूछें](https://forum.aspose.com/c/slides/11)
 इन तकनीकों के साथ प्रयोग करें और पता लगाएं कि वे आपकी परियोजनाओं में कैसे फिट हो सकती हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

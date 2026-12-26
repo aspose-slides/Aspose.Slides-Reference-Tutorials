@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst in tabelkolom opmaken in PowerPoint met Java
 
 ## Invoering
@@ -96,11 +90,3 @@ Absoluut! Aspose.Slides biedt uitgebreide opmaakopties, waaronder lettertypen, k
 U kunt een gratis proefversie downloaden van de [Aspose gratis proefpagina](https://releases.aspose.com/).
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bekijk de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde voorbeelden en handleidingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

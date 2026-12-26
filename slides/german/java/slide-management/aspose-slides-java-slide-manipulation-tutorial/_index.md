@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Java meistern: Folienmanipulation implementieren
 
 ## Einführung
@@ -33,7 +28,6 @@ Bevor wir uns in den Code vertiefen, besprechen wir, was Sie zum Einrichten Ihre
 ### Erforderliche Bibliotheken und Versionen
 - **Aspose.Slides für Java**: Stellen Sie sicher, dass Sie über Version 25.4 oder höher verfügen, die mit JDK16 kompatibel ist.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - Auf Ihrem Computer sollte ein Java Development Kit (JDK) installiert sein (vorzugsweise JDK16, um den Anforderungen der Bibliothek zu entsprechen).
 - Eine integrierte Entwicklungsumgebung (IDE) wie IntelliJ IDEA oder Eclipse kann hilfreich sein.
@@ -193,12 +187,3 @@ In diesem Tutorial haben wir die Grundlagen der Einrichtung von Aspose.Slides f�
 - [Herunterladen](https://releases.aspose.com/slides/java/)
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

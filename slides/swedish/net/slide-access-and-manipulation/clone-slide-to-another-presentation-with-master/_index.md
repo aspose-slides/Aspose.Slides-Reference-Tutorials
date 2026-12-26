@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera bild till ny presentation med huvudbild
-
 
 presentationsdesign och -hantering är effektivitet nyckeln. Som innehållsskribent är jag här för att vägleda dig genom processen att kopiera en bild till en ny presentation med en huvudbild med hjälp av Aspose.Slides för .NET. Oavsett om du är en erfaren utvecklare eller nybörjare inom detta område, kommer den här steg-för-steg-handledningen att hjälpa dig att bemästra denna viktiga färdighet. Nu sätter vi igång direkt.
 
@@ -109,7 +102,6 @@ Den här koden sparar målpresentationen med den kopierade bilden.
 
 den här steg-för-steg-guiden har du lärt dig hur du kopierar en bild till en ny presentation med en huvudbild med hjälp av Aspose.Slides för .NET. Denna färdighet är ovärderlig för alla som arbetar med presentationer, eftersom den gör att du effektivt kan återanvända bildinnehåll och bibehålla en enhetlig design. Nu kan du enklare skapa dynamiska och engagerande presentationer.
 
-
 ## Vanliga frågor
 
 ### Vad är Aspose.Slides för .NET?
@@ -126,11 +118,3 @@ Du kan köpa en licens från Asposes webbplats: [Köp Aspose.Slides för .NET](h
 
 ### Var kan jag få communitysupport och diskutera Aspose.Slides för .NET?
 Du kan gå med i Aspose-communityn och söka stöd på [Aspose.Slides för .NET supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

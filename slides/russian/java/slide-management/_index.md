@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению слайдами PowerPoint для Aspose.Slides Java
 
 Освойте манипуляции слайдами с помощью наших подробных учебных пособий по Java Aspose.Slides. Эти пошаговые руководства показывают, как создавать новые слайды, копировать слайды между презентациями, управлять макетом слайдов и мастер-слайдами, а также программно организовывать презентации PowerPoint. Каждое учебное пособие включает рабочие примеры кода Java, заметки по реализации и рекомендации, которые помогут вам создавать приложения, эффективно управляющие презентациями с несколькими слайдами с помощью чистого, поддерживаемого кода.
@@ -86,11 +81,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

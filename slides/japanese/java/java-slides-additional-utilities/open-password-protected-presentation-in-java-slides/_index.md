@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでパスワード保護されたプレゼンテーションを開く
-
 
 ## Javaスライドでパスワード保護されたプレゼンテーションを開く方法の紹介
 
@@ -121,11 +114,3 @@ Aspose.Slides はプレゼンテーションのパスワードを設定および
 ### Aspose.Slides for Java のその他の例やドキュメントはどこで入手できますか?
 
 包括的なドキュメントと追加の例は、 [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/) そして [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

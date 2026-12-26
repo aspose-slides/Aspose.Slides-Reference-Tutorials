@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Python：如何在 PowerPoint PPT 中添加图像项目符号
 
 ## 介绍
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 有了这些资源和本指南，您就可以创建更具活力和视觉吸引力的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में बाह्य कार्यपुस्तिका सेट करें
-
 
 ## जावा स्लाइड्स में बाह्य कार्यपुस्तिका सेट करने का परिचय
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java को नियमित रूप से अपडे�
 ### क्या मैं एक ही बाह्य कार्यपुस्तिका को संदर्भित करते हुए एकाधिक चार्ट जोड़ सकता हूँ?
 
 हां, आप अपनी प्रस्तुति में कई चार्ट जोड़ सकते हैं, जो सभी एक ही बाहरी कार्यपुस्तिका को संदर्भित करते हैं। बस प्रत्येक चार्ट के लिए इस ट्यूटोरियल में बताए गए चरणों को दोहराएं जिसे आप बनाना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

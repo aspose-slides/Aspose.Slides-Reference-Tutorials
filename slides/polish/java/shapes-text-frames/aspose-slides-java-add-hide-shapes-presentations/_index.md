@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Dodawanie i ukrywanie kształtów w prezentacjach
 
 Chcesz ulepszyć swoje prezentacje PowerPoint, dodając dynamiczne kształty lub kontrolując ich widoczność programowo? Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides for Java, solidnej biblioteki zaprojektowanej do łatwego tworzenia i manipulowania plikami PowerPoint. Niezależnie od tego, czy automatyzujesz tworzenie slajdów, czy dostosowujesz widoczność treści, opanowanie tych umiejętności może znacznie usprawnić Twój przepływ pracy.
@@ -189,11 +184,3 @@ Spróbuj zastosować te techniki w swoich projektach już dziś!
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij już dziś przygodę z Aspose.Slides for Java i zmień sposób, w jaki obsługujesz treści prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

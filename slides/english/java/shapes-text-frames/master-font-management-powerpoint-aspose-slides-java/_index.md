@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Font Management in PowerPoint Using Aspose.Slides Java
 
 Managing fonts effectively is crucial when creating consistent and professional-looking presentations, especially if you want your documents to look uniform across various platforms and devices. This tutorial provides a comprehensive guide on how to load, display, and embed fonts in a PowerPoint presentation using Aspose.Slides for Java.
@@ -185,11 +180,3 @@ By following this guide, you’ve learned how to leverage Aspose.Slides Java to 
    - File sizes may increase, so embed only necessary characters and fonts.
 5. **Is it possible to automate font management across multiple presentations?**
    - Yes, by integrating this code into batch processing scripts or applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

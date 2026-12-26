@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn phương trình toán học PowerPoint cho Aspose.Slides Python
 
 Học cách làm việc với nội dung toán học trong PowerPoint với hướng dẫn toàn diện về phương trình Aspose.Slides dành cho Python của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo, chỉnh sửa và định dạng các phương trình toán học, ký hiệu khoa học và công thức phức tạp theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã Python thực tế cho các tình huống phương trình phổ biến, giúp bạn xây dựng các bài thuyết trình có thể truyền đạt hiệu quả các khái niệm toán học và khoa học với các phương trình được định dạng đúng.
@@ -35,11 +30,3 @@ Tìm hiểu cách chuyển đổi các biểu thức toán học phức tạp t�
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

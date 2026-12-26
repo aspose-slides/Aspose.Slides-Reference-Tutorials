@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเฟรมเสียงใน PowerPoint
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ pres.save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 Aspose.Slides สำหรับ Java มีตัวเลือกการปรับแต่งมากมาย ช่วยให้คุณปรับแต่งรูปลักษณ์ของเครื่องเล่นเสียงให้เหมาะกับความต้องการของคุณได้
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถเข้าถึงรุ่นทดลองใช้งานฟรีของ Aspose.Slides สำหรับ Java ได้จาก [เว็บไซต์](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

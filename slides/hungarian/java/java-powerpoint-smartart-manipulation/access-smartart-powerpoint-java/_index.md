@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt elérése PowerPointban Java használatával
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license
 Az Aspose.Slides a PowerPointban elérhető összes SmartArt-elrendezést támogatja, beleértve a szervezeti diagramokat, listákat, ciklusokat és egyebeket.
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatásért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11), ahol kérdéseket tehetsz fel és segítséget kaphatsz a közösségtől és az Aspose fejlesztőitől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

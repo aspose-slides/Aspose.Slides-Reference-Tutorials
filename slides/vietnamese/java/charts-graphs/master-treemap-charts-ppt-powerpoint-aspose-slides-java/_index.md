@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Biểu đồ TreeMap trong PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tù
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để tiếp tục khám phá các khả năng của Aspose.Slides nhằm nâng cao bài thuyết trình PowerPoint của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: 프레젠테이션 슬라이드에 효율적으로 액세스하고 조작하기
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Slides for .NET은 다양한 실제 시나리오에 적용될 수 있습�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides for .NET의 기능을 활용하고 애플리케이션에서 프레젠테이션 파일을 다루는 방식을 혁신할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

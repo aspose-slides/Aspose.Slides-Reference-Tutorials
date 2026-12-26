@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj zarządzanie czcionkami w Javie za pomocą Aspose.Slides
 
 ## Wstęp
@@ -183,11 +178,3 @@ A5: Nie zarządza umowami licencyjnymi dotyczącymi czcionek; zapewnia zgodnoś�
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

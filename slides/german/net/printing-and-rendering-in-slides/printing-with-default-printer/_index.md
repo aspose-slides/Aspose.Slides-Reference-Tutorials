@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drucken von Präsentationen mit dem Standarddrucker in Aspose.Slides
 
 ## Einführung
@@ -59,11 +53,3 @@ Dokumentation erkunden [Hier](https://reference.aspose.com/slides/net/) für umf
 Ja, Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/) zum Testen und Auswerten.
 ### Wie kann ich Hilfe suchen oder mit der Aspose.Slides-Community in Kontakt treten?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) um Fragen zu stellen, Erkenntnisse auszutauschen und mit anderen Entwicklern in Kontakt zu treten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

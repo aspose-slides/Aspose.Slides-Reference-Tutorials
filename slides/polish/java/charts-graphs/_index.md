@@ -9,12 +9,6 @@ url: /pl/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczki wykresów i diagramów PowerPoint dla Aspose.Slides Java
 
 W tym przewodniku będziesz **tworzyć dynamiczne wykresy Java** w prezentacjach przy użyciu Aspose.Slides. Niezależnie od tego, czy potrzebujesz dodać prosty wykres kołowy, czy zbudować złożone, oparte na danych wizualizacje, te samouczki przeprowadzą Cię przez każdy krok. Po zakończeniu serii będziesz swobodnie **dodawać przykłady wykresów kołowych java**, dostosowywać stylizację i łączyć wykresy z żywymi źródłami danych — wszystko z kodu Java.
@@ -155,11 +149,3 @@ A: Aspose.Slides obsługuje formaty PPTX, PDF, XPS, HTML oraz formaty obrazów t
 **Ostatnia aktualizacja:** 2026-02-09  
 **Testowano z:** Aspose.Slides for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

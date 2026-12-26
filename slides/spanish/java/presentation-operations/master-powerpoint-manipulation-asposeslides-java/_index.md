@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de transparencias en tablas de PowerPoint con Aspose.Slides en Java
 
 ## Introducción
@@ -210,11 +205,3 @@ A5: Utilice siempre una versión JDK compatible con la versión de su biblioteca
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para ampliar tu comprensión y habilidades con Aspose.Slides Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

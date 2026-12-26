@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل وعرض بيانات المخطط باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -149,11 +144,3 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بتطبيق هذه الخطوات والموارد، ستكون على الطريق الصحيح لإتقان التعامل مع المخططات البيانية في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

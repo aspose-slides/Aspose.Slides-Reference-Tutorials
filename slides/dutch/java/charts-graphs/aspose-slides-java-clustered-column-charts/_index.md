@@ -49,10 +49,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een gegroepeerde kolomgrafiek te maken in Java met Aspose.Slides
 
 ## Inleiding
@@ -246,10 +242,3 @@ A: Bezoek de officiële documentatie en voorbeeld‑repository: [Aspose.Slides D
 - [PowerPoint‑grafiek maken Java – Presentaties opslaan met grafieken met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven‑afhankelijkheid: Grafieken toevoegen en configureren in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Animatie toevoegen aan PowerPoint‑grafiek met Aspose.Slides voor Java – Een stapsgewijze gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

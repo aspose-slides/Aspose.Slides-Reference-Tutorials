@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupérer les coordonnées des portions de texte dans les diapositives PowerPoint à l'aide d'Aspose.Slides pour Java
 
 ## Introduction
@@ -146,11 +141,3 @@ La récupération des coordonnées des portions de texte avec Aspose.Slides pour
 - **Télécharger:** Obtenez la bibliothèque à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Achat et licence :** Pour en savoir plus sur l'achat et les licences, rendez-vous sur [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Commencez un essai gratuit avec [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

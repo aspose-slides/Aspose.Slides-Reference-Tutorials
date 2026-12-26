@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir um intervalo de dados em um gráfico usando Aspose.Slides .NET
 
 ## Introdução
@@ -141,11 +136,3 @@ Pronto para começar a implementar? Experimente a solução hoje mesmo e agilize
 - **Fórum de suporte:** [Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides e revolucione a maneira como você gerencia apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

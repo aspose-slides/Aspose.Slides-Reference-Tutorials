@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir presentaciones a PDF protegidos con contraseña
-
 
 En la era digital actual, proteger sus presentaciones confidenciales es fundamental. Una forma eficaz de garantizar la confidencialidad de sus presentaciones de PowerPoint es convertirlas a PDF protegidos con contraseña. Con Aspose.Slides para .NET, puede lograrlo sin problemas. En esta guía completa, le guiaremos a través del proceso de conversión de presentaciones a PDF protegidos con contraseña mediante la API de Aspose.Slides para .NET. Al finalizar este tutorial, tendrá los conocimientos y las herramientas para proteger sus presentaciones fácilmente.
 
@@ -85,11 +78,3 @@ Sí, los PDF protegidos con contraseña ofrecen un mayor nivel de seguridad, ya 
 ### ¿Dónde puedo acceder a la documentación de la API de Aspose.Slides para .NET?
 
 Puede acceder a la documentación de Aspose.Slides para .NET en [aquí](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

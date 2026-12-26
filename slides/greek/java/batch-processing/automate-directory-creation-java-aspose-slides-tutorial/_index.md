@@ -61,11 +61,6 @@ url: /el/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη Δημιουργία Καταλόγων σε Java Χρησιμοποιώντας το Aspose.Slides: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -251,12 +246,3 @@ A: Visit the [Aspose Documentation](https://reference.aspose.com/slides/java/) f
 - [Java: Δημιουργία Καταλόγου & Προσθήκη Σχήματος Ορθογωνίου Χρησιμοποιώντας το Aspose.Slides | Αναλυτικός Οδηγός](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Αυτοματοποιήστε Παρουσιάσεις PowerPoint Χρησιμοποιώντας το Aspose.Slides για Java: Αναλυτικός Οδηγός για Επεξεργασία σε Παρτίδες](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Αυτοματοποιήστε Εργασίες PowerPoint με το Aspose.Slides για Java: Πλήρης Οδηγός για Επεξεργασία σε Παρτίδες Αρχείων PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

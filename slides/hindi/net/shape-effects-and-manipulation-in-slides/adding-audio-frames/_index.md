@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके प्रेजेंटेशन स्लाइड्स में ऑडियो फ़्रेम जोड़ना
 
 ## परिचय
@@ -71,11 +65,3 @@ Aspose.Slides for .NET विभिन्न ऑडियो प्रारू�
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सहायता प्राप्त करना और समुदाय के साथ जुड़ना।
 ### मैं .NET के लिए Aspose.Slides कैसे खरीदूं?
 आप लाइब्रेरी को यहां से खरीद सकते हैं [एस्पोज स्टोर](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση ιδιοτήτων γραμματοσειράς παραγράφου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 Ναι, το Aspose.Slides για Java υποστηρίζει γέμισμα με διαβάθμιση για κείμενο.
 ### Τι γίνεται αν θέλω να αναιρέσω τις αλλαγές;
 Επαναφορτώστε την αρχική παρουσίαση ή κρατήστε ένα αντίγραφο ασφαλείας πριν κάνετε αλλαγές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

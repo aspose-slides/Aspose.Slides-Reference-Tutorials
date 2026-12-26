@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd w określonej pozycji w programie PowerPoint
 
 ## Wstęp
@@ -88,11 +82,3 @@ Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://pu
 Aspose.Slides oferuje rozbudowane funkcje, obszerną dokumentację i doskonałe wsparcie, dzięki czemu jest chętnie wybierany do pracy z prezentacjami PowerPoint.
 ### Gdzie mogę znaleźć więcej poradników na temat Aspose.Slides?
 Sprawdź [dokumentacja](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe instrukcje i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

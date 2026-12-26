@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir presentaciones a HTML con fuentes integradas
-
 
 En la era digital actual, compartir presentaciones y documentos en línea se ha vuelto común. Sin embargo, un desafío frecuente es asegurar que las fuentes se muestren correctamente al convertir presentaciones a HTML. Este tutorial paso a paso le guiará en el proceso de usar Aspose.Slides para .NET para convertir presentaciones a HTML con fuentes incrustadas, garantizando que sus documentos se vean tal como usted desea.
 
@@ -128,12 +121,3 @@ Sí, Aspose.Slides para .NET admite una amplia gama de formatos de salida, como 
 ### 5. ¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Slides para .NET?
 
 Puede acceder a una gran cantidad de recursos, incluida documentación, en [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Etkili Işık Teçhizatı Verilerinde Ustalaşma
 
 ## giriiş
@@ -72,11 +66,3 @@ Belgeler mevcuttur [Burada](https://reference.aspose.com/slides/net/).
 Destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for .NET için geçici bir lisans satın alabilir miyim?
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

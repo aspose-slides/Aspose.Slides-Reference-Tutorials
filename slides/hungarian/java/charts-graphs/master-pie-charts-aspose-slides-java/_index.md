@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kördiagramok elsajátítása Java nyelven az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Most már elsajátítottad a kördiagramok létrehozását és testreszabását 
 - **Vásárlás**: Szerezzen be licencet a következőn keresztül: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet a hosszabb használathoz.
 - **Támogatás**Kérj segítséget az Aspose fórumokon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

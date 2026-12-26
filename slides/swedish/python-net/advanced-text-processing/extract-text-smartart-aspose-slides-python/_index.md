@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides för Python: Extrahera text från SmartArt
 
 Lås upp kraften i Aspose.Slides för Python för att sömlöst extrahera text från SmartArt-grafik i PowerPoint-presentationer. Den här omfattande guiden guidar dig genom att implementera den här funktionen effektivt och säkerställer att dina projekt blir effektiva och professionella.
@@ -146,11 +141,3 @@ Du har nu bemästrat hur du extraherar text från SmartArt-noder i PowerPoint me
    - Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för detaljerade guider och exempel.
 
 Ge dig ut på din resa med Aspose.Slides för Python idag och förändra hur du hanterar PowerPoint-presentationer programmatiskt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

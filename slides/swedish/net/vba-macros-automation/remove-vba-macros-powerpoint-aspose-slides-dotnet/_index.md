@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort VBA-makron från PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att prova det? Gå till [Aspose-dokumentation](https://reference.aspose.com
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

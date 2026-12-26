@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen van een andere presentatie naar een bepaalde positie
-
 
 ## Inleiding tot het klonen van dia's van verschillende presentaties naar een bepaalde positie
 
@@ -145,11 +138,3 @@ Jazeker, u kunt de inhoud, opmaak en eigenschappen van de gekloonde dia wijzigen
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?
 
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/slides/net/) voor gedetailleerde informatie, voorbeelden en API-referenties met betrekking tot Aspose.Slides voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -32,7 +27,6 @@ Sebelum kita mulai, pastikan Anda memiliki hal berikut:
 ### Perpustakaan yang Diperlukan
 - **Aspose.Slides untuk Python**Anda memerlukan versi 22.10 atau yang lebih baru untuk mengikuti tutorial ini.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Lingkungan pengembangan Python (disarankan versi 3.7+).
 - Pemahaman dasar tentang pemrograman Python.
@@ -112,11 +106,3 @@ Setelah membuat perubahan pada bagan Anda, simpan presentasi Anda:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

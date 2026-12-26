@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering 3D Shape Rendering in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -176,11 +171,3 @@ Next steps could include exploring more advanced features of Aspose.Slides or in
 - [Free Trial and Licensing Information](https://releases.aspose.com/slides/python-net/)
 
 We hope this guide helps you harness the power of 3D shapes in your presentations. Happy presenting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

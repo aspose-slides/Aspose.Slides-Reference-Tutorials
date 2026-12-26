@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och formaterar former i Java med hjälp av Aspose.Slides
 
 **Bemästra presentationsautomation med Aspose.Slides för Java: Skapa effektivt kataloger, instansiera presentationer och lägg till professionellt formaterade ellipsformer**
@@ -213,11 +208,3 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 - "Aspose.Slides för Java"
 - "Skapa kataloger i Java"
 - "Formatera former med Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videókeretek beágyazása oktatóanyag az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Az Aspose.Slides rendszeresen frissül, hogy kompatibilis legyen a legújabb .NE
 Igen, több videót is beágyazhat további videokeretek diára való hozzáadásával.
 ### Hol találok támogatást az Aspose.Slides-szal kapcsolatos kérdésekhez?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

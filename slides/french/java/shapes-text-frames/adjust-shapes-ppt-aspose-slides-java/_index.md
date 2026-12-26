@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajuster les formes dans PowerPoint avec Aspose.Slides pour Java
 ## Maîtrisez vos compétences en matière de personnalisation de PowerPoint !
 Dans le paysage numérique actuel, créer des présentations PowerPoint percutantes est crucial pour les professionnels comme pour les universitaires. Personnaliser des formes comme les rectangles et les flèches peut considérablement améliorer l'attrait visuel de vos diapositives. Cependant, ajuster manuellement ces éléments peut s'avérer fastidieux. Ce guide vous apprendra à ajuster facilement les formes des rectangles et des flèches dans vos présentations PowerPoint avec Aspose.Slides pour Java, simplifiant ainsi le processus de personnalisation pour des résultats professionnels.
@@ -160,11 +155,3 @@ Dans ce tutoriel, vous avez appris à ajuster les formes des rectangles et des f
 ### Prochaines étapes
 - Expérimentez avec d’autres types de formes et ajustements.
 - Intégrez les fonctionnalités d’Aspose.Slides dans des projets ou des systèmes plus vastes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Presentasi PowerPoint ke PDF yang Dilindungi Kata Sandi Menggunakan Aspose.Slides untuk Python
 
 Di era digital saat ini, berbagi presentasi dengan aman sangatlah penting. Bayangkan perlu mendistribusikan proposal bisnis atau materi pendidikan Anda sambil memastikan hanya orang yang berwenang yang dapat mengaksesnya. Di sinilah mengubah presentasi PowerPoint Anda menjadi PDF yang dilindungi kata sandi menjadi berguna. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python untuk mencapai fungsi ini dengan lancar.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # Menggunakan metode tiruan untuk mensimulasikan fungsi Aspose.Slides yang sebenarnya untuk tujuan ilustrasi.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

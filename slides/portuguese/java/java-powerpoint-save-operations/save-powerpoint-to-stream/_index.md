@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PowerPoint no Stream
 
 ## Introdução
@@ -73,11 +67,3 @@ Com certeza! Com o Aspose.Slides para Java, você pode manipular layouts de slid
 Sim, você pode baixar uma versão de teste gratuita no [site](https://releases.aspose.com/).
 ### Onde posso encontrar suporte para o Aspose.Slides para Java?
 Para assistência técnica e suporte da comunidade, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

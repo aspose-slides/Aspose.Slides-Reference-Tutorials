@@ -7,14 +7,7 @@ weight: 26
 url: /java/data-manipulation/setting-date-format-category-axis-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Date Format For Category Axis in Java Slides
-
 
 ## Introduction to Setting Date Format For Category Axis in Java Slides
 
@@ -147,11 +140,3 @@ Yes, you can set different date formats for category axes in different charts wi
 ### How do I add more data points to the chart?
 
 To add more data points to the chart, use the `getDataPoints().addDataPointForLineSeries` method on the data series and provide the data values.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

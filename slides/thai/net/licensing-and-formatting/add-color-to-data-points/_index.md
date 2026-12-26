@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลงสีแผนภูมิด้วย Aspose.Slides สำหรับ .NET
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการเพิ่มสีให้กับจุดข้อมูลในแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET Aspose.Slides เป็นไลบรารีที่มีประสิทธิภาพสำหรับการทำงานกับการนำเสนอ PowerPoint ในแอปพลิเคชัน .NET การเพิ่มสีให้กับจุดข้อมูลในแผนภูมิสามารถทำให้การนำเสนอของคุณดูน่าสนใจและเข้าใจง่ายขึ้น
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 ในตัวอย่างนี้ เราจะเพิ่มสีให้กับจุดข้อมูลในแผนภูมิโดยใช้ประเภทแผนภูมิ Sunburst
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้อย่างไร
    สำหรับการสนับสนุนและการหารือ โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

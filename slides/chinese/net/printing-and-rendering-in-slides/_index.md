@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片打印和渲染
-
 
 ## 介绍：
 
@@ -49,11 +42,3 @@
 了解如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中打印特定幻灯片。我们的分步指南涵盖安装、自定义和异常处理，提供无缝自动化 PowerPoint 任务的方法。
 ### [Aspose.Slides 支持数字签名](./digital-signature-support/)
 使用 Aspose.Slides for .NET 的数字签名增强演示文稿的安全性。学习如何在 PowerPoint 中逐步添加和验证签名。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

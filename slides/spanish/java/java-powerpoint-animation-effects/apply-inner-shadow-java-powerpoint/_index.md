@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar sombra interna en presentaciones de PowerPoint con Java
 
 ## Introducción
@@ -102,11 +96,3 @@ Puedes agregar varias formas usando el `addAutoShape` método y especificando el
 Sí, puedes personalizar varios parámetros del efecto de sombra, como el radio de desenfoque, la dirección, la distancia y el color, para adaptarlo a tus necesidades.
 ### ¿Dónde puedo encontrar documentación más detallada?
 Puedes consultar el [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/) para obtener información detallada y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

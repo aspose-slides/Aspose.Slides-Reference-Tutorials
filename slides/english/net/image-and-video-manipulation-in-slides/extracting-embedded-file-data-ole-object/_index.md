@@ -7,12 +7,6 @@ weight: 20
 url: /net/image-and-video-manipulation-in-slides/extracting-embedded-file-data-ole-object/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET - Extracting OLE Object Data Tutorial
 
 ## Introduction
@@ -89,11 +83,3 @@ Explore the Aspose.Slides documentation [here](https://reference.aspose.com/slid
 Yes, you can get a free trial version [here](https://releases.aspose.com/).
 ### How can I get support for Aspose.Slides-related queries?
 Visit the Aspose.Slides support forum [here](https://forum.aspose.com/c/slides/11) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

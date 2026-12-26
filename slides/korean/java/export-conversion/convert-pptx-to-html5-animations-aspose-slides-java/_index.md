@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 애니메이션이 포함된 PPTX를 HTML5로 변환
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides와 Java를 함께 활용하면서 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

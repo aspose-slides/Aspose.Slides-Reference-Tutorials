@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar gráficos de rosca em Python usando Aspose.Slides: um guia passo a passo
 
 No âmbito da visualização de dados, apresentar informações de forma eficaz pode impactar significativamente a compreensão e a tomada de decisões. Seja elaborando uma apresentação de negócios ou analisando conjuntos de dados complexos, os gráficos são ferramentas essenciais. Entre os vários tipos de gráficos, os gráficos de rosca oferecem uma maneira atraente de representar dados proporcionais com um furo central intuitivo. Este guia passo a passo o guiará pela criação de um gráfico de rosca em Python usando o Aspose.Slides — uma biblioteca poderosa para manipular apresentações.
@@ -179,11 +174,3 @@ Seguindo este guia, você aprendeu a criar gráficos de rosca dinâmicos usando 
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/python-net/)
 - [Fórum da Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

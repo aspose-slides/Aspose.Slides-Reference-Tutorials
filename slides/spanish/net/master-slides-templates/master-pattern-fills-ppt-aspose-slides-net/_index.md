@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los rellenos de patrones en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -177,11 +172,3 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere experimen
 - **Foro de soporte**: [Foros de Aspose - Diapositivas](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate hoy mismo en tu viaje para crear presentaciones impresionantes con Aspose.Slides para .NET y deja que tu creatividad fluya de maneras que nunca pensaste que fueran posibles!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

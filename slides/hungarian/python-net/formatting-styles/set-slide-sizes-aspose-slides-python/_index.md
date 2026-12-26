@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaméretek beállítása az Aspose.Slides for Python használatával
 
 Szeretnéd programozottan testre szabni PowerPoint prezentációid diaméreteit Python használatával? Ez az átfogó útmutató végigvezet a diaméretek beállításán PowerPoint fájlokban az Aspose.Slides for Python használatával. Az oktatóanyag követésével pontosan az igényeidhez igazíthatod a prezentációid elrendezését.
@@ -141,11 +136,3 @@ Ez az oktatóanyag a PowerPoint diaméreteinek beállítását ismertette az Asp
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
 
 Fedezd fel ezeket az erőforrásokat, hogy tovább fejleszd prezentációautomatizálási készségeidet az Aspose.Slides for Python segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

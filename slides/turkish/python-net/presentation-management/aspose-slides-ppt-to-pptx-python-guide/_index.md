@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da PPT'yi PPTX'e Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -113,11 +108,3 @@ Aspose.Slides'ın ek özelliklerini keşfedin veya bu dönüştürme işlevini d
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/python-net/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/slides/python-net/).
 - **Satın Alma ve Lisanslama**: Geçici lisans satın alma veya edinme hakkında daha fazla bilgiyi şu adreste bulabilirsiniz: [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

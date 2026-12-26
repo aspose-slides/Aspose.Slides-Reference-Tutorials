@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm nổi bật văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.co
 Aspose.Slides for Java hỗ trợ lưu bài thuyết trình ở nhiều định dạng khác nhau bao gồm PPTX, PPT, PDF, v.v.
 ### Aspose.Slides for Java có tương thích với Java SE Development Kit không?
 Có, Aspose.Slides for Java tương thích với Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

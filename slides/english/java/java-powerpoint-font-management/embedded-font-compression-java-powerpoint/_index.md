@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-font-management/embedded-font-compression-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedded Font Compression in Java PowerPoint
 
 ## Introduction
@@ -72,11 +66,3 @@ Yes, you can access a free trial of Aspose.Slides from the provided [link](https
 Certainly! You can seek support from the Aspose.Slides community through the dedicated [forum](https://forum.aspose.com/c/slides/11) or consider acquiring a temporary license for priority assistance.
 ### How can I purchase a licensed version of Aspose.Slides for Java?
 You can purchase a licensed version of Aspose.Slides for Java from the website using the provided [buy link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

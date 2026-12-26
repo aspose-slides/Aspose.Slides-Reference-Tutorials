@@ -80,11 +80,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة مخطط دائري PowerPoint باستخدام Aspose.Slides for Java
 
 ## مقدمة
@@ -239,17 +234,8 @@ if (pres != null) pres.dispose();
 **تم الاختبار مع:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إضافة مخططات إلى PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [تحريك المخططات في PowerPoint باستخدام Aspose.Slides for Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [إنشاء والتحقق من تخطيطات المخططات في PowerPoint باستخدام Aspose.Slides for Java | دليل محسّن لتحسين محركات البحث](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε κείμενο σε έναν κόμβο SmartArt χρησιμοποιώντας το Aspose.Slides για Java
 
 Ανακαλύψτε πώς να τροποποιήσετε εύκολα το κείμενο μέσα σε έναν συγκεκριμένο κόμβο ενός γραφικού SmartArt σε μια παρουσίαση PowerPoint χρησιμοποιώντας **Aspose.Slides για Java**.
@@ -173,11 +168,3 @@ presentation.save(dataDir + "/ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιήστε τη δύναμη του Aspose.Slides για Java για να ανεβάσετε τις δεξιότητές σας στον αυτοματισμό του PowerPoint σε νέα ύψη!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

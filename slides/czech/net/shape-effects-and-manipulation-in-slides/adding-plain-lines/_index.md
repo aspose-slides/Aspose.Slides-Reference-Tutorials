@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání prostých čar do snímků prezentace pomocí Aspose.Slides
 
 ## Zavedení
@@ -75,11 +69,3 @@ A: Prozkoumejte dokumentaci [zde](https://reference.aspose.com/slides/net/).
 A: Navštivte [zde](https://purchase.aspose.com/temporary-license/) pro dočasné licence.
 ### Otázka: Máte problémy? Kde mohu získat podporu?
 A: Vyhledejte pomoc na [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

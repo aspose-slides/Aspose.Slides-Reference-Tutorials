@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folien mit Notizen in PDF konvertieren
-
 
 # Schreiben Sie eine Schritt-für-Schritt-Anleitung zum Konvertieren von Folien in PDF mit Notizen mithilfe von Aspose.Slides für .NET
 
@@ -106,11 +99,3 @@ Support und Community-Diskussionen finden Sie unter [https://forum.aspose.com/](
 Ja, Sie können eine temporäre Lizenz erwerben bei [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Zusammenfassend lässt sich sagen, dass Sie mit Aspose.Slides für .NET PowerPoint-Folien problemlos ins PDF-Format konvertieren können, ohne dass Notizen verloren gehen. Es ist ein wertvolles Tool für Fachleute, die Präsentationen mit Kollegen und Kunden teilen und gleichzeitig sicherstellen müssen, dass wichtige Inhalte erhalten bleiben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

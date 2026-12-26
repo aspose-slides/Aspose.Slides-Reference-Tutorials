@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Notlarını PDF'ye Dönüştürme
 
 ## giriiş
@@ -175,11 +170,3 @@ Artık Aspose.Slides Java kullanarak PowerPoint slayt notlarını PDF'lere nası
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/java/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

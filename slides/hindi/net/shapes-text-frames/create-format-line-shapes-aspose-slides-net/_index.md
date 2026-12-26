@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET में लाइन आकृतियाँ बनाएँ और प्रारूपित करें: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides को एकीकृत करने से ये प्रक�
    इसे NuGet, पैकेज मैनेजर कंसोल या .NET CLI के माध्यम से स्थापित करें जैसा कि सेटअप अनुभाग में वर्णित है।
 3. **क्या मैं Aspose.Slides को अन्य प्रोग्रामिंग भाषाओं के साथ उपयोग कर सकता हूँ?**
    हां, Aspose जावा, C++, और अन्य के लिए समान लाइब्रेरी प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

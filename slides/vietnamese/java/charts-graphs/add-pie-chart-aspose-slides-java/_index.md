@@ -37,11 +37,6 @@ url: /vi/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Biểu Đồ Tròn Vào Bài Thuyết Trình Sử Dụng Aspose.Slides Java
 
 ## Giới thiệu
@@ -245,12 +240,3 @@ A: Có, artifact Maven `aspose-slides` chứa đầy đủ engine biểu đồ.
 - [Cách Tùy chỉnh Màu sắc Biểu đồ Tròn trong Java với Aspose.Slides – Hướng dẫn đầy đủ](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Tạo Biểu đồ Pie of Pie trong Java với Aspose.Slides: Hướng dẫn toàn diện](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Hoạt hình Biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

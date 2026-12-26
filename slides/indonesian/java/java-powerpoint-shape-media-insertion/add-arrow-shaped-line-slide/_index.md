@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Garis Berbentuk Panah ke Slide
 
 ## Perkenalan
@@ -82,11 +76,3 @@ Aspose.Slides mendukung berbagai format PowerPoint, memastikan kompatibilitas di
 Ya, Anda dapat menambahkan teks ke baris dengan membuat TextFrame dan mengatur propertinya sebagaimana mestinya.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan menjelajahi [dokumentasi](https://reference.aspose.com/slides/java/) untuk informasi lebih rinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása a megadott pozícióban PowerPointban
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Ideiglenes jogosítványt igényelhet a [Aspose weboldal](https://purchase.aspos
 Az Aspose.Slides robusztus funkciókat, kiterjedt dokumentációt és kiváló támogatást kínál, így a PowerPoint-manipulációk kedvelt választása.
 ### Hol találok további oktatóanyagokat az Aspose.Slides-ról?
 Nézd meg a [dokumentáció](https://reference.aspose.com/slides/java/) átfogó oktatóanyagokért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit poznámky na konkrétním snímku pomocí Aspose.Slides .NET
-
 
 tomto podrobném návodu vás provedeme procesem odebrání poznámek na konkrétním snímku v prezentaci PowerPoint pomocí knihovny Aspose.Slides pro .NET. Aspose.Slides je výkonná knihovna, která vám umožňuje programově pracovat se soubory PowerPointu. Ať už jste vývojář nebo někdo, kdo chce automatizovat úkoly v prezentacích PowerPointu, tento tutoriál vám s tím pomůže snadno.
 
@@ -90,11 +83,3 @@ I když jsou určité znalosti programování užitečné, Aspose.Slides poskytu
 
 ### Je k dispozici zkušební verze Aspose.Slides pro .NET?
 Ano, Aspose.Slides si můžete prohlédnout stažením bezplatné zkušební verze z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

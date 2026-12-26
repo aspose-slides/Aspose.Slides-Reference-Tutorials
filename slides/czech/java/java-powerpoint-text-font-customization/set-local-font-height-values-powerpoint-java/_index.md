@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení lokálních hodnot výšky písma v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -73,11 +67,3 @@ Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.
 Pro podporu navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Kde si mohu zakoupit licenci pro Aspose.Slides pro Javu?
 Můžete si zakoupit licenci [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε σκιαγραφημένα σχήματα σε .NET με το Aspose.Slides: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -195,11 +190,3 @@ pres.Slides[0].GetThumbnail(4/3f, 4/3f).Save(outPngFile, System.Drawing.Imaging.
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να βελτιώσετε περαιτέρω τις δεξιότητές σας και να εξερευνήσετε πλήρως τις δυνατότητες του Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

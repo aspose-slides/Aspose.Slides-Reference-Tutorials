@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中清除特定圖表系列資料點數據
-
 
 ## Java 投影片中清除特定圖表系列資料點資料的介紹
 
@@ -129,11 +122,3 @@ finally
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資訊？
 
 您可以在 [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj formatowanie tabeli programu PowerPoint za pomocą Aspose.Slides Java: kompleksowy przewodnik
 
 Wykorzystaj moc Aspose.Slides for Java, aby bez wysiłku wyodrębnić i zastosować skuteczne formaty tabel w prezentacjach PowerPoint. Ten przewodnik zawiera kompleksowe instrukcje dotyczące pobierania właściwości formatowania, takich jak formaty wypełnienia, dzięki czemu Twoje prezentacje będą wizualnie oszałamiające i profesjonalnie dopracowane.
@@ -174,11 +169,3 @@ Optymalizuj alokację zasobów, stosuj selektywne przetwarzanie slajdów i korzy
 - **Pobierać**: [Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/)
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

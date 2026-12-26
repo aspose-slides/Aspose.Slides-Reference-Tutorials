@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst roteren in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -199,11 +194,3 @@ A5: Ontdek de uitgebreide documentatie en communityforums voor uitgebreide handl
 - **Steun**: [Community Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip te verdiepen en je presentaties met Aspose.Slides te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vkládat písma do HTML pomocí Aspose.Slides pro Javu: Podrobný návod
 
 ## Zavedení
@@ -167,11 +162,3 @@ I když se primárně používá pro web, můžete jej integrovat i do desktopov
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

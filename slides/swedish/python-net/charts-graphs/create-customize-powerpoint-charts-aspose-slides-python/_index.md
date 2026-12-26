@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande och anpassning av diagram i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -207,11 +202,3 @@ Genom att följa den här handledningen har du nu en solid grund för att skapa 
 - "Anpassning av PowerPoint-diagram"
 - "skapa diagram i PowerPoint med Python"
 - "Förbättring av Python-presentationer"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

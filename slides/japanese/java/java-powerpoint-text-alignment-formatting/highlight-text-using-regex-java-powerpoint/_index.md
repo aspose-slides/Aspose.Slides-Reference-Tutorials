@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで正規表現を使用してテキストを強調表示する
 
 ## 導入
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 はい、強調表示以外にも、フォントスタイル、配置など、幅広いテキスト操作機能を提供します。
 ### 購入前に Aspose.Slides for Java を試すことはできますか?
 はい、まずは [無料トライアル](https://releases.aspose.com/) その能力を評価するため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση σχήματος σε διαφάνεια
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ if (p != null) p.dispose();
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή από [Δωρεάν δοκιμαστική σελίδα του Aspose](https://releases.aspose.com/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

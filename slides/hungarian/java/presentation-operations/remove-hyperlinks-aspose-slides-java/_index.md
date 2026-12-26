@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el hiperhivatkozásokat egy PowerPoint bemutatóból az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ V5: Igen, programozottan végigmehetsz a könyvtárakon, és minden fájlra alka
 - **Támogatási fórum:** Csatlakozzon a beszélgetésekhez és kérjen segítséget a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
 
 Az Aspose.Slides PowerPoint fájlok kezeléséhez való alkalmazása jelentősen javíthatja a dokumentumkezelési képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

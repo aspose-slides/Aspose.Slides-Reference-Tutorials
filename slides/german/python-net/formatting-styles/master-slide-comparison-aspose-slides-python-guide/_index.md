@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Folienvergleich in Python mit Aspose.Slides
 
 ## Einführung
@@ -157,11 +152,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zum Master-Folienvergleich und optimieren Sie Ihre PowerPoint-Verwaltungsaufgaben wie nie zuvor!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

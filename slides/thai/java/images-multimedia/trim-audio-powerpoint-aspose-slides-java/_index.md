@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตัดแต่งเสียงใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการตัดคลิปเสียงอย่างมีประสิทธิภาพด้วย Aspose.Slides สำหรับ Java ไม่ว่าคุณจะกำลังสร้างการนำเสนอขององค์กรหรือสื่อการศึกษา การจัดการเสียงอย่างราบรื่นถือเป็นกุญแจสำคัญในการรักษาการมีส่วนร่วมของผู้ฟัง
@@ -163,11 +158,3 @@ A: ใช่ ทำซ้ำผ่านสไลด์และใช้กา�
 - **สนับสนุน:** เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) สำหรับชุมชนและการสนับสนุนอย่างเป็นทางการ
 
 เมื่อคุณพร้อมแล้ว คุณสามารถตัดแต่งคลิปเสียงในงานนำเสนอ PowerPoint ได้อย่างมั่นใจโดยใช้ Aspose.Slides สำหรับ Java นำเสนองานให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

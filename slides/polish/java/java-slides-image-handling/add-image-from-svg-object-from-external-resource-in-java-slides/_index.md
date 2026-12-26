@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz z obiektu SVG z zasobu zewnętrznego w slajdach Java
-
 
 ## Wprowadzenie do dodawania obrazu z obiektu SVG z zasobu zewnętrznego w slajdach Java
 
@@ -126,11 +119,3 @@ Tak, Aspose.Slides for Java jest zgodny z najnowszymi wersjami Java. Upewnij si�
 ### Czy mogę zastosować animacje do obrazów SVG dodawanych do slajdów?
 
 Tak, możesz zastosować animacje do obrazów SVG w swoich slajdach, używając Aspose.Slides, aby tworzyć dynamiczne prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

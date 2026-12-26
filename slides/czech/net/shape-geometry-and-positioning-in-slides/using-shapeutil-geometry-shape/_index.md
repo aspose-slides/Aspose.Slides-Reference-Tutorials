@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí geometrických tvarů pomocí ShapeUtil - Aspose.Slides .NET
 
 ## Zavedení
@@ -96,11 +90,3 @@ Ano, bezplatnou zkušební verzi najdete [zde](https://releases.aspose.com/).
 Navštivte fórum podpory komunity [zde](https://forum.aspose.com/c/slides/11).
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro .NET?
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

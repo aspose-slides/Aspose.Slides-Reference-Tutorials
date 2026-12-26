@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التحقق الفعال من تنسيق PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -168,11 +163,3 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذا الدليل الشامل، أصبحت الآن مجهزًا للتعامل مع تنسيقات العرض التقديمي بكفاءة أكبر في مشاريع Java الخاصة بك باستخدام Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

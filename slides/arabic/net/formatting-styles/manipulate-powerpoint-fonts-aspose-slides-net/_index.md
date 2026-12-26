@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التعامل مع خصائص خطوط PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -163,11 +158,3 @@ pres.Save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ .NET لرفع مهارات العرض التقديمي لديك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

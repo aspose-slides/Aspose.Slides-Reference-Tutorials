@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférési engedélyek beállítása PDF-hez Java Slides-ben
-
 
 ## Bevezetés a PDF hozzáférési engedélyeinek beállításába Java Slides-ben
 
@@ -112,11 +105,3 @@ Az Aspose.Slides Java-ban számos biztonsági funkciót kínál, beleértve a ti
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides for Java átfogó dokumentációját itt érheti el: [itt](https://reference.aspose.com/slides/java/)Ezenkívül letöltheti a könyvtárat innen: [itt](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

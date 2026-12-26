@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover notas de todos os slides
-
 
 Se você é um desenvolvedor .NET que trabalha com apresentações do PowerPoint, pode se deparar com a necessidade de remover notas de todos os slides da apresentação. Isso pode ser útil quando você deseja organizar seus slides e eliminar qualquer informação adicional que não seja destinada ao seu público. Neste guia passo a passo, mostraremos como usar o Aspose.Slides para .NET para realizar essa tarefa com eficiência.
 
@@ -105,11 +98,3 @@ Você pode solicitar uma licença temporária para fins de teste e desenvolvimen
 ### 5. O Aspose.Slides para .NET suporta os formatos mais recentes do PowerPoint?
 
 Sim, o Aspose.Slides para .NET suporta uma ampla variedade de formatos do PowerPoint, incluindo as versões mais recentes. Consulte a documentação para obter mais detalhes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

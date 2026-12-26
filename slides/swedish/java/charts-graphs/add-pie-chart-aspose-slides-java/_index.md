@@ -37,11 +37,6 @@ url: /sv/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till ett cirkeldiagram i en presentation med Aspose.Slides Java
 
 ## Introduktion
@@ -240,12 +235,3 @@ A: Ja, `aspose-slides` Maven‑artefakten innehåller hela diagrammotorn.
 - [Hur man anpassar färger i cirkeldiagram i Java med Aspose.Slides – En komplett guide](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Skapa ett Pie of Pie-diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animera diagram i PowerPoint med Aspose.Slides för Java – En steg‑för‑steg guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างคุณสมบัติการนำเสนออัตโนมัติด้วย Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A: คุณจะต้องปลดล็อคก่อนจึงจะ�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถจัดการและทำให้การอัปเดตคุณสมบัติการนำเสนอเป็นแบบอัตโนมัติได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

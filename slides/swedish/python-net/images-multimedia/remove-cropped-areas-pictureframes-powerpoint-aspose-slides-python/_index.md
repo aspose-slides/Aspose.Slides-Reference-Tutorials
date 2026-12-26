@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort beskurna områden från bildrutor i PowerPoint med hjälp av Aspose.Slides för Python
 
 Problem med oönskade beskurna avsnitt i PowerPoint-bilder? Den här handledningen guidar dig genom att ta bort dessa områden med hjälp av Aspose.Slides-biblioteket för Python. Genom att följa den här steg-för-steg-processen förbättrar du din förmåga att effektivt manipulera bilder i PowerPoint-bilder.
@@ -111,11 +106,3 @@ A5: Använd Pythons felsökningsverktyg och hänvisa till Aspose-dokumentationen
 - [Gratis provlicens](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

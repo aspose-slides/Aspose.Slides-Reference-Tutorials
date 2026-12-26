@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 커넥터 선 각도 조정
 
 ## 소개
@@ -95,11 +89,3 @@ public static double getDirection(float w, float h, bool flipH, bool flipV)
 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides에 대한 지원 포럼이 있나요?
 네, 지원 포럼을 방문하실 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

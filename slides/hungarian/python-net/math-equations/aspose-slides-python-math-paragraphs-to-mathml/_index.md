@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai bekezdések exportálása MathML-be az Aspose.Slides használatával Pythonban: Átfogó útmutató
 
 ## Bevezetés
@@ -40,7 +35,6 @@ Győződjön meg róla, hogy a következők megvannak:
 - Kompatibilis IDE vagy szövegszerkesztő (pl. VSCode, PyCharm).
 - Python programozási alapismeretek.
   
-
 ## Az Aspose.Slides beállítása Pythonhoz
 
 Az Aspose.Slides Pythonhoz való használatának megkezdéséhez kövesse ezeket az egyszerű lépéseket.
@@ -138,11 +132,3 @@ Végül írd be a matematikai bekezdést egy MathML fájlba:
 # Kimenet írása egy MathML fájlba
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

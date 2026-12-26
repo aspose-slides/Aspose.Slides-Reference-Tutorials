@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildskapande med Aspose.Slides för Java
 
 **Automatisera skapandet av presentationer med Aspose.Slides för Java**
@@ -231,11 +226,3 @@ Du har nu bemästrat grunderna i att skapa och hantera presentationer med Aspose
 - "Aspose.Slides för Java"
 - "automatisera skapande av bilder"
 - "presentationshantering i Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

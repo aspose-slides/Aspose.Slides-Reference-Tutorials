@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 도형 회전
 
 ## 소개
@@ -166,11 +161,3 @@ A5: 설정 `shape.rotation` 원하는 각도 값으로 조정하고 0~360 범위
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python에 대한 이해를 심화하고 기술을 확장할 수 있는 리소스를 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

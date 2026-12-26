@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'i Aspose.Slides for .NET ile HTML'ye dönüştürün
 
 ## giriiş
@@ -201,11 +196,3 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve yarattığı farkı 
 - İndirmek: [Bültenler Sayfası](https://releases.aspose.com/slides/net/)
 - Satın almak: [Şimdi al](https://purchase.aspose.com/buy)
 - Ücretsiz Deneme: [Ücretsiz deneyin](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

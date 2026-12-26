@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка пользовательского номера маркеров в Java PowerPoint
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Slides поддерживает форматы PowerPoint с 97-2003 до
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
 ### Где я могу купить Aspose.Slides?
 Вы можете приобрести Aspose.Slides у [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

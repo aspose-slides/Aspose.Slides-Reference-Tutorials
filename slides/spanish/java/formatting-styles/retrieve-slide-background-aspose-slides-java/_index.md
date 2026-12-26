@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar fondos de diapositivas en PowerPoint con Aspose.Slides para Java
 
 Bienvenido a esta guía completa sobre cómo recuperar valores de fondo de diapositivas de presentaciones de PowerPoint con Aspose.Slides para Java. Ya sea que esté automatizando informes, creando presentaciones dinámicas o simplemente tenga curiosidad por la gestión programática de archivos de PowerPoint, este tutorial le ayudará a dominar la extracción de información esencial de las diapositivas.
@@ -162,11 +157,3 @@ Explore más capacidades de Aspose.Slides sumergiéndose en su extensa [document
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese hoy mismo en su viaje para automatizar y mejorar sus presentaciones de PowerPoint con Aspose.Slides para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

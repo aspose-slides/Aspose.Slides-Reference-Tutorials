@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji przezroczystością tabeli programu PowerPoint za pomocą Aspose.Slides w Javie
 
 ## Wstęp
@@ -210,11 +205,3 @@ A5: Zawsze używaj wersji JDK zgodnej z wersją biblioteki Aspose.Slides, zgodni
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Zanurz się w tych zasobach, aby pogłębić swoją wiedzę i umiejętności z Aspose.Slides Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

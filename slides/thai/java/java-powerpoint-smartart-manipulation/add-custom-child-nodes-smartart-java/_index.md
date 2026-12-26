@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดย่อยที่กำหนดเองใน SmartArt โดยใช้ Java
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ Aspose.Slides สำหรับ Java ได้รับการออกแบ
 ใช่ คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและเข้าถึงฟอรัมสนับสนุนชุมชนได้บนเว็บไซต์ Aspose
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลด Aspose.Slides สำหรับ Java เวอร์ชันทดลองใช้งานฟรีจากเว็บไซต์เพื่อสำรวจคุณลักษณะและความสามารถก่อนตัดสินใจซื้อ [ที่นี่](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

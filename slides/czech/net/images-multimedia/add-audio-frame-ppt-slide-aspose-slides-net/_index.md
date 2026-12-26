@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat zvukový snímek do snímku v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Pro další zkoumání a podporu:
 - **Vyzkoušejte bezplatnou zkušební verzi:** [Začněte zde](https://releases.aspose.com/slides/net/)
 - **Žádost o dočasnou licenci:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

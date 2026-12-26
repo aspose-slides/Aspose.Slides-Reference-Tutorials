@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te SmartArt Durumunu Java ile Değiştirme
 
 ## giriiş
@@ -70,11 +64,3 @@ Kesinlikle! Aspose.Slides, özel ihtiyaçlarınıza göre uyarlanmış özel Sma
 Evet, Aspose.Slides PPTX, PPT, PDF ve daha fazlası dahil olmak üzere çok çeşitli dosya formatlarını destekler.
 ### Aspose.Slides ile ilgili sorularıma yardım alabileceğim bir topluluk forumu var mı?
 Evet, Aspose.Slides forumunu şu adresten ziyaret edebilirsiniz: [Burada](https://forum.aspose.com/c/slides/11) yardım ve tartışmalar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

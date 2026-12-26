@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách mở và lưu PowerPoint được bảo vệ bằng mật khẩu bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 - **Tải về**: Truy cập bản phát hành qua [Aspose phát hành](https://releases.aspose.com/slides/net/).
 - **Mua**: Hãy cân nhắc mua giấy phép đầy đủ nếu bạn cần các tính năng mở rộng và hỗ trợ.
 - **Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử miễn phí để khám phá các khả năng của Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de cabeçalhos, rodapés e notas do PowerPoint para Aspose.Slides .NET
 
 Domine os metadados da apresentação com nossos tutoriais detalhados do Aspose.Slides para cabeçalhos, rodapés e notas em .NET. Estes guias práticos demonstram como criar apresentações profissionais configurando cabeçalhos e rodapés, gerenciando a numeração dos slides e implementando programaticamente notas abrangentes para o palestrante. Cada tutorial inclui exemplos práticos de código C# que mostram como implementar conteúdo complementar consistente em vários slides, garantindo que suas apresentações incluam todas as informações contextuais necessárias para o público e os apresentadores.
@@ -47,11 +42,3 @@ Aprenda a gerenciar a visibilidade do rodapé em todos os slides do PowerPoint c
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

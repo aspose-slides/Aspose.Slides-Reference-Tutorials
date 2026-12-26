@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder aux cadres d'objets OLE dans les diapositives de présentation avec Aspose.Slides
-
 
 ## Introduction
 
@@ -107,11 +100,3 @@ Oui, vous pouvez gérer les interactions et les comportements des objets OLE dan
 Dans le monde des présentations, exploiter la puissance des cadres d'objets OLE peut propulser votre contenu vers de nouveaux sommets d'interactivité et d'engagement. Aspose.Slides pour .NET simplifie l'accès et la manipulation des cadres d'objets OLE, vous permettant d'intégrer facilement du contenu provenant d'autres applications et d'enrichir vos présentations. En suivant le guide étape par étape et en utilisant les exemples de code fournis, vous découvrirez un monde de possibilités pour des diapositives dynamiques et captivantes.
 
 Libérez le potentiel des cadres d'objets OLE avec Aspose.Slides et transformez vos présentations en expériences interactives qui captivent l'attention de votre public.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

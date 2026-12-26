@@ -54,10 +54,6 @@ url: /vi/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt góc nhìn và điều khiển camera 3D trong PowerPoint bằng Aspose.Slides Java
 
 Mở khóa khả năng **đặt góc nhìn** và **điều khiển camera 3D** trong PowerPoint thông qua các ứng dụng Java. Hướng dẫn chi tiết này giải thích cách trích xuất, điều chỉnh và tái sử dụng các thuộc tính camera 3D từ các hình dạng trong các slide PowerPoint bằng Aspose.Slides cho Java.
@@ -204,10 +200,3 @@ A: Sử dụng phiên bản có giấy phép, giữ thư viện luôn cập nh�
 - [Cách đặt chuyển đổi trong slide PowerPoint bằng Aspose.Slides cho Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Đặt thu phóng slide PowerPoint với Aspose.Slides cho Java – Hướng dẫn](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Cách thay đổi chế độ xem Slide Master trong PowerPoint bằng lập trình sử dụng Aspose.Slides cho Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

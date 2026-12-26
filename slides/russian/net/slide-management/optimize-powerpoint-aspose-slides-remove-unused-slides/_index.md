@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить неиспользуемые мастер-слайды и макеты слайдов в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **Форум поддержки:** [Присоединяйтесь к сообществу](https://forum.aspose.com/c/slides/11)
 
 Готовы оптимизировать презентации PowerPoint? Начните с внедрения этих решений с Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

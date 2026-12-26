@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man anpassar punktlistor i presentationer med Aspose.Slides för Python
 
 ## Introduktion
@@ -208,11 +203,3 @@ A4: Verifiera inställningarna för din Python-miljö, se till att alla beroende
 
 **F5: Finns det några begränsningar vid användning av Aspose.Slides i en gratis provperiod?**
 A5: Den kostnadsfria provperioden kan begränsa vissa funktioner; överväg att skaffa en tillfällig licens för full funktionalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

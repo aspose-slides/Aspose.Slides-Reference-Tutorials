@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка прозрачности текста в тени с помощью Java
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Slides для Java — это надежный API Java, позволяю
 Документацию по Aspose.Slides для Java можно найти здесь [здесь](https://reference.aspose.com/slides/java/).
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Для поддержки и взаимодействия с сообществом посетите форум Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

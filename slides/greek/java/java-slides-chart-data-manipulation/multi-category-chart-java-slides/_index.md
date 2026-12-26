@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα πολλαπλών κατηγοριών σε διαφάνειες Java
-
 
 ## Εισαγωγή στο γράφημα πολλαπλών κατηγοριών σε Java Slides με Aspose.Slides
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να προσθέσω έναν τίτλο στο γράφημα;
 
 Μπορείτε να προσθέσετε έναν τίτλο στο γράφημα χρησιμοποιώντας το `ch.getChartTitle().getTextFrame().setText("Chart Title");` μέθοδος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

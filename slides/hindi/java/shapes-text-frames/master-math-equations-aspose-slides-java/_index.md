@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रस्तुतियों में गणितीय समीकरणों में महारत हासिल करना: Aspose.Slides Java का उपयोग करने के लिए आपकी संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -204,11 +199,3 @@ Aspose.Slides क्या प्रदान करता है, इसके 
 5. **बड़े प्रस्तुतीकरणों के साथ काम करते समय मैं प्रदर्शन को कैसे अनुकूलित कर सकता हूँ?**
    
    संसाधनों का प्रभावी प्रबंधन करें और अप्रयुक्त वस्तुओं का तुरंत निपटान करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

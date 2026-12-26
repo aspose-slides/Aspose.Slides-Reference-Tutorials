@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chữ ký số vào PowerPoint bằng Aspose.Slides
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/net/).
 ### Bạn cần hỗ trợ hoặc có thêm câu hỏi?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

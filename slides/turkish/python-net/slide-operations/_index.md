@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Slayt Yönetimi Eğitimleri
 
 Ayrıntılı Aspose.Slides Python eğitimlerimizle slayt manipülasyonunda ustalaşın. Bu adım adım kılavuzlar, yeni slaytlar oluşturmayı, mevcut slaytları çoğaltmayı, slaytları yeniden düzenlemeyi, slayt düzenlerini yönetmeyi ve PowerPoint sunumlarınızı programatik olarak düzenlemeyi gösterir. Her eğitim, temiz, sürdürülebilir kodla sunum içeriğini verimli bir şekilde yöneten uygulamalar oluşturmanıza yardımcı olmak için çalışan Python kod örnekleri, uygulama notları ve en iyi uygulamaları içerir.
@@ -65,11 +60,3 @@ Aspose.Slides for Python ile PowerPoint sunumlarınızda slayt klonlamayı otoma
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

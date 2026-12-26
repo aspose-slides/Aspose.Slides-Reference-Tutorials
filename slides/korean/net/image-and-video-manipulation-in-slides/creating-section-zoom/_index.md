@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 섹션 확대/축소 - 프레젠테이션을 한 단계 업그레이드하세요
 
 ## 소개
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 예, Aspose.Slides의 기능을 탐색할 수 있습니다. [무료 체험](https://releases.aspose.com/).
 ### Aspose.Slides 관련 질의에 대한 지원은 어디에서 받을 수 있나요?
 지원이나 문의사항이 있으시면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

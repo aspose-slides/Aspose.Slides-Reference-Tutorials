@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中添加上标文本
 
 ## 介绍
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **免费试用**：使用试用版免费测试功能 [发布](https://releases。aspose.com/slides/net/).
 - **临时执照**：如果需要，请申请临时访问权限 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как клонировать слайды PowerPoint с помощью Aspose.Slides для Python: полное руководство
 
 ## Введение
@@ -171,11 +166,3 @@ def insert_cloned_slide(назначение, источник, индекс):
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11) 
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Slides для Python в задачах управления презентациями. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

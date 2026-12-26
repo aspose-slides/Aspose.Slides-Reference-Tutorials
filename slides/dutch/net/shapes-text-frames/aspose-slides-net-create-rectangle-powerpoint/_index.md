@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rechthoek maken in PowerPoint met Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -199,11 +194,3 @@ Probeer deze technieken uit bij uw volgende project en zie hoe automatisering he
 - **Gratis proefperiode**: [Ontvang een gratis proefversie van Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

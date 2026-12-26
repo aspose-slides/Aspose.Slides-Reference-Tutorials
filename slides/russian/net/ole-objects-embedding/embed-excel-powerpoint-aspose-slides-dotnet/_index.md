@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивание Excel в PowerPoint с помощью Aspose.Slides для .NET: полное руководство по рамкам объектов OLE
 
 ## Введение
@@ -22,7 +17,6 @@
 - Методы замены изображения значка по умолчанию на пользовательское.
 - Методы установки подписей к значкам объектов OLE для повышения ясности и качества представления.
   
-
 Прежде чем погрузиться в код, давайте обрисуем, что вам нужно для начала работы.
 
 ## Предпосылки
@@ -211,11 +205,3 @@ using (Presentation pres = new Presentation()) {
    - Хотя вы можете взаимодействовать со встроенным документом, для редактирования необходимо открыть исходный формат файла.
 5. **Могу ли я использовать Aspose.Slides для .NET без лицензии?**
    - Вы можете попробовать его с ограничениями; приобретение лицензии удаляет водяные знаки и разблокирует полную функциональность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

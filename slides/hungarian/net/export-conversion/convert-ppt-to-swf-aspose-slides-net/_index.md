@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhatunk PowerPoint prezentációkat (PPT) SWF formátumba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -188,11 +183,3 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Fedezz fel további funk
 - **Ingyenes próbaverzió:** Próbáld ki az Aspose.Slides-t egy ingyenes próbaverzióval [itt](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély:** Jelentkezz rá [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Kérdések esetén látogassa meg a [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

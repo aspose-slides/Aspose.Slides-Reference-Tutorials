@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić skalę osi wykresu za pomocą TimeUnitType w Aspose.Slides .NET do wizualizacji danych opartych na czasie
 
 ## Wstęp
@@ -154,11 +149,3 @@ Eksperymentuj z różnymi `TimeUnitType` wartości i poznaj dodatkowe funkcje As
 - **Bezpłatna wersja próbna:** [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) 
 
 Teraz, gdy posiadasz już solidną wiedzę na temat ustawiania skali osi wykresu za pomocą TimeUnitType w Aspose.Slides dla platformy .NET, możesz wdrożyć tę wiedzę w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý phông chữ trong PowerPoint bằng Aspose.Slides Java
 
 Quản lý phông chữ hiệu quả là rất quan trọng khi tạo các bài thuyết trình nhất quán và chuyên nghiệp, đặc biệt là nếu bạn muốn tài liệu của mình trông đồng nhất trên nhiều nền tảng và thiết bị khác nhau. Hướng dẫn này cung cấp hướng dẫn toàn diện về cách tải, hiển thị và nhúng phông chữ vào bài thuyết trình PowerPoint bằng Aspose.Slides for Java.
@@ -180,11 +175,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
    - Kích thước tệp có thể tăng lên, vì vậy hãy chỉ nhúng các ký tự và phông chữ cần thiết.
 5. **Có thể tự động quản lý phông chữ trên nhiều bài thuyết trình không?**
    - Có, bằng cách tích hợp mã này vào các tập lệnh hoặc ứng dụng xử lý hàng loạt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

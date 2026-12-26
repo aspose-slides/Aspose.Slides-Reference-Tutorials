@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 SmartArt 도형에 액세스하고 조작하기
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 역동적이고 시각적으로 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. 복잡한 SmartArt 다이어그램이 포함된 복잡한 PowerPoint 파일을 다루는 경우, 이러한 도형에 효과적으로 접근하고 조작하는 방법을 알면 시간을 절약하고 프레젠테이션의 효과를 높일 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 SmartArt 도형을 원활하게 식별하고 활용하는 방법을 안내합니다.
@@ -167,11 +162,3 @@ Aspose.Slides의 추가 기능을 확인하려면 다음을 확인하세요. [�
 - [무료 체험](https://releases.aspose.com/slides/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

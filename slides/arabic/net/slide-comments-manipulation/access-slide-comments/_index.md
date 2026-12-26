@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى تعليقات الشرائح باستخدام Aspose.Slides
-
 
 في عالم العروض التقديمية الديناميكية والتفاعلية، تُعدّ إدارة التعليقات داخل الشرائح جزءًا أساسيًا من عملية التعاون. يُوفّر Aspose.Slides for .NET حلاًّ فعّالاً ومتعدد الاستخدامات للوصول إلى تعليقات الشرائح ومعالجتها، مما يُحسّن سير عمل عرضك التقديمي. في هذا الدليل المُفصّل، سنتناول بالتفصيل عملية الوصول إلى تعليقات الشرائح باستخدام Aspose.Slides for .NET.
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن المطوري�
 
 ### هل يمكنني شراء ترخيص لـ Aspose.Slides لـ .NET؟
 نعم، يمكنك شراء ترخيص لـ Aspose.Slides لـ .NET من [هذا الرابط](https://purchase.aspose.com/buy) لإطلاق العنان للإمكانات الكاملة للمكتبة في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la mise en forme des tableaux PowerPoint avec Aspose.Slides pour Java
 ## Introduction
 Avez-vous déjà eu du mal à mettre en forme du texte dans un tableau PowerPoint par programmation ? Qu'il s'agisse d'aligner le texte, d'ajuster la taille de la police ou de définir les marges, cette opération manuelle peut s'avérer fastidieuse et source d'erreurs. Grâce à la puissance d'Aspose.Slides pour Java, vous pouvez automatiser ces tâches avec précision et simplicité.
@@ -155,11 +150,3 @@ A3 : Utilisez des blocs try-catch pour gérer les IOExceptions ou des exception
 A4 : Bien que cela ne soit pas explicitement limité, les performances peuvent se dégrader avec des présentations très volumineuses. Optimisez en traitant des segments plus petits si nécessaire.
 **Q5 : Comment puis-je contribuer à l’amélioration d’Aspose.Slides ?**
 A5 : Rejoignez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour discuter des fonctionnalités ou signaler des bugs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

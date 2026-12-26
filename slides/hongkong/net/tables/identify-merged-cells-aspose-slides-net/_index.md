@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 識別 PowerPoint 表格中的合併儲存格
 
 ## 介紹
@@ -168,11 +163,3 @@ for (int i = 0; i < table.Rows.Count; i++)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您現在就可以自信地處理 PowerPoint 表格中的合併儲存格。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

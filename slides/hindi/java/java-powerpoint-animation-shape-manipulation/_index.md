@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट एनीमेशन और आकार हेरफेर
-
 
 ## परिचय
 
@@ -98,11 +91,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 इस चरण-दर-चरण ट्यूटोरियल के साथ Aspose.Slides for Java का उपयोग करके PowerPoint में वीडियो फ़्रेम एम्बेड करना सीखें। अपनी प्रस्तुतियों को आसानी से बेहतर बनाएँ।
 ### [PowerPoint में OLE ऑब्जेक्ट से एम्बेडेड फ़ाइल डेटा निकालें](./extract-embedded-file-data-ole-object-powerpoint/)
 दस्तावेज़ प्रबंधन क्षमताओं को बढ़ाते हुए, Java के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से एम्बेडेड फ़ाइल डेटा निकालना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為 HTML 並在 Java 幻燈片中嵌入所有字體
-
 
 ## Java 投影片中嵌入所有字型將簡報轉換為 HTML 的簡介
 
@@ -116,11 +109,3 @@ finally
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資源和文件？
 
 您可以在以下位置存取 Aspose.Slides for Java 的綜合文件和資源 [Aspose.Slides for Java API 參考](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

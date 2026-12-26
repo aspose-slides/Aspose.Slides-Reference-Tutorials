@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında SVG Nesnesinden Resim Ekleme
-
 
 ## Java Slaytlarında SVG Nesnesinden Resim Eklemeye Giriş
 
@@ -128,11 +121,3 @@ Java için Aspose.Slides geniş bir SVG görsel yelpazesini işleyebilir. Ancak,
 ### SVG resmini slayda ekledikten sonra renk veya stil gibi görünümünü özelleştirebilir miyim?
 
 Evet, Aspose.Slides for Java'nın kapsamlı API'sini kullanarak SVG resminin görünümünü özelleştirebilirsiniz. Renkleri değiştirebilir, stiller uygulayabilir ve gerektiği gibi diğer ayarlamaları yapabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een verloopachtergrond maken in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -145,11 +140,3 @@ Klaar om verder te gaan? Ontdek de extra functies en aanpassingsmogelijkheden va
 - **Aankoop & gratis proefperiode:** [Koop of probeer Aspose.Slides gratis](https://purchase.aspose.com/buy)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum voor Dia's](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

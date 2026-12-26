@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een 'vlieg'-animatie-effect toevoegen aan alinea's met Aspose.Slides .NET
 ## Invoering
 Het maken van boeiende presentaties is cruciaal, of u nu een idee presenteert of een keynote speech geeft. Een manier om uw publiek te boeien is door dynamische animaties te gebruiken, zoals het 'Fly'-effect in PowerPoint. Deze tutorial begeleidt u bij het toevoegen van deze animatie aan specifieke alinea's in uw dia's met Aspose.Slides voor .NET.
@@ -126,11 +121,3 @@ Voor meer informatie over de functies van Aspose.Slides kunt u de volgende bronn
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je begrip te verdiepen en het potentieel van Aspose.Slides in je projecten te maximaliseren. Veel plezier met animeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

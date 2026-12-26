@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caratteri predefiniti in PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -79,11 +73,3 @@ Aspose.Slides per Java supporta un'ampia gamma di versioni di PowerPoint, garant
 Sì, puoi esplorare Aspose.Slides per Java tramite una prova gratuita disponibile su [releases.aspose.com](https://releases.aspose.com/).
 ### Dove posso ottenere una licenza temporanea per Aspose.Slides per Java?
 È possibile ottenere una licenza temporanea per Aspose.Slides per Java da [pagina di acquisto](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

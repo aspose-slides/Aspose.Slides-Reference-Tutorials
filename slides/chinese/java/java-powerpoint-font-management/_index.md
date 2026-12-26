@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 字体管理
 
 ## 介绍
@@ -80,11 +74,3 @@
 学习如何使用 Aspose.Slides for Java 格式化 Java PowerPoint 演示文稿中的文本框架。轻松提升幻灯片的视觉吸引力。
 ### [Java PowerPoint 中的有效文本样式数据](./effective-text-style-data-java-powerpoint/)
 使用 Aspose.Slides for Java 掌握 Java PowerPoint 演示文稿中的文本样式操作。动态自定义格式，创作更具影响力的内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

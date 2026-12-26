@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les données d'un classeur à partir de graphiques avec Aspose.Slides en Python
 
 ## Introduction
@@ -133,11 +128,3 @@ Vous savez maintenant comment récupérer les données d'un classeur à partir d
 - **Essai gratuit :** [Téléchargements d'essai](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

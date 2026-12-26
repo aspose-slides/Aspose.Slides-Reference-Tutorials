@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram Hämta intervall i Java-bilder
-
 
 ## Introduktion till diagram för att hämta intervall i Java-presentationer
 
@@ -106,12 +99,3 @@ Ja, du kan anpassa utseendet på diagram, till exempel ändra färger, teckensni
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och resurser för Aspose.Slides för Java på webbplatsen: [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

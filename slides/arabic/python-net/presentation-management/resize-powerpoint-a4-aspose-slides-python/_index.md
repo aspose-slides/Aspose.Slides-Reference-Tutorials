@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تغيير حجم شرائح PowerPoint إلى A4 باستخدام Aspose.Slides في Python: دليل شامل
 
 ## مقدمة
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## موارد
 - **التوثيق**:استكشف الأدلة التفصيلية في [وثائق Aspose](https://reference.aspose.com/slides/python-net/)
 - **تنزيل Aspose.Slides**:احصل على أحدث إصدار من [موقع Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

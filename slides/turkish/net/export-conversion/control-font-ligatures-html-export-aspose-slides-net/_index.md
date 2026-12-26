@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Sunumlar HTML'ye Aktarılırken Yazı Tipi Bağları Nasıl Kontrol Edilir
 
 ## giriiş
@@ -177,11 +172,3 @@ C: Sunumları gerektiği gibi işleyip dışa aktarmak ve ardından bunları uyg
 - **Destek Forumu**: [Aspose.Slides Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak sunum dışa aktarımlarınızda font bağlarını yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

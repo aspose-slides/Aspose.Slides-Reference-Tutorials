@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz ramkę powiększenia w programie PowerPoint
 
 ## Wstęp
@@ -121,11 +115,3 @@ Tak, Aspose.Slides pozwala na dostosowanie różnych właściwości ramek Zoom, 
 Oczywiście! Możesz dodać niestandardowe obrazy do Zoom Frames, odczytując pliki obrazów i dodając je do prezentacji.
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Pełną dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Slides dla języka Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

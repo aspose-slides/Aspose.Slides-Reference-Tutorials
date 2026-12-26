@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa bài thuyết trình PowerPoint bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Sử dụng cơ chế xử lý ngoại lệ của Python (khối try-except) đ�
 - [Giấy phép dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

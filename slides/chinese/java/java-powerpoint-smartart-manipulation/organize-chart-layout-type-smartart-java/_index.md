@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 SmartArt 中组织图表布局类型
 
 ## 介绍
@@ -63,11 +57,3 @@ presentation.save(dataDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Pptx)
 是的，您可以访问 Aspose.Slides 的免费试用版，在做出购买决定之前探索其功能。
 ### 我可以在哪里寻求与 Aspose.Slides 相关的查询支持？
 如需有关 Aspose.Slides 的任何帮助或疑问，您可以访问支持论坛 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

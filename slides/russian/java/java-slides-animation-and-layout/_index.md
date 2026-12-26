@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация и макет слайдов Java
-
 
 Хотите вдохнуть жизнь в свои презентации и создать захватывающие слайды с помощью Java? Aspose.Slides для Java — это ваше решение. В этом всеобъемлющем руководстве мы рассмотрим, как освоить анимацию и макет слайдов Java, чтобы ваши презентации выделялись среди остальных.
 
@@ -50,11 +43,3 @@ Aspose.Slides для Java — это мощный API, который позво
 Оптимизируйте свои презентации с помощью серийных анимаций в Aspose.Slides для Java. Следуйте нашему пошаговому руководству с примерами исходного кода для создания захватывающих анимаций PowerPoint.
 ### [Анимация элементов серии в слайдах Java](./animating-series-elements-java-slides/)
 Узнайте, как анимировать элементы серии в слайдах PowerPoint с помощью Aspose.Slides для Java. Следуйте этому всеобъемлющему пошаговому руководству с исходным кодом, чтобы улучшить свои презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

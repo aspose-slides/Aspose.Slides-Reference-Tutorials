@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 将 PowerPoint 演示文稿转换为具有自定义尺寸的 TIFF
 
 将 PowerPoint 演示文稿转换为高分辨率 TIFF 图像对于共享、存档和打印至关重要。本教程将指导您使用 Aspose.Slides for Python 将演示文稿转换为自定义尺寸的 TIFF 格式。您将学习如何管理图像质量、添加布局注释和评论，以及如何优化转换性能。
@@ -105,11 +100,3 @@ tiff_options = slides.export.TiffOptions()
         # 指定输出目录和文件名
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

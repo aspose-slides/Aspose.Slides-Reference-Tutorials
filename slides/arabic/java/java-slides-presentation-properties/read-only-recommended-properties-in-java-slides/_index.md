@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص موصى بها للقراءة فقط في شرائح Java
-
 
 ## مقدمة حول تمكين خصائص القراءة فقط الموصى بها في شرائح Java
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 تذكر أن تستبدل `"YourPassword"` مع كلمة المرور المطلوبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

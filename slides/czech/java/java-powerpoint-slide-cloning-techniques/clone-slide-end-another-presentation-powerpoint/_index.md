@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat snímek na konci jiné prezentace
 
 ## Zavedení
@@ -89,11 +83,3 @@ Aspose.Slides pro Javu je komerční produkt, ale bezplatnou zkušební verzi si
 Ne, jakmile si knihovnu stáhnete, k jejímu používání nepotřebujete připojení k internetu.
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Podporu můžete získat na komunitních fórech Aspose [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna lösenordsskyddad presentation i Java Slides
-
 
 ## Introduktion till att öppna lösenordsskyddade presentationer i Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides ger möjlighet att ställa in och ändra lösenordet för en prese
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och ytterligare exempel i [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) och på [Aspose.Slides-forum](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

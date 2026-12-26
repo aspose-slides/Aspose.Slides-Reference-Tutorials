@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý bài thuyết trình chính: Tải và chuyển đổi bài thuyết trình với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Bây giờ bạn đã học cách tải bài thuyết trình và cấu hình tù
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides for Java và mở ra những khả năng mới trong quản lý bài thuyết trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

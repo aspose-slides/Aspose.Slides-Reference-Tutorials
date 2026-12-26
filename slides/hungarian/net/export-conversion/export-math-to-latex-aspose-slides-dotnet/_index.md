@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai kifejezések exportálása LaTeX-be az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Megtanultad, hogyan konvertálhatsz matematikai bekezdéseket LaTeX formátumba 
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a matematikai prezentációk elsajátításának útját még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

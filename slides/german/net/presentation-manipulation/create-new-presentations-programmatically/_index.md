@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Erstellen neuer Präsentationen
-
 
 Wenn Sie Präsentationen programmgesteuert in .NET erstellen möchten, ist Aspose.Slides für .NET ein leistungsstarkes Tool, das Ihnen dabei hilft, diese Aufgabe effizient zu erledigen. Dieses Schritt-für-Schritt-Tutorial führt Sie durch die Erstellung neuer Präsentationen mit dem bereitgestellten Quellcode.
 
@@ -95,11 +88,3 @@ Jetzt können Sie damit beginnen, diesen Code in Ihre .NET-Projekte zu integrier
 
 4. ### Kann ich Aspose.Slides für .NET vor dem Kauf testen?
    Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET herunterladen [Hier](https://releases.aspose.com/). Die Testversion weist Einschränkungen auf. Prüfen Sie daher unbedingt, ob sie Ihren Anforderungen entspricht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

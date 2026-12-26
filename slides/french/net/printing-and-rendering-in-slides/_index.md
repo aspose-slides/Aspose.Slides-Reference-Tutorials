@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impression et rendu dans les diapositives
-
 
 ## Introduction:
 
@@ -49,11 +42,3 @@ Apprenez à améliorer vos diapositives de présentation avec Aspose.Slides pour
 Découvrez comment imprimer des diapositives spécifiques de vos présentations PowerPoint avec Aspose.Slides pour .NET. Notre guide étape par étape couvre l'installation, la personnalisation et la gestion des exceptions, vous permettant ainsi d'automatiser facilement les tâches PowerPoint.
 ### [Prise en charge des signatures numériques dans Aspose.Slides](./digital-signature-support/)
 Améliorez la sécurité de vos présentations grâce aux signatures numériques avec Aspose.Slides pour .NET. Apprenez à ajouter et à vérifier des signatures dans PowerPoint, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

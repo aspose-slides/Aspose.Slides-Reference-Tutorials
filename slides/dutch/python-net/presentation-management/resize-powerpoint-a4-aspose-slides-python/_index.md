@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's verkleinen naar A4 met Aspose.Slides in Python: een uitgebreide handleiding
 
 ## Invoering
@@ -192,11 +187,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-dia's kunt aanp
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/python-net/)
 - **Download Aspose.Slides**: Download de nieuwste versie van [De website van Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

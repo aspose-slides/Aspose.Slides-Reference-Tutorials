@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте заголовки таблиц в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -159,11 +154,3 @@ pres.save(output_pptx_path, slides.export.SaveFormat.PPTX)
 - **Бесплатная пробная версия**: [Попробуйте Aspose бесплатно](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

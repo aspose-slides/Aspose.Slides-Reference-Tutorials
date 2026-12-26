@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentaties (PPT) converteren naar SWF-formaat met Aspose.Slides voor .NET
 
 ## Invoering
@@ -188,11 +183,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Ontdek meer functies in de [Aspo
 - **Gratis proefperiode:** Probeer Aspose.Slides uit met een gratis proefperiode [hier](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie:** Solliciteer [hier](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum:** Voor vragen kunt u terecht op de [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

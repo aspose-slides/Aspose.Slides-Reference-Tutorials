@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csoportalakzat létrehozása PowerPointban
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Természetesen képeket és más alakzatokat is hozzáadhatsz az alakzatok csopo
 Az Aspose.Slides Java verziójában nincsenek szigorú korlátozások a csoportos alakzatokhoz hozzáadható alakzatok számára vonatkozóan.
 ### Alkalmazhatok animációkat csoportos alakzatokra az Aspose.Slides for Java használatával?
 Igen, az Aspose.Slides for Java átfogó támogatást nyújt animációk csoportos alakzatokra alkalmazásához, lehetővé téve a dinamikus prezentációkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

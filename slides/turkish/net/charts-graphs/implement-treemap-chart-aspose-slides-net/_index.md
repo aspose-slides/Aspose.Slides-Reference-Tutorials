@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Sununuza TreeMap Grafiğini Nasıl Uygularsınız
 ## giriiş
 Görsel olarak ilgi çekici sunumlar oluşturmak, izleyicilerinizin dikkatini çekmek ve karmaşık verileri etkili bir şekilde iletmek için çok önemlidir. Bu amaç için güçlü bir araç, hiyerarşik verileri kolayca sindirilebilir bir biçimde sunmanıza yardımcı olabilecek TreeMap grafiğidir. Bu eğitimde, sunumlarla programatik olarak çalışmayı basitleştirmek için tasarlanmış çok yönlü bir kitaplık olan Aspose.Slides .NET'i kullanarak PowerPoint sununuza bir TreeMap grafiği ekleme konusunda size rehberlik edeceğiz.
@@ -166,11 +161,3 @@ Daha fazla okuma ve kaynak için şunları keşfedin:
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak sunumlarda TreeMap grafiklerinde ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

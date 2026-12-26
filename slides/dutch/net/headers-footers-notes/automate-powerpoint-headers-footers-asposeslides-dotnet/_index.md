@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-kopteksten en -voetteksten met Aspose.Slides voor .NET
 ## Kopteksten, voetteksten, dianummers en datum-tijd-plaatsaanduidingen in PowerPoint-dia's beheren met Aspose.Slides voor .NET
 ### Invoering
@@ -129,11 +124,3 @@ U kunt deze technieken gerust in uw volgende project implementeren!
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/net/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

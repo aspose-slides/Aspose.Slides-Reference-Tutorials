@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt rejtett tulajdonság ellenőrzése Java használatával
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Abszolút! Az Aspose.Slides Java-ban elérhető változata kiterjedt lehetőség
 Igen, az Aspose.Slides for Java számos PowerPoint fájlformátumot támogat, beleértve a PPT, PPTX, POT, POTX, PPS és egyebeket.
 ### Van olyan közösség vagy fórum, ahol segítséget kaphatok az Aspose.Slides for Java-hoz?
 Igen, felkeresheted az Aspose.Slides fórumot (https://forum.aspose.com/c/slides/11), ahol kérdéseket tehetsz fel, ötleteket oszthatsz meg és támogatást kaphatsz a közösségtől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

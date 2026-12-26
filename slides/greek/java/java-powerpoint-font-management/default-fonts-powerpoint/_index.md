@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπιλεγμένες γραμματοσειρές στο PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ try {
 Ναι, μπορείτε να εξερευνήσετε το Aspose.Slides για Java μέσω μιας δωρεάν δοκιμαστικής περιόδου που είναι διαθέσιμη στη διεύθυνση [releases.aspose.com](https://releases.aspose.com/).
 ### Πού μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java;
 Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης για το Aspose.Slides για Java από το [σελίδα αγοράς](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

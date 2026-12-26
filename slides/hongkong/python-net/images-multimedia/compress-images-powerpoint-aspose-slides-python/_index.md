@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Python 壓縮 PowerPoint 中的圖片
 ## 透過有效壓縮影像來優化 PowerPoint 簡報
 ### 介紹
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # 以位元組為單位
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用這些資源，您可以加深理解並有效地使用 Aspose.Slides for Python 來管理 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

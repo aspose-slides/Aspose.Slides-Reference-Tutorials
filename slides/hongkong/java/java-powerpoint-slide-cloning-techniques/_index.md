@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 投影片複製技術
 
 ##  介紹
@@ -57,11 +51,3 @@
 按照我們的指南，使用 Aspose.Slides for Java 在同一簡報中複製投影片。非常適合希望簡化 PowerPoint 操作的開發人員。
 ### [在同一簡報中複製投影片至結尾](./clone-slide-end-within-same-presentation-powerpoint/)
 透過本逐步指南了解如何使用 Aspose.Slides for Java 將投影片複製到簡報的結尾。非常適合 Java 開發人員。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

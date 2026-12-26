@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление пользовательскими свойствами документа в PowerPoint с помощью Aspose.Slides для Java
 ## Введение
 Улучшите свои презентации PowerPoint, добавляя, получая и удаляя пользовательские свойства документа с помощью Aspose.Slides для Java. Это руководство проведет вас через непрерывный процесс управления метаданными презентации для адаптации контента к конкретным бизнес-потребностям.
@@ -144,11 +139,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

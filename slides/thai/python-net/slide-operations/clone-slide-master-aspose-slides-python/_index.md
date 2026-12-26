@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ด้วยสไลด์หลักโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติต่างๆ ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/slides/python-net/).
 - **ใบอนุญาตชั่วคราว**:การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนสำหรับคำถามและการสนทนาได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

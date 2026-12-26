@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire i grafici delle proprietà in Java Slides
-
 
 ## Introduzione alla gestione di proprietà e grafici in Java Slides utilizzando Aspose.Slides
 
@@ -206,11 +199,3 @@ Per impostare un angolo di rotazione diverso per gli assi X e Y, utilizzare `cha
 ### Quali altre proprietà 3D posso personalizzare?
 
 È possibile esplorare altre proprietà 3D del grafico, come profondità, prospettiva e illuminazione, consultando la documentazione di Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

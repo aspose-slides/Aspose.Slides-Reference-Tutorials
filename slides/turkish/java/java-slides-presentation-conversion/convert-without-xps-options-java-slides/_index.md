@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında XPS Seçenekleri Olmadan Dönüştürme
-
 
 ## Giriş Aspose.Slides for Java'da XPS Seçenekleri Olmadan PowerPoint'i XPS'e Dönüştürme
 
@@ -101,11 +94,3 @@ Evet, Java için Aspose.Slides, XPS'in yanı sıra PDF, TIFF ve HTML gibi çeşi
 ### Dönüştürme işlemi sırasında istisnaları nasıl işleyebilirim?
 
 Dönüştürme işlemi sırasında oluşabilecek hataları zarif bir şekilde işlemek için istisna işlemeyi uygulayabilirsiniz. Kodda gösterildiği gibi, `try` Ve `finally` blokları, bir istisna oluşsa bile kaynakların uygun şekilde bertaraf edilmesini sağlamak için kullanılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Folien einer Präsentation abrufen
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -147,11 +140,3 @@ Absolut. Mit der umfangreichen API von Aspose.Slides können Sie Ihren Folien Te
 ### Wo finde ich weitere Informationen zu Aspose.Slides für .NET?
 
 Ausführlichere Informationen, API-Referenzen und Codebeispiele finden Sie auf der [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

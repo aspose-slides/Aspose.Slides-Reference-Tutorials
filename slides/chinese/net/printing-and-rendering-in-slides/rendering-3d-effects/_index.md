@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 3D 效果 - Aspose.Slides 教程
 
 ## 介绍
@@ -85,11 +79,3 @@ pres.Slides[0].GetThumbnail(2, 2).Save(outPngFile, ImageFormat.Png);
 是的，您可以下载 Aspose.Slides 的免费试用版 [这里](https://releases。aspose.com/).
 ### 如果遇到问题，如何获得支持？
 访问 Aspose.Slides 论坛 [这里](https://forum.aspose.com/c/slides/11) 寻求社区支持和援助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

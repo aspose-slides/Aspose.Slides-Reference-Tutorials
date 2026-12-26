@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida layout grafico aggiunto in Java Slides
-
 
 ## Introduzione alla convalida del layout del grafico in Aspose.Slides per Java
 
@@ -105,12 +98,3 @@ Sì, è possibile personalizzare i dati del grafico aggiungendo e modificando se
 ### Cosa succede se voglio modificare altre proprietà del grafico?
 
 Puoi accedere a diverse proprietà dei grafici e personalizzarle in base alle tue esigenze. Esplora la documentazione di Aspose.Slides per informazioni complete sulla manipolazione dei grafici.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

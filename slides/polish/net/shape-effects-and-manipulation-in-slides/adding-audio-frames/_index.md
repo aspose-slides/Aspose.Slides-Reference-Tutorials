@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie ramek audio do slajdów prezentacji za pomocą Aspose.Slides
 
 ## Wstęp
@@ -71,11 +65,3 @@ Tak, możesz zapoznać się z funkcjami Aspose.Slides dla .NET za pomocą [bezp�
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby szukać pomocy i angażować się w życie społeczności.
 ### Jak mogę kupić Aspose.Slides dla platformy .NET?
 Bibliotekę można nabyć w [Sklep Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

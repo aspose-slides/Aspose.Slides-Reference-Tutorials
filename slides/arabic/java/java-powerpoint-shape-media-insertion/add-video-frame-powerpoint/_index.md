@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطار فيديو في PowerPoint
 
 ## مقدمة
@@ -68,11 +62,3 @@ pres.save(dataDir + "VideoFrame_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك ضبط وضع التشغيل وحجم إطار الفيديو وفقًا لتفضيلاتك.
 ### أين يمكنني العثور على مزيد من الدعم والموارد لـ Aspose.Slides؟
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على المساعدة والتوثيق ودعم المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

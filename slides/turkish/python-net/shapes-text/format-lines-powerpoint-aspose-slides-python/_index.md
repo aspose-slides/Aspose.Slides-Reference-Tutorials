@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Satır Biçimlendirmede Ustalaşma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -209,11 +204,3 @@ Bu içgörüleri bir sonraki sunum projenize taşıyın ve görsel etkisini art�
 - **Lisans Satın Alın**: Tüm özellikler için, şu adresten bir lisans satın almayı düşünün: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Geçici bir lisansla değerlendirin [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluk yardımına ve desteğine erişim [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

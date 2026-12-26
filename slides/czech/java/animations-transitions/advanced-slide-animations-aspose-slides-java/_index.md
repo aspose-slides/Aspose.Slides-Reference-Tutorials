@@ -52,10 +52,6 @@ url: /cs/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: ovládněte pokročilé animace snímků v Javě
 
 V dnešním rychle se rozvíjejícím světě prezentací vám učení **jak přidat animaci** s Aspose Slides Maven poskytuje sílu vytvářet poutavé efekty snímků bez boje s nízkoúrovňovými API. Ať už vytváříte vzdělávací přednášku, produktovou ukázku nebo důležitou prezentaci pro investory, správná animace udrží publikum soustředěné a zvýší zapamatování sdělení. Tento průvodce vás provede používáním **Aspose.Slides** pro Javu s **Maven** k rychlému a spolehlivému vytváření, přizpůsobování a ukládání pokročilých animací snímků.
@@ -333,10 +329,3 @@ A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions al
 - [Přidat animaci do grafu PowerPoint pomocí Aspose.Slides pro Java – Průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Přidat animaci Fly do PowerPointu Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Vytvořit dynamický PowerPoint v Javě – Průvodce typy animací Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

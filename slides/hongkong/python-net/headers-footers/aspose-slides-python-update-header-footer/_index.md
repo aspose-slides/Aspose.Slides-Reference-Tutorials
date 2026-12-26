@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自動更新簡報中的頁首和頁尾
 
 ## 介紹
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **免費試用和臨時許可證：** [取得免費試用或臨時許可證](https://releases.aspose.com/slides/python-net/)
 
 探索這些資源以加深您對 Aspose.Slides for Python 的理解和應用。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

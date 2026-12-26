@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встроенное сжатие шрифтов в Java PowerPoint
 
 ## Введение
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 Конечно! Вы можете обратиться за поддержкой к сообществу Aspose.Slides через специальный [форум](https://forum.aspose.com/c/slides/11) или рассмотрите возможность получения временной лицензии для получения приоритетной помощи.
 ### Как я могу приобрести лицензионную версию Aspose.Slides для Java?
 Вы можете приобрести лицензионную версию Aspose.Slides для Java на веб-сайте, используя предоставленную [купить ссылку](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

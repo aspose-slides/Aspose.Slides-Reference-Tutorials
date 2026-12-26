@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций со слайдами с помощью Aspose.Slides для Java: добавление и изменение фигур
 
 ## Введение
@@ -193,11 +188,3 @@ class ModifyShapeProperties {
    - Используйте блоки try-catch в своем коде для изящного управления исключениями и предоставления механизмов отката.
 2. **Могу ли я добавлять пользовательские фигуры с помощью Aspose.Slides для Java?**
    - Да, вы можете создавать собственные фигуры, определяя их координаты и свойства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

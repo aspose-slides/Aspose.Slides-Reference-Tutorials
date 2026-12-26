@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumlarda Posta Birleştirmeyi Gerçekleştirin
 
 ## giriiş
@@ -158,11 +152,3 @@ Destek ve yardım için şu adresi ziyaret edebilirsiniz: [Aspose.Slides forumu]
 Elbette! Aspose.Slides for .NET'in ücretsiz deneme sürümünden faydalanabilirsiniz [Burada](https://releases.aspose.com/).
 ## Çözüm
 Bu eğitimde, sunumlarda posta birleştirme gerçekleştirmede Aspose.Slides for .NET'in heyecan verici yeteneklerini inceledik. Adım adım kılavuzu izleyerek dinamik ve kişiselleştirilmiş sunumları zahmetsizce oluşturabilirsiniz. Kusursuz sunum oluşturma için Aspose.Slides ile .NET geliştirme deneyiminizi yükseltin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

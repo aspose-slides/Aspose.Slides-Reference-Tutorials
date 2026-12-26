@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở khóa những khả năng mới với Aspose.Slides cho Java Tutorials
 
 Bạn đã sẵn sàng đưa các bài thuyết trình Java Slides của mình lên một tầm cao mới chưa? Aspose.Slides for Java cung cấp một kho tàng các tiện ích và tính năng bổ sung có thể biến các slide của bạn thành những kiệt tác hấp dẫn. Trong bài viết này, chúng ta sẽ khám phá nhiều công cụ và kỹ thuật đa dạng do Aspose.Slides for Java cung cấp, giúp bạn tạo ra các bài thuyết trình để lại ấn tượng lâu dài.
@@ -56,11 +50,3 @@ Tìm hiểu cách mở bài thuyết trình PowerPoint bằng Java bằng Aspose
 Tìm hiểu cách bảo mật tài liệu PDF của bạn bằng quyền truy cập trong Java Slides bằng Aspose.Slides. Hướng dẫn từng bước này bao gồm bảo vệ bằng mật khẩu và nhiều hơn nữa.
 ### [Xác minh bài thuyết trình mà không cần tải trong Java Slides](./verify-presentation-without-loading-in-java-slides/)
 Tìm hiểu cách xác minh bài thuyết trình mà không cần tải chúng trong Java Slides bằng Aspose.Slides for Java. Đảm bảo tính toàn vẹn của tệp một cách hiệu quả với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

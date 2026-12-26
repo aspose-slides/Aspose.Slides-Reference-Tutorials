@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 SmartArt 마스터하기: 역동적인 프레젠테이션 만들기
 
 ## 소개
@@ -158,11 +153,3 @@ A: 물론입니다! SmartArt 노드의 스타일과 색상 속성을 프로그�
 - **임시 면허**: 제품을 완전히 평가하기 위해 임시 라이센스를 얻으세요.
 
 **지원 포럼**: 문제가 발생하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

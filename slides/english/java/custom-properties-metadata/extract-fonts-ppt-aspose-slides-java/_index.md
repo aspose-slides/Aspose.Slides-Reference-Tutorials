@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extract Fonts from PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide
 
 In today's digital age, effectively managing presentation styles is crucial for professional success. Whether you're automating report generation or ensuring design consistency, extracting fonts from PowerPoint files is essential. This comprehensive guide walks you through using Aspose.Slides for Java—a robust library designed to handle PowerPoint presentations.
@@ -189,11 +184,3 @@ A: Dispose of `Presentation` objects immediately after use and consider processi
 - **Support Forum:** Get help from the community on [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you'll enhance your skills in handling PowerPoint files programmatically with Java and Aspose.Slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

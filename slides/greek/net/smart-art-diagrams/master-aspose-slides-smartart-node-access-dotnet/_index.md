@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides: SmartArt Node Access σε .NET
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ Install-Package Aspose.Slides
 - **Υποστήριξη**: [Φόρουμ Aspose για διαφάνειες](https://forum.aspose.com/c/slides/11)
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για .NET για να αναβαθμίσετε τις δυνατότητες αυτοματοποίησης των παρουσιάσεών σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

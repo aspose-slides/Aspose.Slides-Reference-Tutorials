@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Выравнивание текста по центру в PPTX с помощью Aspose.Slides для .NET: руководство разработчика
 
 ## Введение
@@ -186,11 +181,3 @@ pres.Save(outputFilePath, SaveFormat.Pptx);
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к мастерству создания слайд-презентаций с помощью Aspose.Slides для .NET и наблюдайте, как растет ваша производительность!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

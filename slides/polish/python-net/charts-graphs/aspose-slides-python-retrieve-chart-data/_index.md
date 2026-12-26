@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij dane wykresu z programu PowerPoint za pomocą Aspose.Slides i Pythona
 
 ## Wstęp
@@ -184,11 +179,3 @@ data += "FAQ zaktualizowane."
 Ten kompleksowy przewodnik pomoże Ci wykorzystać moc Aspose.Slides dla Pythona do efektywnego zarządzania danymi wykresów i ich ekstrakcji. Miłego kodowania!
 
 data += "Treść zoptymalizowana."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gemessene Lizenzierung in Java-Folien
-
 
 ## Einführung in die gebührenpflichtige Lizenzierung in Aspose.Slides für Java
 
@@ -115,12 +108,3 @@ Wenn Sie Ihr Messlimit überschreiten, müssen Sie möglicherweise Ihre Lizenz a
 ### Benötige ich für die gebührenpflichtige Lizenzierung eine Internetverbindung?
 
 Ja, zum Einrichten und Validieren der gebührenpflichtigen Lizenzierung ist eine Internetverbindung erforderlich.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

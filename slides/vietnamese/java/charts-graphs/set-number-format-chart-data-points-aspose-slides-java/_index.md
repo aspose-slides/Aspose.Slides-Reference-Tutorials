@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập định dạng số trong điểm dữ liệu biểu đồ bằng Aspose.Slides cho Java
 
 Bạn có đang gặp khó khăn trong việc định dạng các điểm dữ liệu trong biểu đồ bằng Java không? Cho dù bạn đang chuẩn bị bài thuyết trình hay cần định dạng số chính xác, hướng dẫn này sẽ hướng dẫn bạn thiết lập và tùy chỉnh các điểm dữ liệu biểu đồ của mình bằng Aspose.Slides. 
@@ -215,11 +210,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy xem thêm các tài nguyên khác:
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

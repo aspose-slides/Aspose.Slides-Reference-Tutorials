@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके प्रेजेंटेशन स्लाइड्स में सादी लाइनें जोड़ना
 
 ## परिचय
@@ -75,11 +69,3 @@ pres.Save(dataDir + "LineShape1_out.pptx", SaveFormat.Pptx);
 दौरा [यहाँ](https://purchase.aspose.com/temporary-license/) अस्थायी लाइसेंस के लिए।
 ### प्रश्न: क्या आपको कोई समस्या आ रही है? मुझे सहायता कहां से मिल सकती है?
 उत्तर: निम्नलिखित पर सहायता लें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

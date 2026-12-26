@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Sunum İçinde Slayt Konumunu Ayarlayın
-
 
 Sunum slaytlarınızı yeniden düzenlemek ve Aspose.Slides for .NET ile konumlarını nasıl ayarlayacağınızı merak ediyor musunuz? Bu adım adım kılavuz, her adımı net bir şekilde anlamanızı sağlayarak sizi süreçte yönlendirecektir. Eğitime dalmadan önce, ön koşulları ve başlamak için ihtiyaç duyduğunuz ad alanlarını ele alalım.
 
@@ -119,11 +112,3 @@ Evet, Aspose.Slides for .NET, slayt ekleme, düzenleme ve biçimlendirmenin yan�
 ### 5. Aspose.Slides for .NET'i satın almadan önce deneyebilir miyim?
 
 Evet, Aspose.Slides for .NET'in ücretsiz deneme sürümünü şu adresten inceleyebilirsiniz: [Aspose.Slides for .NET Ücretsiz Deneme](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

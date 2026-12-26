@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Répliquer la diapositive à la fin d'une présentation distincte
-
 
 ## Introduction à Aspose.Slides pour .NET
 
@@ -111,11 +104,3 @@ Absolument ! Vous pouvez manipuler le contenu de la diapositive répliquée com
 ### Aspose.Slides pour .NET fonctionne-t-il uniquement avec des diapositives ?
 
 Non, Aspose.Slides pour .NET offre des fonctionnalités étendues au-delà des diapositives. Vous pouvez travailler avec des formes, des graphiques, des animations et même extraire du texte et des images de présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

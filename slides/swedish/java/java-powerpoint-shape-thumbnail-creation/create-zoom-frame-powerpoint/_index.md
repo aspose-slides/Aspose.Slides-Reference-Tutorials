@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa zoomram i PowerPoint
 
 ## Introduktion
@@ -121,11 +115,3 @@ Ja, Aspose.Slides låter dig anpassa olika egenskaper för zoomramar, till exemp
 Absolut! Du kan lägga till anpassade bilder i Zoom Frames genom att läsa bildfiler och lägga till dem i presentationen.
 ### Var kan jag hitta fler exempel och dokumentation?
 Du hittar omfattande dokumentation och exempel på [Dokumentationssida för Aspose.Slides för Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

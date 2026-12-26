@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać współrzędne części tekstu za pomocą Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -170,11 +165,3 @@ A5: Aspose.Slides jest bardzo rozbudowany, jednak w przypadku bardzo dużych pli
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Zacznij wdrażać te rozwiązania w swoich projektach i odkryj pełen potencjał Aspose.Slides dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

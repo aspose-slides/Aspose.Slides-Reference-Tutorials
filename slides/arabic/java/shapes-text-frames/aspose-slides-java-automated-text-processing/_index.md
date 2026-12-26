@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة معالجة النصوص في الشرائح باستخدام Aspose.Slides Java
 ## مقدمة
 هل سئمت من تحرير النصوص أو استخراجها يدويًا من الشرائح؟ أتمتة هذه العملية توفر الوقت وتقلل الأخطاء. مع **Aspose.Slides لـ Java**يمكنك بسهولة تحميل العروض التقديمية، ومعالجة النصوص داخل الشرائح، وإجراء العديد من التعديلات البرمجية. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides في جافا لتحسين إنتاجيتك.
@@ -125,11 +120,3 @@ ForEach.portion(pres, true, new ForEach.ForEachPortionCallback() {
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 استكشف هذه الموارد لتعميق فهمك وتوسيع مهاراتك مع Aspose.Slides لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

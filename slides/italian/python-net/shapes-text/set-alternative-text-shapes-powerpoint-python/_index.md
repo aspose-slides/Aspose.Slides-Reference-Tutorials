@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare il testo alternativo per le forme utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -167,11 +162,3 @@ A5: Valuta la possibilità di aggiungere sottotitoli ai video e di garantire un 
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

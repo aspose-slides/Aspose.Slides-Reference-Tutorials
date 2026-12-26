@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PDF Sayfa Boyutu Nasıl Ayarlanır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -170,11 +165,3 @@ Sunumlarınızı bir profesyonel gibi dışa aktarmaya hazır mısınız? Deneyi
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu çözümü bugün uygulayın ve sunum yönetimi yeteneklerinizi yükseltin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

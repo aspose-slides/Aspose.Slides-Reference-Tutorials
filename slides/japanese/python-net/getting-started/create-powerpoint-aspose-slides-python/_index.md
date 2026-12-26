@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションを作成し、保存する方法
 
 ## 導入
@@ -92,11 +87,3 @@ slide.shapes.add_auto_shape(slides.ShapeType.LINE, 50, 150, 300, 0)
     # プレゼンテーションをPPTX形式で保存する
 presentation.save("YOUR_OUTPUT_DIRECTORY/create_new_presentation_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

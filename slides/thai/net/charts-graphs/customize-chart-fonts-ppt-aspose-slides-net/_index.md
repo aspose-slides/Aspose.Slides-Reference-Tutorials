@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งแบบอักษรแผนภูมิใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 ## การออกแบบการนำเสนอระดับปรมาจารย์
 
@@ -140,11 +135,3 @@ pres.Save(outputPath, SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณได้รับความรู้ในการปรับแต่งแบบอักษรแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET แล้ว ถึงเวลาที่จะนำทักษะเหล่านี้ไปใช้และสร้างงานนำเสนอที่น่าสนใจ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

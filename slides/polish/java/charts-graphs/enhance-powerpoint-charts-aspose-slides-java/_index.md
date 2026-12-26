@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepszanie wykresów PowerPoint: dostosowywanie czcionek i osi za pomocą Aspose.Slides dla Java
 
 Tworzenie atrakcyjnych wizualnie wykresów jest kluczowe przy prezentowaniu danych, ale równie ważne jest, aby były czytelne i dokładnie przekazywały zamierzony komunikat. **Aspose.Slides dla Java**, możesz łatwo dostosować swoje wykresy w prezentacjach PowerPoint, dostosowując rozmiary czcionek legend i konfigurując wartości osi. Ten samouczek przeprowadzi Cię przez proces ulepszania estetyki wykresów za pomocą tych funkcji.
@@ -184,11 +179,3 @@ Dostosowując legendy wykresów i wartości osi, możesz znacznie zwiększyć sk
 - Forum wsparcia: [Wsparcie Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Zachęcamy do eksperymentowania z tymi funkcjami i odkrywania dalszych udoskonaleń, jakie oferuje Aspose.Slides for Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

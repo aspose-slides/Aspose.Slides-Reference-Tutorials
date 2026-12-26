@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo añadir gráficos a diapositivas con Aspose.Slides para Python: guía paso a paso
 
 ## Introducción
@@ -214,11 +209,3 @@ Para mayor exploración y soporte:
 - **Documentación**: [Documentación de Aspose](https://reference.aspose.com/slides/python-net/)
 - **Descargar**: [Lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Compra**: [Compra de Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

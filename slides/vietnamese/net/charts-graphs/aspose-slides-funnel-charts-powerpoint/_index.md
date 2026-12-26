@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ phễu trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Mặc dù mạnh mẽ, một số tính năng có thể yêu cầu giấy ph
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp cho bạn các công cụ và kiến thức cần thiết để bắt đầu tạo biểu đồ phễu có tác động trong PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

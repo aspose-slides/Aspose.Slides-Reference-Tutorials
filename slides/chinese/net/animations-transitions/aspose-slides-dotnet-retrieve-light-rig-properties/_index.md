@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 检索 PowerPoint 灯光装置属性
 
 ## 介绍
@@ -136,11 +131,3 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 深入了解 Aspose.Slides 并释放 PowerPoint 演示文稿的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج صورة داخل خلية جدول باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -175,11 +170,3 @@ A3: تحقق جيدًا من مسار الملف وتأكد من أنه يشير
 
 **س5: كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟**
 أ5: زيارة [منتدى دعم Aspose](https://forum.aspose.com/) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnalisation des graphiques principaux dans Aspose.Slides .NET : masquage et amélioration des éléments graphiques
 
 ## Introduction
@@ -177,11 +172,3 @@ Prêt à améliorer vos compétences en présentation ? Essayez ces solutions d
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Ce guide vous propose une approche complète pour personnaliser les graphiques de vos présentations avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

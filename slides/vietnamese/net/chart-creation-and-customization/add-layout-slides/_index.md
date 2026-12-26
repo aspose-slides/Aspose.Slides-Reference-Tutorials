@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Slide Bố cục vào Bài thuyết trình
-
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra một bài thuyết trình có sức ảnh hưởng là một kỹ năng thiết yếu. Một bài thuyết trình có cấu trúc tốt và hấp dẫn về mặt thị giác có thể truyền tải thông điệp của bạn một cách hiệu quả. Aspose.Slides for .NET là một công cụ mạnh mẽ có thể giúp bạn tạo ra các bài thuyết trình ấn tượng trong thời gian ngắn. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng Aspose.Slides for .NET để thêm các slide bố cục vào bài thuyết trình của bạn. Chúng tôi sẽ chia nhỏ quy trình thành các bước dễ thực hiện, đảm bảo rằng bạn nắm bắt được các khái niệm một cách kỹ lưỡng. Hãy bắt đầu thôi!
 
@@ -112,11 +105,3 @@ Bạn có thể xin giấy phép tạm thời bằng cách truy cập [liên k�
 
 ### Tôi có thể nhận hỗ trợ hoặc tìm kiếm trợ giúp về Aspose.Slides cho .NET ở đâu?
 Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ, bạn có thể truy cập diễn đàn Aspose.Slides for .NET tại [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/). Cộng đồng năng động và hữu ích trong việc giải quyết các thắc mắc của người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

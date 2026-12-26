@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Estetika Presentasi dengan Font Kustom di Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Dengan menguasai teknik-teknik ini, Anda akan meningkatkan kualitas visual prese
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματο χρώμα σειρών γραφημάτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Αυτόματο Χρωματισμό Σειρών Γραφημάτων στο Aspose.Slides για Java
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με την εργασία με το Aspose.Slides για Java;
 
 Για περισσότερες πληροφορίες και λεπτομερή τεκμηρίωση σχετικά με το Aspose.Slides για Java, μπορείτε να επισκεφθείτε την τεκμηρίωση αναφοράς. [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

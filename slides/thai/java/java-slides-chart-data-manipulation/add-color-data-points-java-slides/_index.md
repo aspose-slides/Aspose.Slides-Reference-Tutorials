@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มสีให้กับจุดข้อมูลใน Java Slides
-
 
 ## บทนำสู่การเพิ่มสีให้กับจุดข้อมูลใน Java Slides
 
@@ -125,11 +118,3 @@ finally
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารโดยละเอียดเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java ได้ที่ [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) เว็บไซต์.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

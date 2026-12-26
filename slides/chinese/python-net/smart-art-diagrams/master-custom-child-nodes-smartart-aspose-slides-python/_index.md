@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt 自定义子节点
 
 在当今快节奏的商业和教育环境中，创建视觉上引人注目且结构良好的图形对于有效沟通至关重要。无论您是企业专业人士还是教育工作者，掌握 PowerPoint 等工具都能显著提升您的演示技巧。操作 SmartArt 图形中的子节点可能既具有挑战性又耗时。本教程将指导您使用 Aspose.Slides for Python 简化此过程，实现 SmartArt 的无缝自定义。
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 通过本指南，您将能够顺利掌握使用 Aspose.Slides for Python 在 PowerPoint 中操作 SmartArt 的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

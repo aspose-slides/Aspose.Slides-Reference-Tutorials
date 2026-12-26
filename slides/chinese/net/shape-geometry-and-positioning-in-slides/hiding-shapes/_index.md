@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 教程在 PowerPoint 中隐藏形状
 
 ## 介绍
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 是的，您可以获得临时驾照 [这里](https://purchase.aspose.com/temporary-license/) 用于测试目的。
 ### 如何获得 Aspose.Slides 的社区支持？
 加入 Aspose.Slides 社区 [论坛](https://forum.aspose.com/c/slides/11) 进行讨论和协助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

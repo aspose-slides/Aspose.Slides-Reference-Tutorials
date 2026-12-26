@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak programmatisch nieuwe presentaties
-
 
 Als je programmatisch presentaties wilt maken in .NET, is Aspose.Slides voor .NET een krachtige tool om je te helpen deze taak efficiënt uit te voeren. Deze stapsgewijze tutorial begeleidt je door het proces van het maken van nieuwe presentaties met behulp van de meegeleverde broncode.
 
@@ -95,11 +88,3 @@ U kunt deze code nu in uw .NET-projecten opnemen om dynamische presentaties te g
 
 4. ### Kan ik Aspose.Slides voor .NET uitproberen voordat ik het koop?
    Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET downloaden [hier](https://releases.aspose.com/)De proefversie heeft beperkingen, dus controleer of deze aan uw vereisten voldoet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

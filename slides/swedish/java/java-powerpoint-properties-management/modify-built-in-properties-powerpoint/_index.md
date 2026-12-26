@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra inbyggda egenskaper i PowerPoint
 
 ## Introduktion
@@ -73,11 +67,3 @@ Absolut! Du kan skapa skript eller applikationer för att automatisera egenskaps
 Även om Aspose.Slides erbjuder omfattande funktioner kan vissa avancerade funktioner ha begränsningar beroende på PowerPoint-format och version.
 ### Finns teknisk support tillgänglig för Aspose.Slides?
 Ja, du kan söka hjälp och delta i diskussioner om [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

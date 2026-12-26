@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksplorowanie właściwości prezentacji za pomocą Aspose.Slides
-
 
 ciągle ewoluującym świecie komunikacji cyfrowej, porywające prezentacje są koniecznością. Niezależnie od tego, czy jesteś doświadczonym profesjonalistą, czy dopiero zaczynasz swoją przygodę z prezentacjami slajdów Java, opanowanie sztuki właściwości prezentacji jest kluczowe. Na szczęście Aspose.Slides for Java zapewnia potężny zestaw narzędzi i funkcji, które sprawią, że Twoje prezentacje będą błyszczeć.
 
@@ -65,11 +58,3 @@ Dowiedz się, jak sprawdzić ochronę prezentacji w slajdach Java przy użyciu A
 Zoptymalizuj swój pokaz slajdów Java za pomocą Aspose.Slides. Twórz angażujące prezentacje z niestandardowymi ustawieniami. Przeglądaj przewodniki krok po kroku i FAQ.
 ### [Właściwości zalecane tylko do odczytu w slajdach Java](./read-only-recommended-properties-in-java-slides/)
 Dowiedz się, jak włączyć właściwości Read-Only Recommended w prezentacjach Java PowerPoint przy użyciu Aspose.Slides for Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku z przykładami kodu źródłowego, aby zwiększyć bezpieczeństwo prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

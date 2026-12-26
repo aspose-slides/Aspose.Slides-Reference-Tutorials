@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتنسيق المخططات في عروض PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -211,11 +206,3 @@ populate_and_format_series_data()
 3. **عروض المشاريع:** استخدم المخططات البيانية لتوضيح تقدم المشروع ونتائجه بشكل فعال.
 
 من خلال اتباع هذا الدليل، يمكنك الاستفادة من Aspose.Slides for Python لإنشاء عروض تقديمية مؤثرة وملفتة للنظر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

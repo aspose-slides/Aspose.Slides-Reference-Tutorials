@@ -80,10 +80,6 @@ url: /el/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PowerPoint με μεταβάσεις χρησιμοποιώντας Aspose.Slides for Java
 ## Οδηγός βήμα‑βήμα
 
@@ -264,10 +260,3 @@ A: Βεβαιωθείτε ότι ο δείκτης διαφάνειας υπάρ
 - [Πώς να ορίσετε μεταβάσεις σε διαφάνειες PowerPoint χρησιμοποιώντας Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Εξοικείωση με προχωρημένες κινήσεις διαφανειών σε Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [βιβλιοθήκη java powerpoint: μεταβάσεις διαφανειών με Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

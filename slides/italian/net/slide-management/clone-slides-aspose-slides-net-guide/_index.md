@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come clonare le diapositive in PowerPoint usando Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -164,11 +159,3 @@ Esplora ulteriori funzionalità di Aspose.Slides per migliorare le tue capacità
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti fornisce le conoscenze e gli strumenti per clonare in modo efficace le diapositive all'interno delle presentazioni utilizzando Aspose.Slides per .NET, migliorando la produttività e la qualità della presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка перекрытия рядов диаграмм в слайдах Java
-
 
 ## Введение в установку перекрытия рядов диаграмм в слайдах Java
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java предлагает широкий спектр возм
 ### Где я могу найти больше ресурсов и примеров по Aspose.Slides для Java?
 
 Подробную документацию и примеры можно найти на странице справки Aspose.Slides для Java: [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

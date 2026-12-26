@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-táblázatok létrehozása és testreszabása az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -127,11 +122,3 @@ Végül mentse el a prezentációt egy lemezen lévő fájlba. Ez a lépés bizt
 // Mentse el a prezentációt a megadott fájlnévvel és formátumban.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

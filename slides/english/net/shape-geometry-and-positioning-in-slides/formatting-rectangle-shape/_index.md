@@ -7,12 +7,6 @@ weight: 12
 url: /net/shape-geometry-and-positioning-in-slides/formatting-rectangle-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enhance Presentations - Format Rectangle Shapes with Aspose.Slides
 
 ## Introduction
@@ -84,11 +78,3 @@ For support and discussions, visit the [Aspose.Slides forum](https://forum.aspos
 Yes, you can access the free trial [here](https://releases.aspose.com/).
 ### Q5: Where can I purchase Aspose.Slides for .NET?
 You can buy Aspose.Slides for .NET [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

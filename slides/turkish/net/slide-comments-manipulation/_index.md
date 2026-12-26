@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Yorumları Manipülasyonu
-
 
 ## giriiş
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET kullanarak ebeveyn yorumları ekleyerek sunumlarınızı 
 Aspose.Slides API ile sunumlarınıza derinlik ve etkileşim katın. .NET kullanarak slaytlarınıza yorumları kolayca nasıl entegre edeceğinizi öğrenin. Etkileşimi artırın ve izleyicilerinizi büyüleyin.
 ### [Modern Yorum Yönetimi](./modern-comments/)
 Aspose.Slides'ı kullanarak modern yorum yönetimiyle iş birliği ve geri bildirim süreçlerini geliştirin. Sunumlarınızdaki iletişimi nasıl kolaylaştıracağınızı ve üretkenliği nasıl en üst düzeye çıkaracağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Master Slayt Animasyonları
 
 ## giriiş
@@ -85,11 +79,3 @@ Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplul
 Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for .NET'i nereden satın alabilirim?
 Kütüphaneyi satın al [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

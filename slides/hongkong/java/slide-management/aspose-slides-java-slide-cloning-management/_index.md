@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的幻燈片克隆：高效簡報管理的綜合指南
 
 在當今快節奏的商業環境中，高效管理簡報至關重要。無論您是創建公司範圍的簡報還是彙編來自各種來源的數據，在不同簡報之間無縫複製投影片都可以節省時間並提高工作效率。使用 Aspose.Slides for Java，您可以精確、輕鬆地管理簡報檔。
@@ -182,11 +177,3 @@ public class ManagePresentationFiles {
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gunakan ShapeUtil untuk Bentuk Geometri di PowerPoint
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Aspose.Slides menawarkan versi uji coba gratis, yang dapat Anda unduh dari [Di S
 Itu `ShapeUtil` kelas di Aspose.Slides menyediakan metode utilitas untuk bekerja dengan bentuk, seperti mengubah jalur grafis menjadi jalur geometri.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Anda bisa mendapatkan dukungan dari [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 프레젠테이션 만들기 및 사용자 지정: 초보자 가이드
 
 ## 소개
@@ -207,12 +202,3 @@ A5: 사용하세요 `setTransitionType` 슬라이드에 다양한 전환 효과�
 - **선적 서류 비치**: [Java용 Aspose.Slides 참조](https://reference.aspose.com/slides/java/)
 - **다운로드**: [최신 버전](https://releases.aspose.com/slides/java/)
 - **라이센스 정보**: [면허 취득](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

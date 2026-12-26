@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 개별 슬라이드를 Java 슬라이드로 변환
-
 
 ## Java 슬라이드에서 개별 슬라이드 변환 소개
 
@@ -178,11 +171,3 @@ HTML 출력을 사용자 정의하려면 다음을 수정하세요. `CustomForma
 ### 슬라이드 내의 도형과 텍스트에 대한 추가 서식을 어떻게 처리합니까?
 
 확장할 수 있습니다 `CustomFormattingController` 모양별 서식을 처리하기 위한 클래스를 구현합니다. `writeShapeStart` 그리고 `writeShapeEnd` 방법을 사용하고 그 안에서 사용자 정의 서식 논리를 적용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

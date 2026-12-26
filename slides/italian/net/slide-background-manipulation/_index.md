@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dello sfondo delle diapositive utilizzando Aspose.Slides
-
 
 ## Introduzione
 
@@ -45,11 +38,3 @@ Scopri come impostare un'immagine come sfondo di una diapositiva utilizzando Asp
 Scopri come impostare gli sfondi delle diapositive con Aspose.Slides in questa guida passo passo. Porta le tue presentazioni a un livello superiore con immagini coinvolgenti.
 ### [Cambia lo sfondo normale della diapositiva](./change-slide-background-normal/)
 Scopri come modificare lo sfondo standard delle diapositive per catturare l'attenzione del tuo pubblico. Segui questa guida completa all'utilizzo di Aspose.Slides per .NET, completa di istruzioni dettagliate ed esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kustomisasi Font Master di Slide PowerPoint Menggunakan Aspose.Slides untuk Python
 Temukan kekuatan untuk menyempurnakan gaya teks presentasi Anda dengan mudah menggunakan pustaka Aspose.Slides untuk Python. Panduan lengkap ini akan memandu Anda mengatur properti font dalam bentuk untuk membuat slide Anda menarik secara visual.
 
@@ -171,11 +166,3 @@ Cobalah terapkan apa yang telah Anda pelajari dengan menyesuaikan presentasi unt
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

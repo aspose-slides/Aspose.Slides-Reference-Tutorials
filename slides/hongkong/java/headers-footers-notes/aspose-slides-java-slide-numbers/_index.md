@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 版 Aspose.Slides：設定與取得投影片編號
 
 ## 介紹
@@ -163,11 +158,3 @@ presentation.save(dataDir + "Set_Slide_Number_out.pptx", com.aspose.slides.SaveF
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您將能夠使用 Aspose.Slides 處理 Java 應用程式中的投影片編號。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

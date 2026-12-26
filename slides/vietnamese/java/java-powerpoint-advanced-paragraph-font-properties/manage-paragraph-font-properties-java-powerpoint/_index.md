@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Thuộc tính Phông chữ Đoạn văn trong Java PowerPoint
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Có, mỗi phần của đoạn văn có thể có thuộc tính phông chữ ri
 Có, Aspose.Slides for Java hỗ trợ tô màu theo độ dốc cho văn bản.
 ### Tôi phải làm sao nếu muốn hoàn tác những thay đổi?
 Tải lại bản trình bày gốc hoặc giữ bản sao lưu trước khi thực hiện thay đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

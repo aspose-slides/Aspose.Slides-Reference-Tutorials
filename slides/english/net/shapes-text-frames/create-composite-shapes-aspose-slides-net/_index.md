@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Composite Shapes in .NET Using Aspose.Slides
 ## Introduction
 Designing complex presentations often requires combining multiple geometric shapes into cohesive designs. With Aspose.Slides for .NET, creating composite custom shapes becomes straightforward. This feature-rich library allows you to merge different geometry paths seamlessly, perfect for crafting eye-catching slides for business or academic presentations.
@@ -136,11 +131,3 @@ For more information, refer to:
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Happy coding, and may your presentations be as dynamic and engaging as your ideas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

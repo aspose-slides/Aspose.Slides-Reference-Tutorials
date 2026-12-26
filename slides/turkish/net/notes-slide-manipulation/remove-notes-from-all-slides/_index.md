@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm Slaytlardan Notları Kaldır
-
 
 PowerPoint sunumlarıyla çalışan bir .NET geliştiricisiyseniz, sunumunuzdaki tüm slaytlardan notları kaldırmanız gerekebilir. Bu, slaytlarınızı temizlemek ve hedef kitleniz için tasarlanmamış ek bilgileri ortadan kaldırmak istediğinizde faydalı olabilir. Bu adım adım kılavuzda, bu görevi etkili bir şekilde gerçekleştirmek için Aspose.Slides for .NET'i kullanma sürecinde size yol göstereceğiz.
 
@@ -105,11 +98,3 @@ Test ve geliştirme amaçlı geçici lisans talebinde bulunabilirsiniz. [Burada]
 ### 5. Aspose.Slides for .NET en son PowerPoint formatlarını destekliyor mu?
 
 Evet, Aspose.Slides for .NET en son sürümler de dahil olmak üzere çok çeşitli PowerPoint formatlarını destekler. Ayrıntılar için belgelere başvurabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

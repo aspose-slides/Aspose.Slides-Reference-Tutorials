@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Amélioration des graphiques PowerPoint : personnalisation des polices et des axes avec Aspose.Slides pour Java
 
 Créer des graphiques visuellement attrayants est essentiel pour présenter des données, mais il est tout aussi important qu'ils soient lisibles et transmettent avec précision le message souhaité. **Aspose.Slides pour Java**Vous pouvez facilement personnaliser vos graphiques dans PowerPoint en ajustant la taille des polices des légendes et en configurant les valeurs des axes. Ce tutoriel vous guidera pour améliorer l'esthétique de vos graphiques grâce à ces fonctionnalités.
@@ -184,11 +179,3 @@ En personnalisant les légendes des graphiques et les valeurs des axes, vous pou
 - Forum d'assistance : [Prise en charge d'Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Nous vous encourageons à tester ces fonctionnalités et à explorer les autres améliorations offertes par Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

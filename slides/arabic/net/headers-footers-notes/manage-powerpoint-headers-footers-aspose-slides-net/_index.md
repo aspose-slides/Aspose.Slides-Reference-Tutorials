@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رؤوس وتذييلات PowerPoint بكفاءة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -185,11 +180,3 @@ public static void UpdateHeaderFooterText(IBaseSlide master) {
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

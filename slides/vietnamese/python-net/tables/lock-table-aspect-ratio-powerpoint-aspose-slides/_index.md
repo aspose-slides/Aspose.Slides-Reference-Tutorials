@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách khóa tỷ lệ khung hình của bảng trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Trong hướng dẫn này, bạn đã học cách khóa tỷ lệ khung hình c�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu nâng cao bài thuyết trình của bạn với Aspose.Slides cho Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

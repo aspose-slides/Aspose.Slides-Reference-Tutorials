@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar dari Objek SVG dari Sumber Eksternal di Java Slides
-
 
 ## Pengantar untuk Menambahkan Gambar dari Objek SVG dari Sumber Daya Eksternal di Java Slides
 
@@ -126,11 +119,3 @@ Ya, Aspose.Slides untuk Java kompatibel dengan versi Java terbaru. Pastikan untu
 ### Dapatkah saya menerapkan animasi ke gambar SVG yang ditambahkan ke slide?
 
 Ya, Anda dapat menerapkan animasi ke gambar SVG di slide Anda menggunakan Aspose.Slides untuk membuat presentasi yang dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

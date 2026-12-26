@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Python: улучшите свои слайды с помощью отступов маркеров и форматирования абзацев
 
 ## Введение
@@ -203,11 +198,3 @@ Aspose.Slides невероятно универсален. Вот несколь
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к созданию потрясающих презентаций с Aspose.Slides уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

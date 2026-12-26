@@ -49,11 +49,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency: مخطط عمودي مكدس في Java
 
 ## مقدمة
@@ -352,17 +347,8 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 **تم الاختبار مع:** Aspose.Slides 25.4 (jdk16 classifier)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء مخطط عمودي مجمع في Java باستخدام Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [كيفية ضبط تنسيقات الأرقام في نقاط بيانات المخطط باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [كيفية إضافة وتكوين المخططات في العروض التقديمية باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

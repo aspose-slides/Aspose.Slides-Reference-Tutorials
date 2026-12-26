@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De lay-out van een grafiekgebied in PowerPoint instellen met Aspose.Slides .NET
 
 ## Invoering
@@ -150,11 +145,3 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u experimenteren
 - **Ondersteuningsforum**: Neem deel aan de community en ontvang ondersteuning op [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Met deze tutorial bent u nu in staat om uw presentaties te verbeteren met Aspose.Slides .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

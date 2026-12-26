@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hiperhivatkozások eltávolítása PowerPointból az Aspose.Slides for Python használatával
 ## Bevezetés
 Egy zsúfolt PowerPoint prezentációban való navigálás frusztráló lehet, különösen akkor, ha felesleges hiperhivatkozásokat kell eltávolítani. Ez az oktatóanyag bemutatja, hogyan használhatod az "Aspose.Slides for Python" programot a prezentációidból való összes hiperhivatkozás hatékony eltávolításához.
@@ -105,11 +100,3 @@ A5: A [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/11) nagysze
 - **Ingyenes próbaverzió**: A próbaverzió eléréséhez kattintson ide: [Az Aspose ingyenes próbaverziójának linkje](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**Jelentkezzen rá itt: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Kapcsolatfelvétel a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PowerPoint-presentationer till TIFF med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -168,11 +163,3 @@ För vidare utforskning och stöd, överväg dessa resurser:
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Dessa resurser kommer att vägleda dig genom eventuella ytterligare funktioner eller felsökningssteg som behövs för ditt projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

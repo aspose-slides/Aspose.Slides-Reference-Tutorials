@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hang- és videókivonás
-
 
 ## Bevezetés:
 
@@ -39,11 +32,3 @@ Tanuld meg, hogyan lehet hangot kinyerni hiperhivatkozásokból az Aspose.Slides
 Tanuld meg, hogyan lehet hangot kinyerni PowerPoint idővonalaiból az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató kódpéldákkal.
 ### [Videó kivonása diáról](./extract-video/)
 Sajátítsd el a videók kinyerésének mesteri módját PowerPoint diákból az Aspose.Slides for .NET segítségével. Kövesd a kódpéldákat tartalmazó útmutatónkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

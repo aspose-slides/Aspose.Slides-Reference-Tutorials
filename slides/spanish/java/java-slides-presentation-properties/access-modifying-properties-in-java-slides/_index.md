@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas sobre cómo modificar propiedades de acceso en Java
-
 
 ## Introducción al acceso: Modificación de propiedades en Java Diapositivas
 
@@ -125,11 +118,3 @@ Puedes gestionar errores mediante los mecanismos de gestión de excepciones de J
 ### ¿Dónde puedo encontrar más documentación y ejemplos?
 
 Puede encontrar documentación completa y ejemplos de código para Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

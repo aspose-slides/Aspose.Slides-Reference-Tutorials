@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Sunuma OLE Nesne Çerçeveleri Ekleme
 
 ## giriiş
@@ -92,11 +86,3 @@ C: Evet, Aspose.Slides PPTX de dahil olmak üzere en son PowerPoint dosya format
 C: Kesinlikle, OLE Nesne Çerçevesinin boyutunu, konumunu ve diğer özelliklerini kendi tercihlerinize göre ayarlayabilirsiniz.
 ### S: Uygulama sırasında zorluklarla karşılaşırsam nereden yardım alabilirim?
 A: Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği ve rehberliği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

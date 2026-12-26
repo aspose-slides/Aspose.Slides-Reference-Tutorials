@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme à secteurs dans les diapositives Java
-
 
 ## Introduction à la création d'un graphique à secteurs dans Java Slides avec Aspose.Slides
 
@@ -291,11 +284,3 @@ Oui, Aspose.Slides pour Java prend en charge différents types de graphiques, no
 ### Comment puis-je trouver plus d’informations et d’exemples pour travailler avec Aspose.Slides pour Java ?
 
 Pour plus d'informations, une documentation détaillée et des exemples supplémentaires, vous pouvez visiter le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)Il fournit des ressources complètes pour vous aider à utiliser la bibliothèque efficacement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

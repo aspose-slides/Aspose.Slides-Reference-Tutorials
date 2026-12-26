@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập chế độ xem Slide Master trong PPTX bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Bọc mã của bạn trong các khối try-catch để quản lý các lỗi ti
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã sẵn sàng tận dụng sức mạnh của Aspose.Slides cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

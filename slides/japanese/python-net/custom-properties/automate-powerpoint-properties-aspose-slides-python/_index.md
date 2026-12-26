@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint プロパティを自動化する: カスタム プロパティ管理ガイド
 
 ## 導入
@@ -139,11 +134,3 @@ PowerPoint のプロパティを変更すると便利な実際のアプリケー
 - **ドキュメント**包括的なガイドとAPIリファレンスをご覧ください [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 - **ダウンロード**Aspose.Slidesの最新バージョンは、 [ダウンロードページ](https://releases。aspose.com/slides/python-net/).
 - **購入**フル機能のライセンスを購入することを検討してください [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

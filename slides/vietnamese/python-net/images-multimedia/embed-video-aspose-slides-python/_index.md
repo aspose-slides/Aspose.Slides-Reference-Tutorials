@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng khung video vào slide PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Bạn đã sẵn sàng thử chưa? Hãy thử nhúng video vào PowerPoint nhé
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

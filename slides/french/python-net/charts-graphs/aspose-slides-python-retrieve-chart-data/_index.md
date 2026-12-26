@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraire des données graphiques de PowerPoint à l'aide d'Aspose.Slides et de Python
 
 ## Introduction
@@ -184,11 +179,3 @@ données += "FAQ mises à jour."
 Ce guide complet devrait vous aider à exploiter la puissance d'Aspose.Slides pour Python pour gérer et extraire efficacement les données de vos graphiques. Bon codage !
 
 données += "Contenu optimisé."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

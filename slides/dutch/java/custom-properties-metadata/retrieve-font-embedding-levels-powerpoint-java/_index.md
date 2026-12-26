@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meester in het insluiten van lettertypeniveaus in PowerPoint met behulp van Java
 ## Invoering
 Het kan een uitdaging zijn om ervoor te zorgen dat uw lettertypen correct worden weergegeven op verschillende apparaten en platforms wanneer u PowerPoint-presentaties deelt. Deze handleiding laat zien hoe u de insluitniveaus van lettertypen in een PowerPoint-bestand kunt ophalen met Aspose.Slides voor Java, een krachtige bibliotheek voor documentverwerking.
@@ -133,11 +128,3 @@ Houd bij het werken met Aspose.Slides voor Java rekening met de volgende tips om
 ## Conclusie
 In deze tutorial heb je geleerd hoe je het insluitniveau van het lettertype in PowerPoint kunt ophalen met Aspose.Slides voor Java, naast andere functies voor lettertypebeheer. Door deze technieken te begrijpen, kun je ervoor zorgen dat je presentaties er consistent uitzien op verschillende platforms en voldoen aan de licentievereisten.
 Als u dit verder wilt onderzoeken, kunt u dieper ingaan op de geavanceerdere functies van Aspose.Slides of experimenteren met het integreren van deze functionaliteit in grotere workflows voor documentverwerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

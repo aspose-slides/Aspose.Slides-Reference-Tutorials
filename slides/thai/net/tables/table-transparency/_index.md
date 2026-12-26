@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความโปร่งใสของตารางใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET ช่วยให้นักพัฒนาสามารถจัดการการนำเสนอ PowerPoint ได้ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการปรับระดับความโปร่งใสของตารางในการนำเสนอ ซึ่งอาจมีประโยชน์ในการสร้างสไลด์ที่ดึงดูดสายตา โดยต้องแสดงข้อความหรือองค์ประกอบอื่นๆ ผ่านตาราง
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET:
@@ -47,11 +36,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้นักพัฒน
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
 - [ดาวน์โหลด Aspose.Slides สำหรับ .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

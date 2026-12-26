@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 SmartArt를 만들고 썸네일을 추출하는 방법
 
 시각적으로 매력적인 프레젠테이션을 만드는 것은 비즈니스 보고서든 교육용 슬라이드쇼든 매우 중요합니다. 프레젠테이션을 더욱 돋보이게 하는 한 가지 방법은 SmartArt 그래픽을 사용하여 정보를 효과적으로 전달하는 것입니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 프레젠테이션에 SmartArt 도형을 만들고 해당 도형의 자식 노트에서 썸네일을 추출하는 방법을 안내합니다.
@@ -166,11 +161,3 @@ Aspose.Slides for Java를 사용하여 프레젠테이션에 SmartArt 그래픽�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Java용 Aspose.Slides를 사용해 프레젠테이션의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

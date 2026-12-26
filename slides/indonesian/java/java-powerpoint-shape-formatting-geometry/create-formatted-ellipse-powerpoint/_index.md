@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Elips Berformat di PowerPoint
 
 ## Perkenalan
@@ -103,11 +97,3 @@ Ya, Aspose.Slides adalah produk komersial, dan Anda memerlukan lisensi untuk fun
 Anda dapat menemukan dokumentasi terperinci di Aspose.Slides untuk Java [halaman dokumentasi](https://reference.aspose.com/slides/java/).
 ### Apakah ada dukungan yang tersedia untuk Aspose.Slides?
 Ya, Aspose menawarkan dukungan melalui [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

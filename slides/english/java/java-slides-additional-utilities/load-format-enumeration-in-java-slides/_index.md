@@ -7,14 +7,7 @@ weight: 14
 url: /java/additional-utilities/load-format-enumeration-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Format Enumeration in Java Slides
-
 
 ## Introduction to Loading Presentation Format in Java Slides
 
@@ -76,12 +69,3 @@ You can get support for Aspose.Slides for Java by visiting the Aspose support fo
 ### Is Aspose.Slides for Java suitable for commercial projects?
 
 Yes, Aspose.Slides for Java is suitable for commercial projects. It provides a robust set of features for working with PowerPoint presentations in Java applications and is widely used in both commercial and enterprise environments.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

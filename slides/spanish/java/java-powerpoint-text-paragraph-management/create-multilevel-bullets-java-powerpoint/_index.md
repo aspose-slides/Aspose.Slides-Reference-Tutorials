@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear viñetas multinivel en PowerPoint con Java
 
 ## Introducción
@@ -117,11 +111,3 @@ Aspose.Slides genera presentaciones compatibles con Microsoft PowerPoint 2007 y 
 Sí, Aspose.Slides proporciona API para automatizar la creación, modificación y manipulación de presentaciones de PowerPoint.
 ### ¿Dónde puedo obtener soporte para Aspose.Slides para Java?
 Puede obtener soporte de la comunidad y los expertos de Aspose.Slides en [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

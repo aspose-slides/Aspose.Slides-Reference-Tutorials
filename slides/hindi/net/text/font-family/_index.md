@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ PowerPoint में फ़ॉर्मेटेड टेक्स्ट बॉक्स बनाना
 
 Aspose.Slides for .NET एक शक्तिशाली API है जो डेवलपर्स को Microsoft Office इंस्टॉलेशन की आवश्यकता के बिना Microsoft PowerPoint प्रस्तुतियाँ बनाने, संशोधित करने और परिवर्तित करने की अनुमति देता है। यह उदाहरण दर्शाता है कि दृश्य अपील को बढ़ाने के लिए कस्टम फ़ॉन्ट शैलियों, आकारों और रंगों को लागू करते हुए, स्वरूपित टेक्स्ट बॉक्स के साथ प्रस्तुति कैसे बनाई जाए।
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
@@ -49,11 +39,3 @@ Aspose.Slides for .NET एक शक्तिशाली API है जो ड�
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides निःशुल्क सहायता फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

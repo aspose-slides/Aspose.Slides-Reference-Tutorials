@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-overgangseffecten in Aspose.Slides
 
 # Dia-overgangseffecten in Aspose.Slides
@@ -126,11 +120,3 @@ Heeft u vragen of ondersteuning nodig? Bezoek het Aspose.Slides forum: [Steun](h
 
 ### Is er een gratis proefversie beschikbaar voor Aspose.Slides voor .NET?
    Ja, u kunt Aspose.Slides voor .NET uitproberen door een gratis proefversie te downloaden via deze link: [Gratis proefperiode](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u diagramreeksen in PowerPoint kunt animeren met Aspose.Slides voor Python
 
 ## Invoering
@@ -171,11 +166,3 @@ Ontdek andere functies van Aspose.Slides om uw presentaties verder te personalis
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het verbeteren van uw presentaties met Aspose.Slides voor Python en breng uw gegevens tot leven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Sunumlarında Morph Geçişlerini Uygulama
 
 ## giriiş
@@ -166,11 +161,3 @@ C5: Sunumları düzenli olarak kaydedin, hafızayı verimli bir şekilde yöneti
 - **Destek Forumu**: [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla, Aspose.Slides for Python'ın tüm yeteneklerini keşfetmek ve PowerPoint sunumlarınızı bir üst seviyeye taşımak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

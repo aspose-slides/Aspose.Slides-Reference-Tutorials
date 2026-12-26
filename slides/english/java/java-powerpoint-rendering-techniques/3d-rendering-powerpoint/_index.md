@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-rendering-techniques/3d-rendering-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Rendering in PowerPoint
 
 ## Introduction
@@ -80,11 +74,3 @@ Absolutely! Aspose.Slides provides extensive support for adding animations and t
 While Aspose.Slides offers advanced 3D rendering features, it's essential to consider the performance implications, especially when working with complex scenes or large presentations.
 ### Where can I find additional resources and support for Aspose.Slides?
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for assistance, documentation, and community support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

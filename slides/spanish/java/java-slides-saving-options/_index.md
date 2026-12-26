@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones para guardar diapositivas de Java
-
-
 
 En el mundo de las presentaciones dinámicas, Java se ha consolidado como un lenguaje versátil que ofrece una gran variedad de herramientas y bibliotecas para mejorar tus presentaciones. A la hora de gestionar y personalizar diapositivas, Aspose.Slides para Java destaca como una solución potente. En este artículo, profundizaremos en las emocionantes opciones para guardar diapositivas en Java con Aspose.Slides para Java.
 
@@ -54,11 +46,3 @@ Aprenda a configurar tipos de vista predefinidos en Java Slides con Aspose.Slide
 Aprende a guardar presentaciones de PowerPoint como de solo lectura en Java con Aspose.Slides. Protege tu contenido con instrucciones paso a paso y ejemplos de código.
 ### [Guardar propiedades en diapositivas de Java](./save-properties-in-java-slides/)
 Optimiza tus presentaciones de PowerPoint con Aspose.Slides para Java. Aprende a configurar propiedades, desactivar el cifrado, añadir protección con contraseña y guardar fácilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

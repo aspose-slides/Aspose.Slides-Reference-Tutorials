@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Slaytlarına Yer Tutucular Ekleyin: Geliştiriciler İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ A5: Kullanılmayan nesneleri elden çıkararak ve belleği etkili bir şekilde y
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Belgeleri](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [Java için Aspose.Slides'ı edinin](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

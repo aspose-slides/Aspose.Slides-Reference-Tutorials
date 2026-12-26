@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar fotograma de vídeo desde una fuente web en PowerPoint
 
 ## Introducción
@@ -92,11 +86,3 @@ Sí, se requiere una conexión a Internet activa para transmitir el video desde 
 Aspose.Slides admite una amplia gama de versiones de PowerPoint, lo que garantiza la compatibilidad entre diferentes plataformas.
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides?
 Puedes visitar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para asistencia, documentación y apoyo comunitario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

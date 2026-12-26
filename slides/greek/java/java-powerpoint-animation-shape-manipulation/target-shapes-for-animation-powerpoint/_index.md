@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σχήματα στόχου για κινούμενα σχέδια στο PowerPoint
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ try {
 Μπορείτε να αποκτήσετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να αγοράσω το Aspose.Slides για Java;
 Μπορείτε να αγοράσετε το Aspose.Slides για Java από τον ιστότοπο [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

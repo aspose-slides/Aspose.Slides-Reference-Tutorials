@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中將特定幻燈片轉換為 PDF
-
 
 ## Java Slides 中將特定幻燈片轉換為 PDF 的簡介
 
@@ -115,11 +108,3 @@ finally
 ### 在哪裡可以找到更多 Aspose.Slides for Java 的範例和文件？
 
 您可以在 Aspose.Slides for Java 文件頁面上找到全面的文件和程式碼範例 [這裡](https://reference.aspose.com/slides/java/)。瀏覽文件以發現更多功能和用例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

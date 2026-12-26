@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De magie van effectief ophalen van schuine gegevens in dia's
 
 ## Invoering
@@ -77,11 +71,3 @@ Verkrijg een tijdelijke licentie van [hier](https://purchase.aspose.com/temporar
 Ja, u kunt Aspose.Slides voor .NET kopen [hier](https://purchase.aspose.com/buy) om de premiumfuncties voor commerciële projecten te ontgrendelen.
 ### Wat als ik problemen tegenkom tijdens de implementatie?
 Vraag hulp aan de Aspose.Slides voor .NET-community op de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor snelle en nuttige oplossingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint szövegkeret formázásának automatizálása az Aspose.Slides segítségével
 
 ## Dia testreszabásának elsajátítása Pythonban: Hatékony szövegkeret-formátumadatok kinyerése
@@ -167,11 +162,3 @@ A könyvtár hatékonyan kezeli a nagyméretű prezentációkat, de mindig teszt
 - **Ingyenes próbaverzió**: [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély információk**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

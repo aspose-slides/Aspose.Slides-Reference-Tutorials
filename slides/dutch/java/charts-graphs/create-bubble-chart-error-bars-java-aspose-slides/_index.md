@@ -49,11 +49,6 @@ url: /nl/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe een presentatie initialiseren met Aspose Slides en een bubbelgrafiek maken met aangepaste foutbalken in Java
 
 ## Introductie
@@ -321,12 +316,3 @@ In deze tutorial heb je geleerd hoe je **initialize presentation aspose slides**
 - [Hoe bubbelgrafieken te maken in PowerPoint met Aspose.Slides voor Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Grafiek maken in Java met Aspose.Slides – Grafieken toevoegen en valideren](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Hoe een grafiek te maken in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

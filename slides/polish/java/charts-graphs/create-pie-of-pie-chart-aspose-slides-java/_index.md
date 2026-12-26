@@ -70,11 +70,6 @@ url: /pl/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodaj wykres do PowerPoint – Utwórz wykres Pie of Pie w Javie z Aspose.Slides
 
 ## Wykresy i diagramy
@@ -268,12 +263,3 @@ Masz teraz kompletny, gotowy do produkcji przepis na **dodawanie wykresu do Powe
 - [Tworzenie dynamicznego wykresu Java – Samouczki wykresów PowerPoint dla Aspose.Slides](/slides/java/charts-graphs/)
 - [Jak dodać wykres kołowy do PowerPoint przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

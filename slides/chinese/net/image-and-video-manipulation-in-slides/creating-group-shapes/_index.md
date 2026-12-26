@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - 在.NET中创建组形状
 
 ## 介绍
@@ -106,12 +100,3 @@ pres.Save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪里购买 Aspose.Slides 的完整许可证？
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

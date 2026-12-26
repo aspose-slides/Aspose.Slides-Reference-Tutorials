@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shape Connection Mastery mit Aspose.Slides für .NET
 
 ## Einführung
@@ -86,11 +80,3 @@ Sie können Try-Catch-Blöcke zur Behandlung von Ausnahmen verwenden. Weitere In
 Ja, Sie können eine kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

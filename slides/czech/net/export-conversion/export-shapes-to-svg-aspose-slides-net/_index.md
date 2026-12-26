@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export tvarů z PowerPointu do SVG pomocí Aspose.Slides .NET: Kompletní průvodce
 
 ## Zavedení
@@ -161,11 +156,3 @@ Implementujte toto řešení ve svých projektech ještě dnes a vylepšete způ
 - **Nákup a licencování**Navštivte [Nákup Aspose](https://purchase.aspose.com/buy) pro možnosti licencování.
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si Aspose.Slides [zde](https://releases.aspose.com/slides/net/).
 - **Podpora**Připojte se ke komunitě nebo se zeptejte na [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

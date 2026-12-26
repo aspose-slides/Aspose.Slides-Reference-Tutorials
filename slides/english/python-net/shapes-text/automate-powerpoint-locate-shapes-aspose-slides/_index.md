@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint: Locate and Manipulate Shapes in Slides Using Aspose.Slides for Python
 
 ## Introduction
@@ -180,12 +175,3 @@ To further explore what Aspose.Slides offers, consider delving into more advance
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 This tutorial is designed to get you started with automating PowerPoint presentations using Python. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

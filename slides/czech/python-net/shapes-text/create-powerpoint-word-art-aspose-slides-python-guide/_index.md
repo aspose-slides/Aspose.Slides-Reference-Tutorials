@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte úžasné textové grafiky v PowerPointu s Aspose.Slides pro Python: Podrobný návod
 
 dnešní digitální době je vytváření vizuálně poutavých prezentací klíčové pro to, abyste vynikli. Ať už jste obchodní profesionál, pedagog nebo kreativní nadšenec, zvládnutí designu prezentací může vylepšit vaše sdělení. Tato příručka ukazuje, jak vytvářet dynamické a stylové textové grafiky v PowerPointu pomocí knihovny Aspose.Slides pro Python a jak tuto výkonnou knihovnu využít k přidání poutavých textových efektů.
@@ -202,11 +197,3 @@ A: Ano, 3D efekty můžete nakonfigurovat pro jednotlivé části textu.
 
 **Otázka: Je možné změnit barvu stínu?**
 A: Rozhodně! Upravte barvu stínu pomocí `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

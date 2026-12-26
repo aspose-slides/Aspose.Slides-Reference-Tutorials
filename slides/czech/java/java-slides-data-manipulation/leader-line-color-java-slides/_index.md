@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barva vodicí čáry v Javě Slides
-
 
 ## Úvod do barev odkazových čar v Aspose.Slides pro Javu
 
@@ -124,11 +117,3 @@ Technickou podporu pro Aspose.Slides pro Javu můžete získat na fóru podpory 
 ### Mohu používat Aspose.Slides pro Javu s jinými knihovnami a frameworky Java?
 
 Ano, Aspose.Slides pro Javu můžete dle potřeby pro váš projekt integrovat s dalšími knihovnami a frameworky Java. Aspose.Slides poskytuje API pro práci s různými funkcemi PowerPointu, což umožňuje kombinovat jej s dalšími nástroji a technologiemi a vytvářet tak výkonné aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

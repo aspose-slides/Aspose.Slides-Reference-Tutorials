@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint टेबल्स में टेक्स्ट फ़ॉर्मेटिंग में महारत हासिल करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Slides का उपयोग करके टेबल कॉलम में टेक्स्ट को फ़ॉर्मेट करने में सक्षम हो जाएँगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

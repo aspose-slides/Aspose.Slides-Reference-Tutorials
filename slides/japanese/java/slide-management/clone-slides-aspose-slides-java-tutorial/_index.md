@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して同じプレゼンテーション内でスライドを複製する方法
 
 同じプレゼンテーション内でスライドを複製すると、特に大規模または複雑なプレゼンテーションを作成する際に、時間と労力を節約できます。このチュートリアルでは、PowerPointファイルをプログラムで効率的に管理できるAspose.Slides for Javaを使用してスライドを複製する方法を説明します。
@@ -182,11 +177,3 @@ A: クローン作成は一般的に簡単ですが、Java 環境がすべての
 - [無料トライアル](https://releases.aspose.com/slides/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

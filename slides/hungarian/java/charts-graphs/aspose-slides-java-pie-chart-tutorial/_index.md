@@ -71,11 +71,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel hozzáadása PowerPointhoz: Dinamikus bemutató kördiagrammal az Aspose.Slides for Java használatával
 
 A mai adat‑központú környezetben gyorsan és megbízhatóan **add Excel to PowerPoint**-t kell végrehajtani, hogy a közönség a számokat vizuális formában lássa. Ez az útmutató végigvezet a PowerPoint Excelből történő generálásán, egy kördiagram Java‑val történő létrehozásán, és a diagram adat‑tartományának beállításán — mindezt az Aspose.Slides for Java segítségével. A végére egy kész, használatra kész bemutató áll majd rendelkezésre, amely élő adatokat húz közvetlenül egy Excel munkafüzetből.
@@ -303,16 +298,8 @@ V: Igen – a sorozat lekérése után beállíthatja a `series.getDataPoints().
 **Tesztelve ezzel:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan frissítsük a PowerPoint diagram adat‑tartományát az Aspose.Slides for Java használatával](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Hogyan adjunk hozzá kördiagramot PowerPointhoz az Aspose.Slides for Java‑val](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Hogyan adjunk diagramokat PowerPointhoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

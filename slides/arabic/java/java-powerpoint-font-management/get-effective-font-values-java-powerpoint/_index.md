@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على قيم الخطوط الفعالة في Java PowerPoint
 
 ## مقدمة
@@ -70,11 +64,3 @@ IPortionFormatEffectiveData effectivePortionFormat = localPortionFormat.getEffec
 نعم، يسمح لك Aspose.Slides بالوصول إلى قيم الخطوط من العروض التقديمية المحمية بكلمة مرور، بشرط تقديم بيانات الاعتماد الصحيحة.
 ### هل هناك أي قيود على خصائص الخط التي يمكن استرجاعها؟
 يوفر Aspose.Slides إمكانيات شاملة لاسترجاع خصائص الخطوط، تغطي معظم جوانب التنسيق الشائعة. مع ذلك، قد لا تتمكن من الوصول إلى بعض ميزات الخطوط المتقدمة أو المتخصصة بهذه الطريقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

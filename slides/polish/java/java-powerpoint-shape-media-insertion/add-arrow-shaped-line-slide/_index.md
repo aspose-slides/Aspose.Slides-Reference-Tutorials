@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj linię w kształcie strzałki do slajdu
 
 ## Wstęp
@@ -82,11 +76,3 @@ Aspose.Slides obsługuje różne formaty programu PowerPoint, zapewniając kompa
 Tak, możesz dodać tekst do linii, tworząc ramkę tekstową i odpowiednio ustawiając jej właściwości.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać wsparcie i zapoznać się z [dokumentacja](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe informacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić styl koloru kształtu SmartArt za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -170,11 +165,3 @@ A3: Użyj `SmartArtColorType` wyliczenie predefiniowanych motywów, dostosowywan
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Zacznij ulepszać swoje prezentacje PowerPoint dzięki Aspose.Slides już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

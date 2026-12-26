@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić tekst z węzłów SmartArt za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -157,11 +152,3 @@ Aby jeszcze bardziej udoskonalić swoją aplikację, rozważ zapoznanie się z d
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w narzędzia do automatyzacji ekstrakcji tekstu z węzłów SmartArt w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

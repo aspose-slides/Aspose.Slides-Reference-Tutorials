@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अद्वितीय पहचानकर्ता द्वारा स्लाइड तक पहुंचें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -120,11 +113,3 @@ Aspose.Slides पहचानकर्ता के रूप में स्�
 ### मैं अधिक विस्तृत दस्तावेज और संसाधन कहां पा सकता हूं?
 
 आप Aspose.Slides for .NET पर विस्तृत दस्तावेज़, कोड नमूने, ट्यूटोरियल और बहुत कुछ पा सकते हैं। [प्रलेखन](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

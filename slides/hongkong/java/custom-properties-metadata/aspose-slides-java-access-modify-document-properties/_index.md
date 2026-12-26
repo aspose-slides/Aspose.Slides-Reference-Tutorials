@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 存取和修改簡報文件屬性
 
 歡迎閱讀本詳細指南，了解如何利用 Aspose.Slides for Java 有效管理簡報中的文件屬性。本教程專為經驗豐富的開發人員和初學者設計，提供在專案中利用 Aspose.Slides 所需的技能。
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate（true）；
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您可以使用 Aspose.Slides for Java 處理簡報中的文件屬性。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

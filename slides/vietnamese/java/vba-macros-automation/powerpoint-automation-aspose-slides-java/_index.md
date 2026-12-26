@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa bài thuyết trình PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ A: Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau b
 
 **Câu hỏi 4: Tôi có thể nhận trợ giúp như thế nào nếu gặp vấn đề?**
 A: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中建立草圖形狀：逐步指南
 
 ## 介紹
@@ -195,11 +190,3 @@ Aspose.Slides .NET 為各種場景提供了多種解決方案：
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用這些資源，您可以進一步提高您的技能並探索 Aspose.Slides for .NET 的全部潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

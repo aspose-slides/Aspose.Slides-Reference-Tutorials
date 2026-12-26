@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 将 PowerPoint 演示文稿转换为 XAML 以进行现代 UI 开发
 
 ## 介绍
@@ -173,11 +168,3 @@ for (Map.Entry<String, String> pair : newXamlSaver.getResults().entrySet()) {
 - **免费试用**：从免费试用开始测试 Aspose.Slides 的功能。
 - **临时执照**：获取临时许可证以便延长使用期限。
 - **支持**：访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区和专业援助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل إلى PDF متوافق مع شرائح Java
-
 
 ## مقدمة حول التوافق مع التحويل إلى PDF في شرائح Java
 
@@ -122,11 +115,3 @@ PDF/A-2a هو مستوى توافق لملفات PDF. يحدد هذا المست
 ## أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides المتوافق مع Java وPDF؟
 
 لمزيد من المعلومات التفصيلية حول Aspose.Slides for Java وميزاته، بما في ذلك إعدادات التوافق مع PDF، يمكنك الرجوع إلى الوثائق الموجودة على [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)بالإضافة إلى ذلك، يمكنك استكشاف أمثلة التعليمات البرمجية والبرامج التعليمية لتعزيز معرفتك بالمكتبة بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

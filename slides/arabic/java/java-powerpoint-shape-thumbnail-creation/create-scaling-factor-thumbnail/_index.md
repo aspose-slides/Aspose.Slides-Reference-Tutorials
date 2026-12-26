@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة لعامل القياس
 
 ## مقدمة
@@ -74,11 +68,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Scaling Factor Thumbnail_out.p
 يمكنك شراء Aspose.Slides لـ Java من [صفحة الشراء](https://purchase.aspose.com/buy).
 ### هل أحتاج إلى ترخيص مؤقت لاستخدام Aspose.Slides لـ Java؟
 نعم يمكنك الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

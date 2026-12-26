@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать таблицу в PowerPoint с помощью Java
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Slides для Java — это мощный API для создания и
 Да, вам нужна лицензия на использование в производстве. Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу получить поддержку по Aspose.Slides?
 Вы можете получить поддержку от Aspose.Slides [форум поддержки](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

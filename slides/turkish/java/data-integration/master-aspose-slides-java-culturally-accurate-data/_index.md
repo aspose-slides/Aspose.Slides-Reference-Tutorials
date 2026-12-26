@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Tercih Edilen Kültürleri Ayarlama ve Kültürel Doğruluk için Elektronik Tablo Formüllerini Hesaplama
 
 ## giriiş
@@ -184,11 +179,3 @@ A: Ziyaret [Aspose Belgeleri](https://reference.aspose.com/slides/java/) Kapsaml
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/).
 - **Satın almak**: Lisans satın al [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Aspose'u deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

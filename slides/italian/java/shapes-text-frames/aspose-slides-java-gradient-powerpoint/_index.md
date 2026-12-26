@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Java: crea sfondi sfumati straordinari nelle diapositive di PowerPoint
 
 ## Introduzione
@@ -176,11 +171,3 @@ Visita [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 
 Speriamo che questo tutorial ti aiuti a creare presentazioni più coinvolgenti e professionali. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

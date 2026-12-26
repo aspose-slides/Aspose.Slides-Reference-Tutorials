@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen und Zuschneiden von Bildern in PowerPoint-Zellen mit Aspose.Slides für Python
 
 ## Einführung
@@ -152,11 +147,3 @@ Sie beherrschen nun das Hinzufügen und Zuschneiden von Bildern in Tabellenzelle
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

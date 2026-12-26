@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में बुलेट फिल फॉर्मेट को प्रभावी ढंग से लागू करें
 
 ## परिचय
@@ -98,11 +92,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 हां, Aspose.Slides for Java क्लाउड-आधारित एकीकरण के लिए API प्रदान करता है।
 ### क्या मैं खरीदने से पहले Aspose.Slides for Java आज़मा सकता हूँ?
 हां, आप शुरुआत कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) इसकी विशेषताओं का मूल्यांकन करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

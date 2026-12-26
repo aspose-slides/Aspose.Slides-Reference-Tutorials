@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser des polices personnalisées dans PowerPoint avec Java
 
 ## Introduction
@@ -78,11 +72,3 @@ Assurez-vous de disposer des licences appropriées pour distribuer toutes les po
 Aspose.Slides pour Java prend en charge l'utilisation d'une large gamme de polices personnalisées, et aucune limite inhérente n'est imposée par la bibliothèque.
 ### Puis-je intégrer des polices personnalisées directement dans le fichier PowerPoint à l’aide d’Aspose.Slides pour Java ?
 Oui, Aspose.Slides pour Java vous permet d'intégrer des polices personnalisées dans le fichier de présentation lui-même pour une distribution transparente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

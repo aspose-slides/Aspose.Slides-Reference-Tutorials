@@ -68,10 +68,6 @@ url: /de/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine Schreibmaschinen‑Textanimation und setzen Sie den Zoom‑Level in Java
 
 Wenn Sie programmatisch auffällige Schreibmaschinen‑Stil‑Texteffekte **und** den Ansichts‑Zoom einer PowerPoint‑Datei steuern möchten, sind Sie hier genau richtig. In diesem Leitfaden zeigen wir, wie Aspose.Slides für Java es Ihnen ermöglicht, Text Buchstabe für Buchstabe zu animieren, den Folien‑Zoom anzupassen und diese Aktionen mit sanften Folienübergängen zu verketten – ganz ohne PowerPoint manuell zu öffnen.
@@ -256,11 +252,3 @@ A: Sie können die animierte Folie in eine Reihe von Bildern rendern mittels `Pr
 - [Wie man Text Buchstabe für Buchstabe in Java mit Aspose.Slides animiert – Ein vollständiger Leitfaden](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Zoom‑Levels in PowerPoint mit Aspose Slides Java festlegen](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Erweiterte Folienanimationen Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

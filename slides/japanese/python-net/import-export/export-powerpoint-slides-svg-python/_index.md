@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pythonを使ってPowerPointスライドをSVGにエクスポートする方法
 ## 導入
 PowerPointのスライドをプログラムで高品質のSVGファイルに変換したいとお考えですか？自動レポートツールを開発している開発者の方でも、プレゼンテーション用のスケーラブルなベクターグラフィックが必要な方でも、Aspose.Slides for Pythonは理想的なソリューションです。この包括的なガイドでは、PythonでPowerPointファイルを扱うための強力なライブラリであるAspose.Slidesを使って、プレゼンテーションのスライドをSVGファイルにエクスポートする方法を説明します。
@@ -130,11 +125,3 @@ Aspose.Slides for Python を使用して、PowerPoint スライドを SVG ファ
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

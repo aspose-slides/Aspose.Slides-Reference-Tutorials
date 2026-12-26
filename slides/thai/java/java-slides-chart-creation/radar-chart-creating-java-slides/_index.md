@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแผนภูมิเรดาร์ใน Java Slides
-
 
 ## บทนำสู่การสร้างแผนภูมิเรดาร์ในสไลด์ Java
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### ฉันจะบันทึกแผนภูมิเป็นรูปแบบไฟล์อื่นได้อย่างไร
 
 คุณสามารถเปลี่ยนรูปแบบผลลัพธ์ได้โดยการแก้ไขนามสกุลไฟล์ใน `outPath` ตัวแปรและการใช้ให้เหมาะสม `SaveFormat`ตัวอย่างเช่น หากต้องการบันทึกเป็น PDF ให้ใช้ `SaveFormat-Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

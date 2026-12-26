@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des puces à plusieurs niveaux dans vos présentations avec Aspose.Slides pour Python
 
 ## Introduction
@@ -194,11 +189,3 @@ Vous avez appris à créer des puces à plusieurs niveaux dans une présentation
 ## Ressources
 
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

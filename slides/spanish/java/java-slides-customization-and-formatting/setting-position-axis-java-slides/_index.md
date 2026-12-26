@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del eje de posición en diapositivas de Java
-
 
 ## Introducción a la configuración del eje de posición en Aspose.Slides para Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Eso es todo por este tutorial. Aprendiste a establecer el eje de posición en un gráfico usando Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

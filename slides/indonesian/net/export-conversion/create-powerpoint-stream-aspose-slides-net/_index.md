@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Presentasi PowerPoint sebagai Aliran Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Jelajahi sumber daya ini untuk informasi dan dukungan lebih lanjut:
 - **Uji Coba Gratis**: [Memulai dengan Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

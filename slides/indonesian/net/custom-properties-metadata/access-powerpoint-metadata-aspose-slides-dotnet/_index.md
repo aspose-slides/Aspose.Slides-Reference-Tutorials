@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Metadata PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Dalam tutorial ini, kami mengeksplorasi cara mengakses properti presentasi bawaa
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menjelajahi sumber daya ini dan tingkatkan kemampuan penanganan presentasi Anda dengan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

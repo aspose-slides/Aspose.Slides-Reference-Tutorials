@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mapa Gráfico em Slides Java
-
 
 ## Introdução ao Map Chart em Slides Java usando Aspose.Slides para Java
 
@@ -139,11 +132,3 @@ Sim, você pode adicionar quantos pontos de dados e categorias forem necessário
 ### Como integro o Aspose.Slides para Java ao meu projeto?
 
 Baixe a biblioteca de [aqui](https://releases.aspose.com/slides/java/) e adicione-o ao classpath do seu projeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

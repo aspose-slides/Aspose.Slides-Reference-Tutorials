@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java でフォント管理をマスターする
 
 ## 導入
@@ -183,11 +178,3 @@ A5: フォントのライセンス契約は管理しません。使用状況と�
 ## リソース
 - **ドキュメント**： [Aspose.Slides Java リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード**： [最新リリース](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

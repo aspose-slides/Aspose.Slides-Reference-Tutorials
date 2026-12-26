@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć opartą na regułach zamianę czcionek w prezentacjach przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -171,11 +166,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wdrożyć opartą na regułach 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Gotowy, aby wykorzystać swoje nowe umiejętności w praktyce? Zacznij odkrywać pełen potencjał Aspose.Slides dla Pythona już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

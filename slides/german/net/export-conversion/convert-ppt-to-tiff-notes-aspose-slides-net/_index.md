@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint PPT mit Notizen in TIFF mithilfe von Aspose.Slides für .NET
 
 ## Einführung
@@ -141,11 +136,3 @@ A: Ja, Sie können die Notenpositionierung und andere Layout-Optionen anpassen m
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, Präsentationen mit Aspose.Slides für .NET effizient zu verwalten und zu verteilen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Manipulation in Aspose.Slides for Java: A Comprehensive Guide
 
 ## Introduction
@@ -173,11 +168,3 @@ Check the [Aspose Documentation](https://reference.aspose.com/slides/java/) and 
 - **Free Trial**: [Start with a Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Apply for Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

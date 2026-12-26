@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกเสียงจากไฮเปอร์ลิงก์ PowerPoint ด้วย Aspose.Slides
-
 
 ในโลกแห่งการนำเสนอแบบมัลติมีเดีย เสียงมีบทบาทสำคัญในการเพิ่มผลกระทบโดยรวมของสไลด์ของคุณ คุณเคยพบการนำเสนอ PowerPoint ที่มีไฮเปอร์ลิงก์เสียงหรือไม่ และสงสัยว่าจะแยกเสียงออกมาเพื่อใช้งานอื่นได้อย่างไร ด้วย Aspose.Slides สำหรับ .NET คุณสามารถทำภารกิจนี้ได้อย่างง่ายดาย ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการแยกเสียงออกจากไฮเปอร์ลิงก์ในการนำเสนอ PowerPoint
 
@@ -113,12 +106,3 @@ Aspose.Slides สำหรับ .NET มอบโซลูชันอันท
 
 ### มีรูปแบบเสียงอื่นที่รองรับการแยกไฟล์ นอกจาก MPG หรือไม่
 Aspose.Slides สำหรับ .NET ช่วยให้คุณสามารถแยกไฟล์เสียงในรูปแบบต่างๆ ไม่จำกัดเพียง MPG คุณสามารถแปลงไฟล์เป็นรูปแบบที่คุณต้องการได้หลังจากแยกไฟล์แล้ว
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

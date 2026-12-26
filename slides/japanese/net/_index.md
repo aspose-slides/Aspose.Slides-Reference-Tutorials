@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションの操作と変換のパワーを解き放つ
 
 Aspose.Slides for .NET の包括的なチュートリアル集へようこそ。プレゼンテーションの操作、変換、そして PowerPoint 処理のテクニックを習得できます。これらのチュートリアルは、Aspose.Slides の機能をマスターするためのガイドとして役立ちます。プレゼンテーションの作成、カスタマイズ、そして変換の様々な側面をシームレスに操作できるようになります。PowerPoint タスクの自動化、プレゼンテーションを異なる形式に変換すること、あるいはマルチメディアでスライドを強化することなど、どのような場合でも、これらのチュートリアルはステップバイステップの手順を提供し、開発プロセスを強力にサポートします。
@@ -22,113 +16,18 @@ Aspose.Slides for .NET でプレゼンテーション変換の世界を体験し
 ## プレゼンテーション操作：ダイナミックなプレゼンテーションの魔法を解き明かす
 Aspose.Slides for .NET を使えば、プレゼンテーション操作における創造性と効率性を最大限に発揮できます。PowerPoint プレゼンテーションをプログラムで動的に作成、変更、強化するプロセスを段階的に解説するチュートリアルをご覧ください。スライドのレイアウトやコンテンツの管理から、アニメーションやマルチメディアの組み込みまで、これらのチュートリアルを通して、魅力的でインタラクティブなプレゼンテーションを作成し、聴衆を魅了するスキルを身につけることができます。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Slides for .NET で PowerPoint の表をマスターする](./tables/)
 PowerPointで表を作成、書式設定、管理する方法を、詳細なガイドで学びましょう。整理されたデータとビジュアルで、プレゼンテーションの質を高めましょう。
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Aspose.Slides を使用して PowerPoint の表のセルに画像を追加する" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Aspose.Slides を使用して PowerPoint で表を作成し、書式設定する" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Aspose.Slides を使用して PowerPoint で標準化された表を作成する" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Aspose.Slides を使用して PowerPoint で表の透明度を設定する" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="PowerPointプレゼンテーションで境界線のない表を作成する" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="PowerPoint プレゼンテーションで縦書きテキストの表を作成する" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [基本的なPowerPoint図形のカテゴリ](./shapes/)
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションで強力なグラフを作成および操作する方法を学びます。あらゆるスキルレベルの開発者向けの包括的なチュートリアルです。
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Aspose.Slides を使用して PowerPoint でカスタムの線図形を作成する" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Aspose.Slides を使用して PowerPoint スライドに画像を追加する" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Aspose.Slides を使って PowerPoint でアニメーションテキスト効果を作成する" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Aspose.Slides for .NET を使用して PowerPoint でグループ図形を作成する" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Aspose.Slides を使用して PowerPoint でズーム フレームを作成する" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Aspose.Slides を使用して PowerPoint でグラデーション塗りつぶしの楕円形を作成する" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Aspose.Slides を使用して PowerPoint でタイル画像塗りつぶしの図形を作成する" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="PowerPoint でカスタムの線の書式設定を使用して四角形を作成する" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Aspose.Slides を使用して PowerPoint で楕円形を作成する" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="PowerPoint プレゼンテーションの GeometryShape にセグメントを追加する" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Aspose.Slides を使用して PowerPoint 図形のジオメトリ パスを変更する" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="PowerPointで長方形を作成および回転する" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="PowerPoint プレゼンテーションでの図形の配置とグループ化" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Aspose.Slides を使用して PowerPoint でタイル画像背景を作成する" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Slides for .NET でチャート作成をマスターする](./charts/)
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションで強力なグラフを作成および操作する方法を学びます。あらゆるスキルレベルの開発者向けの包括的なチュートリアルです。
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Aspose.Slides を使用して PowerPoint のグラフ データ ポイントの色をカスタマイズする" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Aspose.Slides を使用した PowerPoint 折れ線グラフのカスタム画像マーカー" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Aspose.Slides を使用して PowerPoint チャートにトレンド ラインを追加する" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Aspose.Slides で PowerPoint のグラフを変更する" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Aspose.Slides で集合縦棒グラフを作成する" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Aspose.Slides for .NET でカスタム縦棒グラフを作成する" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Aspose.Slides を使用して PowerPoint で円グラフを作成する" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Aspose.Slides を使用して PowerPoint でツリーマップ チャートを作成する" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [書式設定とスタイル設定の包括的なガイド](./text/)
 PowerPointプレゼンテーションにテキストを追加、書式設定、スタイル設定する方法を学びます。テキストの配置、フォント、効果をマスターして、インパクトのあるスライドを作成します。
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Aspose.Slides for .NET を使用して PowerPoint にテキスト列を作成する" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Aspose.Slides を使って PowerPoint で文字ごとにテキストをアニメーション化する" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Aspose.Slides で TextBox を使って PowerPoint プレゼンテーションを作成する" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Aspose.Slides で PowerPoint に内側の影効果のあるテキストを作成する" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Aspose.Slides を使用して PowerPoint のグラフのタイトルとラベルを回転する" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="書式付きテキストを使用したPowerPointプレゼンテーションの作成" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Aspose.Slides を使用して PowerPoint で書式設定されたテキスト ボックスを作成する" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Aspose.Slides を使用して PowerPoint で多段階の箇条書きを作成する" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="PowerPoint プレゼンテーションでカスタム箇条書きを作成する" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Aspose.Slides を使用して PowerPoint スライドのテキストを中央揃えする" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Aspose.Slides を使用して PowerPoint で縦書きテキストを作成する" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Aspose.Slides を使用して PowerPoint に影付きテキストを追加する" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Aspose.Slides for .NET チュートリアル
 ### [はじめる](./getting-started/)
 Aspose.Slides for .NET の使いこなしを、包括的な入門チュートリアルで始めましょう。インストール方法、ライセンス設定、そしてプログラムによる最初のプレゼンテーション作成方法を学ぶことができます。PowerPoint 自動化を初めて学ぶ開発者に最適です。
@@ -216,11 +115,3 @@ Aspose.Slides for .NET を使用して、PowerPoint VBA マクロを操作し、
 Aspose.Slides for .NET を使って、PowerPoint のドキュメントプロパティとメタデータを管理しましょう。プレゼンテーションメタデータの読み取り、書き込み、活用方法を学習し、ドキュメント管理を改善しましょう。
 ### [バッチ処理](./batch-processing/)
 Aspose.Slides for .NET で複数の PowerPoint ファイルを効率的に処理できます。チュートリアルでは、一括変換、自動化ワークフロー、そして大量のプレゼンテーション処理テクニックをご紹介します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

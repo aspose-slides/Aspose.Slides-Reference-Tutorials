@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer un libro de trabajo externo en diapositivas de Java
-
 
 ## Diapositivas de introducción a la configuración de libros de trabajo externos en Java
 
@@ -127,11 +120,3 @@ Aspose.Slides para Java se actualiza periódicamente para garantizar la compatib
 ### ¿Puedo agregar varios gráficos que hagan referencia al mismo libro de trabajo externo?
 
 Sí, puedes agregar varios gráficos a tu presentación, todos haciendo referencia al mismo libro de trabajo externo. Simplemente repite los pasos de este tutorial para cada gráfico que quieras crear.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

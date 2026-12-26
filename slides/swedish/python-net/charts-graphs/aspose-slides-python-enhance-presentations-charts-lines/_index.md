@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra dina PowerPoint-presentationer: Lägg till diagram och anpassade linjer med Aspose.Slides
 ## Hur man lägger till diagram och anpassade linjer i PowerPoint-presentationer med Aspose.Slides för Python
 Välkommen till den här omfattande guiden där vi utforskar hur du kan förvandla dina PowerPoint-presentationer genom att lägga till diagram och anpassade rader med hjälp av Aspose.Slides för Python. Oavsett om du är dataanalytiker, affärsman eller lärare är det avgörande för effektiv kommunikation att förbättra presentationer med visuella element som diagram. I den här handledningen lär du dig steg-för-steg-processen för att lägga till klustrade kolumndiagram och anpassa dem med ytterligare grafiska funktioner i dina bilder.
@@ -182,11 +177,3 @@ I den här handledningen har vi gått igenom hur man lägger till diagram och an
 - **Ladda ner:** Kom igång med Aspose.Slides via [Python-utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köpa:** Köp en licens för fullständig åtkomst till alla funktioner på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Få tillgång till en begränsad version utan köp via [Gratis provsida](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

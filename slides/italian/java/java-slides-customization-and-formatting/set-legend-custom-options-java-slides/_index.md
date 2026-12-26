@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le opzioni personalizzate della legenda nelle diapositive Java
-
 
 ## Introduzione alle opzioni personalizzate di impostazione della legenda in Java Slides
 
@@ -139,11 +132,3 @@ Per modificare la posizione della legenda, utilizzare `setX` E `setY` metodi del
 ## Posso personalizzare altri attributi della legenda?
 
 Sì, puoi personalizzare vari attributi della legenda, come lo stile del carattere, il bordo, il colore di sfondo e altro ancora. Consulta la documentazione di Aspose.Slides per informazioni dettagliate sulla personalizzazione delle legende.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

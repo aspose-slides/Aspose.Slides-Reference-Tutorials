@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i dostosowywanie wykresów
-
 
 ## Wstęp:
 
@@ -35,11 +28,3 @@ Dowiedz się, jak porównywać slajdy w prezentacjach za pomocą Aspose.Slides d
 Dowiedz się, jak używać Aspose.Slides for .NET do tworzenia dynamicznych prezentacji PowerPoint z podstawowymi symbolami zastępczymi.
 ### [Zarządzanie nagłówkiem i stopką w slajdach](./header-footer-manager/)
 Dowiedz się, jak zarządzać nagłówkami i stopkami w slajdach za pomocą Aspose.Slides dla .NET. Dostosuj swoje prezentacje z łatwością i precyzją.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

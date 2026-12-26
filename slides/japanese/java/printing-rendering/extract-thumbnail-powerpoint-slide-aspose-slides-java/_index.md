@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaとAspose.Slidesを使用してPowerPointスライドのサムネイルを抽出する方法
 
 ## 導入
@@ -168,11 +163,3 @@ A4: Aspose.Slides は主に PPTX などのスライド形式で動作します�
 
 **Q5: 遭遇したらどうすればよいですか？ `MemoryLeakException` 大きなファイルを処理するときは?**
 A5: すべてのリソースが適切に破棄されていることを確認し、JVM に割り当てられたヒープ サイズを増やすことを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

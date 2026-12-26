@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulla gestione delle macro VBA di PowerPoint per Aspose.Slides Python
 
 Padroneggia la gestione delle macro VBA con i nostri tutorial dettagliati su Aspose.Slides per sviluppatori Python. Queste guide complete illustrano come estrarre, conservare, modificare e gestire progetti e macro VBA nelle presentazioni di PowerPoint a livello di codice. Ogni tutorial include esempi di codice Python funzionante per scenari comuni di gestione delle macro, aiutandoti a creare applicazioni in grado di gestire efficacemente presentazioni contenenti codice di automazione, mantenendo al contempo i controlli di sicurezza appropriati.
@@ -35,11 +30,3 @@ Scopri come rimuovere le macro VBA dalle presentazioni di PowerPoint utilizzando
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

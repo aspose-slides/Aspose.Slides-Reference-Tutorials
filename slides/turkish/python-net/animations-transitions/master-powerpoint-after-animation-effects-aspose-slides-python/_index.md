@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Animasyon Sonrası Efektlerde Ustalaşma
 
 ## giriiş
@@ -191,11 +186,3 @@ A1: pip kullanarak kurulum `pip install aspose.slides`.
 
 **S2: Tüm slaytlardaki animasyon efektlerini aynı anda değiştirebilir miyim?**
 C2: Evet, sunumdaki her slaytta yineleme yaparak değişiklikleri birden fazla slayta uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

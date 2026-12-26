@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java ile Metin Yazı Tipi Özelliklerini Ayarlama
 
 ## giriiş
@@ -93,11 +87,3 @@ Evet, PowerPoint şablonlarıyla çalışmak için Aspose.Slides'ı kullanabilir
 Evet, Aspose.Slides sunumların PDF de dahil olmak üzere çeşitli formatlara aktarılmasına olanak tanır.
 ### Aspose.Slides için daha fazla yardım ve desteği nerede bulabilirim?
 Ziyaret etmek [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) Topluluk desteği ve rehberliği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

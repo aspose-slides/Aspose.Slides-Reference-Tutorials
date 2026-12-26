@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java에서 레이아웃 슬라이드 서식 지정 마스터하기
 
 ## 소개
@@ -144,11 +139,3 @@ A5: 방문 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
 - **지원하다**: [커뮤니티 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 탐색하여 Aspose.Slides 기술을 더욱 향상시키고 강력한 기능을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

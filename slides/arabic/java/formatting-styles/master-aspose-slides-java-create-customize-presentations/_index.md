@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء العروض التقديمية وتخصيصها باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 باتباع هذا الدليل، ستتعلم كيفية استخدام Aspose.Slides لجافا لإنشاء عروض PowerPoint التقديمية وتخصيصها برمجيًا. هذا النهج لا يوفر الوقت فحسب، بل يعزز أيضًا الاتساق بين مستندات الأعمال. استكشف المزيد من خلال التعمق في ميزات أخرى لمكتبة Aspose.Slides، مثل إضافة الرسوم المتحركة أو استيراد البيانات من مصادر خارجية.
 
 للحصول على موارد إضافية، راجع [توثيق Aspose.Slides لـ Java](https://docs.aspose.com/slides/java/) وفكر في الانضمام إلى منتديات مجتمعهم للتواصل مع المطورين الآخرين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

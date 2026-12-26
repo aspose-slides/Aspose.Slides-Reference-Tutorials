@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Thumbnail dengan Faktor Skala untuk Bentuk di Aspose.Slides
 
 ## Perkenalan
@@ -63,11 +57,3 @@ Anda dapat memperoleh lisensi sementara untuk Aspose.Slides dengan mengunjungi [
 Untuk pertanyaan atau bantuan apa pun, jangan ragu untuk mengunjungi forum dukungan Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Q5: Dapatkah saya membeli Aspose.Slides untuk .NET?
 Tentu saja! Untuk membeli Aspose.Slides untuk .NET, silakan kunjungi halaman pembelian [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

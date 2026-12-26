@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenciamento e Formatação
-
 
 ## Introdução
 
@@ -39,11 +32,3 @@ Aprenda a usar o Licenciamento Medido de forma eficiente com o Aspose.Slides par
 Aprenda a aprimorar visuais de gráficos com o Aspose.Slides para .NET. Adicione cores dinâmicas aos pontos de dados para apresentações mais impactantes.
 ### [Adicionar barras de erro personalizadas ao gráfico](./add-custom-error/)
 Aprenda a adicionar barras de erro personalizadas a gráficos usando o Aspose.Slides para .NET. Crie, estilize e personalize barras de erro para uma visualização de dados precisa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

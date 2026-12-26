@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor PowerPoint ke PDF dengan Aspose.Slides untuk .NET: Panduan Kepatuhan yang Komprehensif
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Pastikan jalurnya absolut selama pengembangan dan periksa kesalahan ketik atau m
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Siap untuk meningkatkan keterampilan pemrosesan dokumen Anda ke tingkat berikutnya? Cobalah menerapkan solusi ini hari ini dan lihat bagaimana solusi ini dapat meningkatkan kemampuan kepatuhan proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

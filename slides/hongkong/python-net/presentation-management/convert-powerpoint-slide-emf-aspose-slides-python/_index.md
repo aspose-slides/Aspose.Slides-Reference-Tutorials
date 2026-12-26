@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 將 PowerPoint 投影片轉換為 EMF 格式
 
 ## 介紹
@@ -138,11 +133,3 @@ Aspose.Slides 支援多種格式；參考他們的 [文件](https://reference.as
 - **免費試用和授權**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 踏上 Aspose.Slides for Python 之旅，立即釋放文件轉換的新潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

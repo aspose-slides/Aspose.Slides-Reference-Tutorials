@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에 화살표 모양 선 추가
 
 ## 소개
@@ -84,11 +78,3 @@ Aspose.Slides for Java는 다양한 버전의 PowerPoint와의 호환성을 지�
 선적 서류 비치: [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 다운로드: [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 지원하다: [Aspose.Slides for Java 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

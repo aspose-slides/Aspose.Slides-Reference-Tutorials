@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-automatisering onder de knie krijgen met Aspose.Slides Java
 
 ## Invoering
@@ -232,11 +227,3 @@ Probeer deze technieken toe te passen in een echt project of verken meer geavanc
 
 **Vraag 5:** Is het mogelijk om dia-overgangen te automatiseren met Aspose.Slides Java?
 - **A:** Ja, u kunt diaovergangen programmatisch instellen en automatiseren met behulp van de functies van Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

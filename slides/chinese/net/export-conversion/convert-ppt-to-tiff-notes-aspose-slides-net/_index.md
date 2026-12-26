@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将 PowerPoint PPT 转换为带注释的 TIFF
 
 ## 介绍
@@ -141,11 +136,3 @@ pres.Save(outputDir + "/TestNotes_out.tiff", SaveFormat.Tiff, opts);
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够顺利使用 Aspose.Slides for .NET 高效地管理和分发演示文稿。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat přechodovou výplň na tvary pomocí Aspose.Slides v Javě
 Vytváření vizuálně poutavých prezentací je nezbytné, ať už prezentujete nápad nebo prezentujete svou práci. Jedním ze způsobů, jak vylepšit snímky v PowerPointu, je použití přechodových výplní na tvary. V tomto tutoriálu se ponoříme do toho, jak můžete pomocí knihovny Aspose.Slides pro Javu použít úžasnou přechodovou výplň na eliptický tvar v prezentaci v PowerPointu.
 
@@ -168,11 +163,3 @@ A5: Oslovte prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c
 - **Dokumentace:** Více informací o funkcích Aspose.Slides naleznete na [Dokumentace Aspose](https://reference.aspose.com/slides/java/).
 - **Stáhnout:** Získejte nejnovější verzi z [Vydání](https://releases.aspose.com/slides/java/).
 - **Zakoupení licence:** Kupte si licenci pro komerční použití na [Nákupní stránka společnosti Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

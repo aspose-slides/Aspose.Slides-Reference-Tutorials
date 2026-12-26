@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeffekter och manipulation i bilder
-
 
 ## Introduktion
 
@@ -71,11 +64,3 @@ Lär dig hur du förbättrar dina presentationsbilder genom att justera vinklarn
 Förbättra dina presentationsfärdigheter genom att lära dig hur du kopplar ihop former med hjälp av kopplingar i presentationsbilder med Aspose.Slides. Förhöj din visuella berättandeprocess idag!
 ### [Anslutande form med hjälp av kopplingsplats i presentationsbilder med Aspose.Slides](./connecting-shape-using-connection-site/)
 Förbättra dina presentationsfärdigheter genom att lära dig hur du kopplar ihop former med hjälp av kopplingssidor i presentationsbilder med Aspose.Slides. Följ vår detaljerade guide och kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

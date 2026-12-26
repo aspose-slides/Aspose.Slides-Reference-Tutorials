@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till noder på en specifik position i SmartArt med hjälp av Java
 
 ## Introduktion
@@ -78,11 +72,3 @@ Ja, du kan anpassa utseendet på noder, inklusive deras storlek, färg och stil.
 Ja, Aspose.Slides tillhandahåller bibliotek för flera programmeringsspråk, inklusive .NET och Python.
 ### Finns det en testversion tillgänglig för Aspose.Slides?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

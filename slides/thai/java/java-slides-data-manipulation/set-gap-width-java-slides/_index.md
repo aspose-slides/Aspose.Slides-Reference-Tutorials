@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความกว้างช่องว่างใน Java Slides
-
 
 ## บทนำเกี่ยวกับการตั้งค่าความกว้างช่องว่างใน Aspose.Slides สำหรับ Java
 
@@ -166,11 +159,3 @@ presentation.save(dataDir + "GapWidth_out.pptx", SaveFormat.Pptx);
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและแหล่งข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ [เว็บไซต์อาโพส](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

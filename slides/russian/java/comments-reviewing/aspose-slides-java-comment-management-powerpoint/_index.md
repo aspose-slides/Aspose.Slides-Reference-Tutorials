@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления комментариями в PowerPoint с помощью Aspose.Slides Java
 
 **Эффективное добавление и удаление родительских комментариев в презентациях PowerPoint с помощью Aspose.Slides Java**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - Посетите [Форум Aspose](https://forum.aspose.com/c/slides/11) для получения поддержки сообщества или обратитесь в службу поддержки клиентов для получения дополнительной помощи.
 
 ## Ресурсы
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET용 PowerPoint 애니메이션 및 전환 튜토리얼
 
 애니메이션 튜토리얼은 Aspose.Slides for .NET을 사용하여 역동적인 프레젠테이션을 만드는 방법을 보여줍니다. 이 상세한 가이드에서는 슬라이드 전환 구현, 등장 및 퇴장 효과 적용, 사용자 지정 애니메이션 시퀀스 생성, 그리고 프로그래밍 방식으로 타이밍 및 트리거 제어 방법을 다룹니다. 각 튜토리얼에는 일반적인 애니메이션 시나리오에 대한 C# 코드 예제가 포함되어 있어 전문적인 모션 효과를 적용하여 매력적이고 인터랙티브한 PowerPoint 프레젠테이션을 제작하는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -71,11 +66,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 동적 �
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

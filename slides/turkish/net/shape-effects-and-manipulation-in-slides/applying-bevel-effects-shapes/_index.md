@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Bevel Efektlerinde Ustalaşma - Adım Adım Eğitim
 
 ## giriiş
@@ -83,11 +77,3 @@ Evet, Aspose.Slides en son .NET framework'leriyle uyumluluğu sağlamak için d�
 Çok yaygın olmasa da, benzer bir etki elde etmek için birden fazla şekli üst üste yerleştirmeyi veya eğim özelliklerini değiştirmeyi deneyebilirsiniz.
 ### 5. Aspose.Slides'ta başka 3D efektler mevcut mu?
 Kesinlikle! Aspose.Slides sunum öğelerinize derinlik ve gerçekçilik katmak için çeşitli 3D efektler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

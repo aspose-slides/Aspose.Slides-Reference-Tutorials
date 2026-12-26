@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและเพิ่มรูปร่างลงในสไลด์โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -30,7 +25,6 @@
 ### ไลบรารีและการอ้างอิงที่จำเป็น
 - **Aspose.Slides สำหรับ Java** ไลบรารีเวอร์ชัน 25.4 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - JDK 16 ติดตั้งอยู่บนเครื่องของคุณแล้ว
 
@@ -162,11 +156,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Slides
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณมีเครื่องมือและความรู้แล้ว ถึงเวลาสร้างการนำเสนอแบบไดนามิกด้วย Aspose.Slides สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

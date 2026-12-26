@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ आकार भरने में महारत हासिल करें
 
 ## परिचय
@@ -157,11 +152,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **सहायता**: [Aspose स्लाइड्स फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.Slides का उपयोग करके अपनी प्रस्तुतियों को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Notlarla Slayt Küçük Resimleri Oluşturun
 ## Baskı ve Render
 ### Adım Adım Bir Kılavuz
@@ -159,11 +154,3 @@ Artık, notlarla slayt küçük resimleri oluşturmak ve varsayılan yazı tiple
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Java projelerinizde Aspose.Slides'ı uygulamaya başladığınızda daha detaylı bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αλλαγή μεγέθους PowerPoint σε A4 χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 
 5. **Πώς μπορώ να το ενσωματώσω αυτό με άλλα συστήματα;**
    - Χρησιμοποιήστε τις δυνατότητες διαλειτουργικότητας του .NET ή τα REST API για να συνδεθείτε με εξωτερικές υπηρεσίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

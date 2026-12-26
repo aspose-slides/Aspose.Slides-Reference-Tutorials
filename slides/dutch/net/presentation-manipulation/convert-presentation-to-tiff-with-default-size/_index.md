@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar TIFF met standaardgrootte
-
 
 ## Invoering
 
@@ -94,11 +87,3 @@ Absoluut! Aspose.Slides voor .NET biedt een breed scala aan opties voor het aanp
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?
 
 Voor uitgebreide documentatie en voorbeelden, bezoek de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

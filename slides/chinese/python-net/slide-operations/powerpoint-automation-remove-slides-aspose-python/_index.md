@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自动删除 PowerPoint 幻灯片
 
 ## 介绍
@@ -136,11 +131,3 @@ current_presentation.save(output_directory + "modified-presentation.pptx", slide
 - 免费试用： [从这里开始](https://releases.aspose.com/slides/python-net/)
 - 临时执照： [获取您的许可证](https://purchase.aspose.com/temporary-license/)
 - 支持论坛： [Aspose 社区](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

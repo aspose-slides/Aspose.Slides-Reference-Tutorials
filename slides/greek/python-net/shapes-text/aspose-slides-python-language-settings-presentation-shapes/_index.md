@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός γλώσσας σε σχήματα PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 ## Εισαγωγή
 Έχετε κουραστεί να προσαρμόζετε χειροκίνητα τις ρυθμίσεις γλώσσας για κείμενο μέσα σε σχήματα του PowerPoint; Είτε εργάζεστε σε διεθνείς παρουσιάσεις είτε χρειάζεστε συνεπή ορθογραφικό έλεγχο σε διαφορετικές γλώσσες, η αυτοματοποίηση αυτής της διαδικασίας μπορεί να εξοικονομήσει χρόνο και να βελτιώσει την ακρίβεια. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να ορίσετε τη γλώσσα της παρουσίασης και να διαμορφώσετε το κείμενο χρησιμοποιώντας το Aspose.Slides Python, μια ισχυρή βιβλιοθήκη που απλοποιεί τη διαχείριση αρχείων PowerPoint μέσω προγραμματισμού.
@@ -137,11 +132,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose](https://referenc
 - **Αγορά & Δωρεάν Δοκιμή:** Σκεφτείτε μια συνδρομή για πλήρη πρόσβαση ή ξεκινήστε με μια δωρεάν δοκιμή από [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή άδεια μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

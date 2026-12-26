@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Kamera Etkili Verilerini Alın
 
 ## giriiş
@@ -78,11 +72,3 @@ Destek alabilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11
 Evet, ticari lisanslar satın alınabilir [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java'nın belgelerini nerede bulabilirim?
 Belgeler mevcuttur [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

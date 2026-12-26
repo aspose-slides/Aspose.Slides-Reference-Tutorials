@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงสไลด์โดยใช้ดัชนีแบบลำดับ
-
 
 ## การแนะนำการเข้าถึงสไลด์โดยใช้ดัชนีแบบต่อเนื่อง
 
@@ -94,11 +87,3 @@ Aspose.Slides สำหรับ .NET มีฟังก์ชันการท
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับการทำงานอัตโนมัติของ PowerPoint โดยใช้ Aspose.Slides ได้อย่างไร
 
 หากต้องการเรียนรู้เพิ่มเติมเกี่ยวกับการทำงานอัตโนมัติของ PowerPoint โดยใช้ Aspose.Slides คุณสามารถสำรวจเอกสารรายละเอียดและตัวอย่างโค้ดที่มีอยู่บน [เอกสารประกอบ](https://reference.aspose.com/slides/net/) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

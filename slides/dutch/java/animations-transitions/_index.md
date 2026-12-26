@@ -67,10 +67,6 @@ url: /nl/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak typewriter-tekstanimatie en stel zoomniveau in Java
 
 Als je programmatisch opvallende typewriter‑stijl tekst‑effecten wilt toevoegen **en** het weergave‑zoom van een PowerPoint‑bestand wilt regelen, ben je op de juiste tutorial beland. In deze gids lopen we stap voor stap door hoe Aspose.Slides for Java je in staat stelt tekst letter‑voor‑letter te animeren, het zoomniveau per dia aan te passen, en die acties te koppelen met vloeiende dia‑overgangen — allemaal zonder PowerPoint handmatig te openen.
@@ -256,11 +252,3 @@ A: Je kunt de geanimeerde dia renderen naar een reeks afbeeldingen met `Presenta
 - [Hoe tekst per letter animeren in Java met Aspose.Slides – Een volledige gids](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Zoomniveaus instellen PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Geavanceerde dia‑animaties Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

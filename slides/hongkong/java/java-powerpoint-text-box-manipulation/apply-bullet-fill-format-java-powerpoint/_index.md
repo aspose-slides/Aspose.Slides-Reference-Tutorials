@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中有效套用項目符號填色格式
 
 ## 介紹
@@ -98,11 +92,3 @@ if (bulletFormatEffective.getType() != BulletType.None) {
 是的，Aspose.Slides for Java 提供基於雲端的整合 API。
 ### 我可以在購買之前試用 Aspose.Slides for Java 嗎？
 是的，你可以從 [免費試用](https://releases.aspose.com/) 來評估其特徵。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

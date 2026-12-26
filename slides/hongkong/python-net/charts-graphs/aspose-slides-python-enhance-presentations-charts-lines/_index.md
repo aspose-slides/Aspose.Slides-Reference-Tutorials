@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增強您的 PowerPoint 簡報：使用 Aspose.Slides 新增圖表和自訂線條
 ## 如何使用 Aspose.Slides for Python 為 PowerPoint 簡報新增圖表和自訂線條
 歡迎閱讀本綜合指南，我們將探討如何使用 Aspose.Slides for Python 新增圖表和自訂線條來轉換您的 PowerPoint 簡報。無論您是數據分析師、商業專業人士還是教育工作者，使用圖表等視覺元素增強簡報對於有效溝通都至關重要。在本教程中，您將學習逐步添加簇狀長條圖並使用幻燈片中的其他圖形功能對其進行自訂的過程。
@@ -182,11 +177,3 @@ add_custom_lines_to_chart()
 - **下載：** 透過以下方式開始使用 Aspose.Slides [Python 版本](https://releases。aspose.com/slides/python-net/).
 - **購買：** 購買許可證即可完全存取所有功能 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用：** 無需購買即可訪問有限版本 [免費試用頁面](https://releases。aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

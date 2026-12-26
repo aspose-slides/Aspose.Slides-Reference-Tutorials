@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的结束段落属性
 
 ## 介绍
@@ -93,11 +87,3 @@ if (pres != null) {
 是的，您可以通过 Aspose.Slides API 向幻灯片添加动画和过渡。
 ### 如果我遇到问题或有疑问，我可以在哪里找到支持？
 您可以访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 以获得支持和社区讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

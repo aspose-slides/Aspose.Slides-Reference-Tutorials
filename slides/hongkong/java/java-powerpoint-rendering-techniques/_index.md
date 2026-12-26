@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 渲染技術
-
 
 ## 介紹
 
@@ -46,11 +39,3 @@ PowerPoint 中的註釋可以提供有價值的背景和回饋，使協作更有
 了解如何使用 Aspose.Slides for Java 輕鬆地在 PowerPoint 簡報中呈現表情符號。透過富有表現力的視覺效果增強參與度。
 ### [PowerPoint 中的渲染選項](./render-options-powerpoint/)
 了解如何使用 Aspose.Slides for Java 操作 PowerPoint 簡報中的渲染選項。自訂投影片以獲得最佳視覺效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

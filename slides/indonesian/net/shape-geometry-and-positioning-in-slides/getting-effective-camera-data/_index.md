@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Ekstraksi Data Kamera yang Efektif dengan Aspose.Slides
 
 ## Perkenalan
@@ -76,11 +70,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Lisensi sementara dapat diperoleh [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat membeli Aspose.Slides untuk .NET?
 Untuk membeli Aspose.Slides, kunjungi [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

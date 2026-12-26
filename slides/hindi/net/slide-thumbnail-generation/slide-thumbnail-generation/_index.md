@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्लाइड थंबनेल जनरेशन
-
 
 यदि आप Aspose.Slides का उपयोग करके अपने .NET अनुप्रयोगों में स्लाइड थंबनेल बनाना चाहते हैं, तो आप सही जगह पर हैं। स्लाइड थंबनेल बनाना विभिन्न परिदृश्यों में एक मूल्यवान सुविधा हो सकती है, जैसे कि कस्टम पावरपॉइंट व्यूअर बनाना या प्रस्तुतियों का छवि पूर्वावलोकन बनाना। इस व्यापक गाइड में, हम आपको चरण दर चरण प्रक्रिया से अवगत कराएँगे। हम पूर्वापेक्षाएँ, नामस्थान आयात करना, और प्रत्येक उदाहरण को कई चरणों में विभाजित करना शामिल करेंगे, जिससे आपके लिए स्लाइड थंबनेल निर्माण को सहजता से लागू करना आसान हो जाएगा।
 
@@ -119,11 +112,3 @@ A: .NET के लिए Aspose.Slides PNG, JPEG, और BMP सहित वि
 उत्तर: हां, Aspose.Slides व्यक्तिगत और व्यावसायिक दोनों अनुप्रयोगों के लिए एक मजबूत समाधान है। आप Aspose वेबसाइट पर लाइसेंसिंग विवरण पा सकते हैं।
 
 अधिक सहायता या प्रश्नों के लिए कृपया यहां जाएं [Aspose.Slides समर्थन फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

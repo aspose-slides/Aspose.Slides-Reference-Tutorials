@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 그림 글머리 기호를 사용하는 방법
 
 ## 소개
@@ -176,11 +171,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 더욱 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 이러한 기술을 구현하고 프레젠테이션 기술을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

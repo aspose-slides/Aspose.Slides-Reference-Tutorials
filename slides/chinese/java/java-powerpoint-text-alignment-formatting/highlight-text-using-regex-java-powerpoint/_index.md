@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中使用正则表达式突出显示文本
 
 ## 介绍
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 当然，它提供了除突出显示之外的广泛的文本处理功能，包括字体样式、对齐等。
 ### 我可以在购买之前试用 Aspose.Slides for Java 吗？
 是的，你可以从 [免费试用](https://releases.aspose.com/) 来评估其能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

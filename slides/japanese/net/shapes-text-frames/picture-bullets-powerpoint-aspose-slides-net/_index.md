@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使って PowerPoint で画像の箇条書きを使用する方法
 
 ## 導入
@@ -176,11 +171,3 @@ Aspose.Slides for .NET を使って、画像付きの箇条書きを追加する
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使用してこれらのテクニックを実装し、プレゼンテーション スキルを次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

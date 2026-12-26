@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie-eigenschappen bijwerken in Java-dia's
-
 
 ## Inleiding tot het bijwerken van presentatie-eigenschappen in Java-dia's
 
@@ -120,11 +113,3 @@ Ja, Aspose.Slides voor Java kan worden gebruikt voor zowel persoonlijke als comm
 ### Hoe krijg ik toegang tot de documentatie voor Aspose.Slides voor Java?
 
 U kunt de documentatie voor Aspose.Slides voor Java openen via de volgende link: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

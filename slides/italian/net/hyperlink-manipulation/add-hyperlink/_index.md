@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di collegamenti ipertestuali alle diapositive in .NET utilizzando Aspose.Slides
-
 
 Nel mondo delle presentazioni digitali, l'interattività è fondamentale. L'aggiunta di collegamenti ipertestuali alle diapositive può rendere la presentazione più coinvolgente e informativa. Aspose.Slides per .NET è una potente libreria che consente di creare, modificare e manipolare le presentazioni di PowerPoint a livello di codice. In questo tutorial, vi mostreremo come aggiungere collegamenti ipertestuali alle diapositive utilizzando Aspose.Slides per .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides offre un'ampia gamma di funzionalità interattive, tra cui pulsant
 ### 5. Aspose.Slides è disponibile per altri linguaggi di programmazione?
 
 Sì, Aspose.Slides è disponibile per vari linguaggi di programmazione, tra cui Java e Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

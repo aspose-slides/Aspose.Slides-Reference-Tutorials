@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de gestion de diapositives PowerPoint pour Aspose.Slides Java
 
 Maîtrisez la manipulation des diapositives grâce à nos tutoriels Java détaillés Aspose.Slides. Ces guides pas à pas expliquent comment créer des diapositives, copier des diapositives entre présentations, gérer la mise en page et les diapositives principales, et organiser vos présentations PowerPoint par programmation. Chaque tutoriel comprend des exemples de code Java fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications gérant efficacement des présentations multidiapositives avec un code clair et maintenable.
@@ -86,11 +81,3 @@ Apprenez à automatiser et à optimiser votre processus de création de présent
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

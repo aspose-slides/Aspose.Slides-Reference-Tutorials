@@ -67,11 +67,6 @@ url: /hi/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint चार्ट लेआउट बनाएं
 
 एक **PowerPoint चार्ट बनाएं** जो पेशेवर दिखे और आपके डेटा की कहानी से मेल खाए, मैन्युअल रूप से करने पर समय‑साध्य हो सकता है। **Aspose.Slides for Java** के साथ, आप प्रोग्रामेटिक रूप से चार्ट लेआउट जेनरेट और वैलिडेट कर सकते हैं, जिससे बड़े स्लाइड डेक्स में स्थिरता सुनिश्चित होती है। यह ट्यूटोरियल आपको पूरी प्रक्रिया से गुजराता है—लाइब्रेरी सेटअप से लेकर क्लस्टर्ड कॉलम चार्ट जोड़ने, उसके लेआउट को वैलिडेट करने, और फाइन‑ट्यून पोजिशनिंग के लिए प्लॉट‑एरिया डाइमेंशन निकालने तक।
@@ -259,12 +254,3 @@ double h = chart.getPlotArea().getActualHeight();
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to add clustered column chart in PowerPoint using Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animate Charts PowerPoint Using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

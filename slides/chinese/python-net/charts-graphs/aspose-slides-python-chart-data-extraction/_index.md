@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自动提取 PowerPoint 图表数据
 
 ## 介绍
@@ -176,11 +171,3 @@ A5：检查您的演示结构，确保所有依赖项都正确安装，并参考
 - **免费试用**：从免费试用开始探索功能。
 - **临时执照**：获取临时许可证以解锁所有功能。
 - **支持**：访问 Aspose 社区论坛寻求支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

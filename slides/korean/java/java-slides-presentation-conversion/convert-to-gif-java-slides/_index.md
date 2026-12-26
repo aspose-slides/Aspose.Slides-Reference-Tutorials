@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 GIF로 변환
-
 
 ## Java Slides에서 GIF로 변환하는 방법 소개
 
@@ -119,11 +112,3 @@ try {
 ### Java용 Aspose.Slides 라이브러리에 어디서 액세스할 수 있나요?
 
 Aspose 웹사이트에서 Aspose.Slides for Java를 다운로드할 수 있습니다. [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

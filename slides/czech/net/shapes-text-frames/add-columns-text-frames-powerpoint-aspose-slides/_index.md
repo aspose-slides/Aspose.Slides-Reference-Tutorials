@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat sloupce do textových rámců v PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Uspořádání obsahu do sloupců v rámci tvaru v PowerPointu může výrazně vylepšit vaše prezentace. Tento tutoriál vás provede přidáváním sloupců do textových rámců pomocí Aspose.Slides pro .NET, čímž se zlepší jak estetika, tak efektivita pracovního postupu.
@@ -130,11 +125,3 @@ Zkuste implementovat tyto kroky a experimentujte s různými konfiguracemi. Neza
 - [Zakoupit licence](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/net/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

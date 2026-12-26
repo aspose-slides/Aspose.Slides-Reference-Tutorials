@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj konwersję PowerPoint do HTML z osadzonymi czcionkami przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć te rozwiązania
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Przekształć swoje doświadczenie udostępniania prezentacji dzięki Aspose.Slides .NET i dostarczaj spójne, wysokiej jakości treści na wszystkich platformach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać obrazy wykresów za pomocą Aspose.Slides w Pythonie: przewodnik krok po kroku
 
 ## Wstęp
@@ -174,11 +169,3 @@ A5: Aspose.Slides obsługuje eksportowanie prezentacji w różnych formatach, ta
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides dla Pythona](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Strona wydań](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

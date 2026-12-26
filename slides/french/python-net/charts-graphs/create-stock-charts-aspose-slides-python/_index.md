@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des graphiques boursiers avec Aspose.Slides en Python
 
 Dans un monde où les données sont omniprésentes, la visualisation des informations financières est essentielle pour prendre des décisions éclairées. Qu'il s'agisse de présenter des opportunités d'investissement ou d'analyser les tendances du marché, les graphiques boursiers offrent un moyen clair et concis de représenter des ensembles de données complexes. Ce guide étape par étape vous aidera à créer un graphique boursier à l'aide de la puissante bibliothèque Aspose.Slides en Python.
@@ -162,11 +157,3 @@ Créer des graphiques boursiers avec Aspose.Slides pour Python est une méthode 
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

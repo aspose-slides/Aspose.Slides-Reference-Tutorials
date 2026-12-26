@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső munkafüzet beállítása a diagramadatok frissítésével Java diákban
-
 
 ## Bevezetés a külső munkafüzet beállításához a diagramadatok frissítésével Java Slides-ben
 
@@ -107,11 +100,3 @@ Igen, testreszabhatja a diagram megjelenését, beleértve a címét, címkéit,
 ### Hol találok további dokumentációt és forrásokat az Aspose.Slides for Java-hoz?
 
 Részletes dokumentációért és további forrásokért látogassa meg az Aspose.Slides Java-hoz készült dokumentációját a következő címen: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

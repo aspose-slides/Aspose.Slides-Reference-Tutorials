@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in bildstorlek med Aspose.Slides för .NET: En komplett guide
 
 ## Introduktion
@@ -175,11 +170,3 @@ Utforska vidare med dessa resurser:
 - **Ladda ner**: [Senaste utgåvorna av Aspose.Slides för .NET](https://releases.aspose.com/slides/net/)
 - **Köp och licensiering**: [Köp eller få en tillfällig licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Börja med en gratis värdering](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

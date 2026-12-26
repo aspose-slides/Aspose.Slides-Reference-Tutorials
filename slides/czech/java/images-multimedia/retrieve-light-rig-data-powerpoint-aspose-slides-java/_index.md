@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst data o světelné soupravě ze snímku v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -154,11 +149,3 @@ Naučili jste se, jak načíst data o efektivitě světelné techniky z PowerPoi
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

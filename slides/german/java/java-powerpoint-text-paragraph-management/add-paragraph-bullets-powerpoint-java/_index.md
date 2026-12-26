@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Absatzaufzählungszeichen in PowerPoint mit Java
 
 ## Einführung
@@ -97,11 +91,3 @@ Ja, Sie können programmgesteuert einzigartige Aufzählungszeichenstile auf vers
 Ja, Aspose.Slides unterstützt Java 11 und höhere Versionen.
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Besuchen [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

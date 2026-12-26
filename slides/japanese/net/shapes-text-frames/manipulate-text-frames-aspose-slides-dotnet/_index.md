@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint のテキスト フレーム操作の習得
 ## 導入
 PowerPointプレゼンテーション内のテキストフレームをプログラムで調整するのに苦労したことはありませんか？レポート作成の自動化やテンプレートのカスタマイズなど、プレゼンテーションを操作することで時間を節約し、効率を高めることができます。このチュートリアルでは、 **Aspose.Slides .NET 版** PowerPoint ファイルを読み込み、テキスト フレームのプロパティをシームレスに調整します。
@@ -120,11 +115,3 @@ Aspose.Slides のパフォーマンスを最適化するには:
 - **無料トライアル**： [無料トライアルを開始](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

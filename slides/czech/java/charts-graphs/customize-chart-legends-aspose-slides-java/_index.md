@@ -70,11 +70,6 @@ url: /cs/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit barvu písma legendy v Aspose.Slides pro Java
 
 ## Úvod
@@ -258,12 +253,3 @@ A: Graf může mít až 256 položek legendy, omezeno pouze počtem datových s�
 - [Vylepšení PowerPoint grafů: Přizpůsobení písma a os s Aspose.Slides pro Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides pro Java: Průvodce dynamickými textovými rámy a přizpůsobením písma](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Animace grafů v PowerPointu pomocí Aspose.Slides pro Java – krok za krokem průvodce](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

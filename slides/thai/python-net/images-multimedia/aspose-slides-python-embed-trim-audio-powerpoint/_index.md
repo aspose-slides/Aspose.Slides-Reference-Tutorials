@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังและตัดแต่งเสียงใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -149,11 +144,3 @@ current_pres = slides.Presentation()
   - ใบอนุญาตชั่วคราว: [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เริ่มต้นการเดินทางของคุณในการสร้างงานนำเสนอที่เต็มไปด้วยมัลติมีเดียและไดนามิกด้วย Aspose.Slides Python วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

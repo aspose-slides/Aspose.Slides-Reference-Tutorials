@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace mřížek PowerPointu pomocí Aspose.Slides v Pythonu: Podrobný návod
 ## Zavedení
 Chcete se osvobodit od omezení výchozího rozestupu v slidech PowerPointu? Dosažení optimálních vlastností mřížky může výrazně vylepšit vaše prezentace, učinit je působivějšími a profesionálnějšími. Tento tutoriál vás provede optimalizací vlastností mřížky snímků pomocí Aspose.Slides pro Python.
@@ -120,11 +115,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto techniky a uvidíte transform
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 Využijte tyto zdroje ke zlepšení svého zvládnutí prezentací v PowerPointu s Aspose.Slides v Pythonu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

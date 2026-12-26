@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaforma-észlelés elsajátítása: Alakzatok keresése alternatív szöveg alapján az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ V: A zökkenőmentes integráció érdekében érdemes lehet olyan API-kat vagy 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/net/)
 
 Ezen készségek elsajátításával jelentősen javíthatod dokumentumkezelési képességeidet az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

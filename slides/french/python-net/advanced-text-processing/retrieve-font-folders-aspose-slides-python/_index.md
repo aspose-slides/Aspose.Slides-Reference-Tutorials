@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des dossiers de polices en Python avec Aspose.Slides : guide complet
 
 ## Introduction
@@ -144,11 +139,3 @@ Dans ce tutoriel, nous avons expliqué comment récupérer des dossiers de polic
 - **Soutien**: [Rejoignez le forum Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez bien équipé pour gérer efficacement vos répertoires de polices avec Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

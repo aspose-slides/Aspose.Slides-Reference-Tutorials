@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके मूल फ़ॉन्ट के साथ PowerPoint प्रस्तुतियों को HTML में कैसे परिवर्तित करें
 
 ## परिचय
@@ -153,11 +148,3 @@ Aspose.Slides की अधिक उन्नत सुविधाओं क�
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

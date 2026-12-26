@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استرداد كافة الشرائح داخل العرض التقديمي
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -147,11 +140,3 @@ Install-Package Aspose.Slides
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ .NET؟
 
 لمزيد من المعلومات التفصيلية ومراجع واجهة برمجة التطبيقات وأمثلة التعليمات البرمجية، يمكنك زيارة [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

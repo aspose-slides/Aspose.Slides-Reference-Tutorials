@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Rotasi 3D di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Siap untuk mulai berkreasi? Terapkan teknik-teknik ini dalam presentasi Anda ber
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang memukau secara visual dengan Aspose.Slides Python hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

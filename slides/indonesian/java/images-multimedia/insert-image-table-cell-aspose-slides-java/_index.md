@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Gambar ke Dalam Sel Tabel Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -175,11 +170,3 @@ A4: Tidak ada batasan khusus, tetapi perhatikan implikasi kinerja dengan present
 
 **Q5: Bagaimana saya bisa mendapatkan dukungan jika saya mengalami masalah?**
 A5: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

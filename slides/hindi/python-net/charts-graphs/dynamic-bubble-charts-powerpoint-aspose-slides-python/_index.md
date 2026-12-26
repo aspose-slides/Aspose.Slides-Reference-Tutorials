@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आश्चर्यजनक गतिशील बबल चार्ट बनाएं
 
 ## परिचय
@@ -171,11 +166,3 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, अब आप आकर्षक गतिशील बबल चार्ट बनाने में सक्षम हैं जो आपके डेटा प्रस्तुतीकरण को बेहतर बनाते हैं। चार्टिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

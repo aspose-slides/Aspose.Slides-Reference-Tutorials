@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد مجلدات الخطوط في Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -155,11 +150,3 @@ string[] fontFolders = FontsLoader.GetFontFolders();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإدارة مجلدات الخطوط باستخدام Aspose.Slides لـ .NET بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

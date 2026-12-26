@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dziura w wykresie pierścieniowym w slajdach Java
-
 
 ## Wprowadzenie do wykresu pierścieniowego z dziurą w slajdach Java
 
@@ -102,11 +95,3 @@ Tak, możesz dodawać etykiety do segmentów wykresu pierścieniowego za pomocą
 ### Czy można dodać tytuł do wykresu?
 
 Oczywiście! Możesz dodać tytuł do wykresu za pomocą `setTitle` metoda na `IChart` obiekt i podając żądany tekst tytułu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

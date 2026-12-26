@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить перекрытие рядов диаграмм в Aspose.Slides для .NET
 
 ## Введение
@@ -175,11 +170,3 @@ presentation.Save(dataDir + "SetChartSeriesOverlap.pptx", SaveFormat.Pptx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Это всеобъемлющее руководство должно помочь вам эффективно управлять наложением рядов диаграмм в ваших презентациях с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

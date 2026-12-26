@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi SVG ke Bentuk di Aspose.Slides Java: Panduan Lengkap
 ## Perkenalan
 Apakah Anda ingin menyempurnakan presentasi Anda dengan mengintegrasikan gambar SVG sebagai kelompok bentuk yang dapat diedit? Dengan Aspose.Slides untuk Java, Anda dapat dengan mudah mengubah grafik SVG yang kompleks menjadi kelompok bentuk yang fleksibel. Panduan ini akan memandu Anda mengonversi gambar SVG menjadi koleksi bentuk dalam aplikasi presentasi berbasis Java.
@@ -146,11 +141,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengonversi gambar SVG
 - **Uji Coba Gratis:** [Coba Versi Gratisnya](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

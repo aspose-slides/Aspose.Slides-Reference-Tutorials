@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động thay thế phông chữ trong PowerPoint với Aspose.Slides cho Python
 ## Cách thay thế phông chữ trong tệp PowerPoint bằng Aspose.Slides cho Python
 ### Giới thiệu
@@ -122,11 +117,3 @@ Hãy thử nghiệm các tính năng khác của Aspose.Slides để nâng cao h
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng của bạn với Aspose.Slides for Python. Nếu bạn gặp sự cố, hãy [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) là nơi tuyệt vời để tìm kiếm sự trợ giúp. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

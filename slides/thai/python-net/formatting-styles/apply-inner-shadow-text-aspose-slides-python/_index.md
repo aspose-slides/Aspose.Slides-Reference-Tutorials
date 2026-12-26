@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้เอฟเฟกต์เงาภายในกับข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -143,11 +138,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 - **ทดลองใช้งานฟรี**:ลองใช้งานรุ่นทดลองใช้งานฟรีโดยดาวน์โหลดจาก [การเปิดตัว Aspose](https://releases.aspose.com/slides/python-net/)
 
 ตอนนี้คุณได้รับความรู้ดังกล่าวแล้ว เริ่มทดลองใช้ Aspose.Slides สำหรับ Python เพื่อสร้างงานนำเสนอ PowerPoint ที่สวยงามได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

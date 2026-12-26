@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint με βελτιωμένα emoji σε PDF χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -147,11 +142,3 @@ def render_emoji_to_pdf():
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για περισσότερες πληροφορίες και υποστήριξη σε βάθος. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

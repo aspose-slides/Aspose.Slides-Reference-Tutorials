@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تصور البيانات: إنشاء مخطط فقاعي مع أشرطة الخطأ باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -216,11 +211,3 @@ finally
 باتباع هذا الدليل، ستتعلم كيفية إنشاء وتخصيص مخطط فقاعي مع أشرطة أخطاء في PowerPoint باستخدام Aspose.Slides وC#. ستعزز هذه المهارة قدرتك على عرض البيانات بفعالية، مما يجعل عروضك التقديمية أكثر إفادة وتفاعلية. استكشف المزيد من خلال تجربة أنواع مختلفة من المخططات وخيارات التخصيص التي توفرها مكتبة Aspose.Slides.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

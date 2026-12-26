@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Aan de slag-zelfstudies voor .NET-ontwikkelaars
 
 Begin uw reis met deze essentiële Aspose.Slides-tutorials die u begeleiden bij de installatie, licentieconfiguratie en het maken van uw eerste PowerPoint-presentaties in .NET. Onze beginnersvriendelijke handleidingen laten zien hoe u uw ontwikkelomgeving instelt, de Aspose.Slides-bibliotheek initialiseert en fundamentele presentatiebewerkingen uitvoert. Volg deze tutorials om snel de basis onder de knie te krijgen en u voor te bereiden op geavanceerdere taken voor presentatieautomatisering in uw .NET-applicaties.
@@ -41,11 +36,3 @@ Leer hoe u PowerPoint-presentaties kunt automatiseren met Aspose.Slides voor .NE
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

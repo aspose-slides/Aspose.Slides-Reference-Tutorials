@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kopteksten en voetteksten instellen voor notitiedia's in Java met Aspose.Slides
 
 Welkom bij deze uitgebreide handleiding voor het instellen van kop- en voetteksten voor notitiedia's met Aspose.Slides voor Java. Of u nu presentaties voorbereidt voor uw team of klanten, consistente kop- en voettekstinformatie op alle dia's kan de professionaliteit van uw documenten aanzienlijk verbeteren.
@@ -177,11 +172,3 @@ A: Optimaliseer de prestaties door alleen de noodzakelijke dia's te laden en zor
 - **Download**: [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

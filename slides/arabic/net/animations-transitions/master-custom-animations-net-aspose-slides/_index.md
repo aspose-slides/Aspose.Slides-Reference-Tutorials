@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تأثيرات الرسوم المتحركة المخصصة في العروض التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [تحميل](https://releases.aspose.com/slides/net/)
 - [شراء](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,11 +62,6 @@ url: /th/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีทำให้แผนภูมิเคลื่อนไหวใน PowerPoint ด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -252,12 +247,3 @@ A: Animations are stored in the PPTX format and are supported by modern desktop 
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [วิธีสร้างและจัดรูปแบบแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java: คู่มือฉบับสมบูรณ์](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [สร้าง Powerpoint แบบไดนามิก Java – คู่มือประเภทการเคลื่อนไหวของ Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

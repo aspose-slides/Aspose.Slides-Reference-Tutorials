@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa presentationer med Aspose.Slides för Java: En nybörjarguide
 
 ## Introduktion
@@ -207,12 +202,3 @@ A5: Använd `setTransitionType` metod på bilder för att tillämpa olika överg
 - **Dokumentation**: [Aspose.Slides för Java-referens](https://reference.aspose.com/slides/java/)
 - **Ladda ner**: [Senaste versionen](https://releases.aspose.com/slides/java/)
 - **Licensinformation**: [Skaffa en licens](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

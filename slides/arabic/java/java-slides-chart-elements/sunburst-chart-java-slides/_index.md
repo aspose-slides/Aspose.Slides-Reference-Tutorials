@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط Sunburst في شرائح Java
-
 
 ## مقدمة إلى مخطط Sunburst في شرائح Java باستخدام Aspose.Slides
 
@@ -176,11 +169,3 @@ finally
 ### هل من الممكن إنشاء مخططات Sunburst تفاعلية مع الارتباطات التشعبية؟
 
 نعم، يمكنك إنشاء مخططات Sunburst تفاعلية مع روابط تشعبية بإضافة روابط تشعبية إلى عناصر أو أجزاء محددة من المخطط. راجع وثائق Aspose.Slides لمزيد من التفاصيل حول إضافة الروابط التشعبية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

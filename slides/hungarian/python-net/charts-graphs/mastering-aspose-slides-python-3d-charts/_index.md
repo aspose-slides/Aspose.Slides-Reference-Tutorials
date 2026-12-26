@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: 3D diagramok létrehozása és testreszabása dinamikus prezentációkhoz
 
 ## Bevezetés
@@ -206,11 +201,3 @@ Próbáld ki ezeket a megoldásokat a következő prezentációs projektedben, �
 ## GYIK szekció
 1. **Hogyan telepíthetem az Aspose.Slides-t Pythonhoz?**
    - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

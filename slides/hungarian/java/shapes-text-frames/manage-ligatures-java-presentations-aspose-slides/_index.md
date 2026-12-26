@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ligatúrák kezelése Java prezentációkban az Aspose.Slides segítségével
 
 Üdvözöljük átfogó útmutatónkban, amely a ligatúrák kezelését ismerteti Java prezentációkban a ... használatával. **Aspose.Slides**Akár tapasztalt fejlesztő vagy, akár most kezded, ez az oktatóanyag végigvezet a prezentációk ligatúra-beállításokkal történő inicializálásán és testreszabásán. Fedezd fel, hogyan használhatod ki ezeket a funkciókat a prezentációk eredményének javításához.
@@ -178,12 +173,3 @@ Az útmutató követésével megtanultad, hogyan kezelheted a ligatúrákat Java
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Most, hogy elsajátítottad a ligatúrák kezelését a prezentációidban, miért ne tennéd próbára ezeket a készségeket? Fedezd fel, mit kínál az Aspose.Slides, és emeld a prezentációs képességeidet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

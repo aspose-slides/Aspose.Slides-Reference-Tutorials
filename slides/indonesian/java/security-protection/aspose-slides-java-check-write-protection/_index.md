@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap: Menerapkan Pemeriksaan Proteksi Penulisan Presentasi Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -171,12 +166,3 @@ Anda sekarang telah mempelajari cara memeriksa proteksi penulisan presentasi men
    Anda dapat menambahkannya sebagai dependensi Maven atau Gradle, atau mengunduh file JAR langsung dari halaman rilis mereka.
 3. **Bisakah saya memeriksa proteksi kata sandi pada tindakan membuka dan menyimpan secara terpisah?**  
    Ya, gunakan `IPresentationInfo` untuk kata sandi terbuka dan `IProtectionManager` untuk mengelola proteksi penulisan yang terkait dengan penyimpanan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire PPTX in HTML con le note del relatore utilizzando Aspose.Slides per Java: una guida completa
 ## Introduzione
 Trasforma le tue presentazioni PowerPoint in pagine HTML dinamiche e interattive, mantenendo intatte le note del relatore, utilizzando Aspose.Slides per Java. Questo tutorial ti guiderà nella conversione di un file .pptx in un formato HTML che mantiene annotazioni informative in fondo a ogni diapositiva.
@@ -110,11 +105,3 @@ A5: Controlla il tuo `HtmlOptions` impostazioni e assicurati che tutte le config
 - **Supporto:** [Forum della comunità Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, ora sei pronto a convertire le tue presentazioni senza problemi, mantenendo intatte tutte le note essenziali. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

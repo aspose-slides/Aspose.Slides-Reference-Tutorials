@@ -7,12 +7,6 @@ weight: 22
 url: /net/shape-effects-and-manipulation-in-slides/setting-animation-targets-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Animation Targets with Aspose.Slides for .NET
 
 ## Introduction
@@ -70,11 +64,3 @@ No, Aspose.Slides allows you to animate a virtually unlimited number of shapes i
 Yes, Aspose.Slides provides options to customize the duration and timing of each animation.
 ### Where can I find more examples and documentation for Aspose.Slides?
 Explore the [Aspose.Slides for .NET documentation](https://reference.aspose.com/slides/net/) for detailed information and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

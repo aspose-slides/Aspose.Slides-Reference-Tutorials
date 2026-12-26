@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des graphiques en boîte et à moustaches en Python avec Aspose.Slides
 
 ## Comment créer un graphique en boîte et à moustaches avec Aspose.Slides pour Python
@@ -221,11 +216,3 @@ L'intégration d'Aspose.Slides avec Python permet la création transparente de p
 - **Rationaliser la saisie des données :** Assurez-vous que vos ensembles de données sont propres et bien structurés avant de générer des graphiques pour éviter les erreurs lors de la visualisation.
 - **Optimiser la personnalisation du graphique :** Utilisez judicieusement les options de personnalisation d'Aspose.Slides pour améliorer la lisibilité du graphique sans surcharger la présentation avec des éléments excessifs.
 - **Automatiser les tâches répétitives :** Exploitez les scripts Python pour automatiser les tâches répétitives telles que le formatage des données et la génération de graphiques, ce qui permet de gagner du temps et de réduire les erreurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

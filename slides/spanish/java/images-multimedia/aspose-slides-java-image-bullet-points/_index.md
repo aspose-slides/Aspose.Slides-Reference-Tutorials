@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar viñetas de imágenes en Aspose.Slides para Java: una guía completa
 
 ## Introducción
@@ -221,11 +216,3 @@ Uso regular `System.gc()` después de procesar presentaciones grandes para garan
 - **Documentación:** [Referencia de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/slides/java/)
 - **Compra:** Comprar una licencia completa [aquí](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

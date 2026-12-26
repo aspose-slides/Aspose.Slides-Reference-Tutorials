@@ -62,11 +62,6 @@ url: /vi/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hoạt ảnh cho biểu đồ trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -252,12 +247,3 @@ Sau khi hoàn thành hướng dẫn này, bạn đã biết **cách tạo hoạt
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to Create and Format PowerPoint Charts Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como aplicar um preenchimento de gradiente a formas usando Aspose.Slides Java
 Criar apresentações visualmente atraentes é essencial, seja para apresentar uma ideia ou para apresentar seu trabalho. Uma maneira de aprimorar seus slides do PowerPoint é aplicar preenchimentos de gradiente às formas. Neste tutorial, veremos como você pode usar a biblioteca Aspose.Slides para Java para aplicar um preenchimento de gradiente impressionante a uma forma de elipse em uma apresentação do PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Entre em contato através do [Fórum de Suporte Aspose](https://forum.aspose
 - **Documentação:** Saiba mais sobre os recursos do Aspose.Slides em [Documentação Aspose](https://reference.aspose.com/slides/java/).
 - **Download:** Obtenha a versão mais recente em [Lançamentos](https://releases.aspose.com/slides/java/).
 - **Comprar uma licença:** Compre uma licença para uso comercial em [Página de compras da Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

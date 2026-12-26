@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των κόμβων SmartArt στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ def save_presentation():
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: [Ξεκινήστε](https://releases.aspose.com/slides/python-net/)
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

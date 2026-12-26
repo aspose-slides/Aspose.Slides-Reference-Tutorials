@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και μορφοποίηση ορθογωνίου σχήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -202,11 +197,3 @@ public void addFormattedRectangle(String presPath) {
 
 **Ε: Υπάρχουν περιορισμοί κατά τη χρήση του Aspose.Slides για Java;**
 Α: Η βιβλιοθήκη είναι πλούσια σε λειτουργίες, αλλά να ελέγχετε πάντα την πιο πρόσφατη τεκμηρίωση για τυχόν περιορισμούς χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

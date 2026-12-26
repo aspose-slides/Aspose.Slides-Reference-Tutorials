@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการฝังวัตถุ OLE ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ oof.SubstitutePictureTitle = "Caption example";
 แน่นอน คุณมีการควบคุมโปรแกรมเต็มรูปแบบเหนืออ็อบเจ็กต์ OLE ซึ่งทำให้คุณสามารถปรับเปลี่ยนคุณสมบัติและรูปลักษณ์ตามต้องการ
 ### มีข้อจำกัดใด ๆ เกี่ยวกับขนาดของวัตถุ OLE ที่ฝังอยู่หรือไม่
 แม้ว่าจะมีข้อจำกัดด้านขนาด แต่โดยทั่วไปแล้วก็จะค่อนข้างมาก ขอแนะนำให้ทดสอบกับกรณีการใช้งานเฉพาะของคุณเพื่อให้มั่นใจถึงประสิทธิภาพที่เหมาะสมที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

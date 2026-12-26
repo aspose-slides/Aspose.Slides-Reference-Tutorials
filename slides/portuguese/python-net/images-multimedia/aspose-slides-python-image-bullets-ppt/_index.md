@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides Python: Como adicionar marcadores de imagem em PPTs do PowerPoint
 
 ## Introdução
@@ -184,11 +179,3 @@ Pronto para experimentar? Implemente essas técnicas no seu próximo projeto de 
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Com esses recursos e este guia, você está no caminho certo para criar apresentações mais dinâmicas e visualmente atraentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

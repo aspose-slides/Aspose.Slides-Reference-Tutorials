@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videoframes in PowerPoint-dia's insluiten met Aspose.Slides voor Python
 
 ## Invoering
@@ -188,11 +183,3 @@ Klaar om het uit te proberen? Probeer het eens met het insluiten van video's in 
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Varlıkları
-
 
 ## Java Slaytlarında Grafik Varlıklarına Giriş
 
@@ -309,11 +302,3 @@ Evet, Java için Aspose.Slides 3D grafiklerin oluşturulmasını destekler. `Cha
 ### Aspose.Slides for Java en son Java sürümleriyle uyumlu mu?
 
 Evet, Aspose.Slides for Java, en son Java sürümlerini desteklemek için düzenli olarak güncellenir ve çok çeşitli Java ortamlarıyla uyumluluk sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

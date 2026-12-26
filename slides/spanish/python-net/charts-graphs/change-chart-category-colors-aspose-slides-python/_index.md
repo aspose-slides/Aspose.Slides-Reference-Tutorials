@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cambiar los colores de las categorías de gráficos con Aspose.Slides para Python
 
 ## Introducción
@@ -145,11 +140,3 @@ A5: Puede modificar varios tipos de gráficos, incluidos gráficos de líneas, g
 - **Prueba gratuita**: [Pruebe las diapositivas de Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

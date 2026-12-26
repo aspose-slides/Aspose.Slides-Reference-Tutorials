@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中轉換為 HTML5
-
 
 ## 使用 Aspose.Slides 在 Java 中將 PowerPoint 簡報轉換為 HTML5 的簡介
 
@@ -113,11 +106,3 @@ try {
 ### Aspose.Slides 是否與最新的 Java 版本相容？
 
 Aspose.Slides 會定期更新以支援最新的 Java 版本，因此請確保您使用的是相容版本的程式庫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

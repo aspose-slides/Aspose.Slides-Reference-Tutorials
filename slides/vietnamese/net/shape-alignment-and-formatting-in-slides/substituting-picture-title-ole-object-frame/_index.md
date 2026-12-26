@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn nhúng đối tượng OLE với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Hoàn toàn được. Bạn có thể thay thế biểu tượng mặc định b
 Chắc chắn rồi. Bạn có toàn quyền kiểm soát chương trình đối với các đối tượng OLE, cho phép bạn sửa đổi các thuộc tính và giao diện của chúng khi cần.
 ### Có bất kỳ giới hạn nào về kích thước của các đối tượng OLE nhúng không?
 Mặc dù có giới hạn về kích thước, nhưng nhìn chung là khá rộng rãi. Bạn nên thử nghiệm với trường hợp sử dụng cụ thể của mình để đảm bảo hiệu suất tối ưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

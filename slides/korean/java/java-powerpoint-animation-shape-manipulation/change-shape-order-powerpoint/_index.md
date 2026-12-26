@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형 순서 변경
 
 ## 소개
@@ -81,11 +75,3 @@ Aspose.Slides for Java는 Microsoft PowerPoint를 사용하지 않고도 PowerPo
 무료 평가판을 다운로드할 수 있습니다. [Java용 Aspose.Slides 다운로드 페이지](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

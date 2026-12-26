@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare effetti smussati alle forme in PowerPoint utilizzando Aspose.Slides e Python
 
 ## Introduzione
@@ -175,11 +170,3 @@ Pronti a portare le vostre capacità di presentazione a un livello superiore? Pr
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Inizia subito a esplorare le vaste potenzialità di Aspose.Slides per Python e migliora le tue presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

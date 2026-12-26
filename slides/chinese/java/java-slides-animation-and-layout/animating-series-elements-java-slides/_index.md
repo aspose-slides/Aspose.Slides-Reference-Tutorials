@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的动画系列元素
-
 
 ## Java Slides 中的动画系列元素简介
 
@@ -134,11 +127,3 @@ finally
 ### Aspose.Slides for Java 中是否有更多高级动画选项？
 
 是的，Aspose.Slides for Java 提供了丰富的高级动画选项，包括运动路径、时间轴和交互式动画。您可以浏览 Aspose.Slides 提供的文档和示例，在演示文稿中实现高级动画。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

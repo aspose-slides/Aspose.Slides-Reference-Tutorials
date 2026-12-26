@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻燈片中將簡報轉換為響應式 HTML
-
 
 ## Java 投影片中將簡報轉換為響應式 HTML 的簡介
 
@@ -116,11 +109,3 @@ finally
 ### 我可以將簡報轉換為其他格式嗎？
 
 是的，Aspose.Slides 支援多種輸出格式，包括 PDF、圖像等。您可以瀏覽文件以了解更多轉換選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

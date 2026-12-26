@@ -70,11 +70,6 @@ url: /ja/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した PowerPoint スライド自動化のマスターガイド
 
 ## はじめに
@@ -303,12 +298,3 @@ A: Yes, use the `Slide.getThumbnail()` method to render each slide as a PNG, JPE
 - [Batch Process PowerPoint Java - Tutorials for Aspose.Slides](/slides/java/batch-processing/)
 - [Create Presentation Programmatically in Java - Automate PowerPoint Transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

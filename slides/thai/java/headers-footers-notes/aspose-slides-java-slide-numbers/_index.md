@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Slides สำหรับ Java: การตั้งค่าและการรับหมายเลขสไลด์
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ presentation.save(dataDir + "Set_Slide_Number_out.pptx", com.aspose.slides.SaveF
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะพร้อมรับมือกับการนับหมายเลขสไลด์ในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Slides สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

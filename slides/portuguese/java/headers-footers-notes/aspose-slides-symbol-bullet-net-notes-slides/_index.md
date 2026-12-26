@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir estilos de marcadores de símbolos em slides do Notes .NET usando Aspose.Slides para Java
 
 ### Introdução
@@ -164,11 +159,3 @@ Neste guia, você aprendeu a definir estilos de marcadores de símbolos em slide
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: Interaja com a comunidade em [Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

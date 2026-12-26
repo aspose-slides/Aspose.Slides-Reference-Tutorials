@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Başlıklarını ve Alt Bilgilerini Otomatikleştirin
 ## Aspose.Slides for .NET ile PowerPoint Slaytlarında Başlıkları, Alt Bilgileri, Slayt Numaralarını ve Tarih-Saat Yer Tutucularını Yönetme
 ### giriiş
@@ -129,11 +124,3 @@ Bu teknikleri bir sonraki projenizde uygulamaktan çekinmeyin!
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/net/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

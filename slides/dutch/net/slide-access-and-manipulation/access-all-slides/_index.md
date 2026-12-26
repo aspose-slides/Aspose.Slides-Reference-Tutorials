@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle dia's in een presentatie ophalen
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -147,11 +140,3 @@ Absoluut. Je kunt tekst, afbeeldingen, vormen, grafieken en meer aan je dia's to
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor .NET?
 
 Voor meer gedetailleerde informatie, API-referenties en codevoorbeelden kunt u terecht op de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

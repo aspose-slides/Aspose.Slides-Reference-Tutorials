@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 从 PPTX 文件中删除嵌入的二进制数据 | 分步指南
 ## 介绍
 您是否希望通过删除不必要的嵌入二进制数据来清理 PowerPoint 演示文稿？无论您的目标是优化文件大小还是准备演示文稿以供分发，使用合适的工具都可以简化此任务。在本指南中，我们将演示如何使用 Aspose.Slides .NET（一个专为在 .NET 环境中操作 PowerPoint 文件而设计的强大库）来增强您的工作流程。
@@ -167,11 +162,3 @@ Presentation pres = new Presentation("path_to_your_presentation.pptx", loadOptio
 
 **问：如何将 Aspose.Slides 与其他系统或平台集成？**
 答：使用其 API 连接 Web 服务、数据库或云存储解决方案，实现自动化文档处理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

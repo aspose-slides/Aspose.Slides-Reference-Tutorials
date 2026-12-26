@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar erro personalizado em slides Java
-
 
 ## Introdução à adição de barras de erro personalizadas em slides Java usando Aspose.Slides
 
@@ -158,11 +151,3 @@ Você pode percorrer os pontos de dados e definir valores de barra de erro perso
 ### É possível ocultar barras de erro para pontos de dados específicos?
 
 Sim, você pode controlar a visibilidade das barras de erro para pontos de dados individuais definindo o `setVisible` propriedade do `IErrorBarsFormat` objeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

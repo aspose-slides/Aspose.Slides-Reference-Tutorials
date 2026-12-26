@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tiêu đề và chân trang PowerPoint bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ A5: Sử dụng tập lệnh Python để chỉnh sửa bài thuyết trình the
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể quản lý hiệu quả các thành phần trình bày bằng Aspose.Slides for Python và tạo các slide chuyên nghiệp một cách dễ dàng. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

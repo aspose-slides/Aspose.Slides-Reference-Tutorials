@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση γραμμών στο PowerPoint
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ if (pres != null) pres.dispose();
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση;
 Λεπτομερής τεκμηρίωση είναι διαθέσιμη στο [σελίδα τεκμηρίωσης](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建和格式化带边框的表格
 
 ## 介绍
@@ -167,11 +162,3 @@ A5：是的，您可以使用 `border_top.width`， `border_bottom.width`等，�
 - **购买**：通过以下方式获得许可证 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用**：使用 [免费试用许可证](https://releases.aspose.com/slides/python-net/)
 - **临时执照**：获得临时
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

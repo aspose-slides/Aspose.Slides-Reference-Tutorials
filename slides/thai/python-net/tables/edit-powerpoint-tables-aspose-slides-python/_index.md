@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบแถวและคอลัมน์ออกจากตาราง PowerPoint โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **ฟอรั่มสนับสนุน**: หากมีข้อสงสัย กรุณาเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
 
 เริ่มต้นการเดินทางในการสร้างระบบแก้ไขการนำเสนอ PowerPoint อัตโนมัติวันนี้โดยใช้ประโยชน์จาก Aspose.Slides สำหรับ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

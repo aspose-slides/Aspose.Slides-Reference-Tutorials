@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφής γεμίσματος κουκκίδων στο SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να εξερευνήσετε τις δυνατότητες του Aspose.Slides με μια δωρεάν δοκιμαστική περίοδο. Απλώς κατεβάστε το από το [δικτυακός τόπος](https://releases.aspose.com/slides/java/) και ξεκινήστε την εξερεύνηση.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Για οποιεσδήποτε ερωτήσεις ή βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides στη διεύθυνση [αυτός ο σύνδεσμος](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

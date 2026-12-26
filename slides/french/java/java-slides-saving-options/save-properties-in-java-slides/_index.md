@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer les propriétés dans les diapositives Java
-
 
 ## Introduction à l'enregistrement des propriétés dans les diapositives Java
 
@@ -178,11 +171,3 @@ Cela permet d’éviter les fuites de mémoire dans votre application.
 ### Comment puis-je en savoir plus sur Aspose.Slides pour Java et ses fonctionnalités ?
 
 Vous pouvez explorer la documentation Aspose.Slides pour Java à l'adresse [ici](https://docs.aspose.com/slides/java/) pour des informations détaillées, des tutoriels et des exemples sur l'utilisation de la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

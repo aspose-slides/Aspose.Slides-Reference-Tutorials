@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile PowerPoint Oluşturun ve Kaydedin
 
 ## Python için Aspose.Slides'ı Ustalaştırma: PowerPoint Sunumlarını Doğrudan Bir Akışa Oluşturun ve Kaydedin
@@ -162,11 +157,3 @@ Bu rehberde anlatılan uygulamayı denemenizi ve projelerinize nasıl uygulanabi
 - **İndirmek**: [Python için Aspose.Slides'ı edinin](https://releases.aspose.com/slides/python-net/)
 - **Satın Al ve Ücretsiz Deneme**: [Lisansınızı Alın](https://purchase.aspose.com/buy) ve bir ile başla [ücretsiz deneme](https://releases.aspose.com/slides/python-net/).
 - **Destek**: Daha fazla yardım için katılın [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

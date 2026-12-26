@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET を使用した OLE オブジェクトの埋め込みガイド
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Slides for .NET を使えば、プレゼンテーションスライドに
 もちろんです。OLE オブジェクトはプログラムで完全に制御できるため、必要に応じてプロパティや外観を変更できます。
 ### 埋め込まれた OLE オブジェクトのサイズに制限はありますか?
 サイズ制限はありますが、概ね余裕のあるサイズです。最適なパフォーマンスを確保するため、具体的なユースケースでテストすることをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

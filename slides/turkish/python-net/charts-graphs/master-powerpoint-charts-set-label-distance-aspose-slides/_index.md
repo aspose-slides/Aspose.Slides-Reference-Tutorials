@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Grafiklerinde Ustalaşma: Python için Aspose.Slides ile Kategori Eksen Etiket Mesafesini Ayarlama
 
 ## giriiş
@@ -185,11 +180,3 @@ Sonraki adımlar arasında diğer grafik özelleştirme seçeneklerini keşfetme
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı geliştirmek için Aspose.Slides'ın gücünü kucaklayın ve bu çok yönlü araçla daha fazla olasılığı keşfetmekten çekinmeyin. Mutlu kodlama!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

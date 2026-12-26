@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でグラフ作成をマスターする
 
 ## 導入
@@ -219,11 +214,3 @@ A: はい、Aspose.Slides を使用して作成されたグラフは、さまざ
 
 **Q: チャートの外観をさらにカスタマイズするにはどうすればよいですか?**
 A: カラー スキームやデータ ラベルの書式設定などの高度なカスタマイズ オプションについては、Aspose.Slides のドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

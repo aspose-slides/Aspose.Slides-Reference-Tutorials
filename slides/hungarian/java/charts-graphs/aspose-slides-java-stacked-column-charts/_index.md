@@ -50,11 +50,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven függőség: Halmozott oszlopdiagram Java-ban
 
 ## Bevezetés
@@ -353,17 +348,8 @@ Ezzel az útmutatóval megtanulta, hogyan **hozzon létre halmozott oszlopdiagra
 **Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre csoportosított oszlopdiagramot Java-ban az Aspose.Slides segítségével](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Hogyan állítsuk be a számformátumokat a diagram adatpontjaiban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Hogyan adjunk hozzá és konfiguráljunk diagramokat prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

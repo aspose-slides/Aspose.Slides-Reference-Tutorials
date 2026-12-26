@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터링: PowerPoint 슬라이드에 화살표 모양 선 추가
 
 ## 소개
@@ -175,12 +170,3 @@ A5: 최신 릴리스를 다운로드하세요. [Java용 Aspose.Slides 릴리스]
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/slides/java/)
 - **구입:** [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose 무료 체험판]
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

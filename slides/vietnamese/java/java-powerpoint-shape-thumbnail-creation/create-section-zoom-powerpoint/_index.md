@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo phần Phóng to trong PowerPoint
-
 
 ## Giới thiệu
 Trong hướng dẫn này, chúng ta sẽ đi sâu vào việc tạo các phần phóng to trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Phần phóng to là một tính năng mạnh mẽ cho phép bạn điều hướng liền mạch qua các phần khác nhau của bài thuyết trình, nâng cao cả tính tổ chức và trải nghiệm người dùng tổng thể. Bằng cách chia nhỏ các bài thuyết trình phức tạp thành các phần dễ hiểu, bạn có thể truyền tải thông điệp của mình một cách hiệu quả và thu hút khán giả.
@@ -80,11 +73,3 @@ Aspose.Slides for Java hỗ trợ chức năng phóng to phần ở nhiều đ�
 Có, bạn có thể thêm phần phóng to vào bài thuyết trình hiện có bằng Aspose.Slides for Java bằng cách làm theo các bước tương tự được nêu trong hướng dẫn này.
 ### Tôi có thể tìm thêm hỗ trợ hoặc trợ giúp về Aspose.Slides cho Java ở đâu?
 Để được hỗ trợ hoặc trợ giúp thêm, bạn có thể truy cập diễn đàn Aspose.Slides for Java [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

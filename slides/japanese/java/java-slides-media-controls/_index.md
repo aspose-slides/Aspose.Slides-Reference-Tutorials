@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides For Java を使用したメディア コントロール
-
 
 今日のデジタル時代において、プレゼンテーションは単なるテキストと画像だけの静的なスライドではありません。聴衆を魅了し、引きつける、ダイナミックでインタラクティブな体験へと進化しています。プレゼンテーションに新たな次元を加えたいJava開発者の方、この記事はまさにうってつけです。この記事では、Aspose.Slides for Javaのチュートリアルを用いて、Javaスライドにメディアコントロールを実装する方法を解説します。
 
@@ -59,11 +52,3 @@ Aspose.Slides for Java を使って、Java Slides の割り込み処理をマス
 Aspose.Slides for Java を使用して、Java スライドのプレゼンテーションプロパティを更新する方法を学びます。作成者、タイトルなどをカスタマイズして、インパクトのあるプレゼンテーションを作成します。
 ### [Javaスライドで別のプレゼンテーションをテンプレートとして使用してプレゼンテーションのプロパティを更新する](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Aspose.Slides for Java を使って、メタデータを更新し、PowerPoint プレゼンテーションを強化しましょう。Java Slides のテンプレートを使って、作成者、タイトル、キーワードなどのプロパティを更新する方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

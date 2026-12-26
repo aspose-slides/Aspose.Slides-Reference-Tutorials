@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representación de emojis y caracteres especiales en Aspose.Slides
 
 ## Introducción
@@ -59,11 +53,3 @@ Sí, explora una prueba gratuita [aquí](https://releases.aspose.com/) para expe
 Únase a la comunidad Aspose.Slides [foro](https://forum.aspose.com/c/slides/11) Para asistencia y discusiones.
 ### ¿Puedo usar Aspose.Slides sin una licencia permanente?
 Sí, obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) Para uso a corto plazo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

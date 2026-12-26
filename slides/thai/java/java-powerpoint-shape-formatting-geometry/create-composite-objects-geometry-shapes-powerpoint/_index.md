@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างวัตถุแบบผสมในรูปทรงเรขาคณิต
 
 ## การแนะนำ
@@ -103,11 +97,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถหาเอกสารและการสนับสนุนเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/slides/java/) และ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

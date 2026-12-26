@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod s poznámkou do formátu TIFF v Javě Slides
-
 
 ## Úvod do převodu do formátu TIFF s poznámkou v Javě Slides
 
@@ -119,11 +112,3 @@ Ano, Aspose.Slides pro Javu je robustní a spolehlivá knihovna, kterou mnoho fi
 ### Existují nějaké licenční požadavky pro použití Aspose.Slides pro Javu v mém projektu?
 
 Ano, Aspose.Slides pro Javu vyžaduje platnou licenci pro komerční použití. Podrobnosti o licenci naleznete na webových stránkách Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

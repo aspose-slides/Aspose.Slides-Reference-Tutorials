@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق النص داخل عمود الجدول في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -96,11 +90,3 @@ pres.save(dataDir + "result.pptx", SaveFormat.Pptx);
 يمكنك تنزيل نسخة تجريبية مجانية من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/).
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 تحقق من [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) للحصول على أمثلة وإرشادات مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

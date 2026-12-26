@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export matematických odstavců do MathML pomocí Aspose.Slides v Pythonu: Komplexní průvodce
 
 ## Zavedení
@@ -40,7 +35,6 @@ Ujistěte se, že máte následující:
 - Kompatibilní IDE nebo textový editor (např. VSCode, PyCharm).
 - Základní znalost programování v Pythonu.
   
-
 ## Nastavení Aspose.Slides pro Python
 
 Chcete-li začít s Aspose.Slides pro Python, postupujte podle těchto jednoduchých kroků.
@@ -138,11 +132,3 @@ Nakonec zapište matematický odstavec do souboru MathML:
 # Zapište výstup do souboru MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

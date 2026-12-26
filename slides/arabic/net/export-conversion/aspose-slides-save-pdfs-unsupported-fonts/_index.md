@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التعامل مع الخطوط غير المدعومة عند حفظ العروض التقديمية بتنسيق PDF باستخدام Aspose.Slides .NET
 ## مقدمة
 في عالمنا الرقمي اليوم، تُعدّ العروض التقديمية أساسية لتوصيل الأفكار بفعالية. ومع ذلك، يُواجه تصدير العروض التقديمية بتنسيق PDF تحديًا شائعًا بسبب أنماط الخطوط غير المدعومة. قد تؤدي هذه المشكلات إلى تناقضات في التنسيق تؤثر على سهولة قراءة المحتوى. يوضح هذا البرنامج التعليمي كيفية معالجة هذه المشكلة باستخدام Aspose.Slides .NET من خلال استخدام `PdfOptions.RasterizeUnsupportedFontStyles` الخاصية، مما يضمن تحويل أي خطوط غير مدعومة إلى صور نقطية في ملف PDF الناتج.
@@ -120,11 +115,3 @@ Aspose.Slides لـ .NET متعدد الاستخدامات ويمكن دمجه ف
 - **نسخة تجريبية مجانية**: [جرب النسخة التجريبية المجانية](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

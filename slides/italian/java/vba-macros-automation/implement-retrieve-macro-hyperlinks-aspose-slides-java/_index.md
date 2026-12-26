@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare e recuperare i collegamenti ipertestuali delle macro in Aspose.Slides per Java
 
 Nell'era moderna delle presentazioni digitali, l'aggiunta di elementi dinamici come i collegamenti ipertestuali macro può trasformare le diapositive in strumenti interattivi. Questa guida completa vi guiderà nell'implementazione e nel recupero della funzionalità dei collegamenti ipertestuali macro utilizzando Aspose.Slides per Java, una potente libreria che arricchisce le vostre capacità di presentazione.
@@ -170,11 +165,3 @@ In questo tutorial abbiamo illustrato come aggiungere e recuperare collegamenti 
 - **Opzioni di acquisto**: Esplora le opzioni di acquisto qui: [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea**: Inizia una prova gratuita o ottieni una licenza temporanea su: [Prove gratuite](https://releases.aspose.com/slides/java/) | [Licenze temporanee](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Unisciti al forum della comunità per ricevere supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

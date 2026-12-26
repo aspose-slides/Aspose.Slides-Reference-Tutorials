@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إزالة الارتباطات التشعبية من PowerPoint باستخدام Aspose.Slides لـ Python
 ## مقدمة
 قد يكون التنقل عبر عرض تقديمي مزدحم في PowerPoint أمرًا محبطًا، خاصةً عند الحاجة إلى إزالة الروابط التشعبية غير الضرورية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام "Aspose.Slides for Python" لإزالة جميع الروابط التشعبية من عروضك التقديمية بكفاءة.
@@ -105,11 +100,3 @@ A4: بالإضافة إلى إزالة الارتباطات التشعبية، �
 - **نسخة تجريبية مجانية**:يمكنك الوصول إلى النسخة التجريبية من خلال [رابط النسخة التجريبية المجانية من Aspose](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول عليه في [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:تواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

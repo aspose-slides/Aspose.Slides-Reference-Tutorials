@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ハイパーリンク操作
-
 
 ## 導入：
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET を使用して、PowerPoint のスライドにハイパ�
 Aspose.Slides for .NET を使用して、プレゼンテーション内のハイパーリンクを効果的に管理する方法を学びます。タスクを自動化し、インタラクティブなメニューを作成し、ユーザーエンゲージメントを向上させます。
 ### [変更可能なハイパーリンクの作成](./mutable-hyperlink/)
 Aspose.Slides for .NET を使用して変更可能なハイパーリンクを作成する方法を学びます。ダイナミックなプレゼンテーションのためのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utforska diagramtrendlinjer i Aspose.Slides för .NET
-
 
 I datavisualiseringens och presentationens värld kan införlivandet av diagram vara ett kraftfullt sätt att förmedla information effektivt. Aspose.Slides för .NET tillhandahåller en funktionsrik uppsättning verktyg för att arbeta med diagram, inklusive möjligheten att lägga till trendlinjer i dina diagram. I den här handledningen kommer vi att fördjupa oss i processen att lägga till trendlinjer i ett diagram steg för steg med hjälp av Aspose.Slides för .NET. 
 
@@ -153,11 +146,3 @@ För att köpa Aspose.Slides för .NET, besök köpsidan [här](https://purchase
 
 ### Behöver jag en tillfällig licens för Aspose.Slides för .NET?
 Du kan få en tillfällig licens för Aspose.Slides för .NET från [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

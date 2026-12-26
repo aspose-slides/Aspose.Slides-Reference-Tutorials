@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Grafik Peta PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -221,11 +216,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan buka potensi penu
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Versi Uji Coba Gratis](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में विशिष्ट स्लाइड को पीडीएफ में बदलें
-
 
 ## जावा स्लाइड्स में विशिष्ट स्लाइड को पीडीएफ में बदलने का परिचय
 
@@ -115,11 +108,3 @@ finally
 ### मैं Aspose.Slides for Java के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Slides for Java प्रलेखन पृष्ठ पर व्यापक प्रलेखन और कोड उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/)अधिक सुविधाएँ और उपयोग के मामले जानने के लिए दस्तावेज़ देखें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

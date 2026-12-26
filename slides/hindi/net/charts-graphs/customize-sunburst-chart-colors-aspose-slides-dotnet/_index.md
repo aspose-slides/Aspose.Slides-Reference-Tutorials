@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में सनबर्स्ट चार्ट रंग अनुकूलित करें
 
 ## परिचय
@@ -183,11 +178,3 @@ Aspose.Slides for .NET के साथ सनबर्स्ट चार्ट
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 .NET के लिए Aspose.Slides का लाभ उठाकर, आप डेटा प्रस्तुति और विज़ुअलाइज़ेशन में नई संभावनाओं को अनलॉक कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

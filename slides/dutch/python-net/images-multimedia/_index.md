@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-afbeeldingen en multimediahandleidingen voor Aspose.Slides Python
 
 Onze tutorials over afbeeldingen en multimedia laten zien hoe u PowerPoint-presentaties kunt verbeteren met Aspose.Slides in Python. Deze stapsgewijze handleidingen behandelen het invoegen en opmaken van afbeeldingen, het toevoegen van audio- en videocontent, het beheren van mediacompressie en het programmatisch regelen van afspeelinstellingen. Elke tutorial bevat complete Python-codevoorbeelden voor veelvoorkomende scenario's voor media-integratie, zodat u boeiende presentaties kunt maken die visuele elementen effectief combineren met rijke multimediacontent.
@@ -122,11 +117,3 @@ Leer hoe je video's naadloos kunt inkorten en insluiten in PowerPoint-presentati
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा और Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में डिजिटल हस्ताक्षर कैसे जोड़ें
 
 आज के डिजिटल युग में, आपके दस्तावेज़ों की प्रामाणिकता और अखंडता सुनिश्चित करना महत्वपूर्ण है। चाहे आप संवेदनशील जानकारी प्रस्तुत कर रहे हों या टीमों के बीच सहयोग कर रहे हों, अपने PowerPoint प्रस्तुतियों में डिजिटल हस्ताक्षर जोड़ने से सुरक्षा की वह अतिरिक्त परत मिल सकती है। यह ट्यूटोरियल आपको अपनी PowerPoint फ़ाइलों में डिजिटल हस्ताक्षर लागू करने के लिए Aspose.Slides for Java का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -169,11 +164,3 @@ Aspose.Slides का उपयोग करते समय, प्रदर्�
 - **सहायता**किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides के साथ सुरक्षित दस्तावेज़ प्रबंधन को अपनाएं और अपनी प्रस्तुति को उन्नत बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

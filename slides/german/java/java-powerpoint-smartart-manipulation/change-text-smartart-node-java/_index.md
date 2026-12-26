@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie den Text auf dem SmartArt-Knoten mit Java
 
 ## Einführung
@@ -68,11 +62,3 @@ Natürlich können Sie verschiedene Eigenschaften wie Farbe, Größe und Form mi
 Ja, Aspose.Slides unterstützt eine große Auswahl an SmartArt-Layouts, sodass Sie dasjenige auswählen können, das Ihren Präsentationsanforderungen am besten entspricht.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte API-Referenzen und Tutorials. Darüber hinaus können Sie Hilfe von der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) oder erwägen Sie den Kauf eines [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) für professionelle Unterstützung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

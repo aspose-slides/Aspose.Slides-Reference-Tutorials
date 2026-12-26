@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 표를 만들고 사용자 지정하는 방법
 
 오늘날처럼 빠르게 변화하는 디지털 환경에서 역동적인 프레젠테이션을 빠르게 제작하는 것은 모든 산업 분야의 전문가에게 매우 중요합니다. 표를 추가하면 비즈니스 보고서와 교육 프레젠테이션 모두에서 데이터의 명확성을 크게 향상시킬 수 있습니다. 하지만 PowerPoint에서 표를 수동으로 삽입하고 서식을 지정하는 것은 시간이 많이 걸릴 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션에서 표를 자동으로 생성하고 사용자 지정하여 귀중한 시간과 노력을 절약할 수 있습니다.
@@ -199,11 +194,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 팁을 고려
 - "자바용 Aspose.Slides"
 - "PowerPoint 표 만들기"
 - "PowerPoint 프레젠테이션을 프로그래밍 방식으로 사용자 지정"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

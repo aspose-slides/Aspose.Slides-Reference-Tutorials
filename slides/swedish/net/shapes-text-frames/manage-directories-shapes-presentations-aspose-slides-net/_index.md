@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera kataloger effektivt och lägg till bildformer i presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -174,11 +169,3 @@ Redo att förbättra dina applikationer? Testa att implementera dessa lösningar
 - **Stöd:** Få tillgång till communitysupport på [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen syftar till att ge dig praktiska färdigheter för att hantera kataloger och förbättra presentationer med hjälp av Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

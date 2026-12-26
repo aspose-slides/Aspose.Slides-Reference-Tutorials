@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur maken met grenzen voor vorm in Aspose.Slides
 
 ## Invoering
@@ -68,11 +62,3 @@ Ja, u kunt een gratis proefperiode aanvragen [hier](https://releases.aspose.com/
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om contact te leggen met de community en hulp te vragen van ervaren ontwikkelaars.
 ### Kan ik een tijdelijke licentie voor Aspose.Slides krijgen?
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/) voor kortetermijnprojecten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

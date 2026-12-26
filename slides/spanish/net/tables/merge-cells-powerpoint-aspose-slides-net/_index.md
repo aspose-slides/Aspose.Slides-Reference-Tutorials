@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo combinar celdas en una tabla de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -183,11 +178,3 @@ A5: Uso `CellFormat` Propiedades para establecer colores de relleno, bordes y al
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de la comunidad de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

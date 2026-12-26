@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint プレゼンテーションで 3D テキストを作成する方法
 
 ## 導入
@@ -209,11 +204,3 @@ Aspose.Slides を使用するときは、パフォーマンスを最適化する
 - 「Aspose.Slides for Java」
 - 「PowerPoint プレゼンテーションの 3D テキスト」
 - 「Java PowerPoint ライブラリ」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

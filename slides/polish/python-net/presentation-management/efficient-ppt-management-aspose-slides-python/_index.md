@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dużych prezentacji PowerPoint: Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -160,11 +155,3 @@ A1: Tak. Po skonfigurowaniu odpowiednich opcji zarządzania obiektami blob Aspos
 
 **P2: Czy potrzebuję płatnej licencji, aby korzystać z tych funkcji?**
 A2: Bezpłatna wersja próbna umożliwia pełną funkcjonalność. W celu dłuższego użytkowania rozważ zakup
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Slides 中的斜角效果 - 分步教程
 
 ## 介绍
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 虽然不常见，但您可以尝试堆叠多个形状或操纵斜角属性来实现类似的效果。
 ### 5. Aspose.Slides 中还有其他 3D 效果吗？
 当然！Aspose.Slides 提供各种 3D 效果，为您的演示元素增添深度和真实感。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

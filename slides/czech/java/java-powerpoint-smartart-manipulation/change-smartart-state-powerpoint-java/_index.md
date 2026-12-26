@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna stavu SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -70,11 +64,3 @@ Rozhodně! Aspose.Slides poskytuje API pro vytváření vlastních rozvržení S
 Ano, Aspose.Slides podporuje širokou škálu formátů souborů, včetně PPTX, PPT, PDF a dalších.
 ### Existuje nějaké komunitní fórum, kde můžu získat pomoc s otázkami týkajícími se Aspose.Slides?
 Ano, můžete navštívit fórum Aspose.Slides na adrese [zde](https://forum.aspose.com/c/slides/11) za pomoc a diskuzi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

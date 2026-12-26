@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vlastních podřízených uzlů SmartArt v PowerPointu pomocí Aspose.Slides pro Python
 
 V dnešním rychle se měnícím obchodním a vzdělávacím prostředí je vytváření vizuálně poutavé a dobře strukturované grafiky nezbytné pro efektivní komunikaci. Ať už jste firemní profesionál nebo pedagog, zvládnutí nástrojů, jako je PowerPoint, může výrazně zlepšit vaše prezentační dovednosti. Manipulace s podřízenými uzly v grafice SmartArt může být náročná a časově náročná. Tento tutoriál vás provede používáním Aspose.Slides pro Python, který tento proces zjednoduší a umožní bezproblémové přizpůsobení SmartArt.
@@ -173,11 +168,3 @@ Jste připraveni jít o krok dál? Zkuste tyto techniky implementovat ve svém d
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto průvodcem jste na dobré cestě k zvládnutí manipulace s objekty SmartArt v PowerPointu pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

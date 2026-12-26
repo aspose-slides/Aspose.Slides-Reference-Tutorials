@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint-Präsentationen mit eingebetteten Medien in HTML mit Aspose.Slides für Java
 
 ## Einführung
@@ -182,11 +177,3 @@ A5: Ja, Sie können Präsentationen mithilfe von Cloud-Speicherlösungen wie AWS
 - **Kostenlose Testversion**: [Probieren Sie Aspose.Slides aus](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

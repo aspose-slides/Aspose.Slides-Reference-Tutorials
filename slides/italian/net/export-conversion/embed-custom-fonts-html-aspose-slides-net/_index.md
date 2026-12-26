@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come incorporare font personalizzati in HTML utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -119,11 +114,3 @@ A5: Aspose.Slides attualmente incorpora i font per l'intera presentazione. Il co
 - **Prova gratuita**: Inizia con una prova gratuita disponibile su [Pagina delle release di Aspose](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**Ottieni una licenza temporanea per una valutazione estesa presso [Licenza Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni e chiedi aiuto nella [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

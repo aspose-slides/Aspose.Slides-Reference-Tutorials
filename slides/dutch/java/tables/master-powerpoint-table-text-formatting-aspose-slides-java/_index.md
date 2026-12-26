@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabeltekstopmaak onder de knie krijgen met Aspose.Slides voor Java
 ## Invoering
 Heb je ooit moeite gehad met het programmatisch opmaken van tekst in een PowerPoint-tabel? Of het nu gaat om het uitlijnen van tekst, het aanpassen van de lettergrootte of het instellen van marges, dit handmatig doen kan omslachtig en foutgevoelig zijn. Met de kracht van Aspose.Slides voor Java kun je deze taken nauwkeurig en eenvoudig automatiseren.
@@ -155,11 +150,3 @@ A3: Gebruik try-catch-blokken om IOExceptions of specifieke Aspose.Slides-uitzon
 A4: Hoewel niet expliciet beperkt, kunnen de prestaties afnemen bij zeer grote presentaties. Optimaliseer indien nodig door kleinere segmenten te verwerken.
 **V5: Hoe kan ik bijdragen aan de verbetering van Aspose.Slides?**
 A5: Sluit je aan bij de [Aspose Forum](https://forum.aspose.com/c/slides/11) om functies te bespreken of bugs te melden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 实现 PowerPoint 表格操作自动化
 ## 介绍
 手动更新 PowerPoint 演示文稿中的表格可能很困难，尤其是对于大型数据集。 **Aspose.Slides for .NET** 提供了强大的解决方案来自动执行这些任务，从而节省时间并减少错误。
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [免费试用版](https://releases.aspose.com/slides/net/)
 - [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

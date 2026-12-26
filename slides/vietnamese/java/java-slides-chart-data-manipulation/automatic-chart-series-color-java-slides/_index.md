@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động tô màu chuỗi biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Màu chuỗi biểu đồ tự động trong Aspose.Slides cho Java
 
@@ -198,11 +191,3 @@ Có, bạn có thể định dạng thêm biểu đồ, chuỗi và nhãn khi c�
 ### Tôi có thể tìm thêm thông tin về cách sử dụng Aspose.Slides cho Java ở đâu?
 
 Để biết thêm thông tin và tài liệu chi tiết về Aspose.Slides cho Java, bạn có thể truy cập tài liệu tham khảo [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

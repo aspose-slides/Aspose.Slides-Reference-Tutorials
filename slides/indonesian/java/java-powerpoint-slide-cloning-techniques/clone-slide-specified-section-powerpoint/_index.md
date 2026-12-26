@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide ke Bagian Tertentu di PowerPoint
 
 ## Perkenalan
@@ -84,11 +78,3 @@ Anda dapat mengunduh uji coba gratis dari [Halaman uji coba gratis Aspose.Slides
 Versi uji coba memiliki beberapa keterbatasan. Untuk fitur lengkap, pertimbangkan untuk mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Dokumentasi terperinci tersedia di [Halaman dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

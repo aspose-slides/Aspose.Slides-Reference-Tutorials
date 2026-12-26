@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beágyazott videók kinyerése PowerPoint prezentációkból az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Fedezze fel az Aspose.Slides további funkcióit a prezentációs feladatok tov�
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató felvértezi Önt azzal a tudással, amellyel hatékonyan kezelheti a PowerPoint-bemutatókba ágyazott videótartalmakat az Aspose.Slides for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

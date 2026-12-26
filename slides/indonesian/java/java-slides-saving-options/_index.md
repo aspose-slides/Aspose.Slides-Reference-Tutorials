@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Penyimpanan Slide Java
-
-
 
 Dalam dunia presentasi dinamis, Java telah muncul sebagai bahasa serbaguna, yang menawarkan banyak alat dan pustaka untuk menyempurnakan tayangan slide Anda. Dalam hal mengelola dan menyesuaikan slide, Aspose.Slides for Java menonjol sebagai solusi yang hebat. Dalam artikel ini, kita akan membahas lebih mendalam tentang opsi penyimpanan Slides Java yang menarik menggunakan Aspose.Slides for Java.
 
@@ -54,11 +46,3 @@ Pelajari cara mengatur tipe tampilan yang telah ditetapkan sebelumnya di Java Sl
 Pelajari cara menyimpan presentasi PowerPoint sebagai read-only di Java menggunakan Aspose.Slides. Lindungi konten Anda dengan petunjuk langkah demi langkah dan contoh kode.
 ### [Menyimpan Properti di Java Slides](./save-properties-in-java-slides/)
 Optimalkan presentasi PowerPoint Anda dengan Aspose.Slides untuk Java. Pelajari cara mengatur properti, menonaktifkan enkripsi, menambahkan proteksi kata sandi, dan menyimpan dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

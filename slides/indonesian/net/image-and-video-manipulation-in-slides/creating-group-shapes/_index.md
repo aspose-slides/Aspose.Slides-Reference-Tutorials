@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Membuat Bentuk Grup di .NET
 
 ## Perkenalan
@@ -106,12 +100,3 @@ Kunjungi Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) untuk dukun
 Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat membeli lisensi lengkap untuk Aspose.Slides?
 Anda dapat membeli lisensi dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

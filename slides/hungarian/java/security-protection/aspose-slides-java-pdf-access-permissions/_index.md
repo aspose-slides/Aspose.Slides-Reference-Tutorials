@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-ek biztonságossá tétele az Aspose.Slides segítségével Java-ban: Hozzáférési engedélyek útmutatója
 
 ## Bevezetés
@@ -164,11 +159,3 @@ A további felfedezéshez érdemes lehet kísérletezni különböző beállít�
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Próbáld ki az Aspose.Slides-t Java-ban](https://releases.aspose.com/slides/java/)
 
 Kezdje magabiztosan PDF-fájljai védelmét az Aspose.Slides Java-verziójával még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

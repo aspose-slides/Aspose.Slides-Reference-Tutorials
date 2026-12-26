@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint의 렌더링 옵션
 
 ## 소개
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 물론입니다! Aspose.Slides를 사용하면 슬라이드를 렌더링하기 전에 사용자 지정 배경을 설정할 수 있습니다.
 ### 슬라이드를 PDF 문서로 바로 렌더링할 수 있는 방법이 있나요?
 네, Aspose.Slides는 PowerPoint 프레젠테이션을 높은 정확도로 PDF 파일로 직접 변환하는 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 내부 그림자 적용
 
 ## 소개
@@ -186,11 +181,3 @@ A5: 사용 `pres.save()` 적절한 파일 경로와 형식을 사용한 방법.
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

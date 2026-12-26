@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tölcsérdiagram Java diákban
-
 
 ## Bevezetés a tölcsérdiagram létrehozásába az Aspose.Slides Java-ban
 
@@ -145,11 +138,3 @@ A tölcsérdiagram pozícióját és méretét a 2. lépésben a diához való h
 ### Exportálhatom a diagramot különböző formátumokba, például PDF-be vagy képfájlba?
 
 Igen, az Aspose.Slides Java-ban lehetővé teszi a tölcsérdiagrammal ellátott prezentáció exportálását különböző formátumokba, beleértve a PDF-et, képformátumokat és egyebeket. Használhatja a `SaveFormat` beállítások a kívánt kimeneti formátum megadásához a prezentáció mentésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Presentasi PowerPoint dengan Aspose.Slides untuk Python
 
 Tutorial manajemen presentasi kami menyediakan panduan komprehensif untuk menangani file PowerPoint secara terprogram dalam Python. Ikuti panduan langkah demi langkah ini untuk mempelajari cara membuat presentasi baru, membuka file yang sudah ada dari berbagai sumber, menyimpan dalam berbagai format, dan mengonversi berbagai jenis presentasi yang populer. Tutorial praktis ini mencakup contoh kode lengkap untuk konversi file, manajemen properti presentasi, dan teknik pengoptimalan untuk membangun aplikasi pemrosesan PowerPoint yang tangguh dalam Python.
@@ -164,11 +159,3 @@ Pelajari cara mengubah ukuran slide PowerPoint ke ukuran A4 menggunakan Aspose.S
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で SVG エクスポートをマスター: 図形とテキストの書式設定ガイド
 
 ## 導入
@@ -177,11 +172,3 @@ A: 不足しているフォントに注意してください。また、すべ�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides で SVG の旅に乗り出し、プレゼンテーション プロジェクトの品質を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar una forma de línea a una diapositiva de PowerPoint con Aspose.Slides para Java
 
 Bienvenido a nuestra guía paso a paso para mejorar tus presentaciones de PowerPoint añadiendo formas de línea con la potente biblioteca Aspose.Slides para Java. Tanto si automatizas la creación de presentaciones como si personalizas diapositivas mediante programación, dominar la manipulación de elementos de diapositivas es crucial. En este tutorial, te mostraremos cómo añadir una forma de línea sencilla a tus diapositivas de PowerPoint fácilmente.
@@ -179,11 +174,3 @@ Ya aprendió a mejorar sus presentaciones de PowerPoint añadiendo formas de lí
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foros de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

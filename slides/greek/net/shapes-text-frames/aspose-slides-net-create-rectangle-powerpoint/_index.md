@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία ορθογωνίου στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ license.SetLicense("Path to your license file");
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή του Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

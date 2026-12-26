@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स में फ़ॉन्ट अनुकूलन में महारत हासिल करें
 पायथन के लिए Aspose.Slides लाइब्रेरी का उपयोग करके अपनी प्रस्तुति की टेक्स्ट शैलियों को आसानी से बढ़ाने की शक्ति का पता लगाएं। यह व्यापक गाइड आपको अपनी स्लाइड्स को आकर्षक बनाने के लिए आकृतियों के भीतर फ़ॉन्ट गुण सेट करने के बारे में बताएगी।
 
@@ -171,11 +166,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 ## संसाधन
 - [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/)
 - [पायथन के लिए Aspose.Slides डाउनलोड करें](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

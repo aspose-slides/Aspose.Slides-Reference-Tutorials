@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adjusting Shapes in PowerPoint Using Aspose.Slides for Java
 ## Master Your PowerPoint Customization Skills!
 In today's digital landscape, creating impactful PowerPoint presentations is crucial for professionals and academics alike. Customizing shapes like rectangles and arrows can significantly enhance your slides' visual appeal. However, manually adjusting these elements can be tedious. This guide will teach you how to effortlessly adjust rectangle and arrow shapes in PowerPoint presentations using Aspose.Slides for Java, streamlining the customization process for professional-looking results.
@@ -165,11 +160,3 @@ In this tutorial, you've learned how to adjust rectangle and arrow shapes in Pow
 ### Next Steps
 - Experiment with other shape types and adjustments.
 - Integrate Aspose.Slides features into larger projects or systems.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

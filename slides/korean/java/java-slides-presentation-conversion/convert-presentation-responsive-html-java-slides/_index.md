@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 프레젠테이션을 반응형 HTML로 변환
-
 
 ## Java Slides에서 프레젠테이션을 반응형 HTML로 변환하는 방법 소개
 
@@ -116,11 +109,3 @@ Java용 Aspose.Slides를 설치하려면 웹사이트를 방문하여 라이브�
 ### 프레젠테이션을 다른 형식으로도 변환할 수 있나요?
 
 네, Aspose.Slides는 PDF, 이미지 등 다양한 출력 형식을 지원합니다. 추가 변환 옵션은 설명서에서 확인하실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

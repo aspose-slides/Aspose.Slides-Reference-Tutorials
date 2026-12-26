@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाओं में मर्ज किए गए कक्षों को कैसे पहचानें और प्रबंधित करें
 
 ## परिचय
@@ -143,11 +138,3 @@ presentation = slides.Presentation()
 - **खरीदना:** https://purchase.aspose.com/buy
 - **मुफ्त परीक्षण:** https://releases.aspose.com/slides/python-net/
 - **अस्थायी लाइसेंस:** https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

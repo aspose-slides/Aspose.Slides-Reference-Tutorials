@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak verbluffende dynamische bubbeldiagrammen in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -171,11 +166,3 @@ Klaar om verder te gaan? Ontdek extra grafiektypen of personaliseer je presentat
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze handleiding bent u nu in staat om aantrekkelijke dynamische bellendiagrammen te maken die uw datapresentaties verbeteren. Veel plezier met het maken van diagrammen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

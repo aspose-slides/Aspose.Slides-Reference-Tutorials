@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení pozice osy grafu v Aspose.Slides pro Javu
 
 ## Zavedení
@@ -139,11 +134,3 @@ Experimentujte s různými typy a konfiguracemi grafů, abyste zjistili, co nejl
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

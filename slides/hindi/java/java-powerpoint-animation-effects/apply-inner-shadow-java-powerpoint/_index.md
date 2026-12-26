@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट प्रेजेंटेशन में इनर शैडो लागू करें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Slides एक निःशुल्क परीक्षण प्रद
 हां, आप छाया प्रभाव के विभिन्न मापदंडों को, जैसे धुंधलापन त्रिज्या, दिशा, दूरी और रंग, अपनी आवश्यकताओं के अनुरूप अनुकूलित कर सकते हैं।
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप इसका संदर्भ ले सकते हैं [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) विस्तृत जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

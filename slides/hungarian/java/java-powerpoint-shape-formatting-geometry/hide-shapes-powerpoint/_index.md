@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok elrejtése a PowerPointban
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Az Aspose.Slides számos programozási nyelven elérhető, beleértve a .NET-et,
 Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást kaphatsz a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

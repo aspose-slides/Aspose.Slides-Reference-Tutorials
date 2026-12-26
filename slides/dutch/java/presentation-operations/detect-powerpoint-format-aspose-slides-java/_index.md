@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-indelingen detecteren met Aspose.Slides in Java: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -176,11 +171,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer de oplossing vandaag nog
 - [Gratis proefversie](https://releases.aspose.com/slides/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

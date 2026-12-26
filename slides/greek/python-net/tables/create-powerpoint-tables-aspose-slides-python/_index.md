@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε πίνακες PowerPoint με Aspose.Slides & Python
 
 Η δημιουργία πινάκων σε παρουσιάσεις PowerPoint μέσω προγραμματισμού μπορεί να σας εξοικονομήσει χρόνο και να διασφαλίσει τη συνέπεια σε όλα τα έγγραφα. Είτε δημιουργείτε αναφορές, είτε δημιουργείτε εκπαιδευτικό υλικό είτε αναπτύσσετε αυτοματοποιημένα εργαλεία παρουσίασης, η χρήση του Aspose.Slides για Python απλοποιεί αυτήν τη διαδικασία επιτρέποντας την απρόσκοπτη ενσωμάτωση της δημιουργίας πινάκων στη βάση κώδικα σας. Αυτός ο οδηγός βήμα προς βήμα θα σας καθοδηγήσει στα βήματα για να δημιουργήσετε έναν πίνακα PowerPoint στην πρώτη διαφάνεια χρησιμοποιώντας το Aspose.Slides και την Python.
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

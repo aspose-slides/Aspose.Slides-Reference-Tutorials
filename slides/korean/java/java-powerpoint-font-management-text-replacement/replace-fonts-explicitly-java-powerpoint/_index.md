@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 글꼴을 명시적으로 바꾸기
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Slides for Java는 상용 라이브러리이지만 무료 평가판 버�
 아니요. Aspose.Slides 라이브러리를 다운로드하여 프로젝트에 포함하면 오프라인에서 사용할 수 있습니다.
 ### Aspose.Slides를 사용하면서 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és adhatunk hozzá kördiagramot egy prezentációhoz az Aspose.Slides for .NET használatával?
 ## Bevezetés
 lebilincselő prezentációk készítése gyakran többet jelent, mint pusztán szöveg; a vizuális elemek, mint például a diagramok, jelentősen fokozhatják az adattörténet-mesélés hatását. Ha programozott módon szeretne dinamikus kördiagramokat hozzáadni PowerPoint-prezentációihoz, **Aspose.Slides .NET-hez** egy hatékony eszköz, amely zökkenőmentessé és hatékonnyá teszi ezt a feladatot. Ez az oktatóanyag végigvezeti Önt egy kördiagram prezentációs diához való hozzáadásának és külső adatforrásokkal való konfigurálásának folyamatán.
@@ -130,11 +125,3 @@ Fedezze fel a lehetőségeket a diagramstílusok testreszabásával, további di
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 Kezdje el integrálni az Aspose.Slides-t projektjeibe még ma, hogy javítsa és automatizálja PowerPoint-prezentációit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

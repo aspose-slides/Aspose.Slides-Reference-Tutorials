@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření zvětšení sekce v PowerPointu
-
 
 ## Zavedení
 V tomto tutoriálu se ponoříme do vytváření zoomů sekcí v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu. Zoomy sekcí jsou výkonná funkce, která vám umožňuje plynule procházet různými sekcemi prezentace, čímž vylepšuje jak organizaci, tak celkový uživatelský zážitek. Rozdělením složitých prezentací na snadno stravitelné sekce můžete efektivně sdělit své sdělení a zaujmout své publikum.
@@ -80,11 +73,3 @@ Aspose.Slides pro Javu podporuje přiblížení sekcí v různých formátech Po
 Ano, můžete přidat přiblížení sekcí do existujících prezentací pomocí Aspose.Slides pro Javu podle kroků popsaných v tomto tutoriálu.
 ### Kde mohu najít další podporu nebo pomoc s Aspose.Slides pro Javu?
 Pro další podporu nebo pomoc můžete navštívit fórum Aspose.Slides pro Javu. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

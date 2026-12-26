@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en surbrillance du texte et règles de secours dans Java PowerPoint
-
 
 ## Introduction
 
@@ -34,11 +27,3 @@ En suivant ces tutoriels, vous serez parfaitement équipé pour améliorer vos p
 Apprenez à surligner du texte dans PowerPoint avec Aspose.Slides pour Java. Automatisez et améliorez vos présentations sans effort grâce à notre guide détaillé.
 ### [Collection de règles de secours dans Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Apprenez à gérer les règles de remplacement des polices dans vos présentations PowerPoint avec Aspose.Slides pour Java. Améliorez facilement la compatibilité entre vos appareils.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

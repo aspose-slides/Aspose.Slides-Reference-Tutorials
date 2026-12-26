@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir l'affichage du masque des diapositives dans PPTX avec Aspose.Slides .NET : guide complet
 
 ## Introduction
@@ -155,11 +150,3 @@ Enveloppez votre code dans des blocs try-catch pour gérer les erreurs potentiel
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous êtes prêt à exploiter la puissance d'Aspose.Slides pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

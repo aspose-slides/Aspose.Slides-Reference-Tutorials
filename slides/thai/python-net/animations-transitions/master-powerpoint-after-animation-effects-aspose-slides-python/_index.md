@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้เอฟเฟกต์ After-Animation ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -191,11 +186,3 @@ A1: ติดตั้งผ่าน pip โดยใช้ `pip install aspose
 
 **คำถามที่ 2: ฉันสามารถเปลี่ยนเอฟเฟ็กต์แอนิเมชันบนสไลด์ทั้งหมดพร้อมกันได้หรือไม่**
 A2: ใช่ คุณสามารถใช้การเปลี่ยนแปลงกับสไลด์หลาย ๆ สไลด์ได้โดยการทำซ้ำในแต่ละสไลด์ในงานนำเสนอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

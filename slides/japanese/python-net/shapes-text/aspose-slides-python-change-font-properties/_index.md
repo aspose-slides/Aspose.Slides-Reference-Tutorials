@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python 用 Aspose.Slides をマスター: PowerPoint のフォント プロパティをプログラムで変更する
 
 ## 導入
@@ -199,11 +194,3 @@ Aspose.Slides for Python を使用して PowerPoint スライドのフォント�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

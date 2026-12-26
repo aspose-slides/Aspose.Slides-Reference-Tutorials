@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Header, Footer, dan Catatan PowerPoint untuk Aspose.Slides .NET
 
 Kuasai metadata presentasi dengan tutorial Aspose.Slides terperinci kami untuk header, footer, dan catatan dalam .NET. Panduan praktis ini menunjukkan cara membuat presentasi profesional dengan mengonfigurasi header dan footer, mengelola nomor slide, dan menerapkan catatan pembicara yang komprehensif secara terprogram. Setiap tutorial mencakup contoh kode C# yang berfungsi yang menunjukkan cara menerapkan konten tambahan yang konsisten di beberapa slide, memastikan presentasi Anda mencakup semua informasi kontekstual yang diperlukan untuk audiens dan penyaji.
@@ -47,11 +42,3 @@ Pelajari cara mengelola visibilitas footer di semua slide di PowerPoint dengan A
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

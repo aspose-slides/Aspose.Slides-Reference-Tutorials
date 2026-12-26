@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint फ़ाइल प्रबंधन में महारत हासिल करें: आसानी से प्रारूपों का पता लगाएं और स्लाइड जोड़ें
 
 ## परिचय
@@ -198,11 +193,3 @@ Aspose.Slides for .NET बहुमुखी अनुप्रयोग प्�
 - **सहायता:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड के साथ, आप अपनी परियोजनाओं में .NET के लिए Aspose.Slides का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

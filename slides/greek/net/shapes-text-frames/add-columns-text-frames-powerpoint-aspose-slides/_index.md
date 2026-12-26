@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε στήλες σε πλαίσια κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 ## Εισαγωγή
 Η οργάνωση περιεχομένου σε στήλες μέσα σε ένα σχήμα στο PowerPoint μπορεί να βελτιώσει σημαντικά τις παρουσιάσεις σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στην προσθήκη στηλών σε πλαίσια κειμένου χρησιμοποιώντας το Aspose.Slides για .NET, βελτιώνοντας τόσο την αισθητική όσο και την αποτελεσματικότητα της ροής εργασίας.
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [Αγορά αδειών χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/net/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

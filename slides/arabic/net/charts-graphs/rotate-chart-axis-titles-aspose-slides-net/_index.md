@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تدوير عناوين محاور المخطط في PowerPoint باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 ## مقدمة
 غالبًا ما يتطلب إنشاء عروض تقديمية جذابة بصريًا تخصيص المخططات البيانية لعرض بياناتك بشكل أفضل. ومن التحديات الشائعة ضبط اتجاه عناوين محاور المخططات البيانية، خاصةً عند التعامل مع مساحة محدودة أو عند السعي إلى تصميم جمالي محدد. يركز هذا البرنامج التعليمي على كيفية ضبط زاوية دوران عنوان محور المخطط البياني بسهولة باستخدام Aspose.Slides لـ .NET.
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

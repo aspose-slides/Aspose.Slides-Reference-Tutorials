@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εναλλαγή γραμμών και στηλών σε γραφήματα χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ A5: Μπορείτε να ζητήσετε βοήθεια μέσω του [Φό�
 - **Αγορά και δοκιμαστικές άδειες χρήσης:** Πληροφορίες διαθέσιμες στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμές](https://releases.aspose.com/slides/net/).
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας βοηθήσει να εναλλάσσετε αποτελεσματικά γραμμές και στήλες σε γραφήματα χρησιμοποιώντας το Aspose.Slides για .NET, βελτιώνοντας τις δυνατότητες παρουσίασης δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

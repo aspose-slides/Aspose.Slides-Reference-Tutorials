@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العروض التقديمية إلى HTML باستخدام الخطوط المضمنة
-
 
 في عصرنا الرقمي، أصبحت مشاركة العروض التقديمية والمستندات عبر الإنترنت ممارسة شائعة. ومع ذلك، فإن أحد التحديات التي تظهر غالبًا هو ضمان عرض الخطوط بشكل صحيح عند تحويل العروض التقديمية إلى HTML. سيرشدك هذا البرنامج التعليمي خطوة بخطوة خلال عملية استخدام Aspose.Slides for .NET لتحويل العروض التقديمية إلى HTML باستخدام خطوط مدمجة، مما يضمن ظهور مستنداتك كما تريدها تمامًا.
 
@@ -128,12 +121,3 @@ pres.Save("pres.html", SaveFormat.Html, htmlOptionsEmbed);
 ### 5. أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Slides لـ .NET؟
 
 يمكنك الوصول إلى مجموعة كبيرة من الموارد، بما في ذلك الوثائق، على [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

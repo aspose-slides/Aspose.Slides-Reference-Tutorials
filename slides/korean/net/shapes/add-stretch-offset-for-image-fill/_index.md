@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint 슬라이드에 이미지 추가
 
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 수정할 수 있는 강력한 기능을 제공합니다. 이 예제에서는 외부 이미지를 로드하여 프레젠테이션 슬라이드에 액자로 추가하는 방법을 보여줍니다. 이는 보고서 생성, 템플릿 생성 또는 데이터 소스에서 동적으로 프레젠테이션을 작성할 때 일반적으로 필요한 기능입니다.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1. 다음 방법 중 하나를 사용하여 .NET용 Aspose.Slides를 설치하세요.
@@ -41,11 +30,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

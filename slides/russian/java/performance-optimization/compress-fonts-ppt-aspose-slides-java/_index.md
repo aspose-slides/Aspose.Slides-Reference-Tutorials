@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сжатие шрифтов PowerPoint с помощью Aspose.Slides Java для уменьшения размера файлов
 
 ## Введение
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Готовы ли вы внедрить это решение в свои презентации? Погрузитесь в Aspose.Slides для Java и изучите весь потенциал автоматизированного сжатия шрифтов!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

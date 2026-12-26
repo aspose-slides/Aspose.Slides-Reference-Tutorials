@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengkloning Slide dan Masternya di Presentasi Lain Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -189,11 +184,3 @@ Jangan ragu untuk menerapkan solusi ini dalam proyek Anda dan lihat bagaimana in
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

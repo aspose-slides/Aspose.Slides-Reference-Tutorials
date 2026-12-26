@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Gambar Bagan di Java Slides
-
 
 ## Pengantar untuk Mendapatkan Gambar Bagan di Java Slides
 
@@ -100,11 +93,3 @@ Ya, Aspose.Slides untuk Java dapat digunakan untuk tujuan komersial. Aplikasi in
 ### Bisakah saya menyimpan gambar bagan dalam format yang berbeda?
 
 Tentu saja! Anda dapat menyimpan gambar grafik dalam berbagai format, seperti JPEG atau GIF, dengan menentukan ekstensi file yang sesuai di `ImageIO.write` metode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

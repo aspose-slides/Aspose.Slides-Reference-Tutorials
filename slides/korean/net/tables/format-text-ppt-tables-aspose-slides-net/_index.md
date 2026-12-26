@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 표의 텍스트 서식을 완벽하게 조정하세요
 
 ## 소개
@@ -156,11 +151,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 애니메이션 효과�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 표 열의 텍스트 서식을 지정하는 데 능숙해질 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

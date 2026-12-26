@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python を使用して Aspose.Slides でマクロ ハイパーリンク クリックを設定する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -162,11 +157,3 @@ A5: Aspose.Slides は幅広い PowerPoint 形式をサポートしています�
 - **サポート：** ご質問はコミュニティフォーラムにご参加ください。 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
 
 このガイドが、プレゼンテーションをよりインタラクティブで効率的なものにするお役に立てれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

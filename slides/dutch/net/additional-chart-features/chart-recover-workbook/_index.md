@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose.Slides .NET te gebruiken om een werkmap uit een grafiek te herstellen
-
 
 Als je met PowerPoint-presentaties in .NET wilt werken, is Aspose.Slides voor .NET een krachtige bibliotheek die je kan helpen je doelen te bereiken. In deze tutorial begeleiden we je door het proces van het herstellen van een werkmap uit een grafiek in een PowerPoint-presentatie met Aspose.Slides voor .NET. Deze krachtige functie kan handig zijn wanneer je gegevens uit grafieken in je presentaties wilt halen. We splitsen het proces op in eenvoudig te volgen stappen, zodat je goed begrijpt hoe je deze taak uitvoert.
 
@@ -109,11 +102,3 @@ Om een licentie voor Aspose.Slides voor .NET aan te schaffen, gaat u naar de Asp
 ### 5. Wat is de maximale titellengte voor SEO-optimalisatie?
 
 Voor SEO-optimalisatie is het raadzaam om de titel maximaal 60 tekens te houden. Zo weet u zeker dat deze goed wordt weergegeven in de zoekresultaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

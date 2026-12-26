@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập Slides theo Index trong Java: Hướng dẫn đầy đủ sử dụng Aspose.Slides
 
 ## Cách truy cập một Slide theo chỉ mục trong Java bằng Aspose.Slides
@@ -153,11 +148,3 @@ Khám phá thêm bằng cách thử nghiệm các tính năng khác của Aspose
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides for Java ngay hôm nay và khai thác sức mạnh của công cụ quản lý bài thuyết trình theo chương trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

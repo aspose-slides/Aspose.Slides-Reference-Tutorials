@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PDF a PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -157,11 +152,3 @@ Has aprendido a usar Aspose.Slides para Java para convertir documentos PDF en pr
 - **Prueba gratuita:** Descargue una versión de prueba desde [Prueba gratuita de Aspose](https://releases.aspose.com/slides/java/).
 - **Licencia temporal:** Obtenga una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Si tiene preguntas, visite el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

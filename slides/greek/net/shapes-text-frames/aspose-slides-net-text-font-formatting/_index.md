@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια μορφοποίηση κειμένου και γραμματοσειράς σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
 Στη σημερινή ψηφιακή εποχή, η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας—είτε πρόκειται για επαγγελματικές συναντήσεις, εκπαιδευτικές διαλέξεις είτε για προσωπικά έργα. Ο αποτελεσματικός σχεδιασμός παρουσιάσεων συχνά εξαρτάται από την ικανότητα μορφοποίησης κειμένου μέσα σε σχήματα όπως ορθογώνια ή κύκλους. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση **Aspose.Slides για .NET** για να αναβαθμίσετε τις διαφάνειές σας με προσαρμοσμένα στυλ κειμένου και γραμματοσειράς.
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

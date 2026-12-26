@@ -7,12 +7,6 @@ weight: 12
 url: /java/media-controls/support-for-interrupt-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Support for Interrupt in Java Slides
 
 # Introduction to Support for Interrupt in Java Slides with Aspose.Slides for Java
@@ -141,11 +135,3 @@ Interrupt handling is especially useful in scenarios where you need to process l
 ### Where can I access more resources and documentation for Aspose.Slides for Java?
 
 You can find comprehensive documentation, tutorials, and examples for Aspose.Slides for Java on the [Aspose website](https://reference.aspose.com/slides/java/). Additionally, you can reach out to the Aspose support team for assistance with your specific use case.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

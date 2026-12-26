@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにおける従量制ライセンス
-
 
 ## Aspose.Slides for Java における従量制ライセンスの概要
 
@@ -115,12 +108,3 @@ Aspose から従量制ライセンスキーを取得できます。詳細につ�
 ### 従量制ライセンスにはインターネット接続が必要ですか?
 
 はい、従量制ライセンスを設定および検証するにはインターネット接続が必要です。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

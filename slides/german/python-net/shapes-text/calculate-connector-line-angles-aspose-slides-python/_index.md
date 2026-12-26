@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berechnen Sie Verbindungslinienwinkel in PowerPoint mit Aspose.Slides für Python
 ## Einführung
 Standen Sie schon einmal vor der Herausforderung, die genauen Winkel von Verbindungslinien in einer PowerPoint-Präsentation zu bestimmen? Egal, ob Sie Foliendesigns automatisieren oder dynamische Präsentationen erstellen – die genaue Berechnung dieser Winkel kann ohne die richtigen Tools eine Herausforderung sein. Geben Sie ein **Aspose.Slides für Python**– eine robuste Bibliothek, die diesen Prozess mühelos vereinfacht.
@@ -155,11 +150,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Verbindungslinienwinkel mit Aspose
    - In diesem Tutorial liegt der Schwerpunkt auf Linien und Verbindungsstücken. Für andere Formen sind möglicherweise andere Ansätze erforderlich.
 4. **Wie integriere ich dies in andere Systeme?**
    - Verwenden Sie Python-Bibliotheken wie `requests` oder `smtplib` um berechnete Daten mit externen Anwendungen zu teilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

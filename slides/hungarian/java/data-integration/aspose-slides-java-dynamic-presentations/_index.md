@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Dinamikus PowerPoint prezentációk készítése
 
 ## Bevezetés
@@ -217,11 +212,3 @@ V: Igen, az Aspose.Slides egy önálló könyvtár, amelyhez nem szükséges Mic
 
 **K: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
 A: Használjon memóriakezelési technikákat és optimalizálja a diák tartalmát a teljesítmény javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的动画类别元素
-
 
 ## Java 幻灯片中动画类别元素简介
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 最后，将修改后的演示文稿与动画图表一起保存到新文件中。替换 `"AnimatingCategoriesElements_out.pptx"` 使用您想要的输出文件名。
 
-
 ## Java 幻灯片中动画类别元素的完整源代码
 ```java
 // 文档目录的路径。
@@ -125,12 +117,3 @@ finally
 ### 如何了解有关 Aspose.Slides for Java 的更多信息？
 
 如需全面的文档和其他资源，请访问 [Aspose.Slides for Java API参考](https://reference.aspose.com/slides/java/)。您也可以从 [这里](https://releases。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

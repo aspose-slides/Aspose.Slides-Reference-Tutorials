@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi PowerPoint .NET: Memuat & Menganimasikan dengan Aspose.Slides
 
 ## Perkenalan
@@ -161,11 +156,3 @@ A5: Jelajahi yang resmi [Dokumentasi Aspose.Slides](https://reference.aspose.com
 - **Mendukung**: [Forum Aspose untuk Slide](https://forum.aspose.com/c/slides/11)
 
 Selamat mengotomatiskan! Jelajahi berbagai kemungkinan dengan Aspose.Slides dan hidupkan presentasi Anda secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

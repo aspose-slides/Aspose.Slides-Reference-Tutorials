@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد محتوى PDF إلى العروض التقديمية
-
 
 ## مقدمة
 يُمكن لدمج محتوى من مصادر مُختلفة في عروضك التقديمية أن يُحسّن الجوانب البصرية والإعلامية لشرائحك. يُوفر Aspose.Slides for .NET حلاً مُتكاملاً لاستيراد محتوى PDF إلى العروض التقديمية، مما يُتيح لك تعزيز شرائحك بمعلومات خارجية. في هذا الدليل الشامل، سنشرح لك عملية استيراد محتوى PDF باستخدام Aspose.Slides for .NET. من خلال تعليمات مُفصلة خطوة بخطوة وأمثلة من الكود المصدري، ستتمكن من دمج محتوى PDF بسلاسة في عروضك التقديمية.
@@ -75,11 +68,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 
 ## خاتمة
 يُعد دمج محتوى PDF في العروض التقديمية باستخدام Aspose.Slides لـ .NET طريقة فعّالة لتعزيز شرائحك بمعلومات خارجية. باتباع الدليل المفصل واستخدام أمثلة التعليمات البرمجية المصدرية المُقدّمة، يمكنك استيراد محتوى PDF بسلاسة وإنشاء عروض تقديمية تجمع بين مصادر معلومات متنوعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

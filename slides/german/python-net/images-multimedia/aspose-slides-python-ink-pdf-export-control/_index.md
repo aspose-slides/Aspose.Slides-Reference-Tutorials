@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Tintensteuerung beim PDF-Export mit Aspose.Slides für Python
 
 ## Einführung
@@ -156,11 +151,3 @@ Durch die Beherrschung der Tintensteuerung mit Aspose.Slides für Python können
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Experimentieren Sie mit diesen Funktionen und entdecken Sie die weiteren Möglichkeiten von Aspose.Slides für Python. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

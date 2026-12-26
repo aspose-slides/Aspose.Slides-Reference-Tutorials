@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε γραφήματα ραντάρ σε Java χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να δημιουργείτε και να προσαρμόζετε γραφήματα ραντάρ σε Java χρησιμοποιώντας το Aspose.Slides. Αυτή η ισχυρή βιβλιοθήκη επιτρέπει εκτεταμένη προσαρμογή και ενσωμάτωση στις εφαρμογές σας, καθιστώντας την μια εξαιρετική επιλογή για προγραμματιστές που θέλουν να βελτιώσουν τις δυνατότητες παρουσίασής τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

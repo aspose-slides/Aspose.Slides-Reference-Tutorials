@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать презентации PowerPoint в XAML с помощью Aspose.Slides Java для разработки современного пользовательского интерфейса
 
 ## Введение
@@ -173,11 +168,3 @@ A: Да, вы можете пройтись по каталогу файлов P
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать возможности Aspose.Slides.
 - **Временная лицензия**Получите временную лицензию для длительного использования.
 - **Поддерживать**: Посетите [Форумы Aspose](https://forum.aspose.com/c/slides/11) для оказания общественной и профессиональной помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

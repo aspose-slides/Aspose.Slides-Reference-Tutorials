@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的圖表取得範圍
-
 
 ## Java 投影片中圖表取得範圍簡介
 
@@ -106,12 +99,3 @@ Aspose.Slides for Java 是一個商業庫，但您可以透過免費試用來探
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資源和文件？
 
 您可以在網站上找到有關 Aspose.Slides for Java 的綜合文件和資源： [Aspose.Slides for Java 文檔](https://reference。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

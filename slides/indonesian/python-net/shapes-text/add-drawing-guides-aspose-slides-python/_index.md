@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Panduan Gambar Vertikal dan Horizontal di PowerPoint Menggunakan Aspose.Slides & Python
 ## Perkenalan
 Membuat presentasi yang menarik secara visual sering kali memerlukan penyelarasan dan penyesuaian tata letak yang tepat. Dengan Aspose.Slides untuk Python, Anda dapat menambahkan panduan gambar vertikal dan horizontal ke slide secara terprogram, sehingga menyederhanakan proses desain. Tutorial ini akan memandu Anda dalam menyiapkan dan menggunakan fitur ini.
@@ -113,11 +108,3 @@ Kini Anda tahu cara menambahkan panduan gambar vertikal dan horizontal di PowerP
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

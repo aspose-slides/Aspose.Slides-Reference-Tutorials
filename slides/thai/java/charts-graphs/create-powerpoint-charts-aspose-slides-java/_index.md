@@ -112,10 +112,6 @@ url: /th/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิคอลัมน์แบบกลุ่มใน PowerPoint ด้วย Aspose.Slides for Java
 
 การสร้างแผนภูมิคอลัมน์แบบกลุ่มในไฟล์ PowerPoint เคยต้องทำการแก้ไข XML อย่างยุ่งยากหรือจำเป็นต้องติดตั้ง Office เต็มรูปแบบ ด้วย **Aspose.Slides for Java** คุณสามารถสร้างแผนภูมิได้โดยโปรแกรม, ปรับข้อมูล, และส่งออกภาพในไม่กี่วินาที บทแนะนำนี้จะพาคุณผ่านการสร้างงานนำเสนอ, แทรกแผนภูมิคอลัมน์แบบกลุ่ม, และอ่านช่วงข้อมูลพื้นฐานเพื่อให้คุณตรวจสอบหรือบันทึกไว้ภายหลัง สำหรับข้อมูลเพิ่มเติม เยี่ยมชม [Aspose website](https://releases.aspose.com/slides/java/).
@@ -273,10 +269,3 @@ Happy charting with Aspose.Slides for Java!
 - [Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Master PowerPoint Slide Automation with Aspose.Slides Java: A Comprehensive Guide for Batch Processing](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Create Sunburst Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение табличных значений из PowerPoint с помощью Aspose.Slides Python
 
 ## Введение
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы сможете эффективно управлять и извлекать ценные данные из ваших презентаций PowerPoint с помощью Aspose.Slides Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

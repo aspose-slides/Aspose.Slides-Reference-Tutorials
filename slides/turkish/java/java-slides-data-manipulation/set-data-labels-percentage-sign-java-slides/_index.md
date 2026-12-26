@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Etiketlerini Ayarla Yüzde Oturum Açma Java Slaytları
-
 
 ## Aspose.Slides for Java'da Veri Etiketlerini Ayarlama Yüzde İşaretine Giriş
 
@@ -184,12 +177,3 @@ Evet, veri etiketlerinin yazı tipi boyutunu, `setFontHeight` kodda gösterildi�
 ### Grafiğe daha fazla seri nasıl ekleyebilirim?
 
 Grafiğe ek seriler eklemek için şunu kullanabilirsiniz: `add` yöntem üzerinde `IChartSeriesCollection` nesne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

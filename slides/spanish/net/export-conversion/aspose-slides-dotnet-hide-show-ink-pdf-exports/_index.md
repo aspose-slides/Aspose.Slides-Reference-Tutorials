@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides .NET: Ocultar o mostrar anotaciones de tinta en exportaciones PDF
 
 ## Introducción
@@ -188,11 +183,3 @@ Ya domina el control de las anotaciones de tinta durante las exportaciones de PD
 - **Compra**: https://purchase.aspose.com/buy
 - **Prueba gratuita**: https://releases.aspose.com/slides/net/
 - **Licencia temporal**: https://purchase.aspose.com/licencia-temporal/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

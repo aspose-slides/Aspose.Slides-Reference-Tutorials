@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลที่มีประสิทธิภาพจากกล้องใน PowerPoint
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Slides สามารถใช้ได้สำหรับภาษา
 ใช่ สามารถซื้อใบอนุญาตเชิงพาณิชย์ได้ [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันสามารถหาเอกสารสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 เอกสารประกอบมีให้ใช้งาน [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

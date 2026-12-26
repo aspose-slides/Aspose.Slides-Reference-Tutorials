@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit prstencový graf v PowerPointu pomocí Aspose.Slides pro .NET
 Vytváření vizuálně poutavých grafů je nezbytné pro efektivní prezentaci dat. Prstencové grafy jsou ideální pro ilustraci částí celku, což je činí ideálními pro vizualizaci dat v procentech. Tento tutoriál vás provede vytvořením dynamického prstencového grafu v PowerPointu pomocí výkonné knihovny Aspose.Slides pro .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Závěr
 Dodržováním tohoto návodu jste se naučili, jak vytvořit dynamický prstencový graf v PowerPointu pomocí knihovny Aspose.Slides pro .NET. Tato výkonná knihovna umožňuje rozsáhlé úpravy, které vám umožní přesně přizpůsobit grafy potřebám vaší prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

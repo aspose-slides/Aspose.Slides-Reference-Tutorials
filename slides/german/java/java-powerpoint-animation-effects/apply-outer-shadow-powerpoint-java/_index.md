@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Äußeren Schatten in PowerPoint mit Java anwenden
 
 ## Einführung
@@ -129,11 +123,3 @@ Ja, Sie können Effekte nicht nur auf Formen, sondern auch auf einzelne Textabsc
 
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides?
 Weitere Informationen finden Sie im [Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte API-Referenzen und erkunden Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

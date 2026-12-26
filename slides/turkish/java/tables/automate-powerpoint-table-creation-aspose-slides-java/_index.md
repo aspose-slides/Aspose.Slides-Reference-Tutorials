@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Tablo Oluşturmayı Otomatikleştirin
 
 Günümüzün hızlı tempolu profesyonel ortamında, görsel olarak çekici ve iyi organize edilmiş slaytlar oluşturmak esastır. **Java için Aspose.Slides**, PowerPoint sunumlarınızdaki tabloların oluşturulmasını ve biçimlendirilmesini otomatikleştirebilir, böylece zamandan tasarruf edebilir ve sunum kalitenizi artırabilirsiniz.
@@ -176,11 +171,3 @@ A4: Büyük sunumlar önemli miktarda bellek tüketebilir. Nesneleri uygun şeki
 
 **S5: Aspose.Slides'ı kullanarak PowerPoint'teki tablo hücrelerine koşullu biçimlendirmeyi nasıl uygularım?**
 C5: Excel gibi koşullu biçimlendirme için doğrudan destek mevcut olmasa da, kodunuzda mantığı kullanarak stilleri veya renkleri program aracılığıyla değiştirerek hücreleri koşullara göre biçimlendirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

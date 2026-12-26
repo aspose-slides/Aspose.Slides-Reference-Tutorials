@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire l'audio des hyperliens PowerPoint avec Aspose.Slides
-
 
 Dans le monde des présentations multimédias, l'audio joue un rôle essentiel pour améliorer l'impact global de vos diapositives. Avez-vous déjà vu une présentation PowerPoint contenant des liens audio et vous êtes-vous demandé comment extraire l'audio pour une autre utilisation ? Avec Aspose.Slides pour .NET, vous pouvez facilement y parvenir. Dans ce guide étape par étape, nous vous expliquerons comment extraire l'audio d'un lien hypertexte dans une présentation PowerPoint.
 
@@ -113,12 +106,3 @@ Oui, vous pouvez obtenir une licence temporaire pour Aspose.Slides pour .NET pou
 
 ### Existe-t-il d’autres formats audio pris en charge pour l’extraction, en dehors de MPG ?
 Aspose.Slides pour .NET vous permet d'extraire des fichiers audio dans divers formats, y compris MPG. Vous pouvez ensuite les convertir au format de votre choix.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

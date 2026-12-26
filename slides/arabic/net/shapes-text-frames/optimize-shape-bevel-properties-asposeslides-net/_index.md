@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد خصائص حافة الشكل وتحسينها باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -150,11 +145,3 @@ double height = threeDEffectiveData.BevelTop.Height;
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يُمكّنك هذا البرنامج التعليمي من استخدام Aspose.Slides لـ .NET بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中添加飞行动画
 
 ## 介绍
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - 通过单独处理较小的部分进行优化或根据需要调整幻灯片内容。
 5. **如何使用 Aspose.Slides 自动执行重复性任务？**
    - 使用 Python 脚本自动执行常见任务并简化工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

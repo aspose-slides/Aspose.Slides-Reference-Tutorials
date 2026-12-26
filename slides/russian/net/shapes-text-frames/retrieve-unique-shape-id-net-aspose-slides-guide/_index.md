@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить уникальные идентификаторы фигур в .NET с помощью Aspose.Slides: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Реализовав это руководство, вы теперь готовы обрабатывать идентификацию фигур в приложениях .NET с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

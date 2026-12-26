@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vlastních vlastností dokumentů v Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -175,11 +170,3 @@ Zvažte prozkoumání pokročilejších funkcí Aspose.Slides nebo integraci té
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste dobře vybaveni k zvládnutí vlastních vlastností dokumentů v Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

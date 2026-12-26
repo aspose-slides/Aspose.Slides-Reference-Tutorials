@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的字体替换
 
 ## 介绍
@@ -98,11 +92,3 @@ Aspose.Slides 针对性能进行了优化，确保高效的字体替换过程，
 
 ### Aspose.Slides 用户可以获得技术支持吗？
 是的，Aspose 通过其专用论坛为 Aspose.Slides 用户提供全面的技术支持，为实施和故障排除提供帮助和指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

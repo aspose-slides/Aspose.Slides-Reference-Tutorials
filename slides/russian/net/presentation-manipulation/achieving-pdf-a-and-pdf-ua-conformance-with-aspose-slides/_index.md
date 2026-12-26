@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Достижение соответствия PDF/A и PDF/UA с помощью Aspose.Slides
-
 
 ## Введение
 
@@ -135,11 +128,3 @@ Install-Package Aspose.Slides
 ### Необходимо ли соответствие формату PDF/UA для всех документов?
 
 Соответствие PDF/UA особенно важно для документов, которые предназначены для пользователей с ограниченными возможностями. Однако необходимость соответствия PDF/UA зависит от конкретных требований вашей целевой аудитории.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

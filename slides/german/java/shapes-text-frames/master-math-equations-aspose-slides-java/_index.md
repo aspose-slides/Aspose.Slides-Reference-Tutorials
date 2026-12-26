@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mathematische Gleichungen in Präsentationen meistern: Ihr vollständiger Leitfaden zur Verwendung von Aspose.Slides Java
 
 ## Einführung
@@ -204,11 +199,3 @@ Bereit loszulegen? Besuchen Sie die [Aspose.Slides für Java-Dokumentation](http
 5. **Wie kann ich die Leistung bei der Arbeit mit großen Präsentationen optimieren?**
    
    Verwalten Sie Ressourcen effektiv und entsorgen Sie nicht verwendete Objekte umgehend.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

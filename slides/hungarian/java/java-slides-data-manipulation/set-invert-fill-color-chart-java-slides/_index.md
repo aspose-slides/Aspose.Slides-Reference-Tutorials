@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertált kitöltési színdiagram beállítása Java diákban
-
 
 ## Bevezetés a Java diákban található invertált kitöltési színdiagram beállításába
 
@@ -161,11 +154,3 @@ Igen, az Aspose.Slides Java segítségével testreszabhatja a diagram megjelené
 ### Elmenthetem a diagramot különböző formátumokban?
 
 Igen, a diagramot különböző formátumokban mentheted az Aspose.Slides for Java segítségével. A megadott kódpéldában PPTX fájlként mentettük a prezentációt. Különböző formátumokat használhatsz `SaveFormat` lehetőségek más formátumokban, például PDF, PNG vagy SVG formátumban történő mentésre, az igényeidtől függően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

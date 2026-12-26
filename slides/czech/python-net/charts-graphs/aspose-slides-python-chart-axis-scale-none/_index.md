@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit měřítko osy grafu na ŽÁDNÉ pomocí Aspose.Slides v Pythonu
 ## Zavedení
 Vytváření vizuálně atraktivních grafů často vyžaduje jemné doladění měřítek jejich os. Tento tutoriál ukazuje nastavení měřítka hlavních jednotek vodorovné osy na `NONE` pro graf pomocí Aspose.Slides v Pythonu, ideální pro přizpůsobení vizualizace dat ve vašich prezentacích.
@@ -117,11 +112,3 @@ Implementujte toto řešení v projektu pro zlepšení prezentace dat!
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

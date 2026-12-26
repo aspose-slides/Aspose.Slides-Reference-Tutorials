@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Presentasi dengan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -189,11 +184,3 @@ A3: Tentu saja! Anda dapat membuat dan mengatur efek animasi pada bentuk dalam s
 
 **Q4: Dapatkah saya mengintegrasikan Aspose.Slides ke dalam aplikasi web?**
 A4: Ya, Aspose.Slides kompatibel dengan aplikasi ASP.NET, memungkinkan integrasi yang kuat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

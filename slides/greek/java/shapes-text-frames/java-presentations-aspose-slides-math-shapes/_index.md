@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε μαθηματικά σχήματα σε παρουσιάσεις Java χρησιμοποιώντας το Aspose.Slides για Java
 
 **Βελτιώστε τις παρουσιάσεις σας σε Java προσθέτοντας μαθηματικές εκφράσεις με το Aspose.Slides για Java**
@@ -197,11 +192,3 @@ pres.save(outPptxFile, SaveFormat.Pptx);
 - [Αγορά αδειών χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/java/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

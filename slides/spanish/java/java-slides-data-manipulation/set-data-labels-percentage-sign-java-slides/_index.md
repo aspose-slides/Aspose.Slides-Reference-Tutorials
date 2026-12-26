@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer etiquetas de datos con el signo de porcentaje en diapositivas de Java
-
 
 ## Introducción al uso del signo de porcentaje en etiquetas de datos de conjuntos en Aspose.Slides para Java
 
@@ -184,12 +177,3 @@ Sí, puede personalizar el tamaño de fuente de las etiquetas de datos configura
 ### ¿Cómo puedo agregar más series al gráfico?
 
 Puede agregar series adicionales al gráfico utilizando el `add` método en el `IChartSeriesCollection` objeto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

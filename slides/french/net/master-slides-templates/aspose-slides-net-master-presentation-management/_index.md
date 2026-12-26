@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet de gestion des présentations avec Aspose.Slides .NET : chargement et enregistrement des diapositives
 
 ## Introduction
@@ -149,11 +144,3 @@ Oui, vous pouvez facilement manipuler du texte, des images, des formes et d’au
 - **Essai gratuit**: https://releases.aspose.com/slides/net/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
 - **Forum d'assistance**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

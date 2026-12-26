@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή διάταξης SmartArt στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeSmartArtLayout_out.pptx", SaveFormat.Pptx);
 Απολύτως, μπορείτε να δημιουργήσετε γραφικά SmartArt μέσω προγραμματισμού ή να τροποποιήσετε υπάρχοντα ώστε να ανταποκρίνονται στις απαιτήσεις σας.
 ### Υπάρχει κάποιο φόρουμ κοινότητας όπου μπορώ να ζητήσω βοήθεια σχετικά με το Aspose.Slides;
 Ναι, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11) να θέσουν ερωτήσεις και να έρθουν σε επαφή με την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

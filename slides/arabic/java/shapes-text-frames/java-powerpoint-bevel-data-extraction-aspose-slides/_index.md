@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع PowerPoint في Java: استخراج بيانات حواف الأشكال باستخدام Aspose.Slides
 
 ## مقدمة
@@ -31,7 +26,6 @@
 لتنفيذ هذه الميزة، ستحتاج إلى:
 - **Aspose.Slides لـ Java**: مكتبة قوية مصممة خصيصًا لإدارة ملفات PowerPoint. الإصدار المستخدم في هذا البرنامج التعليمي هو `25.4` مع `jdk16` مصنف.
   
-
 ### متطلبات إعداد البيئة
 
 تأكد من أن لديك الإعداد التالي على جهازك:
@@ -190,11 +184,3 @@ System.out.println("Height: " + threeDEffectiveData.getBevelTop().getHeight());
 - **نسخة تجريبية مجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

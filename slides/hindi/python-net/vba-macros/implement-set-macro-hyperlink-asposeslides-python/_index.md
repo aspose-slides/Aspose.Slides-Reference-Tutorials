@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन का उपयोग करके Aspose.Slides में सेट मैक्रो हाइपरलिंक क्लिक को कैसे लागू करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -162,11 +157,3 @@ A5: Aspose.Slides PowerPoint प्रारूपों की एक विस
 - **सहायता:** प्रश्नों के लिए, समुदाय फोरम में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 हमें उम्मीद है कि यह मार्गदर्शिका आपको अपनी प्रस्तुतियों को अधिक इंटरैक्टिव और कुशल बनाने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

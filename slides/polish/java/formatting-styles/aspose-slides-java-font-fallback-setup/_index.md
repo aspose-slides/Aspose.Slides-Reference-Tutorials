@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie funkcji Font Fallback w Aspose.Slides Java: przewodnik krok po kroku
 
 Czy masz problem z zapewnieniem, że Twoje prezentacje wyświetlają właściwe czcionki, zwłaszcza gdy masz do czynienia z różnymi zestawami znaków? Dzięki Aspose.Slides for Java możesz wdrożyć niestandardowe reguły zapasowe czcionek dostosowane do określonych zakresów Unicode, zapewniając płynne renderowanie tekstu. W tym kompleksowym przewodniku przyjrzymy się, jak skonfigurować i używać tych potężnych funkcji w Aspose.Slides for Java.
@@ -170,11 +165,3 @@ O: Tak, można tworzyć skrypty lub programowo stosować reguły za pomocą inte
 - **Pobierać**:Pobierz najnowszą wersję z [Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/).
 - **Zakup i wersja próbna**:Dowiedz się, jak uzyskać licencję lub wersję próbną na stronie [zakup.aspose.com/kup](https://purchase.aspose.com/buy) I [link do tymczasowej licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji społeczności na temat [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Doboz- és bajuszdiagramok létrehozása Pythonban az Aspose.Slides használatával
 
 ## Hogyan készítsünk doboz- és bajuszdiagramot az Aspose.Slides for Python használatával?
@@ -221,11 +216,3 @@ Az Aspose.Slides Pythonnal való integrálása lehetővé teszi a gazdag, intera
 - **Egyszerűsített adatbevitel:** A diagramok létrehozása előtt győződjön meg arról, hogy az adathalmazok tiszták és jól strukturáltak, hogy elkerülje a megjelenítés során fellépő hibákat.
 - **Diagram testreszabásának optimalizálása:** Használd bölcsen az Aspose.Slides testreszabási lehetőségeit a diagramok olvashatóságának javításához anélkül, hogy a prezentációt túlterhelnéd túlzott elemekkel.
 - **Ismétlődő feladatok automatizálása:** Használja ki a Python szkripteket az ismétlődő feladatok, például az adatformázás és a diagramgenerálás automatizálására, így időt takaríthat meg és csökkentheti a hibákat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

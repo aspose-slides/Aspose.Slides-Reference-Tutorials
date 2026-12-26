@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo modificar tablas de PowerPoint de forma eficiente con Aspose.Slides para Java
 
 ## Introducción
@@ -180,11 +175,3 @@ R: Sí, puedes utilizar métodos como `getRows().addClone()` para duplicar filas
 - **Prueba gratuita:** Comience con una prueba gratuita descargándola desde [Lanzamientos de Aspose](https://releases.aspose.com/slides/java/).
 - **Licencia temporal:** Obtenga una licencia temporal para tener acceso completo a las funciones a través de [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Visita el [Foro de Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

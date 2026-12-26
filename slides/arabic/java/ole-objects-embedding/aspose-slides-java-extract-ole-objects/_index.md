@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: استخراج بيانات كائن OLE من العروض التقديمية
 
 في عالمنا الرقمي اليوم، تُعدّ إدارة العروض التقديمية بكفاءة أمرًا بالغ الأهمية، خاصةً عند التعامل مع عناصر مُضمّنة مثل جداول البيانات أو المستندات ضمن شرائح PowerPoint. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Java لتحميل ملف عرض تقديمي، والوصول إلى محتواه، واستخراج البيانات من عناصر OLE (ربط الكائنات وتضمينها) المُضمّنة بسلاسة.
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/java/)
 
 يزودك هذا البرنامج التعليمي بالمعرفة اللازمة لإدارة كائنات OLE داخل العروض التقديمية باستخدام Aspose.Slides لـ Java، مما يعمل على تبسيط سير عملك في التعامل مع أنواع الملفات المعقدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

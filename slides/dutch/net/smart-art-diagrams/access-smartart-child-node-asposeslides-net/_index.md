@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en manipulatie van SmartArt-onderliggende knooppunten in Aspose.Slides .NET | Handleiding en tutorial
 
 ## Hoe u programmatisch toegang krijgt tot een specifiek SmartArt-onderliggend knooppunt met behulp van Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Zorg ervoor dat de index binnen de grenzen blijft door de grootte van de `Ch
 - **Ondersteuningsforum:** [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, kunt u SmartArt-onderliggende knooppunten in uw presentaties effectief benaderen en bewerken met Aspose.Slides .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

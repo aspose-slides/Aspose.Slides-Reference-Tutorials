@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejlécek és láblécek automatizálása az Aspose.Slides for .NET segítségével
 ## Fejlécek, láblécek, diaszámok és dátum-idő helyőrzők kezelése PowerPoint diákban az Aspose.Slides for .NET segítségével
 ### Bevezetés
@@ -129,11 +124,3 @@ Nyugodtan alkalmazd ezeket a technikákat a következő projektedben!
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/net/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créez de superbes dégradés dans PowerPoint avec Aspose.Slides
 
 ## Introduction
@@ -81,11 +75,3 @@ R : Oui, vous pouvez accéder à un essai gratuit [ici](https://releases.aspose.
 A : Demandez de l'aide et engagez-vous auprès de la communauté sur le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Q : Puis-je acheter une licence temporaire pour Aspose.Slides pour .NET ?
 R : Certainement, vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

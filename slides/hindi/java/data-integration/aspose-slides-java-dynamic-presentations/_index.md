@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: गतिशील पावरपॉइंट प्रेजेंटेशन बनाना
 
 ## परिचय
@@ -217,11 +212,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 
 **प्रश्न: मैं बड़ी प्रस्तुतियों को कुशलतापूर्वक कैसे संभालूँ?**
 उत्तर: प्रदर्शन को बढ़ाने के लिए मेमोरी प्रबंधन तकनीकों का उपयोग करें और स्लाइड सामग्री को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

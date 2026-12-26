@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint स्मार्टआर्ट थंबनेल निर्माण को स्वचालित करें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही अपने पावरपॉइंट प्रस्तुतियों को स्वचालित करना शुरू करें और .NET के लिए Aspose.Slides की पूरी क्षमता का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε μεταδεδομένα παρουσίασης χωρίς κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ if (pres != null) pres.Dispose();
 - **Δωρεάν δοκιμή**: [Αποκτήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

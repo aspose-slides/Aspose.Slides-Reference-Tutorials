@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड नोट्स थंबनेल बनाएँ
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, आकर्षक और जानकारीपूर्ण प्रस्तुतियाँ बनाना बहुत ज़रूरी है। प्रेजेंटेशन स्लाइड को बेहतर बनाने का एक अक्सर अनदेखा किया जाने वाला लेकिन महत्वपूर्ण पहलू थंबनेल के रूप में स्लाइड नोट्स का प्रभावी उपयोग है। यह ट्यूटोरियल बताता है कि आप PowerPoint स्लाइड से जुड़े नोट्स से थंबनेल इमेज बनाने के लिए Aspose.Slides for Java का लाभ कैसे उठा सकते हैं।
@@ -158,11 +153,3 @@ Aspose.Slides for Java के विस्तृत दस्तावेज़�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides for Java के साथ अपनी प्रस्तुतियों को बेहतर बनाने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera borttagning av PowerPoint-bilder med Aspose.Slides i Python
 
 ## Introduktion
@@ -136,11 +131,3 @@ Vid det här laget bör du ha en god förståelse för hur man tar bort bilder m
 - Gratis provperiod: [Börja här](https://releases.aspose.com/slides/python-net/)
 - Tillfällig licens: [Få din licens](https://purchase.aspose.com/temporary-license/)
 - Supportforum: [Aspose-gemenskapen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

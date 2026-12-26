@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-rendering-techniques/render-comments-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Comments in PowerPoint
 
 ## Introduction
@@ -80,11 +74,3 @@ Yes, besides PNG, you can render comments to other image formats supported by Ja
 Yes, using Aspose.Slides, you can render comments to images without opening the PowerPoint application.
 ### Is there a way to render comments directly to a PDF document?
 Yes, Aspose.Slides provides functionality to render comments directly to PDF documents, allowing for seamless integration into your document workflow.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

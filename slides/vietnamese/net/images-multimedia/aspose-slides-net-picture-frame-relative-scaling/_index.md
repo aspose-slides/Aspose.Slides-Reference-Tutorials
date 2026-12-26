@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Khung Ảnh Với Tỷ Lệ Tương Đối Trong Aspose.Slides .NET: Hướng Dẫn Từng Bước
 
 ## Giới thiệu

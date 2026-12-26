@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit bublinové grafy s popisky dat v Pythonu pomocí Aspose.Slides
 ## Zavedení
 Vizualizace dat je nezbytná pro efektivní sdělování poznatků a trendů. Ruční přidávání popisků dat může být těžkopádné a náchylné k chybám. Tento tutoriál ukazuje, jak tento proces automatizovat pomocí Aspose.Slides pro Python, což vám umožní vytvářet bublinové grafy s automatickým označováním dat z hodnot buněk ve vašich prezentacích.
@@ -133,11 +128,3 @@ A: Požádejte prostřednictvím [stránka nákupu](https://purchase.aspose.com/
 A: Podporuje různé grafy, včetně bublinových, sloupcových, spojnicových a dalších.
 **Q5: Jak aktualizuji existující popisky dat v grafu?**
 A: Upravte `value_from_cell` vlastnost, která ukazuje na nové hodnoty buněk, jak je ukázáno výše.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

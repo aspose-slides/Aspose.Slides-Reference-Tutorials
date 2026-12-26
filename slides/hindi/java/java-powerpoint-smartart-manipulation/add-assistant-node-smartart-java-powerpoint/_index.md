@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में स्मार्टआर्ट में सहायक नोड जोड़ें
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides PowerPoint संस्करण 97-2003 से नवीनतम
 हां, आप Aspose.Slides द्वारा प्रदान किए गए विभिन्न गुणों और विधियों का उपयोग करके उपस्थिति को अनुकूलित कर सकते हैं।
 ### क्या स्मार्टआर्ट में नोड्स की संख्या की कोई सीमा होती है?
 पावरपॉइंट में स्मार्टआर्ट बड़ी संख्या में नोड्स का समर्थन करता है, लेकिन बेहतर पठनीयता के लिए इसे उचित रखने की अनुशंसा की जाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

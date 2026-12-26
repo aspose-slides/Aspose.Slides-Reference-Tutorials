@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแทนที่แบบอักษรในงานนำเสนอด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ foreach (var fontSubstitution in pres.FontsManager.GetSubstitutions())
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญ Aspose.Slides วันนี้ และปฏิวัติวิธีการจัดการการนำเสนอของคุณในหลากหลายแพลตฟอร์ม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

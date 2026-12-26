@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ersätter du OLE-objektramtitel med en bild i PowerPoint med hjälp av Aspose.Slides för Python
 
 Vill du förbättra dina PowerPoint-presentationer genom att integrera dynamiskt innehåll? Med Aspose.Slides för Python kan du enkelt ersätta titeln på en OLE-objektram med en bild. Den här handledningen guidar dig genom den här funktionen och visar hur den kan förändra dina presentationsmöjligheter.
@@ -157,11 +152,3 @@ A: Gratis provperioder kan ha användningsbegränsningar. Överväg att skaffa e
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

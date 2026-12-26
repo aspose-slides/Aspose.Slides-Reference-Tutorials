@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Seri Öğelerini Canlandırma
-
 
 ## Java Slaytlarında Seri Öğelerini Canlandırmaya Giriş
 
@@ -134,11 +127,3 @@ Evet, sunuyu kaydettikten sonra animasyonları önizlemek ve gerekirse daha fazl
 ### Aspose.Slides for Java'da daha gelişmiş animasyon seçenekleri mevcut mu?
 
 Evet, Aspose.Slides for Java, hareket yolları, zamanlama ve etkileşimli animasyonlar dahil olmak üzere çok çeşitli gelişmiş animasyon seçenekleri sunar. Sunumlarınızda gelişmiş animasyonlar uygulamak için Aspose.Slides tarafından sağlanan belgeleri ve örnekleri inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

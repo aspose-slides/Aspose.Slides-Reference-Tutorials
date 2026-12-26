@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين مقياس محور الرسم البياني باستخدام TimeUnitType في Aspose.Slides .NET لتصور البيانات المستندة إلى الوقت
 
 ## مقدمة
@@ -154,11 +149,3 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 - **نسخة تجريبية مجانية:** [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) 
 
 الآن بعد أن أصبح لديك فهم قوي لكيفية تعيين مقاييس محور الرسم البياني باستخدام TimeUnitType في Aspose.Slides لـ .NET، يمكنك المضي قدمًا وتنفيذ هذه المعرفة في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのハイパーリンク操作
-
 
 ハイパーリンクはプレゼンテーションに欠かせない要素です。スライド間の移動や外部リソースへのアクセスに便利です。Aspose.Slides for .NET は、プレゼンテーションのスライドにハイパーリンクを追加したり削除したりするための強力な機能を提供します。このチュートリアルでは、Aspose.Slides for .NET を使ったハイパーリンク操作の手順を解説します。スライドへのハイパーリンクの追加と削除についても解説します。それでは、早速始めましょう！
 
@@ -129,11 +122,3 @@ Aspose.Slides for .NET は、プレゼンテーションの作成、操作、変
 
 ### Aspose.Slides の一時ライセンスを取得するにはどうすればよいですか?
 Aspose.Slidesの一時ライセンスが必要な場合は、 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

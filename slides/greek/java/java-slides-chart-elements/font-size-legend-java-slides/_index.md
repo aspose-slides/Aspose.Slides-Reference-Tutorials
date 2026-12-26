@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπόμνημα μεγέθους γραμματοσειράς σε διαφάνειες Java
-
 
 ## Εισαγωγή στον Υπόμνημα Μεγέθους Γραμματοσειράς σε Διαφάνειες Java
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και τεκμηρίωση για το Aspose.Slides;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και αναφορές API για το Aspose.Slides για Java στον ιστότοπο τεκμηρίωσης του Aspose. Επισκεφθείτε [εδώ](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες σχετικά με τη χρήση της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

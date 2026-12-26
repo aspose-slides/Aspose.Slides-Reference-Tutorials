@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile Slayt Düzenlerinde Ustalaşma: Geliştiriciler İçin Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -232,11 +227,3 @@ A2: Yaygın sorunlar arasında ana slaytlarınızdaki eksik düzen türleri ve s
 
 **S3: Bir sunumun farklı bölümleri için farklı slayt düzenlerini nasıl işlerim?**
 C3: Bölüm gereksinimlerine göre uygun düzen türlerini programlı bir şekilde seçmek ve uygulamak için Aspose.Slides'ı kullanın; böylece sunumunuz genelinde tutarlı bir biçimlendirme sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

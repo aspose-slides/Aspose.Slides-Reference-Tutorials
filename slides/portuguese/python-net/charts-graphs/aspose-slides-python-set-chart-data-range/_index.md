@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir o intervalo de dados do gráfico no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -192,11 +187,3 @@ Pronto para implementar? Mergulhe de cabeça e comece a transformar suas apresen
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para dominar o Aspose.Slides e eleve suas apresentações do PowerPoint com integração dinâmica de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

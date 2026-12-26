@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση και χειρισμός διαφανειών
 
 ## Εισαγωγή:
@@ -52,11 +46,3 @@
 Μάθετε πώς να διαγράφετε διαφάνειες PowerPoint βήμα προς βήμα χρησιμοποιώντας το Aspose.Slides για .NET. Ο οδηγός μας παρέχει σαφείς οδηγίες και πλήρη πηγαίο κώδικα για να σας βοηθήσει να διαγράψετε διαφάνειες μέσω προγραμματισμού με βάση το διαδοχικό τους ευρετήριο.
 ### [Διαγραφή διαφάνειας μέσω αναφοράς](./remove-slide-using-reference/)
 Μάθετε πώς να διαγράφετε διαφάνειες μέσω προγραμματισμού σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Απλοποιήστε τον χειρισμό παρουσιάσεων με αυτόν τον οδηγό βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres słupkowy grupowany w Javie z Aspose.Slides
 
 ## Wprowadzenie
@@ -247,11 +243,3 @@ A: Odwiedź oficjalną dokumentację i repozytorium przykładów: [Aspose.Slides
 - [Utwórz wykres PowerPoint w Javie – zapisz prezentacje z wykresami przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven dependency: Dodaj i skonfiguruj wykresy w prezentacjach przy użyciu Aspose.Slides dla Javy](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides dla Javy – przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

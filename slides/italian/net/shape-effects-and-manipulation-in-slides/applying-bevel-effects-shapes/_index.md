@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare gli effetti smussati in Aspose.Slides - Tutorial passo passo
 
 ## Introduzione
@@ -83,11 +77,3 @@ Sì, Aspose.Slides viene aggiornato regolarmente per garantire la compatibilità
 Anche se non è una pratica comune, è possibile sperimentare l'impilatura di più forme o la manipolazione delle proprietà della smussatura per ottenere un effetto simile.
 ### 5. Ci sono altri effetti 3D disponibili in Aspose.Slides?
 Assolutamente sì! Aspose.Slides offre una varietà di effetti 3D per aggiungere profondità e realismo agli elementi della tua presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

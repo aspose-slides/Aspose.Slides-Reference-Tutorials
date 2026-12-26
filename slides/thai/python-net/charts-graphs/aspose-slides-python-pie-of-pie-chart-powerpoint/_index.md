@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิวงกลมใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 การสร้างแผนภูมิที่ดึงดูดสายตา เช่น แผนภูมิวงกลมของวงกลม จะช่วยปรับปรุงการนำเสนอ PowerPoint ของคุณได้อย่างมาก โดยทำให้ข้อมูลที่ซับซ้อนเข้าใจง่ายขึ้น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างแผนภูมิวงกลมของวงกลมโดยใช้ Aspose.Slides สำหรับ Python
@@ -152,11 +147,3 @@ A: ใช่ วนซ้ำผ่านชุดข้อมูลของค�
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว](https://releases-aspose.com/slides/python-net/).
 - **สั่งซื้อและทดลองใช้งานฟรี**: เข้าถึงตัวเลือกใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) หรือลอง [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/python-net/).
 - **สนับสนุน**:เข้าร่วมการสนทนาได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

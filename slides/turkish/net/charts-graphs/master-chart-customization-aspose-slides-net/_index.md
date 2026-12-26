@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ana Grafik Özelleştirme: Grafik Öğelerini Gizleme ve Geliştirme
 
 ## giriiş
@@ -177,11 +172,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuz, .NET için Aspose.Slides'ı kullanarak sunumlarınızdaki grafikleri özelleştirmek için kapsamlı bir yaklaşım sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

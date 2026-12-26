@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perbarui Properti Presentasi dengan Template Baru
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Memang, Aspose.Slides menawarkan fitur-fitur tingkat perusahaan dan keandalan, m
 Tentu saja, Aspose.Slides menawarkan opsi penyesuaian yang luas untuk properti presentasi, yang memungkinkan Anda menyesuaikannya dengan kebutuhan spesifik Anda.
 ### Di mana saya dapat menemukan dukungan dan sumber daya tambahan untuk Aspose.Slides?
 Anda dapat menjelajahi dokumentasi Aspose.Slides, bergabung dengan forum komunitas, atau menghubungi dukungan Aspose untuk bantuan atau pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

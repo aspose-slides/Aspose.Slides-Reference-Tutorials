@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint sang HTML đáp ứng bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ A: Hoàn toàn được! Bạn có thể sử dụng CSS để định dạng n�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo các bài thuyết trình web năng động, nhạy bén ngay hôm nay với Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

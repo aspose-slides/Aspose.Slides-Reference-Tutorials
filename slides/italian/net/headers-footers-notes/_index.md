@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial su intestazioni, piè di pagina e note di PowerPoint per Aspose.Slides .NET
 
 Padroneggia i metadati delle presentazioni con i nostri tutorial dettagliati di Aspose.Slides per intestazioni, piè di pagina e note in .NET. Queste guide pratiche illustrano come creare presentazioni professionali configurando intestazioni e piè di pagina, gestendo i numeri delle slide e implementando note complete per il relatore a livello di codice. Ogni tutorial include esempi di codice C# funzionante che mostrano come implementare contenuti supplementari coerenti su più slide, garantendo che le presentazioni includano tutte le informazioni contestuali necessarie sia per il pubblico che per i relatori.
@@ -47,11 +42,3 @@ Scopri come gestire la visibilità del piè di pagina in tutte le diapositive di
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

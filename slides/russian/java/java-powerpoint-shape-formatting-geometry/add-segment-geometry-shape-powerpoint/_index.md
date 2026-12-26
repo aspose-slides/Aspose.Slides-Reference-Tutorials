@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить сегмент к геометрической фигуре в PowerPoint
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Slides для Java — платная библиотека, но вы м�
 Вы можете добавлять различные фигуры, включая прямоугольники, эллипсы, линии и пользовательские геометрические фигуры.
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку от [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) где вы можете задать вопросы и получить помощь от сообщества и разработчиков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

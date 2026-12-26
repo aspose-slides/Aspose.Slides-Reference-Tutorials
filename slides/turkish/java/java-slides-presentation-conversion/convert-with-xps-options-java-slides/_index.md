@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında XPS Seçenekleriyle Dönüştürme
-
 
 ## Java Slaytlarında XPS Seçenekleriyle Dönüştürmeye Giriş
 
@@ -122,12 +115,3 @@ Kesinlikle! Aspose.Slides for Java, PDF, HTML ve daha fazlası dahil olmak üzer
 ### Java için Aspose.Slides kullanırken istisnaları nasıl ele alabilirim?
 
 İstisnaları işlemek için Aspose.Slides ile çalışırken kodunuzun etrafında try-catch blokları kullanabilirsiniz. Belirli istisna işleme yönergeleri için belgelere bakın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

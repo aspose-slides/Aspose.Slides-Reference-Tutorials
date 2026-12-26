@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Java: Membuat dan Menganimasikan Bentuk dalam Presentasi .NET
 
 Selamat datang di panduan lengkap ini, tempat kami membahas fitur-fitur hebat Aspose.Slides untuk Java, dengan fokus pada pembuatan dan animasi bentuk dalam presentasi Anda. Baik Anda sedang mempersiapkan presentasi bisnis atau mendesain tayangan slide edukasi, menguasai fungsi-fungsi ini dapat meningkatkan hasil kerja Anda secara signifikan.
@@ -188,11 +183,3 @@ A5: Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/slides/11) unt
 - **Uji Coba Gratis:** [Mulai Sekarang](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

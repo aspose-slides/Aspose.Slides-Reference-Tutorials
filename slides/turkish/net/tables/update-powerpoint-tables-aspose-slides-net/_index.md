@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Tablolarını Verimli Şekilde Güncelleyin
 
 ## giriiş
@@ -171,11 +166,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint tablolarını nasıl 
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, .NET'te Aspose.Slides kullanarak PowerPoint tablolarını güncellemeye yönelik kapsamlı bir kılavuz sunarak sunum içeriğinizi etkili bir şekilde yönetmenizi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

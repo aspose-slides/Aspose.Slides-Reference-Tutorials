@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη σύνδεση προσαρμοσμένων γραμματοσειρών στη μετατροπή HTML με το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ A5: Βεβαιωθείτε ότι ο διακομιστής σας που φιλ
 - **Υποστήριξη**Συμμετέχετε στη συζήτηση στο Aspose's [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για ερωτήσεις ή βοήθεια στην αντιμετώπιση προβλημάτων.
 
 Εφαρμόζοντας αυτά τα βήματα, θα μπορείτε να μετατρέπετε απρόσκοπτα παρουσιάσεις με προσαρμοσμένη σύνδεση γραμματοσειρών χρησιμοποιώντας το Aspose.Slides Java, διασφαλίζοντας ότι τα αρχεία σας θα φαίνονται υπέροχα όπου κι αν τα βλέπετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

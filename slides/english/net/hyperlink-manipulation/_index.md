@@ -7,14 +7,7 @@ weight: 13
 url: /net/hyperlink-manipulation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink Manipulation
-
 
 ## Introduction:
 
@@ -35,11 +28,3 @@ Learn how to add hyperlinks to slides in PowerPoint using Aspose.Slides for .NET
 Learn how to effectively manage hyperlinks in presentations using Aspose.Slides for .NET. Automate tasks, create interactive menus, and enhance user engagement.
 ### [Mutable Hyperlink Creation](./mutable-hyperlink/)
 Learn to create mutable hyperlinks using Aspose.Slides for .NET. Step-by-step guide with source code for dynamic presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

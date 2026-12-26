@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้เอฟเฟกต์เอียงใน Aspose.Slides - บทช่วยสอนทีละขั้นตอน
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 แม้จะไม่ใช่เรื่องปกติ แต่คุณสามารถทดลองวางซ้อนกันเป็นรูปร่างหลายๆ รูปร่างหรือปรับแต่งคุณสมบัติมุมเอียงเพื่อให้ได้เอฟเฟกต์ที่คล้ายคลึงกัน
 ### 5. มีเอฟเฟกต์ 3D อื่นๆ ใน Aspose.Slides หรือไม่
 แน่นอน! Aspose.Slides นำเสนอเอฟเฟกต์ 3 มิติที่หลากหลายเพื่อเพิ่มความลึกและความสมจริงให้กับองค์ประกอบการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

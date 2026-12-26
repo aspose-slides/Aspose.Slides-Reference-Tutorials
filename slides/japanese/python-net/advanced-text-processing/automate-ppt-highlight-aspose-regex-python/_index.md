@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Python の正規表現を使用して PowerPoint でのテキスト強調表示を自動化する
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Slides for Pythonで正規表現を使用して、PowerPointプレゼン�
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides Python を使用して、PowerPoint プレゼンテーションを自動化し、時間を最大限に活用する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

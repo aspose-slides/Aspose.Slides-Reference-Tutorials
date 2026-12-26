@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el diseño de diapositivas con Aspose.Slides .NET: Una guía completa para desarrolladores
 
 ## Introducción
@@ -232,11 +227,3 @@ A2: Algunos problemas comunes incluyen la falta de tipos de diseño en las diapo
 
 **P3: ¿Cómo puedo manejar diferentes diseños de diapositivas para las distintas secciones de una presentación?**
 A3: Utilice Aspose.Slides para seleccionar y aplicar programáticamente tipos de diseño adecuados según los requisitos de la sección, garantizando un formato uniforme en toda su presentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

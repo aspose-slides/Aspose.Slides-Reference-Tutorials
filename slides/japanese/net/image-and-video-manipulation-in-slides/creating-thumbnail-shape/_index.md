@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 図形のサムネイルを作成する - Aspose.Slides .NET
 
 ## 導入
@@ -65,11 +59,3 @@ A: 例外を管理するために、try-catch ブロックを使用してエラ�
 A: Aspose.Slides は、テキスト ボックス、画像など、さまざまな図形のサムネイルを柔軟に作成できます。
 ### Q: 生成されたサムネイルのサイズと解像度をカスタマイズできますか?
 A: はい、呼び出し時にパラメータを調整できます。 `GetThumbnail` サイズと解像度を制御する方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

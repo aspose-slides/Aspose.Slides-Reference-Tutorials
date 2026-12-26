@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 프레젠테이션을 PDF로 저장할 때 지원되지 않는 글꼴을 처리하는 방법
 ## 소개
 오늘날의 디지털 환경에서 프레젠테이션은 아이디어를 효과적으로 전달하는 데 필수적입니다. 하지만 프레젠테이션을 PDF 형식으로 내보낼 때 지원되지 않는 글꼴 스타일로 인해 일반적인 문제가 발생합니다. 이러한 문제는 콘텐츠 가독성에 영향을 미치는 서식 불일치로 이어질 수 있습니다. 이 튜토리얼에서는 Aspose.Slides .NET을 사용하여 이 문제를 해결하는 방법을 보여줍니다. `PdfOptions.RasterizeUnsupportedFontStyles` 속성을 사용하면 지원되지 않는 글꼴이 결과 PDF에서 비트맵으로 래스터화됩니다.
@@ -120,11 +115,3 @@ Aspose.Slides를 사용하여 원활한 성능을 보장하려면:
 - **무료 체험**: [무료 평가판을 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

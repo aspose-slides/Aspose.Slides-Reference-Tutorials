@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regelafstand beheren in Java PowerPoint
 
 ## Invoering
@@ -70,11 +64,3 @@ U kunt gedetailleerde documentatie bekijken [hier](https://reference.aspose.com/
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
 ### Hoe kan ik technische ondersteuning krijgen voor Aspose.Slides?
 Voor technische assistentie, bezoek Aspose.Slides [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

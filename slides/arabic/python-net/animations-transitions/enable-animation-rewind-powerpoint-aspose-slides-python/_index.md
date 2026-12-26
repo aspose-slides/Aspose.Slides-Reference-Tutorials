@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تمكين إرجاع الرسوم المتحركة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## إتقان Aspose.Slides للغة Python: تمكين إرجاع الرسوم المتحركة على شرائح PowerPoint
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # احفظ العرض التقديمي المعدّل\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

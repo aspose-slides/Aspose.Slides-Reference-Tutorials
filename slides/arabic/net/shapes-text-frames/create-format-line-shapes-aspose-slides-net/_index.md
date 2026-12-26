@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتنسيق أشكال الخطوط في .NET باستخدام Aspose.Slides: دليل كامل
 
 ## مقدمة
@@ -171,11 +166,3 @@ using (Presentation pres = new Presentation())
    قم بتثبيته عبر NuGet أو Package Manager Console أو .NET CLI كما هو موضح في قسم الإعداد.
 3. **هل يمكنني استخدام Aspose.Slides مع لغات برمجة أخرى؟**
    نعم، تقدم Aspose مكتبات مماثلة للغات Java وC++ والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

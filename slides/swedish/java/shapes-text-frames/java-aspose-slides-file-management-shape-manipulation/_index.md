@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantering av huvudfiler och formmanipulation i Java med Aspose.Slides
 
 ## Introduktion
@@ -212,11 +207,3 @@ Använda `File.exists()` för att kontrollera om en katalog finns, använd sedan
 
 **F3: Vad händer om jag glömmer att ta bort ett presentationsobjekt i Aspose.Slides?**
 Att glömma att kassera kan leda till minnesläckor och ineffektiv resursanvändning, vilket påverkar applikationens prestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

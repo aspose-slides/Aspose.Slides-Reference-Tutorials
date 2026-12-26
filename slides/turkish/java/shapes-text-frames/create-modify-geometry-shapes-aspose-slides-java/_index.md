@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Geometri Şekillerinde Ustalaşma
 ## giriiş
 PowerPoint sunumlarını programatik olarak oluşturmak ve düzenlemek, özellikle sunum oluşturmayı otomatikleştirirken veya slaytları özelleştirirken güçlü bir varlık olabilir. Java için Aspose.Slides ile karmaşık şekiller eklemek sorunsuz ve verimli hale gelir. Bu eğitim, Java uygulamalarınızda geometrik şekiller ekleme ve değiştirme sürecinde size rehberlik eder.
@@ -130,11 +125,3 @@ Slaytları gruplar halinde işlemeyi düşünün ve performans bölümünde aç�
 **5. Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
 Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve örnek kodlar için.
 Bu eğitimi yararlı bulmanızı umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

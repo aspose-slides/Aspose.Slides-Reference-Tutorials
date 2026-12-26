@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprobar la propiedad oculta de SmartArt con Java
 
 ## Introducción
@@ -84,11 +78,3 @@ Sí, Aspose.Slides para Java es compatible con varios sistemas operativos, inclu
 Sí, Aspose.Slides para Java admite una amplia gama de formatos de archivos de PowerPoint, incluidos PPT, PPTX, POT, POTX, PPS y más.
 ### ¿Existe una comunidad o foro donde pueda obtener ayuda con Aspose.Slides para Java?
 Sí, puedes visitar el foro Aspose.Slides (https://forum.aspose.com/c/slides/11) para hacer preguntas, compartir ideas y obtener apoyo de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

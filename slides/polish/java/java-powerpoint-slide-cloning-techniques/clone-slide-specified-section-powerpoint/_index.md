@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd do określonej sekcji w programie PowerPoint
 
 ## Wstęp
@@ -84,11 +78,3 @@ Darmową wersję próbną możesz pobrać ze strony [Strona bezpłatnej wersji p
 Wersja próbna ma pewne ograniczenia. Aby uzyskać pełne funkcje, rozważ zakup [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Szczegółowa dokumentacja jest dostępna na stronie [Strona dokumentacji Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

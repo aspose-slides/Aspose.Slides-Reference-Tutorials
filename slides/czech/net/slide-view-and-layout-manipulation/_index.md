@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení snímků a manipulace s rozvržením
-
 
 ## Zavedení
 
@@ -37,11 +30,3 @@ Naučte se, jak spravovat prezentace v normálním zobrazení pomocí Aspose.Sli
 Naučte se, jak propojit videa se snímky PowerPointu pomocí Aspose.Slides pro .NET. Tato podrobná příručka obsahuje zdrojový kód a tipy pro vytváření interaktivních a poutavých prezentací s propojenými videi.
 ### [Správa ovládacího prvku ActiveX v prezentaci](./manage-activex-control/)
 Naučte se, jak vylepšit prezentace v PowerPointu pomocí ovládacích prvků ActiveX pomocí Aspose.Slides pro .NET. Náš podrobný návod zahrnuje vkládání, manipulaci, přizpůsobení, zpracování událostí a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

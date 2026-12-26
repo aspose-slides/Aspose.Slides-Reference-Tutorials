@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter et récupérer des hyperliens de macro dans Aspose.Slides pour Java
 
 À l'ère des présentations numériques modernes, l'ajout d'éléments dynamiques comme les macros hyperliens peut transformer vos diapositives en outils interactifs. Ce guide complet vous guidera dans la mise en œuvre et l'utilisation de la fonctionnalité de macros hyperliens avec Aspose.Slides pour Java, une bibliothèque puissante qui enrichit vos présentations.
@@ -170,11 +165,3 @@ Dans ce tutoriel, nous avons exploré comment ajouter et récupérer des hyperli
 - **Options d'achat**: Explorez les options d'achat ici : [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire**: Démarrez un essai gratuit ou obtenez une licence temporaire sur : [Essais gratuits](https://releases.aspose.com/slides/java/) | [Licences temporaires](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez le forum communautaire pour obtenir de l'aide : [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

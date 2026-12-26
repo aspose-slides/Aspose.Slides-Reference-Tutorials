@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพขนาดย่อด้วยปัจจัยการปรับขนาดสำหรับรูปร่างใน Aspose.Slides
 
 ## การแนะนำ
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 หากมีคำถามหรือต้องการความช่วยเหลือ โปรดไปที่ฟอรัมสนับสนุน Aspose.Slides [ที่นี่](https://forum-aspose.com/c/slides/11).
 ### คำถามที่ 5: ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้หรือไม่
 แน่นอน! หากต้องการซื้อ Aspose.Slides สำหรับ .NET โปรดไปที่หน้าการซื้อ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

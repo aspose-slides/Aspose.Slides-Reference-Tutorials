@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Книга восстановления диаграмм в слайдах Java
-
 
 ## Введение в книгу Chart Recover Workbook в слайдах Java
 
@@ -117,11 +110,3 @@ Aspose.Slides для Java можно легко установить, загру
 ### Как получить доступ к дополнительной документации по Aspose.Slides для Java?
 
 Подробную документацию и ссылки по Aspose.Slides для Java можно найти на странице документации по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

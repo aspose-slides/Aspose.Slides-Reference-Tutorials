@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu hình ngôi sao tùy chỉnh trong bài thuyết trình .NET bằng Aspose.Slides
 
 Kết hợp các hình dạng độc đáo như ngôi sao có thể biến slide thuyết trình của bạn từ bình thường thành phi thường. Hướng dẫn này hướng dẫn bạn cách tạo và lưu hình học hình ngôi sao tùy chỉnh bằng Aspose.Slides cho .NET, giúp bài thuyết trình của bạn hấp dẫn và bắt mắt hơn.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

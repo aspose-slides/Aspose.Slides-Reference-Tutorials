@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von Radardiagrammen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie Radardiagramme in PowerPoint mit Aspose.Slides für Python erstellen, konfigurieren und anpassen. Diese Kenntnisse helfen Ihnen, komplexe Daten effektiver darzustellen und Ihre Präsentationen ansprechender und informativer zu gestalten. Weitere Anpassungsmöglichkeiten finden Sie in der [Aspose.Slides-Dokumentation](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

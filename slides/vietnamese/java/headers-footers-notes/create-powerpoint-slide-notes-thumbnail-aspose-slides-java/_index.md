@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ ghi chú slide PowerPoint bằng Aspose.Slides cho Java
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh và cung cấp nhiều thông tin là rất quan trọng. Một khía cạnh thường bị bỏ qua nhưng lại rất quan trọng trong việc cải thiện các slide thuyết trình là sử dụng hiệu quả các ghi chú slide dưới dạng hình thu nhỏ. Hướng dẫn này khám phá cách bạn có thể tận dụng Aspose.Slides for Java để tạo hình thu nhỏ từ các ghi chú liên quan đến slide PowerPoint.
@@ -158,11 +153,3 @@ A: Kiểm tra khả năng tương thích trong tài liệu Aspose.Slides để b
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường cải thiện bài thuyết trình của mình bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

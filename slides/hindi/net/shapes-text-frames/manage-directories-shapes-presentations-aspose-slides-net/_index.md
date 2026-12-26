@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके निर्देशिकाओं को कुशलतापूर्वक प्रबंधित करें और प्रस्तुतियों में छवि आकृतियाँ जोड़ें
 
 ## परिचय
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **सहायता:** समुदाय समर्थन तक पहुँचें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस ट्यूटोरियल का उद्देश्य आपको .NET के लिए Aspose.Slides का उपयोग करके निर्देशिकाओं को प्रबंधित करने और प्रस्तुतियों को बेहतर बनाने के लिए व्यावहारिक कौशल से लैस करना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

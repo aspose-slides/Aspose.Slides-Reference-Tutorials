@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pijllijnen toevoegen in PowerPoint met Aspose.Slides Java
 
 ## Invoering
@@ -178,11 +173,3 @@ Aspose.Slides Java biedt talloze mogelijkheden voor het integreren van geautomat
 1. **Projectmanagement:** Genereer automatisch tijdlijnen en taakafhankelijkheden met richtingspijlen om de voortgang te visualiseren.
 2. **Educatieve hulpmiddelen:** Maak interactieve diagrammen waarmee u complexe concepten duidelijk kunt uitleggen met behulp van duidelijke, met pijlen aangegeven paden.
 3. **Bedrijfsrapporten:** Verbeter stroomdiagrammen en proceskaarten in rapporten met aanpasbare pijllijnen voor meer duidelijkheid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

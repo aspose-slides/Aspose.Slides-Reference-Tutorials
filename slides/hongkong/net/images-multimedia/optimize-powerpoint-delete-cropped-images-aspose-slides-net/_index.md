@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 刪除 PowerPoint 中的裁切影像區域
 
 ## 介紹
@@ -160,11 +155,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 如果您遇到任何挑戰，請隨意探索這些資源並在支援論壇中提問。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

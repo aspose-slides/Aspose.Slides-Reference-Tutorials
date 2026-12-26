@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ Histogram trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Sẵn sàng nâng cao kỹ năng thuyết trình của bạn? Hãy thử triển
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp phương pháp tiếp cận có cấu trúc để tạo biểu đồ histogram trong PowerPoint bằng Aspose.Slides for Python, cung cấp cho bạn các công cụ cần thiết để tạo ra các bài thuyết trình hấp dẫn dựa trên dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni valori e scala unitaria dall'asse in Java Slides
-
 
 ## Introduzione a Ottieni valori e scala unitaria dall'asse in Java Slides
 
@@ -130,11 +123,3 @@ Sì, puoi utilizzare Aspose.Slides per Java in progetti commerciali. Offre opzio
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.Slides per Java?
 
 Puoi trovare documentazione completa e risorse aggiuntive su [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/) sito web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

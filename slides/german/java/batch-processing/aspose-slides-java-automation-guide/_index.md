@@ -61,11 +61,6 @@ url: /de/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren von PowerPoint-Aufgaben mit Aspose.Slides für Java: Ein vollständiger Leitfaden zur Batch-Verarbeitung von PPTX-Dateien
 
 ## Einleitung
@@ -261,17 +256,8 @@ Jetzt, da Sie die Grundlagen beherrschen, können Sie beginnen, Ihre Präsentati
 **Getestet mit:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Automatisieren des Textaustauschs in PowerPoint mit Aspose.Slides für Java | Tutorial](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [Automatisieren des Präsentationsspeicherns in Java mit Aspose.Slides: Ein Schritt‑für‑Schritt‑Leitfaden](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Optimieren von PPTX‑Dateien mit Aspose.Slides für Java: Ein vollständiger Leitfaden zur Leistungsoptimierung](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

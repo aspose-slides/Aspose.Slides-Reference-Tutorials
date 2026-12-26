@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でグラフのデータ範囲を設定する方法
 
 ## 導入
@@ -192,11 +187,3 @@ Aspose.Slides for Python を使用してPowerPoint内でグラフのデータ範
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides をマスターする旅に乗り出し、動的なデータ統合で PowerPoint プレゼンテーションのレベルを高めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

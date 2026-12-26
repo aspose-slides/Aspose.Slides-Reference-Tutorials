@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu dưới dạng Kiểu xem được xác định trước trong Java Slides
-
 
 ## Giới thiệu về Lưu dưới dạng Kiểu xem được xác định trước trong Java Slides
 
@@ -117,11 +110,3 @@ Có, Aspose.Slides for Java rất phù hợp cho các tác vụ xử lý hàng l
 ### Tôi có thể tìm thêm thông tin và tài liệu về Aspose.Slides for Java ở đâu?
 
 Để biết tài liệu và tham khảo toàn diện liên quan đến Aspose.Slides for Java, vui lòng truy cập trang web tài liệu: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบสไลด์ใน Aspose.Slides Java
 
 ## การแนะนำ
@@ -144,11 +139,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Slides
 - **สนับสนุน**- [ฟอรั่มชุมชน](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อปรับปรุงทักษะ Aspose.Slides ของคุณและใช้ประโยชน์จากฟีเจอร์อันทรงพลังของมันให้ได้มากที่สุด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

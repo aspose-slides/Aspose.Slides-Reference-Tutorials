@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PPT Korumasını Kontrol Edin: Kapsamlı Bir Kılavuz
 
 Sunumları güvence altına alırken, korumalarını doğrulamak çok önemlidir. Hassas iş verileri veya kişisel projelerle ilgilenirken, PowerPoint dosya korumasının nasıl kontrol edileceğini bilmek hayati önem taşıyabilir. Bu kılavuz, sunum korumasını doğrulamak için Aspose.Slides for .NET kitaplığını kullanmayı inceler `IPresentationInfo` ve daha fazlası.
@@ -160,11 +155,3 @@ A: Bu kılavuzda sunulan kod parçacıklarını, gerektiğinde uygulamanızın i
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu özelliklerin uygulanması, uygulamanızın güvenliğini artırır ve hassas PowerPoint dosyalarını yönetirken gönül rahatlığı sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

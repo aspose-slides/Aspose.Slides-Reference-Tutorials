@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply Inner Shadow Effect on Text in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -148,11 +143,3 @@ To further explore what Aspose.Slides offers, consider experimenting with other 
 - **Free Trial**: Try out the free trial by downloading from [Aspose Releases](https://releases.aspose.com/slides/python-net/)
 
 Now that you're equipped with this knowledge, go ahead and start experimenting with Aspose.Slides for Python to create stunning PowerPoint presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

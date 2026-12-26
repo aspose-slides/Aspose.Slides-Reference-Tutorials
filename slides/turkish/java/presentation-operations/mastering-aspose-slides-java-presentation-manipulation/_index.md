@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunum Düzenlemesi için Aspose.Slides Java'da Ustalaşın
 
 PowerPoint sunumlarını otomatikleştirme ve düzenlemede Aspose.Slides for Java'nın gücünü keşfedin. Bu kapsamlı eğitim, sunumları yükleme, slayt şekillerine erişme ve şekil yönlerini hesaplama gibi temel işlemlerde size rehberlik edecektir.
@@ -199,11 +194,3 @@ C5: Performansı optimize etmek için her seferinde bir slaytı işleyin ve dosy
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/)
 
 Etkili PowerPoint düzenlemesi için Aspose.Slides Java'da ustalaşma yolculuğunuza başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

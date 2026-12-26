@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中自动执行图表公式：综合指南
 
 ## 介绍
@@ -185,11 +180,3 @@ def create_presentation():
 - **购买许可证：** [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用：** [临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

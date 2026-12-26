@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriv ut presentationsbilder med Aspose.Slides i .NET
 
 ## Introduktion
@@ -67,11 +61,3 @@ A: Besök Aspose.Slides [supportforum](https://forum.aspose.com/c/slides/11) fö
 A: Absolut! Du kan ladda ner en gratis testversion [här](https://releases.aspose.com/).
 ### F: Hur köper jag Aspose.Slides för .NET?
 A: Du kan köpa biblioteket [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

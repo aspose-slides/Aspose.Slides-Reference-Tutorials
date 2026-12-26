@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서식 있는 텍스트로 PowerPoint 프레젠테이션 만들기
 
 Aspose.Slides for .NET은 개발자가 Microsoft PowerPoint 없이도 PowerPoint 프레젠테이션을 만들고, 조작하고, 변환할 수 있도록 해주는 강력한 API입니다. 이 예제에서는 서식이 지정된 텍스트 단락이 있는 사각형 도형이 포함된 간단한 프레젠테이션을 만드는 방법을 보여줍니다.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET은 개발자가 Microsoft PowerPoint 없이도 PowerPoint
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1. NuGet 패키지 관리자를 통해 설치:
@@ -53,11 +42,3 @@ Aspose.Slides for .NET은 개발자가 Microsoft PowerPoint 없이도 PowerPoint
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [무료 평가판 다운로드](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

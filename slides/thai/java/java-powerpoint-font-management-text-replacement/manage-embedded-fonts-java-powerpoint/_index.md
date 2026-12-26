@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการแบบอักษรฝังตัวใน Java PowerPoint
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Slides สำหรับ Java เข้ากันได้กับ JD
 การจัดการแบบอักษรที่ฝังไว้ช่วยให้แน่ใจว่าการนำเสนอของคุณดูสอดคล้องกันในอุปกรณ์และแพลตฟอร์มที่แตกต่างกัน และช่วยลดขนาดไฟล์โดยการลบแบบอักษรที่ไม่จำเป็นออกไป
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

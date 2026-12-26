@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Foliendiagrammelemente
-
 
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben? Tauchen Sie ein in die Welt dynamischer Diagramme in Java-Folien mit Aspose.Slides für Java. In diesem umfassenden Leitfaden führen wir Sie durch alles, was Sie wissen müssen, um Diagrammelemente zu beherrschen und Ihre Präsentationen wirklich hervorzuheben.
 
@@ -66,11 +59,3 @@ Entdecken Sie Aspose.Slides für Java mit Schritt-für-Schritt-Tutorials. Erstel
 Erstellen Sie beeindruckende Kartendiagramme in PowerPoint-Präsentationen mit Aspose.Slides für Java. Schritt-für-Schritt-Anleitung und Quellcode für Java-Entwickler.
 ### [Sunburst-Diagramm in Java-Folien](./sunburst-chart-java-slides/)
 Erstellen Sie beeindruckende Sunburst-Diagramme in Java Slides mit Aspose.Slides. Lernen Sie Schritt für Schritt, wie Sie Diagramme erstellen und Daten bearbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

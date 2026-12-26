@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों से चार्ट डेटा कैसे निकालें
 
 **उन्नत डेटा विश्लेषण और रिपोर्टिंग के लिए Aspose.Slides Java के साथ पावरपॉइंट प्रस्तुतियों से सीधे चार्ट डेटा निकालने में महारत हासिल करें।**
@@ -203,11 +198,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides Java के साथ डेटा निष्कर्षण की दुनिया में गोता लगाएँ और अपने पावरपॉइंट प्रस्तुतियों के साथ बातचीत करने के तरीके को बदलें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

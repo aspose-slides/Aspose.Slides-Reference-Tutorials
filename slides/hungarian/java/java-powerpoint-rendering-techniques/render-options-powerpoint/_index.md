@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderelési beállítások a PowerPointban
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Igen, szabályozhatja az animációk kezelését a renderelési folyamat során,
 Természetesen! Az Aspose.Slides lehetővé teszi egyéni hátterek beállítását a diákhoz a renderelés előtt.
 ### Van mód arra, hogy a diákat közvetlenül PDF dokumentumba rendereljem?
 Igen, az Aspose.Slides lehetővé teszi a PowerPoint-bemutatók közvetlen, nagy felbontású PDF-fájlokká konvertálását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

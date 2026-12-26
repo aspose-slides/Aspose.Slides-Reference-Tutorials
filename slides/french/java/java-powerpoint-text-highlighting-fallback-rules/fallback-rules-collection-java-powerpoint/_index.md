@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collection de règles de secours dans Java PowerPoint
 
 ## Introduction
@@ -81,11 +75,3 @@ Oui, vous pouvez obtenir une version d'essai gratuite [ici](https://releases.asp
 Une documentation détaillée est disponible [ici](https://reference.aspose.com/slides/java/).
 ### Comment obtenir de l'assistance pour Aspose.Slides pour Java ?
 Pour obtenir de l'aide, visitez le forum Aspose.Slides [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác bình luận slide
-
 
 ## Giới thiệu
 
@@ -35,11 +28,3 @@ Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng các thành 
 Thêm chiều sâu và tương tác vào bài thuyết trình của bạn với API Aspose.Slides. Tìm hiểu cách dễ dàng tích hợp bình luận vào slide của bạn bằng .NET. Tăng cường sự tương tác và thu hút khán giả của bạn.
 ### [Quản lý bình luận hiện đại](./modern-comments/)
 Nâng cao quy trình cộng tác và phản hồi với quản lý bình luận hiện đại bằng Aspose.Slides. Tìm hiểu cách hợp lý hóa giao tiếp trong bài thuyết trình của bạn và tối đa hóa năng suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

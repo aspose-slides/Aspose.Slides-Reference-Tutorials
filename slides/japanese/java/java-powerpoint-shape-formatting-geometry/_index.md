@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint の図形の書式設定とジオメトリ
 
 ## 導入
@@ -82,11 +76,3 @@ Aspose.Slides for Javaを使って、PowerPointでカスタム図形を作成し
 Aspose.Slides for Java を使用して、PowerPoint で図形のベベル効果データを取得する方法を学びましょう。魅力的な視覚効果でプレゼンテーションをさらに魅力的に演出できます。
 ### [PowerPointで図形を非表示にする](./hide-shapes-powerpoint/)
 Aspose.Slides for Java を使用して PowerPoint で図形を非表示にする方法を、詳細なステップバイステップガイドで学びましょう。あらゆるレベルの Java 開発者に最適です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Teks dari Node SmartArt Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Untuk lebih menyempurnakan aplikasi Anda, pertimbangkan untuk menjelajahi fitur-
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda kini siap mengotomatiskan ekstraksi teks dari node SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

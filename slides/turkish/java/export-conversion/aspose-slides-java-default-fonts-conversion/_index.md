@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Varsayılan Yazı Tiplerini Ayarlama ve Sunumları Dönüştürme
 
 ## giriiş
@@ -206,11 +201,3 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint sunumlarında varsay�
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile yolculuğunuza başlayın ve sunum yeteneklerinizi bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

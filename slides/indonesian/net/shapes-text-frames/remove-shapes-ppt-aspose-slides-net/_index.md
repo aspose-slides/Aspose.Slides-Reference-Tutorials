@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Bentuk dari Slide PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Jangan ragu untuk bereksperimen dengan kode yang diberikan dan lihat bagaimana A
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis dari [Unduhan Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: Dapatkan lisensi sementara melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

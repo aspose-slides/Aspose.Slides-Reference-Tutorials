@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการเรนเดอร์ Aspose.Slides - ยกระดับการนำเสนอของคุณ
 
 การสร้างงานนำเสนอที่สวยงามมักเกี่ยวข้องกับการปรับแต่งตัวเลือกการเรนเดอร์เพื่อให้ได้ผลกระทบทางภาพตามที่ต้องการ ในบทช่วยสอนนี้ เราจะเจาะลึกถึงโลกของตัวเลือกการเรนเดอร์สำหรับสไลด์การนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET ติดตามเพื่อค้นพบวิธีเพิ่มประสิทธิภาพการนำเสนอของคุณด้วยขั้นตอนและตัวอย่างโดยละเอียด
@@ -78,11 +72,3 @@ A: ใช่ โดยการปรับ `NotesPosition` ทรัพย์�
 A: ใช่ ระบุเส้นทางไฟล์ฟอนต์โดยใช้ `AddFonts` วิธีการใน `FontsLoader` ระดับ.
 ### ถาม: ฉันสามารถขอความช่วยเหลือหรือติดต่อกับชุมชนได้ที่ไหน
 ก. เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อการสนับสนุนและการมีส่วนร่วมของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

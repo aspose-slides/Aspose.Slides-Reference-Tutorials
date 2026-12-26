@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε TIFF με σημειώσεις σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή σε TIFF με σημειώσεις σε διαφάνειες Java
 
@@ -96,11 +89,3 @@ finally
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα για το Aspose.Slides για Java;
 
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη τεκμηρίωση και τα παραδείγματα κώδικα στη σελίδα Αναφορές Aspose.Slides για Java API [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

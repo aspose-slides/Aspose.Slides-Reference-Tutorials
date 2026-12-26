@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kontrol Penyegaran Gambar Mini dengan Aspose.Slides Python
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk 
 - **Mendukung**: Untuk bantuan lebih lanjut, hubungi tim dukungan di forum mereka.
 
 Pelajari Aspose.Slides dan temukan kemampuannya yang hebat untuk meningkatkan alur kerja manajemen presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

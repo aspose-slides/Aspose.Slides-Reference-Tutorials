@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat & Menyesuaikan Bagan dengan Aspose.Slides .NET: Menampilkan Persentase sebagai Label
 
 ## Perkenalan
@@ -191,11 +186,3 @@ A2: Ya, dapat diintegrasikan ke dalam aplikasi ASP.NET. Pastikan alokasi sumber 
 
 **Q3: Apakah mungkin untuk mengekspor bagan yang dibuat dengan Aspose.Slides ke format lain?**
 A3: Tentu saja! Anda dapat mengekspor presentasi yang berisi grafik yang telah Anda sesuaikan ke berbagai format seperti PDF dan file gambar menggunakan kemampuan pustaka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

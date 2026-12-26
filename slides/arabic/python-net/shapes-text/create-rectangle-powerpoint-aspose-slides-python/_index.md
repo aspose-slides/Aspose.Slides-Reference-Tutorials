@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مستطيل بسيط وحفظه في PowerPoint باستخدام Aspose.Slides Python
 ## مقدمة
 هل سبق لك أن احتجت إلى أتمتة إنشاء الأشكال في عروض PowerPoint التقديمية؟ سواءً كنت تُحضّر عروض شرائح لاجتماعات عمل أو لأغراض تعليمية، فإن إضافة عناصر تصميمية متناسقة، مثل المستطيلات، يُمكن أن تُحسّن بشكل كبير من جاذبية عرضك التقديمي. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء شكل مستطيل بسيط وحفظه في الشريحة الأولى من عرض PowerPoint تقديمي جديد باستخدام Aspose.Slides لـ Python.
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_rectangle_out.pptx", slides.export.S
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/slides/python-net/)
 - [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

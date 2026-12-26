@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác minh định dạng PowerPoint mà không cần tải bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Hãy khám phá các tính năng khác của Aspose.Slides như chỉnh sửa v�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí có sẵn trên [Tải xuống Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm mở rộng từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Đối với bất kỳ thắc mắc hoặc vấn đề nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

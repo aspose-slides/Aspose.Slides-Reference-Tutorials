@@ -67,11 +67,6 @@ url: /nl/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak PowerPoint-diagramindelingen met Aspose.Slides voor Java
 
 Het maken van een **create PowerPoint chart** die er professioneel uitziet en past bij uw dataverhaal kan tijdrovend zijn wanneer dit handmatig gebeurt. Met **Aspose.Slides for Java** kunt u programmatisch diagramindelingen genereren en valideren, waardoor consistentie over grote presentaties wordt gegarandeerd. Deze tutorial leidt u door het volledige proces — van het instellen van de bibliotheek tot het toevoegen van een gegroepeerde kolomdiagram, het valideren van de indeling en het extraheren van de afmetingen van het plot‑gebied voor fijn afgestelde positionering.
@@ -256,11 +251,3 @@ A: De officiële Aspose.Slides‑documentatie biedt uitgebreide voorbeelden en A
 - [Hoe diagrammen toe te voegen aan PowerPoint met Aspose.Slides voor Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hoe een clustered column chart toe te voegen in PowerPoint met Aspose.Slides voor Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Diagrammen animeren in PowerPoint met Aspose.Slides voor Java – Een stapsgewijze gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

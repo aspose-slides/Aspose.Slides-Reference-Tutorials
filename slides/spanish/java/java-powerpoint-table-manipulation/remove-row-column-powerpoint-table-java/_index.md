@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar fila o columna en una tabla de PowerPoint usando Java
 
 ## Introducción
@@ -82,11 +76,3 @@ Puede encontrar documentación detallada y ejemplos en [Documentación de Aspose
 Sí, Aspose.Slides se utiliza ampliamente en entornos empresariales para automatizar tareas de PowerPoint debido a sus sólidas características y rendimiento.
 ### ¿Puedo probar Aspose.Slides antes de comprarlo?
 Sí, puedes descargar una versión de prueba gratuita de Aspose.Slides desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

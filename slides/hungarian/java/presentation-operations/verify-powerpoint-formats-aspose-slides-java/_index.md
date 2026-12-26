@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony PowerPoint formátum-ellenőrzés az Aspose.Slides segítségével Java-ban
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Ebben az oktatóanyagban megtanultad, hogyan ellenőrizheted hatékonyan a preze
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval mostantól hatékonyabban kezelheted a prezentációs formátumokat Java projektjeidben az Aspose.Slides használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

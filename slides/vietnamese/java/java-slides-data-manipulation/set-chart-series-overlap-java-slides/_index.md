@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Biểu đồ Chuỗi Chồng chéo trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ tập hợp chồng chéo chuỗi trong Java Slides
 
@@ -118,11 +111,3 @@ Chắc chắn rồi! Aspose.Slides for Java cung cấp API để tạo bài thuy
 ### Tôi có thể tìm thêm tài nguyên và ví dụ về Aspose.Slides cho Java ở đâu?
 
 Để biết tài liệu và ví dụ đầy đủ, hãy truy cập trang tham khảo Aspose.Slides for Java: [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Najít tvar na snímku
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, Aspose.Slides podporuje různé formáty souborů včetně .ppt, .pptx, .od
 Ano, můžete získat bezplatnou zkušební verzi od [Stránka s bezplatnou zkušební verzí Aspose](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides?
 Podporu můžete najít na [Fórum Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

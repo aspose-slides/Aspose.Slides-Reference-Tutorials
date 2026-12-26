@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มเอฟเฟกต์เงาให้กับรูปร่างใน PowerPoint โดยใช้ Aspose.Slides Python
 ## การแนะนำ
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการเพิ่มเอฟเฟกต์เงาที่สวยงามให้กับรูปร่างโดยใช้ Python และไลบรารี Aspose.Slides อันทรงพลัง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้เงาแบบไดนามิกในการเขียนโปรแกรม เพื่อปรับปรุงทั้งความสวยงามและความน่าสนใจ
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

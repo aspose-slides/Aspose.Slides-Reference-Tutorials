@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animált alakzatok hozzáadása prezentációkhoz az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -223,11 +218,3 @@ Mostanra már rendelkezned kell a szükséges tudással ahhoz, hogy könyvtárak
 
 5. **Hol találok további forrásokat vagy támogatást az Aspose.Slides-hez?**
    - Látogassa meg a [Aspose közösségi fórum](https://forum.aspose.com/c/slides/11) kérdéseket feltenni és tapasztalatokat megosztani más felhasználókkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

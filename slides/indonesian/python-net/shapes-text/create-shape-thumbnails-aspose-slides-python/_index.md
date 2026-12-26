@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Thumbnail Bentuk dengan Aspose.Slides untuk Python
 
 ## Cara Membuat Thumbnail Bentuk Menggunakan Aspose.Slides untuk Python
@@ -163,11 +158,3 @@ Siap membuat gambar mini bentuk Anda sendiri? Coba terapkan solusi ini dan lihat
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Python hari ini dan buka efisiensi baru dalam mengelola presentasi PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

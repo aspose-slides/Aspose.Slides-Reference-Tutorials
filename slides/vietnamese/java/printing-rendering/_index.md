@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn in và kết xuất PowerPoint cho Aspose.Slides Java
 
 Hướng dẫn in ấn và kết xuất của chúng tôi cung cấp hướng dẫn toàn diện để chuyển đổi nội dung PowerPoint sang nhiều định dạng đầu ra khác nhau bằng Aspose.Slides trong Java. Các hướng dẫn thực tế này trình bày cách kết xuất slide dưới dạng hình ảnh, tạo bản in chất lượng cao, tạo hình thu nhỏ và kiểm soát độ phân giải kết xuất và cài đặt chất lượng. Mỗi hướng dẫn bao gồm các ví dụ mã Java hoàn chỉnh cho các tình huống kết xuất phổ biến, giúp bạn xây dựng các ứng dụng mạnh mẽ có thể tái tạo trung thực hình ảnh trình bày trên các phương tiện đầu ra khác nhau.
@@ -35,11 +30,3 @@ Tìm hiểu cách tạo slide có chú thích và ghi chú bằng Aspose.Slides 
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

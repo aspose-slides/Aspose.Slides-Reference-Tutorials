@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa fantastiska gradienter i PowerPoint med Aspose.Slides
 
 ## Introduktion
@@ -81,11 +75,3 @@ A: Ja, du kan få tillgång till en gratis provperiod [här](https://releases.as
 A: Sök hjälp och engagera dig i samhället på [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
 ### F: Kan jag köpa en tillfällig licens för Aspose.Slides för .NET?
 A: Visst kan du få ett tillfälligt körkort. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

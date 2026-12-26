@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przycinanie i osadzanie filmów w programie PowerPoint za pomocą Aspose.Slides Python: kompletny przewodnik
 
 ## Wstęp
@@ -158,11 +153,3 @@ Teraz masz wiedzę, jak przycinać i osadzać filmy w slajdach programu PowerPoi
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Zanurz się, odkryj możliwości i ulepsz swoje prezentacje dzięki Aspose.Slides dla języka Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

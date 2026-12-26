@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中实现变形过渡
 
 ## 介绍
@@ -166,11 +161,3 @@ A5：定期保存演示文稿，有效管理内存，并避免幻灯片中动画
 - **支持论坛**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您就可以充分探索 Aspose.Slides for Python 的全部功能，并将您的 PowerPoint 演示文稿提升到一个新的水平。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

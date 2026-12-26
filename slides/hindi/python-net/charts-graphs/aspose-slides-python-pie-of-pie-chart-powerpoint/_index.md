@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में पाई चार्ट का पाई कैसे बनाएं
 
 पाई ऑफ़ पाई चार्ट जैसे दिखने में आकर्षक चार्ट बनाना जटिल जानकारी को अधिक सुपाच्य बनाकर आपके पावरपॉइंट प्रेजेंटेशन को महत्वपूर्ण रूप से बेहतर बना सकता है। यह ट्यूटोरियल आपको पायथन के लिए Aspose.Slides का उपयोग करके पाई ऑफ़ पाई चार्ट बनाने के बारे में मार्गदर्शन करता है।
@@ -152,11 +147,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [विज्ञप्ति](https://releases.aspose.com/slides/python-net/).
 - **खरीद और निःशुल्क परीक्षण**: लाइसेंस विकल्पों तक पहुंचें [Aspose खरीद](https://purchase.aspose.com/buy) या प्रयास करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/).
 - **सहायता**: इस पर चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ορθογωνίων σχημάτων με Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -69,11 +63,3 @@ pres.Save(dataDir + "RectShp1_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να αγοράσετε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Slides για .NET;
 Ανατρέξτε στην τεκμηρίωση [εδώ](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

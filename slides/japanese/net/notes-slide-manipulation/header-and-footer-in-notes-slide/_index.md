@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で Notes のヘッダーとフッターを管理する
-
 
 今日のデジタル時代において、魅力的で情報豊富なプレゼンテーションを作成することは不可欠なスキルです。このプロセスの一環として、追加のコンテキストや情報を提供するために、ノートスライドにヘッダーとフッターを追加する必要が生じることがよくあります。Aspose.Slides for .NETは、ノートスライドのヘッダーとフッターの設定を簡単に管理できる強力なツールです。このステップバイステップガイドでは、Aspose.Slides for .NETを使用してこれを実現する方法を説明します。
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Aspose.Slides for .NET ユーザー向けのテクニカル サポートは提供されますか?
 はい、Asposeコミュニティと専門家からのサポートと支援を受けることができます。 [Aspose サポートフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

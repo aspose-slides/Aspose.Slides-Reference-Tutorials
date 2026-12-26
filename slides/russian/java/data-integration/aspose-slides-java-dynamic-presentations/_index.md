@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: создание динамических презентаций PowerPoint
 
 ## Введение
@@ -217,11 +212,3 @@ A: Да, Aspose.Slides — это автономная библиотека, н�
 
 **В: Как эффективно проводить большие презентации?**
 A: Используйте методы управления памятью и оптимизируйте содержимое слайдов для повышения производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

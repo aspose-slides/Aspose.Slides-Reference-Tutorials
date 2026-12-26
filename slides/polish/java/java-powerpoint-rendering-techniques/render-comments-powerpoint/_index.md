@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderuj komentarze w programie PowerPoint
 
 ## Wstęp
@@ -80,11 +74,3 @@ Tak, oprócz PNG, można renderować komentarze do innych formatów obrazów obs
 Tak, używając Aspose.Slides, możesz dodawać komentarze do obrazów bez otwierania aplikacji PowerPoint.
 ### Czy istnieje sposób na wyświetlanie komentarzy bezpośrednio w dokumencie PDF?
 Tak, Aspose.Slides oferuje funkcjonalność umożliwiającą generowanie komentarzy bezpośrednio w dokumentach PDF, co pozwala na bezproblemową integrację z Twoim obiegiem pracy nad dokumentami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

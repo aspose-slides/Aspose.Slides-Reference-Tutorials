@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して、配布資料レイアウト付きの PowerPoint を PDF に変換する
 
 ## 導入
@@ -163,11 +158,3 @@ A: レイアウトオプションでは、1ページあたり4枚または9枚�
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for Java を使用して高度なプレゼンテーション変換機能を実装するための知識を習得できます。これらの機能を今すぐ試し、プロジェクトに統合してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

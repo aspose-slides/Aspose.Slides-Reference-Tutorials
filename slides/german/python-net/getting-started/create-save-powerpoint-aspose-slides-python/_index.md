@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und speichern Sie PowerPoint mit Aspose.Slides in Python
 
 ## Aspose.Slides für Python meistern: PowerPoint-Präsentationen direkt in einem Stream erstellen und speichern
@@ -162,11 +157,3 @@ Wir empfehlen Ihnen, die in diesem Handbuch beschriebene Implementierung auszupr
 - **Herunterladen**: [Holen Sie sich Aspose.Slides für Python](https://releases.aspose.com/slides/python-net/)
 - **Kauf & kostenlose Testversion**: [Erwerben Sie Ihre Lizenz](https://purchase.aspose.com/buy) und beginnen Sie mit einem [kostenlose Testversion](https://releases.aspose.com/slides/python-net/).
 - **Unterstützung**: Für weitere Unterstützung treten Sie dem [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

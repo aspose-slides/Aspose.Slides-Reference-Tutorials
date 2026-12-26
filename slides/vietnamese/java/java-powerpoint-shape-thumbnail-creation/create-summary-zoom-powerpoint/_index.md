@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Tóm tắt Phóng to trong PowerPoint
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí Aspose.Slides c
 Bạn có thể xin giấy phép tạm thời từ [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thêm ví dụ và hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể tìm thêm ví dụ và tìm kiếm sự hỗ trợ trên [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Gambar Mini Faktor Skala
 
 ## Perkenalan
@@ -74,11 +68,3 @@ Anda dapat menemukan dukungan untuk Aspose.Slides untuk Java di [Forum Aspose.Sl
 Anda dapat membeli Aspose.Slides untuk Java dari [halaman pembelian](https://purchase.aspose.com/buy).
 ### Apakah saya memerlukan lisensi sementara untuk menggunakan Aspose.Slides untuk Java?
 Ya, Anda dapat memperoleh lisensi sementara dari [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

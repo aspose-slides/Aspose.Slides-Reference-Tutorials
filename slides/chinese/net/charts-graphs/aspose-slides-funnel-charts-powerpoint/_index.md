@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建漏斗图
 
 ## 介绍
@@ -161,11 +156,3 @@ A5：虽然功能强大，但某些功能可能需要完整许可证才能完全
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 本教程将为您提供使用 Aspose.Slides for .NET 在 PowerPoint 中创建效果显著的漏斗图所需的工具和知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

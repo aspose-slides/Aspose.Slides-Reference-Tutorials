@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 그리드 간격 구성 자동화
 
 ## 소개
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **지원 포럼:** 커뮤니티의 도움과 해결책을 활용하세요.
 
 이 튜토리얼은 PowerPoint 프레젠테이션 구성 경험을 최대한 원활하게 만드는 데 중점을 두고 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eerste rij als koptekst in PowerPoint-tabel instellen met Java
 
 ## Invoering
@@ -84,11 +78,3 @@ Ja, u kunt een gratis proefperiode krijgen [hier](https://releases.aspose.com/).
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt gemeenschapsondersteuning krijgen [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

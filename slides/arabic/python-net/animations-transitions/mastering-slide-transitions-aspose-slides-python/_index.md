@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أنواع انتقالات الشرائح باستخدام Aspose.Slides لـ Python
 
 أهلاً بكم في هذا الدليل الشامل لتحسين عروض PowerPoint التقديمية باستخدام Aspose.Slides للغة بايثون! سيرشدك هذا البرنامج التعليمي إلى كيفية تطبيق انتقالات شرائح متنوعة، مما يجعل شرائحك أكثر ديناميكية وتفاعلية.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # حفظ العرض التقديمي
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

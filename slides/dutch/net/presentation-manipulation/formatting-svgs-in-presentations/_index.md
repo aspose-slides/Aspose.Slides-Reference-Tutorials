@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG's opmaken in presentaties
-
 
 Wilt u uw presentaties verfraaien met opvallende SVG-vormen? Aspose.Slides voor .NET kan hiervoor de ultieme tool zijn. In deze uitgebreide tutorial leiden we u door het proces van het opmaken van SVG-vormen in presentaties met Aspose.Slides voor .NET. Volg de meegeleverde broncode en transformeer uw presentaties in visueel aantrekkelijke meesterwerken.
 
@@ -123,12 +116,3 @@ kunt het Aspose-communityforum (link hierboven) bezoeken voor technische onderst
 Om visueel aantrekkelijke presentaties te maken, moet u zich richten op een consistent ontwerp, afbeeldingen van hoge kwaliteit gebruiken en uw content beknopt en boeiend houden. Experimenteer met verschillende opmaakopties, zoals gedemonstreerd in deze tutorial.
 
 Ga nu aan de slag en pas deze technieken toe om verbluffende presentaties te maken die uw publiek boeien!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert PowerPoint Notes to TIFF Using Aspose.Slides for .NET
 
 ## Introduction
@@ -165,11 +160,3 @@ You've learned how to convert PowerPoint notes to TIFF using Aspose.Slides for .
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 With this comprehensive guide, you're well-equipped to start converting PowerPoint notes into TIFF images using Aspose.Slides for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

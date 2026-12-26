@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将渐变填充应用于形状
 
 在当今的数字时代，创建视觉上引人注目的演示文稿至关重要。无论您是为商务会议还是教育目的准备幻灯片，添加渐变填充都能让您的 PowerPoint 形状从平凡变得非凡。本指南将指导您如何使用 Aspose.Slides for .NET 将渐变填充应用于 PowerPoint 演示文稿中的椭圆形状。
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即利用 Aspose.Slides for .NET 的强大功能，开始创建令人惊叹的演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してパスワード保護された PowerPoint を開いて保存する方法
 
 ## 導入
@@ -167,11 +162,3 @@ Aspose.Slides for .NET を使用する場合は、次のパフォーマンスの
 - **ダウンロード**リリースへのアクセス [Aspose リリース](https://releases。aspose.com/slides/net/).
 - **購入**拡張機能とサポートが必要な場合は、フルライセンスの購入を検討してください。
 - **無料トライアル**無料トライアルで Aspose.Slides の機能をご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

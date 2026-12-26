@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengungkap Keajaiban Pengambilan Data Bevel yang Efektif dalam Slide
 
 ## Perkenalan
@@ -77,11 +71,3 @@ Dapatkan lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-
 Ya, Anda dapat membeli Aspose.Slides untuk .NET [Di Sini](https://purchase.aspose.com/buy) untuk membuka fitur premiumnya untuk proyek komersial.
 ### Bagaimana jika saya menemui masalah selama implementasi?
 Cari bantuan dari komunitas Aspose.Slides untuk .NET di [forum dukungan](https://forum.aspose.com/c/slides/11) untuk solusi yang cepat dan bermanfaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

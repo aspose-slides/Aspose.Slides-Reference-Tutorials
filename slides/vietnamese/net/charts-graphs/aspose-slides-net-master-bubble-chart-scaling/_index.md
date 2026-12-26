@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc chia tỷ lệ biểu đồ bong bóng trong Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Việc mở rộng quá mức có thể dẫn đến chồng chéo; hãy đảm 
 - **Mua giấy phép:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Bắt đầu](https://releases.aspose.com/slides/net/) & [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

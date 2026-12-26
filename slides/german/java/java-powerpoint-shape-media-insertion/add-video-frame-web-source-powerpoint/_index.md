@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videoframe aus Webquelle in PowerPoint hinzufügen
 
 ## Einführung
@@ -92,11 +86,3 @@ Absolut! Aspose.Slides bietet umfangreiche Optionen zum Anpassen des Aussehens u
 Aspose.Slides unterstützt eine Vielzahl von PowerPoint-Versionen und gewährleistet so die Kompatibilität zwischen verschiedenen Plattformen.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Hilfe, Dokumentation und Community-Support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

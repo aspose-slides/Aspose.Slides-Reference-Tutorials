@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides ile Pasta Grafiklerinde Ustalaşma
 
 ## giriiş
@@ -181,11 +176,3 @@ Artık Java için Aspose.Slides kullanarak pasta grafikleri oluşturma ve özell
 - **Satın almak**: Lisansı şu şekilde edinin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeyle başlayın veya daha uzun süreli kullanım için geçici lisans talep edin.
 - **Destek**: Aspose Forumlarında yardım isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

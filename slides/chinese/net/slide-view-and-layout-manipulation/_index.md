@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片视图和布局操作
-
 
 ## 介绍
 
@@ -37,11 +30,3 @@
 了解如何使用 Aspose.Slides for .NET 将视频链接到 PowerPoint 幻灯片。本分步指南包含源代码和使用链接视频创建互动式演示文稿的技巧。
 ### [管理演示文稿中的 ActiveX 控件](./manage-activex-control/)
 了解如何使用 Aspose.Slides for .NET 的 ActiveX 控件增强 PowerPoint 演示文稿。我们的分步指南涵盖插入、操作、自定义、事件处理等内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

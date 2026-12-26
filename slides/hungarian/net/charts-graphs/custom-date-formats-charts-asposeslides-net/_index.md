@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dátumformátumok testreszabása a kategóriatengelyeken diagramokban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -254,11 +249,3 @@ A3: Igen, integrálható olyan rendszerekkel, mint az Excel vagy az SQL adatbáz
 - "Dátumformátumok testreszabása diagramokban"
 - "Aspose.Slides .NET-hez"
 - "Diagram testreszabási útmutató"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

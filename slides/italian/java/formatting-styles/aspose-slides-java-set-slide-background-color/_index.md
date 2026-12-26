@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta il colore di sfondo della diapositiva utilizzando Aspose.Slides Java: una guida completa
 
 ## Introduzione
@@ -156,11 +151,3 @@ A5: Sì, itera sulle diapositive utilizzando `pres.getSlides().get_Item(index)` 
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Padroneggiando queste tecniche, sarai sulla buona strada per sfruttare Aspose.Slides Java per una potente automazione e personalizzazione delle presentazioni. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

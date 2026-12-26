@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Nasıl Uygulanır: Aspose.Slides Kullanarak Bir Dizin Oluşturun ve Bir Dikdörtgen Şekli Ekleyin
 
 ## giriiş
@@ -195,11 +190,3 @@ Denemeye hazır mısınız? Belgelere göz atın [Aspose Belgeleri](https://refe
 - **Lisans Satın Al:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

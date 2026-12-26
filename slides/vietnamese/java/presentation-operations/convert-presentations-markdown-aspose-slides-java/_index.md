@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint sang Markdown bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Bây giờ bạn đã có các công cụ và kiến thức để chuyển đổ
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời để đánh giá toàn diện.
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã sẵn sàng sử dụng Aspose.Slides Java để chuyển đổi bài thuyết trình hiệu quả và linh hoạt. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

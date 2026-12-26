@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en blobbild till en presentation i Java Slides
-
 
 ## Introduktion till att lägga till en blobbild i en presentation i Java Slides
 
@@ -141,11 +134,3 @@ Du kan justera positionen och storleken på den tillagda Blob-bilden genom att �
 ### Är Aspose.Slides lämplig för avancerade PowerPoint-automatiseringsuppgifter?
 
 Absolut! Aspose.Slides erbjuder avancerade funktioner för PowerPoint-automation, inklusive skapande, modifiering och datautvinning av bilder. Det är ett kraftfullt verktyg för att effektivisera dina PowerPoint-relaterade uppgifter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm-Datenpunktindex in Java-Folien
-
 
 ## Einführung in den Diagrammdatenpunktindex in Java-Folien
 
@@ -106,11 +99,3 @@ Mit Aspose.Slides für Java können Sie PowerPoint-Präsentationen mit Diagramme
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Slides für Java?
 
 Ausführliche Beispiele und Dokumentationen zu Aspose.Slides für Java finden Sie auf der Aspose-Dokumentationswebsite. [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

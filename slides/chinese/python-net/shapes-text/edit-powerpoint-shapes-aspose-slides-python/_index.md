@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 编辑 PowerPoint 形状
 
 ## 介绍
@@ -204,11 +199,3 @@ import aspose.pydrawing as drawing
 - **下载**：从获取最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
 - **购买和许可**： 访问 [Aspose 购买](https://purchase.aspose.com/buy) 以获得许可选项。
 - **支持论坛**：参与讨论或提问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

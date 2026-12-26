@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir PowerPoint a PDF con diseño de folleto usando Aspose.Slides Java
 
 ## Introducción
@@ -163,11 +158,3 @@ R: Las opciones de diseño permiten configuraciones de cuatro o nueve diapositiv
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial te proporciona los conocimientos necesarios para implementar funciones sofisticadas de conversión de presentaciones con Aspose.Slides para Java. ¡Empieza a experimentar e integrar estas funciones en tus proyectos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

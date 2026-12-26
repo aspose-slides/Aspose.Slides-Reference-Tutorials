@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การฝังส่วนหัวและแบบอักษร HTML แบบกำหนดเองใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
    - ใช่ Aspose มีไลบรารีสำหรับ .NET, C++, PHP, Python, Android, Node.js และอื่นๆ อีกมากมาย
 4. **จะเกิดอะไรขึ้นถ้าแบบอักษรของฉันไม่แสดงอย่างถูกต้องหลังจากการแปลง?**
    - ตรวจสอบให้แน่ใจว่าไฟล์แบบอักษรสามารถเข้าถึงได้และมีการอ้างอิงอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके पावरपॉइंट चार्ट डेटा को कैसे संपादित करें
 
 ## परिचय
@@ -87,11 +82,3 @@ class ChartEditor {
         // संपादन के बाद प्रस्तुति सहेजें
         pres.save("YOUR_OUTPUT_DIRECTORY/presentation_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

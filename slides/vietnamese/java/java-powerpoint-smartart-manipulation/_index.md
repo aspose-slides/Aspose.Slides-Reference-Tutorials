@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác Java PowerPoint SmartArt
-
 
 ## Giới thiệu
 
@@ -79,11 +72,3 @@ Làm chủ việc sắp xếp các kiểu bố cục biểu đồ trong SmartArt
 Tìm hiểu cách xóa các nút khỏi SmartArt trong bản trình bày PowerPoint bằng Aspose.Slides for Java một cách hiệu quả và theo chương trình.
 ### [Xóa nút ở vị trí cụ thể trong SmartArt](./remove-node-specific-position-smartart-java/)
 Tìm hiểu cách xóa một nút ở vị trí cụ thể trong SmartArt bằng Aspose.Slides for Java. Nâng cao khả năng tùy chỉnh bản trình bày một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

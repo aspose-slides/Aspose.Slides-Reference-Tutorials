@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo resaltar texto en PowerPoint con Aspose.Slides para .NET: guía paso a paso
 
 ## Introducción
@@ -139,11 +134,3 @@ A: Recorra las formas de cada diapositiva y aplique el `HighlightText` método s
 - **Prueba gratuita**:Pruebe las funciones descargándolas desde [el sitio de lanzamientos](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únete a las discusiones en [Foros de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassung und Formatierung von Java-Folien
-
 
 In diesem Artikel tauchen wir in die Welt der Anpassung und Formatierung von Java-Folien mit Aspose.Slides für Java ein. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst mit Java-Präsentationen beginnen, unsere Tutorials helfen Ihnen, das volle Potenzial von Aspose.Slides auszuschöpfen. |
 
@@ -57,11 +50,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java Schrifteigenschaften in Java-F
 Optimieren Sie Ihre Diagramme mit Aspose.Slides für Java. Erfahren Sie, wie Sie die Positionsachse in Java-Folien festlegen, beeindruckende Präsentationen erstellen und Diagrammlayouts mühelos anpassen.
 ### [Einstellen des Rotationswinkels in Java-Folien](./setting-rotation-angle-java-slides/)
 Optimieren Sie Ihre Java-Folien mit Aspose.Slides für Java. Erfahren Sie, wie Sie Rotationswinkel für Textelemente festlegen. Schritt-für-Schritt-Anleitung mit Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

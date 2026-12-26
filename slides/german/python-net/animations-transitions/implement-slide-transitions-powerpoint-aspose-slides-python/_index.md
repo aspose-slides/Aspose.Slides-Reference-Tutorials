@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienübergänge in PowerPoint mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -140,11 +135,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python dynamische Folienüberg
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Verbessern Sie Ihre Präsentationen mit Aspose.Slides für Python und steigern Sie noch heute Ihre Präsentationsleistung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

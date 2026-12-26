@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải Phông chữ Bên ngoài vào Bài thuyết trình Python với Aspose.Slides
 
 Tùy chỉnh phông chữ có thể cải thiện đáng kể tác động trực quan của bài thuyết trình của bạn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tải phông chữ bên ngoài bằng Aspose.Slides for Python, đảm bảo các slide của bạn vừa chuyên nghiệp vừa độc đáo.
@@ -141,11 +136,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao khá
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị để nâng cao bài thuyết trình của mình bằng phông chữ tùy chỉnh, tận dụng toàn bộ tiềm năng của Aspose.Slides for Python. Hãy thử và xem nó biến đổi các dự án của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

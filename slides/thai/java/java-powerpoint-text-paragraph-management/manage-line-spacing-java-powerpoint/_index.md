@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการระยะห่างระหว่างบรรทัดใน Java PowerPoint
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ Aspose.Slides รองรับรูปแบบการนำเสนอ Po
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides ได้อย่างไร
 สำหรับความช่วยเหลือด้านเทคนิค โปรดไปที่ Aspose.Slides [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

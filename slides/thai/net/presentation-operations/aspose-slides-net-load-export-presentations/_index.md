@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides .NET: การโหลดและการส่งออกงานนำเสนออย่างมีประสิทธิภาพ
 ## การแนะนำ
 การจัดการไฟล์งานนำเสนออาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับรูปแบบฟอนต์ที่ไม่สอดคล้องกันในระบบต่างๆ บทช่วยสอนนี้จะสาธิตวิธีใช้ **Aspose.Slides สำหรับ .NET** เพื่อโหลดงานนำเสนอด้วยแบบอักษรเริ่มต้นที่กำหนดไว้และส่งออกในรูปแบบต่างๆ ได้อย่างราบรื่น ไม่ว่าคุณจะกำลังเตรียมสไลด์สำหรับผู้ชมต่างประเทศหรือต้องการความสม่ำเสมอในทุกแพลตฟอร์ม คุณสมบัติเหล่านี้จะช่วยปรับปรุงเวิร์กโฟลว์ของคุณ
@@ -154,11 +149,3 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการการนำเสนอด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

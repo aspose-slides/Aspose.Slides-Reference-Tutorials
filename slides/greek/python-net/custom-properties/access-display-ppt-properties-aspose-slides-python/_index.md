@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποκτήσετε πρόσβαση και να εμφανίσετε ιδιότητες εγγράφου PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ print("Name of Application: " + document_properties.name_of_application)
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή στο [Σελίδα έκδοσης του Aspose](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Για βοήθεια, επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

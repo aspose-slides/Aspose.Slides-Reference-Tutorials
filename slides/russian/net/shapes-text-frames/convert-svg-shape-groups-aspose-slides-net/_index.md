@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразите свои презентации: преобразуйте изображения SVG в группы фигур с помощью Aspose.Slides .NET
 
 ## Введение
@@ -30,7 +25,6 @@
 ### Необходимые библиотеки и зависимости
 - **Aspose.Slides для .NET**: Эта библиотека необходима для программного управления файлами PowerPoint. Убедитесь, что у вас версия 21.7 или более поздняя.
   
-
 ### Требования к настройке среды
 - Среда разработки, поддерживающая C# (например, Visual Studio).
 - Базовые знания программирования .NET.
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/net/).
 - **Покупка и бесплатная пробная версия**Посещать [Страница покупки Aspose](https://purchase.aspose.com/buy) для получения дополнительной информации о получении лицензий.
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

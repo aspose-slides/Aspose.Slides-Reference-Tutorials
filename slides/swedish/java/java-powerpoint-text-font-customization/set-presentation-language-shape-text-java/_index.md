@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in presentationsspråk och forma text i Java
 
 ## Introduktion
@@ -77,11 +71,3 @@ Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/slides/java/).
 ### Vilka supportalternativ finns tillgängliga för Aspose.Slides för Java?
 Du kan besöka Aspose.Slides-forumet [här](https://forum.aspose.com/c/slides/11) för samhällsstöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

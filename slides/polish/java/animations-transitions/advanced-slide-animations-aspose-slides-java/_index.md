@@ -52,10 +52,6 @@ url: /pl/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: opanuj zaawansowane animacje slajdów w Javie
 
 W dzisiejszym szybkim świecie prezentacji, nauka **jak dodać animację** z Aspose Slides Maven daje Ci moc tworzenia przyciągających uwagę efektów slajdów bez walki z niskopoziomowymi API. Niezależnie od tego, czy tworzysz wykład edukacyjny, demonstrację produktu, czy prezentację dla inwestorów o wysokim stopniu ryzyka, odpowiednia animacja utrzymuje uwagę publiczności i zwiększa zapamiętywanie przekazu. Ten przewodnik prowadzi Cię przez użycie **Aspose.Slides** dla Javy z **Maven**, aby szybko i niezawodnie tworzyć, dostosowywać i zapisywać zaawansowane animacje slajdów.
@@ -333,10 +329,3 @@ A: Przykłady dotyczą Aspose.Slides 25.4 (jdk16), ale wcześniejsze wersje 24
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides dla Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Dodaj animację przelotu PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Utwórz dynamiczny PowerPoint Java – Przewodnik po typach animacji Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

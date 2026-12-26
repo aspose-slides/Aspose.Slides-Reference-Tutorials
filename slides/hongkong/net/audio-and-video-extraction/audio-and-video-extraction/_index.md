@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握音訊和視訊擷取
-
 
 ## 介紹
 
@@ -143,12 +136,3 @@ Aspose 提供各種授權選項，包括免費試用和臨時授權。您可以�
 
 ### 我可以使用 Aspose.Slides for .NET 執行哪些其他任務？
 Aspose.Slides for .NET 提供了廣泛的功能，包括建立、修改和轉換 PowerPoint 簡報。您可以瀏覽文件以了解更多詳細資訊： [Aspose.Slides for .NET 文檔](https://reference。aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

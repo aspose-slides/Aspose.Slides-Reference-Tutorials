@@ -47,11 +47,6 @@ url: /zh-hant/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中初始化 Aspose Slides 演示文稿並建立帶自訂誤差棒的氣泡圖
 
 ## 介紹
@@ -319,12 +314,3 @@ A: 能，該函式庫與平台無關，只要有支援的 JRE 即可運行。
 - [How to Create Bubble Charts in PowerPoint Using Aspose.Slides for Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Create chart in Java with Aspose.Slides – Add & Validate Charts](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come sostituire i caratteri nelle presentazioni di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -169,11 +164,3 @@ Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti!
 - **Supporto**: https://forum.aspose.com/c/slides/11
 
 Per qualsiasi domanda o assistenza non esitate a contattarci sul forum di Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

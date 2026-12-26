@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Blasendiagramme mit Datenbeschriftungen in Python mit Aspose.Slides
 ## Einführung
 Datenvisualisierung ist unerlässlich, um Erkenntnisse und Trends effektiv zu vermitteln. Das manuelle Hinzufügen von Datenbeschriftungen kann mühsam und fehleranfällig sein. Dieses Tutorial zeigt, wie Sie diesen Prozess mit Aspose.Slides für Python automatisieren und Blasendiagramme mit automatischer Datenbeschriftung aus Zellenwerten in Ihren Präsentationen erstellen.
@@ -133,11 +128,3 @@ A: Bewerben Sie sich über das [Kaufseite](https://purchase.aspose.com/temporary
 A: Es unterstützt verschiedene Diagramme, darunter Blasen-, Balken-, Liniendiagramme und mehr.
 **F5: Wie aktualisiere ich vorhandene Datenbeschriftungen in einem Diagramm?**
 A: Ändern Sie die `value_from_cell` Eigenschaft, um auf neue Zellenwerte zu verweisen, wie oben gezeigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

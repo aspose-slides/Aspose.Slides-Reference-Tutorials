@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vinculando vídeo via controle ActiveX no PowerPoint
 
 Vinculando um vídeo via controle ActiveX em uma apresentação usando Aspose.Slides para .NET
@@ -88,11 +82,3 @@ O tamanho do vídeo vinculado pode afetar o tamanho geral e o desempenho da sua 
 Seguindo os passos descritos neste guia, você pode facilmente vincular um vídeo via controle ActiveX a uma apresentação usando o Aspose.Slides para .NET. Este recurso permite criar apresentações envolventes e interativas que incorporam conteúdo multimídia perfeitamente.
 
 Para mais detalhes e opções avançadas, você pode consultar o [Documentação do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

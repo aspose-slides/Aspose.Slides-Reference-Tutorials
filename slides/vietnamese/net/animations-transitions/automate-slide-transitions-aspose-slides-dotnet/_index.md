@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động chuyển đổi slide PowerPoint bằng Aspose.Slides cho .NET
 
 ### Giới thiệu
@@ -196,11 +191,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách áp dụng hiệu �
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Tham gia Diễn đàn Aspose để được Hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

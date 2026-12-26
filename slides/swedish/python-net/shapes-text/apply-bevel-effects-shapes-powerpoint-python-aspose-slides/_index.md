@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tillämpar avfasningseffekter på former i PowerPoint med hjälp av Aspose.Slides och Python
 
 ## Introduktion
@@ -175,11 +170,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Försök att imple
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja utforska de enorma möjligheterna hos Aspose.Slides för Python och höj dina höjdpunkter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

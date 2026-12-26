@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování tvarů v prezentačních snímcích pomocí Aspose.Slides
-
 
 ## Zavedení
 
@@ -105,11 +98,3 @@ Klonované tvary si zachovávají interakce a hypertextové odkazy ze zdrojovéh
 ## Závěr
 
 Odemknutí síly klonování tvarů v prezentačních slidech pomocí Aspose.Slides otevírá svět kreativních možností pro tvůrce obsahu i vývojáře. Tato příručka vás provede celým procesem, od instalace až po pokročilé přizpůsobení, a poskytne vám nástroje, které potřebujete k tomu, aby vaše prezentace vynikly. S Aspose.Slides můžete zefektivnit svůj pracovní postup a bez námahy vdechnout život svým prezentačním vizím.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux formats de mise en page dans .NET avec Aspose.Slides
 
 ## Introduction
@@ -168,11 +163,3 @@ A5 : Pensez à charger les diapositives selon les besoins, à utiliser des flux
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

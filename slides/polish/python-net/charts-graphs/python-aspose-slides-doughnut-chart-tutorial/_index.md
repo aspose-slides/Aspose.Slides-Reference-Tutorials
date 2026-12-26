@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy pierścieniowe w Pythonie za pomocą Aspose.Slides: przewodnik krok po kroku
 
 dziedzinie wizualizacji danych skuteczne prezentowanie informacji może znacząco wpłynąć na zrozumienie i podejmowanie decyzji. Niezależnie od tego, czy tworzysz prezentację biznesową, czy analizujesz złożone zestawy danych, wykresy są niezbędnymi narzędziami. Spośród różnych typów wykresów wykresy pierścieniowe zapewniają atrakcyjny sposób przedstawiania proporcjonalnych danych z intuicyjnym otworem środkowym. Ten przewodnik krok po kroku przeprowadzi Cię przez proces tworzenia wykresu pierścieniowego w Pythonie przy użyciu Aspose.Slides — potężnej biblioteki do manipulowania prezentacjami.
@@ -179,11 +174,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć dynamiczne wykresy pie
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/python-net/)
 - [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

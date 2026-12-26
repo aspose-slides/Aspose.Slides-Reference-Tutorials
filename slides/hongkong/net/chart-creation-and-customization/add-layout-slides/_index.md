@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將版面配置投影片新增至簡報
-
 
 在當今數位時代，進行有影響力的演講是一項必備技能。結構良好且視覺吸引力強的簡報可以有效地傳達您的訊息。 Aspose.Slides for .NET 是一款功能強大的工具，可協助您立即建立令人驚嘆的簡報。在本逐步指南中，我們將探討如何使用 Aspose.Slides for .NET 將版面配置投影片新增至您的簡報中。我們將把這個過程分解成易於遵循的步驟，確保您徹底掌握這些概念。讓我們開始吧！
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET 是一個 .NET 函式庫，讓開發人員能夠以程式
 
 ### 我可以在哪裡獲得有關 Aspose.Slides for .NET 的支援或協助？
 如果您有任何疑問或需要協助，可以造訪 Aspose.Slides for .NET 論壇 [Aspose 社群論壇](https://forum.aspose.com/)。社群非常活躍，並且樂於解答用戶的疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

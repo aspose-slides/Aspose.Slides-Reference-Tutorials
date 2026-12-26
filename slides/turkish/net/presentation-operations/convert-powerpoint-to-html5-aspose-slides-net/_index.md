@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'i HTML5'e Dönüştürme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -113,11 +108,3 @@ Son olarak sununuzu HTML5 dosyası olarak kaydedin:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/Demo.html\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

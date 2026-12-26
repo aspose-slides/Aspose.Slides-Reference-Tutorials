@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط موضع الشريحة داخل العرض التقديمي باستخدام Aspose.Slides
-
 
 هل ترغب في إعادة تنظيم شرائح العرض التقديمي وتتساءل عن كيفية ضبط مواقعها باستخدام Aspose.Slides لـ .NET؟ سيرشدك هذا الدليل التفصيلي خلال العملية، ويضمن فهمك لكل خطوة بوضوح. قبل الخوض في هذا البرنامج التعليمي، دعنا نستعرض المتطلبات الأساسية ومساحات أسماء الاستيراد اللازمة للبدء.
 
@@ -119,11 +112,3 @@ Aspose.Slides for .NET هي مكتبة تسمح للمطورين بإنشاء و
 ### 5. هل يمكنني تجربة Aspose.Slides لـ .NET قبل شرائه؟
 
 نعم، يمكنك استكشاف الإصدار التجريبي المجاني من Aspose.Slides لـ .NET على [Aspose.Slides لـ .NET تجربة مجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

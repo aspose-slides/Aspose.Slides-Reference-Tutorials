@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediabestanden exporteren naar HTML vanuit presentatie
-
 
 In deze tutorial laten we je zien hoe je mediabestanden vanuit een presentatie naar HTML exporteert met Aspose.Slides voor .NET. Aspose.Slides is een krachtige API waarmee je programmatisch met PowerPoint-presentaties kunt werken. Aan het einde van deze handleiding kun je je presentaties eenvoudig naar HTML-formaat converteren. Laten we beginnen!
 
@@ -92,11 +85,3 @@ A4: Je kunt ondersteuning vinden en vragen stellen op de Aspose-forums [hier](ht
 A5: U kunt een licentie kopen bij [deze link](https://purchase.aspose.com/buy).
 
 Nu je deze tutorial hebt voltooid, beschik je over de vaardigheden om mediabestanden vanuit PowerPoint-presentaties naar HTML te exporteren met Aspose.Slides voor .NET. Veel plezier met het online delen van je multimediapresentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

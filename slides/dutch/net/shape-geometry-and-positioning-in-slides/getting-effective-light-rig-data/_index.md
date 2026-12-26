@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve Light Rig-gegevens beheersen met Aspose.Slides
 
 ## Invoering
@@ -72,11 +66,3 @@ De documentatie is beschikbaar [hier](https://reference.aspose.com/slides/net/).
 Bezoek het ondersteuningsforum [hier](https://forum.aspose.com/c/slides/11).
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor .NET kopen?
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX-grafieken en -leaderlijnen onder de knie krijgen met Aspose.Slides voor Java
 
 ## Invoering
@@ -201,11 +196,3 @@ Om nog verder te gaan, verken de uitgebreide [Aspose.Slides-documentatie](https:
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/)
 - **Downloaden:** [Nieuwste releases](https://releases.aspose.com/slides/java/)
 - **Aankoop:** [Nu kopen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

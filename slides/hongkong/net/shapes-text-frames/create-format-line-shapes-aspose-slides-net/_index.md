@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中建立和格式化線條形狀：完整指南
 
 ## 介紹
@@ -171,11 +166,3 @@ using (Presentation pres = new Presentation())
    按照安裝部分中的說明，透過 NuGet、套件管理器控制台或 .NET CLI 安裝它。
 3. **我可以將 Aspose.Slides 與其他程式語言一起使用嗎？**
    是的，Aspose 為 Java、C++ 等提供了類似的函式庫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

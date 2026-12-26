@@ -66,10 +66,6 @@ url: /ar/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط الصندوق Java باستخدام Aspose.Slides لـ PowerPoint
 
 في هذا الدليل ستقوم **بإنشاء مخطط الصندوق Java** باستخدام Aspose.Slides، ثم تضمين المخطط مباشرةً في شريحة PowerPoint. يتيح لك إنشاء مخططات الصندوق والشارب برمجيًا تحويل البيانات الإحصائية الخام إلى رؤى بصرية واضحة دون مغادرة كود Java الخاص بك. إذا كنت بحاجة إلى أتمتة تقارير PowerPoint، فإن Aspose.Slides for Java يوفر API موثوقًا وعالي الأداء.
@@ -305,11 +301,3 @@ finally {
 - [How to Add Chart to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java create powerpoint chart using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

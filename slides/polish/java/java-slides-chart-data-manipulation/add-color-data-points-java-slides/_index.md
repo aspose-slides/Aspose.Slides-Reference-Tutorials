@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie koloru do punktów danych w slajdach Java
-
 
 ## Wprowadzenie do dodawania koloru do punktów danych w slajdach Java
 
@@ -125,11 +118,3 @@ Tak, możesz dostosować różne aspekty wykresu, w tym czcionki, etykiety, tytu
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 
 Więcej przykładów i szczegółową dokumentację dotyczącą korzystania z Aspose.Slides dla języka Java można znaleźć na stronie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) strona internetowa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

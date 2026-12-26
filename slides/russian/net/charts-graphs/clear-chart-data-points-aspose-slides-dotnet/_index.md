@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Очистка точек данных ряда диаграмм в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -153,11 +148,3 @@ pres.Save(dataDir + "/ModifiedPresentation.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить основные функции.
 - **Временная лицензия**: Временно разблокируйте все возможности с помощью этого [связь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и получите помощь по их [форум поддержки](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

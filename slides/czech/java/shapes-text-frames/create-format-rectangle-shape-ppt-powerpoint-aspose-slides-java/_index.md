@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření a formátování obdélníkového tvaru v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -202,11 +197,3 @@ A: Ujistěte se, že cesty k adresářům jsou platné a zapisovatelné. Použij
 
 **Otázka: Existují nějaká omezení při používání Aspose.Slides pro Javu?**
 A: Knihovna je bohatá na funkce, ale vždy si prostudujte nejnovější dokumentaci, abyste zjistili případná omezení použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

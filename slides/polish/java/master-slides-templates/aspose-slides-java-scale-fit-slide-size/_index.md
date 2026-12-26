@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie rozmiaru slajdu i dopasowania skali w Aspose.Slides dla języka Java
 ## Wstęp
 Masz problemy z dopasowaniem zawartości prezentacji do określonych wymiarów slajdów? Dzięki Aspose.Slides for Java możesz łatwo ustawić rozmiary slajdów i użyć funkcji „Scale Fit”, aby upewnić się, że zawartość idealnie pasuje. Ten kompleksowy przewodnik pokaże Ci, jak skutecznie wdrożyć te ustawienia w swoich prezentacjach.
@@ -128,11 +123,3 @@ A5: Tak, pod warunkiem, że poprawnie skonfigurowałeś swój projekt z Aspose.S
 - **Opcje zakupu**:Rozważ zakup licencji zapewniającej nieprzerwany dostęp do [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencjonowanie**:Rozpocznij od bezpłatnego okresu próbnego lub poproś o tymczasową licencję za pośrednictwem [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie społeczności**:Dołącz do dyskusji i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

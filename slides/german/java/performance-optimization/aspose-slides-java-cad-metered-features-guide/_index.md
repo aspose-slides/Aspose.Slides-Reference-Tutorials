@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung von CAD-Metered-Funktionen in Aspose.Slides Java für effektives Datenmanagement
 
 ## Einführung
@@ -206,11 +201,3 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen der Bibliot
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um die Leistungsfähigkeit von Aspose.Slides Java und seinen Messfunktionen zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

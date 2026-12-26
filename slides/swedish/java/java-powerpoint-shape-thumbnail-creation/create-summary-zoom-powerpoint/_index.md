@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sammanfattningszoomning i PowerPoint
 
 ## Introduktion
@@ -115,11 +109,3 @@ Ja, du kan ladda ner en gratis testversion av Aspose.Slides för Java från [web
 Du kan få en tillfällig licens från [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta fler exempel och stöd för Aspose.Slides för Java?
 Du kan hitta fler exempel och söka stöd på [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

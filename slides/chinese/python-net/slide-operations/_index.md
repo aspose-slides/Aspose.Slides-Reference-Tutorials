@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 的 PowerPoint 幻灯片管理教程
 
 使用我们详细的 Aspose.Slides Python 教程掌握幻灯片操作。这些分步指南演示了如何创建新幻灯片、复制现有幻灯片、重新排列幻灯片、管理幻灯片布局以及以编程方式组织 PowerPoint 演示文稿。每个教程都包含实用的 Python 代码示例、实现说明和最佳实践，帮助您构建能够使用简洁易维护的代码高效管理演示文稿内容的应用程序。
@@ -65,11 +60,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

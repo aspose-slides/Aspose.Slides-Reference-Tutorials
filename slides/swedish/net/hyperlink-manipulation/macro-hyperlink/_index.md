@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här ställer du in makrohyperlänkklick i Aspose.Slides för .NET
-
 
 I den moderna mjukvaruutvecklingens värld är det en viktig aspekt att skapa dynamiska och interaktiva presentationer. Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig arbeta med presentationer på ett sömlöst sätt. Oavsett om du skapar en affärspresentation eller ett bildspel för utbildning, kan möjligheten att ställa in klick på makrohyperlänkar avsevärt förbättra användarupplevelsen. I den här steg-för-steg-guiden guidar vi dig genom processen att ställa in ett klick på en makrohyperlänk med Aspose.Slides för .NET. 
 
@@ -114,11 +107,3 @@ Ja, du kan anpassa autoformens utseende genom att justera dess egenskaper, till 
 
 ### Var kan jag få hjälp eller support för Aspose.Slides för .NET?
 Om du stöter på problem eller har frågor kan du söka hjälp på Asposes supportforum. [här](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

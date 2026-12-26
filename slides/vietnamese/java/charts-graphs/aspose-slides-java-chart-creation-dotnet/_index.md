@@ -68,11 +68,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ trong .NET bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -363,17 +358,8 @@ A: No, the Aspose.Slides for Java .NET wrapper handles type conversion automatic
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Nhúng Biểu Đồ vào Bản Trình Bày .NET Sử Dụng Aspose.Slides để Trực Quan Hóa Dữ Liệu](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Cách Lấy Loại Nguồn Dữ Liệu Biểu Đồ Sử Dụng Aspose.Slides cho .NET - Charts & Graphs](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Tạo và Quản Lý Series Biểu Đồ với Aspose.Slides .NET để Trực Quan Hóa Dữ Liệu Hiệu Quả](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

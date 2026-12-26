@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar linhas de seta no PowerPoint usando Aspose.Slides Java
 
 ## Introdução
@@ -178,11 +173,3 @@ O Aspose.Slides Java oferece inúmeras possibilidades para integrar recursos de 
 1. **Gerenciamento de projetos:** Gere automaticamente cronogramas e dependências de tarefas com setas direcionais para visualizar o progresso.
 2. **Ferramentas educacionais:** Crie diagramas interativos que ajudem a explicar conceitos complexos com caminhos claros e indicados por setas.
 3. **Relatórios de negócios:** Aprimore fluxogramas e mapas de processos em relatórios usando linhas de seta personalizáveis para maior clareza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

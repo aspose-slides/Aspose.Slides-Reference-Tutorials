@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chỉnh sửa SmartArt trong Java bằng Aspose.Slides: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -215,11 +210,3 @@ Bây giờ bạn đã thành thạo cách tải, duyệt, sửa đổi và lưu 
 - **Tải xuống:** [Nhận Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - **Mua:** [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Mua giấy phép:** [Tùy chọn giấy phép Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

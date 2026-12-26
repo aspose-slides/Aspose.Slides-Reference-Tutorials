@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie prezentacji PowerPoint programowo za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -182,11 +177,3 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w dodatkowych funkcjach,
 - **Bezpłatna wersja próbna:** Eksperymentuj z funkcjami, używając [bezpłatny okres próbny](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do dyskusji lub poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

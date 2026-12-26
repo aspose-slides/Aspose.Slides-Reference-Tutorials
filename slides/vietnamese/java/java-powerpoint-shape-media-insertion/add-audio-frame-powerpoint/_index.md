@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Khung âm thanh vào PowerPoint
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Có, bạn có thể tạo bài thuyết trình PowerPoint có tích hợp khung
 Aspose.Slides for Java cung cấp nhiều tùy chọn tùy chỉnh, cho phép bạn điều chỉnh giao diện của trình phát âm thanh sao cho phù hợp với sở thích của mình.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Slides cho Java từ [trang web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

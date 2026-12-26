@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Slaytlarda Mürekkep Şekil Özellikleri Nasıl Alınır ve Erişilir
 
 ## giriiş
@@ -160,11 +155,3 @@ Bu bilgiyi uygulamaya koymaya hazır mısınız? Çözümü kendi projelerinizde
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Topluluk Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

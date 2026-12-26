@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 도형 연결: 동적 프레젠테이션 기술
 
 ## 소개
@@ -208,11 +203,3 @@ A5: 상담 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 문제 �
 - **구입**: [라이센스 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [지금 시작하세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

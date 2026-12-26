@@ -71,11 +71,6 @@ url: /de/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man die Legenden‑Schriftfarbe in Aspose.Slides für Java ändert
 
 ## Einleitung
@@ -259,12 +254,3 @@ A: Ein Diagramm kann bis zu 256 Legenden‑Einträge haben, begrenzt nur durch d
 - [PowerPoint-Diagramme verbessern: Schrift‑ & Achsen‑Anpassung mit Aspose.Slides für Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides für Java: Leitfaden für dynamische Textfelder & Schrift‑Anpassung](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [PowerPoint‑Diagramme animieren mit Aspose.Slides für Java – Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

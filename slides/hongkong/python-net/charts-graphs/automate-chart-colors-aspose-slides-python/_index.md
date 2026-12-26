@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自動設定 PowerPoint 圖表系列顏色
 
 ## 介紹
@@ -194,11 +189,3 @@ A4：使用循環動態新增系列，並在循環迭代中使用預定義或自
 
 **Q5：如果我的圖表資料來自資料庫等外部來源呢？**
 A5：將 Aspose.Slides 與 Python 的資料庫連接器（例如 SQLAlchemy、PyODBC）集成，以便直接取得資料並將其插入圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

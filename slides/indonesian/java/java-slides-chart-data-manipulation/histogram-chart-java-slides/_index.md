@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Histogram dalam Slide Java
-
 
 ## Pengenalan Grafik Histogram di Java Slides menggunakan Aspose.Slides
 
@@ -120,11 +113,3 @@ Bagan Histogram digunakan untuk memvisualisasikan distribusi data pada interval 
 ### Bisakah saya menyesuaikan tampilan Bagan Histogram?
 
 Ya, Anda dapat menyesuaikan tampilan bagan, termasuk warna, label, dan sumbu, menggunakan API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

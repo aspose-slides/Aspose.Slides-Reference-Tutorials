@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang HTML đáp ứng trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Trình bày sang HTML Phản hồi trong Java Slides
 
@@ -116,11 +109,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp các tính năng mạnh mẽ để
 ### Tôi có thể chuyển đổi bài thuyết trình sang các định dạng khác không?
 
 Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra, bao gồm PDF, hình ảnh, v.v. Bạn có thể khám phá tài liệu để biết thêm các tùy chọn chuyển đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Animasyon İçin Hedef Şekiller
 
 ## giriiş
@@ -70,11 +64,3 @@ Aspose.Slides topluluk forumundan destek ve yardım alabilirsiniz [Burada](https
 Geçici bir lisansı şu adresten alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java'yı nereden satın alabilirim?
 Aspose.Slides for Java'yı web sitesinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

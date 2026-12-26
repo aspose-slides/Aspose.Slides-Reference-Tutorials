@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriál pro vkládání videorámců s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -83,11 +77,3 @@ Aspose.Slides je pravidelně aktualizován, aby byl zachován kompatibilita s ne
 Ano, můžete vložit více videí přidáním dalších videosnímků do snímku.
 ### Kde najdu podporu pro dotazy týkající se Aspose.Slides?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

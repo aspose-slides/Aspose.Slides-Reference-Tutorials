@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: تحميل العروض التقديمية وتصديرها إلى HTML
 
 في عصرنا الرقمي، تُعدّ إدارة ملفات العروض التقديمية بكفاءة أمرًا بالغ الأهمية للشركات والأفراد الذين يعتمدون على مشاركة المحتوى الديناميكي. سواءً كنتَ تُحدّث دليلًا تدريبيًا أو تُوزّع عرضًا تسويقيًا، فإنّ إمكانية تحميل العروض التقديمية وتصديرها بسلاسة تُوفّر الوقت وتُعزّز الإنتاجية. في هذا البرنامج التعليمي، سنستكشف كيفية الاستفادة من Aspose.Slides for Java لتحويل ملفات العروض التقديمية الحالية إلى HTML، وهو تنسيق متعدد الاستخدامات يفتح آفاقًا جديدة لتوزيع المحتوى.
@@ -206,11 +201,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## اعتبارات الأداء
 
 - **إدارة الذاكرة:** يستخدم `dispose()` نعمل بجد لتحرير الموارد ومنع تسرب الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

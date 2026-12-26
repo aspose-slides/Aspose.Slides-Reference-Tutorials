@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование презентации в адаптивный HTML в Java Slides
-
 
 ## Введение в преобразование презентации в адаптивный HTML в Java Slides
 
@@ -116,11 +109,3 @@ finally
 ### Могу ли я конвертировать презентации в другие форматы?
 
 Да, Aspose.Slides поддерживает широкий спектр выходных форматов, включая PDF, изображения и т. д. Вы можете изучить документацию для дополнительных вариантов конвертации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

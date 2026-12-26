@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションにおける複合幾何学図形の活用
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Slidesは、JavaやPythonなど、様々なプログラミング言語を
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートと援助のため。
 ### Q: 一時ライセンスを購入できますか?
 はい、臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

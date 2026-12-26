@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie podmiany czcionek w prezentacjach z Aspose.Slides .NET
 
 ## Wstęp
@@ -155,11 +150,3 @@ Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby uzy
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides już dziś i zmień sposób prowadzenia prezentacji na różnych platformach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

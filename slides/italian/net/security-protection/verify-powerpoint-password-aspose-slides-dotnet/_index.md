@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come verificare le password delle presentazioni di PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ A: Visita il sito ufficiale [Documentazione di Aspose](https://reference.aspose.
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Prova a implementare questi passaggi per sfruttare il potenziale di Aspose.Slides per .NET nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

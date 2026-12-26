@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de Rosquinha com Buracos em Slides Java
-
 
 ## Introdução ao gráfico de rosca com um furo em slides Java
 
@@ -102,11 +95,3 @@ Sim, você pode adicionar rótulos aos segmentos do gráfico de rosca usando o `
 ### É possível adicionar um título ao gráfico?
 
 Certamente! Você pode adicionar um título ao gráfico usando o `setTitle` método sobre o `IChart` objeto e fornecendo o texto do título desejado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

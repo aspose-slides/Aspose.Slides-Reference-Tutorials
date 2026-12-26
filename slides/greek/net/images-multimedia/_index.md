@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο με εικόνες PowerPoint και πολυμέσα για το Aspose.Slides .NET
 
 Τα σεμινάρια εικόνας και πολυμέσων μας σάς δείχνουν πώς να βελτιώσετε τις παρουσιάσεις PowerPoint με εμπλουτισμένα μέσα χρησιμοποιώντας το Aspose.Slides σε .NET. Αυτοί οι πρακτικοί οδηγοί καθοδηγούν στην εισαγωγή και μορφοποίηση εικόνων, την προσθήκη ηχητικών και βίντεο κλιπ, τη δημιουργία άλμπουμ εικόνων και τη διαχείριση των ρυθμίσεων αναπαραγωγής πολυμέσων. Κάθε σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα C# για συνηθισμένα σενάρια πολυμέσων, βοηθώντας σας να δημιουργήσετε πιο ελκυστικές εφαρμογές παρουσίασης που συνδυάζουν αποτελεσματικά τις διαφάνειες με οπτικά και ηχητικά στοιχεία.
@@ -131,11 +126,3 @@
 - [Λήψη Aspose.Slides για το Διαδίκτυο](https://releases.aspose.com/slides/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

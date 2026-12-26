@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Options de rendu Aspose.Slides : Améliorez vos présentations
 
 Créer des présentations percutantes implique souvent d'affiner les options de rendu pour obtenir l'impact visuel souhaité. Dans ce tutoriel, nous explorerons les options de rendu des diapositives de présentation avec Aspose.Slides pour .NET. Suivez-nous pour découvrir comment optimiser vos présentations grâce à des étapes détaillées et des exemples.
@@ -78,11 +72,3 @@ R : Oui, explorez la documentation Aspose.Slides pour obtenir une liste complè
 R : Oui, spécifiez le chemin du fichier de police à l'aide du `AddFonts` méthode dans le `FontsLoader` classe.
 ### Q : Où puis-je demander de l’aide ou entrer en contact avec la communauté ?
 A : Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et l'engagement communautaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bloccare le proporzioni nelle tabelle di PowerPoint utilizzando Aspose.Slides per .NET: una guida completa
 ## Introduzione
 Nel dinamico mondo delle presentazioni odierno, mantenere un design coerente è fondamentale per ottenere slide dall'aspetto professionale. Una sfida comune che gli sviluppatori devono affrontare quando lavorano con PowerPoint in C# è la regolazione delle forme delle tabelle mantenendone inalterate le proporzioni. Questa guida illustra come bloccare o sbloccare le proporzioni di una tabella in una presentazione PowerPoint utilizzando Aspose.Slides .NET, garantendo che le tabelle abbiano sempre un aspetto perfetto.
@@ -108,11 +103,3 @@ A5: Ottimizzare elaborando solo gli elementi necessari e garantire una gestione 
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 Intraprendi il tuo viaggio verso la creazione di presentazioni professionali con Aspose.Slides ed esplora tutte le sue potenti funzionalità!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

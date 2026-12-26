@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενεργοποιήσετε τα στοιχεία ελέγχου πολυμέσων σε παρουσιάσεις PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τη Δωρεάν Δοκιμή](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

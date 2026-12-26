@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất video nhúng từ PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn đã bao giờ cần trích xuất video được nhúng trong bản trình bày PowerPoint chưa? Cho dù là để tái sử dụng nội dung hay lưu trữ, việc trích xuất các tệp phương tiện này có thể tiết kiệm thời gian và bảo toàn thông tin có giá trị. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách trích xuất hiệu quả các video được nhúng từ bản trình bày PowerPoint bằng Aspose.Slides cho .NET.
@@ -133,11 +128,3 @@ Trong hướng dẫn này, bạn đã học cách trích xuất video nhúng t�
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

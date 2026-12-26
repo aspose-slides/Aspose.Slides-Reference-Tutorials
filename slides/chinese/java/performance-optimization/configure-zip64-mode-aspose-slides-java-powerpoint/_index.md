@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 为大型 PowerPoint 演示文稿配置 Zip64 模式
 
 由于文件大小限制，管理大型 PowerPoint 演示文稿可能颇具挑战性。本教程将指导您使用 Aspose.Slides for Java 在 PowerPoint 文件中配置 Zip64 模式，确保即使是最大的演示文稿也能无缝处理。
@@ -140,11 +135,3 @@ try {
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 尝试使用 Aspose.Slides 并释放演示文稿的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

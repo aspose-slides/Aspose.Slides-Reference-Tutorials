@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer et accéder aux propriétés de forme d'encre dans les diapositives avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -160,11 +155,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez d'implémenter la solut
 - [Version d'essai gratuite](https://releases.aspose.com/slides/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الأشكال والهندسة في Java PowerPoint
 
 ## مقدمة
@@ -82,11 +76,3 @@
 تعلّم كيفية استرجاع بيانات تأثير شطب الشكل في PowerPoint باستخدام Aspose.Slides لجافا. حسّن عروضك التقديمية بمؤثرات بصرية مذهلة.
 ### [إخفاء الأشكال في PowerPoint](./hide-shapes-powerpoint/)
 تعرّف على كيفية إخفاء الأشكال في PowerPoint باستخدام Aspose.Slides لجافا من خلال دليلنا المفصل خطوة بخطوة. مثالي لمطوري جافا من جميع المستويات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

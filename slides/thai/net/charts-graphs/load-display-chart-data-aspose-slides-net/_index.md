@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและแสดงข้อมูลแผนภูมิโดยใช้ Aspose.Slides .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -149,11 +144,3 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การนำขั้นตอนและทรัพยากรเหล่านี้ไปใช้จะช่วยให้คุณเชี่ยวชาญการจัดการแผนภูมิในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

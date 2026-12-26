@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство настройки диаграмм с помощью Aspose.Slides для Python: серия «Скрытие информации и стилизация»
 
 ## Введение
@@ -207,11 +202,3 @@ def customize_series_style():
 - **Оптимизировать ресурсы**: Убедитесь, что ваш код эффективен для обработки больших наборов данных без проблем с производительностью.
 - **Обработка ошибок**: Внедрите обработку ошибок для управления потенциальными проблемами с доступом к файлам или манипулированием данными.
 - **Масштабируемость**: Разрабатывайте сценарии так, чтобы их можно было масштабировать для будущих потребностей, например, для дополнительных настроек диаграмм.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

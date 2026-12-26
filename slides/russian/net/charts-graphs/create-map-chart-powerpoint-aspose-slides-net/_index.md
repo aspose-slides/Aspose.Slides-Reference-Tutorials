@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать интерактивную карту-диаграмму в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -158,11 +153,3 @@ using (Presentation presentation = new Presentation())
 - **Поддерживать**: https://forum.aspose.com/c/slides/11
 
 Начните свой путь к созданию динамичных и информативных карт-схем с Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

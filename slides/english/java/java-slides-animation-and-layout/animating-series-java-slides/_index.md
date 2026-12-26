@@ -7,14 +7,7 @@ weight: 11
 url: /java/animation-and-layout/animating-series-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animating Series in Java Slides
-
 
 ## Introduction to Animating Series in Aspose.Slides for Java
 
@@ -133,11 +126,3 @@ You can extend the loop in Step 3 to add animations for all the series in your c
 ### How can I customize the animation duration and delay?
 
 You can customize the animation duration and delay by setting properties on the animation effects. Check the Aspose.Slides for Java documentation for details on available customization options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

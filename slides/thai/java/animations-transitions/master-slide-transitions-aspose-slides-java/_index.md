@@ -52,11 +52,6 @@ url: /th/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเปลี่ยนสไลด์หลักใน Java ด้วย Aspose.Slides
 
 **Category**: การเคลื่อนไหวและการเปลี่ยน  
@@ -183,12 +178,3 @@ A: Aspose.Slides for Java ทำงานกับ Java 8 ถึง Java 21.
 - [สร้าง Powerpoint แบบไดนามิก Java – คู่มือประเภทแอนิเมชัน Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - เชี่ยวชาญแอนิเมชันสไลด์ขั้นสูงใน Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [สร้างการนำเสนอโดยโปรแกรมใน Java - อัตโนมัติการเปลี่ยน PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

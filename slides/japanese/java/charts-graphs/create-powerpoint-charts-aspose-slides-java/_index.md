@@ -112,10 +112,6 @@ url: /ja/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでクラスタ化列チャートを作成する方法（Aspose.Slides for Java）
 
 PowerPoint ファイルでクラスタ化列チャートを作成するには、かつては面倒な XML 操作やフル Office のインストールが必要でした。**Aspose.Slides for Java** を使用すれば、プログラムでチャートを生成し、データを調整し、数秒でビジュアルをエクスポートできます。このチュートリアルでは、プレゼンテーションの作成、クラスタ化列チャートの挿入、基になるデータ範囲の取得方法を順に解説し、後で検証やログ記録ができるようにします。詳細は [Aspose のウェブサイト](https://releases.aspose.com/slides/java/) をご覧ください。
@@ -290,10 +286,3 @@ Aspose.Slides for Java でチャート作成をお楽しみください！
 - [Aspose.Slides Java で PowerPoint 操作をマスター: プレゼンテーション操作の包括的ガイド](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Aspose.Slides Java で PowerPoint スライド自動化をマスター: バッチ処理の包括的ガイド](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Aspose.Slides を使用した Java のサンバーストチャート作成: 包括的ガイド](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

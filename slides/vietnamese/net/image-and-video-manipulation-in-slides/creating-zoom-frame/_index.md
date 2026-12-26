@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bài thuyết trình động với Aspose.Slides Zoom Frames
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ
 Bạn có thể có được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### H: Tôi có thể mua phiên bản đầy đủ của Aspose.Slides cho .NET ở đâu?
 Bạn có thể mua phiên bản đầy đủ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

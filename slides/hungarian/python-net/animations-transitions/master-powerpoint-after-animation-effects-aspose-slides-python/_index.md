@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utánanimációs effektek elsajátítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -191,11 +186,3 @@ A1: Telepítés pip-en keresztül a következővel: `pip install aspose.slides`.
 
 **2. kérdés: Módosíthatom az animációs effektusokat egyszerre az összes dián?**
 A2: Igen, több dián is alkalmazhat módosításokat a prezentáció egyes diáin való végighaladással.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके पावरपॉइंट स्लाइड और मास्टर लेआउट क्लोन करें
 
 ## परिचय
@@ -32,7 +27,6 @@
 ### आवश्यक लाइब्रेरी और संस्करण
 - **जावा के लिए Aspose.Slides** संस्करण 25.4 या बाद का.
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - सुनिश्चित करें कि आपने Maven या Gradle कॉन्फ़िगर किया है, या सीधे JAR डाउनलोड करने के लिए तैयार रहें।
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides का उपयोग करके अपनी समझ को गहरा करने और अपने जावा अनुप्रयोगों की क्षमताओं का विस्तार करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

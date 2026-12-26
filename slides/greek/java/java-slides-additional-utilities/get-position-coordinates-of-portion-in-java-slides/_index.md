@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη συντεταγμένων θέσης τμήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στη λήψη συντεταγμένων θέσης τμήματος σε διαφάνειες Java
 
@@ -128,11 +121,3 @@ finally
 ### Πώς μπορώ να λάβω περαιτέρω υποστήριξη ή βοήθεια με το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε πρόσθετη υποστήριξη και πόρους στον ιστότοπο Aspose. Παρέχουν φόρουμ, τεκμηρίωση και επιλογές υποστήριξης υψηλής ποιότητας για τους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

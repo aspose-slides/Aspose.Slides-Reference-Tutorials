@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj miniatury w slajdach z niestandardowymi wymiarami
-
 
 Tworzenie niestandardowych miniatur prezentacji PowerPoint może być cennym atutem, niezależnie od tego, czy tworzysz interaktywną aplikację, ulepszasz doświadczenie użytkownika, czy optymalizujesz zawartość dla różnych platform. W tym samouczku przeprowadzimy Cię przez proces generowania niestandardowych miniatur prezentacji PowerPoint przy użyciu biblioteki Aspose.Slides for .NET. Ta potężna biblioteka umożliwia programowe manipulowanie, konwertowanie i ulepszanie plików PowerPoint w aplikacjach .NET.
 
@@ -123,11 +116,3 @@ Chociaż pewna znajomość programowania .NET może być przydatna, Aspose.Slide
 
 ### Czy dla Aspose.Slides dla .NET dostępna jest pomoc techniczna?
 Tak, możesz uzyskać dostęp do pomocy technicznej i forów społecznościowych [Tutaj](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

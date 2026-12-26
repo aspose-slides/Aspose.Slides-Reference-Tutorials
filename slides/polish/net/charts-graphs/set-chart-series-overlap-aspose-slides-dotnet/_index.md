@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować nakładanie się serii wykresów w Aspose.Slides dla .NET
 
 ## Wstęp
@@ -175,11 +170,3 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik pomoże Ci skutecznie zarządzać nakładaniem się serii wykresów w prezentacjach przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

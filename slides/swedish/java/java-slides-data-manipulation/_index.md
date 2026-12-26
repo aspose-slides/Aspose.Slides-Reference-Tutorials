@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datamanipulation i Java-presentationer
-
 
 Är du redo att bemästra konsten att manipulera data i Java Slides? Leta inte längre. I den här omfattande guiden guidar vi dig genom komplikationerna med att använda Aspose.Slides för Java för att skapa, modifiera och förbättra dina bildpresentationer. Oavsett om du är en erfaren utvecklare eller precis har börjat din resa in i Java Slides värld, kommer våra handledningar att utrusta dig med den kunskap och de färdigheter du behöver.
 
@@ -104,11 +97,3 @@ Lär dig hur du skapar dynamiska cirkeldiagram med automatiska sektorfärger i P
 Lär dig hur du konfigurerar anrop för dataetiketter i Aspose.Slides för Java. Steg-för-steg-guide med källkod.
 ### [Ställa in datumformat för kategoriaxeln i Java Slides](./setting-date-format-category-axis-java-slides/)
 Lär dig hur du ställer in ett datumformat för kategoriaxeln i ett PowerPoint-diagram med Aspose.Slides för Java. Steg-för-steg-guide med källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

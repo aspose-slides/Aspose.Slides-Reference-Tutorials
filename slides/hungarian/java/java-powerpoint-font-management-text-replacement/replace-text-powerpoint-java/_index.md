@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg cseréje PowerPointban Java használatával
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Töltsd le a JAR fájlt a [letöltési oldal](https://releases.aspose.com/slides
 Igen, az Aspose.Slides Java-hoz készült változata nagy és összetett prezentációk hatékony kezelésére szolgál.
 ### Hol találok további példákat és dokumentációt?
 Részletes dokumentációt és példákat talál a következő címen: [Aspose.Slides Java-hoz dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

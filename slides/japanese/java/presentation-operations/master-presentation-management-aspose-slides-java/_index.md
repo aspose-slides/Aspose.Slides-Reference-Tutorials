@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java でのプレゼンテーション管理の習得
 
 ## 導入
@@ -169,11 +164,3 @@ Aspose.Slides の使用中に最適なパフォーマンスを確保するには
 ## リソース
 - **ドキュメント:** [Aspose.Slides Java リファレンス](https://reference.aspose.com/slides/java/)
 - **ダウンロード：** [Aspose.Slides リリース](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

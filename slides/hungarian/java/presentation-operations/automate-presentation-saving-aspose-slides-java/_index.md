@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk mentésének automatizálása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -120,11 +115,3 @@ try {
     // Mentse el a prezentációt a megadott könyvtárba a kívánt formátumban
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

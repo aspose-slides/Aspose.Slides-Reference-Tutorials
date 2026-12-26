@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 소개 
  
 파워포인트의 표는 구조화된 데이터를 명확하고 체계적으로 표현하는 데 필수적입니다. 통계, 비교, 세부 사항 등의 정보를 시각적으로 매력적인 형식으로 표시할 수 있습니다. 파워포인트는 프레젠테이션 테마에 맞게 색상, 테두리, 스타일을 사용자 지정할 수 있는 다재다능한 표 디자인 도구를 제공합니다. 비즈니스 보고서, 학술 프레젠테이션, 프로젝트 일정 등 어떤 자료를 제작하든 표를 잘 활용하면 슬라이드의 명확성과 효과를 크게 향상시킬 수 있습니다.  
 
 간단한 그리드 삽입부터 복잡한 데이터 표 디자인까지, PowerPoint는 사용자의 요구에 맞는 강력한 기능을 제공합니다. 머리글 추가, 셀 간격 조정, 셀 병합, 서식 적용을 통해 가독성을 높일 수 있습니다. 이러한 도구를 활용하면 유익하면서도 시각적으로 매력적인 표를 만들어 청중이 핵심 정보를 쉽게 파악할 수 있도록 도울 수 있습니다.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Aspose.Slides를 사용하여 PowerPoint에서 표 셀에 이미지 추가" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Aspose.Slides를 사용하여 PowerPoint에서 표 만들기 및 서식 지정" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Aspose.Slides를 사용하여 PowerPoint에서 표준화된 표 만들기" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Aspose.Slides를 사용하여 PowerPoint에서 표 투명도 설정" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="PowerPoint 프레젠테이션에서 테두리 없는 표 만들기" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="PowerPoint 프레젠테이션에서 세로 텍스트가 있는 표 만들기" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## 더 많은 튜토리얼
 
@@ -104,11 +86,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 표의 텍스트 서식을 완
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

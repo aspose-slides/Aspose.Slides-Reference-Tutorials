@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides .NET: настройка цветов гиперссылок в PowerPoint
 
 ## Введение
@@ -193,11 +188,3 @@ shape2.TextFrame.Paragraphs[0].Portions[0].PortionFormat.HyperlinkClick = new Hy
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы улучшить свои презентации PowerPoint с помощью ярких гиперссылок с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

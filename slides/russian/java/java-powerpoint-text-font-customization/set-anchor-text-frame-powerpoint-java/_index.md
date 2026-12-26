@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить привязку текстового фрейма в PowerPoint с помощью Java
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Да, вы можете загрузить бесплатную пробную версию [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете посетить форум поддержки [здесь](https://forum.aspose.com/c/slides/11) для любых вопросов или помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o destaque de texto no PowerPoint com Aspose.Slides: um guia em Python
 
 ## Introdução
@@ -157,11 +152,3 @@ R: Certifique-se de que as opções de pesquisa estejam definidas corretamente e
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Adquira uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte para Slides Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

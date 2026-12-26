@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κινούμενη σειρά σε διαφάνειες Java
-
 
 ## Εισαγωγή στην δημιουργία κινουμένων σχεδίων σε σειρές στο Aspose.Slides για Java
 
@@ -133,11 +126,3 @@ finally
 ### Πώς μπορώ να προσαρμόσω τη διάρκεια και την καθυστέρηση της κινούμενης εικόνας;
 
 Μπορείτε να προσαρμόσετε τη διάρκεια και την καθυστέρηση της κίνησης ορίζοντας ιδιότητες στα εφέ κίνησης. Ανατρέξτε στην τεκμηρίωση Aspose.Slides για Java για λεπτομέρειες σχετικά με τις διαθέσιμες επιλογές προσαρμογής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

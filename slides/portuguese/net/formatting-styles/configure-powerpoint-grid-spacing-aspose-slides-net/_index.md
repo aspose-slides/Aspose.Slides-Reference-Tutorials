@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize a configuração de espaçamento da grade do PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -166,11 +161,3 @@ Para leitura adicional e ferramentas:
 - **Fórum de suporte:** Acesse ajuda e soluções da comunidade.
 
 Este tutorial tem como objetivo tornar sua experiência de configuração de apresentações do PowerPoint o mais tranquila possível. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

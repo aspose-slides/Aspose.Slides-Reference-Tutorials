@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션 슬라이드에 일반 선 추가
 
 ## 소개
@@ -75,11 +69,3 @@ A: 문서를 탐색하세요 [여기](https://reference.aspose.com/slides/net/).
 A: 방문 [여기](https://purchase.aspose.com/temporary-license/) 임시 면허의 경우.
 ### 질문: 문제가 있나요? 어디서 지원을 받을 수 있나요?
 A: 도움을 요청하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

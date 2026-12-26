@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปลี่ยนสีชุดแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 การเรียนรู้ Aspose.Slides จะช่วยให้คุณสร้างงานนำเสนอที่น่าดึงดูดและมีชีวิตชีวาซึ่งเหมาะกับความต้องการเฉพาะของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

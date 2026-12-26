@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Audio dari Timeline Slide PowerPoint Menggunakan Aspose.Slides Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A5: Pertimbangkan untuk membagi tugas dan memproses slide secara bertahap untuk 
 - **Pembelian**:Dapatkan lisensi Anda langsung di [Toko Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Mulailah bereksperimen dengan lisensi sementara yang tersedia di situs web mereka.
 - **Forum Dukungan**: Bergabunglah dengan komunitas dan dapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形を複製する
 
 ## 導入
@@ -65,11 +59,3 @@ Aspose.Slides for Java は強力な複製機能を提供しますが、複雑な
 はい、Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション内のスライド、テキスト、画像、その他の要素を複製できます。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、Aspose.Slides for Javaの無料試用版を以下のサイトからダウンロードできます。 [Webサイト](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizando o destaque de texto no PowerPoint com Aspose.Slides e Regex
 
 ## Introdução
@@ -159,11 +154,3 @@ Pronto para se aprofundar? Explore recursos adicionais do Aspose.Slides ou exper
 - [Obtenha um teste gratuito](https://releases.aspose.com/slides/net/)
 - [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

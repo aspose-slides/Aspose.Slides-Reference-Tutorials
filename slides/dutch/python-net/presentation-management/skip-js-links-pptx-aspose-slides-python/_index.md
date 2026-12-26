@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaScript-koppelingen overslaan in PowerPoint-exporten met Aspose.Slides voor Python
 
 ## Invoering
@@ -140,11 +135,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga op reis met Aspose.Slides en haal het volledige potentieel uit uw PowerPoint-presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Svisle zarovnat text v PowerPointu v Javě
 
 ## Zavedení
@@ -99,11 +93,3 @@ Aspose.Slides podporuje generování prezentací, které jsou kompatibilní se v
 Navštivte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) pro komplexní průvodce, reference API a ukázky kódu.
 ### Jak mohu získat podporu pro Aspose.Slides?
 Pro technickou pomoc a podporu komunity navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

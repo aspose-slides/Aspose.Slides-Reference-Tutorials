@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي بأكمله إلى HTML باستخدام ملفات الوسائط في Java Slides
-
 
 ## مقدمة لتحويل العرض التقديمي بأكمله إلى HTML باستخدام ملفات الوسائط في شرائح Java
 
@@ -133,11 +126,3 @@ finally
 ### كيف يمكنني الوصول إلى العرض التقديمي HTML المُحوّل؟
 
 بمجرد الانتهاء من التحويل، يمكنك الوصول إلى عرض HTML من خلال تحديد موقع الملف المحدد في `htmlDocumentFileName` عامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Python: Úprava ovládacích prvků ActiveX v PowerPointu
 
 V dnešní dynamické digitální krajině je přizpůsobení prezentací v Microsoft PowerPointu nezbytné pro vytváření poutavého obsahu. Ať už vyvíjíte interaktivní školicí moduly nebo vylepšujete obchodní prezentace o možnosti uživatelského vstupu, úprava ovládacích prvků ActiveX v PowerPointu může výrazně zvýšit funkčnost vaší prezentace. Tento tutoriál se zabývá použitím Aspose.Slides pro Python ke změně textu textových polí a popisků tlačítek, nahrazení obrázků, změně polohy nebo odebrání ovládacích prvků ActiveX ze snímků.
@@ -191,11 +186,3 @@ Dodržováním tohoto návodu můžete efektivně upravovat ovládací prvky Act
 - „Aspose.Slides pro Python“
 - "Změna textu textového pole v PowerPointu"
 - "Nahrazení obrázků v ovládacích prvcích ActiveX"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

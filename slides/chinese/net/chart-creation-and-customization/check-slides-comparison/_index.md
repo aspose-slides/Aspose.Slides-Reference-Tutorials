@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比较演示文稿中的幻灯片
-
 
 ## 演示文稿中幻灯片比较介绍
 
@@ -151,11 +144,3 @@
 ### 是否有任何优化演示比较性能的最佳实践？
 
 是的，实现高效的算法和管理内存使用是优化演示比较性能的关键。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的图表创建和自定义
 
 ## 介绍
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - “PowerPoint 图表自定义”
 - “使用 Python 在 PowerPoint 中创建图表”
 - “Python 演示增强”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

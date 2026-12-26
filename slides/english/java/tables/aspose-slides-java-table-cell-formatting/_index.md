@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Master Table Cell Formatting in PowerPoint
 
 ## How to Set Table Cells' Font Height, Text Alignment, and Vertical Type Using Aspose.Slides for Java
@@ -218,11 +213,3 @@ Ready to put these techniques into practice? Start by applying them to your next
 
 1. **How do I change the font size for all text in a table cell?**
    - Use `PortionFormat.setFontHeight()` to set the desired font height across all cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: Folienhintergründe mit Duotone-Effekten hinzufügen und gestalten
 
 ## Einführung
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Abschluss
 In dieser Anleitung haben Sie gelernt, wie Sie Ihre Präsentationen mit Aspose.Slides für Java optimieren. Sie können jetzt benutzerdefinierte Bilder als Folienhintergründe hinzufügen und stilvolle Duotone-Effekte anwenden, um optisch ansprechende Folien zu erstellen. Experimentieren Sie mit verschiedenen Farben und Bildern, um die perfekte Kombination für Ihre Präsentationen zu finden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

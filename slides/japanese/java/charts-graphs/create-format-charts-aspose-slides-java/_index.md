@@ -67,10 +67,6 @@ url: /ja/java/charts-graphs/create-format-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用してチャートにグリッド線を追加する方法
 
 ## はじめに
@@ -307,11 +303,3 @@ Presentation pres = new Presentation();
 - [aspose slides maven 依存関係: Aspose.Slides for Java を使用したプレゼンテーションへのチャートの追加と構成](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法: ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose Slides Java でチャートのトレンドラインを作成・カスタマイズする](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak JavaScript Köprüleri Olmadan Bir PowerPoint Sunumu Nasıl Kaydedilir
 
 ## giriiş
@@ -146,11 +141,3 @@ Bu kılavuzu takip ederek, JavaScript bağlantılarını atlayarak PowerPoint su
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu çözümü uygulayarak, Aspose.Slides for .NET'in güçlü özelliklerinden yararlanırken PowerPoint sunumlarınızın güvenliğini artırırsınız. Bugün deneyin ve Aspose.Slides'ın neler sunabileceğini daha fazla keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

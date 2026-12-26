@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 将演示文稿导出为讲义布局中的 PDF
 
 ## 介绍
@@ -166,12 +161,3 @@ A5：是的，您可以使用附加选项自定义 PDF 输出的水印 `PdfOptio
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 本指南将帮助您高效地实现 Aspose.Slides：使用 C# 将 PPT 导出为 PDF 讲义。快来尝试一下，看看它能带来哪些改变！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

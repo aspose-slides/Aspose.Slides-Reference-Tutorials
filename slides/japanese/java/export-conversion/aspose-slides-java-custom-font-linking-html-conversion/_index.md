@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した HTML 変換でのカスタム フォント リンクの習得
 
 ## 導入
@@ -181,11 +176,3 @@ A5: フォントをホストするサーバーが組織のセキュリティ ポ
 - **サポート**Asposeのディスカッションに参加しましょう [サポートフォーラム](https://forum.aspose.com/c/slides/11) 質問やトラブルシューティングのサポートのため。
 
 これらの手順を実装することで、Aspose.Slides Java を使用してカスタム フォント リンクを含むプレゼンテーションをシームレスに変換できるようになり、どこで表示してもファイルの見栄えがよくなります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

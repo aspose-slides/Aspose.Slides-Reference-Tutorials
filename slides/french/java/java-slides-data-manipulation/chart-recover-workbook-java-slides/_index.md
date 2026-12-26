@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classeur de récupération de graphiques dans les diapositives Java
-
 
 ## Introduction au classeur Chart Recover en Java (diapositives)
 
@@ -117,11 +110,3 @@ Absolument ! Aspose.Slides pour Java est une bibliothèque puissante pour automa
 ### Comment puis-je accéder à une documentation supplémentaire pour Aspose.Slides pour Java ?
 
 Pour une documentation détaillée et des références sur Aspose.Slides pour Java, visitez la page de documentation à l'adresse [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

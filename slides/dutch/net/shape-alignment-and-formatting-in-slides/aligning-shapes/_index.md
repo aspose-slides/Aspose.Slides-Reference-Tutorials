@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormuitlijning onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -90,11 +84,3 @@ Absoluut! Aspose.Slides biedt methoden om vormen gelijkmatig te verdelen, zowel 
 Aspose.Slides voor .NET is primair ontworpen voor Windows-toepassingen, maar Aspose biedt ook bibliotheken voor Java en andere platforms.
 ### Hoe kan ik verdere hulp of ondersteuning krijgen?
 Bezoek de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

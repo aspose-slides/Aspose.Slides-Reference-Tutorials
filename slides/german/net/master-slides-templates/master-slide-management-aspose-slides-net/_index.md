@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienverwaltung in PowerPoint-Präsentationen mit Aspose.Slides für .NET meistern
 
 ## Einführung
@@ -129,11 +124,3 @@ Diese Funktion führt Sie durch die Erstellung einer leeren Folie und deren Anh�
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建 PowerPoint 幻灯片注释缩略图
 
 在当今快节奏的数字世界中，创建视觉吸引力强且信息丰富的演示文稿至关重要。增强演示文稿幻灯片效果的一个经常被忽视但又至关重要的方面是有效地将幻灯片注释用作缩略图。本教程将探讨如何利用 Aspose.Slides for Java 将 PowerPoint 幻灯片关联的注释创建为缩略图。
@@ -158,11 +153,3 @@ if (pres != null) pres.dispose();
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够顺利使用 Aspose.Slides for Java 增强您的演示文稿。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie die Textschattentransparenz in PowerPoint mit Aspose.Slides für .NET an
 
 ## Einführung
@@ -36,7 +31,6 @@ Bevor Sie mit der Codierung beginnen, stellen Sie Folgendes sicher:
 - Eine Entwicklungsumgebung, die C# unterstützt, beispielsweise Visual Studio.
 - .NET Core oder .NET Framework, je nach den Anforderungen Ihres Projekts.
   
-
 ### Voraussetzungen
 - Grundlegende Kenntnisse der C#-Programmierung und objektorientierter Prinzipien.
 - Erfahrung im programmgesteuerten Arbeiten mit PowerPoint-Dateien ist von Vorteil, aber nicht zwingend erforderlich.
@@ -83,11 +77,3 @@ Laden Sie Ihre PowerPoint-Datei mit Aspose.Slides für .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

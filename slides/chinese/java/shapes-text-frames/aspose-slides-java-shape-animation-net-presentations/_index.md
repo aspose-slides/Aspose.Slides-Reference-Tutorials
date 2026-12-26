@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 版 Aspose.Slides：在 .NET 演示文稿中创建和动画形状
 
 欢迎阅读本指南，我们将深入探讨 Aspose.Slides for Java 的强大功能，重点介绍如何在演示文稿中创建和制作动画形状。无论您是在准备商务演示文稿还是设计教育幻灯片，掌握这些功能都能显著提升您的成果。
@@ -188,11 +183,3 @@ A5：加入 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求社区�
 - **免费试用：** [立即开始](https://releases.aspose.com/slides/java/)
 - **临时执照：** [在此申请](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

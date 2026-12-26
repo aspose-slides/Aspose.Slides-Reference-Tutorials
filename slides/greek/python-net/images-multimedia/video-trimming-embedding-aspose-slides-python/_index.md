@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περικοπή και ενσωμάτωση βίντεο στο PowerPoint χρησιμοποιώντας το Aspose.Slides Python: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Βουτήξτε, εξερευνήστε τις δυνατότητες και βελτιώστε τις παρουσιάσεις σας με το Aspose.Slides για Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

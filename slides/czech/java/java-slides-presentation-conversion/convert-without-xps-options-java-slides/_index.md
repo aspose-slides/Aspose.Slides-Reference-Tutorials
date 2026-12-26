@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod bez možností XPS v prezentaci Java
-
 
 ## Úvod Převod PowerPointu do XPS bez možností XPS v Aspose.Slides pro Javu
 
@@ -101,11 +94,3 @@ Ano, Aspose.Slides pro Javu nabízí kromě XPS i různé výstupní formáty, n
 ### Jak mohu během procesu převodu ošetřit výjimky?
 
 Můžete implementovat ošetření výjimek pro elegantní zpracování všech chyb, které se mohou vyskytnout během procesu převodu. Jak je znázorněno v kódu, `try` a `finally` Bloky se používají k zajištění správného odstranění zdrojů, i když dojde k výjimce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

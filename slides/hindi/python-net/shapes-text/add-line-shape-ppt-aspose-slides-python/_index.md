@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड में लाइन आकार कैसे जोड़ें
 
 ### परिचय
@@ -149,11 +144,3 @@ Aspose.Slides क्या प्रदान कर सकता है, इस
 - **सहयता मंच**: https://forum.aspose.com/c/slides/11
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर, आप अपने पावरपॉइंट प्रेजेंटेशन को प्रभावी ढंग से स्वचालित और बेहतर बना सकते हैं। आज ही अपने वर्कफ़्लो में इन तकनीकों को शामिल करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

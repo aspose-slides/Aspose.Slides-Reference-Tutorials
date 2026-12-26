@@ -44,11 +44,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java と Aspose.Slides でクラスター化された縦棒グラフを作成する
 
 ## Java でチャートを作成する方法: はじめに
@@ -257,12 +252,3 @@ A: `new Presentation("file.pptx")` でプレゼンテーションを再度ロー
 - [Java と Aspose.Slides で積み上げ縦棒グラフを作成する方法 – 包括的ガイド](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Java と Aspose.Slides でチャートを作成する方法 – チャート作成と検証のマスター](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides を使用して Java でチャートを作成・書式設定する方法 – 包括的ガイド](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

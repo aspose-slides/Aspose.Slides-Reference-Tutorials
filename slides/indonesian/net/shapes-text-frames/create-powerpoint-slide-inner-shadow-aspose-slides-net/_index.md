@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Slide PowerPoint dengan Teks Bayangan Dalam Menggunakan Aspose.Slides .NET
 ## Perkenalan
 Membuat presentasi yang menarik secara visual sangatlah penting, terutama jika Anda ingin slide Anda menonjol. Menambahkan efek teks yang canggih seperti bayangan bagian dalam dapat meningkatkan daya tarik visual slide Anda secara signifikan. Tutorial ini akan memandu Anda membuat slide PowerPoint menggunakan Aspose.Slides for .NET dan menerapkan efek bayangan bagian dalam yang mengesankan pada teks Anda.
@@ -152,11 +147,3 @@ A4: Tentu saja. Anda dapat membuat skrip pembuatan slide dan menerapkan efek sec
 
 **Q5: Bagaimana cara membeli lisensi untuk fitur tambahan?**
 A5: Kunjungi [halaman pembelian](https://purchase.aspose.com/buy) untuk menjelajahi pilihan lisensi yang sesuai dengan kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser les présentations PowerPoint : compresser les polices intégrées avec Aspose.Slides pour .NET
 ## Guide d'optimisation des performances
 **URL**: optimiser-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Prêt à optimiser davantage ? Expérimentez différentes présentations et rat
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Essayez Aspose.Slides pour .NET pour optimiser vos présentations. Partagez vos réussites !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

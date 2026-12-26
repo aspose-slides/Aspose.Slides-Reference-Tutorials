@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace textových rámečků snímků v Pythonu: Zvládnutí Aspose.Slides pro automatické přizpůsobení a úpravy
 
 ## Zavedení
@@ -172,11 +167,3 @@ Prozkoumali jsme, jak Aspose.Slides pro Python dokáže automatizovat úpravy te
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

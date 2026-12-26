@@ -10,11 +10,6 @@ url: /th/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides for Java
 
 ## การแนะนำ
@@ -272,11 +267,3 @@ A: ใช้ `chart.getChartData().getSeries().get_Item(i).getFormat().getFill()
 **อัปเดตล่าสุด:** 2026-03-20  
 **ทดสอบด้วย:** Aspose.Slides for Java 25.4 (JDK 16)  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

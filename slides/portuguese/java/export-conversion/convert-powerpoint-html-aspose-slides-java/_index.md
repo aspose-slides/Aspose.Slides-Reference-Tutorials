@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertendo apresentações do PowerPoint para HTML com Aspose.Slides para Java
 
 **Dominando a conversão de apresentações: converta PowerPoint para HTML usando Aspose.Slides para Java**
@@ -182,11 +177,3 @@ Pronto para aprimorar a acessibilidade da sua apresentação? Comece a converter
 - **Documentação:** Explore guias detalhados e referências de API em [Documentação do Aspose Slides](https://reference.aspose.com/slides/java/).
 - **Download:** Obtenha a biblioteca mais recente do Aspose.Slides em [aqui](https://releases.aspose.com/slides/java/).
 - **Comprar:** Interessado em uma licença completa? Visite [Aspose Compra](https://purchase.aspose.com/slides) para maiores informações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

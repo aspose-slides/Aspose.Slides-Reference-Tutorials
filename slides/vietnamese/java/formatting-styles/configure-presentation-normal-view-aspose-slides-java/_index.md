@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình trạng thái xem bình thường của bản trình bày bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bạn đã thành thạo cấu hình Normal View State trong Aspose.Slides for J
 - **Mua**: Để mua giấy phép, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/java/).
 - **Ủng hộ**: Tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

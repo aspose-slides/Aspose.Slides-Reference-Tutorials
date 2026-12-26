@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und passen Sie Kreisdiagramme in PowerPoint mit Aspose.Slides für .NET an
 
 ## Einführung
@@ -192,11 +187,3 @@ Sie beherrschen nun die Grundlagen zum Erstellen und Konfigurieren von Kreisdiag
    - Verwenden `IsColorVaried` auf der `ParentSeriesGroup` um verschiedene Slice-Farben zu ermöglichen.
 3. **Was passiert, wenn meine Präsentation bei der Verarbeitung vieler Diagramme langsam ist?**
    - Optimieren Sie, indem Sie die Datenkomplexität reduzieren und Diagrammobjekte nach Möglichkeit wiederverwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

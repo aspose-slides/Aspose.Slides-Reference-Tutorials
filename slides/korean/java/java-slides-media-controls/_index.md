@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Slides를 사용한 미디어 컨트롤
-
 
 오늘날 디지털 시대에서 프레젠테이션은 단순히 텍스트와 이미지가 있는 정적인 슬라이드에 그치지 않습니다. 청중의 참여를 유도하고 사로잡는 역동적인 인터랙티브 경험으로 진화했습니다. 프레젠테이션에 새로운 차원을 더하고 싶은 Java 개발자라면, 여기가 바로 정답입니다. 이 글에서는 Aspose.Slides for Java 튜토리얼을 사용하여 Java 슬라이드에 미디어 컨트롤을 구현하는 방법을 살펴보겠습니다.
 
@@ -59,11 +52,3 @@ Aspose.Slides for Java를 사용하여 Java Slides 인터럽트 처리 방법을
 Aspose.Slides for Java를 사용하여 Java 슬라이드의 프레젠테이션 속성을 업데이트하는 방법을 알아보세요. 작성자, 제목 등을 사용자 지정하여 효과적인 프레젠테이션을 만들어 보세요.
 ### [Java Slides에서 다른 프레젠테이션을 템플릿으로 사용하여 프레젠테이션 속성 업데이트](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Aspose.Slides for Java를 사용하여 업데이트된 메타데이터로 PowerPoint 프레젠테이션을 개선해 보세요. Java Slides의 템플릿을 사용하여 작성자, 제목, 키워드와 같은 속성을 업데이트하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

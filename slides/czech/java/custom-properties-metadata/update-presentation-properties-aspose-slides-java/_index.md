@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aktualizovat vlastnosti prezentace pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -209,11 +204,3 @@ Při práci s Aspose.Slides zvažte následující tipy pro zajištění optimá
 ## Závěr
 
 Dodržováním tohoto návodu můžete efektivně aktualizovat vlastnosti prezentace pomocí Aspose.Slides v Javě. Ať už spravujete několik prezentací nebo velké dávky, tento nástroj zjednodušuje proces, šetří čas a zajišťuje konzistenci napříč vašimi dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

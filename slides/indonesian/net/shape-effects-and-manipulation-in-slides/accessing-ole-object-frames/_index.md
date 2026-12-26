@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Bingkai Objek OLE dalam Slide Presentasi dengan Aspose.Slides
-
 
 ## Perkenalan
 
@@ -107,11 +100,3 @@ Ya, Anda dapat mengelola interaksi dan perilaku objek OLE dalam slide presentasi
 Dalam dunia presentasi, kemampuan untuk memanfaatkan kekuatan bingkai objek OLE dapat meningkatkan konten Anda ke tingkat interaktivitas dan keterlibatan yang baru. Aspose.Slides untuk .NET menyederhanakan proses mengakses dan memanipulasi bingkai objek OLE, memungkinkan Anda untuk mengintegrasikan konten dari aplikasi lain dengan lancar dan memperkaya presentasi Anda. Dengan mengikuti panduan langkah demi langkah dan memanfaatkan contoh kode yang disediakan, Anda akan membuka dunia kemungkinan untuk slide yang dinamis dan memikat.
 
 Buka potensi bingkai objek OLE dengan Aspose.Slides dan ubah presentasi Anda menjadi pengalaman interaktif yang memikat perhatian audiens Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

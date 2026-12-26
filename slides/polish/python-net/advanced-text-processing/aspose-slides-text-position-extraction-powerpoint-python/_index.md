@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij pozycje tekstu z programu PowerPoint za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie z przykładow
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu samouczkowi jesteś przygotowany do wydajnego zarządzania pozycjami tekstu na slajdach programu PowerPoint. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

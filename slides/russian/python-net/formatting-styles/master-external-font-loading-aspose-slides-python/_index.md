@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка внешних шрифтов в презентации Python с помощью Aspose.Slides
 
 Настройка шрифтов может значительно улучшить визуальное воздействие ваших презентаций. Это всеобъемлющее руководство научит вас загружать внешние шрифты с помощью Aspose.Slides для Python, гарантируя, что ваши слайды будут и профессиональными, и уникальными.
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы сможете улучшить свои презентации с помощью пользовательских шрифтов, используя весь потенциал Aspose.Slides для Python. Попробуйте и посмотрите, как это преобразит ваши проекты!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

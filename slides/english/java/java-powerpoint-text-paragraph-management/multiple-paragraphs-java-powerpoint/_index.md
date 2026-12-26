@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-text-paragraph-management/multiple-paragraphs-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multiple Paragraphs in Java PowerPoint
 
 ## Introduction
@@ -121,11 +115,3 @@ Aspose.Slides supports various PowerPoint formats, ensuring compatibility across
 Yes, you can download a free trial version [here](https://releases.aspose.com/).
 ### How can I get technical support if needed?
 You can get support from the Aspose.Slides community [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

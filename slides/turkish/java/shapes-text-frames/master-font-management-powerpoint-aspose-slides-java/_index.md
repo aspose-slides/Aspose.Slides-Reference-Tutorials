@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint'te Font Yönetiminde Ustalaşma
 
 Tutarlı ve profesyonel görünümlü sunumlar oluştururken, özellikle de belgelerinizin çeşitli platformlar ve aygıtlar arasında tekdüze görünmesini istiyorsanız, yazı tiplerini etkili bir şekilde yönetmek çok önemlidir. Bu eğitim, Aspose.Slides for Java kullanarak bir PowerPoint sunumuna yazı tiplerini nasıl yükleyeceğiniz, görüntüleyeceğiniz ve gömeceğiniz konusunda kapsamlı bir kılavuz sağlar.
@@ -180,11 +175,3 @@ Bu kılavuzu takip ederek, PowerPoint sunumlarındaki yazı tiplerini etkili bir
    - Dosya boyutları artabileceğinden yalnızca gerekli karakterleri ve yazı tiplerini yerleştirin.
 5. **Birden fazla sunumda font yönetimini otomatikleştirmek mümkün müdür?**
    - Evet, bu kodu toplu işlem betiklerine veya uygulamalarına entegre ederek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

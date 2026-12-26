@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diák létrehozása és konfigurálása az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhatsz létre és konfigu
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 További kérdéseiddel vagy konkrét kihívásokkal fordulj hozzánk bizalommal az Aspose fórumon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

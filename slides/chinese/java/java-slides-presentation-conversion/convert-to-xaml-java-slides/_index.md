@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中转换为 XAML
-
 
 ## 简介 在 Java 中转换为 XAML 幻灯片
 
@@ -169,11 +162,3 @@ XAML（可扩展应用程序标记语言）是一种用于在应用程序中创�
 ### Aspose.Slides 还支持其他输出格式吗？
 
 是的，Aspose.Slides 支持多种输出格式，包括 PDF、HTML、图像等。您可以在 API 文档中探索这些选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

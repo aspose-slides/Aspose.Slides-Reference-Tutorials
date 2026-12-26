@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Slide dengan Aspose.Slides untuk Java: Menambahkan dan Memodifikasi Bentuk
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Menguasai Aspose.Slides untuk Java memungkinkan Anda mengotomatiskan pembuatan s
    - Gunakan blok try-catch di sekitar kode Anda untuk mengelola pengecualian dengan baik dan menyediakan mekanisme cadangan.
 2. **Bisakah saya menambahkan bentuk khusus menggunakan Aspose.Slides untuk Java?**
    - Ya, Anda dapat membuat bentuk khusus dengan menentukan koordinat dan propertinya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

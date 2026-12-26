@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los efectos de post-animación en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -191,11 +186,3 @@ A1: Instalar a través de pip usando `pip install aspose.slides`.
 
 **P2: ¿Puedo cambiar los efectos de animación en todas las diapositivas a la vez?**
 A2: Sí, puedes aplicar cambios en varias diapositivas iterando por cada diapositiva de la presentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

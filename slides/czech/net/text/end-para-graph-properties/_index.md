@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření prezentací v PowerPointu s formátovaným textem
 
 Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvářet, manipulovat a převádět prezentace v PowerPointu bez nutnosti používat Microsoft PowerPoint. Tento příklad ukazuje, jak vytvořit jednoduchou prezentaci obsahující obdélníkový tvar s formátovanými textovými odstavci.
@@ -19,11 +13,6 @@ Kód vytvoří novou prezentaci, přidá obdélníkový tvar na první snímek a
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -53,11 +42,3 @@ Kód vytvoří novou prezentaci, přidá obdélníkový tvar na první snímek a
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
 - [Stáhnout bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

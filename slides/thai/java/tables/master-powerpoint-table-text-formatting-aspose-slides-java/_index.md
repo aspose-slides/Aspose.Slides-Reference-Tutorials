@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบข้อความตาราง PowerPoint ด้วย Aspose.Slides สำหรับ Java
 ## การแนะนำ
 คุณเคยประสบปัญหาในการจัดรูปแบบข้อความในตาราง PowerPoint ด้วยโปรแกรมหรือไม่ ไม่ว่าจะเป็นการจัดตำแหน่งข้อความ การปรับขนาดแบบอักษร หรือการตั้งค่าระยะขอบ การทำสิ่งเหล่านี้ด้วยตนเองอาจเป็นเรื่องน่าเบื่อและมีโอกาสเกิดข้อผิดพลาดได้ ด้วยความสามารถของ Aspose.Slides สำหรับ Java คุณสามารถทำให้กระบวนการเหล่านี้ทำงานโดยอัตโนมัติได้อย่างแม่นยำและง่ายดาย
@@ -155,11 +150,3 @@ A3: ใช้บล็อก try-catch เพื่อจัดการ IOExcep
 A4: แม้ว่าจะไม่ได้จำกัดไว้อย่างชัดเจน แต่ประสิทธิภาพอาจลดลงหากมีการนำเสนอจำนวนมาก เพิ่มประสิทธิภาพโดยการประมวลผลส่วนที่เล็กกว่าหากจำเป็น
 **คำถามที่ 5: ฉันจะร่วมปรับปรุง Aspose.Slides ได้อย่างไร**
 A5: เข้าร่วม [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) เพื่อหารือเกี่ยวกับคุณสมบัติหรือรายงานจุดบกพร่อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

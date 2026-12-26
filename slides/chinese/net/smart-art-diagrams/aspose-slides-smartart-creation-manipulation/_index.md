@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for .NET 创建和操作 SmartArt
 
 ## 介绍
@@ -160,11 +155,3 @@ bool hidden = node.IsHidden; // 根据可见性返回 true 或 false
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 希望本指南能帮助您在演示文稿中创建令人惊艳的 SmartArt 图形。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

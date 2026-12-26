@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa dữ liệu điểm dữ liệu chuỗi biểu đồ cụ thể trong Java Slides
-
 
 ## Giới thiệu về Clear Specific Chart Series Data Points Data trong Java Slides
 
@@ -129,11 +122,3 @@ Có, bạn có thể xóa các điểm dữ liệu dựa trên điều kiện b�
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trong [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

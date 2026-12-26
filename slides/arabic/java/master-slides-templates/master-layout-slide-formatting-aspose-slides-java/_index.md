@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق شرائح التخطيط في Aspose.Slides Java
 
 ## مقدمة
@@ -144,11 +139,3 @@ for (ILayoutSlide layoutSlide : pres.getLayoutSlides()) {
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعزيز مهاراتك في Aspose.Slides والاستفادة القصوى من ميزاتها القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

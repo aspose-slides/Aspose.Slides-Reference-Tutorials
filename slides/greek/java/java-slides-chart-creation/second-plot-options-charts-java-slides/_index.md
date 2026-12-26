@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επιλογές Δεύτερου Σχεδίου για Γραφήματα σε Διαφάνειες Java
-
 
 ## Εισαγωγή στις επιλογές δεύτερου γραφήματος για γραφήματα σε διαφάνειες Java
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### Πώς μπορώ να ορίσω τη θέση του διαχωρισμού σε ένα γράφημα πίτας πίτας;
 
 Μπορείτε να ορίσετε τη θέση του διαχωρισμού σε ένα γράφημα πίτας χρησιμοποιώντας το `setPieSplitPosition` μέθοδος. Προσαρμόστε την τιμή για να καθορίσετε την επιθυμητή θέση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

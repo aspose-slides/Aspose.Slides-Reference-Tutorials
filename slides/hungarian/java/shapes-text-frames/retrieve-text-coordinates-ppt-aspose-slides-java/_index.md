@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegrész koordinátáinak lekérése PowerPoint diákban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -146,11 +141,3 @@ A szövegrészek koordinátáinak lekérése az Aspose.Slides for Java segítsé
 - **Letöltés:** Szerezd meg a könyvtárat innen [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás és licencelés:** Tudjon meg többet a vásárlásról és a licencelésről a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Indítson ingyenes próbaidőszakot a következővel: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

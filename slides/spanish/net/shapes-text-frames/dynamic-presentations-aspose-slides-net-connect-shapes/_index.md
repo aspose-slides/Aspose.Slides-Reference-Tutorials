@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conexión de formas en Aspose.Slides .NET: Técnicas de presentación dinámica
 
 ## Introducción
@@ -208,11 +203,3 @@ A5: Consultar [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) 
 - **Compra**: [Comprar una licencia](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Empieza ahora](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Aplicar aquí](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

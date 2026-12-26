@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить папки шрифтов в PowerPoint с помощью Java
 
 ## Введение
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 Вы можете посетить форум Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11) обратиться за поддержкой к сообществу или в службу поддержки Aspose.
 ### Где можно купить Aspose.Slides для Java?
 Вы можете приобрести Aspose.Slides для Java на сайте [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

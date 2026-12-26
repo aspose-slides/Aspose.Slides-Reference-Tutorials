@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa sammansatta former i .NET med hjälp av Aspose.Slides
 ## Introduktion
 Att utforma komplexa presentationer kräver ofta att man kombinerar flera geometriska former till sammanhängande designer. Med Aspose.Slides för .NET blir det enkelt att skapa sammansatta anpassade former. Detta funktionsrika bibliotek låter dig sammanfoga olika geometriska banor sömlöst, perfekt för att skapa iögonfallande bilder för affärs- eller akademiska presentationer.
@@ -131,11 +126,3 @@ För mer information, se:
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
 
 Lycka till med kodningen, och må dina presentationer bli lika dynamiska och engagerande som dina idéer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

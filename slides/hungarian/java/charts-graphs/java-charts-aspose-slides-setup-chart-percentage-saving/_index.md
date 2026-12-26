@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és testreszabása Java prezentációkban az Aspose.Slides használatával
 
 ## Bevezetés
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Memóriakezelés**Ártalmatlanítsa `Presentation` azonnal felszabadítsa az erőforrásokat.
 - **Diagram betöltésének optimalizálása**Csak a lényeges diagramelemeket töltse be a memóriába, ha lehetséges.
 - **Kötegelt feldolgozás**Több prezentáció feldolgozásakor érdemes kötegekben kezelni őket az erőforrás-felhasználás hatékony kezelése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

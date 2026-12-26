@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιώστε τις παρουσιάσεις σας στο PowerPoint με το Aspose.Slides .NET: Εφαρμογή εφέ λοξοτμήσεων σε σχήματα
 
 ## Εισαγωγή
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή στο [Δοκιμές Άσπο](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή άδεια από [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ υποστήριξης:** Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

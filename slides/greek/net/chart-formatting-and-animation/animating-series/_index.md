@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κίνηση σε σειρά γραφημάτων με το Aspose.Slides για .NET
-
 
 Θέλετε να προσθέσετε λίγη πινελιά στις παρουσιάσεις σας με κινούμενα γραφήματα; Το Aspose.Slides για .NET είναι εδώ για να ζωντανέψει τα γραφήματά σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας δείξουμε πώς να δημιουργήσετε κίνηση σε σειρές σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides για .NET. Αλλά πριν βυθιστούμε στη δράση, ας καλύψουμε τις προϋποθέσεις.
 
@@ -31,7 +24,6 @@
 Προετοιμάστε μια παρουσίαση PowerPoint (PPTX) με ένα υπάρχον γράφημα στο οποίο θέλετε να προσθέσετε κίνηση.
 
 Τώρα που έχουμε καλύψει τις προϋποθέσεις, ας αναλύσουμε τη διαδικασία σε μια σειρά βημάτων για να δώσουμε κίνηση στη σειρά γραφημάτων.
-
 
 ## Βήμα 1: Εισαγωγή απαραίτητων χώρων ονομάτων
 
@@ -117,11 +109,3 @@ presentation.Save(dataDir + "AnimatingSeries_out.pptx", SaveFormat.Pptx);
 
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Slides για .NET;
 Μπορείτε να αποκτήσετε μια άδεια χρήσης για το Aspose.Slides για .NET από τη σελίδα αγοράς [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

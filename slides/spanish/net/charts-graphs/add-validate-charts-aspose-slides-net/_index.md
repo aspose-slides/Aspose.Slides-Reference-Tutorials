@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar y validar gráficos en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -197,11 +192,3 @@ Has aprendido a agregar y validar diseños de gráficos con Aspose.Slides para .
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Obtenga su licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

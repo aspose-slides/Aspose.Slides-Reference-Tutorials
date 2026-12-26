@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo khung thu phóng trong PowerPoint
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Có, Aspose.Slides cho phép bạn tùy chỉnh nhiều thuộc tính khác nhau
 Hoàn toàn được! Bạn có thể thêm hình ảnh tùy chỉnh vào Zoom Frames bằng cách đọc tệp hình ảnh và thêm chúng vào bản trình bày.
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Trang tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

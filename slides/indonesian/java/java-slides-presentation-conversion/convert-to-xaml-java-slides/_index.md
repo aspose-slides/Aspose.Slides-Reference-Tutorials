@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke XAML di Java Slides
-
 
 ## Pengantar Konversi ke XAML di Java Slides
 
@@ -169,11 +162,3 @@ Untuk mengekspor slide tersembunyi selama konversi, atur `setExportHiddenSlides`
 ### Apakah ada format keluaran lain yang didukung oleh Aspose.Slides?
 
 Ya, Aspose.Slides mendukung berbagai format output, termasuk PDF, HTML, gambar, dan banyak lagi. Anda dapat menjelajahi opsi ini dalam dokumentasi API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

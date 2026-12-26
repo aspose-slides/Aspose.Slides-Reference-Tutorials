@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides .NET: Agregue y personalice SmartArt en PowerPoint sin esfuerzo
 
 ## Introducción
@@ -182,11 +177,3 @@ Siguiendo esta guía, ya posee las habilidades para agregar y personalizar fáci
 - **Prueba gratuita**: [Comience a usar Aspose.Slides con una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Håll texten platt i Java PowerPoint
 
 ## Introduktion
@@ -72,11 +66,3 @@ Besök [här](https://releases.aspose.com/) för att ladda ner en gratis provver
 Ja, du kan köpa en licens [här](https://purchase.aspose.com/buy).
 ### Var kan jag få community-support för Aspose.Slides för Java?
 Gå med i Aspose.Slides communityforum [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

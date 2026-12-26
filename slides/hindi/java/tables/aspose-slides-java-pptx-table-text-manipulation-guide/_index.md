@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java: पावरपॉइंट प्रेजेंटेशन में PPTX टेबल और टेक्स्ट मैनिपुलेशन में महारत हासिल करना
 
 अपने PowerPoint कार्यों को आसानी से स्वचालित करें **जावा के लिए Aspose.Slides** PPTX फ़ाइलों के भीतर तालिकाओं और पाठ में हेरफेर करने के लिए। यह ट्यूटोरियल आपको प्रस्तुतियों को आरंभ करने, स्लाइडों तक पहुँचने, तालिकाओं को जोड़ने और अनुकूलित करने, सेल टेक्स्ट में हेरफेर करने, पंक्तियों और स्तंभों को क्लोन करने और अपने परिवर्तनों को कुशलतापूर्वक सहेजने के बारे में मार्गदर्शन करता है।
@@ -216,11 +211,3 @@ Aspose.Slides for Java कई वास्तविक-विश्व अनु
 - "Aspose.Slides for Java"
 - "पीपीटीएक्स तालिका हेरफेर"
 - "जावा के साथ पावरपॉइंट स्वचालन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

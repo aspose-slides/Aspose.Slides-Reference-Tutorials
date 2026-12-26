@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare forme composite in .NET utilizzando Aspose.Slides
 ## Introduzione
 Progettare presentazioni complesse spesso richiede la combinazione di più forme geometriche in design coerenti. Con Aspose.Slides per .NET, creare forme personalizzate composite diventa semplice. Questa libreria ricca di funzionalità consente di unire perfettamente diversi percorsi geometrici, perfetta per creare slide accattivanti per presentazioni aziendali o accademiche.
@@ -131,11 +126,3 @@ Per ulteriori informazioni, fare riferimento a:
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 
 Buona programmazione e che le tue presentazioni siano dinamiche e coinvolgenti come le tue idee!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

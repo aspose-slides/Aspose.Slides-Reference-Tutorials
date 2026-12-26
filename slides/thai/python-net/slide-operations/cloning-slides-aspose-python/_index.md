@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ข้ามส่วนต่างๆ โดยใช้ Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A5: รองรับรูปแบบต่างๆ มากมาย เ�
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

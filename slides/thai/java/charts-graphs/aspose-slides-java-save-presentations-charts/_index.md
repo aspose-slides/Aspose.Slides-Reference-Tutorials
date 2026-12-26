@@ -55,11 +55,6 @@ url: /th/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิ PowerPoint ด้วย Java: บันทึกงานนำเสนอที่มีแผนภูมิด้วย Aspose.Slides
 
 ## บทนำ
@@ -183,12 +178,3 @@ pres.save(YOUR_DOCUMENT_DIRECTORY + "AsposeChart_out.pptx", SaveFormat.Pptx);
 - [วิธีสร้างแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [สร้างแผนภูมิใน Java ด้วย Aspose.Slides – เพิ่มและตรวจสอบแผนภูมิ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [สร้างแผนภูมิดินามิกในงานนำเสนอ Java: เชื่อมโยงกับ Workbook ภายนอกด้วย Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

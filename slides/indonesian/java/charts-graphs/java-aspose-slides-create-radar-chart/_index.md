@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Grafik Radar di Java Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan menyesuaikan diagram Radar di Java menggunakan Aspose.Slides. Pustaka canggih ini memungkinkan penyesuaian dan integrasi yang luas dalam aplikasi Anda, menjadikannya pilihan yang sangat baik bagi pengembang yang ingin meningkatkan kemampuan presentasi mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java をマスターする: PowerPoint スライドに魅力的なグラデーション背景を作成する
 
 ## 導入
@@ -176,11 +171,3 @@ Aspose.Slides for Javaを使えば、PowerPointスライドにグラデーショ
 - **一時ライセンス:** https://purchase.aspose.com/temporary-license/
 
 このチュートリアルが、より魅力的でプロフェッショナルなプレゼンテーションの作成に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

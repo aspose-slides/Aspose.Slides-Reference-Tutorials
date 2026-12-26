@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PowerPoint med standardtypsnittet Vanligt teckensnitt med Java
 
 ## Introduktion
@@ -77,11 +71,3 @@ Utforska den omfattande dokumentationen [här](https://reference.aspose.com/slid
 Ja, du kan få stöd från samhället [här](https://forum.aspose.com/c/slides/11).
 ### Kan jag prova Aspose.Slides för Java gratis?
 Ja, ladda ner en gratis testversion [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

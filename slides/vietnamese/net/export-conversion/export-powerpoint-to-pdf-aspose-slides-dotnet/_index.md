@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất PowerPoint sang PDF bằng Aspose.Slides cho .NET: Hướng dẫn tuân thủ toàn diện
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Aspose.Slides hỗ trợ nhiều cấp độ tuân thủ PDF/A bao gồm PDF/A1b
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Sẵn sàng nâng cao kỹ năng xử lý tài liệu của bạn lên một tầm cao mới? Hãy thử triển khai giải pháp này ngay hôm nay và xem nó có thể nâng cao khả năng tuân thủ của dự án bạn như thế nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren einer Präsentation in HTML unter Beibehaltung der Originalschriftarten in Java-Folien
-
 
 ## Einführung in die Konvertierung von Präsentationen in HTML unter Beibehaltung der Originalschriftarten in Java-Folien
 
@@ -119,11 +112,3 @@ Dieses Codebeispiel ist für PPTX-Dateien konzipiert. Wenn Sie ältere PPT-Datei
 ### Wie kann ich die HTML-Ausgabe weiter anpassen?
 
 Sie können die `HtmlOptions` Klasse zum Anpassen verschiedener Aspekte der HTML-Ausgabe, wie Foliengröße, Bildqualität und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

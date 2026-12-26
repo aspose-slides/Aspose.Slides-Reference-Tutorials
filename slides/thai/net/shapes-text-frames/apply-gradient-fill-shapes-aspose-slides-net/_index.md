@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Gradient Fill ให้กับรูปร่างโดยใช้ Aspose.Slides สำหรับ .NET
 
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญในโลกดิจิทัลในปัจจุบัน ไม่ว่าคุณจะเตรียมสไลด์สำหรับการประชุมทางธุรกิจหรือเพื่อการศึกษา การเพิ่มการเติมแบบไล่ระดับสามารถยกระดับรูปร่าง PowerPoint ของคุณจากธรรมดาให้กลายเป็นพิเศษได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ .NET เพื่อเติมการไล่ระดับให้กับรูปร่างวงรีในงานนำเสนอ PowerPoint
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างงานนำเสนอที่สวยงามวันนี้โดยใช้ประโยชน์จากพลังของ Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

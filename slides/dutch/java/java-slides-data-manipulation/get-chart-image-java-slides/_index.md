@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekafbeelding ophalen in Java-dia's
-
 
 ## Inleiding tot het verkrijgen van grafiekafbeeldingen in Java-dia's
 
@@ -100,11 +93,3 @@ Ja, Aspose.Slides voor Java kan voor commerciële doeleinden worden gebruikt. He
 ### Kan ik de grafiekafbeelding in een ander formaat opslaan?
 
 Zeker! U kunt de grafiekafbeelding in verschillende formaten opslaan, zoals JPEG of GIF, door de juiste bestandsextensie in het bestand op te geven. `ImageIO.write` methode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में स्केच स्टाइल कैसे बनाएं
 
 ## परिचय
@@ -200,11 +195,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **खरीदना**: व्यावसायिक उपयोग के लिए लाइसेंस खरीदें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

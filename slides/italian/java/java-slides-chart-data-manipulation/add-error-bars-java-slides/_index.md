@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere barre di errore in Java Slides
-
 
 ## Introduzione all'aggiunta di barre di errore in Java Slides utilizzando Aspose.Slides
 
@@ -136,11 +129,3 @@ Sì, puoi aggiungere barre di errore a vari tipi di grafico supportati da Aspose
 ### Dove posso trovare maggiori informazioni su Aspose.Slides per Java?
 
 Puoi fare riferimento al [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/) per informazioni dettagliate sull'utilizzo della biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

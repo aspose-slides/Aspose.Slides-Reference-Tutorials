@@ -11,11 +11,6 @@ url: /th/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิเส้นด้วยเครื่องหมายเริ่มต้นโดยใช้ Aspose.Slides for Java
 
 ## บทนำ
@@ -214,11 +209,3 @@ try {
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

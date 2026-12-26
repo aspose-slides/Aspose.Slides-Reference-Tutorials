@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 패턴 채우기 마스터하기
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 애니메이션이�
 - **지원 포럼**: [Aspose 포럼 - 슬라이드](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 멋진 프레젠테이션을 만드는 여정을 시작하고, 상상도 못했던 방식으로 창의력을 발휘해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Font di PowerPoint dengan Java
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Ya, Aspose.Slides untuk Java menyediakan berbagai opsi efek teks untuk menyempur
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan lebih banyak dukungan dan sumber daya untuk Aspose.Slides untuk Java?
 Anda dapat mengunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk dukungan dan dokumentasi [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

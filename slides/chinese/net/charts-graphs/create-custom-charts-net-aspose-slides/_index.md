@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中创建自定义图表
 ## 如何使用 Aspose.Slides 在 .NET 中创建和自定义图表
 ### 介绍
@@ -160,11 +155,3 @@ pres.Dispose();
 ### 资源
 - [Aspose Slides 文档](https://reference.aspose.com/slides/net/)
 - 下载 Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

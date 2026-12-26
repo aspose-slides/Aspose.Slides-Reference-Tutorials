@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verifiera PowerPoint-lösenord med Aspose.Slides för Java
 
 ## Introduktion
@@ -182,11 +177,3 @@ Redo att implementera? Fördjupa dig i koden och se den i praktiken!
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Nu när du har kunskapen och resurserna kan du försöka implementera den här lösningen i dina Java-projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

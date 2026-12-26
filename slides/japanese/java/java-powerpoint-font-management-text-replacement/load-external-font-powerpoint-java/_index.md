@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointに外部フォントを読み込む
 
 ## 導入
@@ -71,11 +65,3 @@ Aspose.Slides for Java は現在、TrueType (.ttf) フォントの読み込み�
 フォント ファイルが TrueType (.ttf) 形式であり、適切なサイズ制限内であれば、正常に読み込むことができるはずです。
 ### 外部フォントを読み込むと、異なるバージョンの PowerPoint とのプレゼンテーションの互換性に影響しますか?
 いいえ、フォントが埋め込まれているか外部から読み込まれている限り、プレゼンテーションはさまざまな PowerPoint バージョン間で互換性が維持されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

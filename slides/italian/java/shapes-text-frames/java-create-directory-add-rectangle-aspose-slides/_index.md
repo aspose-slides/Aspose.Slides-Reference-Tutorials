@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare Java: creare una directory e aggiungere una forma rettangolare utilizzando Aspose.Slides
 
 ## Introduzione
@@ -195,11 +190,3 @@ Pronti a provarlo? Immergetevi nella documentazione su [Documentazione di Aspose
 - **Acquista licenza:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Inizia con la prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

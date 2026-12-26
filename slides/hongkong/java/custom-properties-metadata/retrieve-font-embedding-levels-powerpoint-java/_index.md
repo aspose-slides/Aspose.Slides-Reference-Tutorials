@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 掌握 PowerPoint 中的字型嵌入級別
 ## 介紹
 在共用 PowerPoint 簡報時，請確保字體在不同的裝置和平台上正確顯示可能具有挑戰性。本指南示範如何使用 Aspose.Slides for Java（專為文件處理而設計的強大函式庫）來擷取 PowerPoint 檔案的字型嵌入層級。
@@ -133,11 +128,3 @@ if (fontDatas.length > 0) {
 ## 結論
 在本教學中，您學習如何使用 Aspose.Slides for Java 檢索 PowerPoint 中的字體嵌入層級以及其他字體管理功能。透過了解這些技術，您可以確保您的簡報在不同平台上看起來一致並符合授權要求。
 為了進一步探索，請考慮深入研究 Aspose.Slides 的更多進階功能，或嘗試將此功能整合到更大的文件處理工作流程中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

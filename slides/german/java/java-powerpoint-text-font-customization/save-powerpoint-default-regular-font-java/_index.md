@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speichern Sie PowerPoint mit der Standardschriftart „Regular“ mithilfe von Java
 
 ## Einführung
@@ -77,11 +71,3 @@ Erkunden Sie die umfassende Dokumentation [Hier](https://reference.aspose.com/sl
 Ja, Sie können Community-Support erhalten [Hier](https://forum.aspose.com/c/slides/11).
 ### Kann ich Aspose.Slides für Java kostenlos testen?
 Ja, laden Sie eine kostenlose Testversion herunter [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

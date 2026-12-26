@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie Knoten aus SmartArt in PowerPoint mit Java
 
 ## Einführung
@@ -72,11 +66,3 @@ Sicher! Aspose.Slides für Java bietet Funktionen und Robustheit auf Unternehmen
 Natürlich! Sie können eine kostenlose Testversion von Aspose.Slides für Java herunterladen von [Hier](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Für technische Unterstützung oder Fragen besuchen Sie bitte die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

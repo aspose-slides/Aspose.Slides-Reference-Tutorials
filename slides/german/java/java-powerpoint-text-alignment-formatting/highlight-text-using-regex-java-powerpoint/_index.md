@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markieren Sie Text mit Regex in Java PowerPoint
 
 ## Einführung
@@ -70,11 +64,3 @@ Sie können detaillierte Beispiele und umfassende Dokumentation erkunden [Hier](
 Auf jeden Fall, es bietet umfangreiche Textbearbeitungsfunktionen über das Hervorheben hinaus, einschließlich Schriftartstil, Ausrichtung und mehr.
 ### Kann ich Aspose.Slides für Java vor dem Kauf testen?
 Ja, Sie können mit einem [kostenlose Testversion](https://releases.aspose.com/) um seine Fähigkeiten zu bewerten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

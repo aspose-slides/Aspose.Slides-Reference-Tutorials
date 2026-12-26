@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 숨겨진 슬라이드를 포함한 PowerPoint 프레젠테이션을 PDF로 변환
 
 ## 소개
@@ -128,11 +123,3 @@ PPTX를 숨겨진 슬라이드가 포함된 PDF로 변환하는 것이 유익한
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 활용하면 복잡한 프레젠테이션 처리 작업을 손쉽게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

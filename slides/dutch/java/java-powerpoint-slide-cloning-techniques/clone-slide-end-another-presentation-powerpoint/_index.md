@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen aan het einde van een andere presentatie
 
 ## Invoering
@@ -89,11 +83,3 @@ Aspose.Slides voor Java is een commercieel product, maar u kunt een gratis proef
 Nee, nadat u de bibliotheek hebt gedownload, hebt u geen internetverbinding meer nodig om deze te gebruiken.
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt ondersteuning krijgen via de Aspose-communityforums [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

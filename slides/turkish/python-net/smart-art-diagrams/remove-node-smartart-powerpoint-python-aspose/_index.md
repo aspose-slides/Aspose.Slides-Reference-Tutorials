@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak PowerPoint'te SmartArt'tan Bir Düğüm Nasıl Kaldırılır
 
 Günümüzün hızlı dijital dünyasında, etkili sunumlar oluşturmak net iletişim için olmazsa olmazdır. Bu sunumları sürdürmek, özellikle SmartArt grafiklerinden belirli düğümleri kaldırmak gibi hassas ayarlamalar gerektiğinde zor olabilir. Bu eğitim, PowerPoint slaytlarınızdaki bir SmartArt nesnesinden belirli bir alt düğümü kaldırmak için Python için Aspose.Slides'ı kullanma konusunda size rehberlik eder.
@@ -138,11 +133,3 @@ Daha fazla bilgi için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzla, Aspose.Slides for Python'ı kullanarak PowerPoint sunumlarınızı kolaylaştırmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

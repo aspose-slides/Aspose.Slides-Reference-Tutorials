@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ověření hesel v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -182,11 +177,3 @@ Jste připraveni implementovat? Ponořte se do kódu a uvidíte, jak to funguje!
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte znalosti a zdroje, zkuste toto řešení implementovat do svých projektů v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

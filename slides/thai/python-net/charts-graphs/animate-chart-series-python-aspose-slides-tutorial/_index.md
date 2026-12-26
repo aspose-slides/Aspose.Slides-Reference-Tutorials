@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแอนิเมชั่นแผนภูมิ PowerPoint ด้วย Python
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ A5: ตรวจสอบดัชนีองค์ประกอบและ�
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/slides/python-net/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวของตน [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** รับความช่วยเหลือจากชุมชนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

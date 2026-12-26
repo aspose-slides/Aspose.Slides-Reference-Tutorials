@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dostosowywania wykresów liniowych w Javie za pomocą Aspose.Slides
 
 ## Wstęp
@@ -291,11 +286,3 @@ Ten kod zapisuje Twoją spersonalizowaną prezentację jako plik PPTX.
 ## Wniosek
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie używać Aspose.Slides for Java do tworzenia i dostosowywania wykresów liniowych w swoich prezentacjach. Eksperymentuj z różnymi elementami wykresu i stylami, aby zwiększyć atrakcyjność wizualną swoich danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

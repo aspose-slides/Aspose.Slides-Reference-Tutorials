@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gemeten licentiegebruik
-
 
 ## Invoering
 
@@ -122,11 +115,3 @@ Om een licentie te kopen, gaat u naar de Aspose-winkel op [deze link](https://pu
 
 ### Bestaat er een forum voor Aspose.Slides-ondersteuning en discussies?
 Ja, u kunt ondersteuning vinden en deelnemen aan discussies op het Aspose.Slides-forum op [deze link](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

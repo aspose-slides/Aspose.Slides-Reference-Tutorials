@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าเอฟเฟกต์การเปลี่ยนภาพบนสไลด์ใน Aspose.Slides สำหรับ .NET
-
 
 ในโลกของการนำเสนอแบบไดนามิกและน่าดึงดูด การเปลี่ยนผ่านภาพมีบทบาทสำคัญ Aspose.Slides สำหรับ .NET มอบแพลตฟอร์มที่ทรงพลังและหลากหลายสำหรับการสร้างการนำเสนอที่มีเอฟเฟกต์การเปลี่ยนผ่านอันน่าทึ่ง ในคู่มือทีละขั้นตอนนี้ เราจะมาสำรวจวิธีการตั้งค่าเอฟเฟกต์การเปลี่ยนผ่านบนสไลด์โดยใช้ Aspose.Slides สำหรับ .NET เพื่อเปลี่ยนการนำเสนอของคุณให้กลายเป็นผลงานชิ้นเอกที่น่าดึงดูด
 
@@ -124,11 +117,3 @@ Aspose.Slides สำหรับ .NET มอบความเข้ากัน
 ### 5. มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 
 ใช่ คุณสามารถสำรวจ Aspose.Slides สำหรับ .NET ได้โดยดาวน์โหลดรุ่นทดลองใช้งานฟรีจาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

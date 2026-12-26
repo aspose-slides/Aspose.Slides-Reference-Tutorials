@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में दो-रंग ग्रेडिएंट कैसे लागू करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides के भीतर अन्य अनुकूलन विक�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ प्रेजेंटेशन ऑटोमेशन में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

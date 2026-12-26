@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ulepsz prezentacje — formatuj kształty prostokątne za pomocą Aspose.Slides
 
 ## Wstęp
@@ -84,11 +78,3 @@ Aby uzyskać wsparcie i wziąć udział w dyskusjach, odwiedź stronę [Forum As
 Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej [Tutaj](https://releases.aspose.com/).
 ### P5: Gdzie mogę kupić Aspose.Slides dla platformy .NET?
 Możesz kupić Aspose.Slides dla .NET [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

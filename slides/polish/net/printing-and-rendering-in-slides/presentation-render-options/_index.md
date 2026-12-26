@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje renderowania Aspose.Slides — ulepsz swoje prezentacje
 
 Tworzenie oszałamiających prezentacji często wiąże się z dostrajaniem opcji renderowania w celu uzyskania pożądanego efektu wizualnego. W tym samouczku zagłębimy się w świat opcji renderowania slajdów prezentacji przy użyciu Aspose.Slides dla .NET. Postępuj zgodnie z instrukcjami, aby dowiedzieć się, jak zoptymalizować swoje prezentacje, korzystając ze szczegółowych kroków i przykładów.
@@ -78,11 +72,3 @@ O: Tak. Aby uzyskać pełną listę opcji układu, zapoznaj się z dokumentacją
 A: Tak, określ ścieżkę do pliku czcionki za pomocą `AddFonts` metoda w `FontsLoader` klasa.
 ### P: Gdzie mogę szukać pomocy lub nawiązać kontakt ze społecznością?
 A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) za wsparcie i zaangażowanie społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

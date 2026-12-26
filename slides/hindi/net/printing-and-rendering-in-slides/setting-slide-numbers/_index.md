@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके प्रस्तुतियों के लिए स्लाइड संख्या निर्धारित करना
 
 ## परिचय
@@ -71,11 +65,3 @@ Aspose.Slides for .NET आपको आसानी से स्लाइड �
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समुदाय-आधारित समर्थन के लिए या प्रीमियम समर्थन विकल्पों का पता लगाएं।
 ### क्या मैं खरीदने से पहले Aspose.Slides आज़मा सकता हूँ?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

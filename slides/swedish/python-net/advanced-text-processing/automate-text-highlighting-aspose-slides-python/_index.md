@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera textmarkering i PowerPoint med Aspose.Slides: En Python-guide
 
 ## Introduktion
@@ -157,11 +152,3 @@ A: Se till att sökalternativen är korrekt inställda och att texten finns exak
 - **Gratis provperiod**: [Få en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Stöd för Aspose-bilder](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

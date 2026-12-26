@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất hình dạng sang định dạng SVG từ bản trình bày
-
 
 Trong thế giới kỹ thuật số ngày nay, các bài thuyết trình đóng vai trò quan trọng trong việc truyền tải thông tin một cách hiệu quả. Tuy nhiên, đôi khi chúng ta cần xuất các hình dạng cụ thể từ bài thuyết trình của mình sang các định dạng khác nhau cho nhiều mục đích khác nhau. Một định dạng như vậy là SVG (Đồ họa vectơ có thể mở rộng), được biết đến với khả năng mở rộng và khả năng thích ứng. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình xuất các hình dạng sang định dạng SVG từ bài thuyết trình bằng Aspose.Slides cho .NET.
 
@@ -91,11 +84,3 @@ Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com
 Bây giờ bạn đã biết cách xuất hình dạng sang định dạng SVG, bạn có thể cải thiện bài thuyết trình của mình và làm cho chúng linh hoạt hơn cho nhiều mục đích khác nhau. Chúc bạn viết mã vui vẻ!
 
 Để biết thêm chi tiết và các tính năng nâng cao, hãy tham khảo [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Μορφοποίηση κελιών κύριου πίνακα στο PowerPoint
 
 ## Πώς να ορίσετε το ύψος γραμματοσειράς, την ευθυγράμμιση κειμένου και τον κάθετο τύπο των κελιών του πίνακα χρησιμοποιώντας το Aspose.Slides για Java
@@ -213,11 +208,3 @@ someTable.setTextFormat(textFrameFormat); // Εφαρμογή αυτής της 
 
 1. **Πώς μπορώ να αλλάξω το μέγεθος γραμματοσειράς για όλο το κείμενο σε ένα κελί πίνακα;**
    - Χρήση `PortionFormat.setFontHeight()` για να ορίσετε το επιθυμητό ύψος γραμματοσειράς σε όλα τα κελιά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok kezelése PowerPointban az Aspose.Slides for .NET használatával
 ## Formázási és stílusok útmutatója
 
@@ -157,11 +152,3 @@ Készen áll a következő lépésre? Alkalmazza ezeket a technikákat projektje
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Most, hogy minden eszközzel és tudással rendelkezel, kezdd el az Aspose.Slides alkalmazását a .NET alkalmazásaidban, hogy egyszerűsítsd a betűtípus-kezelést a PowerPoint-bemutatókban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

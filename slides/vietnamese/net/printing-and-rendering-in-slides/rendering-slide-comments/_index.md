@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị bình luận Slide trong Aspose.Slides
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ A: Khám phá tài liệu [đây](https://reference.aspose.com/slides/net/).
 A: Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### H: Tôi có thể tìm kiếm sự trợ giúp và hỗ trợ cho Aspose.Slides ở đâu?
 A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

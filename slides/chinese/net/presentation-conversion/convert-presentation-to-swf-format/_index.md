@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿转换为 SWF 格式
-
 
 在当今的数字时代，多媒体演示是一种强大的沟通方式。有时，您可能希望以更动态的方式分享您的演示文稿，例如将其转换为 SWF (Shockwave Flash) 格式。本指南将指导您使用 Aspose.Slides for .NET 将演示文稿转换为 SWF 格式。
 
@@ -119,12 +112,3 @@ Aspose.Slides for .NET 提供免费试用，但要获得完整功能，您可能
 
 ### 在哪里可以获得 Aspose.Slides for .NET 的支持？
 如果您有任何疑问或需要帮助，您可以访问 [Aspose.Slides for .NET 论坛](https://forum.aspose.com/) 寻求支持和社区帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で株価チャートをマスターする: 総合ガイド
 
 ## 導入
@@ -187,11 +182,3 @@ Aspose.Slides .NET で株価チャートをマスターすれば、ダイナミ�
 - 「Aspose.Slides .NET」
 - 「株価チャート作成」
 - 「財務報告の可視化」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

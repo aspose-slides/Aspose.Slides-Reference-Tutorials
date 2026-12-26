@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة الروابط في عروض Java التقديمية باستخدام Aspose.Slides
 
 مرحبًا بكم في دليلنا الشامل حول إدارة الروابط في عروض Java باستخدام **Aspose.Slides**سواءً كنت مطورًا محترفًا أو مبتدئًا، سيرشدك هذا البرنامج التعليمي خلال تهيئة العروض التقديمية وتخصيصها باستخدام إعدادات الربط. اكتشف كيفية الاستفادة من هذه الميزات لتحسين مخرجات العروض التقديمية.
@@ -178,12 +173,3 @@ try {
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن وقد أتقنتَ إدارةَ الروابط في عروضك التقديمية، لمَ لا تُجرِّب هذه المهارات؟ استكشف المزيد مما يُقدِّمه Aspose.Slides، وارتقِ بمستوى عرضك التقديمي إلى مستوى جديد!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

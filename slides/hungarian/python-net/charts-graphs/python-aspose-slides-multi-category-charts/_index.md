@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Többkategóriás fürtözött oszlopdiagramok létrehozása Pythonban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -199,11 +194,3 @@ V5: A teljesítmény a rendszer erőforrásaitól függően változhat; az optim
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az Aspose.Slides és Python segítségével még ma a lenyűgöző prezentációk készítésének útjába!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

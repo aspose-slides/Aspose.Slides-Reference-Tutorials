@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Hyperlink di Aspose.Slides
-
 
 Hyperlink merupakan elemen penting dalam presentasi, karena menyediakan cara mudah untuk menavigasi antar slide atau mengakses sumber daya eksternal. Aspose.Slides for .NET menawarkan fitur canggih untuk menambahkan dan menghapus hyperlink di slide presentasi Anda. Dalam tutorial ini, kami akan memandu Anda melalui proses manipulasi hyperlink menggunakan Aspose.Slides for .NET. Kami akan membahas cara menambahkan hyperlink ke slide dan menghapus hyperlink dari slide. Jadi, mari kita mulai!
 
@@ -129,11 +122,3 @@ Untuk dokumentasi mendalam dan dukungan komunitas, kunjungi [Dokumentasi Aspose.
 
 ### Bagaimana cara memperoleh lisensi sementara untuk Aspose.Slides?
 Jika Anda memerlukan lisensi sementara untuk Aspose.Slides, Anda bisa mendapatkannya [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

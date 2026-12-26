@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les transitions entre diapositives : Définition des types de morphing dans PPTX avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Prêt à essayer ? Mettez en œuvre ces changements dans votre prochain projet�
 - **Essai gratuit**: https://releases.aspose.com/slides/net/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
 - **Soutien**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

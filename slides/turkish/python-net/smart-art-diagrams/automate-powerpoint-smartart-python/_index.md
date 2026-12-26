@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python ile PowerPoint SmartArt Oluşturma ve Değiştirmeyi Otomatikleştirin
 ## giriiş
 SmartArt grafiklerini otomatikleştirerek PowerPoint sunumlarınızı geliştirmek mi istiyorsunuz? Bu eğitim, Microsoft Office otomasyonunu basitleştiren güçlü bir kütüphane olan Python için Aspose.Slides'ı kullanmanızda size rehberlik edecektir. Bu kılavuzun sonunda, SmartArt diyagramlarına düğümleri nasıl kolayca ekleyeceğinizi ve değiştireceğinizi öğreneceksiniz.
@@ -135,11 +130,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Python kullanarak PowerPoint'te Sma
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Denemeler](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

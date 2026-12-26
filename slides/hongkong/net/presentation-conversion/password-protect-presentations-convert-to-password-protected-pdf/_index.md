@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為受密碼保護的 PDF
-
 
 在當今的數位時代，保護您的敏感簡報至關重要。確保 PowerPoint 簡報機密性的一個有效方法是將其轉換為受密碼保護的 PDF。使用 Aspose.Slides for .NET，您可以無縫實現這一點。在本綜合指南中，我們將引導您完成使用 Aspose.Slides for .NET API 將簡報轉換為受密碼保護的 PDF 的過程。在本教學結束時，您將擁有輕鬆保護簡報的知識和工具。
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### 在哪裡可以存取 Aspose.Slides for .NET API 文件？
 
 您可以在以下位置存取 Aspose.Slides for .NET 的文檔 [這裡](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

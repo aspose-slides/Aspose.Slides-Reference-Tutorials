@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de cuadros de texto formateados en PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET es una potente API que permite a los desarrolladores crear, modificar y convertir presentaciones de Microsoft PowerPoint sin necesidad de instalar Microsoft Office. Este ejemplo muestra cómo crear una presentación con un cuadro de texto formateado, aplicando estilos, tamaños y colores de fuente personalizados para mejorar su atractivo visual.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar a través del Administrador de paquetes NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides para .NET es una potente API que permite a los desarrolladores cre
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
 - [Foro de soporte gratuito de Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

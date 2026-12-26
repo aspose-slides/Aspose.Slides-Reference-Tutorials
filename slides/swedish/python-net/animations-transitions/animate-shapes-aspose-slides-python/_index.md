@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animera former i presentationer med Aspose.Slides och Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -184,11 +179,3 @@ För att ytterligare utforska funktionerna i Aspose.Slides för Python, övervä
    Den erbjuder omfattande funktioner för att skapa och animera bilder programmatiskt.
 5. **Var kan jag hitta fler resurser om Aspose.Slides för Python?**  
    Besök [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/) för omfattande guider och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

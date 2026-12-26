@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi commenti dei genitori alla diapositiva utilizzando Aspose.Slides
-
 
 Desideri migliorare le tue presentazioni PowerPoint con funzionalità interattive? Aspose.Slides per .NET ti permette di integrare commenti e risposte, creando un'esperienza dinamica e coinvolgente per il tuo pubblico. In questo tutorial passo passo, ti mostreremo come aggiungere commenti dei genitori alle diapositive utilizzando Aspose.Slides per .NET. Approfondiamo ed esploriamo questa entusiasmante funzionalità.
 
@@ -168,11 +161,3 @@ Aspose.Slides per .NET è progettato per funzionare con un'ampia gamma di versio
 
 ### Sono disponibili opzioni di licenza per Aspose.Slides per .NET?
 Sì, puoi esplorare le opzioni di licenza, comprese le licenze temporanee, sul sito web di Aspose [Qui](https://purchase.aspose.com/buy) oppure prova la versione di prova gratuita [Qui](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

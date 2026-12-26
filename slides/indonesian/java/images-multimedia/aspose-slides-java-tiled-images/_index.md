@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Gambar Berubin ke Slide Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -186,11 +181,3 @@ A: Ya, ini mendukung berbagai format termasuk PPTX, PDF, dan banyak lagi.
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11) 
 
 Cobalah Aspose.Slides untuk Java hari ini dan tingkatkan permainan presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

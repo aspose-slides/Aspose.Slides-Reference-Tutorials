@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint'ten Tablo Değerlerini Çıkarma
 
 ## giriiş
@@ -157,11 +152,3 @@ Bu teknikleri bir sonraki projenizde uygulamaya çalışın ve PowerPoint otomas
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides Python'u kullanarak PowerPoint sunumlarınızdan değerli verileri verimli bir şekilde yönetebilir ve çıkarabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

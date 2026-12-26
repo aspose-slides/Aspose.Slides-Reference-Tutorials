@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำซ้ำสไลด์ที่ตอนท้ายของการนำเสนอแยกกัน
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -111,11 +104,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 ### Aspose.Slides สำหรับ .NET ใช้งานได้เฉพาะกับสไลด์เท่านั้นหรือไม่
 
 ไม่ Aspose.Slides สำหรับ .NET มีความสามารถมากมายนอกเหนือจากสไลด์ คุณสามารถทำงานกับรูปร่าง แผนภูมิ แอนิเมชัน และแม้แต่แยกข้อความและรูปภาพจากงานนำเสนอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy dữ liệu Light Rig từ trang chiếu PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Bạn đã học cách thu thập dữ liệu hiệu quả về ánh sáng từ 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

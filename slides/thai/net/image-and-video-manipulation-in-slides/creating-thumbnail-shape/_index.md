@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพขนาดย่อของรูปทรง PowerPoint - Aspose.Slides .NET
 
 ## การแนะนำ
@@ -65,11 +59,3 @@ A: Aspose.Slides รองรับรูปแบบไฟล์ต่างๆ
 A: Aspose.Slides ให้ความยืดหยุ่นในการสร้างภาพขนาดย่อสำหรับรูปร่างต่างๆ รวมถึงกล่องข้อความ รูปภาพ และอื่นๆ อีกมากมาย
 ### ถาม: ฉันสามารถกำหนดขนาดและความละเอียดของภาพขนาดย่อที่สร้างขึ้นได้หรือไม่
 A: ใช่ คุณสามารถปรับพารามิเตอร์ได้เมื่อเรียกใช้งาน `GetThumbnail` วิธีการควบคุมขนาดและความละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Positie van de grafiekas instellen in Aspose.Slides voor Java
 
 ## Invoering
@@ -139,11 +134,3 @@ Experimenteer met verschillende grafiektypen en -configuraties om te zien wat he
 - **Gratis proefperiode:** [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

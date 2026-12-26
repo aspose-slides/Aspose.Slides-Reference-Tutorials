@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar una imagen de viñeta personalizada en SmartArt con Aspose.Slides para .NET
 
 ## Introducción
@@ -167,11 +162,3 @@ Siguiendo esta guía, ha personalizado correctamente un nodo SmartArt con una im
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Aprovecha el poder de Aspose.Slides para .NET para crear presentaciones impactantes y comunicar tu mensaje eficazmente. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

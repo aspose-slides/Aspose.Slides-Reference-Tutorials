@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte animaci grafů v PowerPointu pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře
 ## Zavedení
 Vytváření dynamických a vizuálně přitažlivých prezentací je klíčové, zejména při programovém animování grafů v souborech PowerPoint. **Aspose.Slides pro .NET**, můžete bezproblémově integrovat animace do kategorií grafů přímo z vašich aplikací .NET. Tento tutoriál vás provede používáním Aspose.Slides k načítání, manipulaci, animaci a ukládání prezentací v PowerPointu se zaměřením na animaci grafů.
@@ -161,11 +156,3 @@ Jste připraveni posunout své prezentace v PowerPointu na další úroveň? Vyu
 - **Stáhnout Aspose.Slides**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/net/).
 - **Zakoupit licenci**Pro komerční použití navštivte [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

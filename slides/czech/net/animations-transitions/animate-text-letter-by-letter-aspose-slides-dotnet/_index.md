@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animace textu po písmenech v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ Animace textu písmeno po písmenu pomocí Aspose.Slides pro .NET může výrazn
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Podejte si přihlášku zde: [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Potřebujete pomoc? Kontaktujte nás na [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

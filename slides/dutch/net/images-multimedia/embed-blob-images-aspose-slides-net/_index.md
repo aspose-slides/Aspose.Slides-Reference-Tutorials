@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Blob-afbeeldingen in PowerPoint insluiten met Aspose.Slides .NET
 
 ## Invoering
@@ -179,11 +174,3 @@ Probeer deze oplossing in uw volgende project uit en ervaar zelf de voordelen!
 - **Documentatie**: [Aspose.Slides .NET-documentatie](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose.Slides voor .NET-releases](https://releases.aspose.com/slides/net/)
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

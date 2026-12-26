@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Aufz채hlungszeichenstile in .NET-Notes-Folien mit Aspose.Slides f체r Java fest
 
 ### Einf체hrung
@@ -164,11 +159,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides f체r Java Aufz�
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/java/)
 - **Tempor채re Lizenz**: [Beantragung einer tempor채ren Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: Engagieren Sie sich mit der Community auf [Aspose-Unterst체tzung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

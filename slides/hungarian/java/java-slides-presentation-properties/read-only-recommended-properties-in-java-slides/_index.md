@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csak olvasható ajánlott tulajdonságok Java diákban
-
 
 ## Bevezetés a csak olvasható ajánlott tulajdonságok engedélyezésébe Java diákban
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Ne felejtsd el kicserélni `"YourPassword"` a kívánt jelszóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

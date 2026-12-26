@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 속성 차트 관리
-
 
 ## Aspose.Slides를 사용하여 Java Slides에서 속성 및 차트 관리 소개
 
@@ -206,11 +199,3 @@ X축과 Y축에 대해 다른 회전 각도를 설정하려면 다음을 사용�
 ### 사용자 정의가 가능한 다른 3D 속성은 무엇입니까?
 
 Aspose.Slides 설명서를 참조하면 깊이, 원근감, 조명 등 차트의 다른 3D 속성을 살펴볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

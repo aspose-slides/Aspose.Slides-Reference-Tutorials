@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python'da Ustalaşma: PowerPoint'ten Düzen Slayt Biçimlerini Çıkarma
 
 ## giriiş
@@ -148,11 +143,3 @@ Aspose.Slides'ı diğer sistemlerle entegre ederek veya kütüphanede bulunan ek
 - **Geçici Lisans:** [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, PowerPoint sunumlarınızı programlı erişim ve düzen slayt formatlarının düzenlenmesi yoluyla geliştirmek için iyi bir donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

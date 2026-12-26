@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo incrustar imágenes en celdas de tablas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ R: Si bien Aspose.Slides es potente, tenga en cuenta el tamaño del archivo de p
 - **Prueba gratuita**: [Obtenga una prueba gratuita de Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Para cualquier duda o problema, visite el [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

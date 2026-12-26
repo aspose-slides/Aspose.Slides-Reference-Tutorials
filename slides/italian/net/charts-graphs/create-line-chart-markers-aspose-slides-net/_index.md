@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a linee con marcatori in C# utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -165,11 +160,3 @@ In questo tutorial, hai imparato a creare un grafico a linee con indicatori util
 - Prova i diversi tipi di grafici disponibili in Aspose.Slides.
 - Personalizza l'aspetto dei grafici per un migliore impatto visivo.
 - Per funzionalità più avanzate, esplora la documentazione aggiuntiva su Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrakcja dźwięku i obrazu
-
 
 ## Wstęp:
 
@@ -39,11 +32,3 @@ Dowiedz się, jak wyodrębnić dźwięk z hiperłączy za pomocą Aspose.Slides 
 Dowiedz się, jak wyodrębnić dźwięk z osi czasu programu PowerPoint za pomocą Aspose.Slides dla .NET. Przewodnik krok po kroku z przykładami kodu.
 ### [Wyodrębnij wideo ze slajdu](./extract-video/)
 Opanuj ekstrakcję wideo ze slajdów programu PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z naszym przewodnikiem z przykładami kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

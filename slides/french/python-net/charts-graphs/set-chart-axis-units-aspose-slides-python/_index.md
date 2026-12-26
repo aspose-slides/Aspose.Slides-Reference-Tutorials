@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir les unités des axes d'un graphique dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -142,11 +137,3 @@ Expérimentez différents types et configurations de graphiques pour améliorer 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En utilisant Aspose.Slides pour Python, vous pouvez enrichir vos présentations PowerPoint avec des unités d'axe de graphique personnalisées, garantissant ainsi l'accessibilité et la qualité de vos données. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

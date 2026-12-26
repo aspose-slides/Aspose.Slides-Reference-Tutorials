@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างสไลด์ PowerPoint ด้วย AutoShapes โดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 การสร้างการนำเสนอแบบไดนามิกด้วยโปรแกรมสามารถประหยัดเวลาและเพิ่มความสอดคล้องกันระหว่างโครงการต่างๆ ไม่ว่าจะเป็นการสร้างรายงานอัตโนมัติหรือการสร้างสไลด์แบบทันที การฝึกฝนการสร้างสไลด์ใน Java ถือเป็นสิ่งที่มีค่าอย่างยิ่ง คู่มือนี้จะแนะนำคุณเกี่ยวกับการสร้างไดเร็กทอรี การสร้างการนำเสนอ PowerPoint การเพิ่ม AutoShape การจัดรูปแบบข้อความด้วยเครื่องหมายหัวข้อย่อย และการบันทึกงานของคุณโดยใช้ Aspose.Slides สำหรับ Java
@@ -147,11 +142,3 @@ Aspose.Slides สำหรับ Java ไม่ใช่แค่เพียง
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [ดาวน์โหลด Aspose](https://releases.aspose.com/slides/java/) - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ถามคำถามในฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 ทดลองใช้เทคนิคเหล่านี้และสำรวจว่าเทคนิคเหล่านี้จะเหมาะกับโปรเจ็กต์ของคุณอย่างไร ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

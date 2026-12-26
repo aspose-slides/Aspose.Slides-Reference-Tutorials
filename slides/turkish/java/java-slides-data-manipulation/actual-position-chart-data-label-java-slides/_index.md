@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Veri Etiketinin Gerçek Konumunu Alın
-
 
 ## Java Slaytlarında Grafik Veri Etiketinin Gerçek Konumunu Almaya Giriş
 
@@ -165,11 +158,3 @@ Oluşturulan sunuyu kullanarak kaydedebilirsiniz. `save` yöntem. İstenilen dos
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

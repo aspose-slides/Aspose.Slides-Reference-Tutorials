@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir une image comme arrière-plan dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -161,11 +156,3 @@ A : Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/tem
 - **Soutien:** [Rejoignez le forum communautaire pour obtenir de l'aide](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous êtes désormais prêt à améliorer vos présentations PowerPoint avec Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

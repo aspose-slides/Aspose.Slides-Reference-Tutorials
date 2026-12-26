@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε απλές μεταβάσεις διαφανειών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -140,11 +135,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/transition_add_transition_out.pptx", sl
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο ολοκληρωμένος οδηγός σάς παρέχει όλα όσα χρειάζεστε για να ξεκινήσετε με το Aspose.Slides για Python και να δημιουργήσετε παρουσιάσεις που ξεχωρίζουν. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

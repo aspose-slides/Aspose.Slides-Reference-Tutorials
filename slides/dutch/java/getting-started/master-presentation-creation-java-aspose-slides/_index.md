@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer presentaties maken in Java met Aspose.Slides: een uitgebreide handleiding
 
 **Maak, pas aan en sla presentaties naadloos op met Aspose.Slides voor Java**
@@ -247,11 +242,3 @@ Voor optimale prestaties dient u rekening te houden met het volgende:
 - Optimaliseer vorm- en tekstweergave voor grote presentaties.
 
 Zorg ervoor dat alle code in verschillende omgevingen wordt getest op compatibiliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

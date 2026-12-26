@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك النص حسب الحرف في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لإنشاء رسوم متحركة متقدمة في عروض PowerPoint التقديمية برمجيًا. يوضح هذا المثال كيفية إنشاء رسوم متحركة نصية تعرض النص حرفًا بحرف، مع توقيت قابل للتخصيص بين ظهور كل حرف.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. تثبيت Aspose.Slides لـ .NET عبر NuGet Package Manager:
@@ -42,11 +31,3 @@
 
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

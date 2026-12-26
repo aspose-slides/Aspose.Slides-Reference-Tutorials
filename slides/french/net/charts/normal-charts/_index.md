@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des graphiques à colonnes personnalisés avec Aspose.Slides
 
 Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer et manipuler des présentations PowerPoint par programmation. Cet exemple montre comment créer un histogramme au format professionnel avec des points de données, des couleurs de séries et des étiquettes de données personnalisés. Avec Aspose.Slides, vous pouvez automatiser la génération de présentations professionnelles contenant des visualisations de données sans avoir besoin d'installer Microsoft PowerPoint sur votre système.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer via le gestionnaire de packages NuGet :
@@ -49,11 +38,3 @@ Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer et mani
 ## Ressources
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

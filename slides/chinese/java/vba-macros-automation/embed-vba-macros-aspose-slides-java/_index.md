@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中嵌入 VBA 宏
 
 在当今快节奏的商业环境中，自动化重复性任务可以显著提高生产力并节省时间。实现此目标的一种有效方法是使用 Aspose.Slides for Java 将 Visual Basic for Applications (VBA) 宏嵌入到您的 PowerPoint 幻灯片中。本教程将指导您完成创建演示文稿对象、添加 VBA 项目、为其配置必要的引用以及将最终启用宏的演示文稿保存为 PPTM 格式的过程。
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

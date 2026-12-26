@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εύκολη μετατροπή PDF σε PPTX με ανίχνευση πίνακα χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/SimpleTableExample.pptx", SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τις μετατροπές PDF με το Aspose.Slides για Java και ξεκλειδώστε όλες τις δυνατότητες των εγγράφων σας σε παρουσιάσεις PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

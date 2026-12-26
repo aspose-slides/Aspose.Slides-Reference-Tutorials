@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 사용하여 슬라이드에서 하이퍼링크를 제거하는 방법
-
 
 전문적인 프레젠테이션에서는 슬라이드를 깔끔하고 정돈되게 유지하는 것이 필수적입니다. 슬라이드를 어지럽히는 흔한 요소 중 하나는 하이퍼링크입니다. 프레젠테이션 내 웹사이트, 문서 또는 다른 슬라이드로 연결되는 하이퍼링크를 다룰 때, 더욱 깔끔하고 집중적인 느낌을 위해 하이퍼링크를 제거하고 싶을 수 있습니다. Aspose.Slides for .NET을 사용하면 이러한 작업을 쉽게 수행할 수 있습니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드에서 하이퍼링크를 제거하는 과정을 안내합니다.
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET에 대한 기술 지원을 받을 수 있나요?
 예, Aspose 커뮤니티에서 기술 지원을 요청하고 참여할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

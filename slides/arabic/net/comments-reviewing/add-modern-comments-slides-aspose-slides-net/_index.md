@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات حديثة إلى الشرائح باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ pres.Save(Path.Combine(outputDir, "UpdatedPresentation.pptx"), SaveFormat.Pptx);
 - [الدعم والمنتديات](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه التقنيات، يمكنك تحسين عروض PowerPoint التقديمية بشكل ملحوظ باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

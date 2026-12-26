@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートデータポイントインデックス
-
 
 ## Javaスライドにおけるチャートデータポイントインデックスの紹介
 
@@ -106,11 +99,3 @@ Aspose.Slides for Javaを使用すると、グラフを含むPowerPointプレゼ
 ### Aspose.Slides for Java のその他の例やドキュメントはどこで入手できますか?
 
 Aspose.Slides for Java の包括的な例とドキュメントは、Aspose ドキュメント Web サイトで参照できます。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

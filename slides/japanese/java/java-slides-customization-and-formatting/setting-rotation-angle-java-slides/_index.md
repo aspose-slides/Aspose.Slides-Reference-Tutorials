@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで回転角度を設定する
-
 
 ## Javaスライドで回転角度を設定する方法の紹介
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java は、グラフタイトルのフォントスタイル、
 ### グラフの軸タイトルのテキストの回転をアニメーション化することは可能ですか?
 
 はい、Aspose.Slides for Java を使用すると、グラフの軸タイトルを含むテキスト要素にアニメーション効果を追加できます。プレゼンテーションにアニメーションを追加する方法については、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

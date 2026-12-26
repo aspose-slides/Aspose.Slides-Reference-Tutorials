@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的動態表格：逐步指南
 
 在當今數據驅動的世界中，創建視覺上引人注目的簡報的能力可以顯著增強您的訊息傳遞效果。無論您是展示銷售報告還是專案更新，將資訊組織到動態表格中都能確保清晰有效的溝通。本逐步指南將引導您使用 Aspose.Slides for Java 輕鬆地在 PowerPoint 投影片中建立和格式化表格。
@@ -222,11 +217,3 @@ presentation.save(outputFilePath, SaveFormat.Pptx);
 ## 資源
 - [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)
 - [下載適用於 Java 版本的 Aspose.Slides](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

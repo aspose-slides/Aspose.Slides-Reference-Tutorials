@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektus szövegdoboz bekezdés Java PowerPointban
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/j
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/).
 ### Az Aspose.Slides for Java támogatja a .pptx-en kívüli PowerPoint fájlformátumokat is?
 Igen, támogatja a különféle PowerPoint formátumokat, beleértve a .ppt, .pptx, .pptm stb. fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

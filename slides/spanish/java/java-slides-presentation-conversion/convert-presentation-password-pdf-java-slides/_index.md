@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir una presentación a PDF protegido con contraseña en Java Slides
-
 
 ## Introducción a la conversión de presentaciones a PDF protegidos con contraseña en diapositivas de Java
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 ¡Felicitaciones! Has convertido correctamente una presentación a un PDF protegido con contraseña usando Aspose.Slides para Java.
-
 
 ## Código fuente completo para convertir una presentación a PDF protegido con contraseña en Java Slides
 
@@ -154,11 +146,3 @@ Sí, puede automatizar el proceso de conversión de múltiples presentaciones a 
 ### ¿Es Aspose.Slides para Java adecuado para uso comercial?
 
 Sí, Aspose.Slides para Java es apto para uso comercial. Ofrece diversas funciones para trabajar con presentaciones de PowerPoint en aplicaciones Java y es ampliamente utilizado en la industria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

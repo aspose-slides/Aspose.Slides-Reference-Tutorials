@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv bildnumrering i PowerPoint med hjälp av Aspose.Slides för Python
 
 dagens snabba professionella miljö är presentationer viktiga kommunikationsverktyg. Effektiv hantering av bildnummer kan avsevärt förbättra presentationers tydlighet och ordning. Den här handledningen lär dig hur du ställer in och renderar bildnummer med Aspose.Slides för Python, vilket säkerställer att dina PowerPoint-presentationer bibehåller sin avsedda sekvens.
@@ -160,11 +155,3 @@ Redo att testa det? Fördjupa dig i koden, justera den efter dina behov och utfo
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för Python och förändra hur du hanterar presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

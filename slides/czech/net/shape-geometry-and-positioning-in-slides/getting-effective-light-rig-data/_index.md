@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí efektivních dat o světelných soupravách s Aspose.Slides
 
 ## Zavedení
@@ -72,11 +66,3 @@ Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/net/).
 Navštivte fórum podpory [zde](https://forum.aspose.com/c/slides/11).
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro .NET?
 Ano, můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

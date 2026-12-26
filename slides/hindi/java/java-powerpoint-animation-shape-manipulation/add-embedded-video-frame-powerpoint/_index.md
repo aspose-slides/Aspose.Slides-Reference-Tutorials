@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में एम्बेडेड वीडियो फ़्रेम जोड़ें
 
 ## परिचय
@@ -101,11 +95,3 @@ Aspose.Slides MP4, AVI, और WMV सहित विभिन्न वीड�
 हां, Aspose.Slides का उपयोग करने के लिए आपको वैध लाइसेंस की आवश्यकता है। आप मूल्यांकन के लिए एक अस्थायी लाइसेंस प्राप्त कर सकते हैं।
 ### क्या मैं वीडियो फ्रेम का आकार और स्थिति अनुकूलित कर सकता हूँ?
 हां, आप वीडियो फ्रेम जोड़ते समय उपयुक्त पैरामीटर सेट करके आकार और स्थिति को अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

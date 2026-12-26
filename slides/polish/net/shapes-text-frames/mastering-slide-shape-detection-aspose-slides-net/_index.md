@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykrywania kształtów slajdów: wyszukiwanie kształtów za pomocą tekstu alternatywnego przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ A: Warto rozważyć użycie interfejsów API lub oprogramowania pośrednicząceg
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/net/)
 
 Opanowując te umiejętności, możesz znacznie zwiększyć swoje możliwości zarządzania dokumentami, korzystając z Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

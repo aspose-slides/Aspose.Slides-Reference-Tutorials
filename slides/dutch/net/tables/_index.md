@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Invoering 
  
 Tabellen in PowerPoint zijn essentieel om gestructureerde gegevens duidelijk en overzichtelijk te presenteren. Ze stellen u in staat om informatie zoals statistieken, vergelijkingen of gedetailleerde punten in een visueel aantrekkelijke vorm weer te geven. PowerPoint biedt veelzijdige tools voor tabelontwerp waarmee u kleuren, randen en stijlen kunt aanpassen aan het thema van uw presentatie. Of u nu zakelijke rapporten, academische presentaties of projecttijdlijnen maakt, het gebruik van tabellen kan de helderheid en impact van uw dia's aanzienlijk verbeteren.  
 
 Van het invoegen van een eenvoudig raster tot het ontwerpen van complexe datatabellen, PowerPoint biedt krachtige functies die aan al uw behoeften voldoen. U kunt eenvoudig kopteksten toevoegen, de celafstand aanpassen, cellen samenvoegen en opmaak toepassen voor een betere leesbaarheid. Door deze tools te gebruiken, kunt u ervoor zorgen dat uw tabellen zowel informatief als visueel aantrekkelijk zijn, zodat uw publiek moeiteloos belangrijke inzichten kan begrijpen.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Afbeeldingen toevoegen aan tabelcellen in PowerPoint met Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Tabellen maken en opmaken in PowerPoint met Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Maak gestandaardiseerde tabellen in PowerPoint met Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Tabeltransparantie instellen in PowerPoint met Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Tabellen zonder randen maken in PowerPoint-presentaties" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Tabellen met verticale tekst maken in PowerPoint-presentaties" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Meer tutorials
 
@@ -104,11 +86,3 @@ Leer hoe u de tekstopmaak in PowerPoint-tabellen onder de knie krijgt met Aspose
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

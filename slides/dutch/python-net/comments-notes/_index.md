@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opmerkingen en notities tutorials voor Aspose.Slides Python
 
 Onze tutorials met opmerkingen en notities laten zien hoe u samenwerkingsfuncties in PowerPoint-documenten kunt implementeren met Aspose.Slides voor Python. Deze stapsgewijze handleidingen behandelen het maken en opmaken van sprekersnotities, het beheren van commentaar bij beoordelingen, het bepalen van de zichtbaarheid van notities en opmerkingen en het programmatisch werken met samenwerkingstools. Elke tutorial bevat praktische Python-codevoorbeelden die laten zien hoe u uw presentaties kunt verbeteren met verklarende notities en feedbackmechanismen ter ondersteuning van de samenwerking binnen teams.
@@ -44,11 +39,3 @@ Leer hoe u efficiënt commentaarhiërarchieën in PowerPoint-presentaties kunt b
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

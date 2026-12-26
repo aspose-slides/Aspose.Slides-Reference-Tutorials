@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pembuatan Bagan Utama di PowerPoint menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -219,11 +214,3 @@ A: Ya, bagan yang dibuat menggunakan Aspose.Slides kompatibel dengan berbagai ve
 
 **T: Bagaimana saya dapat menyesuaikan tampilan grafik saya lebih lanjut?**
 A: Jelajahi dokumentasi Aspose.Slides untuk opsi penyesuaian lanjutan seperti skema warna dan pemformatan label data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

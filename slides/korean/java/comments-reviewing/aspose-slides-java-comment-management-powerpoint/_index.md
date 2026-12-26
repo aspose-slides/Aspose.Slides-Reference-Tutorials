@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 PowerPoint에서의 주석 관리 마스터링
 
 **Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션에 부모 주석을 효율적으로 추가 및 제거하기**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 요청하거나 고객 서비스에 문의하여 추가 지원을 받으세요.
 
 ## 자원
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

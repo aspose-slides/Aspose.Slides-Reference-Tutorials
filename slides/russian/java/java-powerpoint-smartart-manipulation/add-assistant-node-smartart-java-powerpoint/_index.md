@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить узел Assistant в SmartArt в Java PowerPoint
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Slides поддерживает версии PowerPoint от 97-2003 до
 Да, вы можете настроить внешний вид, используя различные свойства и методы, предоставляемые Aspose.Slides.
 ### Есть ли ограничение на количество узлов в SmartArt?
 SmartArt в PowerPoint поддерживает большое количество узлов, но для лучшей читабельности рекомендуется придерживаться разумного количества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

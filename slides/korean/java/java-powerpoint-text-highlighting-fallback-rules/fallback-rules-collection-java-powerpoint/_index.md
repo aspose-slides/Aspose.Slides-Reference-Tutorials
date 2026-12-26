@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint의 폴백 규칙 컬렉션
 
 ## 소개
@@ -81,11 +75,3 @@ try {
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/slides/java/).
 ### Java용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 Aspose.Slides 포럼을 방문하세요. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

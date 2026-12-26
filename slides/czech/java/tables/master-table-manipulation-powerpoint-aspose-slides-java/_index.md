@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s tabulkami v PowerPointu s Aspose.Slides pro Javu
 
 ## Zavedení
@@ -249,11 +244,3 @@ Zvládnutí práce s tabulkami v PowerPointu může být prospěšné pro:
 - **Prezentace analýzy dat**Efektivní zobrazení složitých datových sad.
 
 Automatizací těchto úkolů ušetříte čas a zajistíte konzistenci napříč vašimi prezentacemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

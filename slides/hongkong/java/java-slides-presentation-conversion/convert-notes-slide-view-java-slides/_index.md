@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中轉換筆記投影片檢視
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中轉換筆記投影片檢視的簡介
 
@@ -109,12 +102,3 @@ Aspose.Slides 設計用於相容於各種 PowerPoint 格式，包括最新版本
 ### 在哪裡可以找到更多 Aspose.Slides for Java 的程式碼範例和教學？
 
 您可以在 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)。瀏覽文件以了解有關這個強大庫的功能的更多資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

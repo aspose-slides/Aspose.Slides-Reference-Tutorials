@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Python：從 PowerPoint 擷取版面配置投影片格式
 
 ## 介紹
@@ -148,11 +143,3 @@ def access_layout_slide_formats():
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您將能夠透過程式存取和操作佈局投影片格式來增強您的 PowerPoint 簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

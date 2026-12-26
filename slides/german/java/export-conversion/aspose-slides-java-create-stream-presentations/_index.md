@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Erstellung und das Streaming von Präsentationen mit Aspose.Slides Java
 
 ## Einführung
@@ -167,11 +162,3 @@ A: Absolut. Sie können die Präsentation mithilfe der Netzwerkfunktionen von Ja
 ## Ressourcen
 Zur weiteren Erkundung und Unterstützung:
 - **Dokumentation:** [Aspose.Slides für Java-Referenz](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

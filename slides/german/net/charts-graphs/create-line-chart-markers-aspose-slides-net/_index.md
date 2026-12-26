@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Liniendiagramm mit Markierungen in C# mit Aspose.Slides für .NET
 
 ## Einführung
@@ -165,11 +160,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET ein Li
 - Experimentieren Sie mit verschiedenen Diagrammtypen, die in Aspose.Slides verfügbar sind.
 - Passen Sie die Darstellung von Diagrammen an, um eine bessere visuelle Wirkung zu erzielen.
 - Entdecken Sie die zusätzliche Dokumentation zu Aspose.Slides für erweiterte Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Çok Kategorili Tablo
-
 
 ## Java Slaytlarında Aspose.Slides ile Çok Kategorili Tabloya Giriş
 
@@ -165,11 +158,3 @@ Grafik türünü değiştirmek için şunu değiştirin: `ChartType.ClusteredCol
 ### Tabloya nasıl başlık ekleyebilirim?
 
 Grafiğe bir başlık eklemek için şunu kullanabilirsiniz: `ch.getChartTitle().getTextFrame().setText("Chart Title");` yöntem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

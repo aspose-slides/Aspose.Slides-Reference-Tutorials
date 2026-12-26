@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar diagram med Aspose.Slides .NET: Visa procentsatser som etiketter
 
 ## Introduktion
@@ -191,11 +186,3 @@ A2: Ja, det kan integreras i ASP.NET-applikationer. Säkerställ korrekt serverr
 
 **F3: Är det möjligt att exportera diagram som skapats med Aspose.Slides till andra format?**
 A3: Absolut! Du kan exportera presentationer som innehåller dina anpassade diagram till olika format som PDF och bildfiler med hjälp av bibliotekets funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

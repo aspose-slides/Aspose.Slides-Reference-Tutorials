@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание абзацев в PowerPoint с помощью Java
 
 ## Введение
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 Aspose.Slides поддерживает широкий спектр форматов PowerPoint, обеспечивая совместимость с различными версиями.
 ### Могу ли я попробовать Aspose.Slides перед покупкой?
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

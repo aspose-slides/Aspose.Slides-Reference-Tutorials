@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa siêu dữ liệu PowerPoint với .NET & Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Hãy thử và xem tính năng này có thể tối ưu hóa quy trình làm vi�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

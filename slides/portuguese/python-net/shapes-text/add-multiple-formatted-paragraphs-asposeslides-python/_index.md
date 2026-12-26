@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e formatar vários parágrafos no PowerPoint usando Aspose.Slides para Python
 
 A criação de apresentações dinâmicas e visualmente atraentes no PowerPoint pode ser significativamente aprimorada com a adição e formatação de texto programadas. Este tutorial orienta você no uso do Aspose.Slides para Python para adicionar vários parágrafos com formatação personalizada aos seus slides, agilizando a criação de apresentações ou a integração com aplicativos.
@@ -177,11 +172,3 @@ A5: Use técnicas de gerenciamento de recursos, como descartar objetos quando el
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Exemplos do GitHub**: Explore exemplos de código no repositório GitHub do Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία δεδομένων γραφήματος σε εξωτερικό βιβλίο εργασίας σε διαφάνειες Java
-
 
 ## Εισαγωγή στην επεξεργασία δεδομένων γραφήματος σε εξωτερικό βιβλίο εργασίας σε διαφάνειες Java
 
@@ -111,11 +104,3 @@ if (pres != null) pres.dispose();
 ### Πώς μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλαπλές παρουσιάσεις;
 
 Μπορείτε να δημιουργήσετε έναν βρόχο για να επεξεργαστείτε πολλαπλές παρουσιάσεις, φορτώνοντας την καθεμία, κάνοντας τις επιθυμητές αλλαγές και αποθηκεύοντας τις τροποποιημένες παρουσιάσεις μία προς μία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

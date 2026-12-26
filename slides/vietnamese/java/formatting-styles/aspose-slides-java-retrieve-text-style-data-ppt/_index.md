@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy dữ liệu kiểu văn bản hiệu quả từ các trang chiếu PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Chúng tôi khuyến khích bạn thử nghiệm các kỹ thuật này và khá
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Bản dùng thử miễn phí và giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

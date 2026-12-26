@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τα χρώματα του γραφήματος Sunburst στο .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ public class AddColorToDataPointsFeature
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας το Aspose.Slides για .NET, μπορείτε να ξεκλειδώσετε νέες δυνατότητες στην παρουσίαση και την οπτικοποίηση δεδομένων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

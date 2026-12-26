@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Penghapusan Slide PowerPoint dengan Aspose.Slides di Python
 
 ## Perkenalan
@@ -136,11 +131,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengha
 - Uji Coba Gratis: [Mulai di sini](https://releases.aspose.com/slides/python-net/)
 - Lisensi Sementara: [Dapatkan Lisensi Anda](https://purchase.aspose.com/temporary-license/)
 - Forum Dukungan: [Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

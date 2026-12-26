@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε το Aspose.Slides για .NET: Τιμές κελιών Excel ως ετικέτες γραφήματος PPT
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ pres.Save(dataDir + "resultchart.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/net/)
 
 Είστε έτοιμοι να αναβαθμίσετε τις παρουσιάσεις σας; Βουτήξτε στο Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

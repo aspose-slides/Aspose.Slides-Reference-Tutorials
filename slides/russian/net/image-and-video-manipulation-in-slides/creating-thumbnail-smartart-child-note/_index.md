@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюры для дочерней заметки SmartArt в Aspose.Slides
 
 ## Введение
@@ -70,11 +64,3 @@ A: Да, вы можете получить временную лицензию 
 А: Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) взаимодействовать с сообществом, задавать вопросы и находить решения.
 ### В: Могу ли я приобрести Aspose.Slides для .NET?
 A: Конечно! Изучите варианты покупки [здесь](https://purchase.aspose.com/buy) чтобы раскрыть весь потенциал Aspose.Slides в ваших проектах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

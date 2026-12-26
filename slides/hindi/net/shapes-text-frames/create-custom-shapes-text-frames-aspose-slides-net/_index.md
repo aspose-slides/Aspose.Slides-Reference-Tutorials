@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में आकृतियाँ और टेक्स्ट फ़्रेम कैसे बनाएँ और अनुकूलित करें
 
 ## परिचय
@@ -140,11 +135,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
    
 2. **परिवर्तन करने के बाद मैं प्रस्तुति को कैसे सहेजूँ?**
    - `presentation.Save("filename.pptx\ का उपयोग करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

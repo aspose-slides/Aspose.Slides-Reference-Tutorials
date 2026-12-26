@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握文件屬性管理
 
 ## 介紹
@@ -161,11 +156,3 @@ A5：訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 尋求社區�
 - **臨時執照：** [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握 Aspose.Slides for Python 的旅程，徹底改變您處理 PowerPoint 簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

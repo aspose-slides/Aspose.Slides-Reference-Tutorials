@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg animálása betűnként PowerPointban az Aspose.Slides for .NET segítségével
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatókban programozottan létrehozható speciális animációkhoz. Ez a példa bemutatja, hogyan hozhat létre szöveges animációkat, amelyek betűről betűre jelenítik meg a szöveget, testreszabható időzítéssel az egyes betűk megjelenése között.
@@ -19,11 +13,6 @@ Ezzel a megközelítéssel lebilincselő prezentációkat hozhatsz létre, ahol 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítse az Aspose.Slides .NET-hez készült verzióját a NuGet csomagkezelőn keresztül:
@@ -42,11 +31,3 @@ Ezzel a megközelítéssel lebilincselő prezentációkat hozhatsz létre, ahol 
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

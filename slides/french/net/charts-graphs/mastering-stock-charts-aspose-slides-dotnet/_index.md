@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les graphiques boursiers dans Aspose.Slides .NET : un guide complet
 
 ## Introduction
@@ -187,11 +182,3 @@ Maîtriser les graphiques boursiers avec Aspose.Slides .NET vous permet de crée
 - « Aspose.Slides .NET »
 - « création de graphiques boursiers »
 - « Visualisation des rapports financiers »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

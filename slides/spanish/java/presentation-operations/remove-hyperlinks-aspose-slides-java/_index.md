@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar hipervínculos de una presentación de PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -169,11 +164,3 @@ A5: Sí, puedes recorrer directorios y aplicar la misma lógica a cada archivo m
 - **Foro de soporte:** Únase a las discusiones y obtenga ayuda en [Foros de Aspose](https://forum.aspose.com/c/slides/11).
 
 Implementar Aspose.Slides para gestionar archivos de PowerPoint puede mejorar significativamente tus capacidades de gestión de documentos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

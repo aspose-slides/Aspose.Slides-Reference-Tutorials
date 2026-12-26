@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides 마스터하기: .NET에서 SmartArt 노드 접근
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션을 로드하고 탐색
 - **지원하다**: [슬라이드를 위한 Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET의 힘을 빌려 프레젠테이션 자동화 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

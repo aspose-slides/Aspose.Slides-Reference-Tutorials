@@ -72,11 +72,6 @@ url: /hi/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint से इमेज क्रॉप हटाएँ Aspose.Slides for Java के साथ – बैच प्रोसेसिंग के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -355,12 +350,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [PowerPoint में शैप्स को समायोजित करना Aspose.Slides for Java का उपयोग करके: एक व्यापक गाइड](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Batch Process PowerPoint Java - Tutorials for Aspose.Slides](/slides/java/batch-processing/)
 - [PowerPoint में शैप क्लोनिंग को ऑटोमेट करना Aspose.Slides Java के साथ: एक व्यापक गाइड](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

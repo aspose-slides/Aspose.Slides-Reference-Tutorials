@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić język w kształtach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 świecie prezentacji cyfrowych zapewnienie dostępności i poprawnego formatowania treści w różnych językach może być wyzwaniem. Dzięki Aspose.Slides for .NET możesz bez wysiłku ustawić atrybuty języka dla tekstu w kształtach na slajdach programu PowerPoint. Ta funkcja jest szczególnie przydatna podczas przygotowywania dokumentów wielojęzycznych lub zapewniania spójności w globalnej komunikacji.
@@ -108,11 +103,3 @@ Na koniec zapisz prezentację w określonej ścieżce:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

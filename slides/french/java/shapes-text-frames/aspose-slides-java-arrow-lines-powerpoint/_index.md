@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des flèches dans PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -178,11 +173,3 @@ Aspose.Slides Java offre de nombreuses possibilités d'intégration de fonctionn
 1. **Gestion de projet :** Générez automatiquement des chronologies et des dépendances de tâches avec des flèches directionnelles pour visualiser la progression.
 2. **Outils pédagogiques :** Créez des diagrammes interactifs qui aident à expliquer des concepts complexes avec des chemins clairs indiqués par des flèches.
 3. **Rapports d'activité :** Améliorez les organigrammes et les cartes de processus dans les rapports à l'aide de lignes fléchées personnalisables pour plus de clarté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

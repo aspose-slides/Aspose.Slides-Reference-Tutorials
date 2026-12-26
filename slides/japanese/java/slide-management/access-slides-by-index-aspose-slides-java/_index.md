@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaでインデックスを使ってスライドにアクセスする: Aspose.Slidesを使った完全ガイド
 
 ## Aspose.Slides を使用して Java でインデックスでスライドにアクセスする方法
@@ -153,11 +148,3 @@ try {
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Java を使い始め、プログラムによるプレゼンテーション管理のパワーを活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

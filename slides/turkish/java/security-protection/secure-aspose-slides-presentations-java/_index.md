@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Kullanarak Aspose.Slides Sunularını Yazma Korumasıyla Nasıl Güvence Altına Alırsınız
 
 Java'daki güçlü Aspose.Slides kütüphanesini kullanarak sunumlarınızı güvence altına almaya yönelik bu kapsamlı kılavuza hoş geldiniz! Bugün, dizinleri ayarlama, sunum nesnelerini örnekleme, yazma koruması parolaları uygulama ve sunumlarınızı güvenli bir şekilde kaydetme konularını ele alacağız. İster deneyimli bir geliştirici olun, ister yeni başlıyor olun, bu eğitim sunumlarınızdaki hassas bilgileri korumak için size temel beceriler kazandıracaktır.
@@ -170,11 +165,3 @@ A5: Dizinin var olduğundan ve yazma izinlerinizin olduğundan emin olun. Ayrıc
 - **Lisans Satın Al**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Slides Ücretsiz Denemeler](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

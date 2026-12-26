@@ -7,14 +7,7 @@ weight: 13
 url: /java/data-manipulation/manage-properties-charts-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Properties Charts in Java Slides
-
 
 ## Introduction to Managing Properties and Charts in Java Slides using Aspose.Slides
 
@@ -206,11 +199,3 @@ To set a different rotation angle for the X and Y axes, use `chart.getRotation3D
 ### What other 3D properties can I customize?
 
 You can explore other 3D properties of the chart, such as depth, perspective, and lighting, by referring to the Aspose.Slides documentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

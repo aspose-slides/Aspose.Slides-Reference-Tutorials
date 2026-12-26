@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di presentazioni master in Java utilizzando Aspose.Slides: una guida completa
 
 **Crea, personalizza e salva presentazioni senza problemi utilizzando Aspose.Slides per Java**
@@ -247,11 +242,3 @@ Per prestazioni ottimali, tenere presente quanto segue:
 - Ottimizza la resa delle forme e del testo per le presentazioni di grandi dimensioni.
 
 Assicurarsi che tutto il codice venga testato in ambienti diversi per verificarne la compatibilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

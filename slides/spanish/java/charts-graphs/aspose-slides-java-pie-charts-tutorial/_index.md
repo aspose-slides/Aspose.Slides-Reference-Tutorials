@@ -48,11 +48,6 @@ url: /es/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de gráficos de pastel con Aspose.Slides para Java: Un tutorial completo
 
 ## Introducción
@@ -281,17 +276,8 @@ A: Absolutely—Aspose.Slides for Java is platform‑independent and works on an
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo crear gráficos de pastel en presentaciones Java usando Aspose.Slides: Guía completa](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Domina los gráficos de pastel en Java usando Aspose.Slides: Guía completa](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Rotar textos de gráficos en Java con Aspose.Slides: Guía completa](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

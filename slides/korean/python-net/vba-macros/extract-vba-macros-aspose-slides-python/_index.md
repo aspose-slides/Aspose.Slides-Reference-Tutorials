@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 VBA 매크로를 추출하는 방법
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - **라이센스 구매**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [체험판 다운로드](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

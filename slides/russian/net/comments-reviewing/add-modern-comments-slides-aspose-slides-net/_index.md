@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять современные комментарии к слайдам с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -164,11 +159,3 @@ pres.Save(Path.Combine(outputDir, "UpdatedPresentation.pptx"), SaveFormat.Pptx);
 - [Поддержка и форумы](https://forum.aspose.com/c/slides/11)
 
 Освоив эти приемы, вы сможете значительно улучшить свои презентации PowerPoint с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

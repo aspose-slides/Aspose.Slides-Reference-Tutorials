@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 簡報中向 GeometryShape 新增線段
 
 此範例示範如何使用 Aspose.Slides for .NET 存取和修改 PowerPoint 簡報中形狀的幾何路徑。透過為矩形新增自訂線段，您可以建立標準形狀類型無法提供的更複雜的幾何圖形。此技術對於在簡報中建立自訂圖表、流程圖和其他視覺元素很有用。
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -53,11 +41,3 @@
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
 - [下載免費試用版](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

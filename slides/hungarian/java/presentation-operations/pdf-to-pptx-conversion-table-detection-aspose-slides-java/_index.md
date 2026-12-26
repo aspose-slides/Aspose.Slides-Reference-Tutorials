@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-ből PPTX-be konvertálás egyszerű, táblázatészleléssel és Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Abszolút! Az Aspose.Slides Java-ban a szerveroldalon használható a felhaszná
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PDF-konvertálás elsajátításának útját az Aspose.Slides Java-verziójával, és hozza ki dokumentumai teljes potenciálját PowerPoint-bemutatókban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

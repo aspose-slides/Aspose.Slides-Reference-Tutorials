@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एम्बेडेड छवियों के साथ HTML प्रस्तुति को परिवर्तित करें
-
 
 आज की डिजिटल दुनिया में, PowerPoint प्रस्तुतियों को HTML में बदलने की आवश्यकता लगातार महत्वपूर्ण होती जा रही है। चाहे वह ऑनलाइन सामग्री साझा करने के लिए हो या वेब-आधारित प्रस्तुतियाँ बनाने के लिए, अपनी PowerPoint फ़ाइलों को HTML में बदलने की क्षमता एक मूल्यवान संपत्ति हो सकती है। Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको ऐसे रूपांतरणों को सहजता से करने की अनुमति देती है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके एम्बेडेड छवियों के साथ HTML प्रस्तुति को बदलने की प्रक्रिया से अवगत कराएँगे।
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET एनिमेशन सहित विभिन्न 
 
 ### मैं Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों को अन्य किन प्रारूपों में परिवर्तित कर सकता हूँ?
 Aspose.Slides for .NET विभिन्न प्रारूपों में रूपांतरण का समर्थन करता है, जिसमें PDF, चित्र, और बहुत कुछ शामिल है। समर्थित प्रारूपों की विस्तृत सूची के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

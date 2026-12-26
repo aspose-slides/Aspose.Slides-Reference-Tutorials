@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione di Java PowerPoint: estrarre i dati di forma smussata con Aspose.Slides
 
 ## Introduzione
@@ -31,7 +26,6 @@ Passiamo ora ai prerequisiti necessari prima di addentrarci nei dettagli dell'im
 Per implementare questa funzionalità, avrai bisogno di:
 - **Aspose.Slides per Java**: Una potente libreria progettata specificamente per la gestione dei file PowerPoint. La versione utilizzata in questo tutorial è `25.4` con un `jdk16` classificatore.
   
-
 ### Requisiti di configurazione dell'ambiente
 
 Assicurati di avere la seguente configurazione sul tuo computer:
@@ -190,11 +184,3 @@ R: Sebbene potenti, alcuni effetti complessi o animazioni personalizzate potrebb
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'te Pisagor Teoremi Denklemleri Nasıl Oluşturulur
 
 ## giriiş
@@ -174,11 +169,3 @@ C: Ücretsiz denemede filigran veya dosya boyutu kısıtlamaları olabilir; ayr�
 - **Ücretsiz Deneme:** [Ücretsiz Denemeyi İndirin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

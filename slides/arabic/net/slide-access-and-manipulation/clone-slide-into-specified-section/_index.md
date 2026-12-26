@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار الشريحة في القسم المخصص لها ضمن العرض التقديمي
-
 
 في عالم العروض التقديمية الديناميكية، يُعد Aspose.Slides for .NET أداةً موثوقةً للمطورين. سواءً كنت تُنشئ عروض شرائح آسرة أو تُؤتمت معالجة الشرائح، يُوفر Aspose.Slides for .NET منصةً قويةً لتبسيط مشاريع عروضك التقديمية. في هذا البرنامج التعليمي، سنتعمق في عملية نسخ الشرائح ضمن قسم مُحدد من العرض التقديمي. سيساعدك هذا الدليل المُفصّل خطوة بخطوة على فهم المتطلبات الأساسية، واستيراد مساحات الأسماء، وإتقان العملية.
 
@@ -117,11 +110,3 @@ presentation.Slides.AddClone(presentation.Slides[0], section2);
 ### 5. أين يمكنني طلب المساعدة والدعم لـ Aspose.Slides لـ .NET؟
 
 لأي أسئلة أو مشكلات، يمكنك زيارة [منتدى دعم Aspose.Slides لـ .NET](https://forum.aspose.com/)يمكن للمجتمع والخبراء هناك مساعدتك في استفساراتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

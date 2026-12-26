@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzések renderelése PowerPointban
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Igen, a PNG mellett más, a Java ImageIO osztálya által támogatott képformá
 Igen, az Aspose.Slides segítségével megjegyzéseket rendelhet a képekhez a PowerPoint alkalmazás megnyitása nélkül.
 ### Van mód arra, hogy a megjegyzéseket közvetlenül egy PDF dokumentumba lehessen beilleszteni?
 Igen, az Aspose.Slides funkciói lehetővé teszik a megjegyzések közvetlen PDF-dokumentumokba való renderelését, lehetővé téve a dokumentumkezelési munkafolyamatba való zökkenőmentes integrációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

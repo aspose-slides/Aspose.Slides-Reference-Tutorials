@@ -46,11 +46,6 @@ url: /hu/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose szórt diagram testreszabása Java-ban
 
 Ebben az útmutatóban megtudja, **hogyan testreszabja a diagramot** — különösen egy szórt diagramot — a hatékony Aspose.Slides for Java könyvtár segítségével. Végigvezetünk a projekt beállításán, egy szórt diagram létrehozásán, a sorozattípusok és jelölők finomhangolásán, majd a prezentáció mentésén. A végére képes lesz programozottan professzionális megjelenésű szórt diagramokat generálni, és minden vizuális részletet a márkájához vagy a jelentési igényekhez igazítani.
@@ -230,17 +225,8 @@ A: Az Aspose.Slides támogatja az animációs hatásokat. Használja a `chart.ge
 **Tesztelve ezzel:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [PowerPoint diagramok létrehozása és testreszabása Java-ban az Aspose.Slides használatával](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Hogyan hozzunk létre buborék diagramot PowerPointban az Aspose.Slides for Java segítségével (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Diagramok létrehozása és testreszabása trendvonalakkal az Aspose.Slides for Java-ban](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

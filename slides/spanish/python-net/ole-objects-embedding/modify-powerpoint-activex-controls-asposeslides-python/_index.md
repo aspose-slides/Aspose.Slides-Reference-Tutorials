@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Python: Modificación de controles ActiveX de PowerPoint
 
 En el dinámico panorama digital actual, personalizar las presentaciones de Microsoft PowerPoint es esencial para crear contenido atractivo. Ya sea que esté desarrollando módulos de capacitación interactivos o mejorando presentaciones empresariales con funciones de entrada de usuario, modificar los controles ActiveX de PowerPoint puede mejorar significativamente la funcionalidad de su presentación. Este tutorial explora el uso de Aspose.Slides para Python para cambiar el texto de los cuadros de texto y los títulos de los botones, sustituir imágenes, reposicionar o eliminar controles ActiveX de las diapositivas.
@@ -191,11 +186,3 @@ Siguiendo esta guía, podrá modificar eficazmente los controles ActiveX de Powe
 - "Aspose.Slides para Python"
 - Cambiar el texto del cuadro de texto en PowerPoint
 - Sustituir imágenes en controles ActiveX
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

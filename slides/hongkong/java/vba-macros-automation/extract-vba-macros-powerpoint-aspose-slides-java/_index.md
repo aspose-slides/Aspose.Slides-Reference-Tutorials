@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 從 PowerPoint 擷取 VBA 宏
 
 ## 介紹
@@ -178,11 +173,3 @@ A5：是的，Aspose.Slides 支援各種格式，並且可以與舊的 PowerPoin
 - **免費試用**： [免費試用 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [取得 Aspose.Slides 的臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

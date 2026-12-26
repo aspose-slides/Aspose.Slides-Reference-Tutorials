@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera text från presentationer med Aspose.Slides för Java: En omfattande guide
 
 ## Introduktion
@@ -197,11 +192,3 @@ A5: Det här läget avgör om extraherad text behåller sin layout (`Arranged`) 
 - **Ladda ner**: [Aspose.Slides för Java-versioner](https://releases.aspose.com/slides/java/)
 - **Köplicens**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Starta en gratis provperiod](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

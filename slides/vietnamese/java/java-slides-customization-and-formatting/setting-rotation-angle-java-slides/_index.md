@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập góc quay trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Góc quay trong Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java cung cấp nhiều tùy chọn định dạng cho tiêu �
 ### Có thể tạo hiệu ứng xoay văn bản trong tiêu đề trục biểu đồ không?
 
 Có, bạn có thể thêm hiệu ứng hoạt hình vào các thành phần văn bản, bao gồm tiêu đề trục biểu đồ, bằng cách sử dụng Aspose.Slides for Java. Tham khảo tài liệu để biết thông tin về cách thêm hoạt hình vào bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

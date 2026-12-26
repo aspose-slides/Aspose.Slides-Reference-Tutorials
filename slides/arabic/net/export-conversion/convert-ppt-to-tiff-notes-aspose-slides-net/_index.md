@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PowerPoint PPT إلى TIFF مع الملاحظات باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -141,11 +136,3 @@ pres.Save(outputDir + "/TestNotes_out.tiff", SaveFormat.Tiff, opts);
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإدارة وتوزيع العروض التقديمية بكفاءة باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

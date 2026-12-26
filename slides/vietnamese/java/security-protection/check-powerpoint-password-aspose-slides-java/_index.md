@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xác minh mật khẩu PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Sẵn sàng triển khai chưa? Hãy xem mã và xem nó hoạt động!
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã có kiến thức và nguồn lực, hãy thử triển khai giải pháp này vào các dự án Java của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

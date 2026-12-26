@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en "Fly"-animationseffekt till stycken med hjälp av Aspose.Slides .NET
 ## Introduktion
 Att skapa engagerande presentationer är avgörande oavsett om du presenterar en idé eller håller ett huvudtal. Ett sätt att fängsla din publik är att använda dynamiska animationer, som "Fly"-effekten i PowerPoint. Den här handledningen guidar dig genom att lägga till den här animationen i specifika stycken i dina bilder med Aspose.Slides för .NET.
@@ -126,11 +121,3 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg dessa resurser
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att fördjupa din förståelse och maximera potentialen hos Aspose.Slides i dina projekt. Lycka till med animeringen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

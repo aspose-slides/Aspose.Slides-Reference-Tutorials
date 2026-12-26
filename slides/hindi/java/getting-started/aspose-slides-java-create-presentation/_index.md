@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में मास्टर प्रेजेंटेशन निर्माण: स्लाइड्स जोड़ने और अनुकूलित करने के लिए Aspose.Slides ट्यूटोरियल
 
 पेशेवर प्रस्तुतियाँ बनाना चुनौतीपूर्ण हो सकता है, लेकिन Aspose.Slides for Java जैसे सही टूल के साथ, यह सहज हो जाता है। यह गाइड स्लाइड्स जोड़ने, बैकग्राउंड को कस्टमाइज़ करने, टेक्स्ट बॉक्स डालने, ज़ूम फ़्रेम लगाने और अपने काम को कुशलतापूर्वक सहेजने के बारे में बताती है।
@@ -235,11 +230,3 @@ Aspose.Slides for Java बहुमुखी है और इसका उप�
 
 ## निष्कर्ष
 इस गाइड का पालन करके, आप प्रस्तुति निर्माण को सुव्यवस्थित करने के लिए जावा के लिए Aspose.Slides का प्रभावी ढंग से उपयोग कर सकते हैं। चाहे स्लाइड जोड़ना हो, लेआउट को कस्टमाइज़ करना हो या बड़े सिस्टम में एकीकृत करना हो, ये तकनीक उत्पादकता बढ़ाती हैं और पेशेवर परिणाम सुनिश्चित करती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

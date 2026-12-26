@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálja a megadott diát PDF-be Java Slides-ben
-
 
 ## Bevezetés a megadott dia PDF-be konvertálásához Java Slides programban
 
@@ -115,11 +108,3 @@ A konvertált PDF megjelenését testreszabhatja a prezentáció dia tartalmána
 ### Hol találok további példákat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációt és kódpéldákat az Aspose.Slides for Java dokumentációs oldalán találsz. [itt](https://reference.aspose.com/slides/java/)További funkciókért és használati esetekért tekintse meg a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

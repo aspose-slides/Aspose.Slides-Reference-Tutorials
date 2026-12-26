@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 상자-수염 차트를 만드는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Slides는 PowerPoint 파일(PPT/PPTX)과 ODP, PDF와 같은 다른 프레
 - **구입:** [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [무료 임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

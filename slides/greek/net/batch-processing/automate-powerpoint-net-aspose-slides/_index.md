@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον αυτοματισμό .NET PowerPoint: Φόρτωση και δημιουργία κίνησης με το Aspose.Slides
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ A5: Εξερευνήστε το επίσημο [Τεκμηρίωση Aspose.Slid
 - **Υποστήριξη**: [Φόρουμ Aspose για διαφάνειες](https://forum.aspose.com/c/slides/11)
 
 Καλή αυτοματοποίηση! Εξερευνήστε τις δυνατότητες με το Aspose.Slides και ζωντανέψτε τις παρουσιάσεις σας μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

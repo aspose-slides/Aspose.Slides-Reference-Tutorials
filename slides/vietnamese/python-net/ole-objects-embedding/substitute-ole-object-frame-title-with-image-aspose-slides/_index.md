@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay thế tiêu đề khung đối tượng OLE bằng hình ảnh trong PowerPoint bằng Aspose.Slides cho Python
 
 Bạn có muốn cải thiện bài thuyết trình PowerPoint của mình bằng cách tích hợp nội dung động không? Với Aspose.Slides for Python, bạn có thể dễ dàng thay thế tiêu đề của khung đối tượng OLE bằng hình ảnh. Hướng dẫn này sẽ hướng dẫn bạn sử dụng tính năng này, giới thiệu cách nó có thể biến đổi khả năng thuyết trình của bạn.
@@ -157,11 +152,3 @@ A: Bản dùng thử miễn phí có thể có hạn chế về cách sử dụn
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

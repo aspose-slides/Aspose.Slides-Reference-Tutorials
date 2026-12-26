@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δυναμικά γραφήματα φυσαλίδων σε .NET με Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **Φόρουμ Υποστήριξης**: [Γίνετε μέλος της κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Βουτήξτε στη δημιουργία δυναμικών γραφημάτων με το Aspose.Slides και ξεκλειδώστε νέες δυνατότητες στην οπτικοποίηση δεδομένων σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

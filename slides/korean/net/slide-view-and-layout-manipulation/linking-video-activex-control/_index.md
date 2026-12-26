@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 ActiveX 컨트롤을 통해 비디오 연결
 
 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 ActiveX 컨트롤을 통해 비디오 연결
@@ -88,11 +82,3 @@ ActiveX 컨트롤 프레임의 크기와 위치는 매개변수를 사용하여 
 이 가이드에 설명된 단계를 따르면 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 ActiveX 컨트롤을 통해 비디오를 쉽게 연결할 수 있습니다. 이 기능을 사용하면 멀티미디어 콘텐츠를 원활하게 통합하는 매력적이고 인터랙티브한 프레젠테이션을 만들 수 있습니다.
 
 자세한 내용과 고급 옵션은 다음을 참조하세요. [.NET용 Aspose.Slides 설명서](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

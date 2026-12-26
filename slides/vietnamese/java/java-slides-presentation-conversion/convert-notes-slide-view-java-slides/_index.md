@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi chế độ xem Slide Notes trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi chế độ xem Slide Notes trong Java Slides bằng Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides được thiết kế để hoạt động với nhiều định d
 ### Tôi có thể tìm thêm các ví dụ về mã và hướng dẫn cho Aspose.Slides for Java ở đâu?
 
 Bạn có thể tìm thấy rất nhiều ví dụ về mã và hướng dẫn trong [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/). Khám phá tài liệu để tìm hiểu thêm về khả năng của thư viện mạnh mẽ này.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

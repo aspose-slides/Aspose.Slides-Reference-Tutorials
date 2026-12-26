@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание потрясающих PowerPoint Word Art с помощью Aspose.Slides для Python: пошаговое руководство
 
 В сегодняшнюю цифровую эпоху создание визуально привлекательных презентаций имеет решающее значение для того, чтобы выделиться. Независимо от того, являетесь ли вы профессионалом в бизнесе, преподавателем или творческим энтузиастом, мастерство в дизайне презентаций может усилить ваше сообщение. В этом руководстве показано, как создавать динамичные и стильные текстовые изображения PowerPoint с помощью Aspose.Slides для Python, используя эту мощную библиотеку для добавления привлекательных текстовых эффектов.
@@ -202,11 +197,3 @@ A: Да, вы можете настраивать 3D-эффекты для от�
 
 **В: Можно ли изменить цвет эффекта тени?**
 A: Конечно! Настройте цвет тени с помощью `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

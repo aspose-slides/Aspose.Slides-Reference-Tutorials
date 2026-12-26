@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-renderingstekniker
-
 
 ## Introduktion
 
@@ -46,11 +39,3 @@ Lär dig hur du skapar fantastiska 3D-renderingar i PowerPoint med Aspose.Slides
 Lär dig hur du enkelt renderar emojis i PowerPoint-presentationer med Aspose.Slides för Java. Förbättra engagemanget med uttrycksfulla visuella element.
 ### [Renderingsalternativ i PowerPoint](./render-options-powerpoint/)
 Lär dig hur du manipulerar renderingsalternativ i PowerPoint-presentationer med Aspose.Slides för Java. Anpassa dina bilder för optimal visuell effekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

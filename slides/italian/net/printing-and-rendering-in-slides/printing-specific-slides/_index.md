@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa diapositive di presentazione con Aspose.Slides in .NET
 
 ## Introduzione
@@ -67,11 +61,3 @@ A: Visita Aspose.Slides [forum di supporto](https://forum.aspose.com/c/slides/11
 A: Assolutamente! Puoi scaricare una versione di prova gratuita. [Qui](https://releases.aspose.com/).
 ### D: Come posso acquistare Aspose.Slides per .NET?
 A: Puoi acquistare la biblioteca [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

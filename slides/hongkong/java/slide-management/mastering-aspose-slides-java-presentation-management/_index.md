@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：管理與最佳化 PowerPoint 簡報
 
 ## 介紹
@@ -213,11 +208,3 @@ try {
 
 1. **Q：使用 Aspose.Slides 時如何處理異常？**
    - 答：使用 try-catch-finally 區塊來管理例外狀況並確保正確處理資源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

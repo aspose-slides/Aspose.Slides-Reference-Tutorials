@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Animasyonları ve Geçişleri Eğitimleri
 
 Python geliştiricileri için Aspose.Slides animasyon eğitimlerimizle dinamik sunumlar oluşturmayı öğrenin. Bu ayrıntılı kılavuzlar, slayt geçişleri ekleme, öğe animasyonları uygulama, zamanlama ve efektleri yapılandırma ve etkileşimli dizileri programatik olarak oluşturma konusunda size yol gösterir. Her eğitim, içerik sunumunu ve izleyici katılımını geliştiren profesyonel animasyon efektleriyle ilgi çekici sunumların nasıl oluşturulacağını gösteren pratik Python kod örnekleri içerir.
@@ -92,11 +87,3 @@ Aspose.Slides for Python ile PowerPoint'te animasyon sonrası efektleri kusursuz
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

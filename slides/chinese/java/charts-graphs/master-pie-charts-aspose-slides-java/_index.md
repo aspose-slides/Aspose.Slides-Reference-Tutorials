@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 饼图
 
 ## 介绍
@@ -181,11 +176,3 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 - **购买**：通过以下方式获取许可证 [Aspose 购买页面](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：从免费试用开始或申请临时许可证以延长使用期限。
 - **支持**：在 Aspose 论坛上寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

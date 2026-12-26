@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el jegyzeteket az összes diáról az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Készen áll a kipróbálásra? A hatékonyság növelése érdekében alkalmazz
 - **Vásárlás**Kereskedelmi engedélyért látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Kezdje egy próbaverzióval a funkciók kiértékeléséhez itt: [Aspose Slides kiadások](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**Szerezzen be egy ingyenes ideiglenes jogosítványt a következőtől: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

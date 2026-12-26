@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta diagrambild i Java Slides
-
 
 ## Introduktion till att hämta diagrambild i Java-presentationer
 
@@ -100,11 +93,3 @@ Ja, Aspose.Slides för Java kan användas för kommersiella ändamål. Det erbju
 ### Kan jag spara diagrambilden i ett annat format?
 
 Visst! Du kan spara diagrambilden i olika format, till exempel JPEG eller GIF, genom att ange lämplig filändelse i `ImageIO.write` metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

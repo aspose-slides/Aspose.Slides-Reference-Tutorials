@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere e personalizzare grafici a torta in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -207,11 +202,3 @@ Per approfondire ulteriormente, prova ad integrare fonti di dati dinamiche o ad 
 - "Aspose.Slides per Python"
 - "Grafico a torta di PowerPoint"
 - "automatizzare i grafici di PowerPoint con Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

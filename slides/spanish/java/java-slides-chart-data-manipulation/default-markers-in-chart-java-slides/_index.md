@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcadores predeterminados en gráficos en diapositivas de Java
-
 
 ## Introducción a los marcadores predeterminados en gráficos de diapositivas de Java
 
@@ -150,11 +143,3 @@ Para modificar los colores del gráfico, puede utilizar el `IChartSeriesFormat` 
 ### ¿Puedo agregar etiquetas a los puntos de datos?
 
 Sí, puede agregar etiquetas a los puntos de datos utilizando el `IDataPoint.getLabel()` método y personalizarlos según sea necesario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση emoji στο PowerPoint
 
 ## Εισαγωγή
@@ -60,11 +54,3 @@ pres.save(dataDir + "output.pdf", SaveFormat.Pdf);
 Ναι, το Aspose.Slides για Java είναι συμβατό με όλες τις εκδόσεις του PowerPoint, εξασφαλίζοντας απρόσκοπτη απόδοση των emoji σε διαφορετικές πλατφόρμες.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides για Java;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για Java από το [δικτυακός τόπος](https://releases.aspose.com/) για να εξερευνήσετε τα χαρακτηριστικά του πριν από την αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

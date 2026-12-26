@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοιχεία ελέγχου πολυμέσων παρουσίασης διαφανειών σε διαφάνειες Java
-
 
 ## Εισαγωγή στα στοιχεία ελέγχου πολυμέσων παρουσίασης διαφανειών σε διαφάνειες Java
 
@@ -116,11 +109,3 @@ try {
 ### Υπάρχει τρόπος να προσθέσω υπότιτλους ή λεζάντες σε βίντεο σε Java Slides;
 
 Ναι, μπορείτε να προσθέσετε υπότιτλους ή λεζάντες σε βίντεο σε διαφάνειες Java προσθέτοντας πλαίσια κειμένου ή σχήματα στη διαφάνεια που περιέχει το βίντεο. Στη συνέχεια, μπορείτε να συγχρονίσετε το κείμενο με την αναπαραγωγή του βίντεο χρησιμοποιώντας τις ρυθμίσεις χρονισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

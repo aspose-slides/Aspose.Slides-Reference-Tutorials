@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare layout di diapositiva personalizzati con Aspose.Slides per Python: una guida passo passo
 
 ## Introduzione
@@ -204,11 +199,3 @@ In questa guida, abbiamo esplorato la creazione di layout di diapositive persona
 - **Prova gratuita:** [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

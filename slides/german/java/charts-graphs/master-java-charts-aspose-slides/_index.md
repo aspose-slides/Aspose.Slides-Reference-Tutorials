@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammerstellung und -verwaltung in Java-Präsentationen mit Aspose.Slides meistern
 
 **Einführung**
@@ -200,11 +195,3 @@ A4: Verwenden Sie effiziente Datenstrukturen, minimieren Sie die Erstellung unn�
 
 **F5: Wo finde ich weitere Beispiele für die Verwendung von Aspose.Slides für Java?**
 A5: Die [Aspose-Dokumentation](https://reference.aspose.com/slides/java) bietet umfassende Anleitungen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

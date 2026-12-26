@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapsamlı Kılavuz: Java'da Aspose.Slides Kullanarak PowerPoint'i SWF'ye Dönüştürme
 
 ## giriiş
@@ -175,11 +170,3 @@ C5: Kesinlikle! Aspose.Slides, PDF, resim formatları ve daha fazlası dahil olm
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle başlayın [Burada](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: Genişletilmiş değerlendirme için bir tane edinin [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmaya katılın [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

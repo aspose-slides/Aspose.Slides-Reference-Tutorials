@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter imagem de gráfico em slides Java
-
 
 ## Introdução à obtenção de imagens de gráficos em slides Java
 
@@ -100,11 +93,3 @@ Sim, o Aspose.Slides para Java pode ser usado para fins comerciais. Ele oferece 
 ### Posso salvar a imagem do gráfico em um formato diferente?
 
 Claro! Você pode salvar a imagem do gráfico em vários formatos, como JPEG ou GIF, especificando a extensão de arquivo apropriada no `ImageIO.write` método.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

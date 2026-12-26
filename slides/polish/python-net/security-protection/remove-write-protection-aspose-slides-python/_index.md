@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usuń ochronę przed zapisem z programu PowerPoint za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -147,11 +142,3 @@ Posiadasz teraz umiejętności obsługi ochrony przed zapisem w plikach PowerPoi
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Uzyskaj pomoc na temat [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

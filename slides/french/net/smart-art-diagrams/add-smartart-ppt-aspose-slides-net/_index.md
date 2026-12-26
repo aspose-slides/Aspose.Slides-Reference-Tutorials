@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des éléments SmartArt à PowerPoint avec Aspose.Slides pour .NET
 Exploitez la puissance des présentations professionnelles sans effort avec Aspose.Slides pour .NET ! Ce tutoriel complet vous guidera dans la création d'une présentation PowerPoint et l'agrémentera d'images SmartArt attrayantes grâce à la bibliothèque Aspose.Slides. Que vous soyez un développeur expérimenté ou un novice en programmation C#, ce guide étape par étape vous aidera à intégrer SmartArt en toute simplicité à vos présentations.
 
@@ -178,11 +173,3 @@ Dans ce tutoriel, vous avez appris à créer une présentation, à ajouter des g
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [Paquet NuGet Aspose.Slides](https://www.nuget.org/packages/Aspose.Slides.NET/) 
 - [Informations sur la licence Aspose](https://purchase.aspose.com/buy),
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

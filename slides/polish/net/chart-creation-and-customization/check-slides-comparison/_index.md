@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Porównaj slajdy w prezentacji
-
 
 ## Wprowadzenie do porównywania slajdów w prezentacji
 
@@ -151,11 +144,3 @@ Raporty porównawcze można eksportować do formatów PDF, DOCX i HTML, co ułat
 ### Czy istnieją jakieś sprawdzone metody optymalizacji wydajności porównywania prezentacji?
 
 Tak, wdrażanie wydajnych algorytmów i zarządzanie wykorzystaniem pamięci są kluczem do optymalizacji wydajności porównywania prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Formülleri Hesapla
-
 
 ## Aspose.Slides kullanarak Java Slaytlarında Formül Hesaplamaya Giriş
 
@@ -122,12 +115,3 @@ Grafik veri hücreleri için değerleri şu şekilde ayarlayabilirsiniz: `setVal
 ### Çalışma kitabındaki formülleri nasıl hesaplarım?
 
 Bir çalışma kitabında formülleri kullanarak hesaplayabilirsiniz `calculateFormulas` yöntemi `IChartDataWorkbook` Aspose.Slides'da.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

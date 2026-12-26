@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عمود في مربعات النص باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -90,11 +84,3 @@ try {
 لا، لا يتطلب Aspose.Slides تثبيت Microsoft Office على الجهاز.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Slides لـ Java؟
 الوثائق التفصيلية متاحة [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

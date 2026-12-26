@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 레이더 차트 만들기
 
 ## 소개
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## 결론
 
 이 가이드를 따라 Aspose.Slides를 사용하여 Java로 레이더 차트를 만들고 사용자 지정하는 방법을 알아보았습니다. 이 강력한 라이브러리는 애플리케이션 내에서 광범위한 사용자 지정 및 통합을 지원하므로 프레젠테이션 기능을 향상시키고자 하는 개발자에게 탁월한 선택입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

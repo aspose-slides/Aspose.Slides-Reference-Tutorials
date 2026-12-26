@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare un riempimento sfumato alle forme utilizzando Aspose.Slides Java
 Creare presentazioni visivamente accattivanti è essenziale, sia che si tratti di presentare un'idea o di presentare il proprio lavoro. Un modo per migliorare le diapositive di PowerPoint è applicare riempimenti sfumati alle forme. In questo tutorial, approfondiremo come utilizzare la libreria Aspose.Slides per Java per applicare un sorprendente riempimento sfumato a una forma ellittica in una presentazione di PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Raggiungere attraverso il [Forum di supporto Aspose](https://forum.aspose.co
 - **Documentazione:** Scopri di più sulle funzionalità di Aspose.Slides su [Documentazione di Aspose](https://reference.aspose.com/slides/java/).
 - **Scaricamento:** Ottieni l'ultima versione da [Comunicati stampa](https://releases.aspose.com/slides/java/).
 - **Acquista una licenza:** Acquista una licenza per uso commerciale su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear formas de grupo en PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET ofrece API completas para crear y manipular presentaciones de PowerPoint mediante programación. Este ejemplo muestra cómo crear una forma de grupo, añadir varias formas rectangulares, colocarlas correctamente, enmarcarlas y guardar la presentación. Las formas de grupo son esenciales para organizar formas relacionadas que deben manipularse como una sola unidad, lo que proporciona mayor estructura y control sobre los elementos de la presentación.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrucciones de instalación
 
@@ -59,11 +47,3 @@ Aspose.Slides para .NET ofrece API completas para crear y manipular presentacion
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir una presentación HTML con imágenes incrustadas
-
 
 En el mundo digital actual, la necesidad de convertir presentaciones de PowerPoint a HTML es cada vez más importante. Ya sea para compartir contenido en línea o crear presentaciones web, la posibilidad de convertir archivos de PowerPoint a HTML puede ser una herramienta muy valiosa. Aspose.Slides para .NET es una potente biblioteca que permite realizar estas conversiones sin problemas. En esta guía paso a paso, le guiaremos en el proceso de conversión de una presentación HTML con imágenes incrustadas utilizando Aspose.Slides para .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides para .NET admite la conversión de presentaciones con diversos ele
 
 ### ¿A qué otros formatos puedo convertir presentaciones de PowerPoint usando Aspose.Slides para .NET?
 Aspose.Slides para .NET admite la conversión a varios formatos, como PDF, imágenes y más. Consulte la documentación para obtener una lista completa de los formatos compatibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

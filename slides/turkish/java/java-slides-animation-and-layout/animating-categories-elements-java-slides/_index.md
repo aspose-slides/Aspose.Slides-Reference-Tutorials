@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Kategori Öğelerini Canlandırma
-
 
 ## Java Slaytlarında Kategori Öğelerini Canlandırmaya Giriş
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Son olarak, animasyonlu grafikle birlikte değiştirilmiş sunumu yeni bir dosyaya kaydedin. Değiştir `"AnimatingCategoriesElements_out.pptx"` İstediğiniz çıktı dosya adı ile.
 
-
 ## Java Slaytlarında Kategori Öğelerini Canlandırmak İçin Tam Kaynak Kodu
 ```java
 // Belgeler dizinine giden yol.
@@ -125,12 +117,3 @@ Evet, canlandırmak istediğiniz belirli grafik öğelerini hedeflemek için kod
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nasıl edinebilirim?
 
 Kapsamlı dokümantasyon ve ek kaynaklar için şu adresi ziyaret edin: [Java API Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)Ayrıca kütüphaneyi şu adresten de indirebilirsiniz: [Burada](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

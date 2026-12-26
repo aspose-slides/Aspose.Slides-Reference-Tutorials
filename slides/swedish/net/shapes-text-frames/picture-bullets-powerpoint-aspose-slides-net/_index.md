@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder bildpunkter i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -176,11 +171,3 @@ Du har lärt dig hur du förbättrar PowerPoint-presentationer med Aspose.Slides
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja implementera dessa tekniker och ta dina presentationsfärdigheter till nästa nivå med Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

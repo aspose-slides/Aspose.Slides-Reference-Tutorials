@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Java Knoten an bestimmten Positionen in SmartArt hinzu
 
 ## Einführung
@@ -78,11 +72,3 @@ Ja, Sie können das Erscheinungsbild von Knoten anpassen, einschließlich Größ
 Ja, Aspose.Slides bietet Bibliotheken für mehrere Programmiersprachen, darunter .NET und Python.
 ### Gibt es eine Testversion für Aspose.Slides?
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

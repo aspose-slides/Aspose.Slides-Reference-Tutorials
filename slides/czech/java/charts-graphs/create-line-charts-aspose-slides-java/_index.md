@@ -11,11 +11,6 @@ url: /cs/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření čárových grafů s výchozími značkami pomocí Aspose.Slides pro Java
 
 ## Úvod
@@ -213,11 +208,3 @@ Pro podrobnější informace prozkoumejte [oficiální dokumentaci](https://docs
 **Poslední aktualizace:** 2026-03-23  
 **Testováno s:** Aspose.Slides pro Java 25.4 (jdk16)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

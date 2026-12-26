@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de marcos de zoom en PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET permite a los desarrolladores crear presentaciones interactivas de PowerPoint con Marcos de Zoom, una potente función que permite a los usuarios navegar entre diapositivas con miniaturas visuales. Este ejemplo muestra cómo crear una presentación con varias diapositivas, personalizar sus fondos, añadir texto e implementar marcos de zoom con diferentes opciones de formato para mejorar la navegación y el atractivo visual.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar a través del Administrador de paquetes NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides para .NET permite a los desarrolladores crear presentaciones inter
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

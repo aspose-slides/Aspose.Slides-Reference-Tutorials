@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 .NET 中的圖表配置
 
 ## 介紹
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - “Aspose.Slides for .NET”
 - “.NET 中的圖表配置”
 - “Aspose.Slides圖表自訂”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

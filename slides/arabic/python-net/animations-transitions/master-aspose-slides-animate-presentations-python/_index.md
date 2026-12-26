@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides: تحريك عروض PowerPoint التقديمية في Python
 
 ## مقدمة
@@ -173,11 +168,3 @@ def get_paragraph_effects():
 ### الخطوات التالية
 - جرّب إضافة الرسوم المتحركة والتأثيرات إلى شرائحك.
 - استكشف المزيد من إمكانيات Aspose.Slides لتحسين العروض التقديمية الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

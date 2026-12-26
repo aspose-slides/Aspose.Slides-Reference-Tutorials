@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoofdtabel- en tekstopmaak in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -240,11 +235,3 @@ De volgende stappen zijn het experimenteren met verschillende tabelindelingen en
 
 2. **Kan ik tekst in vormen opmaken?**
    - Ja, u kunt tekst in verschillende vormen toevoegen en opmaken om belangrijke punten te benadrukken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

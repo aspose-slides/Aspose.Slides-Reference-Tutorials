@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία παρουσιάσεων PowerPoint με μορφοποιημένο κείμενο
 
 Το Aspose.Slides για .NET είναι ένα ισχυρό API που επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να μετατρέπουν παρουσιάσεις PowerPoint χωρίς να απαιτούν το Microsoft PowerPoint. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μια απλή παρουσίαση που περιέχει ένα ορθογώνιο σχήμα με μορφοποιημένες παραγράφους κειμένου.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -53,11 +42,3 @@
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
 - [Λήψη Δωρεάν Δοκιμής](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

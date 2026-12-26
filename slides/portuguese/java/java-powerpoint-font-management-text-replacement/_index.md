@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de fontes e substituição de texto do PowerPoint em Java
 
 ## Introdução
@@ -43,11 +37,3 @@ Gerencie facilmente fontes incorporadas em apresentações do PowerPoint em Java
 Substitua fontes facilmente em apresentações do PowerPoint usando Java com o Aspose.Slides. Siga nosso guia detalhado para um processo de transição de fontes perfeito.
 ### [Substituir texto no PowerPoint usando Java](./replace-text-powerpoint-java/)
 Aprenda a substituir texto em apresentações do PowerPoint usando o Aspose.Slides para Java. Siga este guia passo a passo para automatizar as atualizações da sua apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

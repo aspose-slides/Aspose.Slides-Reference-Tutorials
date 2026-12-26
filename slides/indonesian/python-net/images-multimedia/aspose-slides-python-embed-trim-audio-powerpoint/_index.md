@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan & Pangkas Audio di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -149,11 +144,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur tambahan Aspose.Slides sepe
   - Lisensi Sementara: [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang dinamis dan kaya multimedia dengan Aspose.Slides Python hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

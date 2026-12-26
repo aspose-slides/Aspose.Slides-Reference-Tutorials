@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าให้ข้อความพอดีอัตโนมัติใน Java PowerPoint
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Slides สำหรับ Java เป็น Java API ที่แข็�
 คุณสามารถค้นหาเอกสารรายละเอียดสำหรับ Aspose.Slides สำหรับ Java ได้ [ที่นี่](https://reference-aspose.com/slides/java/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 คุณสามารถรับการสนับสนุนจากชุมชนและมืออาชีพสำหรับ Aspose.Slides สำหรับ Java ได้จาก [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

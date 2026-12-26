@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animar texto por letra en PowerPoint con Aspose.Slides para .NET
 
 Aspose.Slides para .NET ofrece potentes funciones para crear animaciones avanzadas en presentaciones de PowerPoint mediante programación. Este ejemplo muestra cómo crear animaciones de texto que muestran el texto letra por letra con tiempos personalizables entre cada aparición.
@@ -19,11 +13,6 @@ Con este enfoque, puede crear presentaciones atractivas donde el texto aparece d
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar Aspose.Slides para .NET a través del Administrador de paquetes NuGet:
@@ -42,11 +31,3 @@ Con este enfoque, puede crear presentaciones atractivas donde el texto aparece d
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

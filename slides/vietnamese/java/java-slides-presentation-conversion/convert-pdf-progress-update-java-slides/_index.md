@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang PDF với Cập nhật tiến trình trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi PowerPoint sang PDF với Cập nhật Tiến trình trong Java Sử dụng Aspose.Slides cho Java
 
@@ -126,12 +119,3 @@ Có, Aspose.Slides for Java cung cấp chức năng mở rộng để làm việ
 ### Làm thế nào tôi có thể tùy chỉnh các tùy chọn chuyển đổi PDF?
 
 Bạn có thể tùy chỉnh các tùy chọn chuyển đổi PDF bằng cách sửa đổi `PdfOptions` đối tượng trước khi gọi `presentation.save` phương pháp. Điều này bao gồm việc thiết lập các thuộc tính như kích thước trang, chất lượng và nhiều hơn nữa.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션을 HTML로 내보낼 때 글꼴 합자를 제어하는 방법
 
 ## 소개
@@ -177,11 +172,3 @@ A: 네, 간단히 재구성하면 됩니다. `HtmlOptions` 객체와 함께 `Dis
 - **지원 포럼**: [Aspose.Slides 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 프레젠테이션을 내보낼 때 글꼴 합자를 관리하는 데 능숙해질 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

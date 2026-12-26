@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le chevauchement des séries de graphiques dans les diapositives Java
-
 
 ## Introduction à la définition du chevauchement des séries de graphiques dans les diapositives Java
 
@@ -118,11 +111,3 @@ Absolument ! Aspose.Slides pour Java propose des API permettant de créer des pr
 ### Où puis-je trouver plus de ressources et d’exemples pour Aspose.Slides pour Java ?
 
 Pour une documentation complète et des exemples, visitez la page de référence Aspose.Slides pour Java : [Référence de l'API Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

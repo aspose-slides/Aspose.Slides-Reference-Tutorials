@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć kształty za pomocą tekstu alternatywnego za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -150,11 +145,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak usuwać kształty ze slajdów p
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencje tymczasowe](https://releases.aspose.com/slides/python-net/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

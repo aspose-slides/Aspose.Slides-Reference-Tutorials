@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí řádkování v PowerPointových slidech s Aspose.Slides pro .NET
 ## Zavedení
 Zlepšete čitelnost svých prezentací v PowerPointu zvládnutím úprav řádkování. Ať už vytváříte profesionální prezentaci nebo vzdělávací prezentaci, správné formátování textu je klíčem ke zlepšení srozumitelnosti a zapojení publika. Tento tutoriál vás provede používáním Aspose.Slides pro .NET k bezproblémové úpravě řádkování.
@@ -137,11 +132,3 @@ Navštivte úředníka [Dokumentace Aspose](https://reference.aspose.com/slides/
 ## Zdroje
 - **Dokumentace**Prozkoumejte podrobnou dokumentaci k API na adrese [Referenční příručka k Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Stáhnout**Získejte přístup k nejnovější verzi Aspose.Slides pro .NET z NuGetu nebo [Aspose Releases](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

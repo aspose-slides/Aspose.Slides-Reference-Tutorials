@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do slajdów według indeksu w Javie: kompletny przewodnik przy użyciu Aspose.Slides
 
 ## Jak uzyskać dostęp do slajdu według indeksu w Javie za pomocą Aspose.Slides
@@ -153,11 +148,3 @@ Możesz zgłębiać tajniki tej funkcji, eksperymentując z innymi funkcjami Asp
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Java już dziś i wykorzystaj potencjał programistycznego zarządzania prezentacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

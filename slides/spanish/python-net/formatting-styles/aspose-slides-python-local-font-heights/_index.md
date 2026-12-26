@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Establecer la altura de fuente local en presentaciones con Aspose.Slides para Python
 
 En el mundo actual, dominado por las presentaciones, personalizar las diapositivas es esencial. Ya sea que estés presentando a inversores o en conferencias, la forma en que presentas puede ser tan crucial como lo que presentas. Ahí es donde **Aspose.Slides para Python** Llega Aspose.Slides, que proporciona herramientas para crear presentaciones visualmente impactantes con facilidad. Este tutorial te guía para configurar la altura de fuente local dentro de los marcos de texto con Aspose.Slides, una función que garantiza que tus mensajes clave destaquen.
@@ -139,11 +134,3 @@ A5: Use bucles para iterar sobre las colecciones de diapositivas y aplicar el c�
 - **Compra**:Para comprar una licencia, diríjase a [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**:Empiece con una prueba gratuita en [Pruebas gratuitas de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Apoyo**:Para preguntas o asistencia, visite el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-tabelmanipulatie met Aspose.Slides voor .NET
 ## Invoering
 Het kan lastig zijn om tabellen in PowerPoint-presentaties handmatig bij te werken, vooral bij grote datasets. **Aspose.Slides voor .NET** biedt een krachtige oplossing om deze taken te automatiseren, waardoor u tijd bespaart en fouten vermindert.
@@ -139,11 +134,3 @@ Hier zijn enkele veelvoorkomende vragen die u wellicht heeft:
 - [Gratis proefversie](https://releases.aspose.com/slides/net/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

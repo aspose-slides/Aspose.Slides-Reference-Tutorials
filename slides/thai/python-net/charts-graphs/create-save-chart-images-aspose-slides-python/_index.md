@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกภาพแผนภูมิโดยใช้ Aspose.Slides ใน Python: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ A5: Aspose.Slides รองรับการส่งออกงานนำ�
 ## ทรัพยากร
 - **เอกสารประกอบ**- [Aspose.Slides สำหรับ Python](https://reference.aspose.com/slides/python-net/)
 - **ดาวน์โหลด**- [หน้าวางจำหน่าย](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

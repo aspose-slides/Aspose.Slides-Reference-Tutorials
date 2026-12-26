@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta rektangulära koordinater för ett stycke i Java Slides
-
 
 ## Introduktion till att hämta rektangulära koordinater för ett stycke i Aspose.Slides för Java
 
@@ -120,11 +113,3 @@ Du hittar fler kodexempel och detaljerad dokumentation för Aspose.Slides för J
 ### Behöver jag en licens för att använda Aspose.Slides för Java?
 
 Ja, du behöver vanligtvis en giltig licens för att använda Aspose.Slides för Java i en produktionsmiljö. Du kan hämta en licens från Asposes webbplats. De kan dock erbjuda en testversion för test- och utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中嵌入字体
 
 ## 介绍
@@ -146,11 +141,3 @@ A5：字体嵌入功能是 Aspose.Slides 特有的；但是，类似的原理也
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 通过利用这些资源，您可以提升技能，并充分发挥 Aspose.Slides for Python 的潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

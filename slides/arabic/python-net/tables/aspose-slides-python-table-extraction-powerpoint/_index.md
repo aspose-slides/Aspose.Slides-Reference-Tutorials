@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج قيم الجدول من PowerPoint باستخدام Aspose.Slides Python
 
 ## مقدمة
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، يمكنك إدارة واستخراج بيانات قيّمة من عروض PowerPoint التقديمية بكفاءة باستخدام Aspose.Slides Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

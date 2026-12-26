@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Properti Bawaan di PowerPoint
 
 ## Perkenalan
@@ -109,11 +103,3 @@ Ya, selain properti bawaan, Anda juga dapat mengambil dan mengubah properti kust
 Ya, Anda dapat menemukan dokumentasi lengkap dan mengakses forum dukungan di [Situs web Aspose](https://reference.aspose.com/slides/java/).
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

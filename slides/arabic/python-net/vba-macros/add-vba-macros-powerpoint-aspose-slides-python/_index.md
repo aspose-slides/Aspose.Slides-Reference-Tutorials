@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة وحدات ماكرو VBA إلى PowerPoint باستخدام Aspose.Slides وPython
 
 ## مقدمة
@@ -200,11 +195,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 - **شراء**:استكشف خيارات الترخيص على [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:جرب الميزات مجانًا على [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/python-net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على موقع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

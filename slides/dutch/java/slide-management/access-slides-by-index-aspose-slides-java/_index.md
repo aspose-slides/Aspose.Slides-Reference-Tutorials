@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot dia's op index in Java: een complete handleiding voor het gebruik van Aspose.Slides
 
 ## Toegang krijgen tot een dia via index in Java met Aspose.Slides
@@ -153,11 +148,3 @@ Experimenteer nog verder met andere Aspose.Slides-functies, zoals het klonen van
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met Aspose.Slides voor Java en profiteer van de kracht van programmatisch presentatiebeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

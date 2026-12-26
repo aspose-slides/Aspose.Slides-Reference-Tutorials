@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar slide de uma apresentação diferente para uma posição específica
-
 
 ## Introdução à clonagem de slides de diferentes apresentações para uma posição específica
 
@@ -145,11 +138,3 @@ Com certeza, você pode modificar o conteúdo, a formatação e as propriedades 
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para .NET?
 
 Você pode consultar o [documentação](https://reference.aspose.com/slides/net/) para obter informações detalhadas, exemplos e referências de API relacionadas ao Aspose.Slides para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

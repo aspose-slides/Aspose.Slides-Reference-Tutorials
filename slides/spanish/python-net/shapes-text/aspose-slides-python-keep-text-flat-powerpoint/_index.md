@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides en Python: Cómo modificar la propiedad "Mantener texto plano" para formas y texto de PowerPoint
 
 ## Introducción
@@ -179,11 +174,3 @@ Ahora dispone de las herramientas para gestionar eficazmente el formato de texto
 - **Foro de soporte:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial ofrece una guía completa para implementar Aspose.Slides Python y administrar propiedades de texto en PowerPoint. ¡Que disfrutes programando y que tus presentaciones sean aún más impactantes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

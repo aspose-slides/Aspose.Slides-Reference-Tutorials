@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új prezentációk létrehozása programozottan
-
 
 Ha programozott módon szeretnél prezentációkat készíteni .NET-ben, az Aspose.Slides for .NET egy hatékony eszköz, amely segít ebben a feladatban. Ez a lépésről lépésre haladó útmutató végigvezet a megadott forráskóddal létrehozott új prezentációk folyamatán.
 
@@ -95,11 +88,3 @@ Most már elkezdheti beépíteni ezt a kódot a .NET-projektjeibe, hogy dinamiku
 
 4. ### Kipróbálhatom az Aspose.Slides for .NET-et vásárlás előtt?
    Igen, letöltheti az Aspose.Slides .NET-hez készült ingyenes próbaverzióját [itt](https://releases.aspose.com/)A próbaverziónak vannak korlátai, ezért mindenképpen ellenőrizze, hogy megfelel-e az Ön igényeinek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

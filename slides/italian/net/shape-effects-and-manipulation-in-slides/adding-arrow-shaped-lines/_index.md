@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere linee a forma di freccia alle diapositive della presentazione utilizzando Aspose.Slides
 
 ## Introduzione
@@ -87,11 +81,3 @@ Esplora la documentazione [Qui](https://reference.aspose.com/slides/net/) per in
 Sì, puoi provare Aspose.Slides con una prova gratuita. Scaricalo. [Qui](https://releases.aspose.com/).
 ### Come posso ottenere supporto per Aspose.Slides?
 Visita la comunità [foro](https://forum.aspose.com/c/slides/11) per qualsiasi assistenza o domanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u opsommingstekens met afbeeldingen in PowerPoint gebruikt met Aspose.Slides voor .NET
 
 ## Invoering
@@ -176,11 +171,3 @@ Je hebt geleerd hoe je PowerPoint-presentaties kunt verbeteren met Aspose.Slides
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin met het implementeren van deze technieken en til uw presentatievaardigheden naar een hoger niveau met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Manipulate Charts in PowerPoint Using Aspose.Slides for Python
 
 Creating visually appealing charts in a PowerPoint presentation can significantly enhance data presentation, making it easier to convey complex information effectively. With the powerful library **Aspose.Slides for Python**, you can automate chart creation and manipulation directly within your Python scripts. This tutorial guides you through creating a clustered column chart, adding series data points, and customizing properties such as `invert_if_negative`.
@@ -173,11 +168,3 @@ A: Visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11) for as
 - **Temporary License:** [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 
 With these resources and the knowledge gained from this tutorial, you're well-equipped to start creating dynamic presentations using Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

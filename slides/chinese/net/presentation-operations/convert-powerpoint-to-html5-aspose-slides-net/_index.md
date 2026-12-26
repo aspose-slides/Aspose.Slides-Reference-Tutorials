@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将 PowerPoint 转换为 HTML5：开发人员指南
 
 ## 介绍
@@ -113,11 +108,3 @@ Html5Options options = new Html5Options()
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY/Demo.html\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /hi/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में प्रोग्रामेटिक रूप से प्रस्तुति बनाएं: Aspose.Slides के साथ PowerPoint ट्रांज़िशन को स्वचालित करें
 
 ## परिचय
@@ -273,12 +269,3 @@ Aspose.Slides for Java कई वास्तविक‑दुनिया प�
 - [Add Slide Transitions – Aspose.Slides for Java Tutorials](/slides/java/animations-transitions/)
 - [How to create presentation transitions in Java with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [How to create animated powerpoint with Aspose.Slides in Java - Load and Animate Presentations Effortlessly](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Header dan Footer PowerPoint dengan Aspose.Slides di Python
 
 ## Perkenalan
@@ -181,11 +176,3 @@ A5: Gunakan skrip Python untuk memodifikasi presentasi secara terprogram, mengin
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda dapat mengelola elemen presentasi secara efisien menggunakan Aspose.Slides untuk Python dan membuat slide profesional dengan mudah. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

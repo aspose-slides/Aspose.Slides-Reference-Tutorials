@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste HTML-headers en lettertypen insluiten in Aspose.Slides voor .NET
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag om documentpresentaties te verbeteren met Aspose.Slides en krijg volledige controle over hoe uw content online wordt weergegeven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /net/shape-effects-and-manipulation-in-slides/adding-ole-object-frames/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding OLE Object Frames to Presentation with Aspose.Slides
 
 ## Introduction
@@ -92,11 +86,3 @@ A: Yes, Aspose.Slides supports the latest PowerPoint file formats, including PPT
 A: Absolutely, you can adjust the size, position, and other properties of the OLE Object Frame according to your preferences.
 ### Q: Where can I seek assistance if I encounter challenges during implementation?
 A: Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and guidance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

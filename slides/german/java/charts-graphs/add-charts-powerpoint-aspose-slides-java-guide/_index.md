@@ -66,11 +66,6 @@ url: /de/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man ein Diagramm zu PowerPoint mit Aspose.Slides für Java hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung
 
 ## Einleitung
@@ -252,17 +247,8 @@ A: Begrenzen Sie die Anzahl der Datenpunkte pro Diagramm, verwenden Sie nach Mö
 **Getestet mit:** Aspose.Slides für Java 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man Diagramm‑Achsentitel in PowerPoint mit Aspose.Slides für Java dreht: Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [Diagramme in PowerPoint mit Aspose.Slides für Java animieren – Eine Schritt‑für‑Schritt‑Anleitung](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Wie man Kreisdiagramm‑Farben in Java mit Aspose.Slides anpasst – Ein vollständiger Leitfaden](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

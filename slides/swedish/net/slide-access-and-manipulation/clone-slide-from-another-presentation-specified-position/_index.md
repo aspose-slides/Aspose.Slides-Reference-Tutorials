@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild från annan presentation till angiven position
-
 
 ## Introduktion till kloning av bilder från olika presentationer till en specifik position
 
@@ -145,11 +138,3 @@ Absolut, du kan ändra innehållet, formateringen och egenskaperna för den klon
 ### Var kan jag hitta mer information om Aspose.Slides för .NET?
 
 Du kan hänvisa till [dokumentation](https://reference.aspose.com/slides/net/) för detaljerad information, exempel och API-referenser relaterade till Aspose.Slides för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบันทึก PPTX เป็น Slide Master ด้วย Aspose.Slides สำหรับ Python
 
 ในโลกแห่งการนำเสนอ ประสิทธิภาพและการควบคุมถือเป็นสิ่งสำคัญที่สุด ไม่ว่าคุณจะเตรียมข้อเสนอทางธุรกิจหรือการบรรยายทางวิชาการ ความสามารถในการจัดการสไลด์ด้วยโปรแกรมสามารถประหยัดเวลาและรับรองความสม่ำเสมอได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อบันทึกการนำเสนอ PowerPoint ในมุมมอง Slide Master เหมาะอย่างยิ่งสำหรับนักพัฒนาที่ต้องการทำให้กระบวนการจัดการสไลด์เป็นอัตโนมัติ
@@ -130,11 +125,3 @@ A: ตรวจสอบให้แน่ใจว่าเส้นทาง�
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ก้าวเข้าสู่โลกแห่งการจัดการการนำเสนออัตโนมัติด้วย Aspose.Slides สำหรับ Python และเปลี่ยนแปลงวิธีการจัดการสไลด์ของคุณ สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

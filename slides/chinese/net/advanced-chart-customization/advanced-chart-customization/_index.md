@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 中的高级图表自定义
-
 
 在许多应用程序中，创建视觉吸引力强且信息丰富的图表是数据呈现的重要组成部分。Aspose.Slides for .NET 提供了强大的图表自定义工具，让您可以对图表的各个方面进行微调。在本教程中，我们将探索使用 Aspose.Slides for .NET 进行高级图表自定义的技术。
 
@@ -312,11 +305,3 @@ Aspose.Slides for .NET 支持各种 .NET 版本，包括 .NET Framework 和 .NET
 
 ### 在哪里可以找到更多有关 Aspose.Slides for .NET 的教程和示例？
 您可以在 Aspose.Slides 上找到丰富的教程、代码示例和文档 [网站](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσαρμόσετε τις μορφές ημερομηνίας σε άξονες κατηγοριών σε γραφήματα χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -254,11 +249,3 @@ A3: Ναι, μπορείτε να το ενσωματώσετε με συστή�
 - "Προσαρμογή μορφών ημερομηνίας σε γραφήματα"
 - "Aspose.Slides για .NET"
 - "Εκπαιδευτικό βίντεο για την προσαρμογή γραφημάτων"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

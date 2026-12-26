@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypen beheren in PowerPoint met Aspose.Slides voor .NET
 ## Handleiding voor opmaak en stijlen
 
@@ -157,11 +152,3 @@ Klaar voor de volgende stap? Implementeer deze technieken in uw projecten en ont
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Nu u over alle hulpmiddelen en kennis beschikt, kunt u beginnen met de implementatie van Aspose.Slides in uw .NET-toepassingen om het lettertypebeheer in PowerPoint-presentaties te stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

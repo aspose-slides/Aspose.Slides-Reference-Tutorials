@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET에서 기하 도형에 세그먼트를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -153,11 +148,3 @@ A5: 방문 [Aspose의 릴리스 페이지](https://releases.aspose.com/slides/ne
 - **무료 체험**: 무료 체험판을 통해 탐색을 시작하세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

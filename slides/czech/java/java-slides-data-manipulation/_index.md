@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s daty v Java Slides
-
 
 Jste připraveni zvládnout umění manipulace s daty v Java Slides? Už nehledejte. V tomto komplexním průvodci vás provedeme složitostmi používání Aspose.Slides pro Javu k vytváření, úpravě a vylepšování vašich prezentací. Ať už jste zkušený vývojář, nebo teprve začínáte svou cestu do světa Java Slides, naše tutoriály vás vybaví potřebnými znalostmi a dovednostmi.
 
@@ -104,11 +97,3 @@ Naučte se, jak vytvářet dynamické koláčové grafy s automatickými barvami
 Naučte se, jak nastavit popisky dat v Aspose.Slides pro Javu. Podrobný návod se zdrojovým kódem.
 ### [Nastavení formátu data pro osu kategorií v Java Slides](./setting-date-format-category-axis-java-slides/)
 Naučte se, jak nastavit formát data pro osu kategorií v grafu PowerPoint pomocí Aspose.Slides pro Javu. Podrobný návod se zdrojovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

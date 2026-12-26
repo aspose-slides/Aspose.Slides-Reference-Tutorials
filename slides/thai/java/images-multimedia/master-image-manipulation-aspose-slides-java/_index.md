@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งภาพและการบันทึกการนำเสนอด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 - **ทดลองใช้งานฟรี:** ทดลองใช้คุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรีที่ [การเปิดตัว Aspose](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว:** รับเวอร์ชันทดสอบขยายได้จาก [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มการสนับสนุน:** ร่วมสนทนากับ Aspose [ฟอรั่มสนับสนุน](https://forum.aspose.com/) หากมีข้อสงสัยใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

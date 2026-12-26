@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع إطار النص في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل سبق لك أن واجهت تحدي تعديل إطارات النص في عرض تقديمي لبرنامج PowerPoint برمجيًا؟ سواءً كنت تقوم بأتمتة إنشاء التقارير أو تخصيص القوالب، فإن معالجة العروض التقديمية توفر الوقت وتعزز الكفاءة. سيرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Slides لـ .NET** لتحميل ملف PowerPoint وضبط خصائص إطار النص بسلاسة.
@@ -120,11 +115,3 @@ shape2.TextFrame.TextFrameFormat.KeepTextFlat = true;
 - **نسخة تجريبية مجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

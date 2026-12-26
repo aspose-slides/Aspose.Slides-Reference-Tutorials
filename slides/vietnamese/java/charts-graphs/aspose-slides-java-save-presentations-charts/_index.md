@@ -56,11 +56,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Biểu Đồ PowerPoint Java: Lưu Bản Trình Chiếu với Biểu Đồ Sử Dụng Aspose.Slides
 
 ## Giới thiệu
@@ -181,12 +176,3 @@ Bây giờ bạn đã có một lộ trình hoàn chỉnh, sẵn sàng cho sản
 - [How to create PowerPoint chart with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Create chart in Java with Aspose.Slides – Add & Validate Charts](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Create Dynamic Charts in Java Presentations: Linking to External Workbooks with Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alineación de formas en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -236,11 +231,3 @@ R: Sí, puedes alinear formas vertical u horizontalmente, ya sea individualmente
 
 **P3: ¿Hay una versión gratuita disponible?**
 R: Aspose.Slides ofrece una licencia de prueba gratuita para explorar sus funciones. Para un uso prolongado, se recomienda adquirir una licencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

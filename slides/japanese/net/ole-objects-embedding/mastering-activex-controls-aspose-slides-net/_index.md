@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint の ActiveX コントロールの習得
 
 ## 導入
@@ -199,11 +194,3 @@ Aspose.Slides for .NET を使用して、PowerPoint 内で ActiveX コントロ�
 
 1. **Aspose.Slides for .NET とは何ですか?**
    Aspose.Slides for .NET は、開発者がプログラムで PowerPoint プレゼンテーションを作成、編集、操作できるようにするライブラリです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

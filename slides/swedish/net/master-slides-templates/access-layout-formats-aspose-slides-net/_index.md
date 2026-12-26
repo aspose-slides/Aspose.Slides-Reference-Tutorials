@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till layoutformat i .NET med Aspose.Slides
 
 ## Introduktion
@@ -168,11 +163,3 @@ A5: Överväg att läsa in bilder efter behov, använda strömmar och säkerstä
 - **Gratis provperiod**: [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

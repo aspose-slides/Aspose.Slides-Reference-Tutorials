@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのスライド背景の変更
-
 
 視覚的に魅力的なプレゼンテーションを作成する上で、背景は重要な役割を果たします。Aspose.Slides for .NET を使えば、スライドの背景を簡単にカスタマイズできます。このチュートリアルでは、Aspose.Slides for .NET を使用してスライドの背景を変更する方法を説明します。 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NETは、スライドの作成、操作、さまざまな形�
 ### 5. プレゼンテーション内の複数のスライドのスライド背景をカスタマイズできますか?
 
 はい、Aspose.Slides for .NET を使えば、プレゼンテーション内のどのスライドでも背景を変更できます。カスタマイズしたいスライドを選択し、このチュートリアルで説明されている手順に従ってください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

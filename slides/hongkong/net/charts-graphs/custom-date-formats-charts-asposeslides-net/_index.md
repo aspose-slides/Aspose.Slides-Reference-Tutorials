@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 自訂圖表分類軸上的日期格式
 
 ## 介紹
@@ -254,11 +249,3 @@ A3：是的，您可以將其與 Excel 或 SQL 資料庫等系統集成，以自
 - “自訂圖表中的日期格式”
 - “Aspose.Slides for .NET”
 - 《圖表自訂教程》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

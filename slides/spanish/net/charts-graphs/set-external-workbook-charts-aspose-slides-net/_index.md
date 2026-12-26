@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo usar Aspose.Slides .NET para configurar un libro externo como fuente de datos de gráficos
 ## Introducción
 Crear gráficos visualmente atractivos en las presentaciones es crucial para comunicar eficazmente información basada en datos. Gestionar los datos de los gráficos por separado de los archivos de presentación puede ser engorroso. Con Aspose.Slides para .NET, puede vincular un libro de trabajo externo como fuente de datos para sus gráficos, optimizando su flujo de trabajo y manteniendo sus datos organizados. Este tutorial le guiará en la implementación de la función "Establecer datos de gráficos desde un libro de trabajo externo" con Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Te animamos a que intentes implementar estas técnicas en tus proyectos. Para m�
 - [Prueba gratuita para evaluación](https://releases.aspose.com/slides/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn kết xuất trong PowerPoint
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Có, bạn có thể kiểm soát cách xử lý hoạt ảnh trong quá trình 
 Chắc chắn rồi! Aspose.Slides cho phép bạn thiết lập hình nền tùy chỉnh cho slide trước khi hiển thị chúng.
 ### Có cách nào để chuyển slide trực tiếp thành tài liệu PDF không?
 Có, Aspose.Slides cung cấp chức năng chuyển đổi trực tiếp các bài thuyết trình PowerPoint sang tệp PDF với độ trung thực cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

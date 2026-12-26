@@ -7,18 +7,10 @@ weight: 11
 url: /net/slide-view-and-layout-manipulation/manage-presentation-normal-view-state/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Presentation in Normal View State
-
 
 Whether you're crafting a dynamic sales pitch, an educational lecture, or an engaging webinar, presentations are a cornerstone of effective communication. Microsoft PowerPoint has long been the go-to software for creating stunning slideshows. However, when it comes to managing presentations programmatically, the Aspose.Slides for .NET library proves to be an invaluable tool. In this guide, we'll explore how to use Aspose.Slides for .NET to manage presentations in the normal view state, enabling you to create, modify, and enhance your presentations seamlessly.
 
-   
 ## Setting Up the Development Environment
 
 Before diving into the intricacies of managing presentations using Aspose.Slides for .NET, you'll need to set up your development environment. Here's what you need to do:
@@ -129,11 +121,3 @@ You can access the comprehensive documentation for Aspose.Slides for .NET at the
 
 ## Conclusion
 In this guide, we've explored how to manage presentations in the normal view state using Aspose.Slides for .NET. With its robust features, you can create, modify, and enhance presentations programmatically, ensuring your content captivates your audience effectively. Whether you're a professional presenter or a developer working on presentation-related applications, Aspose.Slides for .NET is your gateway to seamless presentation management.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

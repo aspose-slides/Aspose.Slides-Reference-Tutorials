@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan klónozhatunk diákat Java prezentációkban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V: Igen, haladj végig a forrás diagyűjteményen, és szükség szerint adj ho
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra az Aspose.Slides Java verziójával, és fejleszd prezentációkezelésedet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

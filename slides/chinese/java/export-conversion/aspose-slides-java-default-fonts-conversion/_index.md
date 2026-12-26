@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：设置默认字体和转换演示文稿
 
 ## 介绍
@@ -206,11 +201,3 @@ try {
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for Java 之旅，增强您的演示能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

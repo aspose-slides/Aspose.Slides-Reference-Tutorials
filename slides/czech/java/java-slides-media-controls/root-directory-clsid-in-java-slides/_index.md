@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kořenový adresář ClsId v Java Slides
-
 
 ## Úvod do nastavení ClsId kořenového adresáře v Aspose.Slides pro Javu
 
@@ -115,11 +108,3 @@ Ne, identifikátor ClsId kořenového adresáře se obvykle nastavuje na úrovni
 ### Existují nějaká omezení ohledně CLSID, které mohu používat?
 
 CLSID, které můžete použít, jsou obvykle určeny aplikacemi nainstalovanými v systému. Měli byste používat CLSID, které odpovídají platným aplikacím schopným zpracovávat hypertextové odkazy. Upozorňujeme, že použití neplatného CLSID může vést k neočekávanému chování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní číslování snímků v PowerPointu pomocí Aspose.Slides pro Python
 
 dnešním uspěchaném profesionálním prostředí jsou prezentace nezbytnými komunikačními nástroji. Efektivní správa číslování snímků může výrazně zlepšit přehlednost a uspořádanost prezentace. Tento tutoriál vás naučí, jak nastavit a vykreslit číslování snímků pomocí Aspose.Slides pro Python a zajistit, aby si vaše prezentace v PowerPointu zachovaly zamýšlené pořadí.
@@ -160,11 +155,3 @@ Jste připraveni to vyzkoušet? Ponořte se do kódu, upravte ho podle svých po
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro Python a transformujte způsob, jakým zpracováváte prezentace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีหยุดเสียงก่อนหน้าในแอนิเมชั่น PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationStopSound-out.pptx", s
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้โซลูชันนี้วันนี้เพื่อควบคุมการเปลี่ยนเสียงใน PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

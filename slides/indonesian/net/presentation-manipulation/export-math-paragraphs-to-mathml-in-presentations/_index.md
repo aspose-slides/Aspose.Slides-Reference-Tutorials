@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Paragraf Matematika ke MathML dalam Presentasi
-
 
 Dalam dunia presentasi modern, konten matematika sering kali memainkan peran penting dalam menyampaikan ide dan data yang kompleks. Jika Anda bekerja dengan Aspose.Slides untuk .NET, Anda beruntung! Tutorial ini akan memandu Anda melalui proses mengekspor paragraf matematika ke MathML, yang memungkinkan Anda untuk mengintegrasikan konten matematika ke dalam presentasi Anda dengan lancar. Jadi, mari selami dunia MathML dan Aspose.Slides.
 
@@ -81,12 +74,3 @@ Tidak, Anda tidak perlu menjadi seorang ahli. Aspose.Slides untuk .NET menyederh
 Ya, Anda dapat dengan mudah mengintegrasikan konten MathML ke dalam presentasi yang ada menggunakan Aspose.Slides for .NET.
 
 Sekarang setelah Anda mempelajari cara mengekspor paragraf matematika ke MathML dengan Aspose.Slides for .NET, Anda siap membuat presentasi yang dinamis dan menarik dengan konten matematika. Selamat berpresentasi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके नया थंबनेल बनाए बिना प्रेजेंटेशन कैसे सेव करें
 
 ## परिचय
@@ -155,11 +150,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों का पता लगाकर, आप अपनी समझ को गहरा कर सकते हैं और Aspose.Slides का पूरी क्षमता से लाभ उठा सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

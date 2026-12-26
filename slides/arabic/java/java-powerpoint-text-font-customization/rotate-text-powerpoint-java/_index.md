@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -83,11 +77,3 @@ presentation.save(dataDir + "RotateText_out.pptx", SaveFormat.Pptx);
 للحصول على توثيق مفصل، قم بزيارة [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)يمكنك أيضًا الحصول على الدعم من المجتمع على [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides؟
 يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/) لتقييم Aspose.Slides دون قيود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

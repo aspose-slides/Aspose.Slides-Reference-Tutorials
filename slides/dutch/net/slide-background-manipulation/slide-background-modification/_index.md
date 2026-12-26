@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-achtergrond wijzigen in Aspose.Slides
-
 
 Bij het maken van visueel aantrekkelijke presentaties speelt de achtergrond een cruciale rol. Met Aspose.Slides voor .NET kun je de achtergrond van dia's eenvoudig aanpassen. In deze tutorial laten we zien hoe je de achtergrond van dia's kunt aanpassen met Aspose.Slides voor .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides voor .NET biedt een breed scala aan functies, waaronder het maken,
 ### 5. Kan ik de dia-achtergronden voor meerdere dia's in een presentatie aanpassen?
 
 Ja, je kunt de dia-achtergronden voor elke dia in een presentatie aanpassen met Aspose.Slides voor .NET. Selecteer eenvoudig de dia die je wilt aanpassen en volg dezelfde stappen als in deze tutorial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

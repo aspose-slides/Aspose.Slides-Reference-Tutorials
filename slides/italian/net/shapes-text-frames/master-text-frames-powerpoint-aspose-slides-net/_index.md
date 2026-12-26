@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le cornici di testo in PowerPoint con Aspose.Slides .NET
 
 ## Creazione e configurazione di cornici di testo in PowerPoint tramite Aspose.Slides .NET
@@ -150,11 +145,3 @@ R: Seguire le best practice, ad esempio eliminando gli oggetti inutilizzati e ot
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia oggi stesso il tuo viaggio verso la creazione di presentazioni PowerPoint automatizzate e raffinate con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

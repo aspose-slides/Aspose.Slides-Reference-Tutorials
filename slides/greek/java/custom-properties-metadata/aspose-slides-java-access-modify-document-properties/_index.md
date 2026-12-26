@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση και τροποποίηση ιδιοτήτων εγγράφου παρουσίασης με το Aspose.Slides για Java
 
 Καλώς ορίσατε σε αυτόν τον λεπτομερή οδηγό σχετικά με τη χρήση του Aspose.Slides για Java για την αποτελεσματική διαχείριση ιδιοτήτων εγγράφων σε παρουσιάσεις. Αυτό το σεμινάριο έχει σχεδιαστεί τόσο για έμπειρους προγραμματιστές όσο και για αρχάριους, παρέχοντας τις απαραίτητες δεξιότητες για την αξιοποίηση του Aspose.Slides στα έργα σας.
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate(true);
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε άρτια εξοπλισμένοι για να χειρίζεστε ιδιότητες εγγράφων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

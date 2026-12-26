@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengganti Baris dan Kolom dalam Bagan Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -183,11 +178,3 @@ A5: Anda dapat mencari bantuan melalui [Forum Dukungan Aspose](https://forum.asp
 - **Lisensi Pembelian dan Uji Coba:** Informasi tersedia di [Aspose Pembelian](https://purchase.aspose.com/buy) Dan [Uji Coba Gratis](https://releases.aspose.com/slides/net/).
 
 Panduan komprehensif ini akan membantu Anda secara efektif mengganti baris dan kolom dalam bagan menggunakan Aspose.Slides for .NET, meningkatkan kemampuan presentasi data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

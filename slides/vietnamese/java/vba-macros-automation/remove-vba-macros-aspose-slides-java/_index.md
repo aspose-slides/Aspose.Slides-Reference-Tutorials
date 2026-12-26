@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa Macro VBA khỏi bản trình bày PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ A5: Có, nhưng bạn cần có giấy phép phù hợp. Hãy kiểm tra [tùy c
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
 - **Mua & Cấp phép**: Tìm hiểu thêm về các tùy chọn mua và xin giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Hỗ trợ cộng đồng**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

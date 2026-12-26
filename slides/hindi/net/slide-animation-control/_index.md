@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड एनीमेशन नियंत्रण
-
 
 ## परिचय:
 
@@ -44,11 +37,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 .NET के लिए Aspose.Slides का उपयोग करके स्लाइड पर एनिमेशन दोहराना सीखें। यह चरण-दर-चरण मार्गदर्शिका प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों में आकर्षक एनिमेशन जोड़ने के लिए स्रोत कोड और स्पष्ट निर्देश प्रदान करती है।
 ### [स्लाइड पर एनीमेशन रिवाइंड करें](./rewind-animation-on-slide/)
 Aspose.Slides for .NET का उपयोग करके PowerPoint स्लाइड पर एनिमेशन को रिवाइंड करना सीखें। अपने प्रेजेंटेशन को गतिशील रूप से बढ़ाने के लिए संपूर्ण स्रोत कोड उदाहरणों के साथ इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

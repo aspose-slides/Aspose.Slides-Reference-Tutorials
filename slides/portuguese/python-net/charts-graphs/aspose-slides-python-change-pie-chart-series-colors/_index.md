@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como alterar as cores de uma série de gráficos de pizza em Python usando Aspose.Slides: um guia passo a passo
 
 ## Introdução
@@ -185,11 +180,3 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos!
 - **Teste gratuito:** [Teste grátis do Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

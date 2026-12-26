@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-táblázatok létrehozása Aspose.Slides és Python segítségével
 
 A PowerPoint-bemutatókban programozottan létrehozott táblázatok időt takaríthatnak meg, és biztosíthatják a dokumentumok egységességét. Akár jelentéseket készít, akár képzési anyagokat készít, akár automatizált prezentációs eszközöket fejleszt, az Aspose.Slides Pythonhoz való használata leegyszerűsíti ezt a folyamatot azáltal, hogy lehetővé teszi a táblázatok létrehozásának zökkenőmentes integrálását a kódbázisba. Ez a lépésenkénti útmutató végigvezeti Önt azon, hogyan hozhat létre PowerPoint-táblázatot az első dián az Aspose.Slides és a Python használatával.
@@ -111,11 +106,3 @@ Végül mentse el a prezentációt egy megadott helyre:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแก้ไขรูปทรงเรขาคณิตใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET | บทช่วยสอน C#
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ A: แม้ว่า Aspose.Slides จะรองรับรูปร่า�
 - **ทดลองใช้งานฟรี**- [รับทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **การสนับสนุนชุมชน**- [ฟอรั่มสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

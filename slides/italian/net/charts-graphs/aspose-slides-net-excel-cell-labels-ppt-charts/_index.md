@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come utilizzare Aspose.Slides per .NET: valori delle celle di Excel come etichette di grafici PPT
 
 ## Introduzione
@@ -150,11 +145,3 @@ Come passo successivo, valuta la possibilità di esplorare altri tipi di grafici
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/net/)
 
 Pronti a portare le vostre presentazioni a un livello superiore? Scoprite Aspose.Slides per .NET oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

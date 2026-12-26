@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear zoom de sección en PowerPoint
-
 
 ## Introducción
 En este tutorial, profundizaremos en la creación de zooms de sección en presentaciones de PowerPoint con Aspose.Slides para Java. Los zooms de sección son una potente función que permite navegar fluidamente por las diferentes secciones de la presentación, mejorando tanto la organización como la experiencia general del usuario. Al dividir presentaciones complejas en secciones fáciles de entender, puede transmitir su mensaje eficazmente y captar la atención de su audiencia.
@@ -80,11 +73,3 @@ Aspose.Slides para Java admite zoom de secciones en varios formatos de PowerPoin
 Sí, puedes agregar zooms de sección a presentaciones existentes usando Aspose.Slides para Java siguiendo pasos similares a los que se describen en este tutorial.
 ### ¿Dónde puedo encontrar soporte o asistencia adicional con Aspose.Slides para Java?
 Para obtener ayuda o asistencia adicional, puede visitar el foro de Aspose.Slides para Java [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

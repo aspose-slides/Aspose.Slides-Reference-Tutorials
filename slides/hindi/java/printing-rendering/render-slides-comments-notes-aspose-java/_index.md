@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में टिप्पणियों और नोट्स के साथ स्लाइड्स को कैसे प्रस्तुत करें
 ## परिचय
 प्रेजेंटेशन को बेहतर बनाने के लिए स्लाइड्स को टिप्पणियों और नोट्स के साथ रेंडर करना बहुत ज़रूरी है। Aspose.Slides for Java आपको प्रेजेंटेशन के सभी पहलुओं को विज़ुअलाइज़ करने की सुविधा देता है, जिससे यह सुनिश्चित होता है कि कोई भी महत्वपूर्ण फ़ीडबैक या जानकारी नज़रअंदाज़ न हो। चाहे रिपोर्ट तैयार करना हो या टीम फ़ीडबैक की समीक्षा करना हो, स्लाइड रेंडर में सीधे टिप्पणियों और नोट्स को एकीकृत करना आपकी प्रक्रिया को सुव्यवस्थित कर सकता है।
@@ -132,11 +127,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [Aspose.Slides डाउनलोड](https://releases.aspose.com/slides/java/).
 - **खरीद और परीक्षण लाइसेंस:** मिलने जाना [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) या निःशुल्क परीक्षण के साथ शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/).
 - **सहयता मंच:** प्रश्नों के लिए, देखें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

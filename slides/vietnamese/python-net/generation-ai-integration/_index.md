@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tạo PowerPoint AI-Powered Generation cho Aspose.Slides Python
 
 Khám phá tự động hóa trình bày tiên tiến với hướng dẫn tích hợp AI của chúng tôi cho Aspose.Slides trong Python. Những hướng dẫn nâng cao này trình bày cách triển khai tạo nội dung hỗ trợ máy học, tối ưu hóa bố cục thông minh, đề xuất thiết kế tự động và tóm tắt nội dung. Mỗi hướng dẫn bao gồm các ví dụ mã Python chi tiết cho thấy cách kết nối Aspose.Slides với các dịch vụ và thư viện AI hiện đại, giúp bạn xây dựng các công cụ trình bày thế hệ tiếp theo tận dụng trí tuệ nhân tạo để nâng cao chất lượng nội dung và hiệu quả sản xuất.
@@ -26,11 +21,3 @@ Tìm hiểu cách tự động hóa các bài thuyết trình PowerPoint bằng 
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

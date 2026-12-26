@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Efsane Özel Seçeneklerini Ayarlama
-
 
 ## Java Slaytlarında Efsane Özel Seçeneklerini Ayarlamaya Giriş
 
@@ -139,11 +132,3 @@ Efsanenin boyutunu ayarlamak için `setWidth` Ve `setHeight` efsane nesnesinin y
 ## Diğer efsane özelliklerini özelleştirebilir miyim?
 
 Evet, yazı tipi stili, kenarlık, arka plan rengi ve daha fazlası gibi efsanenin çeşitli niteliklerini özelleştirebilirsiniz. Efsaneleri daha fazla özelleştirme hakkında ayrıntılı bilgi için Aspose.Slides belgelerini inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

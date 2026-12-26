@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ छवि हेरफेर और प्रस्तुतिकरण सहेजने में महारत हासिल करें
 
 ## परिचय
@@ -213,11 +208,3 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ सुविधाओं का लाभ उठाएँ [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस:** यहाँ से विस्तारित परीक्षण संस्करण प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच:** Aspose पर चर्चा में शामिल हों [सहयता मंच](https://forum.aspose.com/) किसी भी प्रश्न के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

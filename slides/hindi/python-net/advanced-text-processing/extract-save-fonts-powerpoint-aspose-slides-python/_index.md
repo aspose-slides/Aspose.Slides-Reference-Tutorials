@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन से फ़ॉन्ट कैसे निकालें और सेव करें
 
 ## परिचय
@@ -163,11 +158,3 @@ with open("YOUR_OUTPUT_DIRECTORY/" + fonts[0].font_name + ".ttf", "wb") as f:
 - [समर्थन प्राप्त करें](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप Aspose.Slides for Python का उपयोग करके PowerPoint हेरफेर की दुनिया में गहराई से जाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

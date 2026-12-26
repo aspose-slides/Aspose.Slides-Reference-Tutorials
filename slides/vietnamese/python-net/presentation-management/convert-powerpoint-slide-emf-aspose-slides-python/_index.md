@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi Slide PowerPoint sang Định dạng EMF bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -138,11 +133,3 @@ Chắc chắn rồi! Bạn có thể kết hợp tính năng này vào dịch v�
 - **Dùng thử và cấp phép miễn phí**: [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides cho Python và khám phá tiềm năng mới trong chuyển đổi tài liệu ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

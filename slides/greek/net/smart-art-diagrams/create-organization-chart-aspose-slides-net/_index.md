@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία οργανογραμμάτων χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 Η δημιουργία ενός οργανογράμματος μπορεί να είναι περίπλοκη αν γίνει χειροκίνητα, ειδικά για μεγάλες ομάδες ή σύνθετες δομές. **Aspose.Slides για .NET**, μπορείτε να αυτοματοποιήσετε αυτήν τη διαδικασία αποτελεσματικά και με ακρίβεια. Αυτός ο οδηγός σας καθοδηγεί στη δημιουργία ενός βασικού οργανογράμματος χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να το δοκιμάσετε; Ξεκινήστε ρυθμίζοντας το περιβάλλον σας και ενσωματώνοντας το Aspose.Slides στο επόμενο έργο σας για απρόσκοπτη δημιουργία οργανογραμμάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

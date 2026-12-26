@@ -65,11 +65,6 @@ url: /th/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด
 
 ## บทนำ
@@ -248,17 +243,8 @@ A: Limit the number of data points per chart, reuse `Presentation` objects where
 **ทดสอบกับ:** Aspose.Slides for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีหมุนชื่อแกนแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [ทำแอนิเมชันให้แผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอนโดยละเอียด](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [วิธีปรับสีแผนภูมิพายใน Java ด้วย Aspose.Slides – คู่มือฉบับสมบูรณ์](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

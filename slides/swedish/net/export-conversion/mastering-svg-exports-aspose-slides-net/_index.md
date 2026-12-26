@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra SVG-export med Aspose.Slides för .NET: Guide till formatering av former och text
 
 ## Introduktion
@@ -177,11 +172,3 @@ A: Se upp för saknade teckensnitt och se till att alla resurser (bilder etc.) �
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din SVG-resa med Aspose.Slides idag och höj kvaliteten på dina presentationsprojekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

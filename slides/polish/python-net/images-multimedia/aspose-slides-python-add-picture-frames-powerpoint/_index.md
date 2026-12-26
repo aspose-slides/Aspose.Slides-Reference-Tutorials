@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie i formatowanie ramek obrazów w programie PowerPoint za pomocą biblioteki Aspose.Slides Python
 
 ## Wstęp
@@ -196,11 +191,3 @@ Gratulacje opanowania sztuki dodawania i formatowania ramek obrazów w programie
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/python-net/).
 - **Zakup**:Rozważ zakup licencji na dłuższe użytkowanie [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Przetestuj Aspose.Slides korzystając z bezpłatnej wersji próbnej lub licencji tymczasowej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

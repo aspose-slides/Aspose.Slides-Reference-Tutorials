@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása SVG objektumból külső erőforrásból Java diákban
-
 
 ## Bevezetés a külső erőforrásból származó SVG objektumból származó kép hozzáadásához Java Slides-ben
 
@@ -126,11 +119,3 @@ Igen, az Aspose.Slides for Java kompatibilis a legújabb Java verziókkal. Győz
 ### Alkalmazhatok animációkat a diákhoz hozzáadott SVG képekre?
 
 Igen, az Aspose.Slides segítségével animációkat alkalmazhatsz a diáid SVG képeire, így dinamikus prezentációkat hozhatsz létre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentation till SWF-format
-
 
 dagens digitala tidsålder är multimediapresentationer ett kraftfullt kommunikationsmedel. Ibland kanske du vill dela dina presentationer på ett mer dynamiskt sätt, till exempel genom att konvertera dem till SWF-format (Shockwave Flash). Den här guiden guidar dig genom processen att konvertera en presentation till SWF-format med Aspose.Slides för .NET.
 
@@ -119,12 +112,3 @@ Ja, du bör ha viss kunskap om C#-programmering för att kunna använda Aspose.S
 
 ### Var kan jag få support för Aspose.Slides för .NET?
 Om du har några frågor eller behöver hjälp kan du besöka [Aspose.Slides för .NET-forum](https://forum.aspose.com/) för stöd och samhällshjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

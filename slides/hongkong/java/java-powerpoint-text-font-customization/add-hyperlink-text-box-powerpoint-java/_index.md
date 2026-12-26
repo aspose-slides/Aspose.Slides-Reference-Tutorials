@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中為文字方塊新增超鏈接
 
 ## 介紹
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 是的，可以購買臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides 與其他 Java 函式庫相容嗎？
 Aspose.Slides 與各種 Java 函式庫完美集成，可實現全面的 PowerPoint 操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

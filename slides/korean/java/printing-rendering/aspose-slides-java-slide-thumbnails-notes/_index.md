@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 노트가 포함된 슬라이드 썸네일 만들기
 ## 인쇄 및 렌더링
 ### 단계별 가이드
@@ -159,11 +154,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Java 프로젝트에 Aspose.Slides를 구현하기 시작하면서 더 자세한 정보와 지원을 얻으려면 다음 리소스를 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

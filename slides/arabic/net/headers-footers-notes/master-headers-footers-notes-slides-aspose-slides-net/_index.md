@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين الرؤوس والتذييلات في شرائح الملاحظات باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل تحتاج إلى ضبط الرؤوس والتذييلات وأرقام الشرائح أو التاريخ والوقت بشكل متسق لجميع شرائح العرض التقديمي؟ مع Aspose.Slides لـ .NET، تصبح هذه المهمة سهلة للغاية. يرشدك هذا البرنامج التعليمي خلال تهيئة رؤوس وتذييلات شرائح الملاحظات الرئيسية باستخدام لغة C#. سواء كنت تُعدّ تقارير أعمال أو مواد تعليمية، فإن إتقان هذه الميزات يوفر عليك الكثير من الوقت.
@@ -140,11 +135,3 @@ presentation.Save(dataDir + "testresult.pptx");
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا للتعمق في Aspose.Slides لـ .NET وإطلاق العنان لإمكاناته الكاملة في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

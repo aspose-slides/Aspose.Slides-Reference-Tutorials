@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการตารางหลักในไฟล์ PowerPoint PPTX โดยใช้ Aspose.Slides สำหรับ Java
 ปลดล็อกศักยภาพของการนำเสนอของคุณโดยเชี่ยวชาญการจัดการตารางในไฟล์ PowerPoint (PPTX) โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำโดยละเอียดนี้จะแนะนำคุณตลอดขั้นตอนการสร้าง การเข้าถึง และการแก้ไขตารางภายในเอกสาร PPTX
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/slides/11
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Java วันนี้และเปลี่ยนแปลงวิธีการจัดการไฟล์การนำเสนอในโปรเจ็กต์ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

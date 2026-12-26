@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Etkili Metin Çerçevesi Biçimi Verileri
 
 ## giriiş
@@ -80,11 +74,3 @@ Aspose.Slides for Java, sunumların PDF, PPTX ve resim gibi popüler formatlara 
 Evet, Aspose.Slides for Java'yı kullanarak PowerPoint sunularınızdaki metin çerçevelerine ve diğer öğelere animasyonlar uygulayabilirsiniz.
 ### Aspose.Slides for Java için teknik destek mevcut mu?
 Evet, Aspose.Slides for Java için teknik destek şu adresten sağlanmaktadır: [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

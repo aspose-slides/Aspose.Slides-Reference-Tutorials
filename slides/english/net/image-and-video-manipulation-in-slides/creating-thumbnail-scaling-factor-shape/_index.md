@@ -7,12 +7,6 @@ weight: 12
 url: /net/image-and-video-manipulation-in-slides/creating-thumbnail-scaling-factor-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Thumbnail with Scaling Factor for Shape in Aspose.Slides
 
 ## Introduction
@@ -63,11 +57,3 @@ You can acquire a temporary license for Aspose.Slides by visiting [this link](ht
 For any queries or assistance, feel free to visit the Aspose.Slides support forum [here](https://forum.aspose.com/c/slides/11).
 ### Q5: Can I purchase Aspose.Slides for .NET?
 Certainly! To purchase Aspose.Slides for .NET, please visit the purchase page [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

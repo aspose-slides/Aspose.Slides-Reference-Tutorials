@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeldverhouding in PowerPoint vergrendelen met Java
 
 ## Invoering
@@ -69,11 +63,3 @@ Ja, Aspose.Slides voor Java is ontworpen om complexe scenario's in bedrijfsappli
 U kunt ondersteuning zoeken bij de Aspose.Slides-community [hier](https://forum.aspose.com/c/slides/11).
 ### Hoe kan ik Aspose.Slides voor Java uitproberen voordat ik het koop?
 U kunt een gratis proefversie krijgen [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

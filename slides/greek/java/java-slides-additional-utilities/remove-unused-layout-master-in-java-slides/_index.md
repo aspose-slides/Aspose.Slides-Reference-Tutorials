@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση αχρησιμοποίητου Layout Master σε Java Slides
-
 
 ## Εισαγωγή στην κατάργηση του αχρησιμοποίητου Layout Master σε Java Slides
 
@@ -131,11 +124,3 @@ System.out.println("Layout slides number in result presentation = " + pres.getLa
 ### Πού μπορώ να έχω πρόσβαση στον πηγαίο κώδικα που χρησιμοποιείται σε αυτό το άρθρο;
 
 Μπορείτε να βρείτε τον πηγαίο κώδικα που χρησιμοποιείται σε αυτό το άρθρο μέσα στα αποσπάσματα κώδικα που παρέχονται σε κάθε βήμα. Απλώς αντιγράψτε και επικολλήστε τον κώδικα στο έργο Java σας για να εφαρμόσετε την αφαίρεση των αχρησιμοποίητων υποδειγμάτων διάταξης στις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

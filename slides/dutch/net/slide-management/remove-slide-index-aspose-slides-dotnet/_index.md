@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een dia verwijderen via index in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -155,11 +150,3 @@ Wij moedigen u aan om deze vaardigheden in de praktijk te brengen en meer te ont
 - [Gratis proeftoegang](https://releases.aspose.com/slides/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

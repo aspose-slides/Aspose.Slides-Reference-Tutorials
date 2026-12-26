@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Kural Tabanlı Yazı Tiplerinin Değiştirilmesi
 
 ## giriiş
@@ -85,11 +79,3 @@ Evet, Aspose.Slides geliştiricilerin belirli koşullara göre özel yazı tipi 
 Evet, Aspose.Slides, Java uygulamaları için güçlü bir destek sunarak PowerPoint dosyalarının sorunsuz bir şekilde entegre edilmesini ve düzenlenmesini sağlar.
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Ek kaynaklar, belgeler ve destek için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

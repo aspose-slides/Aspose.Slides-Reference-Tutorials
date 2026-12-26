@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 슬라이드 모양 감지 마스터하기: Aspose.Slides for .NET을 사용하여 대체 텍스트로 모양 찾기
 
 ## 소개
@@ -164,11 +159,3 @@ A: 메모리 관리 기술을 사용하고, 필요하다면 프레젠테이션�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/net/)
 
 이러한 기술을 익히면 Aspose.Slides for .NET을 사용하여 문서 관리 역량을 크게 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

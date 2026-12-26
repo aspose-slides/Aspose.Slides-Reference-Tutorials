@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 Notes 슬라이드의 머리글과 바닥글을 설정하는 방법
 
 Aspose.Slides for Java를 사용하여 노트 슬라이드의 머리글과 바닥글을 설정하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 팀이나 고객을 위한 프레젠테이션을 준비할 때 모든 슬라이드에 일관된 머리글과 바닥글 정보를 적용하면 문서의 전문성을 크게 향상시킬 수 있습니다.
@@ -177,11 +172,3 @@ A: 마스터 노트 슬라이드에서 헤더 가시성을 설정하려면 다�
 - **다운로드**: [Java 릴리스용 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Slides를 무료로 사용해 보세요](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jelszóval védett prezentációk megnyitása Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Készen áll a mélyebb elmélyülésre? Vezesse be ezt a megoldást még ma a p
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. További tippekért és trükkökért az Aspose.Slides használatával kapcsolatban kövesd blogunkat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentasi Dinamis dengan Aspose.Slides: Menambahkan Slide & Memperbesar di .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Jelajahi lebih jauh fungsi Aspose.Slides dengan menyelami [dokumentasi](https://
 - **Uji Coba Gratis**:Uji fungsionalitas dengan uji coba gratis yang tersedia di [Uji Coba Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**:Minta lisensi sementara Anda dari [Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**Berinteraksi dengan komunitas atau mencari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

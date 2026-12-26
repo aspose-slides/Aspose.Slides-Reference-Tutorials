@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hình dạng mực trong bản trình bày PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu

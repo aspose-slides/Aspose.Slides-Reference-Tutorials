@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμής σε σχήμα βέλους στο PowerPoint
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ pres.save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 Απόδειξη με έγγραφα: [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/)
 Λήψη: [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 Υποστήριξη: [Φόρουμ υποστήριξης Aspose.Slides για Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 글꼴 속성 설정
 
 ## 소개
@@ -93,11 +87,3 @@ if (presentation != null) {
 네, Aspose.Slides를 사용하면 PDF를 포함한 다양한 형식으로 프레젠테이션을 내보낼 수 있습니다.
 ### Aspose.Slides에 대한 추가 도움말과 지원은 어디에서 찾을 수 있나요?
 방문하다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 지침을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

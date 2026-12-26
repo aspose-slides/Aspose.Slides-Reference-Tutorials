@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية التحكم في الصوت في الرسوم المتحركة في PowerPoint باستخدام Aspose.Slides .NET
 
 مرحبًا بكم في هذا الدليل الشامل للتحكم في الصوت في تأثيرات الرسوم المتحركة باستخدام Aspose.Slides .NET. إذا كنت تعاني من تداخل الأصوات الذي يُقلل من فعالية رسومك المتحركة، فهذا البرنامج التعليمي مُناسب لك! سنستكشف كيفية `StopPreviousSound` يمكن أن تضمن الخاصية انتقالات صوتية سلسة بين الشرائح.
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**: [تنزيل النسخة التجريبية](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint の表のテキスト書式をマスターする
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Slides の機能をさらに深く探求するには、アニメーショ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for .NET を使用してテーブル列のテキストを適切にフォーマットできるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

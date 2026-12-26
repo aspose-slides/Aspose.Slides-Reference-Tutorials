@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod slidů do PDF s poznámkami
-
 
 # Napište podrobný návod na převod slidů do PDF s poznámkami pomocí Aspose.Slides pro .NET
 
@@ -106,11 +99,3 @@ Podporu a diskuze v komunitě najdete na [https://forum.aspose.com/](https://for
 Ano, dočasnou licenci si můžete zakoupit na [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Závěrem lze říci, že pomocí Aspose.Slides pro .NET můžete snadno převést snímky PowerPointu do formátu PDF se zachováním poznámek. Je to cenný nástroj pro profesionály, kteří potřebují sdílet prezentace s kolegy a klienty a zároveň zajistit, aby se neztratil důležitý kontext.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

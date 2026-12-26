@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in styckeindrag i Java PowerPoint
 
 ## Introduktion
@@ -93,11 +87,3 @@ Du kan ladda ner den från [här](https://releases.aspose.com/slides/java/).
 Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan få stöd från communityforumet [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

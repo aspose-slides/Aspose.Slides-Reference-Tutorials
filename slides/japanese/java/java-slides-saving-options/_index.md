@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの保存オプション
-
-
 
 ダイナミックなプレゼンテーションの世界において、Javaは汎用性の高い言語として台頭し、スライドショーを強化するための豊富なツールとライブラリを提供しています。スライドの管理とカスタマイズに関しては、Aspose.Slides for Javaが強力なソリューションとして際立っています。この記事では、Aspose.Slides for Javaを使ったJavaスライドの保存オプションの魅力的な世界を詳しく見ていきます。
 
@@ -54,11 +46,3 @@ Aspose.Slides for Java を使用して、Java スライドで定義済みのビ�
 Aspose.Slidesを使用して、JavaでPowerPointプレゼンテーションを読み取り専用として保存する方法を学びましょう。ステップバイステップの手順とコード例でコンテンツを保護します。
 ### [Javaスライドでプロパティを保存する](./save-properties-in-java-slides/)
 Aspose.Slides for Java で PowerPoint プレゼンテーションを最適化しましょう。プロパティの設定、暗号化の無効化、パスワード保護の追加、そして簡単な保存方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

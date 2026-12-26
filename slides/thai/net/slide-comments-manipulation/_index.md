@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการความคิดเห็นของสไลด์
-
 
 ## การแนะนำ
 
@@ -35,11 +28,3 @@
 เพิ่มความลึกและการโต้ตอบให้กับงานนำเสนอของคุณด้วย Aspose.Slides API เรียนรู้วิธีการผสานรวมความคิดเห็นลงในสไลด์ของคุณได้อย่างง่ายดายโดยใช้ .NET เพิ่มการมีส่วนร่วมและดึงดูดผู้ฟังของคุณ
 ### [การจัดการความคิดเห็นสมัยใหม่](./modern-comments/)
 ปรับปรุงกระบวนการทำงานร่วมกันและการตอบรับด้วยการจัดการความคิดเห็นที่ทันสมัยโดยใช้ Aspose.Slides เรียนรู้วิธีปรับปรุงการสื่อสารในงานนำเสนอของคุณและเพิ่มผลผลิตให้สูงสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

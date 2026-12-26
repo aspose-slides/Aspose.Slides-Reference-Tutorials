@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint의 문단 끝 속성
 
 ## 소개
@@ -93,11 +87,3 @@ if (pres != null) {
 네, Aspose.Slides API를 통해 슬라이드에 애니메이션과 전환 효과를 추가할 수 있습니다.
 ### 문제가 발생하거나 질문이 있는 경우 어디에서 지원을 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원 및 커뮤니티 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

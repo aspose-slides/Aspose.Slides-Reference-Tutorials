@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chú giải cỡ chữ trong Java Slides
-
 
 ## Giới thiệu về Font Size Legend trong Java Slides
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### Tôi có thể tìm thêm thông tin và tài liệu về Aspose.Slides ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và tham chiếu API cho Aspose.Slides for Java trên trang web tài liệu Aspose. Truy cập [đây](https://reference.aspose.com/slides/java/) để biết thông tin chi tiết về việc sử dụng thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

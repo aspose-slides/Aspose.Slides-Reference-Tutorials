@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Şekilleri Oluşturun ve Hareketlendirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -34,7 +29,6 @@ Başlamadan önce aşağıdaki gereksinimlerin karşılandığından emin olun:
 ### Çevre Kurulum Gereksinimleri
 - .NET yüklü bir geliştirme ortamı (örneğin, Visual Studio).
   
-
 ### Bilgi Önkoşulları
 - Temel C# bilgisi ve nesne yönelimli programlamaya aşinalık.
 - PowerPoint'te sunumlarla çalışma konusunda biraz bilgi sahibi olmak faydalı olacaktır.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Sunuyu PPTX biçiminde belirtilen bir yola kaydedin
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

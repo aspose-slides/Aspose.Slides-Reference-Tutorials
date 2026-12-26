@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar quadro de zoom no PowerPoint
 
 ## Introdução
@@ -121,11 +115,3 @@ Sim, o Aspose.Slides permite que você personalize várias propriedades dos Zoom
 Com certeza! Você pode adicionar imagens personalizadas ao Zoom Frames lendo arquivos de imagem e adicionando-os à apresentação.
 ### Onde posso encontrar mais exemplos e documentação?
 Você pode encontrar documentação e exemplos abrangentes no [Página de documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

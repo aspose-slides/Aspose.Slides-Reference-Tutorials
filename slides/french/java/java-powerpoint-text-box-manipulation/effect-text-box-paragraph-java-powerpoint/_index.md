@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effet de paragraphe de zone de texte dans PowerPoint Java
 
 ## Introduction
@@ -68,11 +62,3 @@ Une documentation détaillée est disponible [ici](https://reference.aspose.com/
 Vous pouvez obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides pour Java prend-il en charge les formats de fichiers PowerPoint autres que .pptx ?
 Oui, il prend en charge divers formats PowerPoint, notamment .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TreeMap diagramok létrehozása és testreszabása az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -179,11 +174,3 @@ V5: Természetesen! Ciklusok segítségével programozottan generálhat és konf
 ## Erőforrás
 - **Dokumentáció:** Látogassa meg a [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/python/) részletes információkért az összes funkcióról.
 - **Közösségi fórum:** Csatlakozzon a beszélgetésekhez, vagy tegyen fel kérdéseket a [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

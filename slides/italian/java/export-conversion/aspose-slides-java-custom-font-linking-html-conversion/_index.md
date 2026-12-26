@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il collegamento di font personalizzati nella conversione HTML con Aspose.Slides Java
 
 ## Introduzione
@@ -181,11 +176,3 @@ A5: Assicurati che il server che ospita i font sia conforme alle policy di sicur
 - **Supporto**: Partecipa alla discussione su Aspose [forum di supporto](https://forum.aspose.com/c/slides/11) per domande o assistenza nella risoluzione dei problemi.
 
 Implementando questi passaggi, sarai in grado di convertire senza problemi le presentazioni con collegamento di font personalizzati utilizzando Aspose.Slides Java, assicurandoti che i tuoi file abbiano un aspetto impeccabile indipendentemente da dove vengano visualizzati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

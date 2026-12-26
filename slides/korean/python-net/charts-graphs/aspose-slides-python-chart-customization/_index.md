@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 차트 사용자 정의 마스터하기: 정보 숨기기 및 스타일링 시리즈
 
 ## 소개
@@ -207,11 +202,3 @@ def customize_series_style():
 - **리소스 최적화**: 성능 문제 없이 대규모 데이터 세트를 처리할 수 있을 만큼 코드의 효율성을 확인하세요.
 - **오류 처리**: 파일 접근이나 데이터 조작과 관련된 잠재적 문제를 관리하기 위해 오류 처리를 구현합니다.
 - **확장성**: 추가적인 차트 사용자 정의 등 향후 요구 사항에 맞춰 스크립트를 확장 가능하도록 설계합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

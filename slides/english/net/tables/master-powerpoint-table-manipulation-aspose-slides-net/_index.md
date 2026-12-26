@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Table Manipulation with Aspose.Slides for .NET
 ## Introduction
 Updating tables in PowerPoint presentations can be challenging when done manually, especially with large datasets. **Aspose.Slides for .NET** offers a powerful solution to automate these tasks, saving time and reducing errors.
@@ -144,11 +139,3 @@ Here are some common questions you might have:
 - [Free Trial Version](https://releases.aspose.com/slides/net/)
 - [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中從 SVG 物件新增映像
-
 
 ## Java 投影片中從 SVG 物件新增影像的介紹
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java 可以處理各種 SVG 圖像。但是，非常大或複�
 ### 將 SVG 圖像新增至幻燈片後，我可以自訂其外觀（例如顏色或樣式）嗎？
 
 是的，您可以使用 Aspose.Slides for Java 的廣泛 API 自訂 SVG 影像的外觀。您可以根據需要變更顏色、套用樣式並進行其他調整。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

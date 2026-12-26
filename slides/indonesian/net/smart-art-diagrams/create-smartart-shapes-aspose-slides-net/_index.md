@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bentuk SmartArt di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -98,11 +93,3 @@ Kita akan mulai dengan menyiapkan direktori, membuat objek presentasi, lalu mena
    ```csharp
    pres.Save(dataDir + "SimpleSmartArt_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

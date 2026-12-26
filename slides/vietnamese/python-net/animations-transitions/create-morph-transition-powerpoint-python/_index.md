@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hiệu ứng chuyển tiếp Morph trong PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 Bạn có muốn thêm hiệu ứng chuyển tiếp động vào bài thuyết trình PowerPoint của mình không? Hiệu ứng chuyển tiếp "Morph", do Microsoft giới thiệu, tạo hiệu ứng động liền mạch giữa các slide—hoàn hảo để tạo các bài thuyết trình hấp dẫn và chuyên nghiệp. Hướng dẫn này sẽ hướng dẫn bạn triển khai tính năng này bằng thư viện Aspose.Slides mạnh mẽ với Python.
@@ -82,11 +77,3 @@ Lưu công việc của bạn:
     # Lưu bản trình bày vào thư mục đầu ra đã chỉ định.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

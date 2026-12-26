@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ta Metin Sütunları Nasıl Yapılandırılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -217,11 +212,3 @@ Artık Aspose.Slides for Java kullanarak metin sütunlarını nasıl yapılandı
 - **Ücretsiz Deneme:** İle başla [Aspose ücretsiz deneme](https://releases.aspose.com/slides/java/) Özellikleri test etmek için.
 - **Geçici Lisans:** Genişletilmiş test yeteneklerine şu şekilde erişin: [geçici lisanslar](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Toplulukla veya Aspose desteğiyle bağlantı kurun [Aspose forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

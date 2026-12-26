@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία μικρογραφιών εικόνων από σημειώσεις διαφανειών χρησιμοποιώντας το Aspose.Slides για .NET
 ## Εισαγωγή
 Η δημιουργία οπτικού περιεχομένου από παρουσιάσεις είναι απαραίτητη όταν χρειάζεστε λεπτομερείς πληροφορίες, όπως σημειώσεις διαφανειών σε μορφή μικρογραφιών. Αυτός ο περιεκτικός οδηγός θα σας δείξει πώς να δημιουργήσετε μικρογραφίες σημειώσεων διαφανειών χρησιμοποιώντας το Aspose.Slides για .NET, μια ισχυρή βιβλιοθήκη που απλοποιεί τις εργασίες διαχείρισης παρουσιάσεων.
@@ -118,11 +113,3 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/slides/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

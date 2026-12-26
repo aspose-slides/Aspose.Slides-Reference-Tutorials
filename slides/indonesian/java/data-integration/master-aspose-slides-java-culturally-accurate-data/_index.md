@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Menetapkan Budaya Pilihan dan Menghitung Rumus Spreadsheet untuk Akurasi Budaya
 
 ## Perkenalan
@@ -184,11 +179,3 @@ A: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untu
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Pembelian**: Beli lisensi melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**:Coba Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

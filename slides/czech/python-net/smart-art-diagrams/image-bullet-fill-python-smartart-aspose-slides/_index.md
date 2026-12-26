@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace výplně obrázků s odrážkami v Pythonu SmartArt s Aspose.Slides
 
 ## Zavedení
@@ -184,11 +179,3 @@ Pro další zkoumání zvažte experimentování s různými rozvrženími a obr
 - **Bezplatná zkušební verze**: [Vyzkoušet zdarma](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

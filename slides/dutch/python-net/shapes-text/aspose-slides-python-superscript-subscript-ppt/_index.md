@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u superscript en subscript toevoegt in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -189,11 +184,3 @@ Overweeg als volgende stap om andere functies van Aspose.Slides te verkennen of 
 - **Steun**: Sluit u aan bij het communityforum voor extra ondersteuning en discussies op [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Met deze handleiding bent u nu in staat om dynamische presentaties te maken die effectief gebruikmaken van superscript- en subscript-tekstopmaak. Veel plezier met presenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animowanie serii w slajdach Java
-
 
 ## Wprowadzenie do animowania serii w Aspose.Slides dla Java
 
@@ -133,11 +126,3 @@ Możesz rozszerzyć pętlę w kroku 3, aby dodać animacje dla wszystkich serii 
 ### Jak mogę dostosować czas trwania animacji i opóźnienie?
 
 Możesz dostosować czas trwania animacji i opóźnienie, ustawiając właściwości efektów animacji. Sprawdź dokumentację Aspose.Slides for Java, aby uzyskać szczegółowe informacje na temat dostępnych opcji dostosowywania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

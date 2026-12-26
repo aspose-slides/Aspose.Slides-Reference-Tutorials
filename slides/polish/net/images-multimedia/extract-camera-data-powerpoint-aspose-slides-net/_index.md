@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie efektywnego pobierania danych z aparatu w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -159,11 +154,3 @@ Gotowy na głębsze zanurzenie? Spróbuj zastosować te techniki w swoim kolejny
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for .NET i zmień sposób, w jaki obsługujesz prezentacje PowerPoint już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ο ριζικός κατάλογος ClsId σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό του ClsId του ριζικού καταλόγου στο Aspose.Slides για Java
 
@@ -115,11 +108,3 @@ try {
 ### Υπάρχουν περιορισμοί στα CLSID που μπορώ να χρησιμοποιήσω;
 
 Τα CLSID που μπορείτε να χρησιμοποιήσετε καθορίζονται συνήθως από τις εφαρμογές που είναι εγκατεστημένες στο σύστημα. Θα πρέπει να χρησιμοποιείτε CLSID που αντιστοιχούν σε έγκυρες εφαρμογές που έχουν τη δυνατότητα χειρισμού υπερσυνδέσμων. Λάβετε υπόψη ότι η χρήση ενός μη έγκυρου CLSID μπορεί να οδηγήσει σε μη αναμενόμενη συμπεριφορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

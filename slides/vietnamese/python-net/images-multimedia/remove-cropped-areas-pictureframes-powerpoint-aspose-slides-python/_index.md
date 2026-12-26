@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa vùng bị cắt khỏi PictureFrames trong PowerPoint bằng Aspose.Slides cho Python
 
 Bạn đang gặp khó khăn với các phần cắt không mong muốn trong hình ảnh PowerPoint? Hướng dẫn này hướng dẫn bạn cách xóa các vùng này bằng thư viện Aspose.Slides dành cho Python. Bằng cách làm theo quy trình từng bước này, bạn sẽ nâng cao khả năng thao tác hình ảnh trong các slide PowerPoint một cách hiệu quả.
@@ -111,11 +106,3 @@ A5: Sử dụng công cụ gỡ lỗi của Python và tham khảo tài liệu A
 - [Giấy phép dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

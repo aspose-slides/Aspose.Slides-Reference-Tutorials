@@ -37,11 +37,6 @@ url: /el/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java δημιουργία διαγράμματος PowerPoint με Aspose.Slides
 
 ## Εισαγωγή
@@ -230,11 +225,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Πώς να δημιουργήσετε συγκεντρωτικό στήλης διάγραμμα σε Java με Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Πώς να Προσθέσετε και να Διαμορφώσετε Διαγράμματα σε Παρουσιάσεις Χρησιμοποιώντας Aspose.Slides για Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Δημιουργία Κινούμενου PowerPoint Java – Κινούμενα Διαγράμματα PowerPoint με Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

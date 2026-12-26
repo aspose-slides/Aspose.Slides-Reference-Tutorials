@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าสีชิ้นส่วนของแผนภูมิวงกลมอัตโนมัติใน Java Slides
-
 
 ## การแนะนำการตั้งค่าสีชิ้นส่วนของแผนภูมิวงกลมอัตโนมัติใน Java Slides
 
@@ -206,11 +199,3 @@ chart.getChartTitle().getTextFrameForOverriding().getParagraphs().get_Item(0).ge
 ```
 
 คุณสามารถปรับขนาดตัวอักษร ความหนา และรูปแบบตัวเอียงตามที่ต้องการได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

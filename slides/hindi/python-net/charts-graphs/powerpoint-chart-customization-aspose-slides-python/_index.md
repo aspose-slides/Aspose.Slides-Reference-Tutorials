@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट चार्ट अनुकूलन में महारत हासिल करें: आपका चरण-दर-चरण गाइड
 
 ## परिचय
@@ -178,11 +173,3 @@ def save_presentation():
    - उपयोग `pip install aspose.slides` इसे अपने परिवेश में जोड़ने के लिए.
 2. **क्या मैं इस लाइब्रेरी का उपयोग अन्य चार्ट प्रकारों के साथ कर सकता हूँ?**
    - हां, Aspose.Slides विभिन्न चार्ट प्रकारों का समर्थन करता है; अधिक जानकारी के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

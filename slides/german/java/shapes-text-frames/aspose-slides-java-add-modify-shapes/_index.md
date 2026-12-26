@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienmanipulation mit Aspose.Slides für Java meistern: Formen hinzufügen und ändern
 
 ## Einführung
@@ -193,11 +188,3 @@ Mit Aspose.Slides für Java können Sie Folienerstellung, Formerweiterung und Ei
    - Verwenden Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen ordnungsgemäß zu verwalten und Fallback-Mechanismen bereitzustellen.
 2. **Kann ich mit Aspose.Slides für Java benutzerdefinierte Formen hinzufügen?**
    - Ja, Sie können benutzerdefinierte Formen erstellen, indem Sie deren Koordinaten und Eigenschaften definieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modern UI Geliştirme için Aspose.Slides Java Kullanarak PowerPoint Sunumlarını XAML'e Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -173,11 +168,3 @@ Daha detaylı bilgi ve destek için:
 - **Ücretsiz Deneme**: Aspose.Slides'ın yeteneklerini test etmek için ücretsiz denemeye başlayın.
 - **Geçici Lisans**:Uzun süreli kullanım için geçici lisans alın.
 - **Destek**: Ziyaret edin [Aspose forumları](https://forum.aspose.com/c/slides/11) Topluluk ve profesyonel yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

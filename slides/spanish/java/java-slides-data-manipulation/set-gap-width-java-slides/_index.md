@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho del espacio en las diapositivas de Java
-
 
 ## Introducción a la configuración del ancho de espacio en Aspose.Slides para Java
 
@@ -166,11 +159,3 @@ Sí, Aspose.Slides para Java ofrece amplias funciones para la personalización d
 ### ¿Dónde puedo encontrar más recursos y documentación?
 
 Puede encontrar documentación completa y recursos adicionales sobre Aspose.Slides para Java en [Sitio web de Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie obsługi tokenów przerwań za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -168,11 +163,3 @@ Eksperymentuj dalej, eksperymentując z różnymi scenariuszami przerwania lub i
 - **Zakup:** [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Rozpocznij pracę z Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

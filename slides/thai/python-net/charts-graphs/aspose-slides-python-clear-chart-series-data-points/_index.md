@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ล้างจุดข้อมูลชุดแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides Python
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_clear_specific_chart_series_datapoints_d
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/slides/python-net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

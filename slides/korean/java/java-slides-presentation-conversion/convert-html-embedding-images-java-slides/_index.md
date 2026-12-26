@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에 HTML 삽입 이미지 변환
-
 
 ## HTML 내장 이미지를 Java 슬라이드로 변환하는 방법 소개
 
@@ -133,12 +126,3 @@ try {
 ### 변환 중에 오류가 발생하면 어떻게 처리합니까?
 
 변환 프로세스 중에 발생할 수 있는 예외를 처리하기 위해 try-catch 블록으로 변환 코드를 감쌀 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

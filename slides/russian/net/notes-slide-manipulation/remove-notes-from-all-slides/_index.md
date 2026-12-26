@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить заметки со всех слайдов
-
 
 Если вы разработчик .NET, работающий с презентациями PowerPoint, вы можете столкнуться с необходимостью удаления заметок со всех слайдов презентации. Это может быть полезно, когда вы хотите очистить слайды и удалить любую дополнительную информацию, которая не предназначена для вашей аудитории. В этом пошаговом руководстве мы проведем вас через процесс использования Aspose.Slides для .NET для эффективного выполнения этой задачи.
 
@@ -105,11 +98,3 @@ Aspose.Slides for .NET — не бесплатная библиотека. Ин�
 ### 5. Поддерживает ли Aspose.Slides for .NET новейшие форматы PowerPoint?
 
 Да, Aspose.Slides for .NET поддерживает широкий спектр форматов PowerPoint, включая последние версии. Подробности можно узнать в документации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

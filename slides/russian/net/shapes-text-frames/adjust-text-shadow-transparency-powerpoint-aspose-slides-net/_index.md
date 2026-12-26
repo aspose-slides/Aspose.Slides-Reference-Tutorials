@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить прозрачность тени текста в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -36,7 +31,6 @@
 - Среда разработки, поддерживающая C#, например Visual Studio.
 - .NET Core или .NET Framework, в зависимости от потребностей вашего проекта.
   
-
 ### Необходимые знания
 - Базовые знания программирования на C# и принципов объектно-ориентированного программирования.
 - Опыт программной работы с файлами PowerPoint приветствуется, но не является обязательным.
@@ -83,11 +77,3 @@ Install-Package Aspose.Slides
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

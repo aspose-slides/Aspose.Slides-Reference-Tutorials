@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duotone-effecten onder de knie krijgen in Aspose.Slides voor .NET
 
 ## Invoering
@@ -89,11 +83,3 @@ Ja, Aspose.Slides wordt regelmatig bijgewerkt om compatibiliteit met de nieuwste
 Absoluut. Bekijk de Aspose.Slides-documentatie voor geavanceerde aanpassingsopties.
 ### Is er een proefversie beschikbaar voor Aspose.Slides?
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

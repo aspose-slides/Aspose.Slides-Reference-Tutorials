@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando Deslocamento de Alongamento à Esquerda no PowerPoint com Aspose.Slide
 
 ## Introdução
@@ -93,11 +87,3 @@ R: O Aspose.Slides é atualizado regularmente para garantir compatibilidade com 
 A: Explore o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/) para exemplos e orientações abrangentes.
 ### P: Posso aplicar vários deslocamentos de alongamento a uma única forma?
 R: Sim, você pode combinar vários deslocamentos de alongamento para obter efeitos visuais complexos e personalizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

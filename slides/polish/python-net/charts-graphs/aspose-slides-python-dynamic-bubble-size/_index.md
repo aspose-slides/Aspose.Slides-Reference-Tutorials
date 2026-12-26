@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dynamicznych rozmiarów bąbelków na wykresach programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -168,12 +163,3 @@ Aby dowiedzieć się więcej, zanurkuj w [Dokumentacja Aspose.Slides](https://re
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Python i zacznij tworzyć dynamiczne prezentacje już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

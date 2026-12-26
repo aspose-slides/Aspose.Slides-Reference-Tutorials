@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получите эффективные значения шрифта в Java PowerPoint
 
 ## Введение
@@ -70,11 +64,3 @@ Aspose.Slides обеспечивает комплексную поддержку
 Да, Aspose.Slides позволяет вам получить доступ к значениям шрифтов из защищенных паролем презентаций, при условии предоставления вами правильных учетных данных.
 ### Существуют ли какие-либо ограничения на извлекаемые свойства шрифта?
 Aspose.Slides предлагает обширные возможности для извлечения свойств шрифта, охватывая наиболее распространенные аспекты форматирования. Однако некоторые расширенные или специализированные функции шрифта могут быть недоступны с помощью этого метода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

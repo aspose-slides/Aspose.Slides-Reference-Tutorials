@@ -7,14 +7,7 @@ weight: 10
 url: /java/presentation-properties/access-layout-formats-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Layout Formats in Java Slides
-
 
 ## Introduction to Access Layout Formats in Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Access the first shape on
 ```
 
 You can then use the `IFillFormat` and `ILineFormat` methods as shown in the previous answers to modify the shape's fill and line formats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

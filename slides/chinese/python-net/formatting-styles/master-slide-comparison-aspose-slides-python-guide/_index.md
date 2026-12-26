@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中掌握幻灯片比较
 
 ## 介绍
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上掌握幻灯片比较的旅程，并以前所未有的方式简化您的 PowerPoint 管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Java Slides in GIF konvertieren
-
 
 ## Einführung in die Konvertierung in GIF in Java Slides
 
@@ -119,11 +112,3 @@ Ja, Aspose.Slides für Java eignet sich gut für Stapelkonvertierungsaufgaben. S
 ### Wo kann ich auf die Aspose.Slides-Bibliothek für Java zugreifen?
 
 Sie können Aspose.Slides für Java von der Aspose-Website herunterladen: [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

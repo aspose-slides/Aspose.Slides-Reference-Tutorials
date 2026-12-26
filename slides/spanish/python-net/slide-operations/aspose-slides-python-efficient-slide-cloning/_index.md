@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar diapositivas de PowerPoint de forma eficiente con Aspose.Slides para Python
 
 ### Introducción
@@ -169,11 +164,3 @@ En este tutorial, exploramos cómo clonar diapositivas dentro de la misma presen
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Con esta guía completa, ya estás preparado para clonar diapositivas eficazmente con Aspose.Slides para Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

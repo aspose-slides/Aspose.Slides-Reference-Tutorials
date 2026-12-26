@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Font PowerPoint Java
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Pelajari cara melakukan substitusi font dalam presentasi PowerPoint Java menggun
 Pelajari cara memformat bingkai teks dalam presentasi PowerPoint Java dengan Aspose.Slides untuk Java. Sempurnakan tampilan visual slide Anda dengan mudah.
 ### [Data Gaya Teks Efektif dalam PowerPoint Java](./effective-text-style-data-java-powerpoint/)
 Kuasai manipulasi gaya teks dalam presentasi PowerPoint Java dengan Aspose.Slides untuk Java. Sesuaikan pemformatan secara dinamis untuk pembuatan konten yang berdampak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

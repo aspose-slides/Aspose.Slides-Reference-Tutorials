@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűméret-jelmagyarázat Java diákban
-
 
 ## Bevezetés a betűméret-jelmagyarázatba Java diákban
 
@@ -143,11 +136,3 @@ Itt letiltjuk az automatikus tengelyméretezést, és megadjuk a függőleges te
 ### Hol találok további információt és dokumentációt az Aspose.Slides-ről?
 
 Az Aspose.Slides for Java átfogó dokumentációját és API-referenciáit az Aspose dokumentációs weboldalán találja. Látogassa meg a következőt: [itt](https://reference.aspose.com/slides/java/) részletes információkat a könyvtár használatáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

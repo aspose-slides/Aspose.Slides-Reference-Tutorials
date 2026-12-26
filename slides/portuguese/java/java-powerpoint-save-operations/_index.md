@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações de salvamento do PowerPoint em Java
-
 
 ## Introdução
 
@@ -40,11 +33,3 @@ Aprenda a salvar apresentações do PowerPoint em arquivos programaticamente usa
 Aprenda a salvar apresentações do PowerPoint em um fluxo usando o Aspose.Slides para Java. Siga nosso guia passo a passo para uma integração perfeita.
 ### [Salvar PowerPoint com senha](./save-powerpoint-with-password/)
 Aprenda a adicionar proteção por senha às apresentações do PowerPoint usando o Aspose.Slides para Java. Proteja seus slides com facilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

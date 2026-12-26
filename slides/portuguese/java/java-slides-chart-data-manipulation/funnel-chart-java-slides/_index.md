@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de funil em slides Java
-
 
 ## Introdução à criação de um gráfico de funil no Aspose.Slides para Java
 
@@ -145,11 +138,3 @@ Você pode ajustar a posição e o tamanho do Gráfico de Funil modificando as c
 ### Posso exportar o gráfico para diferentes formatos, como PDF ou imagem?
 
 Sim, o Aspose.Slides para Java permite exportar a apresentação com o Gráfico de Funil para vários formatos, incluindo PDF, formatos de imagem e muito mais. Você pode usar o `SaveFormat` opções para especificar o formato de saída desejado ao salvar a apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

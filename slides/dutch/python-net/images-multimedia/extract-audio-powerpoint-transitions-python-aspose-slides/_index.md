@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u audio uit PowerPoint-dia-overgangen kunt extraheren met Python en Aspose.Slides
 
 ## Invoering
@@ -174,11 +169,3 @@ Bezoek hun officiële [documentatie](https://reference.aspose.com/slides/python-
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/slides/11) 
 
 Begin vandaag nog met Aspose.Slides en ontgrendel het volledige potentieel van PowerPoint-presentaties in Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

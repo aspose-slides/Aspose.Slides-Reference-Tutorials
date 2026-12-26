@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java で外部フォントを読み込む方法: ステップバイステップガイド
 
 ## 導入
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## 結論
 Aspose.Slides for Javaに外部フォントを読み込み、プレゼンテーションの見栄えを向上させる方法を学習しました。これらの手順に従うことで、カスタムフォントをシームレスに統合し、ドキュメントにプロフェッショナルな雰囲気を加えることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

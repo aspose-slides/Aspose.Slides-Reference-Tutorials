@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Özellikleri Nasıl Güncellenir
 
 ## giriiş
@@ -199,11 +194,3 @@ Aspose.Slides for .NET kullanarak PowerPoint özelliklerini etkili bir şekilde 
 - **Ücretsiz Deneme:** Bunu şununla deneyin: [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** Bir tane talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** Tartışmalara katılın [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

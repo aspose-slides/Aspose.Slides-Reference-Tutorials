@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحريك سلسلة مخططات في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -187,11 +182,3 @@ A3: يدعم Aspose.Slides التخصيص المكثف، ولكن من الأف�
 - **نسخة تجريبية مجانية**: [جرب Aspose Slides](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose - الشرائح](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

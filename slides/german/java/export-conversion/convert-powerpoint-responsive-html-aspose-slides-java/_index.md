@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint-Präsentationen mit Aspose.Slides für Java in Responsive HTML
 
 ## Einführung
@@ -162,11 +157,3 @@ A: Absolut! Sie können CSS verwenden, um Ihren responsiven HTML-Inhalt nach Bed
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie noch heute mit der Erstellung dynamischer, reaktionsschneller Webpräsentationen mit Aspose.Slides für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

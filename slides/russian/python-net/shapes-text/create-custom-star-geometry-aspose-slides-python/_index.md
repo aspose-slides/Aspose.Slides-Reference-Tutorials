@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательской звездной геометрии на Python с использованием Aspose.Slides для презентаций
 
 ## Введение
@@ -203,11 +198,3 @@ def create_presentation_with_custom_shape():
 - **Форум поддержки:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Готовы попробовать создать пользовательские геометрии в своих презентациях? Начните сегодня с Aspose.Slides для Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

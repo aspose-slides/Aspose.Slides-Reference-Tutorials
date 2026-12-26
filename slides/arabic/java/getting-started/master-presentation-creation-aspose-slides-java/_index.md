@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء العروض التقديمية وتزيينها باستخدام Aspose.Slides Java
 
 قد يكون إنشاء عروض تقديمية ديناميكية مهمة شاقة، خاصةً عند أتمتة هذه العملية ضمن تطبيقات جافا. لحسن الحظ، **Aspose.Slides لـ Java** يقدم حلاً فعالاً، يتيح لك إنشاء ملفات PowerPoint ومعالجتها برمجيًا. سيرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Slides Java لإنشاء عروض تقديمية بسهولة، مع التركيز على إنشاء الشرائح وإضافة عناصر زخرفية.
@@ -181,11 +176,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا لاستخدام Aspose.Slides Java لتلبية احتياجاتك في أتمتة العروض التقديمية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte tvary plnou barvou v PowerPointu
 
 ## Zavedení
@@ -93,11 +87,3 @@ Ano, Aspose.Slides pro Javu umožňuje otevírat, upravovat a ukládat existují
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [Webové stránky Aspose](https://releases.aspose.com/).
 ### Kde najdu další dokumentaci a podporu?
 Podrobná dokumentace je k dispozici na [Webové stránky Aspose](https://reference.aspose.com/slides/java/)a můžete vyhledat podporu na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

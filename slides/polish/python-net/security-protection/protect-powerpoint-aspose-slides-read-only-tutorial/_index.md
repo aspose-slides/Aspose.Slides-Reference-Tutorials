@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć prezentację PowerPoint w trybie tylko do odczytu za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -147,11 +142,3 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach już dziś!
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Możesz swobodnie eksplorować te zasoby, aby pogłębić swoje zrozumienie i wykorzystać pełny potencjał Aspose.Slides w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

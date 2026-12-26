@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So identifizieren Sie verbundene Zellen in PowerPoint-Tabellen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -168,11 +163,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung in Ihrem nächsten P
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie nun in der Lage, verbundene Zellen in PowerPoint-Tabellen sicher zu bearbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

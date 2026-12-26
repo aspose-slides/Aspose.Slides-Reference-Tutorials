@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเปลี่ยนสไลด์ใน PowerPoint ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ pres.Save(dataDir + "SampleTransition_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี**:ทดสอบคุณลักษณะของ Aspose.Slides ด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อทดสอบขยายเวลาได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Legen Sie den Master-Folienhintergrund mit Aspose.Slides für Java fest
 
 ## Einführung
@@ -170,11 +165,3 @@ Bereit, Ihre Präsentationsfähigkeiten zu verbessern? Beginnen Sie noch heute m
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um Aspose.Slides zu testen [Hier](https://releases.aspose.com/slides/java/).
 - **Temporäre Lizenz:** Fordern Sie eine temporäre Lizenz an von [Aspose-Lizenzierung](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum:** Treten Sie der Community bei, um Unterstützung zu erhalten unter [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين نطاق البيانات في شرائح Java
-
 
 ## مقدمة لتعيين نطاق البيانات في شرائح Java
 
@@ -105,11 +98,3 @@ presentation.save(dataDir + "SetDataRange_out.pptx", SaveFormat.Pptx);
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة موسعة لـ Aspose.Slides for Java على موقع وثائق Aspose: [مراجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Waarden en eenheidsschaal ophalen uit assen in Java-dia's
-
 
 ## Inleiding tot het verkrijgen van waarden en eenheidsschaal uit assen in Java-dia's
 
@@ -130,11 +123,3 @@ Ja, u kunt Aspose.Slides voor Java gebruiken in commerciële projecten. Het bied
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en aanvullende bronnen vindt u op de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

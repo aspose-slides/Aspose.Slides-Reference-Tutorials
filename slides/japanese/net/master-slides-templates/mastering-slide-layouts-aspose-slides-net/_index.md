@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でスライドレイアウトをマスターする: 開発者向け完全ガイド
 
 ## 導入
@@ -232,11 +227,3 @@ A2: よくある問題としては、マスタースライドにレイアウト�
 
 **Q3: プレゼンテーションのさまざまなセクションで異なるスライド レイアウトを処理するにはどうすればよいですか?**
 A3: Aspose.Slides を使用して、セクションの要件に基づいて適切なレイアウト タイプをプログラムで選択および適用し、プレゼンテーション全体で一貫した書式設定を保証します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

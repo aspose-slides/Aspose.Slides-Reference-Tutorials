@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fejléc és lábléc kezelésének elsajátítása PowerPointban az Aspose.Slides for Python segítségével
 
 mai digitális korban kulcsfontosságú a professzionális prezentációk készítése. Akár üzleti prezentációt készítesz, akár oktató jellegű előadást tartasz, a megfelelő fejlécekkel és láblécekkel ellátott, kifinomult diák elengedhetetlenek. Ez az oktatóanyag végigvezet az Aspose.Slides Pythonhoz való használatán, hogy hatékonyan kezelhesd a PowerPoint jegyzetdiák fejléceit és lábléceit.
@@ -180,11 +175,3 @@ Próbáld ki ezeket a fejléc- és lábléckezelési technikákat a következő 
 - **Dokumentáció:** [Aspose.Slides Python API referencia](https://reference.aspose.com/slides/python-net/)
 - **Könyvtár letöltése:** [Aspose.Slides letöltések](https://releases.aspose.com/slides/python-net/)
 - **Licenc vásárlása:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

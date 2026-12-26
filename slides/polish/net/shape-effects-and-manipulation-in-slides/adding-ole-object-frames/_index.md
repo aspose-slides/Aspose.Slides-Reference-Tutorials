@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie ramek obiektów OLE do prezentacji za pomocą Aspose.Slides
 
 ## Wstęp
@@ -92,11 +86,3 @@ O: Tak, Aspose.Slides obsługuje najnowsze formaty plików PowerPoint, w tym PPT
 O: Oczywiście, możesz dostosować rozmiar, położenie i inne właściwości ramki obiektu OLE według swoich preferencji.
 ### P: Gdzie mogę szukać pomocy, jeśli napotkam trudności w trakcie wdrażania?
 A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i wskazówek ze strony społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

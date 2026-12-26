@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez Aspose.Slides pour Java : gérez efficacement les paramètres et les modèles de diaporamas
 
 ## Introduction
@@ -193,11 +188,3 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte de ces conseils pour de
 
 ## Conclusion
 Dans ce tutoriel, vous avez appris à gérer efficacement les paramètres des diaporamas avec Aspose.Slides pour Java. De la configuration des minutages et des couleurs de stylet au clonage de diapositives et à la définition de plages d'affichage spécifiques, ces techniques permettent aux développeurs d'améliorer la qualité et l'automatisation des présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

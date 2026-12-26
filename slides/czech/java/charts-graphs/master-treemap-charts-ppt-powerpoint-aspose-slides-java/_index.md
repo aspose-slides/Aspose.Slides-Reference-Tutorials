@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí grafů TreeMap v PowerPointu s Aspose.Slides pro Javu
 
 ## Zavedení
@@ -194,11 +189,3 @@ Díky tomuto tutoriálu jste se naučili, jak vytvořit a přizpůsobit graf Tre
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k dalšímu prozkoumávání možností Aspose.Slides pro vylepšení vašich prezentací v PowerPointu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

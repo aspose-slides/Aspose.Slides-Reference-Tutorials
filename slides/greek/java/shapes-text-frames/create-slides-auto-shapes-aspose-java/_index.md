@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε διαφάνειες PowerPoint με AutoShapes χρησιμοποιώντας το Aspose.Slides για Java
 ## Εισαγωγή
 Η δημιουργία δυναμικών παρουσιάσεων μέσω προγραμματισμού μπορεί να εξοικονομήσει χρόνο και να βελτιώσει τη συνέπεια μεταξύ των έργων. Είτε αυτοματοποιείτε αναφορές είτε δημιουργείτε σκηνές διαφανειών άμεσα, η εξειδίκευση στη δημιουργία διαφανειών σε Java είναι ανεκτίμητη. Αυτός ο οδηγός σας καθοδηγεί στη δημιουργία καταλόγων, στη δημιουργία παρουσιάσεων PowerPoint, στην προσθήκη Αυτόματων Σχήματων, στη μορφοποίηση κειμένου με κουκκίδες και στην αποθήκευση της εργασίας σας χρησιμοποιώντας το Aspose.Slides για Java.
@@ -147,11 +142,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Λήψεις Aspose](https://releases.aspose.com/slides/java/) & [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Κάντε ερωτήσεις στο φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 Πειραματιστείτε με αυτές τις τεχνικές και εξερευνήστε πώς μπορούν να ενταχθούν στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

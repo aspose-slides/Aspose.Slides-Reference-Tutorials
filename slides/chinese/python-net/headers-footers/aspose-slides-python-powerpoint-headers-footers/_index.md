@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 管理 PowerPoint 页眉和页脚
 
 ## 介绍
@@ -181,11 +176,3 @@ A5：使用 Python 脚本以编程方式修改演示文稿，并根据需要集�
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 按照本指南，您可以使用 Aspose.Slides for Python 高效地管理演示文稿元素，轻松创建专业的幻灯片。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

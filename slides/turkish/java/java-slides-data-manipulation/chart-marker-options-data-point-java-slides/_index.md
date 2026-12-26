@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Veri Noktasındaki Grafik İşaretleyici Seçenekleri
-
 
 ## Java Slaytlarında Veri Noktalarındaki Grafik İşaretleyici Seçeneklerine Giriş
 
@@ -162,11 +155,3 @@ Evet, Aspose.Slides for Java'yı kullanarak başlıklar, eksenler, veri etiketle
 ### Aspose.Slides for Java belgelerine ve indirmelere nereden ulaşabilirim?
 
 Belgeleri şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/slides/java/) ve kütüphaneyi şu adresten indirin: [Burada](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

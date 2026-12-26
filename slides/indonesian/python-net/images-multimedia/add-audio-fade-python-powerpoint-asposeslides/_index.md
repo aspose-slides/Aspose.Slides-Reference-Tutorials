@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Presentasi PowerPoint: Menambahkan Audio Fade In/Out Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -208,11 +203,3 @@ A5: Gunakan Aspose.Slides bersama pustaka seperti PyDub atau moviepy untuk manip
 - **Unduh:** [Dapatkan Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Pembelian:** [Beli Lisensi](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulai di sini](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

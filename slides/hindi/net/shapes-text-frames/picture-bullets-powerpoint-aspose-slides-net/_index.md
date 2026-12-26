@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में पिक्चर बुलेट्स का उपयोग कैसे करें
 
 ## परिचय
@@ -176,11 +171,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन तकनीकों को लागू करना शुरू करें और .NET के लिए Aspose.Slides के साथ अपने प्रस्तुति कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

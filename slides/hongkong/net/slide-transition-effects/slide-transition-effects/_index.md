@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 中的幻燈片過渡效果
 
 # Aspose.Slides 中的幻燈片過渡效果
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET 有免費試用版嗎？
    是的，您可以透過此連結下載免費試用版來試用 Aspose.Slides for .NET： [免費試用](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

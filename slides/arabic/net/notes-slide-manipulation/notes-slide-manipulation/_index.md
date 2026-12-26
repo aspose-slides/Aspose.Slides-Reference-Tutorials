@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملاحظات حول معالجة الشرائح باستخدام Aspose.Slides
-
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية جذابة مهارة أساسية. Aspose.Slides for .NET أداة فعّالة تُمكّنك من إدارة شرائح العرض التقديمي وتخصيصها بسهولة. في هذا الدليل المُفصّل، سنشرح لك بعض المهام الأساسية باستخدام Aspose.Slides for .NET. سنتناول كيفية إدارة رأس وتذييل الصفحة في شرائح الملاحظات، وإزالة الملاحظات من شرائح مُحددة، وإزالة الملاحظات من جميع الشرائح.
 
@@ -173,12 +166,3 @@ presentation.Save(dataDir + "RemoveNotesFromAllSlides_out.pptx", SaveFormat.Pptx
 ### هل يمكنني معالجة جوانب أخرى من عروض PowerPoint باستخدام Aspose.Slides لـ .NET؟
 
 نعم، يوفر Aspose.Slides for .NET مجموعة واسعة من الميزات لإدارة عروض PowerPoint التقديمية، بما في ذلك الشرائح والأشكال والنصوص وغيرها. اطلع على الوثائق لمزيد من التفاصيل.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

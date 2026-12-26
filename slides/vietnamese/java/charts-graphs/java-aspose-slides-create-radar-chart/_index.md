@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ radar trong Java bằng Aspose.Slides
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tùy chỉnh biểu đồ Radar trong Java bằng Aspose.Slides. Thư viện mạnh mẽ này cho phép tùy chỉnh và tích hợp rộng rãi trong các ứng dụng của bạn, khiến nó trở thành lựa chọn tuyệt vời cho các nhà phát triển muốn nâng cao khả năng trình bày của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

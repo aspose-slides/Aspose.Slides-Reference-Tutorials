@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 缩放框架创建动态演示文稿
 
 ## 介绍
@@ -97,11 +91,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 问：在哪里可以购买 Aspose.Slides for .NET 的完整版本？
 您可以购买完整版 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

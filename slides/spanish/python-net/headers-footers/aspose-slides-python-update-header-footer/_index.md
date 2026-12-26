@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar las actualizaciones de encabezado y pie de página en presentaciones con Aspose.Slides para Python
 
 ## Introducción
@@ -157,11 +152,3 @@ Siguiendo esta guía, ha aprendido a automatizar la actualización de encabezado
 - **Prueba gratuita y licencia temporal:** [Obtenga su prueba gratuita o licencia temporal](https://releases.aspose.com/slides/python-net/)
 
 Explora estos recursos para profundizar tu comprensión y aplicación de Aspose.Slides para Python. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

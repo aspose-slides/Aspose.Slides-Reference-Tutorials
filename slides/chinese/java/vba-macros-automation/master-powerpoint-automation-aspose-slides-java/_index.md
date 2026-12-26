@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 实现 PowerPoint 自动化
 
 ## 介绍
@@ -232,11 +227,3 @@ Aspose.Slides 可用于各种场景：
 
 **问题5：** 是否可以使用 Aspose.Slides Java 自动实现幻灯片切换？
 - **一个：** 是的，您可以使用 Aspose.Slides 功能以编程方式设置和自动化幻灯片切换。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

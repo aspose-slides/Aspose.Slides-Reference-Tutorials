@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de transitions morphing dans les présentations PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -166,11 +161,3 @@ A5 : Enregistrez régulièrement vos présentations, gérez efficacement la mé
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ces ressources, vous êtes prêt à explorer toutes les fonctionnalités d'Aspose.Slides pour Python et à propulser vos présentations PowerPoint au niveau supérieur. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und formatieren Sie eine rechteckige Form in PowerPoint mit Aspose.Slides für Python
 ## Einführung
 Mussten Sie Ihren PowerPoint-Präsentationen schon einmal schnell benutzerdefinierte Formen hinzufügen, hatten aber Probleme mit der fehlenden Automatisierung? Wenn Sie es satt haben, Rechtecke Folie für Folie manuell zu formatieren, hilft Ihnen dieses Tutorial weiter. Mit „Aspose.Slides für Python“ automatisieren wir das Hinzufügen und Gestalten einer Rechteckform mit nur wenigen Codezeilen. Am Ende dieses Leitfadens beherrschen Sie:
@@ -90,11 +85,3 @@ Als Nächstes wenden wir eine Formatierung auf unsere Rechteckform an, einschlie
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

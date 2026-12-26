@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 擷取圖表軸值：逐步指南
 
 ## 介紹
@@ -162,11 +157,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_get_values_and_unit_scale_from_axis_out.
 - **免費試用：** [免費試用 Aspose](https://releases.aspose.com/slides/python-net/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

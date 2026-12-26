@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات حديثة في شرائح PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -172,11 +167,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/comments_add_modern_comment_out.pptx", slides.e
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن، اذهب للأمام وقم بتطبيق هذه التقنيات لتعزيز عروضك التقديمية بإمكانيات التعليق الحديثة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

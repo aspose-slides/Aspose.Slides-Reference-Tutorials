@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Font Fallback trong Java PowerPoint
 
 ## Giới thiệu
@@ -61,11 +55,3 @@ Có, Aspose.Slides for Java tương thích với các IDE Java phổ biến như
 Có, giấy phép tạm thời cho các sản phẩm Aspose có thể được lấy từ [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Slides cho Java ở đâu?
 Để được hỗ trợ liên quan đến Aspose.Slides cho Java, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

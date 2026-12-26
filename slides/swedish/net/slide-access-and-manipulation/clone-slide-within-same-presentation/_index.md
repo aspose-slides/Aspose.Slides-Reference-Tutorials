@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild i samma presentation
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -113,11 +106,3 @@ Ja, du kan klona bilder mellan olika presentationer med liknande tekniker. Se ba
 ### Var kan jag hitta mer information om Aspose.Slides för .NET?
 
 För mer detaljerad dokumentation och exempel kan du besöka [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

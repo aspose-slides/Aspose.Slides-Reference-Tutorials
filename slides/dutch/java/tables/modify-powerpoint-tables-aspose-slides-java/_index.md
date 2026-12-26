@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabellen efficiënt aanpassen met Aspose.Slides voor Java
 
 ## Invoering
@@ -180,11 +175,3 @@ A: Ja, je kunt methoden gebruiken zoals `getRows().addClone()` om bestaande rije
 - **Gratis proefperiode:** Begin met een gratis proefperiode door te downloaden van [Aspose releases](https://releases.aspose.com/slides/java/).
 - **Tijdelijke licentie:** Verkrijg een tijdelijke licentie voor volledige toegang tot functies via [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Bezoek de [Aspose-forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

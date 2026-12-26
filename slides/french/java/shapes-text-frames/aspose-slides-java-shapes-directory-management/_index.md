@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création de présentations avec Aspose.Slides Java : ajouter des formes et gérer des répertoires
 
 Bienvenue dans votre guide complet sur l'utilisation d'Aspose.Slides pour Java ! Si vous avez des difficultés à créer des présentations par programmation ou à gérer efficacement des répertoires, ce tutoriel vous montrera comment ajouter des formes comme des ellipses à vos diapositives tout en garantissant une gestion fluide des répertoires. À la fin de ce guide, vous maîtriserez Aspose.Slides Java pour optimiser votre flux de création de présentations.
@@ -214,11 +209,3 @@ Optimiser votre utilisation d'Aspose.Slides Java est essentiel :
 Dans ce tutoriel, vous avez appris à créer des répertoires s'ils n'existent pas et à ajouter des ellipses à vos diapositives de présentation avec Aspose.Slides pour Java. Ces compétences peuvent considérablement améliorer l'automatisation et la gestion de vos présentations. 
 
 Prochaines étapes ? Essayez d'intégrer ces fonctionnalités à un projet plus vaste ou explorez les fonctionnalités plus avancées d'Aspose.Slides pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

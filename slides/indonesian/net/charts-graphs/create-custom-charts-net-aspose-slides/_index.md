@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bagan Kustom di .NET Menggunakan Aspose.Slides
 ## Cara Membuat dan Menyesuaikan Bagan di .NET Menggunakan Aspose.Slides
 ### Perkenalan
@@ -160,11 +155,3 @@ Siap untuk mencobanya? Mulailah membuat grafik yang berdampak hari ini!
 ### Sumber daya
 - [Dokumentasi Aspose Slides](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

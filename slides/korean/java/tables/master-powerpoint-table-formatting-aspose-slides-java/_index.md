@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 PowerPoint 표 서식 마스터하기: 포괄적인 가이드
 
 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션에 효과적인 표 서식을 손쉽게 추출하고 적용해 보세요. 이 가이드는 채우기 서식과 같은 서식 속성을 가져오는 방법을 자세히 설명하여 프레젠테이션을 시각적으로 멋지고 전문적으로 다듬는 데 도움을 줍니다.
@@ -174,11 +169,3 @@ Aspose.Slides는 계층적 테이블 구조를 지원하므로 필요에 따라 
 - **다운로드**: [Java 릴리스용 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판으로 시작하세요](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

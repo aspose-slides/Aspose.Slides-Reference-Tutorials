@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิกล่องและหนวดใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ Aspose.Slides รองรับไฟล์ PowerPoint (PPT/PPTX) และร�
 - **ซื้อ:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [รับใบอนุญาตชั่วคราวฟรี](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

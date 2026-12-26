@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में अनुकूलित पावरपॉइंट चार्ट
 
 ## परिचय
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **किसी व्यावसायिक परियोजना में Aspose.Slides का उपयोग करने के लिए लाइसेंसिंग विकल्प क्या हैं?**
    - आप निःशुल्क परीक्षण या अस्थायी लाइसेंस के साथ शुरुआत कर सकते हैं और व्यावसायिक उपयोग के लिए पूर्ण लाइसेंस खरीद सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

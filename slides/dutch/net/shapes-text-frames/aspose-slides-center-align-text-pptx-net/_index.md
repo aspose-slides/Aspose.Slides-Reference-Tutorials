@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst centreren in PPTX met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -186,11 +181,3 @@ Klaar om je presentatievaardigheden te verbeteren? Probeer deze technieken eens 
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag met het onder de knie krijgen van diapresentaties met Aspose.Slides voor .NET en zie uw productiviteit omhooggaan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

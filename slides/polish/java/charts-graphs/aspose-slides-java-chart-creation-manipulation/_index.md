@@ -61,11 +61,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak w Javie utworzyć wykres obszarowy w prezentacjach przy użyciu Aspose.Slides
 
 ## Wprowadzenie
@@ -317,17 +312,8 @@ W tym przewodniku nauczyłeś się, jak **java create area chart** oraz odczytyw
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak utworzyć wykres w Javie z Aspose.Slides – opanowanie tworzenia wykresów i walidacji](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Zapis prezentacji z wykresami przy użyciu Aspose.Slides for Java: Kompletny przewodnik](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Tworzenie dynamicznych wykresów w prezentacjach Java: Łączenie z zewnętrznymi skoroszytami przy użyciu Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

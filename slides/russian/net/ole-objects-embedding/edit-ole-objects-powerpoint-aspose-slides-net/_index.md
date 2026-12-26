@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Редактирование объектов OLE в PowerPoint с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -200,11 +195,3 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 - [Документация Aspose](https://reference.aspose.com/slides/net/)
 - [Загрузить Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Форум сообщества](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

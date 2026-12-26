@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφοποίησης κειμένου μέσα σε πίνακα στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ presentation.save(dataDir + "result.pptx", SaveFormat.Pptx);
 Εφαρμόστε τεχνικές χειρισμού σφαλμάτων, όπως τα μπλοκ try-catch, για την αποτελεσματική διαχείριση των εξαιρέσεων κατά τον χειρισμό της παρουσίασης.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides για Java;
 Επισκεφθείτε το [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για ολοκληρωμένους οδηγούς, παραδείγματα και βοήθεια στην κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

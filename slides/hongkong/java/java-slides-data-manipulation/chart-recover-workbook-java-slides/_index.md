@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的圖表復原工作簿
-
 
 ## Java 投影片中的圖表復原工作簿簡介
 
@@ -117,11 +110,3 @@ finally
 ### 如何存取 Aspose.Slides for Java 的更多文件？
 
 有關 Aspose.Slides for Java 的詳細文件和參考資料，請造訪以下文件頁面： [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

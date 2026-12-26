@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objectframes toevoegen aan presentatie met Aspose.Slides
 
 ## Invoering
@@ -92,11 +86,3 @@ A: Ja, Aspose.Slides ondersteunt de nieuwste PowerPoint-bestandsindelingen, waar
 A: Absoluut. U kunt de grootte, positie en andere eigenschappen van het OLE-objectframe naar wens aanpassen.
 ### V: Waar kan ik terecht voor hulp als ik problemen ondervind tijdens de implementatie?
 A: Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en begeleiding van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

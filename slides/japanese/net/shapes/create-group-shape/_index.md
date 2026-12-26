@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint でグループ図形を作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための包括的な API を提供します。この例では、グループ図形を作成し、その中に複数の四角形図形を追加し、図形を適切に配置し、フレームを追加して、プレゼンテーションを保存する方法を示します。グループ図形は、関連する図形を単一のユニットとして操作するために不可欠であり、プレゼンテーション要素をより構造化して制御できます。
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順
 
@@ -59,11 +47,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

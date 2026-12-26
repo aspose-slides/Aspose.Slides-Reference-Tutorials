@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a 'Fly' Animation Effect to Paragraphs Using Aspose.Slides .NET
 ## Introduction
 Creating engaging presentations is crucial whether you're pitching an idea or delivering a keynote speech. One way to captivate your audience is by using dynamic animations, such as the "Fly" effect in PowerPoint. This tutorial guides you through adding this animation to specific paragraphs within your slides using Aspose.Slides for .NET.
@@ -131,11 +126,3 @@ To further explore Aspose.Slides features, consider these resources:
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/slides/11)
 
 Explore these resources to deepen your understanding and maximize the potential of Aspose.Slides in your projects. Happy animating!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh biểu đồ bong bóng trong PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu

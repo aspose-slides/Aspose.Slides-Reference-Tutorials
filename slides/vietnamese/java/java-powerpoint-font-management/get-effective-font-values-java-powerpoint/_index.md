@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận giá trị phông chữ hiệu quả trong Java PowerPoint
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Bạn có thể triển khai các cơ chế xử lý lỗi, chẳng hạn như k
 Có, Aspose.Slides cho phép bạn truy cập các giá trị phông chữ từ các bài thuyết trình được bảo vệ bằng mật khẩu, miễn là bạn cung cấp thông tin đăng nhập chính xác.
 ### Có bất kỳ hạn chế nào đối với các thuộc tính phông chữ có thể được lấy không?
 Aspose.Slides cung cấp khả năng mở rộng để truy xuất thuộc tính phông chữ, bao gồm hầu hết các khía cạnh định dạng phổ biến. Tuy nhiên, một số tính năng phông chữ nâng cao hoặc chuyên biệt có thể không truy cập được thông qua phương pháp này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

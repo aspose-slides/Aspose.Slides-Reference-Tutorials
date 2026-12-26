@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PPT 보호 확인: 포괄적인 가이드
 
 프레젠테이션을 보호할 때는 보안 검증이 매우 중요합니다. 민감한 비즈니스 데이터를 다루든 개인 프로젝트를 다루든 PowerPoint 파일 보안을 확인하는 방법을 아는 것은 매우 중요합니다. 이 가이드에서는 Aspose.Slides for .NET 라이브러리를 사용하여 프레젠테이션 보안을 검증하는 방법을 살펴봅니다. `IPresentationInfo` 그리고 더 많은 것들.
@@ -160,11 +155,3 @@ A: 해당 메서드는 false를 반환하며, 이는 주어진 비밀번호로 �
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 기능을 구현하면 애플리케이션의 보안이 강화되고 중요한 PowerPoint 파일을 관리할 때 안심할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

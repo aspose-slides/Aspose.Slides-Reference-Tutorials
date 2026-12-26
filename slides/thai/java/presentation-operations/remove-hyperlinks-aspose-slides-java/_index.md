@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบไฮเปอร์ลิงก์จากการนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ A5: ใช่ คุณสามารถวนซ้ำผ่านไดเร
 - **ฟอรั่มการสนับสนุน:** เข้าร่วมการสนทนาและรับความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 
 การนำ Aspose.Slides มาใช้เพื่อจัดการไฟล์ PowerPoint สามารถเพิ่มความสามารถในการจัดการเอกสารของคุณได้อย่างมาก ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

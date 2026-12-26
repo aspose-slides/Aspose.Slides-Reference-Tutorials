@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Substitusi Font dalam Presentasi dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untuk pa
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Slides hari ini dan revolusikan cara Anda menangani presentasi di berbagai platform!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

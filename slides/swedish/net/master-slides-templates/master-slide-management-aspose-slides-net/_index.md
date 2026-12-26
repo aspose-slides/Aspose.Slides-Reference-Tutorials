@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildhantering i PowerPoint-presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -129,11 +124,3 @@ Den här funktionen guidar dig genom att skapa en tom bild och lägga till den i
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

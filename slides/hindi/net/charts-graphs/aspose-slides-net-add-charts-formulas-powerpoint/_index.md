@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन में चार्ट और सूत्र जोड़ना
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Slides के चार्ट और सूत्र सुविधा�
   हां, Aspose जावा, C++, पायथन, आदि के लिए समान लाइब्रेरी प्रदान करता है।
 - **मैं Aspose.Slides का उपयोग करने के बारे में अधिक संसाधन कहां पा सकता हूं?**
   दौरा करना [Aspose दस्तावेज़ीकरण](https://docs.aspose.com/slides/net/) या समर्थन के लिए उनके सामुदायिक मंचों में शामिल हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

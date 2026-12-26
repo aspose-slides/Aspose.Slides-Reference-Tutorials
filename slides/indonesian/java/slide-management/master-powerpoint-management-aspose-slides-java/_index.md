@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Header dan Footer PowerPoint dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -212,11 +207,3 @@ A: Ya, gunakan `setFooterAndChildFootersVisibility(true)` untuk pengaturan visib
 - [Dokumentasi](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Beli Lisensi](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

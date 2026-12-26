@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Paragraf Madde İşaretleri Ekleme
 
 ## giriiş
@@ -97,11 +91,3 @@ Evet, farklı slaytlara program aracılığıyla benzersiz madde işaretleri sti
 Evet, Aspose.Slides Java 11 ve üzeri sürümleri destekler.
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Ziyaret etmek [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

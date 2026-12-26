@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير كائنات OLE من PowerPoint إلى PDF باستخدام Aspose.Slides Java
 
 في عصرنا الرقمي، تُعدّ إدارة المستندات وتحويلها بكفاءة أمرًا بالغ الأهمية للشركات والمحترفين. يوضح هذا البرنامج التعليمي كيفية الاستفادة من **Aspose.Slides لـ Java** لتصدير كائنات OLE (ربط الكائنات وتضمينها) من ملفات PowerPoint (PPTX) إلى ملفات PDF مع الحفاظ على البيانات المضمنة.
@@ -161,11 +156,3 @@ pres.save(outFilePath, SaveFormat.Pdf, options);
 - **شراء الترخيص**:استكشف خيارات الشراء في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بفترة تجريبية مجانية أو قم بالتقدم بطلب للحصول على ترخيص مؤقت عبر [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:للمزيد من الاستفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

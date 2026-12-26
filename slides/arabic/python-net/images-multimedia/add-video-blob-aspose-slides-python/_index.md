@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة كتلة فيديو إلى PowerPoint باستخدام Aspose.Slides لـ Python: دليل شامل
 
 مرحبًا بكم في هذا الدليل المفصل حول دمج ملفات الفيديو بسلاسة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python. سواء كنت مطورًا خبيرًا أو مبتدئًا، سيزودك هذا البرنامج التعليمي بالمهارات اللازمة لإضافة عناصر الوسائط المتعددة بفعالية.
@@ -164,11 +159,3 @@ with slides.Presentation() as pres:
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية أكثر ديناميكية وجذابة اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

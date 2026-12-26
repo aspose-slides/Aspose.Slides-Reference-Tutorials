@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu prezentací v PowerPointu s Aspose.Slides pro Python
 
 Naše návody pro správu prezentací poskytují komplexní návod pro programovou práci se soubory PowerPoint v Pythonu. Postupujte podle těchto podrobných návodů a naučte se, jak vytvářet nové prezentace, otevírat existující soubory z různých zdrojů, ukládat je v různých formátech a převádět mezi oblíbenými typy prezentací. Tyto praktické návody obsahují kompletní příklady kódu pro převod souborů, správu vlastností prezentací a optimalizační techniky pro vytváření robustních aplikací pro zpracování PowerPointu v Pythonu.
@@ -164,11 +159,3 @@ Naučte se, jak změnit velikost snímků PowerPointu na formát A4 pomocí Aspo
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

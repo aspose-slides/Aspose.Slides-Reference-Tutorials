@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь необработанный текст из PowerPoint с помощью Aspose.Slides .NET — подробное руководство
 
 ### Введение
@@ -150,11 +145,3 @@ using Aspose.Slides;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Это всеобъемлющее руководство должно помочь вам легко интегрировать извлечение текста в ваши .NET-приложения с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

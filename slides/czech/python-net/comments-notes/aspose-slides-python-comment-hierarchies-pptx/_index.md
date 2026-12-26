@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí hierarchií komentářů v PPTX s Aspose.Slides pro Python
 
 ## Zavedení
@@ -233,11 +228,3 @@ Integrací Aspose.Slides pro Python do vašeho pracovního postupu můžete výr
 - **Dočasná licence:** [Získejte dočasný řidičský průkaz](https://purchase.aspose.com/temporary-license/)
 
 S tímto průvodcem jste na dobré cestě k zvládnutí správy komentářů v PowerPointu pomocí Aspose.Slides pro Python. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

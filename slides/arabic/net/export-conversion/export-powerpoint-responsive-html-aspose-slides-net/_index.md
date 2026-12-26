@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير PowerPoint إلى HTML متجاوب باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -141,11 +136,3 @@ presentation.Save(outputPath + "SomePresentation-out.html", SaveFormat.Html, sav
 - **شراء**:خيارات الترخيص موجودة في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية من [تنزيلات Aspose](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**:اطلب ترخيصًا مؤقتًا للوصول إلى الميزات الكاملة على [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

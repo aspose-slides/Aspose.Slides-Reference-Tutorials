@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour un tableau existant dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -100,11 +94,3 @@ Oui, Aspose.Slides vous permet d'ajouter ou de supprimer des lignes et des colon
 Oui, Aspose.Slides prend en charge plusieurs langages de programmation, notamment .NET, Python et C++.
 ### Comment obtenir une licence temporaire pour Aspose.Slides ?
 Vous pouvez obtenir une licence temporaire auprès du [Page d'achat Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bài thuyết trình PowerPoint với văn bản được định dạng
 
 Aspose.Slides for .NET là một API mạnh mẽ cho phép các nhà phát triển tạo, thao tác và chuyển đổi các bài thuyết trình PowerPoint mà không cần Microsoft PowerPoint. Ví dụ này minh họa cách tạo một bài thuyết trình đơn giản có hình chữ nhật với các đoạn văn bản được định dạng.
@@ -19,11 +13,6 @@ Mã này tạo một bản trình bày mới, thêm hình chữ nhật vào tran
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -53,11 +42,3 @@ Mã này tạo một bản trình bày mới, thêm hình chữ nhật vào tran
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
 - [Tải xuống bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

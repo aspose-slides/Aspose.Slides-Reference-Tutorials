@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení automatické barvy výplně série v Java Slides
-
 
 ## Úvod do nastavení automatické barvy výplně série v Javě Slides
 
@@ -134,11 +127,3 @@ Ano, Aspose.Slides pro Javu nabízí širokou škálu funkcí, včetně manipula
 ### Kde najdu další zdroje a dokumentaci?
 
 Komplexní dokumentaci k Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

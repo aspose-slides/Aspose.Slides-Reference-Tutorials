@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides για δυναμικά σχήματα PowerPoint
 ## Δημιουργία και διαμόρφωση διαφανειών σε Python: Ένας ολοκληρωμένος οδηγός
 ### Εισαγωγή
@@ -152,11 +147,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_line_format_out.pptx", slides.export.Sav
    - Ναι, χρήση `FillType.GRADIENT` στη θέση του `FILL_TYPE.SOLID`.
 3. **Τι γίνεται αν τα σχήματά μου επικαλύπτονται;**
    - Προσαρμόστε τις θέσεις των σχημάτων ή τη σειρά στρώσεων χρησιμοποιώντας την ιδιότητα z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

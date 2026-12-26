@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir une image de graphique dans les diapositives Java
-
 
 ## Introduction à l'obtention d'une image de graphique dans les diapositives Java
 
@@ -100,11 +93,3 @@ Oui, Aspose.Slides pour Java peut être utilisé à des fins commerciales. Il pr
 ### Puis-je enregistrer l'image du graphique dans un format différent ?
 
 Bien sûr ! Vous pouvez enregistrer l'image du graphique dans différents formats, tels que JPEG ou GIF, en spécifiant l'extension de fichier appropriée dans le champ `ImageIO.write` méthode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

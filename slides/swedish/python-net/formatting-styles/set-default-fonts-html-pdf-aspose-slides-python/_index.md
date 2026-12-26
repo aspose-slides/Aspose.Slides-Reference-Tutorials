@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in standardteckensnitt i HTML- och PDF-exporter med Aspose.Slides Python
 
 ## Introduktion
@@ -175,11 +170,3 @@ A: Aspose.Slides stöder olika format inklusive PPT, PPS och ODP, vilket gör de
 - **Gratis provperiod**: [Kom igång med gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

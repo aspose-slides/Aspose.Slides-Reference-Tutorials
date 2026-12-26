@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące nagłówków, stopek i notatek w programie PowerPoint dla Aspose.Slides Java
 
 Opanuj metadane prezentacji dzięki naszym szczegółowym samouczkom Aspose.Slides dotyczącym nagłówków, stopek i notatek w Javie. Te praktyczne przewodniki pokazują, jak tworzyć profesjonalne prezentacje, konfigurując nagłówki i stopki, zarządzając numerami slajdów i wdrażając kompleksowe notatki mówcy programowo. Każdy samouczek zawiera działające przykłady kodu Java, które pokazują, jak wdrażać spójną treść uzupełniającą na wielu slajdach, zapewniając, że Twoje prezentacje zawierają wszystkie niezbędne informacje kontekstowe zarówno dla odbiorców, jak i prezenterów.
@@ -47,11 +42,3 @@ Dowiedz się, jak skutecznie zarządzać nagłówkami, stopkami, numerami slajd�
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

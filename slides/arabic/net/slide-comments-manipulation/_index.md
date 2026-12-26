@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب بتعليقات الشريحة
-
 
 ## مقدمة
 
@@ -35,11 +28,3 @@
 أضف عمقًا وتفاعلًا إلى عروضك التقديمية مع واجهة برمجة تطبيقات Aspose.Slides. تعلّم كيفية دمج التعليقات بسهولة في شرائحك باستخدام .NET. عزّز التفاعل واجذب جمهورك.
 ### [إدارة التعليقات الحديثة](./modern-comments/)
 حسّن عمليات التعاون وردود الفعل باستخدام إدارة التعليقات الحديثة باستخدام Aspose.Slides. تعلّم كيفية تبسيط التواصل في عروضك التقديمية وزيادة إنتاجيتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

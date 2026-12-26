@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET 튜토리얼을 사용하여 PowerPoint에서 도형 숨기기
 
 ## 소개
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 테스트 목적으로.
 ### Aspose.Slides에 대한 커뮤니티 지원을 받으려면 어떻게 해야 하나요?
 Aspose.Slides 커뮤니티에 가입하세요. [법정](https://forum.aspose.com/c/slides/11) 토론과 도움을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

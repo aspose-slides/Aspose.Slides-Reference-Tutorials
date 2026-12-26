@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memvalidasi Bagan Kolom Berkelompok dengan Aspose.Slides .NET
 
 Dalam dunia penyajian data yang dinamis, bagan merupakan alat yang sangat diperlukan untuk menyampaikan informasi yang kompleks secara efisien. Tutorial ini memandu Anda dalam membuat dan memvalidasi bagan kolom berkelompok menggunakan **Aspose.Slides untuk .NET**.
@@ -143,11 +138,3 @@ A5: Jelajahi dokumentasi Aspose.Slides untuk mempelajari konfigurasi tambahan.
 - **Forum Dukungan**: [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai teknik-teknik ini, Anda dapat membuat diagram yang memukau secara visual dan fungsional yang akan menyempurnakan presentasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

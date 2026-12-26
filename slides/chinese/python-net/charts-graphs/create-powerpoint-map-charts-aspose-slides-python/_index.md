@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 创建 PowerPoint 地图图表
 
 ## 介绍
@@ -221,11 +216,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_map_chart_out.pptx", slides.expo
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用版](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

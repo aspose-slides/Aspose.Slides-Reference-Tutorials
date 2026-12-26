@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk kördiagramot PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -164,11 +159,3 @@ További kutatáshoz:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag segít abban, hogy az Aspose.Slides segítségével még jobbá tedd a prezentációidat. Próbáld ki ezeket a funkciókat, és fedezd fel a lehetőségeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tingkatkan Presentasi PowerPoint Anda: Tambahkan Bagan dan Garis Kustom Menggunakan Aspose.Slides
 ## Cara Menambahkan Bagan dan Garis Kustom ke Presentasi PowerPoint dengan Aspose.Slides untuk Python
 Selamat datang di panduan lengkap ini, tempat kami akan membahas cara mengubah presentasi PowerPoint Anda dengan menambahkan bagan dan garis kustom menggunakan Aspose.Slides untuk Python. Baik Anda seorang analis data, profesional bisnis, atau pendidik, menyempurnakan presentasi dengan elemen visual seperti bagan sangat penting untuk komunikasi yang efektif. Dalam tutorial ini, Anda akan mempelajari proses langkah demi langkah untuk menambahkan bagan kolom berkelompok dan menyesuaikannya dengan fitur grafis tambahan di slide Anda.
@@ -182,11 +177,3 @@ Dalam tutorial ini, kami telah membahas cara menambahkan diagram dan garis kusto
 - **Unduh:** Memulai dengan Aspose.Slides melalui [Rilis Python](https://releases.aspose.com/slides/python-net/).
 - **Pembelian:** Beli lisensi untuk akses penuh ke semua fitur di [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis:** Akses versi terbatas tanpa pembelian melalui [Halaman Uji Coba Gratis](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

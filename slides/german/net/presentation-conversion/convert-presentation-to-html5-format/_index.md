@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Präsentation in das HTML5-Format konvertieren
 
 ## Konvertieren Sie Präsentationen mit Aspose.Slides für .NET in das HTML5-Format
@@ -89,11 +83,3 @@ Ja, Aspose.Slides für .NET unterstützt die Konvertierung von Präsentationen m
 ### Gibt es eine Testversion von Aspose.Slides?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET erhalten von der [Download-Seite](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

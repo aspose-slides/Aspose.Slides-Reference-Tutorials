@@ -68,11 +68,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание диаграмм в .NET с использованием Aspose.Slides for Java
 
 ## Введение
@@ -363,17 +358,8 @@ try {
 **Тестировано с:** Aspose.Slides for Java 25.4  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Как встраивать диаграммы в .NET‑презентации с помощью Aspose.Slides для эффективной визуализации данных](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Как получить тип источника данных диаграммы с помощью Aspose.Slides для .NET — Диаграммы и графики](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Мастерство создания и манипулирования сериями диаграмм с Aspose.Slides .NET для эффективной визуализации данных](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

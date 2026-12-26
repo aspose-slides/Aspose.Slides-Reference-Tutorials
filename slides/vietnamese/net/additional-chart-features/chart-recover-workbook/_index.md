@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose.Slides .NET để khôi phục sổ làm việc từ biểu đồ
-
 
 Nếu bạn đang muốn làm việc với các bài thuyết trình PowerPoint trong .NET, Aspose.Slides for .NET là một thư viện mạnh mẽ có thể giúp bạn đạt được mục tiêu của mình. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình khôi phục sổ làm việc từ biểu đồ trong bài thuyết trình PowerPoint bằng Aspose.Slides for .NET. Tính năng mạnh mẽ này có thể hữu ích khi bạn cần trích xuất dữ liệu từ biểu đồ trong bài thuyết trình của mình. Chúng tôi sẽ chia nhỏ quy trình thành các bước dễ thực hiện, đảm bảo bạn hiểu rõ cách thực hiện nhiệm vụ này.
 
@@ -109,11 +102,3 @@ Bạn có thể truy cập tài liệu về Aspose.Slides cho .NET [đây](https
 ### 5. Độ dài tiêu đề tối đa để tối ưu hóa SEO là bao nhiêu?
 
 Để tối ưu hóa SEO, bạn nên giữ tiêu đề dưới 60 ký tự để đảm bảo tiêu đề hiển thị đúng trong kết quả của công cụ tìm kiếm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

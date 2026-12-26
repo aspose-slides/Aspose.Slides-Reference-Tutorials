@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：新增與擷取圖表版面
 
 視覺效果在吸引註意力和有效傳達簡報訊息方面發揮著至關重要的作用。使用 Aspose.Slides for Python，您可以以程式設計方式向投影片新增複雜的圖表並無縫擷取其版面尺寸。本教學將指導您使用 Aspose.Slides 新增和管理圖表佈局，讓您輕鬆建立引人入勝的簡報。
@@ -156,11 +151,3 @@ print(f"Plot area - X: {x}, Y: {y}, Width: {w}, Height: {h}")
 - [免費試用](https://releases.aspose.com/slides/python-net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

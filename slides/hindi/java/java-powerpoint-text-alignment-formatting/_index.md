@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेक्स्ट संरेखण और स्वरूपण
 
 ## परिचय
@@ -53,11 +47,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 Aspose.Slides का उपयोग करके Java PowerPoint प्रस्तुतियों में SmartArt नोड्स से टेक्स्ट निकालना सीखें। डेवलपर्स के लिए आसान, चरण-दर-चरण मार्गदर्शिका।
 ### [जावा पावरपॉइंट में रेगेक्स का उपयोग करके टेक्स्ट हाइलाइट करें](./highlight-text-using-regex-java-powerpoint/)
 Aspose.Slides for Java के साथ रेगेक्स पैटर्न का उपयोग करके PowerPoint में टेक्स्ट को हाइलाइट करना सीखें। अपनी प्रस्तुतियों को गतिशील रूप से बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

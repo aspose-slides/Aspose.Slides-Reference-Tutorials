@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez et personnalisez des graphiques à secteurs dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -189,11 +184,3 @@ A3 : Optimiser la gestion des données et prendre en compte les techniques de g
 
 **Q4 : Est-il possible d'exporter des graphiques à secteurs vers d'autres formats ?**
 A4 : Oui, Aspose.Slides prend en charge l’exportation de graphiques vers divers formats d’image et de document pour une compatibilité plus large.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

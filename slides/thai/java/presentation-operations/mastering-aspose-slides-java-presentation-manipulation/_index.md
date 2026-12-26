@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การควบคุม Aspose.Slides Java สำหรับการจัดการการนำเสนอ PowerPoint
 
 ค้นพบพลังของ Aspose.Slides สำหรับ Java ในการสร้างและจัดการงานนำเสนอ PowerPoint โดยอัตโนมัติ บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการดำเนินการที่จำเป็น เช่น การโหลดงานนำเสนอ การเข้าถึงรูปร่างสไลด์ และการคำนวณทิศทางของรูปร่าง
@@ -199,11 +194,3 @@ A5: ประมวลผลครั้งละหนึ่งสไลด์�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญ Aspose.Slides Java สำหรับการจัดการ PowerPoint อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

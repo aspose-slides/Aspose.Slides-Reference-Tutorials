@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar SVG com IDs de formas personalizadas em apresentações
-
 
 Deseja aproveitar o poder do Aspose.Slides para .NET para gerar arquivos SVG com IDs de forma personalizados? Você está no lugar certo! Neste tutorial passo a passo, guiaremos você pelo processo usando o seguinte trecho de código-fonte. Ao final, você estará bem equipado para criar arquivos SVG com IDs de forma personalizados em suas apresentações.
 
@@ -86,12 +79,3 @@ E pronto! Você gerou com sucesso arquivos SVG com IDs de formas personalizadas 
    Para documentação adicional, visite o [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
 
 Agora, explore as infinitas possibilidades de geração de SVG com o Aspose.Slides para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

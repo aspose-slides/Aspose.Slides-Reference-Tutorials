@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Titik Data Seri Bagan Tertentu dengan Aspose.Slides .NET
-
 
 Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda bekerja dengan presentasi PowerPoint secara terprogram. Dalam tutorial ini, kami akan memandu Anda melalui proses pembersihan titik data seri bagan tertentu dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Di akhir tutorial ini, Anda akan dapat memanipulasi titik data bagan dengan mudah.
 
@@ -103,11 +96,3 @@ Ya, Anda dapat menyesuaikan tampilan grafik dengan memodifikasi propertinya, sep
 
 ### Apakah ada komunitas atau komunitas pengembang untuk Aspose.Slides for .NET?
 Ya, Anda dapat bergabung dengan komunitas Aspose di forum mereka untuk berdiskusi, mengajukan pertanyaan, dan berbagi pengalaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

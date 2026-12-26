@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Tabel yang Ada di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -100,11 +94,3 @@ Ya, Aspose.Slides memungkinkan Anda untuk menambahkan atau menghapus baris dan k
 Ya, Aspose.Slides mendukung beberapa bahasa pemrograman, termasuk .NET, Python, dan C++.
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?
 Anda dapat memperoleh lisensi sementara dari [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

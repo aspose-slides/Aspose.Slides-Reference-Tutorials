@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat výplň obrázku s roztaženým odsazením v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -173,11 +168,3 @@ Chcete-li prozkoumat další možnosti, zvažte experimentování s dalšími fu
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu budete připraveni vytvářet působivé prezentace s dynamickými obrazovými výplněmi pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

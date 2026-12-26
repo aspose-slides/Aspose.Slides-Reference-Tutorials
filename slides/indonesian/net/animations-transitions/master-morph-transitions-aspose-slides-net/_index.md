@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Transisi Slide: Mengatur Jenis Morf di PPTX dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Siap untuk mencobanya? Terapkan perubahan ini pada proyek Anda berikutnya!
 - **Uji Coba Gratis**: https://releases.aspose.com/slides/net/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
 - **Mendukung**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

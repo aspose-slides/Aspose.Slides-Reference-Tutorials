@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o alinhamento de texto no PowerPoint usando Aspose.Slides Python
 
 ## Introdução
@@ -229,11 +224,3 @@ Os próximos passos podem incluir explorar outros recursos do Aspose.Slides ou i
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará no caminho certo para dominar o alinhamento de texto do PowerPoint com o Aspose.Slides em Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

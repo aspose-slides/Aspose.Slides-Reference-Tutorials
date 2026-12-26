@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar presentación sin cargar en Java Slides
-
 
 ## Introducción a la verificación de presentaciones sin carga en diapositivas de Java
 
@@ -88,11 +81,3 @@ Sí, Aspose.Slides para Java se puede usar en aplicaciones comerciales. Ofrece o
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.Slides para Java?
 
 Puede acceder a documentación completa y recursos para Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/)Esta documentación le ayudará a dominar la API y sus funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

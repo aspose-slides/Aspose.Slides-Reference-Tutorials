@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng bảng trong PowerPoint bằng Aspose.Slides cho Java
 Tạo bảng trong bài thuyết trình PowerPoint là một kỹ năng thiết yếu để sắp xếp dữ liệu một cách rõ ràng và hiệu quả. Với sức mạnh của Aspose.Slides for Java, bạn có thể tự động hóa quy trình này theo chương trình, tiết kiệm thời gian và đảm bảo tính nhất quán trong các bài thuyết trình của mình. Hướng dẫn từng bước này sẽ hướng dẫn bạn cách tạo bảng, tùy chỉnh đường viền và lưu bảng dưới dạng tệp PPTX bằng Aspose.Slides.
 
@@ -167,11 +162,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 - **Dùng thử miễn phí:** [Tải xuống bản dùng thử miễn phí Aspose](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

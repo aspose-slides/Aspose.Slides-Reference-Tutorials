@@ -15,11 +15,6 @@ url: /pl/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić widok master slajdu w programie PowerPoint programowo przy użyciu Aspose.Slides dla Javy
 
 ## Wprowadzenie
@@ -204,11 +199,3 @@ O: Sprawdź, czy stała typu widoku odpowiada żądanemu trybowi i czy żaden in
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

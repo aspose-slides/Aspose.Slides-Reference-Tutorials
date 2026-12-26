@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 멋진 동적 버블 차트 만들기
 
 ## 소개
@@ -171,11 +166,3 @@ Python용 Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 이제 데이터 프레젠테이션을 더욱 돋보이게 하는 매력적이고 역동적인 버블 차트를 만들 수 있습니다. 즐거운 차트 작업을 하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

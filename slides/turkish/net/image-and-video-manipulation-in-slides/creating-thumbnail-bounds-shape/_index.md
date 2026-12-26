@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Şekil için Sınırlarla Küçük Resim Oluşturma
 
 ## giriiş
@@ -68,11 +62,3 @@ Evet, ücretsiz denemeye erişebilirsiniz [Burada](https://releases.aspose.com/)
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplulukla bağlantı kurmak ve deneyimli geliştiricilerden yardım istemek.
 ### Aspose.Slides için geçici lisans alabilir miyim?
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/) Kısa vadeli proje ihtiyaçları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

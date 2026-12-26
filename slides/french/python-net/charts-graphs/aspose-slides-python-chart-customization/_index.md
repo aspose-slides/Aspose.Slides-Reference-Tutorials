@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la personnalisation des graphiques avec Aspose.Slides pour Python : Série sur le masquage des informations et le style
 
 ## Introduction
@@ -207,11 +202,3 @@ Sélectionnez la première série pour modifier son style de marqueur et ses pro
 - **Optimiser les ressources**: Assurez-vous que votre code est efficace pour gérer de grands ensembles de données sans problèmes de performances.
 - **Gestion des erreurs**: Implémentez la gestion des erreurs pour gérer les problèmes potentiels liés à l’accès aux fichiers ou à la manipulation des données.
 - **Évolutivité**:Concevez vos scripts pour qu'ils soient évolutifs en fonction des besoins futurs, tels que des personnalisations de graphiques supplémentaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Java: modificare in modo efficiente SmartArt nelle presentazioni di PowerPoint
 
 Nel mondo frenetico di oggi, le presentazioni sono strumenti essenziali per trasmettere idee complesse in modo efficace e coinvolgere il pubblico. Tuttavia, modificare queste presentazioni a livello di programmazione può essere una sfida. Con Aspose.Slides per Java, puoi caricare, manipolare e salvare le presentazioni di PowerPoint con facilità. Questo tutorial ti guiderà nella modifica efficiente della grafica SmartArt nelle tue presentazioni utilizzando Aspose.Slides.
@@ -201,11 +196,3 @@ Pronti a implementare queste soluzioni nei vostri progetti? Provate Aspose.Slide
 - **Prova gratuita**: [Inizia una prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

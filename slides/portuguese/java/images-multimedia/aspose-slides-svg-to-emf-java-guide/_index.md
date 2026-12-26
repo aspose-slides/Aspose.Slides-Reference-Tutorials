@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter SVG para EMF usando Aspose.Slides para Java: um guia passo a passo
 
 ## Introdução
@@ -161,11 +156,3 @@ Neste guia, você aprendeu a converter SVGs em EMFs usando o Aspose.Slides para 
 - [Licença de teste gratuita](https://releases.aspose.com/slides/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

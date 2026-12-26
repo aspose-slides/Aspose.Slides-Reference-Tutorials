@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση αρχείων ZIP στο PowerPoint με το Aspose.Slides Java
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η απρόσκοπτη ενσωμάτωση αρχείων σε παρουσιάσεις μπορεί να βελτιστοποιήσει τις ροές εργασίας και να ενισχύσει τη συνεργασία. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη διαδικασία ενσωμάτωσης ενός αρχείου ZIP ως αντικειμένου OLE μέσα σε μια διαφάνεια PowerPoint χρησιμοποιώντας το Aspose.Slides για Java—μια ισχυρή βιβλιοθήκη που παρέχει εκτεταμένες λειτουργίες για τον χειρισμό αρχείων PowerPoint σε εφαρμογές Java.
@@ -205,12 +200,3 @@ if (pres != null) pres.dispose();
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license)
 - [Εξερευνήστε τα χαρακτηριστικά](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

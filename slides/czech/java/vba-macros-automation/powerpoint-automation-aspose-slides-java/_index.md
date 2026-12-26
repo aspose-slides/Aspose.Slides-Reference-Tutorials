@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace prezentací v PowerPointu pomocí Aspose.Slides pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -187,11 +182,3 @@ A: Ano, Aspose.Slides podporuje různé formáty prezentací včetně PDF, ODP a
 
 **Q4: Jak získám pomoc, pokud narazím na problémy?**
 A: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

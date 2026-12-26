@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création de présentations en Java : Tutoriel Aspose.Slides pour l'ajout et la personnalisation de diapositives
 
 Créer des présentations professionnelles peut s'avérer complexe, mais avec des outils adaptés comme Aspose.Slides pour Java, cela devient un jeu d'enfant. Ce guide explique comment ajouter des diapositives, personnaliser des arrière-plans, insérer des zones de texte, appliquer des cadres de zoom et enregistrer efficacement votre travail.
@@ -235,11 +230,3 @@ Aspose.Slides pour Java est polyvalent et peut être utilisé dans divers scéna
 
 ## Conclusion
 En suivant ce guide, vous pourrez utiliser efficacement Aspose.Slides pour Java afin de simplifier la création de vos présentations. Qu'il s'agisse d'ajouter des diapositives, de personnaliser les mises en page ou d'intégrer des systèmes plus vastes, ces techniques améliorent la productivité et garantissent des résultats professionnels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

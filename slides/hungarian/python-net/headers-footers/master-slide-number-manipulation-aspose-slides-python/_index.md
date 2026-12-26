@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony diaszámozás PowerPointban az Aspose.Slides for Python használatával
 
 mai gyors tempójú professzionális környezetben a prezentációk alapvető kommunikációs eszközök. A diaszámok hatékony kezelése jelentősen javíthatja a prezentációk érthetőségét és sorrendjét. Ez az oktatóanyag megtanítja, hogyan állíthatja be és jelenítheti meg a diaszámokat az Aspose.Slides Pythonhoz való használatával, biztosítva, hogy PowerPoint-prezentációi megtartsák a kívánt sorrendet.
@@ -160,11 +155,3 @@ Készen állsz kipróbálni? Merülj el a kódban, igazítsd az igényeidhez, é
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásodra az Aspose.Slides Pythonhoz készült verziójával, és alakítsd át a prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

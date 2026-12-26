@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerad diagramanpassning
-
 
 ## Introduktion
 
@@ -41,11 +34,3 @@ Lär dig hur du förbättrar dina datavisualiseringar med Aspose.Slides för .NE
 Lär dig hur du skapar trendlinjer i diagram med Aspose.Slides för .NET. Förbättra datavisualiseringar med steg-för-steg-vägledning och kodexempel.
 ### [Diagramenheter och formatering](./chart-entities/)
 Lär dig skapa och formatera dynamiska diagram i PowerPoint med hjälp av Aspose.Slides för .NET. Steg-för-steg-guide med källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

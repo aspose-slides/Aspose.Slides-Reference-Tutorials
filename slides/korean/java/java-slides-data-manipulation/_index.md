@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 데이터 조작
-
 
 Java Slides 데이터 조작의 세계를 마스터할 준비가 되셨나요? 더 이상 고민하지 마세요. 이 종합 가이드에서는 Aspose.Slides for Java를 사용하여 슬라이드 프레젠테이션을 제작, 수정 및 개선하는 복잡한 과정을 안내해 드립니다. 숙련된 개발자든 Java Slides 세계로의 여정을 이제 막 시작하든, 저희 튜토리얼을 통해 필요한 지식과 기술을 습득할 수 있습니다.
 
@@ -104,11 +97,3 @@ Aspose.Slides for Java를 사용하여 Java PowerPoint 프레젠테이션에서 
 Aspose.Slides for Java에서 데이터 레이블에 대한 콜아웃을 설정하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
 ### [Java Slides에서 카테고리 축의 날짜 형식 설정](./setting-date-format-category-axis-java-slides/)
 Aspose.Slides for Java를 사용하여 PowerPoint 차트의 범주 축에 날짜 형식을 설정하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

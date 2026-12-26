@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione di intestazione e piè di pagina in Note con Aspose.Slides .NET
-
 
 Nell'era digitale odierna, creare presentazioni coinvolgenti e informative è un'abilità fondamentale. In questo contesto, potrebbe essere spesso necessario includere intestazioni e piè di pagina nelle diapositive delle note per fornire contesto e informazioni aggiuntive. Aspose.Slides per .NET è un potente strumento che consente di gestire facilmente le impostazioni di intestazione e piè di pagina nelle diapositive delle note. In questa guida dettagliata, esploreremo come ottenere questo risultato utilizzando Aspose.Slides per .NET.
 
@@ -128,11 +121,3 @@ Certamente, Aspose.Slides per .NET consente di automatizzare le presentazioni Po
 
 ### È disponibile supporto tecnico per gli utenti di Aspose.Slides per .NET?
 Sì, puoi trovare supporto e assistenza dalla comunità Aspose e dagli esperti su [Forum di supporto di Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

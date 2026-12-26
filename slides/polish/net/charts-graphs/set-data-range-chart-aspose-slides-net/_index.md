@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić zakres danych na wykresie za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -141,11 +136,3 @@ Gotowy do rozpoczęcia wdrażania? Wypróbuj rozwiązanie już dziś i usprawnij
 - **Forum wsparcia:** [Wsparcie Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides i zrewolucjonizuj sposób zarządzania prezentacjami PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

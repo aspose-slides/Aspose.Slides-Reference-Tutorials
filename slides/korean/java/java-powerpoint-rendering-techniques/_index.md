@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 렌더링 기술
-
 
 ## 소개
 
@@ -46,11 +39,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint에서 멋진 3D 렌더링을 �
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 이모지를 손쉽게 표시하는 방법을 알아보세요. 풍부한 시각 자료로 참여도를 높여 보세요.
 ### [PowerPoint의 렌더링 옵션](./render-options-powerpoint/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 렌더링 옵션을 조정하는 방법을 알아보세요. 최적의 시각적 효과를 위해 슬라이드를 사용자 정의해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

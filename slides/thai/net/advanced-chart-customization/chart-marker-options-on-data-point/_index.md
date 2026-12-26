@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้ตัวเลือกเครื่องหมายแผนภูมิบนจุดข้อมูลใน Aspose.Slides .NET
-
 
 เมื่อทำงานกับการนำเสนอและการแสดงภาพข้อมูล Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์อันทรงพลังมากมายสำหรับการสร้าง ปรับแต่ง และจัดการแผนภูมิ ในบทช่วยสอนนี้ เราจะสำรวจวิธีใช้ตัวเลือกตัวระบุแผนภูมิบนจุดข้อมูลเพื่อปรับปรุงการนำเสนอแผนภูมิของคุณ คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณตลอดกระบวนการ เริ่มตั้งแต่ข้อกำหนดเบื้องต้นและการนำเข้าเนมสเปซ ไปจนถึงการแบ่งตัวอย่างแต่ละตัวอย่างออกเป็นหลายขั้นตอน
 
@@ -156,11 +149,3 @@ Aspose.Slides สำหรับ .NET ได้รับการออกแบ
 
 ### มี Aspose.Slides เวอร์ชันทดลองใช้งานสำหรับ .NET หรือไม่
 ใช่ คุณสามารถลองใช้ Aspose.Slides สำหรับ .NET ได้โดยดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีจาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

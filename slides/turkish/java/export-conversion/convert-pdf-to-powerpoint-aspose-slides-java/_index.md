@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF'yi Aspose.Slides Java ile PowerPoint'e dönüştürün
 
 ## giriiş
@@ -157,11 +152,3 @@ Başlamaya hazır mısınız? Bilginizi derinleştirmek için aşağıdaki kayna
 - **Ücretsiz Deneme:** Deneme sürümünü şuradan indirin: [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Geçici bir lisans almak için: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Sorularınız için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

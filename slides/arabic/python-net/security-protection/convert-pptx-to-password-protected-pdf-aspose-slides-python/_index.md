@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل عرض تقديمي من PowerPoint إلى ملف PDF محمي بكلمة مرور باستخدام Aspose.Slides لـ Python
 
 في عصرنا الرقمي، تُعدّ مشاركة العروض التقديمية بأمان أمرًا بالغ الأهمية. تخيّل أنك تحتاج إلى توزيع مقترح عملك أو موادك التعليمية مع ضمان وصول الأشخاص المصرح لهم فقط إليها. هنا يأتي دور تحويل عرض PowerPoint التقديمي إلى ملف PDF محمي بكلمة مرور. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides للغة Python لتحقيق هذه الوظيفة بسلاسة.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # استخدام أساليب وهمية لمحاكاة وظائف Aspose.Slides الفعلية لأغراض التوضيح.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

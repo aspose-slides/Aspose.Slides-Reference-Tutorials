@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera presentationsskapande med Aspose.Slides i Python: En omfattande guide
 
 ## Introduktion
@@ -178,11 +173,3 @@ A: Absolut! Du kan använda Aspose.Slides i en backend-miljö för att dynamiskt
 - **Gratis provperiod**: [Kom igång med gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

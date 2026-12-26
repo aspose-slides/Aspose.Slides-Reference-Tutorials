@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Java PowerPoint: Εφαρμογή εσωτερικής σκιάς σε κείμενο με το Aspose.Slides
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/ApplyInnerShadow_out.pptx", SaveFormat.Pptx);
 - **Απόδειξη με έγγραφα**: Εξερευνήστε λεπτομερείς οδηγίες στη διεύθυνση [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Κυκλοφορίες](https://releases.aspose.com/slides/java/).
 - **Αγορά**Αποκτήστε άδεια χρήσης απευθείας μέσω [Σελίδα Αγοράς Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

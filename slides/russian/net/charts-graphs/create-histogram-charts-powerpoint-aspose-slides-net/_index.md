@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание гистограмм в PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Создание визуальных представлений данных имеет важное значение в презентациях, а гистограммы являются отличными инструментами для отображения частотных распределений. Создание этих диаграмм вручную в PowerPoint может занять много времени. В этом руководстве используются **Aspose.Slides для .NET**, мощная библиотека, которая автоматизирует создание гистограмм в презентациях PowerPoint. Интегрируя Aspose.Slides в свой рабочий процесс, вы сэкономите время и повысите качество презентации.
@@ -129,11 +124,3 @@ Aspose предлагает бесплатную пробную версию, в
 - **Бесплатная пробная версия**Начните с бесплатной пробной версии через [страница релизов](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: Получите временную лицензию для расширенной оценки через этот [связь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Взаимодействуйте с другими разработчиками по [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

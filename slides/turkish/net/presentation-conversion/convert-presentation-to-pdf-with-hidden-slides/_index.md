@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gizli Slaytlarla Sunumu PDF'ye Dönüştür
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -103,11 +96,3 @@ Aspose.Slides for .NET kütüphanesini şu adresten indirebilirsiniz: [Burada](h
 ### Aspose.Slides for .NET için herhangi bir doküman var mı?
 
 Evet, Aspose.Slides for .NET için belgeleri ve kullanım örneklerini şu adreste bulabilirsiniz: [Burada](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

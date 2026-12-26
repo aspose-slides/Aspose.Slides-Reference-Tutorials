@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera alternativa teckensnitt i Aspose.Slides för .NET: En omfattande guide
 
 ## Introduktion
@@ -175,11 +170,3 @@ För vidare utforskning:
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här guiden ger dig möjlighet att effektivt hantera alternativa teckensnitt i dina .NET-applikationer med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

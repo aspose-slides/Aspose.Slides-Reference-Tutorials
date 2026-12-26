@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter un rectangle dans une présentation à l'aide d'Aspose.Slides Java
 
 ## Introduction
@@ -172,11 +167,3 @@ La version d'évaluation présente certaines limitations, telles qu'un filigrane
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

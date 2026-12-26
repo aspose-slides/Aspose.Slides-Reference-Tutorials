@@ -59,11 +59,6 @@ url: /cs/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit graf pomocí Aspose.Slides pro Java
 
 Vytváření profesionálních prezentací s dynamickými grafy je nezbytné pro každého, kdo potřebuje rychlou a efektivní vizualizaci dat – ať už jste vývojář automatizující generování reportů nebo analytik prezentující složité datové sady. V tomto tutoriálu se naučíte **jak vytvořit graf** objektů, přidat sloupcový graf typu Clustered Column do snímku PowerPointu a ověřit rozložení pomocí Aspose.Slides pro Java.
@@ -277,11 +272,3 @@ A: Ujistěte se, že existuje index snímku (`pres.getSlides().get_Item(0)`) a �
 - [Jak přidat grafy do PowerPointu pomocí Aspose.Slides pro Java: krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Vytvoření animovaného PowerPointu v Javě – animace grafů v PowerPointu s Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Jak vytvořit sloupcový graf typu Clustered Column v Javě s Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java：掌握动态文本框架和字体样式
 
 在当今的数字时代，无论您是在进行商业推介还是学术讲座，制作引人入胜的演示文稿对于有效沟通都至关重要。使用 Java 自动化和自定义这些任务可以提高您的工作效率。输入 **Aspose.Slides for Java**—一个强大的库，允许开发人员轻松创建、修改和保存演示文稿。本教程将指导您使用 Aspose.Slides for Java 创建动态文本框架并在演示文稿中自定义字体样式。
@@ -236,11 +231,3 @@ public class Feature6 {
 ### 结论
 
 通过掌握 Aspose.Slides for Java，您可以显著提升演示文稿的创作流程。自动化文本框架自定义不仅节省时间，还能确保不同幻灯片和项目之间的一致性。通过本教程所学到的技能，您将能够轻松应对各种演示文稿的需求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # आकार खंड निकालें - Aspose.Slides .NET ट्यूटोरियल
 
 ## परिचय
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 नहीं, सहेजने के बाद परिवर्तन अपरिवर्तनीय हैं। संशोधन से पहले बैकअप सहेजने पर विचार करें।
 ### मैं अतिरिक्त समर्थन या सहायता कहां से प्राप्त कर सकता हूं?
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन और चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

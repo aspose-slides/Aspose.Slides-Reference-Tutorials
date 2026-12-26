@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel insluiten als OLE-object in PowerPoint met Python
 
 ## Invoering
@@ -162,11 +157,3 @@ A5: Werk het Excel-bronbestand bij en voer het insluitscript opnieuw uit om de i
 - **Download**: [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)
 - **Aankooplicentie**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Gratis proefperiode ontvangen](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

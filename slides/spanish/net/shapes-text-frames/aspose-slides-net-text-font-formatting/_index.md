@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine el formato de texto y fuente en presentaciones con Aspose.Slides para .NET
 
 En la era digital actual, crear presentaciones visualmente atractivas es crucial, ya sea para reuniones de negocios, conferencias educativas o proyectos personales. Un diseño de presentación eficaz a menudo depende de la capacidad de formatear el texto dentro de formas como rectángulos o círculos. Este tutorial le guiará en el uso de... **Aspose.Slides para .NET** para mejorar sus diapositivas con textos y estilos de fuente personalizados.
@@ -204,11 +199,3 @@ Explore más a fondo experimentando con funciones adicionales como animaciones o
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Versión de prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自动化 PowerPoint 动画：轻松加载和提取
 
 ## 介绍
@@ -154,11 +149,3 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 - **文档**：有关详细的 API 参考，请访问 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 - **下载**：获取免费试用 [发布 Aspose Slides Python Net](https://releases。aspose.com/slides/python-net/).
 - **购买和许可**：要购买或获取临时许可证，请导航至 [Aspose 商店](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

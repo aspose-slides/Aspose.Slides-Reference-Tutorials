@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση υπάρχοντος πίνακα στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -100,11 +94,3 @@ if (pres != null) pres.dispose();
 Ναι, το Aspose.Slides υποστηρίζει αρκετές γλώσσες προγραμματισμού, όπως .NET, Python και C++.
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Slides;
 Μπορείτε να λάβετε προσωρινή άδεια από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

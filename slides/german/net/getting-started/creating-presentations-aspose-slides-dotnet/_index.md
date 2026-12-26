@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Präsentationen mit Aspose.Slides für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -149,11 +144,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in 
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie gut gerüstet, um Aspose.Slides für .NET zu beherrschen und Ihre Möglichkeiten zur Präsentationsautomatisierung zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

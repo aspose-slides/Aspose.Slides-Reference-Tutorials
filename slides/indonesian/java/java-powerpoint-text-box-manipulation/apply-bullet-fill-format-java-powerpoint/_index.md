@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Format Isi Bullet Secara Efektif di Java PowerPoint
 
 ## Perkenalan
@@ -98,11 +92,3 @@ Anda dapat menjelajahi dokumentasi dan contoh terperinci [Di Sini](https://refer
 Ya, Aspose.Slides untuk Java menawarkan API untuk integrasi berbasis cloud.
 ### Dapatkah saya mencoba Aspose.Slides untuk Java sebelum membeli?
 Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/) untuk mengevaluasi fitur-fiturnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

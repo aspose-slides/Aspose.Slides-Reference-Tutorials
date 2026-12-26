@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-smartart-manipulation/set-bullet-fill-format-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Bullet Fill Format in SmartArt using Java
 
 ## Introduction
@@ -79,11 +73,3 @@ Indeed, Aspose.Slides empowers you to customize every aspect of SmartArt shapes,
 Yes, you can explore the features of Aspose.Slides with a free trial. Simply download it from the [website](https://releases.aspose.com/slides/java/) and start exploring.
 ### Where can I find support for Aspose.Slides for Java?
 For any queries or assistance, you can visit the Aspose.Slides forum at [this link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

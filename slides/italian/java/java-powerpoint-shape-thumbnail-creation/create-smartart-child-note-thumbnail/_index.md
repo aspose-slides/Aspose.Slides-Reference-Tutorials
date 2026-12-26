@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea miniatura della nota secondaria SmartArt
 
 ## Introduzione
@@ -78,11 +72,3 @@ Sì, Aspose.Slides è progettato per gestire in modo efficiente e affidabile le 
 Certamente! Aspose.Slides offre un supporto completo per la creazione e la manipolazione di diagrammi SmartArt di varia complessità.
 ### Aspose.Slides offre supporto tecnico agli sviluppatori?
 Sì, Aspose.Slides fornisce supporto tecnico dedicato per gli sviluppatori tramite il loro [foro](https://forum.aspose.com/c/slides/11) e altri canali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć hiperłącza ze slajdów za pomocą Aspose.Slides .NET
-
 
 W świecie profesjonalnych prezentacji, upewnienie się, że Twoje slajdy wyglądają schludnie i porządnie, jest niezbędne. Jednym z powszechnych elementów, który często zaśmieca slajdy, są hiperłącza. Niezależnie od tego, czy masz do czynienia z hiperłączami do stron internetowych, dokumentów lub innych slajdów w swojej prezentacji, możesz chcieć je usunąć, aby uzyskać czystszy i bardziej skupiony wygląd. Dzięki Aspose.Slides dla .NET możesz łatwo wykonać to zadanie. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces usuwania hiperłączy ze slajdów za pomocą Aspose.Slides dla .NET.
 
@@ -92,11 +85,3 @@ Tak, Aspose.Slides dla platformy .NET oferuje szeroką gamę funkcji, w tym twor
 
 ### Czy dla Aspose.Slides dla .NET dostępna jest pomoc techniczna?
 Tak, możesz szukać wsparcia technicznego i nawiązywać kontakt ze społecznością Aspose na stronie [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση προσαρμοσμένων γραμματοσειρών στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ FontsLoader.clearCache();
 Το Aspose.Slides για Java υποστηρίζει τη χρήση ενός ευρέος φάσματος προσαρμοσμένων γραμματοσειρών και δεν υπάρχει κανένας εγγενής περιορισμός που επιβάλλεται από τη βιβλιοθήκη.
 ### Μπορώ να ενσωματώσω προσαρμοσμένες γραμματοσειρές απευθείας στο αρχείο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java;
 Ναι, το Aspose.Slides για Java σάς επιτρέπει να ενσωματώσετε προσαρμοσμένες γραμματοσειρές στο ίδιο το αρχείο παρουσίασης για απρόσκοπτη διανομή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

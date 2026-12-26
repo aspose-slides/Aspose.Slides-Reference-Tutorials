@@ -64,11 +64,6 @@ schemas:
       using the same API calls, and save it back to disk.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Chart Customization in .NET Presentations Using Aspose.Slides for Java
 
 ## Introduction
@@ -244,17 +239,8 @@ You now have a complete, end‑to‑end guide on how to **add series to chart**,
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create Percentage-Based Stacked Column Charts in .NET using Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Master Chart Series Creation and Manipulation with Aspose.Slides .NET for Effective Data Visualization](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Clear Specific Chart Series Data Points with Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

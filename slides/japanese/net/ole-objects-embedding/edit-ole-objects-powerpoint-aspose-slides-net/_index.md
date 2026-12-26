@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint で OLE オブジェクトを編集する: ステップバイステップ ガイド
 
 ## 導入
@@ -200,11 +195,3 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 - [Aspose ドキュメント](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides .NET をダウンロード](https://downloads.aspose.com/slides/net)
 - [コミュニティフォーラム](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

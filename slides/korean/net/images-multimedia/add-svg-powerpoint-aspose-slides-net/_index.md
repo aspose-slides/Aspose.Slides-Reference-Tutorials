@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에 SVG 이미지를 추가하는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ A3: 물론입니다. 기존 프레젠테이션을 로드하세요. `Presentation
 
 **질문 4: Aspose.Slides를 다른 시스템이나 API와 통합할 수 있나요?**
 A4: 네, Aspose.Slides는 백엔드 로직의 일부로 웹 애플리케이션이나 서비스에 통합될 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

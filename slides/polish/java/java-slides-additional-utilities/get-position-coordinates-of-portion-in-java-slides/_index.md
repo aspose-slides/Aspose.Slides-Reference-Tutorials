@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz współrzędne położenia części w slajdach Java
-
 
 ## Wprowadzenie do pobierania współrzędnych pozycji porcji w slajdach Java
 
@@ -128,11 +121,3 @@ Tak, Aspose.Slides for Java obsługuje różne formaty plików PowerPoint, w tym
 ### Gdzie mogę uzyskać dalszą pomoc lub wsparcie dotyczące Aspose.Slides dla Java?
 
 Możesz uzyskać dostęp do dodatkowego wsparcia i zasobów na stronie internetowej Aspose. Zapewniają fora, dokumentację i opcje wsparcia premium dla użytkowników.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

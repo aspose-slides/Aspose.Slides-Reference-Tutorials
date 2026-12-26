@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości czcionki dla wykresu w slajdach Java
-
 
 ## Wprowadzenie do właściwości czcionki dla wykresu w slajdach Java
 
@@ -110,11 +103,3 @@ Tak, możesz zmienić styl czcionki. Użyj `chart.getTextFormat().getPortionForm
 ### Jak dostosować właściwości czcionki do konkretnych elementów wykresu?
 
 Aby dostosować właściwości czcionki do konkretnych elementów wykresu, np. etykiet osi lub tekstu legendy, możesz uzyskać dostęp do tych elementów i ustawić ich właściwości czcionki, korzystając z podobnych metod, jak pokazano powyżej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

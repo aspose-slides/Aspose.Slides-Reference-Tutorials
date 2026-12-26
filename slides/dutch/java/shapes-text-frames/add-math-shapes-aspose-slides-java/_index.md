@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentaties verbeteren: wiskundige vormen toevoegen aan dia's met Aspose.Slides voor Java
 
 ## Invoering
@@ -199,11 +194,3 @@ Ja, Aspose.Slides ondersteunt verschillende formaten, waaronder PDF- en afbeeldi
 - **Documentatie:** [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)
 - **Downloaden:** [Nieuwste releases](https://releases.aspose.com/slides/java/)
 - **Aankoop:** [Koop Aspose.Slides voor Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

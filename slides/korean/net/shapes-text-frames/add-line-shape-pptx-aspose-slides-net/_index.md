@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 슬라이드에 선 모양을 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -116,11 +111,3 @@ sld.Shapes.AddAutoShape(ShapeType.Line, 50, 150, 300, 0);
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein interaktives Kartendiagramm in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -158,11 +153,3 @@ Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Beginnen 
 - **Unterstützung**: https://forum.aspose.com/c/slides/11
 
 Beginnen Sie noch heute mit der Erstellung dynamischer und informativer Kartendiagramme mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

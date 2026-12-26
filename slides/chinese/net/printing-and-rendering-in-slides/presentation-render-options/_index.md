@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 渲染选项 - 提升您的演示文稿
 
 创建令人惊叹的演示文稿通常需要微调渲染选项，以达到理想的视觉效果。在本教程中，我们将深入探讨使用 Aspose.Slides for .NET 的演示文稿渲染选项。继续阅读，了解如何通过详细的步骤和示例优化您的演示文稿。
@@ -78,11 +72,3 @@ pres.Slides[0].GetThumbnail(renderingOpts, 4 / 3f, 4 / 3f).Save(Path.Combine(Run
 答：是的，使用 `AddFonts` 方法 `FontsLoader` 班级。
 ### 问：我可以在哪里寻求帮助或与社区联系？
 答：访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求支持和社区参与。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

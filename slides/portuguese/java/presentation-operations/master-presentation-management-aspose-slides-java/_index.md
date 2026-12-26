@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de apresentações em Java com Aspose.Slides
 
 ## Introdução
@@ -169,11 +164,3 @@ Ao dominar esses recursos, você pode aprimorar seus aplicativos Java com podero
 ## Recursos
 - **Documentação:** [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Download:** [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

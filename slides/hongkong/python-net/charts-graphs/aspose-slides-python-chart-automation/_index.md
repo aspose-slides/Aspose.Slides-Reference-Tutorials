@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自動建立圖表：完整指南
 
 ## 如何使用 Aspose.Slides for Python 建立和驗證圖表佈局
@@ -157,11 +152,3 @@
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始探索 Aspose.Slides for Python，將您的簡報技巧提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

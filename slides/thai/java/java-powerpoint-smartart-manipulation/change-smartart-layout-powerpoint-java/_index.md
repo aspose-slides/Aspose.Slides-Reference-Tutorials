@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนเค้าโครง SmartArt ใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ Aspose.Slides รองรับการนำเสนอ PowerPoint ที่
 แน่นอน คุณสามารถสร้างกราฟิก SmartArt ด้วยโปรแกรมหรือแก้ไขกราฟิกที่มีอยู่ให้ตรงตามความต้องการของคุณได้
 ### มีฟอรัมชุมชนที่ฉันสามารถขอความช่วยเหลือเกี่ยวกับ Aspose.Slides ได้หรือไม่
 ใช่ คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Slides ได้ [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อถามคำถามและมีส่วนร่วมกับชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

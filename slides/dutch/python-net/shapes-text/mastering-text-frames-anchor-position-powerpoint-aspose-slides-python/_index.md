@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de ankerpositie van tekstkaders in PowerPoint instelt met Aspose.Slides voor Python
 
 ## Invoering
@@ -148,11 +143,3 @@ Sla ten slotte uw presentatie op de gewenste locatie op:
 ```python
 # Definieer de uitvoermap en sla de presentatie op\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

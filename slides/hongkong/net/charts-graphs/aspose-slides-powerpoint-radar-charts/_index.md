@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 建立動態 PowerPoint 雷達圖
 
 ## 介紹
@@ -222,11 +217,3 @@ A5： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 可為您提�
 - **支援**： [在論壇上取得協助](https://forum.aspose.com/c/slides/11)
 
 探索 Aspose.Slides for .NET，使用令人驚嘆的雷達圖等提升您的簡報效果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

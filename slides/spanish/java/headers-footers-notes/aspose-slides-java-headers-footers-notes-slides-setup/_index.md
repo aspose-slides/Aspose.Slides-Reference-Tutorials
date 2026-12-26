@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar encabezados y pies de página para diapositivas de notas en Java con Aspose.Slides
 
 Bienvenido a esta guía completa sobre cómo configurar encabezados y pies de página para diapositivas de notas con Aspose.Slides para Java. Ya sea que esté preparando presentaciones para su equipo o para clientes, tener la información de encabezado y pie de página consistente en todas las diapositivas puede mejorar significativamente la profesionalidad de sus documentos.
@@ -177,11 +172,3 @@ A: Optimice el rendimiento cargando únicamente las diapositivas necesarias y ga
 - **Descargar**: [Aspose.Slides para versiones de Java](https://releases.aspose.com/slides/java/)
 - **Compra**: [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

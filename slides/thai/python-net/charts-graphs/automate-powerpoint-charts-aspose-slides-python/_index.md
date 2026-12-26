@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการแผนภูมิ PowerPoint อัตโนมัติด้วย Aspose.Slides ใน Python
 
 ปลดล็อกพลังของการจัดการแผนภูมิอัตโนมัติภายในงานนำเสนอ PowerPoint ของคุณโดยใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ไม่ว่าคุณจะเป็นนักวิเคราะห์ข้อมูลหรือผู้พัฒนา คู่มือนี้จะแสดงวิธีการเข้าถึง แก้ไข และปรับปรุงแผนภูมิอย่างมีประสิทธิภาพในไฟล์ PPTX
@@ -188,11 +183,3 @@ A: รวมเข้ากับแหล่งข้อมูลแบบไ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 สัมผัสพลังของ Aspose.Slides สำหรับ Python และปฏิวัติความสามารถในการจัดการแผนภูมิของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Kustomisasi Bagan di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -207,11 +202,3 @@ Dengan mengikuti tutorial ini, Anda kini memiliki dasar yang kuat untuk membuat 
 - "Kustomisasi bagan PowerPoint"
 - "membuat grafik di PowerPoint menggunakan Python"
 - "Peningkatan presentasi Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

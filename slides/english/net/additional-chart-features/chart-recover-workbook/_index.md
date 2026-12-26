@@ -7,14 +7,7 @@ weight: 12
 url: /net/additional-chart-features/chart-recover-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose.Slides .NET to Recover Workbook from Chart
-
 
 If you're looking to work with PowerPoint presentations in .NET, Aspose.Slides for .NET is a powerful library that can help you achieve your goals. In this tutorial, we will guide you through the process of recovering a workbook from a chart in a PowerPoint presentation using Aspose.Slides for .NET. This powerful feature can be useful when you need to extract data from charts within your presentations. We'll break down the process into easy-to-follow steps, ensuring you have a clear understanding of how to accomplish this task.
 
@@ -109,11 +102,3 @@ To purchase a license for Aspose.Slides for .NET, visit the Aspose website and u
 ### 5. What is the maximum title length for SEO optimization?
 
 For SEO optimization, it's recommended to keep your title under 60 characters to ensure it displays properly in search engine results.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

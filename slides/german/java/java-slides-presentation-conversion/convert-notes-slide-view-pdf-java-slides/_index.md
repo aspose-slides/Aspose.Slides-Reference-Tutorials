@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die Notizen-Folienansicht in Java Slides in PDF
-
 
 ## Einführung in die Konvertierung der Notizen-Folienansicht in PDF in Java Slides
 
@@ -114,11 +107,3 @@ Ja, Aspose.Slides erfordert für die kommerzielle Nutzung eine gültige Lizenz. 
 ### Wo finde ich weitere Dokumentation und Beispiele?
 
 Eine umfassende Dokumentation und Beispiele zu Aspose.Slides für Java finden Sie unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

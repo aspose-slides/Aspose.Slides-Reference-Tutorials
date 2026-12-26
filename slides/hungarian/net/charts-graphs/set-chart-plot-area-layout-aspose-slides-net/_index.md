@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramterület elrendezésének beállítása PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet továb
 - **Támogatási fórum**: Lépjen kapcsolatba a közösséggel és kérjen támogatást a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Ezzel az oktatóanyaggal most már felkészülhetsz arra, hogy az Aspose.Slides .NET használatával tedd teljessé prezentációidat. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

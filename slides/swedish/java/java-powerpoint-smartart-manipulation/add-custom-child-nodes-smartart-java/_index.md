@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till anpassade underordnade noder i SmartArt med hjälp av Java
 
 ## Introduktion
@@ -87,11 +81,3 @@ Absolut! Med Aspose.Slides för Java kan du programmatiskt anpassa utseende, sto
 Ja, du hittar omfattande dokumentation och tillgång till supportforum på Asposes webbplats.
 ### Finns det en testversion tillgänglig för Aspose.Slides för Java?
 Ja, du kan ladda ner en gratis testversion av Aspose.Slides för Java från webbplatsen för att utforska dess funktioner och möjligheter innan du gör ett köp. [här](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

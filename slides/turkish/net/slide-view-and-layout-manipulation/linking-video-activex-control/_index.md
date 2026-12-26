@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te ActiveX Denetimi ile Videoyu Bağlama
 
 Aspose.Slides for .NET kullanarak bir sunumda ActiveX Denetimi aracılığıyla bir Videoyu Bağlama
@@ -88,11 +82,3 @@ Bağlantılı videonun boyutu, sunumunuzun genel boyutunu ve performansını etk
 Bu kılavuzda özetlenen adımları izleyerek, Aspose.Slides for .NET kullanarak bir sunumda ActiveX denetimi aracılığıyla bir videoyu kolayca bağlayabilirsiniz. Bu özellik, multimedya içeriğini sorunsuz bir şekilde birleştiren ilgi çekici ve etkileşimli sunumlar oluşturmanızı sağlar.
 
 Daha fazla ayrıntı ve gelişmiş seçenekler için şuraya başvurabilirsiniz: [Aspose.Slides for .NET belgeleri](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

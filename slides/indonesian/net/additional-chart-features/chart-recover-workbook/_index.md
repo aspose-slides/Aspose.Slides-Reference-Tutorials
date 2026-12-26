@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose.Slides .NET untuk Memulihkan Buku Kerja dari Bagan
-
 
 Jika Anda ingin bekerja dengan presentasi PowerPoint dalam .NET, Aspose.Slides for .NET adalah pustaka hebat yang dapat membantu Anda mencapai tujuan. Dalam tutorial ini, kami akan memandu Anda melalui proses pemulihan buku kerja dari bagan dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Fitur hebat ini dapat berguna saat Anda perlu mengekstrak data dari bagan dalam presentasi Anda. Kami akan menguraikan proses tersebut menjadi langkah-langkah yang mudah diikuti, memastikan Anda memiliki pemahaman yang jelas tentang cara menyelesaikan tugas ini.
 
@@ -109,11 +102,3 @@ Untuk membeli lisensi Aspose.Slides untuk .NET, kunjungi situs web Aspose dan gu
 ### 5. Berapa panjang judul maksimum untuk optimasi SEO?
 
 Untuk optimasi SEO, sebaiknya judul Anda kurang dari 60 karakter untuk memastikannya ditampilkan dengan benar dalam hasil mesin pencari.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

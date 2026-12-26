@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Data Visualization: Skapa ett bubbeldiagram med felstaplar med Aspose.Slides .NET
 
 ## Introduktion
@@ -216,11 +211,3 @@ För optimal prestanda vid arbete med Aspose.Slides:
 Genom att följa den här guiden har du lärt dig hur du skapar och anpassar ett bubbeldiagram med felstaplar i PowerPoint med hjälp av Aspose.Slides och C#. Denna färdighet kommer att förbättra din förmåga att presentera data effektivt, vilket gör dina presentationer mer informativa och engagerande. Utforska vidare genom att experimentera med olika diagramtyper och anpassningsalternativ som erbjuds av Aspose.Slides-biblioteket.
 
 Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

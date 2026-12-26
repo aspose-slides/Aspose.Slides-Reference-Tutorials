@@ -49,10 +49,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать сгруппированную столбчатую диаграмму в Java с Aspose.Slides
 
 ## Введение
@@ -247,10 +243,3 @@ A: Посетите официальную документацию и репо�
 - [Создать диаграмму PowerPoint Java — Сохранить презентации с диаграммами, используя Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)  
 - [Зависимость Maven Aspose Slides: добавить и настроить диаграммы в презентациях с помощью Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)  
 - [Добавить анимацию к диаграмме PowerPoint с Aspose.Slides for Java — пошаговое руководство](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

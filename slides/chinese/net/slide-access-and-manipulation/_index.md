@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片访问和操作
 
 ## 介绍：
@@ -52,11 +46,3 @@
 学习如何使用 Aspose.Slides for .NET 逐步删除 PowerPoint 幻灯片。我们的指南提供了清晰的说明和完整的源代码，帮助您以编程方式按幻灯片的顺序索引删除幻灯片。
 ### [通过引用删除幻灯片](./remove-slide-using-reference/)
 学习如何使用 Aspose.Slides for .NET 以编程方式删除 PowerPoint 演示文稿中的幻灯片。本分步指南将简化演示文稿的操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

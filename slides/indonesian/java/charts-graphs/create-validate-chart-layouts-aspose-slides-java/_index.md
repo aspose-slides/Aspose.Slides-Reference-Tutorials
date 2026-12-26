@@ -67,11 +67,6 @@ url: /id/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Tata Letak Diagram PowerPoint dengan Aspose.Slides untuk Java
 
 Membuat **diagram PowerPoint** yang terlihat profesional dan sesuai dengan cerita data Anda dapat memakan waktu ketika dilakukan secara manual. Dengan **Aspose.Slides for Java**, Anda dapat secara programatis menghasilkan dan memvalidasi tata letak diagram, menjamin konsistensi di seluruh dek slide yang besar. Tutorial ini memandu Anda melalui seluruh proses—dari menyiapkan pustaka hingga menambahkan diagram kolom berkelompok, memvalidasi tata letaknya, dan mengekstrak dimensi area plot untuk penempatan yang disesuaikan.
@@ -255,12 +250,3 @@ A: Dokumentasi resmi Aspose.Slides menyediakan contoh yang luas dan referensi AP
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑demi‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Cara menambahkan diagram kolom berkelompok di PowerPoint menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animasi Diagram PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah‑demi‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

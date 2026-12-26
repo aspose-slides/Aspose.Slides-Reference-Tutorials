@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε εναλλακτικό κείμενο σχήματος στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να αυτοματοποιήσετε και να βελτιώσετε τις παρουσιάσεις σας με το Aspose.Slides και μη διστάσετε να επικοινωνήσετε με την κοινότητα για υποστήριξη ή να μοιραστείτε τις ιστορίες επιτυχίας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

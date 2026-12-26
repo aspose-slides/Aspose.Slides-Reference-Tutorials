@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Tabellentransparenz in PowerPoint mit Aspose.Slides .NET fest
 
 ## Einführung
@@ -153,11 +148,3 @@ Ja, ähnliche Techniken können auf Bilder und Formen angewendet werden, indem d
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Vorübergehend erhalten](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Gemeinschaft](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้เอฟเฟกต์ 3 มิติ: ใช้การหมุน 3 มิติกับรูปทรงต่างๆ โดยใช้ Aspose.Slides สำหรับ Java
 
 ในโลกแห่งการนำเสนอแบบไดนามิกในปัจจุบัน การเพิ่มความลึกและมิติสามารถทำให้สไลด์ของคุณโดดเด่นได้ ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือมือใหม่ในการเขียนโปรแกรม การใช้เอฟเฟกต์การหมุน 3 มิติกับรูปร่างในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java จะช่วยเพิ่มความน่าสนใจให้กับภาพได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างเอฟเฟกต์ 3 มิติที่น่าดึงดูดใจบนรูปร่างสี่เหลี่ยมผืนผ้า
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY\\Rotation_out.pptx", com.aspose.slides.SaveForm
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

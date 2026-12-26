@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Biçimlendirilmiş Elips Oluşturma
 
 ## giriiş
@@ -103,11 +97,3 @@ Evet, Aspose.Slides ticari bir üründür ve tam işlevsellik için bir lisansa 
 Java için Aspose.Slides'ta ayrıntılı belgeler bulabilirsiniz [dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides için destek mevcut mu?
 Evet, Aspose, kendi aracılığıyla destek sunuyor [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

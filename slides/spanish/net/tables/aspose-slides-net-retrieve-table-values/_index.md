@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar valores de tabla efectivos con Aspose.Slides .NET: una guía completa para desarrolladores
 
 Descubra los conceptos básicos del uso de Aspose.Slides .NET para recuperar y manipular valores de tablas en presentaciones de PowerPoint, mejorando sus habilidades de gestión de presentaciones.
@@ -182,11 +177,3 @@ A5: La gestión eficiente de la memoria y el uso de los recursos son cruciales. 
 - **Documentación:** [Referencia de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
 - **Descargar:** [Lanzamientos de Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)
 - **Compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

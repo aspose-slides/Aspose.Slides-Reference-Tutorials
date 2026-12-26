@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: PowerPoint 프레젠테이션 만들기 및 향상
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides를 사용하는 동안 애플리케이션이 효율적으로 실�
 - 반복되는 보고서나 대시보드를 위한 슬라이드 생성을 자동화하는 방법을 살펴보세요.
 
 프레젠테이션 실력을 한 단계 끌어올릴 준비가 되셨나요?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

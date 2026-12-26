@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中设置分类轴的日期格式
-
 
 ## Java 幻灯片中设置分类轴日期格式的介绍
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### 如何向图表添加更多数据点？
 
 要向图表添加更多数据点，请使用 `getDataPoints().addDataPointForLineSeries` 方法对数据系列提供数据值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

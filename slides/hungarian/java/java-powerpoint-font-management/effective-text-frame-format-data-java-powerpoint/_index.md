@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony szövegkeret-formátum adatok Java PowerPointban
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Valóban, az Aspose.Slides for Java támogatja a prezentációk exportálását 
 Igen, animációkat alkalmazhatsz szövegkeretekre és más elemekre a PowerPoint-bemutatóidban az Aspose.Slides for Java segítségével.
 ### Elérhető technikai támogatás az Aspose.Slides for Java-hoz?
 Igen, az Aspose.Slides Java-hoz készült technikai támogatása elérhető a következő címen: [fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

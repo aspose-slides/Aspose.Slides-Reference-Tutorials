@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء مخططات PowerPoint باستخدام Aspose.Slides لـ Python - دليل خطوة بخطوة
 
 إن أتمتة إنشاء المخططات في PowerPoint تُحسّن بشكل ملحوظ التأثير البصري لعرضك التقديمي، مع توفير الوقت في مهام تصور البيانات يدويًا. يُركز هذا الدليل الشامل على استخدام Aspose.Slides لـ Python لإنشاء وتخصيص المخططات ضمن عروض PowerPoint التقديمية، وهو مثالي للمطورين الذين يتطلعون إلى تبسيط سير عملهم.
@@ -185,11 +180,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - [تنزيل Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

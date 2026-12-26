@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides का उपयोग करके स्लाइड से वीडियो कैसे निकालें
-
 
 Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको .NET वातावरण में PowerPoint प्रस्तुतियों के साथ काम करने की अनुमति देती है। इसके द्वारा प्रदान की जाने वाली उपयोगी सुविधाओं में से एक स्लाइड से वीडियो निकालने की क्षमता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको दिखाएंगे कि Aspose.Slides for .NET का उपयोग करके PowerPoint स्लाइड से वीडियो कैसे निकाला जाए।
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET एक लाइब्रेरी है जो .NET अ
 
 ### मुझे Aspose.Slides for .NET के लिए समर्थन कहां मिल सकता है?
 आप यहां पर सहायता पा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

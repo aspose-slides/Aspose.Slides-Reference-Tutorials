@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิวงกลมใน Java Slides
-
 
 ## บทนำสู่การสร้างแผนภูมิวงกลมใน Java Slides โดยใช้ Aspose.Slides
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### ฉันจะค้นหาข้อมูลเพิ่มเติมและตัวอย่างการทำงานกับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 สำหรับข้อมูลเพิ่มเติม เอกสารรายละเอียด และตัวอย่างเพิ่มเติม คุณสามารถไปที่ [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/). มีทรัพยากรที่ครอบคลุมเพื่อช่วยให้คุณใช้ห้องสมุดได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

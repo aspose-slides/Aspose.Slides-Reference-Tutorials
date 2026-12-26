@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternativ för diagrammarkörer på datapunkter i Java-presentationer
-
 
 ## Introduktion till diagrammarköralternativ för datapunkter i Java-presentationer
 
@@ -162,11 +155,3 @@ Ja, du kan anpassa olika aspekter av diagrammet, inklusive titlar, axlar, dataet
 ### Var kan jag komma åt dokumentationen och nedladdningarna för Aspose.Slides för Java?
 
 Du hittar dokumentationen på [här](https://reference.aspose.com/slides/java/) och ladda ner biblioteket på [här](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

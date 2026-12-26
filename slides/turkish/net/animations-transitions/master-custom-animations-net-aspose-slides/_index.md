@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile Sunumlarda Özel Animasyon Efektlerinde Ustalaşma
 
 ## giriiş
@@ -172,11 +167,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak PowerPoint sunumlarında çeşit
 - [İndirmek](https://releases.aspose.com/slides/net/)
 - [Satın almak](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

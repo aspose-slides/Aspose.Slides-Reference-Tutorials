@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание полноразмерных миниатюр слайдов с помощью Aspose.Slides для Java: полное руководство
 
 ## Введение
@@ -184,11 +179,3 @@ finally {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните изучать все возможности Aspose.Slides для Java уже сегодня и выведите обработку презентаций на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

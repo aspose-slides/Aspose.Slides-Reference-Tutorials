@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서 효과적인 베벨 데이터 검색의 마법을 공개합니다
 
 ## 소개
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 네, Aspose.Slides for .NET을 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy) 상업 프로젝트를 위해 프리미엄 기능을 잠금 해제합니다.
 ### 구현 중에 문제가 발생하면 어떻게 되나요?
 .NET 커뮤니티의 Aspose.Slides에서 도움을 받으세요. [지원 포럼](https://forum.aspose.com/c/slides/11) 신속하고 유용한 솔루션을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

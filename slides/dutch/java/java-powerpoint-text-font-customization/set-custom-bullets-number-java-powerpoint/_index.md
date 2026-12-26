@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste opsommingstekennummers instellen in Java PowerPoint
 
 ## Invoering
@@ -90,11 +84,3 @@ Bezoek [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) voor technisc
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
 ### Waar kan ik Aspose.Slides kopen?
 U kunt Aspose.Slides kopen bij [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

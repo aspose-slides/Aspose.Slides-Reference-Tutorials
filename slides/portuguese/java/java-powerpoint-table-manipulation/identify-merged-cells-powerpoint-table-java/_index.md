@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificar células mescladas na tabela do PowerPoint usando Java
 
 ## Introdução
@@ -75,11 +69,3 @@ Sim, você pode obter uma avaliação gratuita em [aqui](https://releases.aspose
 A documentação pode ser encontrada [aqui](https://reference.aspose.com/slides/java/).
 ### Como posso obter suporte para o Aspose.Slides para Java?
 Para obter suporte, visite o fórum Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

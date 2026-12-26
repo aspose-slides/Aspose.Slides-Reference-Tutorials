@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Góc xoay tùy chỉnh cho khung văn bản trong Java PowerPoint
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Tài liệu chi tiết về Aspose.Slides cho Java hiện có sẵn [đây](http
 Có, Aspose.Slides được thiết kế để đáp ứng các yêu cầu cấp doanh nghiệp về việc tạo và quản lý các bài thuyết trình PowerPoint.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Slides cho Java?
 Để được hỗ trợ kỹ thuật và tương tác cộng đồng, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

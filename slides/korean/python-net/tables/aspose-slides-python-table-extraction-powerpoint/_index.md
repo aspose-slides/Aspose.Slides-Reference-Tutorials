@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 테이블 값 추출
 
 ## 소개
@@ -157,11 +152,3 @@ Aspose.Slides Python을 사용하여 테이블 데이터를 추출하면 여러 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 Aspose.Slides Python을 사용하여 PowerPoint 프레젠테이션에서 귀중한 데이터를 효율적으로 관리하고 추출할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

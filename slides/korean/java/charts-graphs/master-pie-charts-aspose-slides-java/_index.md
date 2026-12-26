@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 파이 차트 마스터하기
 
 ## 소개
@@ -181,11 +176,3 @@ Aspose.Slides를 사용할 때:
 - **구입**: 라이센스를 취득하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 체험판으로 시작하거나 장기 사용을 위해 임시 라이선스를 요청하세요.
 - **지원하다**: Aspose 포럼에서 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में पैराग्राफ बुलेट जोड़ें
 
 ## परिचय
@@ -97,11 +91,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 हां, Aspose.Slides Java 11 और उच्चतर संस्करणों का समर्थन करता है।
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 मिलने जाना [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) विस्तृत मार्गदर्शिका और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

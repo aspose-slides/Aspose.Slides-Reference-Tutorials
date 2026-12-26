@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ hình tròn trong Python bằng Aspose.Slides: Hướng dẫn từng bước
 
 Trong lĩnh vực trực quan hóa dữ liệu, việc trình bày thông tin hiệu quả có thể tác động đáng kể đến việc hiểu và ra quyết định. Cho dù bạn đang soạn thảo bài thuyết trình kinh doanh hay phân tích các tập dữ liệu phức tạp, biểu đồ là công cụ thiết yếu. Trong số nhiều loại biểu đồ, biểu đồ hình bánh rán cung cấp một cách hấp dẫn để biểu diễn dữ liệu tỷ lệ với một lỗ trung tâm trực quan. Hướng dẫn từng bước này sẽ hướng dẫn bạn cách tạo biểu đồ hình bánh rán trong Python bằng Aspose.Slides—một thư viện mạnh mẽ để thao tác các bài thuyết trình.
@@ -179,11 +174,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu 
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 - [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

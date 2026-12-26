@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مخططات بيانية إلى الشرائح باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -214,11 +209,3 @@ def save_presentation(pres, path):
 - **التوثيق**: [وثائق Aspose](https://reference.aspose.com/slides/python-net/)
 - **تحميل**: [إصدارات Aspose](https://releases.aspose.com/slides/python-net/)
 - **شراء**: [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

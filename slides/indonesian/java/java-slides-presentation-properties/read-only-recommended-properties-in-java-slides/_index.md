@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Rekomendasi Hanya Baca di Java Slides
-
 
 ## Pengantar untuk Mengaktifkan Properti Rekomendasi Hanya-Baca di Slide Java
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Ingat untuk mengganti `"YourPassword"` dengan kata sandi yang Anda inginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

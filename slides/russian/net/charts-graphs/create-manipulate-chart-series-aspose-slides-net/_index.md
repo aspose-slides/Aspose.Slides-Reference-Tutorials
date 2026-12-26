@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и обработка серий основных диаграмм с помощью Aspose.Slides .NET для эффективной визуализации данных
 
 ## Введение
@@ -152,11 +147,3 @@ series[0].DataPoints.AddDataPointForBarSeries(chart.ChartData.ChartDataWorkbook.
 - **Бесплатная пробная версия**: Начните с пробной версии [здесь](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: Получите один из [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Присоединяйтесь к обсуждениям на [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

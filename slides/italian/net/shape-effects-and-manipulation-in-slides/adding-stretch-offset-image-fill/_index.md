@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di offset di allungamento per il riempimento dell'immagine nelle presentazioni di PowerPoint
 
 ## Introduzione
@@ -79,11 +73,3 @@ Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il 
 Fare riferimento al [documentazione](https://reference.aspose.com/slides/net/) per informazioni dettagliate.
 ### Posso acquistare Aspose.Slides per .NET?
 Sì, puoi acquistare il prodotto [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

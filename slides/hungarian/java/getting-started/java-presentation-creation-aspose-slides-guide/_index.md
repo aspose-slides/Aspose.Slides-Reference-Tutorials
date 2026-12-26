@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java prezentációk készítése mesterfokon az Aspose.Slides segítségével
 ## Első lépések az Aspose.Slides használatához Java-ban
 
@@ -197,11 +192,3 @@ V5: Igen, optimalizálja a képméreteket és hatékonyan kezelje az erőforrás
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

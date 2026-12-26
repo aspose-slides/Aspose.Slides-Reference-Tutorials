@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forme di destinazione per l'animazione in PowerPoint
 
 ## Introduzione
@@ -70,11 +64,3 @@ Puoi cercare supporto e assistenza nel forum della community Aspose.Slides [Qui]
 È possibile acquisire una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
 ### Dove posso acquistare Aspose.Slides per Java?
 Puoi acquistare Aspose.Slides per Java dal sito web [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

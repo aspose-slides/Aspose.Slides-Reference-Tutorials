@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaanimációk mesterszintű elkészítése az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a 
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol tudom megvásárolni az Aspose.Slides .NET-hez készült verzióját?
 Vásárold meg a könyvtárat [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

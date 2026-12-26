@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握演示文稿中的文本和字体格式
 
 在当今的数字时代，无论是商务会议、教育讲座还是个人项目，创建具有视觉吸引力的演示文稿都至关重要。有效的演示文稿设计通常取决于能否在矩形或圆形等形状内格式化文本。本教程将指导您使用 **Aspose.Slides for .NET** 使用自定义文本和字体样式来提升您的幻灯片。
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用版](https://releases.aspose.com/slides/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

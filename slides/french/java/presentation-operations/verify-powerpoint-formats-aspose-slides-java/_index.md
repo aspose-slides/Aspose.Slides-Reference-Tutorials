@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vérification efficace du format PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -168,11 +163,3 @@ Dans ce tutoriel, vous avez appris à vérifier efficacement les formats de pré
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Avec ce guide complet, vous êtes désormais équipé pour gérer plus efficacement les formats de présentation dans vos projets Java à l'aide d'Aspose.Slides !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

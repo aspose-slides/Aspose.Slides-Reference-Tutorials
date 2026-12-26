@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des miniatures de notes PowerPoint avec Aspose.Slides pour Java
 
 Dans le monde numérique actuel, où tout va très vite, créer des présentations visuellement attrayantes et informatives est crucial. Un aspect souvent négligé, mais pourtant essentiel, de l'amélioration des diapositives est l'utilisation efficace des annotations sous forme de vignettes. Ce tutoriel explique comment utiliser Aspose.Slides pour Java pour créer une vignette à partir des annotations associées à une diapositive PowerPoint.
@@ -158,11 +153,3 @@ R : Vérifiez la compatibilité dans la documentation Aspose.Slides pour conna�
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez sur la bonne voie pour améliorer vos présentations avec Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

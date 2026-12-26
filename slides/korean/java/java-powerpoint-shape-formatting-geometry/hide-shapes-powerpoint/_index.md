@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형 숨기기
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides는 .NET, Python, C++ 등 다양한 프로그래밍 언어로 제�
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

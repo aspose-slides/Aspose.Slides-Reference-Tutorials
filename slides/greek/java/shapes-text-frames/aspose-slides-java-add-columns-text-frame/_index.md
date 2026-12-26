@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε στήλες σε πλαίσια κειμένου χρησιμοποιώντας το Aspose.Slides για Java: Ένας οδηγός βήμα προς βήμα
 
 Στον δυναμικό κόσμο των παρουσιάσεων, η βελτίωση της αποτελεσματικότητας και η προσαρμογή είναι ζωτικής σημασίας. Η προσαρμογή των διατάξεων κειμένου στο PowerPoint μπορεί να βελτιώσει σημαντικά την αποτελεσματικότητα της παρουσίασής σας. Αυτός ο οδηγός θα σας καθοδηγήσει στη χρήση. **Aspose.Slides για Java** για να προσθέσετε στήλες σε ένα πλαίσιο κειμένου μέσα σε μια διαφάνεια παρουσίασης, διασφαλίζοντας παράλληλα την κατάλληλη διαχείριση πόρων, απορρίπτοντας το αντικείμενο παρουσίασης.
@@ -176,11 +171,3 @@ finally {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε έτοιμοι να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

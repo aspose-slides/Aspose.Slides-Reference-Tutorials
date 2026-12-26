@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt módosításának automatizálása az Aspose.Slides .NET segítségével: Átfogó oktatóanyag
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Készen állsz arra, hogy PowerPoint automatizálási készségeidet a következ
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével minden szükséges eszközzel fejlesztheted prezentációkezelési képességeidet az Aspose.Slides .NET segítségével. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

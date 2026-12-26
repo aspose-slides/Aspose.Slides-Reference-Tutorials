@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的嵌入式字體壓縮
 
 ## 介紹
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 當然！您可以透過專門的 [論壇](https://forum.aspose.com/c/slides/11) 或考慮取得臨時許可證以獲得優先援助。
 ### 如何購買 Java 版 Aspose.Slides 的授權版本？
 您可以使用提供的 [購買連結](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

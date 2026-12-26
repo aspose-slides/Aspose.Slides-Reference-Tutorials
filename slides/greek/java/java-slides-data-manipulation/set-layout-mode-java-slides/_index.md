@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός λειτουργίας διάταξης σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό λειτουργίας διάταξης σε διαφάνειες Java
 
@@ -103,11 +96,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/)Περιλαμβάνει λεπτομερείς αναφορές και παραδείγματα API για να σας βοηθήσει να εργαστείτε αποτελεσματικά με διαφάνειες και γραφήματα σε Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

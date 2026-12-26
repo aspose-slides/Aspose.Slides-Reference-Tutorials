@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Índice de pontos de dados do gráfico em slides Java
-
 
 ## Introdução ao Índice de Pontos de Dados de Gráficos em Slides Java
 
@@ -106,11 +99,3 @@ Você pode exportar uma apresentação do PowerPoint com gráficos para diferent
 ### Onde posso encontrar mais exemplos e documentação do Aspose.Slides para Java?
 
 Você pode encontrar exemplos abrangentes e documentação para Aspose.Slides para Java no site de documentação do Aspose [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

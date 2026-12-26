@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션의 SmartArt 상태를 변경하는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_change_state_out.pptx")
 - [무료 체험](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

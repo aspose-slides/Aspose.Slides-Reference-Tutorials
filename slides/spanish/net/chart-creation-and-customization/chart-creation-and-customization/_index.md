@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación y personalización de gráficos en Aspose.Slides
-
 
 ## Introducción
 
@@ -118,11 +111,3 @@ Visita el foro de soporte de Aspose [aquí](https://forum.aspose.com/) Para cual
 
 ### ¿Puedo comprar una licencia temporal de Aspose.Slides para .NET?
 Sí, puede obtener una licencia temporal desde el sitio web de Aspose [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

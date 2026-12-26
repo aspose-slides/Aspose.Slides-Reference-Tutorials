@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση γραμματοσειρών σε παρουσιάσεις PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ A5: Η δυνατότητα ενσωμάτωσης γραμματοσειρών 
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να βελτιώσετε τις δεξιότητές σας και να αξιοποιήσετε πλήρως το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

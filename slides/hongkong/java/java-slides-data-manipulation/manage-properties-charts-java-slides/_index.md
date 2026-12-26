@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中管理屬性圖表
-
 
 ## 使用 Aspose.Slides 管理 Java Slides 中的屬性和圖表簡介
 
@@ -206,11 +199,3 @@ presentation.save(dataDir + "Rotation3D_out.pptx", SaveFormat.Pptx);
 ### 我還可以自訂哪些其他 3D 屬性？
 
 您可以參考 Aspose.Slides 文件來探索圖表的其他 3D 屬性，例如深度、透視和照明。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

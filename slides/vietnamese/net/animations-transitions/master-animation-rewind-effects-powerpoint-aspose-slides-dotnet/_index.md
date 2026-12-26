@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng tua lại hoạt hình trong PowerPoint với Aspose.Slides cho .NET
 
 Trong thế giới thuyết trình, việc thu hút khán giả là chìa khóa. Một hình ảnh động hấp dẫn có thể biến một slide tầm thường thành một trải nghiệm nhập vai. Tuy nhiên, sau khi hình ảnh động kết thúc, nó thường biến mất, không để lại dấu vết. Với Aspose.Slides for .NET, bạn có thể cải thiện hình ảnh động của mình bằng cách cho phép chúng tua lại, cho phép khán giả xem lại nội dung động một cách liền mạch. Hướng dẫn này sẽ hướng dẫn bạn cách quản lý hiệu ứng tua lại hình ảnh động bằng Aspose.Slides for .NET.
@@ -181,11 +176,3 @@ A5: Có, Aspose.Slides hỗ trợ nhiều tính năng của PowerPoint, bao gồ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thử áp dụng các giải pháp này vào dự án thuyết trình tiếp theo của bạn và xem khán giả tương tác với nội dung của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

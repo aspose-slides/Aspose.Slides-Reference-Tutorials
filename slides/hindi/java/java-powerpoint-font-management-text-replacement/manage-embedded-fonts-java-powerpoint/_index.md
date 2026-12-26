@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में एम्बेडेड फ़ॉन्ट प्रबंधित करें
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Slides for Java JDK 8 और बाद के संस्करणों
 एम्बेडेड फ़ॉन्ट्स का प्रबंधन यह सुनिश्चित करता है कि आपकी प्रस्तुतियाँ विभिन्न डिवाइसों और प्लेटफ़ॉर्म पर एक समान दिखाई दें, और अनावश्यक फ़ॉन्ट्स को हटाकर फ़ाइल आकार को कम करने में मदद मिलती है।
 ### मैं Aspose.Slides for Java के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

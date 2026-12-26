@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációkezelés elsajátítása Java nyelven az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Ezen funkciók elsajátításával hatékony prezentációkezelési képességek
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie i przycinanie dźwięku w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -149,11 +144,3 @@ Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Slides, takich
   - Licencja tymczasowa: [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij już dziś przygodę z tworzeniem dynamicznych, bogatych w treści multimedialne prezentacji z Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

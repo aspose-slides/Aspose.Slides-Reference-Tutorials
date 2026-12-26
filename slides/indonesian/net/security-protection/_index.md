@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Keamanan dan Perlindungan PowerPoint untuk Aspose.Slides .NET
 
 Pelajari cara mengamankan dokumen PowerPoint dengan tutorial keamanan Aspose.Slides yang komprehensif untuk pengembang .NET. Panduan terperinci ini menunjukkan cara menerapkan perlindungan kata sandi, menerapkan tanda tangan digital, mengelola enkripsi dokumen, dan mengontrol izin pengeditan secara terprogram. Setiap tutorial menyediakan contoh kode C# yang berfungsi untuk skenario keamanan umum, membantu Anda membangun aplikasi yang menjaga kerahasiaan dan integritas data sekaligus mendukung kolaborasi yang tepat pada konten presentasi.
@@ -53,11 +48,3 @@ Pelajari cara mudah menghapus proteksi penulisan dari presentasi PowerPoint meng
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

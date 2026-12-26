@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Set Macro Hyperlink Click στο Aspose.Slides χρησιμοποιώντας Python: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ A5: Το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα μορ�
 - **Υποστήριξη:** Για ερωτήσεις, εγγραφείτε στο φόρουμ της κοινότητας στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας δώσει τη δυνατότητα να κάνετε τις παρουσιάσεις σας πιο διαδραστικές και αποτελεσματικές. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

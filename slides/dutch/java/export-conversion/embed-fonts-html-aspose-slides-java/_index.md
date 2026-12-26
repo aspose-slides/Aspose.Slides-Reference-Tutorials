@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypen in HTML insluiten met Aspose.Slides voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,11 +162,3 @@ Hoewel het voornamelijk voor het web wordt gebruikt, kunt u het ook integreren i
 - **Gratis proefperiode**: [Aspose gratis proefversies](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

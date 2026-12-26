@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagramadatok kinyerésének automatizálása az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -176,11 +171,3 @@ V5: Ellenőrizd a prezentáció struktúráját, győződj meg róla, hogy minde
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval a funkciók megismeréséhez.
 - **Ideiglenes engedély**: Szerezzen be egy ideiglenes licencet az összes funkció feloldásához.
 - **Támogatás**Látogass el az Aspose közösségi fórumokra támogatásért és beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

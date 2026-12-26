@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Sunum Slaytlarını Yeniden Şekillendirme
 
 ## giriiş
@@ -78,11 +72,3 @@ A: Evet, özellikleri şu şekilde keşfedebilirsiniz: [ücretsiz deneme](https:
 A: Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) destek almak ve toplulukla etkileşim kurmak.
 ### S: Aspose.Slides for .NET için geçici lisansı nasıl alabilirim?
 A: Bir tane edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

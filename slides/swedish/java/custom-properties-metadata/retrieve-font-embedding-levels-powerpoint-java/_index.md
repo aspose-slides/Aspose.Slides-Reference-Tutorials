@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Font Embedding Levels i PowerPoint med Java
 ## Introduktion
 Att se till att dina teckensnitt visas korrekt på olika enheter och plattformar när du delar PowerPoint-presentationer kan vara utmanande. Den här guiden visar hur du hämtar teckensnittsinbäddningsnivåerna för en PowerPoint-fil med hjälp av Aspose.Slides för Java, ett kraftfullt bibliotek utformat för dokumentbehandling.
@@ -133,11 +128,3 @@ När du arbetar med Aspose.Slides för Java, överväg dessa tips för att optim
 ## Slutsats
 I den här handledningen har du lärt dig hur du hämtar nivån för inbäddning av teckensnitt i PowerPoint med hjälp av Aspose.Slides för Java, bland andra funktioner för teckensnittshantering. Genom att förstå dessa tekniker kan du säkerställa att dina presentationer ser enhetliga ut på olika plattformar och uppfyller licenskraven.
 För vidare utforskning kan du överväga att dyka in i mer avancerade funktioner i Aspose.Slides eller experimentera med att integrera den här funktionen i större dokumentbehandlingsarbetsflöden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

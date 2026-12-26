@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides Java 中实现 CAD 计量功能以实现有效的数据管理
 
 ## 介绍
@@ -206,11 +201,3 @@ Aspose.Slides Java的计量功能可以应用于各种场景，例如：
 - **支持**如有任何疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了本指南，您将能够充分发挥 Aspose.Slides Java 及其计量功能的强大功能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

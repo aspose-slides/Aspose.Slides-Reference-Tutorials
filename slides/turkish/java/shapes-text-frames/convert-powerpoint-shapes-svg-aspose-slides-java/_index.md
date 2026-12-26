@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Şekillerini SVG'ye Dönüştürme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -212,11 +207,3 @@ A5: Topluluk yardımı için Aspose forumlarını kullanın veya doğrudan deste
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Java sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Satın almak**: Özelliklere tam erişim için bir lisans satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

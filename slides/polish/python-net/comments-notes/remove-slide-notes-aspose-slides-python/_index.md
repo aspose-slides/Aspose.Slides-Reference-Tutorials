@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skuteczne usuwanie notatek ze slajdów z programu PowerPoint za pomocą Aspose.Slides Python
 
 ## Wstęp
@@ -140,11 +135,3 @@ W kolejnym kroku zapoznaj się z dodatkowymi funkcjami pakietu Aspose.Slides lub
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek był pomocny w pokazaniu, jak używać Aspose.Slides z Pythonem na potrzeby prezentacji. Zacznij wdrażać już dziś i odkryj ogromne możliwości tej potężnej biblioteki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione della casella di testo di Java PowerPoint
 
 ## Introduzione
@@ -60,11 +54,3 @@ Scopri come personalizzare gli angoli di rotazione per le cornici di testo in Ja
 Scopri come applicare i formati di riempimento dei punti elenco in Java PowerPoint utilizzando Aspose.Slides per Java. Padroneggia gli stili dei punti elenco e migliora le tue presentazioni.
 ### [Paragrafo con casella di testo effetto in Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Scopri come migliorare le presentazioni di PowerPoint in Java con effetti di testo dinamici utilizzando Aspose.Slides per un'integrazione e una personalizzazione perfette.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

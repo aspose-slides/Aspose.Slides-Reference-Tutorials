@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 프레젠테이션에 내부 그림자 적용
 
 ## 소개
@@ -102,11 +96,3 @@ Aspose.Slides는 다음에서 다운로드할 수 있는 무료 평가판을 제
 네, 흐림 반경, 방향, 거리, 색상 등 그림자 효과의 다양한 매개변수를 필요에 맞게 사용자 지정할 수 있습니다.
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 참조할 수 있습니다 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 자세한 정보와 예를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

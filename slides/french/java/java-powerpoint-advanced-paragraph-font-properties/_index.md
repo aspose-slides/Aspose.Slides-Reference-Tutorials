@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés avancées de paragraphe et de police pour PowerPoint Java
 
 ## Introduction
@@ -43,11 +37,3 @@ Découvrez comment ajouter des puces d'image personnalisées à vos diapositives
 Apprenez à obtenir le rectangle de portion dans PowerPoint avec Aspose.Slides pour Java grâce à ce tutoriel détaillé, étape par étape. Idéal pour les développeurs Java.
 ### [Rendu avec police de secours dans PowerPoint Java](./render-with-fallback-font-java-powerpoint/)
 Apprenez à afficher du texte avec des polices de secours dans des présentations PowerPoint Java avec Aspose.Slides. Suivez ce guide étape par étape pour une implémentation fluide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

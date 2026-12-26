@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides trong Python: Cách sửa đổi thuộc tính 'Giữ văn bản phẳng' cho hình dạng và văn bản PowerPoint
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Sẵn sàng bắt đầu chưa? Hãy áp dụng những thay đổi này vào d�
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách triển khai Aspose.Slides Python để quản lý thuộc tính văn bản trong PowerPoint. Chúc bạn viết mã vui vẻ và bài thuyết trình của bạn sẽ có sức ảnh hưởng hơn nữa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

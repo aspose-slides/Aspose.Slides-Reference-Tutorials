@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PPTX をスピーカーノート付きの HTML に変換する: 包括的なガイド
 ## 導入
 Aspose.Slides for Javaを使えば、スピーカーノートをそのままに、PowerPointプレゼンテーションをダイナミックでインタラクティブなHTMLページに変換できます。このチュートリアルでは、.pptxファイルを、各スライドの下部に情報を提供する注釈を維持したままHTML形式に変換する手順を説明します。
@@ -110,11 +105,3 @@ A5: 確認してください `HtmlOptions` 設定を確認し、すべての構�
 - **サポート：** [Aspose.Slides コミュニティフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを使えば、重要なメモをそのまま残しながら、プレゼンテーションをシームレスに変換できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

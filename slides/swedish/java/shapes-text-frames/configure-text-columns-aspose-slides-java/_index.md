@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du textkolumner i Aspose.Slides för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -217,11 +212,3 @@ Nu när du har lärt dig hur du konfigurerar textkolumner med Aspose.Slides för
 - **Gratis provperiod:** Börja med [Aspose gratis provperiod](https://releases.aspose.com/slides/java/) för att testa funktioner.
 - **Tillfällig licens:** Få utökade testmöjligheter via [tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Kontakta communityn eller Aspose-supporten på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

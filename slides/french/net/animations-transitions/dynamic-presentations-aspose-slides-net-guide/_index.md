@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des présentations attrayantes avec Aspose.Slides.NET : un guide complet
 
 ## Introduction
@@ -211,11 +206,3 @@ Prêt à créer des diaporamas percutants ? Commencez à mettre en œuvre ces t
 - **Soutien:** Rejoignez les discussions et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Lancez-vous dans votre voyage pour créer des présentations dynamiques à l'aide d'Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

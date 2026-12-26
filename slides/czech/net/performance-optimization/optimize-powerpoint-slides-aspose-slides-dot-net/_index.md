@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace slajdů v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -171,11 +166,3 @@ Zkuste tyto techniky implementovat ve svém dalším projektu a uvidíte rozdíl
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte znalosti pro optimalizaci velikostí snímků pomocí Aspose.Slides .NET, můžete se do toho pustit a vytvářet prezentace, které vyniknou!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

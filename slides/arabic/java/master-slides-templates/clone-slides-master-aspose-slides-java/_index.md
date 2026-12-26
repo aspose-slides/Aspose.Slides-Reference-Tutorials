@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استنساخ شرائح PowerPoint وتخطيطاتها الرئيسية باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -32,7 +27,6 @@
 ### المكتبات والإصدارات المطلوبة
 - **Aspose.Slides لـ Java** الإصدار 25.4 أو أحدث.
   
-
 ### متطلبات إعداد البيئة
 - تأكد من تكوين Maven أو Gradle، أو كن مستعدًا لتنزيل ملف JAR مباشرةً.
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع إمكانيات تطبيقات جافا لديك باستخدام Aspose.Slides. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

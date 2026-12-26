@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mejorar las presentaciones: añadir figuras matemáticas a las diapositivas con Aspose.Slides para Java
 
 ## Introducción
@@ -199,11 +194,3 @@ Sí, Aspose.Slides admite varios formatos, incluidos archivos PDF y de imagen.
 - **Documentación:** [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/slides/java/)
 - **Compra:** [Comprar Aspose.Slides para Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

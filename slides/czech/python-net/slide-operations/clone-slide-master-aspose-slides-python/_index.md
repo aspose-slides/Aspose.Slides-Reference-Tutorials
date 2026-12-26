@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonovat snímek s hlavním snímkem pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -162,11 +157,3 @@ Dalšími kroky jsou prozkoumání dalších funkcí Aspose.Slides, jako jsou p�
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Soubory ke stažení Aspose](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**Žádost o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se k komunitnímu fóru s dotazy a diskuzemi na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

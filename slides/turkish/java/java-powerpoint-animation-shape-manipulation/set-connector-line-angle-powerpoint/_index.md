@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Bağlayıcı Çizgi Açısını Ayarla
 
 ## giriiş
@@ -88,11 +82,3 @@ Aspose.Slides, çoğu PowerPoint özelliğini desteklemeye çalışır. Ancak, b
 Elbette! Aspose.Slides, stiller, kalınlık ve uç noktalar dahil olmak üzere bağlayıcı çizgileri özelleştirmek için kapsamlı seçenekler sunarak görsel olarak çekici sunumlar oluşturmanıza olanak tanır.
 ### Aspose.Slides ile ilgili sorgular için desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Geliştirme süreciniz sırasında karşılaştığınız herhangi bir soru veya sorunla ilgili yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

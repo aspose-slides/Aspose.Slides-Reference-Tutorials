@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Metin Vurgulama ve Geri Dönüş Kuralları
-
 
 ## giriiş
 
@@ -34,11 +27,3 @@ Bu eğitimleri takip ederek, Java PowerPoint sunumlarınızı vurgulanmış meti
 Aspose.Slides for Java kullanarak PowerPoint'te metni nasıl vurgulayacağınızı öğrenin. Ayrıntılı kılavuzumuzla sunumları zahmetsizce otomatikleştirin ve geliştirin.
 ### [Java PowerPoint'te Geri Dönüş Kuralları Koleksiyonu](./fallback-rules-collection-java-powerpoint/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarında yazı tipi yedek kurallarının nasıl yönetileceğini öğrenin. Cihazlar arasında uyumluluğu zahmetsizce artırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

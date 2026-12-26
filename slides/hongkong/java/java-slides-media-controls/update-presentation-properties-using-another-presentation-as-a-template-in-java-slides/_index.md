@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中使用另一個簡報作為範本來更新簡報屬性
-
 
 ## Java Slides 中使用另一個簡報作為範本更新簡報屬性的介紹
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### 可更新的簡報類型是否有限制？
 
 不，您可以更新各種格式的簡報的屬性，包括 PPTX、ODP 和 PPT。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

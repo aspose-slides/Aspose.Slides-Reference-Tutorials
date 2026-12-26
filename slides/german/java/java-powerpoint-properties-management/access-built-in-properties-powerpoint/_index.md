@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf integrierte Eigenschaften in PowerPoint
 
 ## Einführung
@@ -109,11 +103,3 @@ Ja, neben integrierten Eigenschaften können Sie mit Aspose.Slides für Java auc
 Ja, Sie finden umfassende Dokumentation und Zugriff auf Support-Foren auf der [Aspose-Website](https://reference.aspose.com/slides/java/).
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

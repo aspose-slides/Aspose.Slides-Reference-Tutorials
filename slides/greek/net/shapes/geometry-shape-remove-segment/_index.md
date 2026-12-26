@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση γεωμετρικών διαδρομών σε σχήματα του PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για την προγραμματιστική τροποποίηση παρουσιάσεων PowerPoint, συμπεριλαμβανομένου του προηγμένου χειρισμού σχημάτων. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε προσαρμοσμένα σχήματα τροποποιώντας τη γεωμετρική διαδρομή ενός υπάρχοντος σχήματος - συγκεκριμένα αφαιρώντας ένα τμήμα από ένα σχήμα καρδιάς για να δημιουργήσετε μια μοναδική παραλλαγή.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -52,11 +41,3 @@
 ## Πόροι τεκμηρίωσης
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

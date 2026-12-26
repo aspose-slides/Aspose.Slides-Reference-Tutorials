@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando e girando formas retangulares no PowerPoint
 
 Aspose.Slides para .NET é uma API poderosa que permite aos desenvolvedores criar, modificar e converter apresentações do PowerPoint sem a necessidade de instalação do Microsoft PowerPoint. Este exemplo demonstra como criar uma apresentação com um retângulo rotacionado, demonstrando os recursos de manipulação de formas da biblioteca.
@@ -19,11 +13,6 @@ Com o Aspose.Slides, você pode adicionar programaticamente diversas formas aos 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 
 1. Instalar via Gerenciador de Pacotes NuGet:
@@ -45,11 +34,3 @@ Com o Aspose.Slides, você pode adicionar programaticamente diversas formas aos 
 
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

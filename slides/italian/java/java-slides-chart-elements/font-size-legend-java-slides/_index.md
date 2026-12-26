@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda delle dimensioni del carattere nelle diapositive Java
-
 
 ## Introduzione alla legenda delle dimensioni del carattere in Java Slides
 
@@ -143,11 +136,3 @@ Qui disattiviamo la scala automatica degli assi e specifichiamo i valori minimo 
 ### Dove posso trovare maggiori informazioni e documentazione su Aspose.Slides?
 
 Puoi trovare documentazione completa e riferimenti API per Aspose.Slides per Java sul sito web della documentazione di Aspose. Visita [Qui](https://reference.aspose.com/slides/java/) per informazioni dettagliate sull'utilizzo della biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

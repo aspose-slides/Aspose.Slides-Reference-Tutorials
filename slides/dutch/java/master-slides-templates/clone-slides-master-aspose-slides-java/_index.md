@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's en hoofdindelingen klonen met Aspose.Slides voor Java
 
 ## Invoering
@@ -32,7 +27,6 @@ Voordat u begint, moet u ervoor zorgen dat uw ontwikkelomgeving correct is inges
 ### Vereiste bibliotheken en versies
 - **Aspose.Slides voor Java** versie 25.4 of later.
   
-
 ### Vereisten voor omgevingsinstellingen
 - Zorg ervoor dat u Maven of Gradle hebt geconfigureerd, of wees bereid om de JAR rechtstreeks te downloaden.
 
@@ -180,12 +174,3 @@ Klaar om deze oplossing te implementeren? Begin vandaag nog met het installeren 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Verken deze bronnen om je begrip te verdiepen en de mogelijkheden van je Java-applicaties met Aspose.Slides uit te breiden. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

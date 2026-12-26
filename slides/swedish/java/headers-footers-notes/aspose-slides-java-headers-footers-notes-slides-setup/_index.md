@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konfigurerar sidhuvuden och sidfot för anteckningsbilder i Java med Aspose.Slides
 
 Välkommen till den här omfattande guiden om hur du konfigurerar sidhuvuden och sidfot för anteckningsbilder med Aspose.Slides för Java. Oavsett om du förbereder presentationer för ditt team eller kunder, kan konsekvent sidhuvud- och sidfotsinformation på alla bilder avsevärt förbättra professionalismen i dina dokument.
@@ -177,11 +172,3 @@ A: Optimera prestandan genom att endast ladda nödvändiga bilder och säkerstä
 - **Ladda ner**: [Aspose.Slides för Java-versioner](https://releases.aspose.com/slides/java/)
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

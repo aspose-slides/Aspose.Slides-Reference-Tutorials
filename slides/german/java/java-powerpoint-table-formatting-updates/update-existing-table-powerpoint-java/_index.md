@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren Sie vorhandene Tabellen in PowerPoint mit Java
 
 ## Einführung
@@ -100,11 +94,3 @@ Ja, Aspose.Slides ermöglicht Ihnen das Hinzufügen oder Entfernen von Zeilen un
 Ja, Aspose.Slides unterstützt mehrere Programmiersprachen, darunter .NET, Python und C++.
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Slides?
 Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

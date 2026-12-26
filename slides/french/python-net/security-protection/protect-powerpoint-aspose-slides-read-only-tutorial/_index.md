@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer une présentation PowerPoint en lecture seule avec Aspose.Slides en Python
 
 ## Introduction
@@ -147,11 +142,3 @@ N'hésitez pas à essayer d'implémenter cette solution dans vos projets dès au
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 N'hésitez pas à explorer ces ressources pour approfondir votre compréhension et exploiter pleinement le potentiel d'Aspose.Slides dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

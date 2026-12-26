@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando segmentos ao GeometryShape em apresentações do PowerPoint
 
 Este exemplo demonstra como acessar e modificar o caminho geométrico de formas em apresentações do PowerPoint usando o Aspose.Slides para .NET. Ao adicionar segmentos de linha personalizados a uma forma retangular, você pode criar figuras geométricas mais complexas que não estão disponíveis nos tipos de forma padrão. Essa técnica é útil para criar diagramas, fluxogramas e outros elementos visuais personalizados em suas apresentações.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instruções de instalação
 
@@ -53,11 +41,3 @@ Este exemplo demonstra como acessar e modificar o caminho geométrico de formas 
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
 - [Baixe a versão de avaliação gratuita](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

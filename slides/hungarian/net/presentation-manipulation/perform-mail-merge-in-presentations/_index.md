@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Körlevél végrehajtása prezentációkban
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Támogatásért és segítségért látogassa meg a következőt: [Aspose.Slides
 Természetesen! Ingyenes próbaverziót kaphatsz az Aspose.Slides for .NET alkalmazásból a következő címen: [itt](https://releases.aspose.com/).
 ## Következtetés
 Ebben az oktatóanyagban az Aspose.Slides for .NET izgalmas képességeit vizsgáltuk meg körlevelek készítésében prezentációkban. A lépésről lépésre haladó útmutató követésével könnyedén készíthet dinamikus és személyre szabott prezentációkat. Emeld magasabb szintre .NET fejlesztési tapasztalataidat az Aspose.Slides segítségével a zökkenőmentes prezentációk készítéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

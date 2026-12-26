@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 访问 SmartArt 中特定位置的子节点
 
 ## 介绍
@@ -106,11 +100,3 @@ Aspose.Slides 支持多种 SmartArt 布局，例如列表、流程、循环、�
 您可以从 [Aspose 社区论坛](https://forum.aspose.com/c/slides/11) 或参考广泛的 [文档](https://reference。aspose.com/slides/java/).
 ### 我可以购买 Aspose.Slides for Java 的完整许可证吗？
 是的，您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 實現 PowerPoint 自動化
 
 ## 介紹
@@ -232,11 +227,3 @@ Aspose.Slides 可用於各種場景：
 
 **問題5：** 是否可以使用 Aspose.Slides Java 自動實作投影片切換？
 - **一個：** 是的，您可以使用 Aspose.Slides 功能以程式設定和自動化投影片切換。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

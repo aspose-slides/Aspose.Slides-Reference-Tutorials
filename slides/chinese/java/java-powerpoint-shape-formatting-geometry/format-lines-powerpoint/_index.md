@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中设置线条格式
 
 ## 介绍
@@ -95,11 +89,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许开发人员以编程
 是的，你可以从 [这里](https://releases。aspose.com/).
 ### 在哪里可以找到更详细的文档？
 详细文档可在 [文档页面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

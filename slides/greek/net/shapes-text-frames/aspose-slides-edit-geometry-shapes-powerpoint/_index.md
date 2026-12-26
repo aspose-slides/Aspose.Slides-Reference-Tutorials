@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξειδίκευση στην επεξεργασία γεωμετρικών σχημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET | Εκμάθηση C#
 
 ## Εισαγωγή
@@ -213,11 +208,3 @@ A: Ενώ το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα �
 - **Δωρεάν δοκιμή**: [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη Κοινότητας**: [Φόρουμ Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

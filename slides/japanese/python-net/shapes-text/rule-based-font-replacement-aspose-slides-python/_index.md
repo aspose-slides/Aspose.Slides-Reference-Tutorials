@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションでルールベースのフォント置換を実装する方法
 
 ## 導入
@@ -171,11 +166,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 新しいスキルを活用する準備はできましたか? 今すぐ Aspose.Slides for Python の可能性を探求してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

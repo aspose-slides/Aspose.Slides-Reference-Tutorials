@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen des Verbindungslinienwinkels in PowerPoint
 
 ## Einführung
@@ -88,11 +82,3 @@ Aspose.Slides unterstützt die meisten PowerPoint-Funktionen. Für spezifische o
 Sicher! Aspose.Slides bietet umfangreiche Optionen zum Anpassen von Verbindungslinien, einschließlich Stilen, Dicke und Endpunkten, sodass Sie optisch ansprechende Präsentationen erstellen können.
 ### Wo finde ich Unterstützung bei Fragen zu Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Unterstützung bei allen Fragen oder Problemen, die während Ihres Entwicklungsprozesses auftreten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

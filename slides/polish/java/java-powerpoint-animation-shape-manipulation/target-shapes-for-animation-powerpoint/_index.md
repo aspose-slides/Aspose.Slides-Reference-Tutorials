@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kształty docelowe dla animacji w programie PowerPoint
 
 ## Wstęp
@@ -70,11 +64,3 @@ Możesz szukać wsparcia i pomocy na forum społeczności Aspose.Slides [Tutaj](
 Możesz nabyć tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę kupić Aspose.Slides dla Java?
 Możesz zakupić Aspose.Slides dla Java na stronie internetowej [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

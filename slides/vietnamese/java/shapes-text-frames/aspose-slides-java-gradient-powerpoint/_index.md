@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Tạo nền chuyển màu tuyệt đẹp trong slide PowerPoint
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Thăm nom [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** https://purchase.aspose.com/giấy-phép-tạm-thời/
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn tạo ra các bài thuyết trình hấp dẫn và chuyên nghiệp hơn. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

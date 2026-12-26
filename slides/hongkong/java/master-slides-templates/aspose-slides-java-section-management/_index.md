@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：高效率的簡報部分管理
 ## 介紹
 管理 PowerPoint 簡報的各個部分可能非常耗時。使用 Aspose.Slides for Java 自動執行此程序可節省時間並減少錯誤。本教學將指導您無縫管理簡報部分，提高工作流程的效率。
@@ -173,11 +168,3 @@ pres.save(dataDir + "/result_rename_section.pptx", SaveFormat.Pptx);
 2. **教育材料：** 重新組織內容，讓教材更加清晰、邏輯流暢。
 3. **行銷活動：** 透過重組投影片來改善促銷簡報以增強影響力。
 4. **活動企劃：** 透過將大型簡報劃分為明確定義的部分來管理它們。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

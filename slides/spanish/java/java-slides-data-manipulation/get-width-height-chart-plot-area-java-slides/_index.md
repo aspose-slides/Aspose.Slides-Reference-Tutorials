@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ancho y la altura del área de trazado del gráfico en diapositivas de Java
-
 
 ## Introducción
 
@@ -117,12 +110,3 @@ Sí, Aspose.Slides para Java es una potente biblioteca para automatizar tareas d
 ### ¿Cómo puedo obtener más información sobre Aspose.Slides para Java?
 
 Puede encontrar documentación extensa y ejemplos en la página de documentación de Aspose.Slides para Java [aquí](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

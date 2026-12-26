@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Use Picture Bullets in PowerPoint with Aspose.Slides for .NET
 
 ## Introduction
@@ -181,11 +176,3 @@ You've learned how to enhance PowerPoint presentations using Aspose.Slides for .
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 Start implementing these techniques and take your presentation skills to the next level with Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

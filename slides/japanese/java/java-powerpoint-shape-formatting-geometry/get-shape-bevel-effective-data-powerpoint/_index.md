@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形のベベルの有効なデータを取得する
 
 ## 導入
@@ -66,11 +60,3 @@ Aspose.Slides は、さまざまなバージョンの PowerPoint との互換性
 はい、ベベル効果のプロパティを完全に制御し、要件に応じてカスタマイズできます。
 ### Aspose.Slides に関するその他のリソースやサポートはどこで見つかりますか?
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) ご質問、サポート、追加リソースについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

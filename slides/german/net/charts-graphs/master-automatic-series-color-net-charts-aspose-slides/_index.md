@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatische Serienfüllfarbe in .NET-Diagrammen mit Aspose.Slides beherrschen
 
 ## Einführung
@@ -108,11 +103,3 @@ Speichern Sie die Präsentation mit der neuen Diagrammkonfiguration:
 ```csharp
 // Speichern im PPTX-Format\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

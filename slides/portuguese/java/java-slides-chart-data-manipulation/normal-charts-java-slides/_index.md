@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráficos normais em slides Java
-
 
 ## Introdução aos gráficos normais em slides Java
 
@@ -248,11 +241,3 @@ Você pode personalizar ainda mais o título do gráfico modificando as propried
 ### Como faço para salvar o gráfico em um formato de arquivo diferente?
 
 Para salvar o gráfico em um formato de arquivo diferente, altere o `SaveFormat` parâmetro no `pres.save()` método para o formato desejado (por exemplo, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

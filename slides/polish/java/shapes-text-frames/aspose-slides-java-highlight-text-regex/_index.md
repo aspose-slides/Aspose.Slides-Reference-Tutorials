@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Podświetlanie tekstu w programie PowerPoint za pomocą wyrażeń regularnych
 
 Witamy w tym kompleksowym przewodniku na temat manipulowania prezentacjami PowerPoint za pomocą Aspose.Slides Java poprzez wyróżnianie tekstu za pomocą wyrażeń regularnych (regex). Ten samouczek przeprowadzi Cię przez ładowanie prezentacji, kompilowanie wzorców regex, stosowanie ich do wyróżniania tekstu na slajdach i zapisywanie zaktualizowanego pliku. Postępując zgodnie z tym przewodnikiem krok po kroku, uzyskasz cenne informacje na temat automatyzacji modyfikacji prezentacji.
@@ -182,11 +177,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z innymi funkcja
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek okazał się pomocny. Zacznij eksperymentować z Aspose.Slides Java i odkryj, jak może on zmienić Twój przepływ pracy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

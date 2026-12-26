@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Schriftverwaltung in PowerPoint mit Aspose.Slides Java
 
 ## Einführung
@@ -181,11 +176,3 @@ A5: Ja, wenden Sie sich an den [Aspose-Foren](https://forum.aspose.com/c/slides/
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.Slides Java dynamische und optisch ansprechende PowerPoint-Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken verbeteren met afgeronde randen in Aspose.Slides
 
 ## Invoering
@@ -166,11 +161,3 @@ Probeer deze technieken eens uit bij uw volgende presentatieproject!
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het verbeteren van uw PowerPoint-presentaties met Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

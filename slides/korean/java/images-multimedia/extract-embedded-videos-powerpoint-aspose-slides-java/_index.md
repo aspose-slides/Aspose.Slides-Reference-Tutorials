@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 내장된 비디오 추출
 
 ## 소개
@@ -173,11 +168,3 @@ Aspose.Slides의 다른 기능을 살펴보고 슬라이드를 프로그래밍 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 종합 가이드는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 포함된 비디오 콘텐츠를 효율적으로 관리하는 방법을 설명합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

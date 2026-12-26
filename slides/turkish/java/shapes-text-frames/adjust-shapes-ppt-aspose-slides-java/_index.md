@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Şekilleri Ayarlama
 ## PowerPoint Özelleştirme Becerilerinizde Ustalaşın!
 Günümüzün dijital ortamında, etkili PowerPoint sunumları oluşturmak hem profesyoneller hem de akademisyenler için hayati önem taşır. Dikdörtgenler ve oklar gibi şekilleri özelleştirmek slaytlarınızın görsel çekiciliğini önemli ölçüde artırabilir. Ancak bu öğeleri manuel olarak ayarlamak sıkıcı olabilir. Bu kılavuz, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki dikdörtgen ve ok şekillerini zahmetsizce nasıl ayarlayacağınızı öğretecek ve profesyonel görünümlü sonuçlar için özelleştirme sürecini kolaylaştıracaktır.
@@ -160,11 +155,3 @@ Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint'te dikdörtgen ve ok 
 ### Sonraki Adımlar
 - Diğer şekil tiplerini ve ayarlamaları deneyin.
 - Aspose.Slides özelliklerini daha büyük projelere veya sistemlere entegre edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

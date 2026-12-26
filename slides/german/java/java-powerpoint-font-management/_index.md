@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Schriftartenverwaltung
 
 ## Einführung
@@ -80,11 +74,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides Schriftarten in Java-PowerPoint-Präsent
 Lernen Sie, Textrahmen in Java PowerPoint-Präsentationen mit Aspose.Slides für Java zu formatieren. Verbessern Sie mühelos die visuelle Attraktivität Ihrer Folien.
 ### [Effektive Textstildaten in Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Meistern Sie die Textstilbearbeitung in Java PowerPoint-Präsentationen mit Aspose.Slides für Java. Passen Sie die Formatierung dynamisch an, um wirkungsvolle Inhalte zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

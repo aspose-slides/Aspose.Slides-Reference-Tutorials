@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace manipulace s grafy v PowerPointu pomocí Aspose.Slides v Pythonu
 
 Odemkněte sílu automatizované správy grafů ve vašich prezentacích v PowerPointu využitím Aspose.Slides pro Python. Ať už jste datový analytik nebo vývojář, tato příručka vám ukáže, jak efektivně a bezproblémově přistupovat k grafům v souborech PPTX, jak je upravovat a vylepšovat.
@@ -188,11 +183,3 @@ A: Zkontrolujte běžné chyby, jako jsou nesprávné indexy tvarů nebo neshodn
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides pro Python a zrevolucionizujte své možnosti manipulace s grafy ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

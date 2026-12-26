@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에 사용자 정의 줄 추가
-
 
 ## Java Slides에 사용자 정의 줄 추가 소개
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // 선 두께를 2포인트로 설정
 ### 슬라이드에 여러 줄을 추가하는 것이 가능합니까?
 
 네, 이 튜토리얼에 나와 있는 단계를 반복하여 슬라이드에 여러 줄을 추가할 수 있습니다. 각 줄은 개별적으로 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

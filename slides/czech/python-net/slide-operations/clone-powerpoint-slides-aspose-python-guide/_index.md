@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonovat snímky PowerPointu pomocí Aspose.Slides pro Python: Kompletní průvodce
 
 ## Zavedení
@@ -171,11 +166,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Slides, jako je vytváření sní
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) 
 
 Dodržováním tohoto návodu budete dobře vybaveni k využití síly Aspose.Slides pro Python při správě prezentací. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

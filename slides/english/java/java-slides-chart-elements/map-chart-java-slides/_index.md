@@ -7,14 +7,7 @@ weight: 15
 url: /java/chart-elements/map-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Map Chart in Java Slides
-
 
 ## Introduction to Map Chart in Java Slides using Aspose.Slides for Java
 
@@ -139,11 +132,3 @@ Yes, you can add as many data points and categories as needed. Simply use the `s
 ### How do I integrate Aspose.Slides for Java into my project?
 
 Download the library from [here](https://releases.aspose.com/slides/java/) and add it to your project's classpath.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

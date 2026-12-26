@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera en specifik bild till PDF i Java-bilder
-
 
 ## Introduktion till att konvertera specifik bild till PDF i Java-bilder
 
@@ -115,11 +108,3 @@ Du kan anpassa utseendet på den konverterade PDF-filen genom att ändra bildinn
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och kodexempel på dokumentationssidan för Aspose.Slides för Java. [här](https://reference.aspose.com/slides/java/)Utforska dokumentationen för att upptäcka fler funktioner och användningsområden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

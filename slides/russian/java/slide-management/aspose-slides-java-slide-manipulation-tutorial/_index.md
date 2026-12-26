@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: реализация манипуляций слайдами
 
 ## Введение
@@ -33,7 +28,6 @@
 ### Требуемые библиотеки и версии
 - **Aspose.Slides для Java**: Убедитесь, что у вас установлена версия 25.4 или более поздняя, совместимая с JDK16.
   
-
 ### Требования к настройке среды
 - На вашем компьютере должен быть установлен Java Development Kit (JDK) (предпочтительно JDK16, чтобы соответствовать требованиям библиотеки).
 - Интегрированная среда разработки (IDE), такая как IntelliJ IDEA или Eclipse, может оказаться полезной.
@@ -193,12 +187,3 @@ Aspose.Slides можно использовать во многих реальн
 - [Скачать](https://releases.aspose.com/slides/java/)
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

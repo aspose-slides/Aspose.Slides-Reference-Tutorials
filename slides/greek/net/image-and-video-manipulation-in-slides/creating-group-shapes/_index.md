@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Δημιουργία σχημάτων ομάδας σε .NET
 
 ## Εισαγωγή
@@ -106,12 +100,3 @@ pres.Save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 Μπορείτε να λάβετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να αγοράσω μια πλήρη άδεια χρήσης για το Aspose.Slides;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

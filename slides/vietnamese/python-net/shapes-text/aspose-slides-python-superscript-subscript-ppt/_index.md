@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm chỉ số trên và chỉ số dưới trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - **Ủng hộ**: Tham gia diễn đàn cộng đồng để được hỗ trợ và thảo luận thêm tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Với hướng dẫn này, giờ đây bạn đã có thể tạo các bài thuyết trình động tận dụng hiệu quả định dạng văn bản chỉ số trên và chỉ số dưới. Chúc bạn thuyết trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

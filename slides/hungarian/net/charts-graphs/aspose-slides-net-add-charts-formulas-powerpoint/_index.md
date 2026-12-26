@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: Diagramok és képletek hozzáadása PowerPoint-bemutatókhoz
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Most már felfedezted, hogyan használhatod az Aspose.Slides for .NET programot 
   Igen, az Aspose hasonló könyvtárakat biztosít Java, C++, Python és más nyelvekhez.
 - **Hol találok további forrásokat az Aspose.Slides használatáról?**
   Látogassa meg a [Aspose dokumentáció](https://docs.aspose.com/slides/net/) vagy csatlakozz a közösségi fórumaikhoz támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

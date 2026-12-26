@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET プレゼンテーションにオーディオを埋め込んだりトリミングしたりする方法
 
 ## 導入
@@ -170,11 +165,3 @@ Asposeコミュニティフォーラムは優れたリソースです。 [サポ
 - **無料トライアル**： [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 この包括的なガイドでは、Aspose.Slides を使用して .NET アプリケーションにオーディオを統合する方法を解説します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

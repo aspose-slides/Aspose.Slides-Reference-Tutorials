@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء شكل وإضافته إلى شريحة باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -30,7 +25,6 @@
 ### المكتبات والتبعيات المطلوبة
 - **Aspose.Slides لـ Java** إصدار المكتبة 25.4 أو أحدث.
   
-
 ### متطلبات إعداد البيئة
 - تم تثبيت JDK 16 على جهازك.
 
@@ -162,11 +156,3 @@ A1: قم بالتثبيت عبر Maven/Gradle، وقم بإعداد ترخيص �
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 الآن بعد أن أصبحت لديك الأدوات والمعرفة، فقد حان الوقت لإنشاء عروضك التقديمية الديناميكية باستخدام Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

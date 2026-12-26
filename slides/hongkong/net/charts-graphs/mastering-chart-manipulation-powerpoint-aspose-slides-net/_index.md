@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的圖表操作
 
 ## 介紹
@@ -163,11 +158,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/ChartsPresentation.pptx", Aspose.Slides.Expor
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides .NET 掌握 PowerPoint 中的圖表操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

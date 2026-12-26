@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して図形のベベル プロパティを取得および最適化する方法
 
 ## 導入
@@ -150,11 +145,3 @@ Aspose.Slides の追加機能を使って、プレゼンテーションをさら
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルが、Aspose.Slides for .NET をプロジェクトで効果的に活用する助けになれば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kształtów grupowych w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET udostępnia kompleksowe interfejsy API do tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć kształt grupy, dodać wiele kształtów prostokątnych w jej obrębie, prawidłowo ustawić kształty, dodać ramkę i zapisać prezentację. Kształty grup są niezbędne do organizowania powiązanych kształtów, które muszą być manipulowane jako pojedyncza jednostka, zapewniając większą strukturę i kontrolę nad elementami prezentacji.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji
 
@@ -59,11 +47,3 @@ Aspose.Slides for .NET udostępnia kompleksowe interfejsy API do tworzenia i man
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

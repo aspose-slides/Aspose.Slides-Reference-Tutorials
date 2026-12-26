@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalice las fuentes de gráficos en PowerPoint con Aspose.Slides para .NET
 ## Diseño de presentaciones maestras
 
@@ -140,11 +135,3 @@ Personalizar las fuentes de los gráficos en presentaciones de PowerPoint con As
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Ahora que cuenta con el conocimiento para personalizar fuentes de gráficos en PowerPoint usando Aspose.Slides para .NET, ¡es hora de aplicar estas habilidades y crear presentaciones atractivas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

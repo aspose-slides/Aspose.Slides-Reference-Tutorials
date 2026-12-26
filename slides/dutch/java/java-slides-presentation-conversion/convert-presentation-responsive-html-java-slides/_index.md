@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar responsieve HTML in Java Slides
-
 
 ## Inleiding tot het converteren van presentaties naar responsieve HTML in Java Slides
 
@@ -116,11 +109,3 @@ Absoluut! Aspose.Slides biedt krachtige functies voor batchverwerking, waardoor 
 ### Kan ik presentaties ook naar andere formaten converteren?
 
 Ja, Aspose.Slides ondersteunt een breed scala aan uitvoerformaten, waaronder PDF, afbeeldingen en meer. Raadpleeg de documentatie voor aanvullende conversieopties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的幻灯片切换
 
 ## 介绍
@@ -202,11 +197,3 @@ class PresentationManager:
 - **免费试用：** [Aspose.Slides 免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛支持]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

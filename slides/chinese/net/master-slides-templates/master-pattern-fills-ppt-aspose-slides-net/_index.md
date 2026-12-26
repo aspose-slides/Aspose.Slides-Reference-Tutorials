@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 中的图案填充
 
 ## 介绍
@@ -177,11 +172,3 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 - **支持论坛**： [Aspose 论坛 - 幻灯片](https://forum.aspose.com/c/slides/11)
 
 立即踏上使用 Aspose.Slides for .NET 创建令人惊叹的演示文稿的旅程，让您的创造力以您从未想过的方式流动！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

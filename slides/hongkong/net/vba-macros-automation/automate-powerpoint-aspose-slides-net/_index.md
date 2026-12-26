@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 實現 PowerPoint 自動化
 
 使用 .NET 中強大的 Aspose.Slides 函式庫掌握高效率的 PowerPoint 投影片管理。本教學將引導您完成自動執行任務，例如開啟現有簡報以擷取投影片計數以及從頭開始建立新的投影片。
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上使用 Aspose.Slides for .NET 掌握 PowerPoint 自動化的旅程，立即提升您的工作效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

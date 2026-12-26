@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak PowerPoint'te Şekillere Eğim Efektleri Nasıl Uygulanır
 
 ## giriiş
@@ -175,11 +170,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikle
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python'un geniş yeteneklerini keşfetmeye başlayın ve sunumlarınızı bugünden bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

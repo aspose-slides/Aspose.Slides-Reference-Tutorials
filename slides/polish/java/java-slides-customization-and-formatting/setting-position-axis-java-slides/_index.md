@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie osi położenia w slajdach Java
-
 
 ## Wprowadzenie do ustawiania osi położenia w Aspose.Slides dla Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 To wszystko w tym samouczku. Nauczyłeś się, jak ustawić oś pozycji na wykresie za pomocą Aspose.Slides dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

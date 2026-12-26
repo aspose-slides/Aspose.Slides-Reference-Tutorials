@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie efektów After-Animation w programie PowerPoint za pomocą Aspose.Slides
 
 ## Wstęp
@@ -95,11 +89,3 @@ Zapoznaj się z dokumentacją [Tutaj](https://reference.aspose.com/slides/net/) 
 Aspose.Slides obsługuje różne formaty, w tym PPTX, PPT, PDF i inne. Sprawdź dokumentację, aby uzyskać pełną listę.
 ### Gdzie mogę uzyskać pomoc lub zadać pytania dotyczące Aspose.Slides?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i interakcji ze społecznością.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

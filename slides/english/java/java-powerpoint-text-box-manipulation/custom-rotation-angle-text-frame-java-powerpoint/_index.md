@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-text-box-manipulation/custom-rotation-angle-text-frame-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Rotation Angle for Text Frame in Java PowerPoint
 
 ## Introduction
@@ -72,11 +66,3 @@ Detailed documentation for Aspose.Slides for Java is available [here](https://re
 Yes, Aspose.Slides is designed to handle enterprise-level requirements for creating and managing PowerPoint presentations.
 ### How do I get support for Aspose.Slides for Java?
 For technical support and community interaction, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

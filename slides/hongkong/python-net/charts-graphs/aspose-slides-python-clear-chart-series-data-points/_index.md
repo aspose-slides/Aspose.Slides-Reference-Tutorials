@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 清除 PowerPoint 中的圖表系列資料點
 
 ## 介紹
@@ -170,11 +165,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_clear_specific_chart_series_datapoints_d
 - [免費試用](https://releases.aspose.com/slides/python-net/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

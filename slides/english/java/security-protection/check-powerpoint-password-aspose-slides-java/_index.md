@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verify PowerPoint Passwords Using Aspose.Slides for Java
 
 ## Introduction
@@ -187,11 +182,3 @@ Ready to implement? Dive into the code and see it in action!
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Now that you have the knowledge and resources, try implementing this solution in your Java projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

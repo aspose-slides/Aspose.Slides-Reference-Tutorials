@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink toevoegen aan tekstvak in PowerPoint met behulp van Java
 
 ## Invoering
@@ -84,11 +78,3 @@ Je kunt ondersteuning krijgen van de Aspose-community [hier](https://forum.aspos
 Ja, tijdelijke licenties zijn te koop [hier](https://purchase.aspose.com/temporary-license/).
 ### Is Aspose.Slides compatibel met andere Java-bibliotheken?
 Aspose.Slides integreert goed met diverse Java-bibliotheken voor uitgebreide PowerPoint-manipulatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

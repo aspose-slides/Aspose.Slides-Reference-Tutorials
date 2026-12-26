@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar imagens em mosaico aos slides usando o Aspose.Slides para Java
 
 ## Introdução
@@ -186,11 +181,3 @@ R: Sim, ele suporta vários formatos, incluindo PPTX, PDF e mais.
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/slides/11) 
 
 Experimente o Aspose.Slides para Java hoje mesmo e melhore suas apresentações!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

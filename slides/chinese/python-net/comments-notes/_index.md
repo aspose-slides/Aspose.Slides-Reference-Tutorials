@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 的 PowerPoint 注释和说明教程
 
 我们的注释和笔记教程将向您展示如何使用 Aspose.Slides for Python 在 PowerPoint 文档中实现协作功能。这些分步指南涵盖了创建和格式化演讲者笔记、管理审阅评论、控制笔记和注释的可见性以及如何以编程方式使用协作工具。每个教程都包含实用的 Python 代码示例，演示如何使用解释性注释和反馈机制来增强您的演示文稿，从而支持团队协作。
@@ -44,11 +39,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

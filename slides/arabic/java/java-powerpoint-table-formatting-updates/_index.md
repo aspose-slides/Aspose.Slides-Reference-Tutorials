@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق وتحديثات جدول PowerPoint في Java
-
 
 ## مقدمة
 
@@ -44,11 +37,3 @@
 تعلّم كيفية تنسيق النص داخل صفوف الجدول في PowerPoint باستخدام Aspose.Slides لجافا. حسّن عروضك التقديمية باتباع دليلنا المفصل.
 ### [تحديث جدول موجود في PowerPoint باستخدام Java](./update-existing-table-powerpoint-java/)
 تعرّف على كيفية تحديث الجداول الموجودة في PowerPoint باستخدام Java باستخدام Aspose.Slides. يتضمن دليلًا خطوة بخطوة، وتعليمات مفصلة، وأسئلة شائعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

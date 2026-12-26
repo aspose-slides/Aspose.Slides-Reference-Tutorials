@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como desabilitar ligaduras de fontes em exportações PPTX usando Aspose.Slides para Python
 
 ## Introdução
@@ -164,11 +159,3 @@ Pronto para levar suas apresentações para o próximo nível? Implemente esta s
 - [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte de Acesso](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

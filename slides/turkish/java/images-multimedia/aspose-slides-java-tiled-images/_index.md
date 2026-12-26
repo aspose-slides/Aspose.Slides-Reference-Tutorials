@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Slaytlara Döşenmiş Resimler Nasıl Eklenir
 
 ## giriiş
@@ -186,11 +181,3 @@ C: Evet, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları des
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11) 
 
 Aspose.Slides for Java'yı bugün deneyin ve sunum becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

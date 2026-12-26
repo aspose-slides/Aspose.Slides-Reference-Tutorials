@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 從 PowerPoint 超連結中提取音頻
-
 
 在多媒體簡報領域，音訊在增強幻燈片的整體效果方面起著至關重要的作用。您是否曾經遇到過帶有音訊超連結的 PowerPoint 演示文稿，並想知道如何提取音訊用於其他用途？使用 Aspose.Slides for .NET，您可以毫不費力地完成此任務。在本逐步指南中，我們將引導您完成從 PowerPoint 簡報中的超連結中提取音訊的過程。
 
@@ -113,12 +106,3 @@ Aspose.Slides for .NET 提供了一個強大且使用者友好的解決方案，
 
 ### 除了 MPG 之外，還有其他支援提取的音訊格式嗎？
 Aspose.Slides for .NET 可讓您提取各種格式的音頻，而不僅限於 MPG。提取後您可以將其轉換為您喜歡的格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

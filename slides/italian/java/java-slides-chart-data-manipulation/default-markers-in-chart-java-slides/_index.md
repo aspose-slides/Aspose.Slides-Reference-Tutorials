@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcatori predefiniti nel grafico in Java Slides
-
 
 ## Introduzione ai marcatori predefiniti nei grafici in Java Slides
 
@@ -150,11 +143,3 @@ Per modificare i colori del grafico, puoi utilizzare `IChartSeriesFormat` E `ISh
 ### Posso aggiungere etichette ai punti dati?
 
 Sì, puoi aggiungere etichette ai punti dati utilizzando `IDataPoint.getLabel()` metodo e personalizzarli in base alle proprie esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

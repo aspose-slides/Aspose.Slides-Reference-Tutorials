@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용한 PowerPoint 파일 관리 마스터하기: 형식을 감지하고 슬라이드를 쉽게 추가
 
 ## 소개
@@ -198,11 +193,3 @@ PowerPoint 관리를 한 단계 업그레이드할 준비가 되셨나요? 지�
 - **지원하다:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 통해 프로젝트에서 Aspose.Slides for .NET을 효과적으로 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

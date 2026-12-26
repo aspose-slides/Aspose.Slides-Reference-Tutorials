@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acesse o Open Doc em Slides Java
-
 
 ## Introdução ao Access Open Doc em Slides Java
 
@@ -94,11 +87,3 @@ Sim, o Aspose.Slides para Java oferece ampla documentação e exemplos de códig
 ### Como posso entrar em contato com o suporte da Aspose se tiver dúvidas ou problemas?
 
 Você pode entrar em contato com o suporte da Aspose pelos canais de suporte listados no site. Eles oferecem suporte dedicado para ajudar com quaisquer dúvidas ou problemas que você possa encontrar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Définir l'arrière-plan de la diapositive principale avec Aspose.Slides pour Java
 
 ## Introduction
@@ -170,11 +165,3 @@ Prêt à améliorer vos présentations ? Commencez à mettre en œuvre ces éta
 - **Essai gratuit :** Commencez par un essai gratuit pour tester Aspose.Slides [ici](https://releases.aspose.com/slides/java/).
 - **Licence temporaire :** Demander une licence temporaire à [Licences Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance :** Rejoignez la communauté pour obtenir du soutien à [Assistance Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

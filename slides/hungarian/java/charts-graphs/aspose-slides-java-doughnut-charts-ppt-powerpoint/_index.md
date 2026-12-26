@@ -71,11 +71,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-doughnut-charts-ppt-powerpoint/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan használjuk az Aspose-t a fánkdiagram létrehozásához PowerPointban (Java)
 
 ## Bevezetés
@@ -293,11 +288,3 @@ pres.save(dataDir + "/chart.pptx", SaveFormat.Pptx);
 - [Hogyan adjunk diagramokat a PowerPointhoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hogyan szerkesszünk PowerPoint diagram adatokat az Aspose.Slides for Java-val: Átfogó útmutató](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Diagramok animálása PowerPointban az Aspose.Slides for Java használatával – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

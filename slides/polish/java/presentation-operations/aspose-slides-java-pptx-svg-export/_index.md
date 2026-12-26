@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Tutorial: Konwersja PPTX do SVG w celu integracji z siecią
 ## Wstęp
 Czy potrzebujesz zautomatyzować manipulację prezentacjami PowerPoint? Niezależnie od tego, czy chodzi o generowanie raportów, czy konwersję slajdów do formatów przyjaznych dla sieci, praca z plikami prezentacji może być trudna. W tym samouczku sprawdzimy, jak skutecznie ładować i konwertować pliki PowerPoint (PPTX) przy użyciu Aspose.Slides dla Java. Pod koniec będziesz wiedział, jak czytać istniejące prezentacje i przekształcać slajdy do formatu SVG, idealnego do użytku w sieci.
@@ -163,11 +158,3 @@ Gotowy na głębsze zanurzenie? Wdrażaj te rozwiązania w swoich projektach i d
    - Tak, możesz uzyskać dostęp do wsparcia społeczności i profesjonalistów poprzez [Forum Aspose](https://forum.aspose.com/c/slides/11).
 ## Zasoby
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

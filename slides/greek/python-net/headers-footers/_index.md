@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για κεφαλίδες και υποσέλιδα PowerPoint για το Aspose.Slides Python
 
 Τα σεμινάριά μας για κεφαλίδες και υποσέλιδα σάς δείχνουν πώς να εφαρμόσετε συνεπή επωνυμία και πληροφορίες σε όλες τις διαφάνειες χρησιμοποιώντας το Aspose.Slides σε Python. Αυτοί οι ολοκληρωμένοι οδηγοί δείχνουν πώς να προσθέσετε λογότυπα εταιρειών, αριθμούς σελίδων, πληροφορίες ημερομηνίας/ώρας και προσαρμοσμένα μεταδεδομένα σε παρουσιάσεις μέσω προγραμματισμού. Κάθε σεμινάριο παρέχει λειτουργικά παραδείγματα κώδικα Python για συνηθισμένα σενάρια κεφαλίδων και υποσέλιδων, βοηθώντας σας να δημιουργήσετε εφαρμογές που παράγουν επαγγελματικά επώνυμες παρουσιάσεις με συνεπείς πληροφορίες που εμφανίζονται σε όλες τις διαφάνειες.
@@ -38,11 +33,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

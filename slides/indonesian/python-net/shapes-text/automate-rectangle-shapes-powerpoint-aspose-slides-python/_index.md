@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Bentuk Persegi Panjang di PowerPoint menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Pernahkah Anda merasa perlu menambahkan bentuk khusus dengan cepat ke presentasi PowerPoint Anda tetapi kesulitan dengan kurangnya otomatisasi? Jika Anda bosan memformat persegi panjang secara manual slide demi slide, maka tutorial ini hadir untuk menyelamatkan hari Anda. Dengan memanfaatkan "Aspose.Slides for Python," kami akan mengotomatiskan penambahan dan penataan bentuk persegi panjang hanya dalam beberapa baris kode. Di akhir panduan ini, Anda akan menguasai:
@@ -90,11 +85,3 @@ Berikutnya, kita akan menerapkan pemformatan pada bentuk persegi panjang kita, t
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

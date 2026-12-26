@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الخطوط المستخدمة في العرض التقديمي باستخدام Java
 
 ## مقدمة
@@ -79,11 +73,3 @@ try {
 لا يفرض Aspose.Slides قيودًا صارمة على عدد الخطوط المخصصة؛ ومع ذلك، يجب مراعاة التأثيرات على الأداء.
 ### هل يمكنني تحميل الخطوط بشكل ديناميكي أثناء وقت التشغيل دون تضمينها في تطبيقي؟
 نعم، يمكنك تحميل الخطوط من مصادر خارجية أو الذاكرة كما هو موضح في هذا البرنامج التعليمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

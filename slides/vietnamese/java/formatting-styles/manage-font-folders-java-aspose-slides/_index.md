@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý phông chữ chuyên nghiệp trong Java bằng Aspose.Slides
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ A5: Không quản lý các thỏa thuận cấp phép cho phông chữ; đảm b
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

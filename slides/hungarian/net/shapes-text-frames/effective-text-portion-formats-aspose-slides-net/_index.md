@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg- és részletformátumok elsajátítása PowerPointban az Aspose.Slides for .NET segítségével
 ## Alakzatok és szövegkeretek
 **Jelenlegi URL:** mastering-text-part-formátumok-aspose-slides-net
@@ -146,11 +141,3 @@ Az Aspose.Slides számos formátumot támogat, például PPT-t, PPTX-et és más
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra az Aspose.Slides for .NET segítségével, és vedd át a PowerPoint-bemutatók teljes irányítását programozottan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

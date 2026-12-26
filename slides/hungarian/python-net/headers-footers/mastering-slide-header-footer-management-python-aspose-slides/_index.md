@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fejléc és lábléc kezelésének elsajátítása Python prezentációkban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Kísérletezz az Aspose.Slides más funkcióival a prezentációk további testr
 ## GYIK szekció (H2)
 1. **Hogyan állíthatok be egyéni láblécszöveget?**
    - Használd a `set_footer_and_child_footers_text` metódus, amelynek paramétere a kívánt szöveg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

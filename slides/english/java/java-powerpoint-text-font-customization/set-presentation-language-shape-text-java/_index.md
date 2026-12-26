@@ -7,12 +7,6 @@ weight: 19
 url: /java/java-powerpoint-text-font-customization/set-presentation-language-shape-text-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Presentation Language and Shape Text in Java
 
 ## Introduction
@@ -77,11 +71,3 @@ Yes, you can get a free trial from [here](https://releases.aspose.com/).
 Detailed documentation is available [here](https://reference.aspose.com/slides/java/).
 ### What support options are available for Aspose.Slides for Java?
 You can visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) for community support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

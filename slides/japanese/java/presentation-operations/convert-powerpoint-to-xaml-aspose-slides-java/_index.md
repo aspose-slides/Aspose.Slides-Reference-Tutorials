@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint プレゼンテーションを XAML に変換する方法
 
 ## 導入
@@ -173,11 +168,3 @@ A: はい、PowerPoint ファイルのディレクトリを反復処理し、各
 - **無料トライアル**Aspose.Slides の機能をテストするには、無料トライアルから始めてください。
 - **一時ライセンス**延長使用のための一時ライセンスを取得します。
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティと専門家の支援のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare grafici a imbuto in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -161,11 +156,3 @@ R5: Sebbene robuste, alcune funzionalità potrebbero richiedere una licenza comp
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Questo tutorial fornisce gli strumenti e le conoscenze necessarie per iniziare a creare grafici a imbuto di grande impatto in PowerPoint utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

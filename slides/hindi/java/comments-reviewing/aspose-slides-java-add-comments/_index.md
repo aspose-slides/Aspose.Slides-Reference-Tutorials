@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके प्रस्तुतियों में टिप्पणियाँ कैसे जोड़ें
 
 ## परिचय
@@ -255,11 +250,3 @@ try {
 ## निष्कर्ष
 
 Aspose.Slides Java के साथ प्रस्तुतियों में टिप्पणियाँ जोड़ना सहयोग और प्रतिक्रिया तंत्र को बढ़ाने का एक शक्तिशाली तरीका है। इस गाइड का पालन करके, अब आपके पास प्रस्तुति टिप्पणियों को कुशलतापूर्वक प्रबंधित करने के लिए आवश्यक उपकरण हैं। अपने प्रस्तुति वर्कफ़्लो को और बेहतर बनाने के लिए Aspose.Slides सुविधाओं का अन्वेषण करना जारी रखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

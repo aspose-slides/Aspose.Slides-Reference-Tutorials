@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marqueurs d'image personnalisés dans les graphiques en courbes PowerPoint avec Aspose.Slides
 
 Aspose.Slides pour .NET offre des fonctionnalités complètes pour créer des présentations PowerPoint riches en fonctionnalités par programmation. Cet exemple montre comment créer un graphique en courbes avec des marqueurs d'image personnalisés, ce qui vous permet d'améliorer la visualisation des données avec des images de marque ou significatives au lieu des marqueurs standard. La bibliothèque offre un contrôle total sur les éléments du graphique, permettant aux développeurs de créer des présentations professionnelles avec un minimum d'effort.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instructions d'installation
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Ressources supplémentaires
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

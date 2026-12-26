@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint पासवर्ड सत्यापित करें
 
 ## परिचय
@@ -182,11 +177,3 @@ if (isPasswordCorrect) {
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 अब जब आपके पास ज्ञान और संसाधन हैं, तो अपने जावा प्रोजेक्ट्स में इस समाधान को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

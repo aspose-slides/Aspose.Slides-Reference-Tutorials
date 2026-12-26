@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड्स में हेडर और फ़ुटर प्रबंधित करें
-
 
 # .NET के लिए Aspose.Slides में डायनामिक हेडर और फूटर बनाना
 
@@ -139,11 +132,3 @@ A4: अस्थायी लाइसेंस प्राप्त किए 
 
 ### प्रश्न 5: क्या Aspose.Slides for .NET के लिए कोई समुदाय या सहायता मंच है?
 A5: हाँ, आप .NET के लिए Aspose.Slides सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

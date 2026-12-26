@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换嵌入图像的 HTML 演示文稿
-
 
 在当今的数字世界中，将 PowerPoint 演示文稿转换为 HTML 的需求日益重要。无论是用于在线共享内容还是创建基于 Web 的演示文稿，将 PowerPoint 文件转换为 HTML 的能力都至关重要。Aspose.Slides for .NET 是一个功能强大的库，可让您无缝地执行此类转换。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 将嵌入图像的 HTML 演示文稿转换为 HTML 演示文稿的过程。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET 支持包含各种元素（包括动画）的演示文稿
 
 ### 使用 Aspose.Slides for .NET 我可以将 PowerPoint 演示文稿转换为哪些其他格式？
 Aspose.Slides for .NET 支持多种格式转换，包括 PDF、图像等。请查看文档以获取支持格式的完整列表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

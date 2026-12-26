@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja grafiką SmartArt w programie Java PowerPoint
-
 
 ## Wstęp
 
@@ -79,11 +72,3 @@ Opanuj różne rodzaje układów diagramów organizacyjnych w programie SmartArt
 Dowiedz się, jak skutecznie i programowo usuwać węzły ze SmartArtów w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java.
 ### [Usuń węzeł w określonej pozycji w SmartArt](./remove-node-specific-position-smartart-java/)
 Dowiedz się, jak usunąć węzeł w określonej pozycji w SmartArt przy użyciu Aspose.Slides dla Java. Ulepsz dostosowywanie prezentacji bez wysiłku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera stycken i PowerPoint med Java
 
 ## Introduktion
@@ -80,11 +74,3 @@ Utforska omfattande dokumentation och kodexempel på [Aspose.Slides för Java-do
 Aspose.Slides stöder ett brett utbud av PowerPoint-format, vilket säkerställer kompatibilitet mellan olika versioner.
 ### Kan jag prova Aspose.Slides innan jag köper?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

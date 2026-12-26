@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come regolare le legende dei grafici e i valori degli assi utilizzando Aspose.Slides .NET
 
 Desideri migliorare l'aspetto visivo delle tue presentazioni PowerPoint modificando le legende dei grafici e i valori degli assi? Che tu sia uno sviluppatore che desidera creare report dinamici o qualcuno che si occupa di migliorare l'estetica delle presentazioni, padroneggiare queste funzionalità in Aspose.Slides per .NET può essere un'esperienza trasformativa. Questo tutorial ti guiderà nell'utilizzo di Aspose.Slides .NET per regolare la dimensione del carattere della legenda e configurare i valori minimo e massimo dell'asse verticale nei tuoi grafici.
@@ -173,11 +168,3 @@ Pronti a portare le vostre capacità di presentazione a un livello superiore? Pr
 - [Prova gratuita](https://releases.aspose.com/slides/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

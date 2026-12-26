@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint manipuláció elsajátítása: Alakzat ferdeség adatok kinyerése az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -31,7 +26,6 @@ Most pedig térjünk át a szükséges előfeltételekre, mielőtt belemerülné
 A funkció megvalósításához a következőkre lesz szükséged:
 - **Aspose.Slides Java-hoz**: Egy kifejezetten PowerPoint-fájlok kezelésére tervezett hatékony könyvtár. Az ebben az oktatóanyagban használt verzió a következő `25.4` egy `jdk16` osztályozó.
   
-
 ### Környezeti beállítási követelmények
 
 Győződjön meg arról, hogy a következő beállítások vannak a gépén:
@@ -190,11 +184,3 @@ V: Bár hatékonyak, bizonyos összetett effektek vagy egyéni animációk nem f
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

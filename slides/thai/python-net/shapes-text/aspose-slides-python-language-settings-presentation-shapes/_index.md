@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าภาษาใน PowerPoint Shapes โดยใช้ Aspose.Slides Python
 ## การแนะนำ
 คุณเบื่อกับการปรับการตั้งค่าภาษาสำหรับข้อความในรูปทรงของ PowerPoint ด้วยตนเองหรือไม่ ไม่ว่าคุณจะทำงานเกี่ยวกับการนำเสนอระดับนานาชาติหรือต้องการตรวจสอบการสะกดคำอย่างสม่ำเสมอในภาษาต่างๆ การทำให้กระบวนการนี้เป็นอัตโนมัติจะช่วยประหยัดเวลาและเพิ่มความแม่นยำได้ คู่มือที่ครอบคลุมนี้จะแสดงวิธีการตั้งค่าภาษาในการนำเสนอและข้อความในรูปทรงโดยใช้ Aspose.Slides Python ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการจัดการไฟล์ PowerPoint ด้วยโปรแกรม
@@ -137,11 +132,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **ซื้อและทดลองใช้ฟรี:** พิจารณาสมัครสมาชิกเพื่อเข้าถึงแบบเต็มรูปแบบหรือเริ่มด้วยการทดลองใช้ฟรีจาก [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ใบอนุญาตชั่วคราว:** การขอใบอนุญาตชั่วคราวผ่าน [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

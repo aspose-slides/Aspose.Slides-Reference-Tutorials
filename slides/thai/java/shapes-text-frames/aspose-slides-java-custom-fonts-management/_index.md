@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการแบบอักษรที่กำหนดเองด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ public class ClearFontCache {
 - [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 การฝึกฝนเทคนิคเหล่านี้จะทำให้คุณสามารถสร้างงานนำเสนอที่สวยงามด้วยแบบอักษรที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

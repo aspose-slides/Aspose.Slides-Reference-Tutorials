@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Java kullanarak Tablo Sütununun İçindeki Metni Biçimlendirme
 
 ## giriiş
@@ -96,11 +90,3 @@ Kesinlikle! Aspose.Slides, yazı tipleri, renkler ve daha fazlası dahil olmak �
 Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose ücretsiz deneme sayfası](https://releases.aspose.com/).
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Ayrıntılı örnekler ve kılavuzlar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

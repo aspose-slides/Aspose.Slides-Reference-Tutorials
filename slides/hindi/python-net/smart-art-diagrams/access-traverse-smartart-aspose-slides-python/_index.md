@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट तक पहुँचें और उसे पार करें
 
 ## परिचय
@@ -164,11 +159,3 @@ for node in smart.all_nodes:
 - **सहयता मंच**: [Aspose.Slides समर्थन फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह गाइड आपको अपने पायथन प्रोजेक्ट्स में Aspose.Slides की पूरी क्षमता का उपयोग करने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

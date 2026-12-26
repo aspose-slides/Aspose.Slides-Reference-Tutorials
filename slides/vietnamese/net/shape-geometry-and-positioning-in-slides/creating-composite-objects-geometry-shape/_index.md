@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các hình dạng hình học tổng hợp trong bài thuyết trình
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Có, bạn có thể dùng thử Aspose.Slides cho .NET với [dùng thử miễ
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và giúp đỡ.
 ### H: Tôi có thể mua giấy phép tạm thời không?
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

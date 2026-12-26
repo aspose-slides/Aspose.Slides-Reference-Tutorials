@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák módosításának automatizálása az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Fedezze fel az Aspose.Slides további funkcióit, hogy további lehetőségeket 
 - [Ingyenes próbaverzió információi](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély adatai](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

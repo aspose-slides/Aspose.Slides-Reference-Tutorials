@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ovládat ligatury písma při exportu prezentací do HTML pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -177,11 +172,3 @@ A: V kódu backendu můžete použít Aspose.Slides ke zpracování a exportu pr
 - **Fórum podpory**: [Komunita podpory Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu budete dobře vybaveni pro správu ligatur písem v exportovaných prezentacích pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

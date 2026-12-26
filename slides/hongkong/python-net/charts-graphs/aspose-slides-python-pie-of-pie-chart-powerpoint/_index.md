@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中建立餅狀圖
 
 建立具有視覺吸引力的圖表（例如圓餅圖）可以使複雜資訊更易於理解，從而顯著增強您的 PowerPoint 簡報。本教學將指導您使用 Aspose.Slides for Python 建立圓餅圖。
@@ -152,11 +147,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_second_plot_options_out.pptx", s
 - **下載**：從取得最新版本 [發布](https://releases。aspose.com/slides/python-net/).
 - **購買和免費試用**：存取許可證選項 [Aspose 購買](https://purchase.aspose.com/buy) 或嘗試 [免費試用](https://releases。aspose.com/slides/python-net/).
 - **支援**加入討論 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

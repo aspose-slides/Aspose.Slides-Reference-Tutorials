@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ पायथन में चार्ट फ़ार्मुलों को स्वचालित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -185,11 +180,3 @@ def create_presentation():
 - **क्रय लाइसेंस:** [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता फ़ोरम:** [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

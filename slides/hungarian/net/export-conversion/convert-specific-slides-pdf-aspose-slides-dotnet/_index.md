@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meghatározott diák PDF-be konvertálása az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -149,11 +144,3 @@ További információkért és támogatásért:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Indulj el az Aspose.Slides .NET segítségével, és alakítsd át a prezentációk kezelését az alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

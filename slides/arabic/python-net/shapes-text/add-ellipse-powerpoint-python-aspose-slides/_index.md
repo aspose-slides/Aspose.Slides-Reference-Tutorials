@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة شكل بيضاوي إلى شريحة PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -136,11 +131,3 @@ def add_ellipse_to_slide():
 - **منتدى الدعم**: [انضم إلى المجتمع](https://forum.aspose.com/c/slides/11)
 
 ابدأ بتحسين عروضك التقديمية اليوم بدمج Aspose.Slides في سير عملك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

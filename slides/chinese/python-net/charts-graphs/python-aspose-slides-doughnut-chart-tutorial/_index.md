@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中创建甜甜圈图：分步指南
 
 在数据可视化领域，有效地呈现信息可以显著影响理解和决策。无论您是制作商业演示文稿还是分析复杂数据集，图表都是必不可少的工具。在众多图表类型中，圆环图提供了一种以直观的中心孔来表示比例数据的吸引人的方式。本分步指南将指导您使用 Aspose.Slides（一个功能强大的演示文稿处理库）在 Python 中创建圆环图。
@@ -179,11 +174,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_add_doughnut_callout_out.pptx", slides.ex
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用和临时许可证](https://releases.aspose.com/slides/python-net/)
 - [Aspose 社区论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

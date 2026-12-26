@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل إلى Markdown في شرائح Java
-
 
 ## مقدمة تحويل إلى Markdown في شرائح Java
 
@@ -144,11 +137,3 @@ try {
 ### أين يمكنني العثور على مزيد من الوثائق والموارد؟
 
 يمكنك الرجوع إلى Aspose.Slides لوثائق Java على [مراجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) لمزيد من المعلومات التفصيلية والأمثلة الإضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

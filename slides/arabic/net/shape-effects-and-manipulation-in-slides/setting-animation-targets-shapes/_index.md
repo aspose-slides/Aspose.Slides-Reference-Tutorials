@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أهداف الرسوم المتحركة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 نعم، يوفر Aspose.Slides خيارات لتخصيص مدة وتوقيت كل رسوم متحركة.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.Slides؟
 استكشف [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

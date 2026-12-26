@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menangani Font yang Tidak Didukung Saat Menyimpan Presentasi sebagai PDF dengan Aspose.Slides .NET
 ## Perkenalan
 Dalam lanskap digital saat ini, presentasi sangat penting untuk mengomunikasikan ide secara efektif. Namun, tantangan umum muncul saat mengekspor presentasi ke format PDF karena gaya font yang tidak didukung. Masalah ini dapat menyebabkan ketidakkonsistenan format yang memengaruhi keterbacaan konten. Tutorial ini menunjukkan cara mengatasi masalah ini menggunakan Aspose.Slides .NET dengan memanfaatkan `PdfOptions.RasterizeUnsupportedFontStyles` properti, memastikan bahwa semua font yang tidak didukung dirasterisasi sebagai bitmap dalam PDF yang dihasilkan.
@@ -120,11 +115,3 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda hari ini!
 - **Uji Coba Gratis**: [Coba Versi Evaluasi Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

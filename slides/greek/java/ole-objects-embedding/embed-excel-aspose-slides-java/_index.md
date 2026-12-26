@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση αρχείων Excel σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η αποτελεσματική ενσωμάτωση υπολογιστικών φύλλων σε παρουσιάσεις είναι ζωτικής σημασίας. Αυτός ο οδηγός θα σας δείξει πώς να ενσωματώσετε αρχεία Microsoft Excel ως αντικείμενα σύνδεσης και ενσωμάτωσης αντικειμένων (OLE) χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides για Java.
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε το Aspose.Slides
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια εδώ: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας για βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

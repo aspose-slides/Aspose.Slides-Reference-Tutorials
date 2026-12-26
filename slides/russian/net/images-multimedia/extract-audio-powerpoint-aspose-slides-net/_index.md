@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь аудио из временной шкалы слайда PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Вы хотите эффективно **извлечь аудио** из временной шкалы слайдов PowerPoint? Будь то повторное использование мультимедийного контента или интеграция слайдовых презентаций в другие приложения, извлечение аудио может быть невероятно полезным. Это руководство проведет вас через использование **Aspose.Slides для .NET** для достижения этой задачи.
@@ -128,11 +123,3 @@ A: Обрабатывайте файлы меньшими сегментами �
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, доступной по адресу [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Запросить у [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Для получения дополнительной помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

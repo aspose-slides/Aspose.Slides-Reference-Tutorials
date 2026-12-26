@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des valeurs d'arrière-plan efficaces d'une diapositive
-
 
 Dans l'univers des présentations dynamiques et attrayantes, Aspose.Slides pour .NET est un outil puissant qui permet aux développeurs et aux professionnels de manipuler et de contrôler divers aspects des fichiers PowerPoint. Ce guide étape par étape vous guidera dans l'obtention des valeurs d'arrière-plan efficaces d'une diapositive avec Aspose.Slides pour .NET. Cette compétence est particulièrement utile pour travailler sur l'arrière-plan et les palettes de couleurs de votre présentation afin de créer des diapositives visuellement percutantes. 
 
@@ -119,12 +112,3 @@ Oui, vous pouvez accéder à un essai gratuit d'Aspose.Slides pour .NET à parti
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour .NET ?
 
 Vous pouvez obtenir de l'aide et poser des questions dans le [Forum Aspose.Slides](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

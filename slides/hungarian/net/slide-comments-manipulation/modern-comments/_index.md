@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modern hozzászóláskezelés az Aspose.Slides használatával
-
 
 Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan dolgozzanak PowerPoint-bemutatókkal. Az egyik általa kínált funkció a modern megjegyzéskezelés, amely lehetővé teszi a prezentációkban található megjegyzések zökkenőmentes hozzáadását, módosítását és kezelését. Ebben a lépésről lépésre bemutatjuk a modern megjegyzések kezelésének folyamatát az Aspose.Slides for .NET használatával.
 
@@ -117,11 +110,3 @@ A modern megjegyzéseket programozottan frissítheti vagy törölheti az Aspose.
 ### 5. Kipróbálhatom az Aspose.Slides for .NET-et a vásárlás előtt?
 
 Természetesen! Az Aspose.Slides .NET-hez készült ingyenes próbaverzióját itt érheti el: [ingyenes próbaverzió linkje](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

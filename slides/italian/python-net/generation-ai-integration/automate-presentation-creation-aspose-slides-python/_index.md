@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare la creazione di presentazioni con Aspose.Slides in Python: una guida completa
 
 ## Introduzione
@@ -178,11 +173,3 @@ R: Assolutamente! Puoi usare Aspose.Slides in un ambiente backend per generare d
 - **Prova gratuita**: [Inizia con la prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

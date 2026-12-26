@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 HTML 텍스트 내보내기
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Slides는 Office 97부터 Office 365까지의 PowerPoint 프레젠테이�
 네, Aspose.Slides를 상업용으로 사용하려면 유효한 라이선스가 필요합니다.
 ### Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 방문하세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

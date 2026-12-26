@@ -15,11 +15,6 @@ url: /ar/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير عرض شريحة الماستر في PowerPoint برمجيًا باستخدام Aspose.Slides للغة Java
 
 ## المقدمة
@@ -200,11 +195,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 **آخر تحديث:** 2026-04-12  
 **تم الاختبار مع:** Aspose.Slides 25.4 للغة Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące slajdów głównych i szablonów programu PowerPoint dla Aspose.Slides .NET
 
 Nasze samouczki dotyczące slajdów głównych i szablonów zapewniają dogłębne wskazówki dotyczące tworzenia spójnych projektów prezentacji przy użyciu Aspose.Slides w .NET. Te przewodniki krok po kroku pokazują, jak tworzyć i modyfikować wzorce slajdów, wdrażać niestandardowe układy, projektować wielokrotnego użytku szablony i zachowywać spójność formatowania w prezentacjach. Każdy samouczek zawiera szczegółowe przykłady kodu C# do generowania prezentacji opartych na szablonach, pomagając w tworzeniu aplikacji, które produkują profesjonalnie zaprojektowane slajdy ze spójnym brandingiem i układami.
@@ -68,11 +63,3 @@ Dowiedz się, jak programowo zarządzać układami slajdów w prezentacjach, uż
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

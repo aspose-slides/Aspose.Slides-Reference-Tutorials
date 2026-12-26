@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Use Aspose.Slides .NET to Set an External Workbook as a Chart Data Source
 ## Introduction
 Creating visually appealing charts in presentations is crucial for effectively communicating data-driven insights. Managing chart data separately from presentation files can be cumbersome. With Aspose.Slides for .NET, you can link an external workbook as the data source for your charts, streamlining your workflow and keeping your data organized. This tutorial will guide you through implementing the "Set Chart Data from External Workbook" feature using Aspose.Slides .NET.
@@ -148,11 +143,3 @@ We encourage you to try implementing these techniques in your projects. For furt
 - [Free Trial for Evaluation](https://releases.aspose.com/slides/net/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

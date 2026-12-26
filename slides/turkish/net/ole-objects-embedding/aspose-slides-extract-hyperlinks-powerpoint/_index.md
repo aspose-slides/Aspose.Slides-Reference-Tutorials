@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Köprü Bağlantısı Çıkarmada Ustalaşma
 
 Aspose.Slides for .NET kullanarak PowerPoint slaytlarına gömülü hem görüntülü (sahte) URL'leri hem de gerçek köprü metinlerini sorunsuz bir şekilde çıkarma tekniklerini keşfedin. Bu eğitim, köprü metni çıkarmada ustalaşmanız, belge otomasyonunu geliştirmeniz ve veri doğruluğunu iyileştirmeniz için kesin kılavuzunuzdur.
@@ -169,11 +164,3 @@ Aspose.Slides'ı nasıl kuracağınızı, PowerPoint slaytlarından sahte ve ger
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, Aspose.Slides for .NET kullanarak PowerPoint dosyalarındaki köprü metinlerini çıkarma konusunda ustalaşmak için yapılandırılmış bir yaklaşım sunarak, karmaşık belge otomasyon görevlerini etkili bir şekilde halletmenizi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

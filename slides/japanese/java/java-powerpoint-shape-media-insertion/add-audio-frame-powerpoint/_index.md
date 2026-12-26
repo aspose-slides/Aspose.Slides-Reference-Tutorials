@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointにオーディオフレームを追加する
 
 ## 導入
@@ -83,11 +77,3 @@ PowerPointプレゼンテーションにオーディオ要素を組み込むこ�
 Aspose.Slides for Java には広範なカスタマイズ オプションが用意されており、オーディオ プレーヤーの外観を好みに合わせてカスタマイズできます。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、Aspose.Slides for Javaの無料トライアルは、 [Webサイト](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

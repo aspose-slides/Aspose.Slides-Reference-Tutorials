@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa một nút khỏi SmartArt trong PowerPoint bằng Python và Aspose.Slides
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc tạo ra các bài thuyết trình hiệu quả là điều cần thiết để giao tiếp rõ ràng. Việc duy trì các bài thuyết trình này có thể là một thách thức, đặc biệt là khi cần phải điều chỉnh chính xác như xóa các nút cụ thể khỏi đồ họa SmartArt. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides for Python để xóa một nút con cụ thể khỏi đối tượng SmartArt trong các slide PowerPoint của bạn.
@@ -138,11 +133,3 @@ Xóa các nút cụ thể khỏi đồ họa SmartArt bằng Aspose.Slides for P
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để sắp xếp hợp lý các bài thuyết trình PowerPoint của mình bằng Aspose.Slides for Python. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

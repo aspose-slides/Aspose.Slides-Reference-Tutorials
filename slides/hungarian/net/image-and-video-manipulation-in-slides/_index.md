@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép- és videómanipuláció a diákban
-
 
 ## Bevezetés a kép- és videómanipulációba az Aspose.Slides-ben
 
@@ -34,7 +27,6 @@ Ebben az oktatóanyagban elmélyedünk a kép- és videómanipuláció bonyolult
 - Animáció és átmenet: Merülj el az animációk és átmenetek világában, és nézd meg, hogyan használhatók képek és videók magával ragadó vizuális szekvenciák létrehozására.
 
 Mire ezt az oktatóanyagot elolvasod, szilárd alapokkal fogsz rendelkezni az Aspose.Slides használatában a prezentációidban található képek és videók manipulálásához, növelve a tartalmaid vizuális vonzerejét és lebilincselő hatását. Akár fejlesztő vagy, aki az üzleti prezentációk fejlesztésére törekszik, akár oktató, aki innovatív módszereket keres a koncepciók közvetítésére, ez az oktatóanyag a kapud a multimédia diákban rejlő lehetőségeinek kiaknázásához.
-
 
 ## Kép- és videómanipuláció a Slides-ben - Oktatóanyagok
 ### [Alakzathatárokkal ellátott indexkép létrehozása az Aspose.Slides-ben](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Ismerd meg, hogyan teheted jobbá prezentációid diáit beágyazott videokerete
 Ismerje meg, hogyan kinyerhet beágyazott fájladatokat PowerPoint-bemutatók OLE-objektumaiból az Aspose.Slides for .NET használatával. Kövesse ezt a lépésről lépésre szóló útmutatót a forráskóddal együtt a beágyazott adatok zökkenőmentes kinyeréséhez és feldolgozásához.
 ### [Alakzatok kitöltése színátmenettel a prezentációs diákon az Aspose.Slides használatával](./filling-shapes-gradient/)
 Tanuld meg, hogyan teheted még vonzóbbá prezentációs diáidat az Aspose.Slides for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a teljes forráskóddal együtt, hogy színátmenetekkel töltsd ki az alakzatokat, a lineáristól a radiálisig, mélységet és dimenziót adva hozzájuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

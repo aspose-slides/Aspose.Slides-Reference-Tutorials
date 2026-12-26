@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างแผนภูมิและการคำนวณสูตรใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 การสร้างแผนภูมิแบบไดนามิกและการคำนวณสูตรภายในงานนำเสนอ PowerPoint จะช่วยเพิ่มความน่าสนใจทางภาพและข้อมูลเชิงลึกที่ขับเคลื่อนด้วยข้อมูลของสไลด์ของคุณได้อย่างมาก **Aspose.Slides สำหรับ Python**คุณสามารถทำให้การทำงานเหล่านี้เป็นอัตโนมัติได้อย่างมีประสิทธิภาพ ทำให้เป็นเครื่องมืออันล้ำค่าสำหรับนักพัฒนาที่ต้องการสร้างการนำเสนอแบบมืออาชีพด้วยโปรแกรม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างแผนภูมิคอลัมน์แบบคลัสเตอร์และการคำนวณสูตรในสมุดงานข้อมูลแผนภูมิโดยใช้ Aspose.Slides สำหรับ Python
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **คำสำคัญหลัก**: Aspose.Slides สำหรับ Python
 - **คีย์เวิร์ดรอง 1**: การสร้างแผนภูมิ PowerPoint
 - **คีย์เวิร์ดรอง 2**: การคำนวณสูตรใน PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

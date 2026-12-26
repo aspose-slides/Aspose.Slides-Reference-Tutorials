@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et formater des tableaux dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Comment créer et formater un tableau dans PowerPoint avec Aspose.Slides pour .NET
@@ -171,11 +166,3 @@ Les prochaines étapes incluent l’expérimentation de différents styles de ta
 - **Essai gratuit :** [Essayez Aspose.Slides gratuitement](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forums de soutien :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

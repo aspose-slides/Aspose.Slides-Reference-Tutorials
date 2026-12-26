@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में हिस्टोग्राम चार्ट कैसे बनाएं
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में हिस्टोग्राम चार्ट बनाने के लिए एक संरचित दृष्टिकोण प्रदान करता है, जो आपको आकर्षक डेटा-संचालित प्रस्तुतियाँ तैयार करने के लिए आवश्यक उपकरणों से सशक्त बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

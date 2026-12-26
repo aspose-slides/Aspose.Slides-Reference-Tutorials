@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में मानचित्र चार्ट
-
 
 ## जावा के लिए Aspose.Slides का उपयोग करके जावा स्लाइड्स में मानचित्र चार्ट का परिचय
 
@@ -139,11 +132,3 @@ try {
 ### मैं अपने प्रोजेक्ट में Aspose.Slides for Java को कैसे एकीकृत करूं?
 
 लाइब्रेरी को यहां से डाउनलोड करें [यहाँ](https://releases.aspose.com/slides/java/) और इसे अपने प्रोजेक्ट के क्लासपाथ में जोड़ें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

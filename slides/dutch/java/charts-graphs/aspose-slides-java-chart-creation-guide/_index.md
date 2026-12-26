@@ -44,11 +44,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak een gegroepeerde kolomgrafiek in Java met Aspose.Slides
 
 ## Hoe maak je een grafiek in Java: Introductie
@@ -257,12 +252,3 @@ A: Laad de presentatie opnieuw met `new Presentation("file.pptx")`, wijzig de gr
 - [Hoe een gestapelde kolomgrafiek te maken in Java met Aspose.Slides – Een uitgebreide gids](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Hoe een grafiek te maken in Java met Aspose.Slides – Meesterschap in grafiekcreatie en validatie](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Grafieken maken & opmaken in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez l'extraction de données de graphiques PowerPoint avec Aspose.Slides en Python
 
 ## Introduction
@@ -176,11 +171,3 @@ A5 : Vérifiez la structure de votre présentation, assurez-vous que toutes les
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités.
 - **Permis temporaire**: Obtenez une licence temporaire pour débloquer toutes les fonctionnalités.
 - **Soutien**: Visitez les forums de la communauté Aspose pour obtenir de l'aide et des discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

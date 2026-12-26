@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides .NET 建立帶有內陰影文字的 PowerPoint 投影片
 ## 介紹
 創建具有視覺吸引力的簡報至關重要，尤其是當您希望幻燈片脫穎而出時。添加內陰影等複雜的文字效果可以顯著增強投影片的視覺吸引力。本教學將指導您使用 Aspose.Slides for .NET 建立 PowerPoint 投影片並為文字套用令人印象深刻的內陰影效果。
@@ -152,11 +147,3 @@ A4：當然。您可以編寫投影片建立腳本並動態套用效果，使 As
 
 **Q5：如何購買擴充功能的授權？**
 A5：訪問 [購買頁面](https://purchase.aspose.com/buy) 探索適合您需求的授權選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

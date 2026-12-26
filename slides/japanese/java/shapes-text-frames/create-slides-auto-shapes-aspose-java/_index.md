@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してオートシェイプ付きの PowerPoint スライドを作成する
 ## 導入
 プログラムで動的なプレゼンテーションを作成することで、時間を節約し、プロジェクト間の一貫性を高めることができます。レポートの自動化でも、即座にスライドデッキを生成する場合でも、Javaでのスライド作成をマスターすることは非常に重要です。このガイドでは、ディレクトリの作成、PowerPointプレゼンテーションの生成、オートシェイプの追加、箇条書きによるテキストの書式設定、そしてAspose.Slides for Javaを使用した作業内容の保存方法を順を追って説明します。
@@ -147,11 +142,3 @@ Aspose.Slides for Java を活用して、プログラムで PowerPoint プレゼ
 - **無料トライアルと一時ライセンス:** [Aspose ダウンロード](https://releases.aspose.com/slides/java/) ＆ [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Asposeフォーラムで質問する](https://forum.aspose.com/c/slides/11)
 これらのテクニックを試してみて、プロジェクトにどのように応用できるか探ってみましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

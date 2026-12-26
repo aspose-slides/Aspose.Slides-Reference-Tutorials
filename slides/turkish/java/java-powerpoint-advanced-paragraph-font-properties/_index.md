@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Gelişmiş Paragraf ve Yazı Tipi Özellikleri
 
 ## giriiş
@@ -43,11 +37,3 @@ Aspose.Slides for Java kullanarak PowerPoint slaytlarına özel resim madde işa
 Bu ayrıntılı, adım adım eğitimle Aspose.Slides for Java kullanarak PowerPoint'te bölüm dikdörtgeninin nasıl elde edileceğini öğrenin. Java geliştiricileri için mükemmel.
 ### [Java PowerPoint'te Fallback Font ile Render](./render-with-fallback-font-java-powerpoint/)
 Aspose.Slides kullanarak Java PowerPoint sunumlarında yedek yazı tipleriyle metin oluşturmayı öğrenin. Sorunsuz bir uygulama için bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

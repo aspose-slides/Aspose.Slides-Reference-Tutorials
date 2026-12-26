@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python Geliştiricileri için Aspose.Slides ile PowerPoint'te Bullet Fill Format Çıkarımında Ustalaşma
 
 ## giriiş
@@ -171,11 +166,3 @@ C4: Kesinlikle. Aspose.Slides, madde işaretlerinin stillerini gerektiği gibi a
 
 **S5: Bu yöntemle işleyebileceğim slayt sayısında bir sınırlama var mı?**
 C5: Pratik sınır, özellikle çok büyük sunumlar için sistem belleğine ve performansına bağlıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

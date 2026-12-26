@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Yazı Tipi Boyutu Efsanesi
-
 
 ## Java Slaytlarında Yazı Tipi Boyutu Efsanesine Giriş
 
@@ -143,11 +136,3 @@ Burada, otomatik eksen ölçeklemesini devre dışı bırakıyoruz ve dikey ekse
 ### Aspose.Slides hakkında daha fazla bilgi ve belgeyi nerede bulabilirim?
 
 Aspose.Slides for Java için kapsamlı dokümanları ve API referanslarını Aspose dokümantasyon web sitesinde bulabilirsiniz. Ziyaret edin [Burada](https://reference.aspose.com/slides/java/) Kütüphanenin kullanımı hakkında detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

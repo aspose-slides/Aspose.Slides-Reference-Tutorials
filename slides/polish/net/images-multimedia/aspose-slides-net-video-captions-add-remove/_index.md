@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie i usuwanie napisów wideo w Aspose.Slides .NET: kompleksowy przewodnik
 
 dzisiejszej erze cyfrowej przyciągnięcie uwagi odbiorców podczas prezentacji jest ważniejsze niż kiedykolwiek. Dodawanie napisów do filmów na slajdach może znacznie zwiększyć zaangażowanie i dostępność. Niezależnie od tego, czy jesteś programistą, czy projektantem prezentacji, opanowanie zarządzania napisami do filmów za pomocą Aspose.Slides dla .NET jest niezbędne.
@@ -192,11 +187,3 @@ A5: Aspose.Slides sprawnie obsługuje duże pliki, jednak warto rozważyć optym
 - **Kup licencję**: [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

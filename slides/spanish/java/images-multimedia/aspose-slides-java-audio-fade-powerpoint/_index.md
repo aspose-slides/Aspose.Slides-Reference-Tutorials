@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la duración del desvanecimiento de audio en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -178,11 +173,3 @@ A: Aspose.Slides le permite configurar las propiedades del volumen en `IAudioFra
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al aprovechar Aspose.Slides para Java, puede crear presentaciones dinámicas y atractivas con transiciones de audio de calidad profesional. Explore a fondo las capacidades de la biblioteca para descubrir todo su potencial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

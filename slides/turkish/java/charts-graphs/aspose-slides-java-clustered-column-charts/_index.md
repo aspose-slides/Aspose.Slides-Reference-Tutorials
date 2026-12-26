@@ -48,10 +48,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Slides kullanarak kümeleme sütun grafiği nasıl oluşturulur
 
 ## Giriş
@@ -246,10 +242,3 @@ C: Resmi dokümantasyon ve örnek deposunu ziyaret edin: [Aspose.Slides Document
 - [PowerPoint Grafik Oluştur Java – Aspose.Slides Kullanarak Grafiklerle Sunumları Kaydet](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven bağımlılığı: Aspose.Slides for Java Kullanarak Sunumlarda Grafik Ekle ve Yapılandır](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint grafiğine animasyon ekleme Aspose.Slides for Java ile – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

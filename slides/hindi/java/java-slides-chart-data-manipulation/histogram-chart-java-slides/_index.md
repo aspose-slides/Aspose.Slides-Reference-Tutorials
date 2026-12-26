@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में हिस्टोग्राम चार्ट
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में हिस्टोग्राम चार्ट का परिचय
 
@@ -120,11 +113,3 @@ finally
 ### क्या मैं हिस्टोग्राम चार्ट के स्वरूप को अनुकूलित कर सकता हूँ?
 
 हां, आप Aspose.Slides API का उपयोग करके चार्ट के रंग, लेबल और अक्ष सहित उसके स्वरूप को अनुकूलित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

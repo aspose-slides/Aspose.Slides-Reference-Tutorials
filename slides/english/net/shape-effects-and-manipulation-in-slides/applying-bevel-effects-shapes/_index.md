@@ -7,12 +7,6 @@ weight: 24
 url: /net/shape-effects-and-manipulation-in-slides/applying-bevel-effects-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Bevel Effects in Aspose.Slides - Step By Step Tutorial
 
 ## Introduction
@@ -83,11 +77,3 @@ Yes, Aspose.Slides is regularly updated to ensure compatibility with the latest 
 While not common, you can experiment with stacking multiple shapes or manipulating the bevel properties to achieve a similar effect.
 ### 5. Are there other 3D effects available in Aspose.Slides?
 Absolutely! Aspose.Slides offers a variety of 3D effects to add depth and realism to your presentation elements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

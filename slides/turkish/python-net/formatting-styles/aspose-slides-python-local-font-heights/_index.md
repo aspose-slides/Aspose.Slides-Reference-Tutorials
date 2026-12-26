@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanarak Sunumlarda Yerel Yazı Tipi Yüksekliklerini Ayarlama
 
 Günümüzün sunum odaklı dünyasında, slaytları özelleştirmek olmazsa olmazdır. Yatırımcılara sunum yapıyor veya konferanslarda sunum yapıyor olun, nasıl sunum yaptığınız, ne sunduğunuz kadar önemli olabilir. İşte tam da bu noktada **Python için Aspose.Slides** devreye girerek görsel olarak çarpıcı sunumları kolaylıkla oluşturmanıza olanak sağlayan araçlar sunar. Bu eğitim, Aspose.Slides'ı kullanarak metin çerçeveleri içinde yerel yazı tipi yüksekliklerini ayarlamanıza rehberlik eder; bu özellik, temel mesajlarınızın öne çıkmasını sağlar.
@@ -139,11 +134,3 @@ C5: Slayt koleksiyonları üzerinde yineleme yapmak ve metin çerçevesi özelle
 - **Satın almak**: Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/slides/python-net/).
 - **Destek**: Sorularınız veya destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

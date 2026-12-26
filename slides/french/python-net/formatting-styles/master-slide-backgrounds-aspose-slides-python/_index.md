@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les arrière-plans des diapositives avec Aspose.Slides pour Python
 Exploitez le potentiel de vos présentations PowerPoint en apprenant à accéder aux valeurs d'arrière-plan des diapositives et à les manipuler avec Aspose.Slides pour Python. Ce tutoriel complet vous guide étape par étape pour implémenter efficacement cette fonctionnalité et faire en sorte que votre présentation se démarque.
 
@@ -150,11 +145,3 @@ Vous maîtrisez désormais l'accès et la manipulation des valeurs d'arrière-pl
 - [Essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

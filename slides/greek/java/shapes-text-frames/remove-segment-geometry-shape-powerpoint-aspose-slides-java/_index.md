@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε ένα τμήμα από γεωμετρικά σχήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι απαραίτητη, είτε παρουσιάζετε μια ιδέα είτε δίνετε μια διάλεξη. Τι συμβαίνει όμως όταν τα σχήματα στις διαφάνειές σας χρειάζονται ακριβείς προσαρμογές; Αυτό το σεμινάριο σας καθοδηγεί στην αφαίρεση συγκεκριμένων τμημάτων από γεωμετρικά σχήματα χρησιμοποιώντας το Aspose.Slides για Java. Ιδανικό τόσο για σχεδιαστές παρουσιάσεων όσο και για προγραμματιστές λογισμικού, αυτό το χαρακτηριστικό προσφέρει λεπτομερή έλεγχο στον χειρισμό των σχημάτων.
@@ -124,11 +119,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 - **Δωρεάν δοκιμή**: [Δωρεάν Λήψεις Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

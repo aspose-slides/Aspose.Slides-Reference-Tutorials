@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Introduktion 
  
 Tabeller i PowerPoint är viktiga för att presentera strukturerad data på ett tydligt och organiserat sätt. De låter dig visa information som statistik, jämförelser eller detaljerade punkter i ett visuellt tilltalande format. PowerPoint erbjuder mångsidiga verktyg för tabelldesign som låter dig anpassa färger, kantlinjer och stilar för att matcha ditt presentationstema. Oavsett om du skapar affärsrapporter, akademiska presentationer eller projekttidslinjer kan det avsevärt förbättra dina bilders tydlighet och effekt genom att behärska tabeller.  
 
 Från att infoga ett enkelt rutnät till att utforma komplexa datatabeller erbjuder PowerPoint kraftfulla funktioner som möter dina behov. Du kan enkelt lägga till rubriker, justera cellavstånd, sammanfoga celler och tillämpa formatering för förbättrad läsbarhet. Genom att utnyttja dessa verktyg kan du säkerställa att dina tabeller är både informativa och visuellt engagerande, vilket hjälper din publik att enkelt förstå viktiga insikter.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Lägga till bilder i tabellceller i PowerPoint med Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Skapa och formatera tabeller i PowerPoint med Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Skapa standardiserade tabeller i PowerPoint med Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Ställ in tabelltransparens i PowerPoint med Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Skapa tabeller utan ramar i PowerPoint-presentationer" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Skapa tabeller med vertikal text i PowerPoint-presentationer" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Fler handledningar
 
@@ -104,11 +86,3 @@ Lär dig hur du bemästrar textformatering i PowerPoint-tabeller med Aspose.Slid
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

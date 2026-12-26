@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken van grafieken en het berekenen van formules in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 Het maken van dynamische grafieken en het uitvoeren van formuleberekeningen binnen een PowerPoint-presentatie kan de visuele aantrekkingskracht en datagedreven inzichten van uw dia's aanzienlijk verbeteren. Met **Aspose.Slides voor Python**, kunt u deze taken efficiënt automatiseren, waardoor het een onmisbare tool is voor ontwikkelaars die programmatisch professionele presentaties willen genereren. Deze tutorial begeleidt u bij het maken van geclusterde kolomdiagrammen en het berekenen van formules in werkmappen met diagramgegevens met Aspose.Slides voor Python.
@@ -209,11 +204,3 @@ Door deze handleiding te volgen, kunt u Aspose.Slides voor Python effectief gebr
 - **Primair trefwoord**: Aspose.Slides voor Python
 - **Secundair trefwoord 1**: PowerPoint-grafiek maken
 - **Secundair trefwoord 2**: Formuleberekeningen in PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में फ़ॉन्ट्स का प्रबंधन कैसे करें
 ## स्वरूपण और शैलियाँ मार्गदर्शिका
 
@@ -157,11 +152,3 @@ Aspose.Slides और फ़ॉन्ट्स के साथ काम कर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अब जब आपके पास सभी उपकरण और ज्ञान है, तो PowerPoint प्रस्तुतियों में फ़ॉन्ट प्रबंधन को सुव्यवस्थित करने के लिए अपने .NET अनुप्रयोगों में Aspose.Slides को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Supprimer les hyperliens de PowerPoint avec Aspose.Slides pour Python
 ## Introduction
 Naviguer dans une présentation PowerPoint encombrée peut être frustrant, surtout lorsqu'il faut supprimer des hyperliens inutiles. Ce tutoriel vous guidera dans l'utilisation d'« Aspose.Slides pour Python » pour supprimer efficacement tous les hyperliens de vos présentations.
@@ -105,11 +100,3 @@ A5 : Le [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11) est u
 - **Essai gratuit**:Accédez à la version d'essai via [Lien d'essai gratuit d'Aspose](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**:Postulez-le à [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Contactez-nous via le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

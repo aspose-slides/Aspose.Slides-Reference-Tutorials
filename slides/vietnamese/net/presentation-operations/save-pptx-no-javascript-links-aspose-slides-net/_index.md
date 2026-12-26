@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu bản trình bày PowerPoint mà không cần siêu liên kết JavaScript bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách triển khai giải pháp này, bạn tăng cường tính bảo mật cho các bài thuyết trình PowerPoint của mình trong khi tận dụng các tính năng mạnh mẽ của Aspose.Slides cho .NET. Hãy dùng thử ngay hôm nay và khám phá thêm về những gì Aspose.Slides có thể cung cấp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clonar slides do PowerPoint com Aspose.Slides .NET: um guia completo para gerenciamento de slides
 
 ## Introdução
@@ -159,11 +154,3 @@ Clonar slides com o Aspose.Slides para .NET é uma técnica poderosa para aument
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Aproveite esses recursos para explorar melhor o Aspose.Slides e aprimorar suas apresentações hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

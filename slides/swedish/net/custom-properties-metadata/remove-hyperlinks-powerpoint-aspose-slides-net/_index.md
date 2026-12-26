@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort hyperlänkar från PowerPoint-presentationer med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -175,11 +170,3 @@ A: Absolut! Aspose.Slides erbjuder robusta API:er som möjliggör sömlös integ
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska gärna dessa resurser för mer information och stöd när du fortsätter din resa med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-punkter: Använda Aspose.Slides .NET
 
 Välkommen till den omfattande guiden om hur du skapar och anpassar punktlistor i PowerPoint med Aspose.Slides för .NET. Oavsett om du är en utvecklare som automatiserar presentationsskapande eller bemästrar PowerPoints avancerade funktioner, är den här handledningen skräddarsydd för dig. Upptäck hur Aspose.Slides kan förändra din hantering av punktlistor i bilder.
@@ -193,12 +188,3 @@ Redo att utveckla dina färdigheter? Experimentera med olika kulstilar och integ
    - Använda `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` där `yourCharacterCode` är din önskade symbols Unicode-kod.
 3. **Vad händer om min katalogsökväg innehåller mellanslag eller specialtecken?**
    - Omge din sökväg med citationstecken, t.ex. `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

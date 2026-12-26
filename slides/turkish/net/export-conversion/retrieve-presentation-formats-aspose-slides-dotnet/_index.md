@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Sunum Dosyası Biçimleri Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -183,11 +178,3 @@ Artık sunum belgelerinin dosya biçimini almak için Aspose.Slides for .NET'i n
 - **Destek**: [Aspose Forum - Slaytlar](https://forum.aspose.com/c/slides/11) 
 
 Aspose.Slides ile yolculuğunuza başlayın ve .NET'te otomatik sunum yönetiminin potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

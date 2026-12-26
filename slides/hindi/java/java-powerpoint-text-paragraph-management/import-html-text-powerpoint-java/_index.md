@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में HTML टेक्स्ट आयात करें
 
 ## परिचय
@@ -76,11 +70,3 @@ Aspose.Slides स्वचालित रूप से अधिकांश HT
 हां, Aspose.Slides जावा में पावरपॉइंट फ़ाइलों के कुशल बैच प्रसंस्करण के लिए API प्रदान करता है।
 ### मैं Aspose.Slides के लिए और अधिक उदाहरण और समर्थन कहां पा सकता हूं?
 दौरा करना [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) और [सहयता मंच](https://forum.aspose.com/c/slides/11) विस्तृत उदाहरण और सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

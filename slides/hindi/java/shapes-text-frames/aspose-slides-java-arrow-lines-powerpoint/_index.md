@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint में एरो लाइन कैसे जोड़ें
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.Slides Java विभिन्न अनुप्रयोगों म�
 1. **परियोजना प्रबंधन:** प्रगति को देखने के लिए दिशात्मक तीरों के साथ स्वचालित रूप से समयसीमा और कार्य निर्भरताएं उत्पन्न करें।
 2. **शैक्षिक उपकरण:** ऐसे इंटरएक्टिव आरेख बनाएं जो स्पष्ट, तीर-संकेतित मार्गों के साथ जटिल अवधारणाओं को समझाने में मदद करें।
 3. **व्यावसायिक रिपोर्ट:** स्पष्टता के लिए अनुकूलन योग्य तीर रेखाओं का उपयोग करके रिपोर्ट में फ़्लोचार्ट और प्रक्रिया मानचित्रों को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

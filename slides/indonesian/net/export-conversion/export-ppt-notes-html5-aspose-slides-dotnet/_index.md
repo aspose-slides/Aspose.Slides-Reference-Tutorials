@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Presentasi dengan Catatan ke HTML5 Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Bereksperimenlah dengan konfigurasi lain dan jelajahi kasus penggunaan yang lebi
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Selamat membuat kode dan presentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,11 +66,6 @@ url: /id/java/charts-graphs/add-charts-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # aspose slides maven dependency: Tambahkan dan Konfigurasikan Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -276,11 +271,3 @@ pres.save(outputDir + "/resultchart.pptx", SaveFormat.Pptx);
 - [Cara Membuat dan Mengonfigurasi Presentasi dengan Aspose.Slides Java&#58; Panduan Langkah demi Langkah](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [Buat PPTX Java dengan Aspose.Slides Maven – Panduan Otomasi](/slides/java/batch-processing/aspose-slides-java-automate-presentation-management/)
 - [Cara Membuat Diagram di Java dengan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

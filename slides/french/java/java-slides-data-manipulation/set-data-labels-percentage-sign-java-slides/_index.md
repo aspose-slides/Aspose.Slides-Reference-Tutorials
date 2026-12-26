@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les étiquettes de données en pourcentage dans les diapositives Java
-
 
 ## Introduction à la définition des étiquettes de données et au signe de pourcentage dans Aspose.Slides pour Java
 
@@ -184,12 +177,3 @@ Oui, vous pouvez personnaliser la taille de la police des étiquettes de donnée
 ### Comment puis-je ajouter plus de séries au graphique ?
 
 Vous pouvez ajouter des séries supplémentaires au graphique en utilisant le `add` méthode sur le `IChartSeriesCollection` objet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

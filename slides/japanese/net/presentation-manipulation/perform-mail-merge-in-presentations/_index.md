@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションで差し込み印刷を実行する
 
 ## 導入
@@ -158,11 +152,3 @@ Aspose.Slides for .NET は、例に示すような折れ線グラフ、棒グラ
 もちろんです！Aspose.Slides for .NETの無料トライアルは以下からご利用いただけます。 [ここ](https://releases。aspose.com/).
 ## 結論
 このチュートリアルでは、Aspose.Slides for .NET のプレゼンテーションにおける差し込み印刷機能について解説しました。ステップバイステップガイドに従うことで、ダイナミックで個性的なプレゼンテーションを簡単に作成できます。シームレスなプレゼンテーション作成を実現する Aspose.Slides で、.NET 開発エクスペリエンスをさらに向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

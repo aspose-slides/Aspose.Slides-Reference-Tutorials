@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Rentang Data di Slide Java
-
 
 ## Pengantar Set Data Range di Java Slides
 
@@ -105,11 +98,3 @@ Anda dapat mengakses slide dan bentuk tertentu dalam presentasi menggunakan Aspo
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan contoh untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh ekstensif untuk Aspose.Slides untuk Java di situs web dokumentasi Aspose: [Referensi API Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

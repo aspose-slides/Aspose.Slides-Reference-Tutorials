@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentace PowerPointu do formátu GIF pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -145,11 +140,3 @@ Prozkoumejte další funkce knihovny Aspose.Slides a odemkněte ještě větší
 - **Bezplatná zkušební verze:** [Zkušební verze](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

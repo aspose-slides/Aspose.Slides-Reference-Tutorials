@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anteprima dell'output di stampa delle presentazioni in Aspose.Slides
 
 ## Introduzione
@@ -79,11 +73,3 @@ La documentazione è disponibile all'indirizzo [Documentazione di Aspose.Slides 
 Visita [Licenza temporanea](https://purchase.aspose.com/temporary-license/) per ottenere una licenza temporanea a scopo di prova.
 ### Hai bisogno di supporto o hai altre domande?
 Visita il [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) per ottenere assistenza e mettersi in contatto con la comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

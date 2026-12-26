@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Penyematan Objek OLE dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -91,11 +85,3 @@ Pada versi terbaru, Aspose.Slides berfokus pada penyematan dan tampilan objek OL
 Tentu saja. Anda memiliki kendali penuh terhadap objek OLE, yang memungkinkan Anda mengubah properti dan tampilannya sesuai kebutuhan.
 ### Apakah ada batasan pada ukuran objek OLE yang tertanam?
 Meskipun ada batasan ukuran, batasan tersebut umumnya cukup besar. Sebaiknya uji coba dengan kasus penggunaan spesifik Anda untuk memastikan kinerja optimal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

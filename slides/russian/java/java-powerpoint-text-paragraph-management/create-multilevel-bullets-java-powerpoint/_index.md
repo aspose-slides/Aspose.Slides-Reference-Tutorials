@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание многоуровневых маркеров в Java PowerPoint
 
 ## Введение
@@ -117,11 +111,3 @@ Aspose.Slides создает презентации, совместимые с M
 Да, Aspose.Slides предоставляет API для автоматизации создания, изменения и обработки презентаций PowerPoint.
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку от сообщества Aspose.Slides и экспертов по адресу [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la conversione di PowerPoint con Aspose.Slides per Python: una guida completa
 
 ## Introduzione
@@ -205,11 +200,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Slides, valuta la possibi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ci auguriamo che questa guida ti aiuti a padroneggiare la conversione e l'esportazione delle presentazioni con Aspose.Slides per Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

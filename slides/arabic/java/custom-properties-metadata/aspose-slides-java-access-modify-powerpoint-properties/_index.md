@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى خصائص PowerPoint المخصصة وتعديلها باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -175,11 +170,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/UpdatedProperties.pptx", SaveFormat.P
 - **التوثيق**: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **شراء**: شراء ترخيص في [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Bingkai Teks Slide dalam Python: Menguasai Aspose.Slides untuk Penyesuaian Otomatis dan Kustomisasi
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Kami telah menjelajahi bagaimana Aspose.Slides untuk Python dapat mengotomatiska
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Dapatkan Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

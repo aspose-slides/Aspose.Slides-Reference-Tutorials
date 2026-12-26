@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -65,11 +59,3 @@ Hoàn toàn có thể, sau khi các hình dạng được sao chép và thêm v�
 Có, bạn có thể sao chép các slide, văn bản, hình ảnh và các thành phần khác trong bản trình bày PowerPoint bằng Aspose.Slides for Java.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides cho Java từ [trang web](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

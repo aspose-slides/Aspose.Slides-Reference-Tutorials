@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y actualizar tablas de PowerPoint con Aspose.Slides en Java
 
 ## Introducción
@@ -181,11 +176,3 @@ Siguiendo esta guía, ha aprendido a cargar una presentación de PowerPoint, acc
 - **Descargar Aspose.Slides**: Obtenga la última versión de [aquí](https://releases.aspose.com/slides/java/).
 - **Compra y licencias**:Para conocer las opciones de compra, visite [Compra de Aspose](https://purchase.aspose.com/buy)Obtenga una prueba gratuita o una licencia temporal para comenzar.
 - **Apoyo**¿Necesitas ayuda? Únete a las discusiones en [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

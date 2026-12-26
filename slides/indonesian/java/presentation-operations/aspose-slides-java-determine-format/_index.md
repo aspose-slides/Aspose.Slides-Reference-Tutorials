@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menentukan Format File Presentasi Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Kini Anda memiliki pengetahuan untuk menentukan format file presentasi menggunak
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan diperlengkapi dengan baik untuk menjelajahi Aspose.Slides lebih jauh dan memanfaatkan potensinya secara penuh dalam proyek Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

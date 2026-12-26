@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni dokumentumtulajdonságok elsajátítása az Aspose.Slides .NET-hez készült verziójában: Átfogó útmutató
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Fontolja meg az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy integ
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval elsajátíthatod az Aspose.Slides for .NET egyéni dokumentumtulajdonságainak elsajátítását. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

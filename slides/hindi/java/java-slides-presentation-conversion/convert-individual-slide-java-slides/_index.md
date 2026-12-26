@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में व्यक्तिगत स्लाइड को परिवर्तित करें
-
 
 ## जावा स्लाइड्स में व्यक्तिगत स्लाइड को परिवर्तित करने का परिचय
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### मैं स्लाइडों में आकृतियों और पाठ के लिए अतिरिक्त स्वरूपण कैसे प्रबंधित करूँ?
 
 आप विस्तार कर सकते हैं `CustomFormattingController` वर्ग को कार्यान्वित करके आकार-विशिष्ट स्वरूपण को संभालने के लिए `writeShapeStart` और `writeShapeEnd` विधियों और उनके भीतर कस्टम स्वरूपण तर्क लागू करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quadro de vídeo incorporado no PowerPoint
 
 ## Introdução
@@ -101,11 +95,3 @@ O Aspose.Slides suporta vários formatos de vídeo, incluindo MP4, AVI e WMV.
 Sim, você precisa de uma licença válida para usar o Aspose.Slides. Você pode obter uma licença temporária para avaliação.
 ### Posso personalizar o tamanho e a posição do quadro do vídeo?
 Sim, você pode personalizar o tamanho e a posição definindo os parâmetros apropriados ao adicionar o quadro de vídeo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

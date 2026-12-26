@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení automatického přizpůsobení textového rámečku v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -94,11 +88,3 @@ Ano, můžete získat bezplatnou zkušební verzi Aspose.Slides pro Javu od [zde
 Podrobnou dokumentaci k Aspose.Slides pro Javu naleznete zde. [zde](https://reference.aspose.com/slides/java/).
 ### Jak mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu komunity a profesionály pro Aspose.Slides pro Javu můžete získat od [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

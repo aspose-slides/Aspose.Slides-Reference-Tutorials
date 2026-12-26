@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyusun Ulang Bentuk di PowerPoint Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Tingkatkan presentasi PowerPoint Anda dengan menyusun ulang bentuk secara dinamis menggunakan Aspose.Slides untuk .NET, pustaka canggih untuk mengelola file presentasi secara terprogram.
@@ -123,11 +118,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan teknik manipulasi bentuk lain at
 - **Uji Coba Gratis:** [Coba Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

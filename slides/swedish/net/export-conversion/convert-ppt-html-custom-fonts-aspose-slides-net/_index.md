@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar en presentation som HTML med anpassade teckensnitt med Aspose.Slides .NET
 
 ## Introduktion
@@ -154,11 +149,3 @@ Redo att testa det? Utforska resurserna nedan och börja implementera dina anpas
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för .NET idag och förändra hur du hanterar presentationskonverteringar med självförtroende!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

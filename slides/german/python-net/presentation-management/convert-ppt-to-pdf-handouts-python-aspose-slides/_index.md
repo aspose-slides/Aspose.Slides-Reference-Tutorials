@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint-Handouts mit Python und Aspose.Slides in PDF-Handouts
 
 ## Einführung
@@ -180,11 +175,3 @@ Erwägen Sie als nächsten Schritt, weitere Funktionen von Aspose.Slides zu erku
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides, um Ihre Präsentationen nahtlos und professionell zu teilen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

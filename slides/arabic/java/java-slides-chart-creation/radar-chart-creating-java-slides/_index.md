@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط الرادار في شرائح Java
-
 
 ## مقدمة لإنشاء مخطط راداري في شرائح Java
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### كيف يمكنني حفظ الرسم البياني بتنسيق ملف مختلف؟
 
 يمكنك تغيير تنسيق الإخراج عن طريق تعديل امتداد الملف في `outPath` المتغير واستخدام المناسب `SaveFormat`على سبيل المثال، لحفظ الملف بتنسيق PDF، استخدم `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

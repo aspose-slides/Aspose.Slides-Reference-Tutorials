@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta kameraeffektiva data i PowerPoint
 
 ## Introduktion
@@ -78,11 +72,3 @@ Du kan få stöd från [Aspose.Slides-forum](https://forum.aspose.com/c/slides/1
 Ja, kommersiella licenser kan köpas [här](https://purchase.aspose.com/buy).
 ### Var kan jag hitta dokumentationen för Aspose.Slides för Java?
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

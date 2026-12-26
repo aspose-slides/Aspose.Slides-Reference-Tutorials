@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar un libro de trabajo externo con datos de gráficos de actualización en diapositivas de Java
-
 
 ## Introducción a la creación de un libro de trabajo externo con actualización de datos de gráficos en Java
 
@@ -107,11 +100,3 @@ Sí, puede personalizar la apariencia del gráfico, incluyendo el título, las e
 ### ¿Dónde puedo encontrar más documentación y recursos para Aspose.Slides para Java?
 
 Para obtener documentación detallada y recursos adicionales, visite la documentación de Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

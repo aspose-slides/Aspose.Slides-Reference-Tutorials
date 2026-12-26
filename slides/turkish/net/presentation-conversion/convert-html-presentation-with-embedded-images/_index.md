@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Görüntülerle HTML Sunumunu Dönüştür
-
 
 Günümüzün dijital dünyasında, PowerPoint sunumlarını HTML'ye dönüştürme ihtiyacı giderek daha da önemli hale geliyor. İster çevrimiçi içerik paylaşmak ister web tabanlı sunumlar oluşturmak olsun, PowerPoint dosyalarınızı HTML'ye dönüştürme yeteneği değerli bir varlık olabilir. Aspose.Slides for .NET, bu tür dönüşümleri sorunsuz bir şekilde gerçekleştirmenizi sağlayan güçlü bir kütüphanedir. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak gömülü resimler içeren bir HTML sunumunu dönüştürme sürecinde size yol göstereceğiz.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET, animasyonlar da dahil olmak üzere çeşitli öğeler i�
 
 ### Aspose.Slides for .NET kullanarak PowerPoint sunumlarımı hangi formatlara dönüştürebilirim?
 Aspose.Slides for .NET, PDF, resimler ve daha fazlası dahil olmak üzere çeşitli biçimlere dönüştürmeyi destekler. Desteklenen biçimlerin kapsamlı bir listesi için belgelere bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

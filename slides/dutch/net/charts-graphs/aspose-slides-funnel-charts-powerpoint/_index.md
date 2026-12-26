@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u trechterdiagrammen in PowerPoint maakt met Aspose.Slides voor .NET
 
 ## Invoering
@@ -161,11 +156,3 @@ A5: Hoewel de functies robuust zijn, kan het zijn dat u voor volledige toegang e
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial geeft je de tools en kennis die je nodig hebt om impactvolle trechterdiagrammen te maken in PowerPoint met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

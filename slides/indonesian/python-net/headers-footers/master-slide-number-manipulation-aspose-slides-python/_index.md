@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penomoran Slide yang Efisien di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Dalam lingkungan profesional yang serba cepat saat ini, presentasi merupakan alat komunikasi yang penting. Pengelolaan nomor slide yang efektif dapat meningkatkan kejelasan dan urutan presentasi secara signifikan. Tutorial ini akan mengajarkan Anda cara mengatur dan menyajikan nomor slide menggunakan Aspose.Slides for Python, memastikan presentasi PowerPoint Anda mempertahankan urutan yang diinginkan.
@@ -160,11 +155,3 @@ Siap untuk mencobanya? Pelajari kodenya, sesuaikan dengan kebutuhan Anda, dan je
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Python dan ubah cara Anda menangani presentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

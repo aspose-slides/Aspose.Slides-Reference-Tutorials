@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderoptionen in PowerPoint
 
 ## Einführung
@@ -83,11 +77,3 @@ Ja, Sie können steuern, wie Animationen während des Rendering-Prozesses behand
 Sicher! Mit Aspose.Slides können Sie vor dem Rendern benutzerdefinierte Hintergründe für Folien festlegen.
 ### Gibt es eine Möglichkeit, Folien direkt in ein PDF-Dokument zu rendern?
 Ja, Aspose.Slides bietet Funktionen zum direkten Konvertieren von PowerPoint-Präsentationen in PDF-Dateien mit hoher Wiedergabetreue.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

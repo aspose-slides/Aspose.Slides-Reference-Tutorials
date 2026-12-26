@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 기본 일반 글꼴로 PowerPoint 저장
 
 ## 소개
@@ -77,11 +71,3 @@ Java용 Aspose.Slides를 사용하려면 호환성을 위해 JDK 1.8 이상이 �
 네, 커뮤니티 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java를 무료로 사용해 볼 수 있나요?
 네, 무료 체험판을 다운로드하세요 [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

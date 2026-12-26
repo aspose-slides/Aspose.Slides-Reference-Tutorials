@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här klonar du bilder i PowerPoint med Aspose.Slides .NET: En komplett guide
 
 ## Introduktion
@@ -164,11 +159,3 @@ Utforska ytterligare funktioner i Aspose.Slides för att förbättra dina färdi
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden utrustar dig med kunskapen och verktygen för att effektivt klona bilder i presentationer med Aspose.Slides för .NET, vilket förbättrar din produktivitet och presentationskvalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

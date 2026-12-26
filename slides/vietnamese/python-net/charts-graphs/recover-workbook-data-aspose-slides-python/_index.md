@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách khôi phục dữ liệu sổ làm việc từ biểu đồ bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -133,11 +128,3 @@ Bây giờ bạn đã biết cách khôi phục dữ liệu sổ làm việc t�
 - **Dùng thử miễn phí:** [Tải xuống bản dùng thử](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

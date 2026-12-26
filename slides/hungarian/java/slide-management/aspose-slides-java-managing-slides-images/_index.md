@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Átfogó útmutató a diák és képek hatékony kezeléséhez
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Most már szilárd alapokkal rendelkezik a diák és képek Aspose.Slides Java h
    - Igen, megnyithatja, szerkesztheti és mentheti a meglévő PPTX fájlokat az Aspose.Slides segítségével.
 3. **Hogyan kezeljem a nagy képfájlokat?**
    - Optimalizálja képeit átméretezéssel a teljesítmény javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marcadores de parágrafo no PowerPoint usando Java
 
 ## Introdução
@@ -97,11 +91,3 @@ Sim, você pode aplicar estilos de marcadores exclusivos a diferentes slides pro
 Sim, o Aspose.Slides suporta Java 11 e versões superiores.
 ### Onde posso encontrar mais exemplos e documentação?
 Visita [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para guias e exemplos abrangentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

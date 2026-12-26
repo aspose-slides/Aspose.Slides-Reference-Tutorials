@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audio aus Folie extrahieren
-
 
 In der Welt der Präsentationen kann das Hinzufügen von Audio zu Ihren Folien die Gesamtwirkung und das Engagement steigern. Aspose.Slides für .NET bietet leistungsstarke Tools für die Arbeit mit Präsentationen. In diesem Tutorial erfahren Sie Schritt für Schritt, wie Sie Audio aus einer Folie extrahieren. Egal, ob Sie Entwickler sind und diesen Prozess automatisieren möchten oder einfach nur verstehen möchten, wie er funktioniert – dieses Tutorial führt Sie durch den Prozess.
 
@@ -95,11 +88,3 @@ Ja, Aspose.Slides für .NET bietet zahlreiche Funktionen für die Arbeit mit Pr�
 
 ### 5. Wo finde ich zusätzlichen Support oder kann Fragen zu Aspose.Slides für .NET stellen?
 Besuchen Sie die [Aspose.Slides für .NET-Supportforum](https://forum.aspose.com/) um Hilfe zu suchen, Fragen zu stellen oder Ihre Erfahrungen mit der Aspose-Community zu teilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

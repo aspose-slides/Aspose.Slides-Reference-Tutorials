@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь папки шрифтов в Python с помощью Aspose.Slides: подробное руководство
 
 ## Введение
@@ -144,11 +139,3 @@ def get_fonts_folder():
 - **Поддерживать**: [Присоединяйтесь к форуму Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете хорошо подготовлены к эффективному управлению каталогами шрифтов с помощью Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

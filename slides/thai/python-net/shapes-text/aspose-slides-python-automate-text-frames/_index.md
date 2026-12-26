@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างกรอบข้อความสไลด์อัตโนมัติใน Python: เรียนรู้ Aspose.Slides สำหรับการปรับพอดีอัตโนมัติและการปรับแต่ง
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ Aspose.Slides ร่วมกับ Python สามารถใช้ได้�
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [รับทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

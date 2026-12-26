@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschappen van eindalinea's in Java PowerPoint
 
 ## Invoering
@@ -93,11 +87,3 @@ Absoluut. Aspose.Slides biedt API's waarmee u grafieken, tabellen en andere elem
 Ja, u kunt animaties en overgangen toevoegen aan dia's via de Aspose.Slides API.
 ### Waar kan ik ondersteuning vinden als ik problemen tegenkom of vragen heb?
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies in de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

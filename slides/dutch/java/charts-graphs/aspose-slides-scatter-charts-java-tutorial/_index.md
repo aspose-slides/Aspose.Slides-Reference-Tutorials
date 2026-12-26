@@ -45,11 +45,6 @@ url: /nl/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Scatter Chart Aspose aanpassen in Java
 
 In deze tutorial ontdek je **hoe je een diagram kunt aanpassen** — specifiek een scatter chart — met behulp van de krachtige Aspose.Slides for Java bibliotheek. We lopen door de projectopzet, het maken van een scatter chart, het aanpassen van serietypen en markers, en uiteindelijk het opslaan van de presentatie. Aan het einde kun je professioneel uitziende scatter charts programmatically genereren en elk visueel detail afstemmen op je merk of rapportagebehoeften.
@@ -229,16 +224,8 @@ A: Aspose.Slides ondersteunt animatie‑effecten. Gebruik `chart.getTimeline().g
 **Getest met:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [PowerPoint‑charts maken en aanpassen in Java met Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Hoe maak je een bubbel‑chart in PowerPoint met Aspose.Slides for Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Charts maken en aanpassen met trendlijnen in Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

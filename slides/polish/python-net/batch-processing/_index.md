@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące przetwarzania wsadowego w programie PowerPoint dla Aspose.Slides Python
 
 Nasze samouczki przetwarzania wsadowego pokazują, jak wydajnie obsługiwać wiele plików PowerPoint przy użyciu Aspose.Slides w Pythonie. Te praktyczne przewodniki demonstrują techniki przetwarzania kolekcji prezentacji, wdrażania automatyzacji przepływu pracy i tworzenia skalowalnych systemów przetwarzania dokumentów. Każdy samouczek zawiera kompletne przykłady kodu Pythona dla typowych operacji wsadowych, pomagając w budowaniu solidnych aplikacji, które mogą obsługiwać przetwarzanie prezentacji o dużej objętości z optymalną wydajnością i niezawodnością.
@@ -29,11 +24,3 @@ Dowiedz się, jak zautomatyzować manipulację slajdami programu PowerPoint za p
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

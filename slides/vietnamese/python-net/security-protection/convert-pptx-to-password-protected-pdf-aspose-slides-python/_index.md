@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bản trình bày PowerPoint sang PDF được bảo vệ bằng mật khẩu bằng Aspose.Slides cho Python
 
 Trong thời đại kỹ thuật số ngày nay, việc chia sẻ bài thuyết trình một cách an toàn là rất quan trọng. Hãy tưởng tượng bạn cần phân phối đề xuất kinh doanh hoặc tài liệu giáo dục của mình trong khi đảm bảo chỉ những cá nhân được ủy quyền mới có thể truy cập vào. Đó là lúc việc chuyển đổi bài thuyết trình PowerPoint của bạn thành PDF được bảo vệ bằng mật khẩu trở nên hữu ích. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Python để đạt được chức năng này một cách liền mạch.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # Sử dụng các phương pháp giả lập để mô phỏng các chức năng Aspose.Slides thực tế nhằm mục đích minh họa.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

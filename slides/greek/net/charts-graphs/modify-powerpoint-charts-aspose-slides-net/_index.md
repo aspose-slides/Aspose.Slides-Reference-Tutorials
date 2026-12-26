@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε γραφήματα PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ task<null> Main() {
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

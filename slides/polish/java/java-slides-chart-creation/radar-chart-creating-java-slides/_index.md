@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wykresu radarowego w slajdach Java
-
 
 ## Wprowadzenie do tworzenia wykresu radarowego w slajdach Java
 
@@ -276,11 +269,3 @@ Aby dostosować etykiety osi i formatowanie, w tym rozmiar i kolor czcionki, zap
 ### Jak zapisać wykres w innym formacie pliku?
 
 Możesz zmienić format wyjściowy, modyfikując rozszerzenie pliku w `outPath` zmienna i używająca odpowiedniej `SaveFormat`Na przykład, aby zapisać jako PDF, użyj `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

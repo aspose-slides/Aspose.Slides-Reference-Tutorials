@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres kołowy w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Tworzenie atrakcyjnych wizualnie wykresów, takich jak wykres kołowy, może znacznie ulepszyć prezentacje PowerPoint, czyniąc złożone informacje bardziej przyswajalnymi. Ten samouczek przeprowadzi Cię przez proces tworzenia wykresu kołowego przy użyciu Aspose.Slides dla Pythona.
@@ -152,11 +147,3 @@ A: Tak, przejrzyj swoje zestawy danych i użyj `add_chart` metodę w ramach jedn
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania](https://releases.aspose.com/slides/python-net/).
 - **Zakup i bezpłatna wersja próbna**:Dostęp do opcji licencji na [Zakup Aspose](https://purchase.aspose.com/buy) lub spróbuj [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/).
 - **Wsparcie**:Dołącz do dyskusji na temat [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

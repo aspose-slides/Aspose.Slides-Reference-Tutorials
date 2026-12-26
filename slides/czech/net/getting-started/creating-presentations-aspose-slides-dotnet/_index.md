@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet prezentace s Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -149,11 +144,3 @@ Jste připraveni jít ještě dál? Zkuste tato řešení implementovat do svýc
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k zvládnutí Aspose.Slides pro .NET a k vylepšení vašich možností automatizace prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów pudełkowych i wąsowych w Pythonie przy użyciu Aspose.Slides
 
 ## Jak utworzyć wykres pudełkowy i wąsowy za pomocą Aspose.Slides dla Pythona
@@ -221,11 +216,3 @@ Zintegrowanie Aspose.Slides z Pythonem pozwala na bezproblemowe tworzenie bogaty
 - **Usprawnij wprowadzanie danych:** Przed wygenerowaniem wykresów upewnij się, że Twoje zbiory danych są czyste i dobrze ustrukturyzowane, aby uniknąć błędów podczas wizualizacji.
 - **Optymalizacja dostosowywania wykresu:** Używaj opcji personalizacji Aspose.Slides z rozwagą, aby zwiększyć czytelność wykresu bez przeciążania prezentacji zbędnymi elementami.
 - **Automatyzacja powtarzalnych zadań:** Wykorzystaj skrypty języka Python do automatyzacji powtarzających się zadań, takich jak formatowanie danych i generowanie wykresów, oszczędzając czas i zmniejszając liczbę błędów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

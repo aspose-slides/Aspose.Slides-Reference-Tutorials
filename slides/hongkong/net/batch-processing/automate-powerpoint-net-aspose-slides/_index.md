@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握.NET PowerPoint自動化：使用Aspose.Slides載入並製作動畫
 
 ## 介紹
@@ -161,11 +156,3 @@ A5：探索官方 [Aspose.Slides 文檔](https://reference.aspose.com/slides/net
 - **支援**： [Aspose 幻燈片論壇](https://forum.aspose.com/c/slides/11)
 
 祝自動化愉快！探索 Aspose.Slides 的可能性並透過程式設計使您的簡報栩栩如生。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

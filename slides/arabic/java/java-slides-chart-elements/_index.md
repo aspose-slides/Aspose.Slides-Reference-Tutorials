@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر مخطط شرائح Java
-
 
 هل أنت مستعد للارتقاء بمهاراتك في العروض التقديمية إلى مستوى أعلى؟ انغمس في عالم المخططات الديناميكية في شرائح جافا باستخدام Aspose.Slides لجافا. في هذا الدليل الشامل، سنشرح لك كل ما تحتاج لمعرفته لإتقان عناصر المخططات وجعل عروضك التقديمية مميزة حقًا.
 
@@ -66,11 +59,3 @@ Aspose.Slides for Java هي واجهة برمجة تطبيقات فعّالة ت
 أنشئ مخططات خرائط مذهلة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. دليل خطوة بخطوة وشيفرة المصدر لمطوري جافا.
 ### [مخطط Sunburst في شرائح Java](./sunburst-chart-java-slides/)
 أنشئ مخططات Sunburst مذهلة في شرائح Java باستخدام Aspose.Slides. تعلم خطوة بخطوة إنشاء المخططات ومعالجة البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

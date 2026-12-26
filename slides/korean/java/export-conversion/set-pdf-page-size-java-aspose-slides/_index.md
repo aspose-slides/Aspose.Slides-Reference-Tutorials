@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 프레젠테이션의 PDF 페이지 크기를 설정하는 방법
 ## 소개
 Java를 사용하여 프레젠테이션에서 내보낸 PDF의 페이지 크기를 사용자 지정하고 싶으신가요? 슬라이드를 인쇄용으로 준비하든 디지털로 공유하든 적절한 페이지 크기를 설정하는 것은 매우 중요합니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 프레젠테이션을 PDF로 내보낼 때 페이지 크기를 설정하는 방법을 안내합니다. 이 기술을 익히면 프레젠테이션이 특정 서식 요구 사항을 완벽하게 충족하도록 할 수 있습니다.
@@ -107,11 +102,3 @@ A3: 정기적으로 최신 버전으로 업데이트하고, 라이선스를 적�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/java/)
 Aspose.Slides for Java를 사용하여 지식과 역량을 확장할 수 있는 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

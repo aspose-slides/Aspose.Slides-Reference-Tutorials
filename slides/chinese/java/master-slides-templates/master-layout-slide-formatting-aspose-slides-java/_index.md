@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java 中的布局幻灯片格式
 
 ## 介绍
@@ -144,11 +139,3 @@ A5：参观 [Aspose.Slides文档](https://reference。aspose.com/slides/java/).
 - **支持**： [社区论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源以进一步增强您的 Aspose.Slides 技能并充分利用其强大的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

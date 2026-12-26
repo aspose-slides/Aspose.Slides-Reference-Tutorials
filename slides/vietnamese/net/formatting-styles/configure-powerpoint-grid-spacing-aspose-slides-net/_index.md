@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động cấu hình khoảng cách lưới PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Sẵn sàng dùng thử chưa? Triển khai giải pháp này vào dự án ti�
 - **Diễn đàn hỗ trợ:** Truy cập trợ giúp và giải pháp từ cộng đồng.
 
 Hướng dẫn này nhằm mục đích giúp bạn có trải nghiệm cấu hình bài thuyết trình PowerPoint mượt mà nhất có thể. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

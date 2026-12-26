@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Mark Shapes as Decorative in Aspose.Slides for Python: A Comprehensive Guide
 
 In the fast-paced world of presentations, having control over every detail is crucial. Whether you're preparing slides for a conference or a team meeting, visually appealing content can make all the difference. One often overlooked but powerful feature in presentation design is marking certain shapes as decorative. This tutorial will guide you through using Aspose.Slides for Python to seamlessly create and mark shapes as decorative, enhancing your slide aesthetics without altering their core functionality.
@@ -143,11 +138,3 @@ You've learned how to utilize Aspose.Slides for Python to add and mark shapes as
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 This tutorial aimed to provide a comprehensive understanding of marking shapes as decorative using Aspose.Slides for Python. Give it a try and see how it can enhance your presentation designs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

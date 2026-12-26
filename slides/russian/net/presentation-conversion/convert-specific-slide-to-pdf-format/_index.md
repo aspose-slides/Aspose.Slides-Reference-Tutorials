@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать определенный слайд в формат PDF
-
-
 
 Если вы хотите преобразовать определенные слайды из презентации PowerPoint в формат PDF с помощью Aspose.Slides for .NET, вы в правильном месте. В этом всеобъемлющем руководстве мы проведем вас через весь процесс, шаг за шагом, что облегчит вам достижение вашей цели.
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 Для дополнительных ресурсов и документации[Aspose.Slides для справки по API](https://reference.aspose.com/slides/net/).
 
 Теперь, когда вы освоили искусство конвертации определенных слайдов в PDF с помощью Aspose.Slides для .NET, вы готовы оптимизировать свои задачи автоматизации PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

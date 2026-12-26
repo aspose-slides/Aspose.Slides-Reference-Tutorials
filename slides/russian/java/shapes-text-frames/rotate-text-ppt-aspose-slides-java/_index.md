@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот текста в PowerPoint с помощью Aspose.Slides для Java: подробное руководство
 ## Введение
 Хотите добавить креативности в свои презентации PowerPoint? Поворот текста может сделать ваши слайды более интересными и визуально привлекательными, особенно когда вам нужно уместить больше информации в ограниченном пространстве или выделить определенные разделы. В этом руководстве мы покажем вам поворот текста в PowerPoint с помощью Aspose.Slides для Java.
@@ -171,11 +166,3 @@ A5: Приложения могут работать на любой платф�
 - **Бесплатная пробная версия:** [Попробуйте сейчас](https://releases.aspose.com/slides/java/)
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

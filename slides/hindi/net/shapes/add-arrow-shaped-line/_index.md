@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint में कस्टम लाइन आकृतियाँ बनाना
 
 Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से बनाने और उनमें हेरफेर करने के लिए शक्तिशाली क्षमताएँ प्रदान करता है। यह उदाहरण दर्शाता है कि लाइन स्टाइल, चौड़ाई, डैश पैटर्न, एरोहेड्स और रंग सहित विभिन्न फ़ॉर्मेटिंग विकल्पों के साथ एक अनुकूलित लाइन आकार कैसे बनाया जाए।
@@ -19,11 +13,6 @@ Aspose.Slides के साथ, आप अपनी मशीन पर Microsof
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
@@ -44,11 +33,3 @@ Aspose.Slides के साथ, आप अपनी मशीन पर Microsof
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

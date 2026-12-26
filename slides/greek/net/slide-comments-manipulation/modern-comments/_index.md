@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύγχρονη διαχείριση σχολίων με χρήση του Aspose.Slides
-
 
 Το Aspose.Slides για .NET είναι μια ισχυρή βιβλιοθήκη που επιτρέπει στους προγραμματιστές να εργάζονται με παρουσιάσεις PowerPoint μέσω προγραμματισμού. Μία από τις δυνατότητες που προσφέρει είναι η σύγχρονη διαχείριση σχολίων, η οποία σας επιτρέπει να προσθέτετε, να τροποποιείτε και να αλληλεπιδράτε με σχόλια στις παρουσιάσεις σας απρόσκοπτα. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία διαχείρισης σύγχρονων σχολίων χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -117,11 +110,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 ### 5. Μπορώ να δοκιμάσω το Aspose.Slides για .NET πριν το αγοράσω;
 
 Σίγουρα! Μπορείτε να αποκτήσετε πρόσβαση σε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET από το [σύνδεσμος δωρεάν δοκιμής](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

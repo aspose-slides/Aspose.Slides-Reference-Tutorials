@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Metin Kutusu Düzenlemesi
 
 ## giriiş
@@ -60,11 +54,3 @@ Aspose.Slides kullanarak Java PowerPoint'te metin çerçeveleri için dönüş a
 Java PowerPoint'te Aspose.Slides for Java kullanarak madde işareti doldurma formatlarını nasıl uygulayacağınızı öğrenin. Madde işareti stillerinde ustalaşın ve sunumlarınızı geliştirin.
 ### [Java PowerPoint'te Etkili Metin Kutusu Paragrafı](./effect-text-box-paragraph-java-powerpoint/)
 Aspose.Slides'ı kullanarak Java'da PowerPoint sunumlarınızı dinamik metin efektleriyle nasıl geliştirebileceğinizi öğrenin; kusursuz entegrasyon ve özelleştirme sağlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

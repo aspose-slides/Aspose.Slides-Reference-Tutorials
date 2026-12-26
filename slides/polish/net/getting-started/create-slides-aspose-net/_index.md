@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i konfigurować slajdy za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -209,11 +204,3 @@ tym samouczku sprawdziliśmy, jak tworzyć i konfigurować slajdy za pomocą Asp
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Jeśli masz dalsze pytania lub napotkasz konkretne wyzwania, możesz skontaktować się z nami na forum Aspose. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

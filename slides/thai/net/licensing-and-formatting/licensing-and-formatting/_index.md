@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การออกใบอนุญาตใน Aspose.Slides
-
 
 ในโลกของการพัฒนา .NET Aspose.Slides เป็นไลบรารีที่มีประสิทธิภาพและหลากหลายที่ช่วยให้คุณทำงานกับไฟล์ Microsoft PowerPoint ได้ด้วยโปรแกรม ไม่ว่าคุณจะต้องสร้าง จัดการ หรือแปลงงานนำเสนอ PowerPoint Aspose.Slides ก็ช่วยคุณได้ หากต้องการใช้ประโยชน์จากความสามารถอย่างเต็มที่ คุณต้องเข้าใจถึงความสำคัญของการออกใบอนุญาต ในคู่มือทีละขั้นตอนนี้ เราจะอธิบายวิธีการออกใบอนุญาต Aspose.Slides สำหรับ .NET และตรวจสอบให้แน่ใจว่าแอปพลิเคชันของคุณพร้อมที่จะทำงานได้อย่างราบรื่น
 
@@ -100,11 +93,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 
 ### มีการสนับสนุนประเภทใดบ้างสำหรับ Aspose.Slides สำหรับผู้ใช้ .NET?
 Aspose จัดให้มีฟอรัมชุมชนซึ่งคุณสามารถขอความช่วยเหลือและโต้ตอบกับผู้ใช้ Aspose คนอื่นๆ ได้ คุณสามารถเข้าถึงฟอรัมได้ที่ [https://forum.aspose.com/](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie linii w programie PowerPoint
 
 ## Wstęp
@@ -95,11 +89,3 @@ Tak, Aspose.Slides for Java obsługuje szeroką gamę kształtów, a linie dowol
 Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Szczegółowa dokumentacja jest dostępna na stronie [strona dokumentacji](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

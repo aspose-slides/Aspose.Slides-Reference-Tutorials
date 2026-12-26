@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een gewone lijn toe aan de dia
 
 ## Invoering
@@ -70,11 +64,3 @@ Absoluut! Aspose.Slides biedt een breed scala aan vormen, waaronder rechthoeken,
 Ja, u kunt tekst, afbeeldingen en andere inhoud aan de dia toevoegen met behulp van de Aspose.Slides API.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Slides?
 Ja, u kunt een gratis proefversie van Aspose.Slides downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

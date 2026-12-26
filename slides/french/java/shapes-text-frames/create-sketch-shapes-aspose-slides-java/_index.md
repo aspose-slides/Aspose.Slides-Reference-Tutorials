@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des styles d'esquisse dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -200,11 +195,3 @@ Félicitations ! Vous avez appris à créer des formes de style croquis dans Po
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
 - **Achat**: Achetez une licence pour une utilisation commerciale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

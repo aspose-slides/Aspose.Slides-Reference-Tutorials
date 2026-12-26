@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe Schriftart mit Java in PowerPoint laden
 
 ## Einführung
@@ -71,11 +65,3 @@ Ja, Sie können mehrere externe Schriftarten laden, indem Sie den Vorgang für j
 Solange die Schriftartdatei im TrueType-Format (.ttf) vorliegt und angemessene Größenbeschränkungen aufweist, sollten Sie sie erfolgreich laden können.
 ### Beeinträchtigt das Laden externer Schriftarten die Kompatibilität der Präsentation mit verschiedenen PowerPoint-Versionen?
 Nein, die Präsentation bleibt zwischen verschiedenen PowerPoint-Versionen kompatibel, solange die Schriftarten eingebettet oder extern geladen werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

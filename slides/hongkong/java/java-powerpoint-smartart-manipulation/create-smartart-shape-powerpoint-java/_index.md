@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中建立 SmartArt 形狀
 
 ## 介紹
@@ -71,11 +65,3 @@ pres.save(dataDir + "SimpleSmartArt_out.pptx", SaveFormat.Pptx);
 ### 我可以在購買之前試用 Aspose.Slides for Java 嗎？
 當然！您可以透過下載免費試用版來探索 Aspose.Slides for Java 的功能 [這裡](https://releases。aspose.com/).
 使用 Java 和 Aspose.Slides 建立動態 PowerPoint 簡報。學習以程式設計方式添加 SmartArt 形狀以增強視覺效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

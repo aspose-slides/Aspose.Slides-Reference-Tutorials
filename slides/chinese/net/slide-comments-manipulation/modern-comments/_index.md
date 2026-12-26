@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 进行现代评论管理
-
 
 Aspose.Slides for .NET 是一个功能强大的库，允许开发人员以编程方式处理 PowerPoint 演示文稿。它提供的功能之一是现代化的评论管理，让您能够无缝地在演示文稿中添加、修改和交互评论。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 管理现代化评论的过程。
 
@@ -117,11 +110,3 @@ PowerPoint 演示文稿中的现代评论允许协作者直接在演示文稿中
 ### 5. 我可以在购买之前试用 Aspose.Slides for .NET 吗？
 
 当然！您可以从以下网址获取 Aspose.Slides for .NET 的免费试用版 [免费试用链接](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

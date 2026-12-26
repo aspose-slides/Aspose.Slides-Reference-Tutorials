@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man exporterar en presentation till PDF i utdelningsarklayout med Aspose.Slides .NET
 
 ## Introduktion
@@ -166,12 +161,3 @@ A5: Ja, du kan anpassa dina PDF-utdata med vattenstämplar med hjälp av ytterli
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden bör hjälpa dig att effektivt implementera Aspose.Slides: Export PPT to PDF Handout i C#. Testa det och se vilken skillnad det kan göra!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

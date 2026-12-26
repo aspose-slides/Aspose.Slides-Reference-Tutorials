@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 자동 모양 만들기 및 서식 지정: 단계별 가이드
 
 ## 소개
@@ -186,11 +181,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 도형을 만들고 사용자 지정하는 데 필요한 모든 기능을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

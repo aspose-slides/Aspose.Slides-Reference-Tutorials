@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Python: Cách thêm hình ảnh Bullets vào PowerPoint PPT
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Sẵn sàng thử chưa? Hãy áp dụng những kỹ thuật này vào dự án
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với các tài nguyên và hướng dẫn này, bạn đang trên đường tạo ra các bài thuyết trình sống động và hấp dẫn hơn về mặt hình ảnh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

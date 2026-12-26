@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Python を使用して PowerPoint に垂直および水平の描画ガイドを追加する
 ## 導入
 視覚的に魅力的なプレゼンテーションを作成するには、正確な配置とレイアウト調整が求められることがよくあります。Aspose.Slides for Python を使えば、スライドに垂直方向と水平方向の描画ガイドをプログラムで追加できるため、デザインプロセスが簡素化されます。このチュートリアルでは、この機能の設定と使用方法について説明します。
@@ -113,11 +108,3 @@ Aspose.Slides for Python を使用して PowerPoint に垂直および水平の�
 - [無料トライアルアクセス](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

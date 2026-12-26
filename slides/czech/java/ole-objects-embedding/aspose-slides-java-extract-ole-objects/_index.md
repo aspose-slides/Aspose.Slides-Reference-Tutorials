@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Extrakce dat OLE objektů z prezentací
 
 V dnešní digitální krajině je efektivní správa prezentací klíčová, zejména při práci s vloženými objekty, jako jsou tabulky nebo dokumenty v rámci slidů PowerPointu. Tento tutoriál vás provede používáním Aspose.Slides pro Javu k načtení souboru prezentace, přístupu k jeho obsahu a bezproblémové extrakci dat z vložených objektů OLE (Object Linking and Embedding).
@@ -173,11 +168,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Slides nebo jeh
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/java/)
 
 Tento tutoriál vás vybaví znalostmi pro správu objektů OLE v prezentacích pomocí Aspose.Slides pro Javu a zefektivní váš pracovní postup při práci se složitými typy souborů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

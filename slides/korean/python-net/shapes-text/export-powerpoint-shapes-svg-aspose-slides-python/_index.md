@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 모양을 SVG로 내보내는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ Python에서 Aspose.Slides를 사용하여 PowerPoint 도형을 SVG로 내보내
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
 
 추가 지원이 필요하면 가입하세요. [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 다른 개발자들과 소통하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

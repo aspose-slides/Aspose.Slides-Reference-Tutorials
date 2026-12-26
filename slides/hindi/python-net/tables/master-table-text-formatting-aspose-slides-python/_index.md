@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में मास्टर टेबल और टेक्स्ट फ़ॉर्मेटिंग
 
 ## परिचय
@@ -240,11 +235,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 2. **क्या मैं आकृतियों के भीतर पाठ को प्रारूपित कर सकता हूँ?**
    - हां, आप महत्वपूर्ण बिंदुओं पर जोर देने के लिए विभिन्न आकृतियों में पाठ जोड़ और स्टाइल कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

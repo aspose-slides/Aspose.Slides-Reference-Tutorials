@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как клонировать слайды в .NET с помощью Aspose.Slides: полное руководство
 
 ## Введение
@@ -169,11 +164,3 @@ A: Модулируйте свой код, используйте асинхро
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для .NET, вы можете значительно улучшить свои возможности презентации и оптимизировать рабочие процессы. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ प्रेजेंटेशन ऑटोमेशन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -189,11 +184,3 @@ A3: बिल्कुल! आप लाइब्रेरी के API के 
 
 **प्रश्न 4: क्या मैं Aspose.Slides को वेब अनुप्रयोग में एकीकृत कर सकता हूँ?**
 A4: हां, Aspose.Slides ASP.NET अनुप्रयोगों के साथ संगत है, जिससे मजबूत एकीकरण संभव होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'e Uçan Animasyonlar Nasıl Eklenir
 
 ## giriiş
@@ -186,11 +181,3 @@ Animasyona başlamaya hazır mısınız? Bu teknikleri bir sonraki sunum projeni
    - Daha küçük bölümleri ayrı ayrı işleyerek optimize edin veya slayt içeriğini gerektiği gibi ayarlayın.
 5. **Aspose.Slides ile tekrarlayan görevleri nasıl otomatikleştirebilirim?**
    - Yaygın görevleri otomatikleştirmek ve iş akışınızı kolaylaştırmak için Python betiklerini kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

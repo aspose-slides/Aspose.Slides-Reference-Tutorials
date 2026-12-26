@@ -80,11 +80,6 @@ url: /es/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar gráfico circular a PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -239,17 +234,8 @@ A: Consulta la documentación oficial [Aspose.Slides Documentation](https://refe
 **Probado con:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo agregar gráficos a PowerPoint usando Aspose.Slides para Java: Guía paso a paso](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animar gráficos en PowerPoint usando Aspose.Slides para Java – Guía paso a paso](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Crear y validar diseños de gráficos en PowerPoint usando Aspose.Slides para Java | Guía SEO optimizada](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

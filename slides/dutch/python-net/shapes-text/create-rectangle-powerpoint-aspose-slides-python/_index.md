@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een eenvoudige rechthoek maken en opslaan in PowerPoint met Aspose.Slides Python
 ## Invoering
 Heb je ooit het maken van vormen in PowerPoint-presentaties moeten automatiseren? Of je nu diavoorstellingen voorbereidt voor zakelijke vergaderingen of educatieve doeleinden, het toevoegen van consistente ontwerpelementen zoals rechthoeken kan de visuele aantrekkingskracht van je presentatie aanzienlijk verbeteren. Deze tutorial begeleidt je bij het maken en opslaan van een eenvoudige rechthoekige vorm op de eerste dia van een nieuwe PowerPoint-presentatie met Aspose.Slides voor Python.
@@ -117,11 +112,3 @@ Overweeg om u verder te verdiepen in de Aspose.Slides-documentatie. Daar vindt u
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

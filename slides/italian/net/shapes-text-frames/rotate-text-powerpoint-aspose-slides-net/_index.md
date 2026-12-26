@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come ruotare il testo in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -199,11 +194,3 @@ A5: Esplora la documentazione completa e i forum della community per guide appro
 - **Supporto**: [Forum di supporto della comunità](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua conoscenza e migliorare le tue presentazioni con Aspose.Slides. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

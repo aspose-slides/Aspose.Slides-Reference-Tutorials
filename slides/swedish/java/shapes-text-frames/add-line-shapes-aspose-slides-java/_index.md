@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en linjeform till en PowerPoint-bild med hjälp av Aspose.Slides för Java
 
 Välkommen till vår steg-för-steg-guide om hur du förbättrar dina PowerPoint-presentationer genom att lägga till linjeformer med hjälp av det kraftfulla Aspose.Slides för Java-biblioteket. Oavsett om du automatiserar presentationsskapandet eller anpassar bilder programmatiskt är det avgörande att bemästra manipulation av bildelement. I den här handledningen visar vi dig hur du enkelt lägger till en enkel linjeform till dina PowerPoint-bilder.
@@ -179,11 +174,3 @@ Du har nu lärt dig hur du förbättrar PowerPoint-presentationer genom att läg
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

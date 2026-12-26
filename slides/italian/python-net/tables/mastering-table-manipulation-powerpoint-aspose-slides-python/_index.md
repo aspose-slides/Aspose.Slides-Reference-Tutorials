@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione degli aggiornamenti delle tabelle di PowerPoint tramite Aspose.Slides e Python
 
 ## Introduzione
@@ -134,11 +129,3 @@ Pronti ad automatizzare gli aggiornamenti di PowerPoint? Implementate questi pas
 - **Prova gratuita**: [Pacchetto di prova](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

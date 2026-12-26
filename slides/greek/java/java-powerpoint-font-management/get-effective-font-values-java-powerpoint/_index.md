@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτήστε αποτελεσματικές τιμές γραμματοσειράς στο Java PowerPoint
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ IPortionFormatEffectiveData effectivePortionFormat = localPortionFormat.getEffec
 Ναι, το Aspose.Slides σάς επιτρέπει να έχετε πρόσβαση σε τιμές γραμματοσειρών από παρουσιάσεις που προστατεύονται με κωδικό πρόσβασης, εφόσον παρέχετε τα σωστά διαπιστευτήρια.
 ### Υπάρχουν περιορισμοί στις ιδιότητες γραμματοσειράς που μπορούν να ανακτηθούν;
 Το Aspose.Slides προσφέρει εκτεταμένες δυνατότητες για την ανάκτηση ιδιοτήτων γραμματοσειράς, καλύπτοντας τις πιο συνηθισμένες πτυχές μορφοποίησης. Ωστόσο, ορισμένες προηγμένες ή εξειδικευμένες λειτουργίες γραμματοσειράς ενδέχεται να μην είναι προσβάσιμες μέσω αυτής της μεθόδου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

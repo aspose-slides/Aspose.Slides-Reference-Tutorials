@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके चार्ट छवियाँ कैसे बनाएँ और सहेजें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -174,11 +169,3 @@ A5: Aspose.Slides PDF, XPS, या छवि फ़ाइलों जैसे 
 ## संसाधन
 - **प्रलेखन**: [पायथन के लिए Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **डाउनलोड करना**: [विज्ञप्ति पृष्ठ](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

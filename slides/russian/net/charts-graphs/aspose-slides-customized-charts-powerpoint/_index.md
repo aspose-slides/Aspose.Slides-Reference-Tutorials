@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настраиваемые диаграммы PowerPoint в .NET с использованием Aspose.Slides
 
 ## Введение
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **Какие существуют варианты лицензирования для использования Aspose.Slides в коммерческом проекте?**
    - Вы можете начать с бесплатной пробной версии или временной лицензии и приобрести полную лицензию для коммерческого использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

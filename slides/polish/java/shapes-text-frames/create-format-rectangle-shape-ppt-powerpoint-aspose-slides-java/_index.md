@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i formatowanie kształtu prostokąta w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -202,11 +197,3 @@ A: Upewnij się, że ścieżki katalogów są prawidłowe i zapisywalne. Użyj `
 
 **P: Czy istnieją jakieś ograniczenia przy korzystaniu z Aspose.Slides dla Java?**
 A: Biblioteka oferuje wiele funkcji, jednak zawsze należy zapoznać się z najnowszą dokumentacją w celu poznania ograniczeń dotyczących jej użytkowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

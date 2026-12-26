@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie SVG-Bilder mit Aspose.Slides für Python in PowerPoint in Formen
 
 ## Einführung
@@ -188,11 +183,3 @@ A5: Begrenzen Sie die Speichernutzung, indem Sie Folien selektiv verarbeiten und
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion über [Seite „Kostenlose Testversion“](https://releases.aspose.com/slides/python-net/).
 - **Temporäre Lizenz**: Beantragen Sie mehr Zeit über das [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe unter [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

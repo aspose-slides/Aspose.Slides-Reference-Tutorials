@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kształtów z wypełnieniem obrazem kafelkowym w programie PowerPoint przy użyciu Aspose.Slides
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć kształt prostokąta i wypełnić go kafelkowym wzorem obrazu. Kafelkowe wypełnienie obrazu jest szczególnie przydatne do tworzenia teksturowanych teł, znaków wodnych lub elementów dekoracyjnych w prezentacjach.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-picture" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

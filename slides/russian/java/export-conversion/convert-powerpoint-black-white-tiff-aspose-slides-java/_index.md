@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать презентацию PowerPoint в черно-белый TIFF с помощью Aspose.Slides для Java
 
 ## Введение
@@ -178,11 +173,3 @@ presentation.save(outFilePath, new int[]{2}, SaveFormat.Tiff, options);
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

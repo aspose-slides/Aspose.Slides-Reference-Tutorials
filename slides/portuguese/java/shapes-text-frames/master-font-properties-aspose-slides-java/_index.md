@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Propriedades de fontes mestre em PPTX usando Aspose.Slides para Java: um guia completo
 
 ## Introdução
@@ -142,11 +137,3 @@ Pronto para aplicar o que aprendeu? Comece a implementar essas técnicas no seu 
 - [Teste grátis](https://releases.aspose.com/slides/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

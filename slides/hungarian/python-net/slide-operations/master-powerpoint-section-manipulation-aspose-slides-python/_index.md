@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony PowerPoint szakaszkezelés Aspose.Slides használatával Pythonban
 
 Fedezze fel, hogyan kezelheti könnyedén a PowerPoint-bemutatók szakaszait az Aspose.Slides Pythonhoz segítségével. Ez a részletes útmutató bemutatja a szakaszok betöltését, átrendezését, eltávolítását, hozzáadását, átnevezését és a bemutató hatékony mentését.
@@ -156,11 +151,3 @@ V5: Győződjön meg arról, hogy a szakaszindexek helyesen vannak hivatkozva. A
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval felkészülhetsz PowerPoint-szekciók kezelésére az Aspose.Slides segítségével Pythonban. Próbáld ki ezeket a megoldásokat a projektjeidben még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατανόηση στόχων κίνησης με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 Ναι, το Aspose.Slides παρέχει επιλογές για την προσαρμογή της διάρκειας και του χρονισμού κάθε κινούμενης εικόνας.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides;
 Εξερευνήστε το [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/) για λεπτομερείς πληροφορίες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

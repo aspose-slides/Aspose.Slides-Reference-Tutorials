@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bestandsbeheer onder de knie krijgen met Aspose.Slides .NET: formaten detecteren en eenvoudig dia's toevoegen
 
 ## Invoering
@@ -198,11 +193,3 @@ Klaar om je PowerPoint-beheer naar een hoger niveau te tillen? Begin vandaag nog
 - **Steun:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Met deze uitgebreide handleiding bent u goed toegerust om Aspose.Slides voor .NET in uw projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

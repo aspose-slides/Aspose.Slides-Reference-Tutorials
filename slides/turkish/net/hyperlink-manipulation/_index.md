@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperlink Manipülasyonu
-
 
 ## Giriiş:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET kullanarak PowerPoint'teki slaytlara köprü metinleri ek
 Aspose.Slides for .NET kullanarak sunumlardaki köprü metinlerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. Görevleri otomatikleştirin, etkileşimli menüler oluşturun ve kullanıcı katılımını artırın.
 ### [Değiştirilebilir Hiperlink Oluşturma](./mutable-hyperlink/)
 Aspose.Slides for .NET kullanarak değiştirilebilir köprü metinleri oluşturmayı öğrenin. Dinamik sunumlar için kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

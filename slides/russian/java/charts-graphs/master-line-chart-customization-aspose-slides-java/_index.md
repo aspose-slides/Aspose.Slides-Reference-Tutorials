@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение настройки линейных диаграмм в Java с помощью Aspose.Slides
 
 ## Введение
@@ -291,11 +286,3 @@ class LineChartExample {
 ## Заключение
 
 Следуя этому руководству, вы сможете эффективно использовать Aspose.Slides для Java для создания и настройки линейных диаграмм в своих презентациях. Экспериментируйте с различными элементами и стилями диаграмм, чтобы улучшить визуальную привлекательность ваших данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Embedded Videos from PowerPoint using Aspose.Slides for .NET
 ## Introduction
 Have you ever needed to extract videos embedded in a PowerPoint presentation? Whether it’s for repurposing content or archiving, extracting these media files can save time and preserve valuable information. In this comprehensive guide, we'll explore how to efficiently extract embedded videos from PowerPoint presentations using Aspose.Slides for .NET.
@@ -138,11 +133,3 @@ In this tutorial, you've learned how to extract embedded videos from PowerPoint 
 - [Free Trial](https://releases.aspose.com/slides/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

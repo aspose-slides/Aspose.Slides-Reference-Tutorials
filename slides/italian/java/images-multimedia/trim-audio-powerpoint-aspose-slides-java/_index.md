@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ritagliare l'audio in PowerPoint utilizzando Aspose.Slides per Java
 
 Migliora le tue presentazioni PowerPoint tagliando in modo efficiente le clip audio con Aspose.Slides per Java. Che tu stia creando presentazioni aziendali o materiale didattico, gestire l'audio in modo impeccabile è fondamentale per mantenere il coinvolgimento del pubblico.
@@ -163,11 +158,3 @@ A: Visita [Il sito web di Aspose](https://purchase.aspose.com/temporary-license/
 - **Supporto:** Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per il supporto della comunità e delle autorità.
 
 Ora che sei pronto, ritaglia con sicurezza le clip audio nelle presentazioni PowerPoint usando Aspose.Slides per Java. Buona presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

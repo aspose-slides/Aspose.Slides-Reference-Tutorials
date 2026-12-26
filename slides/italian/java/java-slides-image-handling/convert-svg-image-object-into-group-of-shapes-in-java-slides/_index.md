@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire l'oggetto immagine SVG in un gruppo di forme in Java Slides
-
 
 ## Introduzione alla conversione di un oggetto immagine SVG in un gruppo di forme in Java Slides
 
@@ -137,11 +130,3 @@ Sì, Aspose.Slides richiede una licenza valida per uso commerciale. È possibile
 ### Posso personalizzare l'aspetto delle forme convertite?
 
 Certamente! Puoi personalizzare l'aspetto, le dimensioni e il posizionamento delle forme convertite in base alle tue esigenze. Aspose.Slides offre API complete per la manipolazione delle forme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

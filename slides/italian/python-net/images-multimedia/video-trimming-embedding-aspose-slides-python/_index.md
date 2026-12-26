@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Taglia e incorpora video in PowerPoint usando Aspose.Slides Python: una guida completa
 
 ## Introduzione
@@ -158,11 +153,3 @@ Ora hai le competenze necessarie per tagliare e incorporare video nelle diaposit
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Immergiti, esplora le possibilità e migliora le tue presentazioni con Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

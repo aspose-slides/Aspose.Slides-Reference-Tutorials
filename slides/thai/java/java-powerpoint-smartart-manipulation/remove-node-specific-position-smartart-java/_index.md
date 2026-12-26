@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบโหนดที่ตำแหน่งเฉพาะใน SmartArt
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีเชิ
 หากต้องการซื้อ Aspose.Slides สำหรับ Java โปรดไปที่หน้าการซื้อ [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถเข้าถึงเอกสารประกอบฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

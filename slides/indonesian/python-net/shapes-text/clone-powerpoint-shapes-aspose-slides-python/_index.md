@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengkloning Bentuk PowerPoint Menggunakan Aspose.Slides di Python: Panduan Pengembang
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides lainnya seperti transisi sli
 - **Pembelian**: [Beli lisensi hari ini](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara**: Tersedia di situs resmi Aspose
 - **Forum Dukungan**Mengunjungi [Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

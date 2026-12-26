@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صيغ خلايا بيانات الرسم البياني في شرائح Java
-
 
 ## مقدمة إلى صيغ خلايا بيانات المخطط في Aspose.Slides لـ Java
 
@@ -130,11 +123,3 @@ finally
 ### كيف يمكنني تغيير نوع الرسم البياني؟
 
 يمكنك تغيير نوع الرسم البياني باستخدام `setChartType` الطريقة على `IChart` الكائن وتحديد المطلوب `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

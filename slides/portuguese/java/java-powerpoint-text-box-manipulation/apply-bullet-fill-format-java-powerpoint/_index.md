@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplique o formato de preenchimento com marcadores de forma eficaz no PowerPoint Java
 
 ## Introdução
@@ -98,11 +92,3 @@ Você pode explorar documentação detalhada e exemplos [aqui](https://reference
 Sim, o Aspose.Slides para Java oferece APIs para integrações baseadas em nuvem.
 ### Posso testar o Aspose.Slides para Java antes de comprar?
 Sim, você pode começar com um [teste gratuito](https://releases.aspose.com/) para avaliar suas características.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

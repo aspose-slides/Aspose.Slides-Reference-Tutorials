@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hình nhóm trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Bạn đã học cách tạo và cấu hình các hình nhóm trong PowerPoint b
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này sẽ giúp bạn sử dụng hiệu quả Aspose.Slides for Java trong việc tạo và quản lý các hình dạng nhóm trong bài thuyết trình PowerPoint của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

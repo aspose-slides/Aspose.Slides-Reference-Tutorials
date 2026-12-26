@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة خصائص مخصصة إلى ملفات PowerPoint باستخدام Aspose.Slides في Python
 ## مقدمة
 قد يكون إدارة عروض PowerPoint التي تتطلب بيانات وصفية مفصلة ومخصصة - مثل تفاصيل التأليف أو تتبع الإصدار - أمرًا صعبًا. **Aspose.Slides لـ Python** يُبسّط هذا الأمر بإضافة خصائص مستندات مخصصة بسلاسة إلى ملفات PowerPoint. باستخدام هذه المكتبة الفعّالة، يمكنك أتمتة مهام إدارة العروض التقديمية وتخصيصها بسهولة.
@@ -122,11 +117,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/props_add_custom_document_properties_ou
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

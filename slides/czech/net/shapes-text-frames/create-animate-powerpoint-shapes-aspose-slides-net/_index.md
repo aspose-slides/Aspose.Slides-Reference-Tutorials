@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a animujte tvary v PowerPointu pomocí Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -34,7 +29,6 @@ Než začnete, ujistěte se, že máte následující požadavky:
 ### Požadavky na nastavení prostředí
 - Vývojové prostředí s nainstalovaným .NET (např. Visual Studio).
   
-
 ### Předpoklady znalostí
 - Základní znalost jazyka C# a znalost objektově orientovaného programování.
 - Znalost práce s prezentacemi v PowerPointu by se hodila.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Uložit prezentaci do zadané cesty ve formátu PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

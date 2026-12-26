@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание кластеризованных столбчатых диаграмм в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -159,11 +154,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_setting_position_axis_out.pptx", slides.
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

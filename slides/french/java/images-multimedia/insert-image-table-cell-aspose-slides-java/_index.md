@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment insérer une image dans une cellule de tableau avec Aspose.Slides pour Java
 
 ## Introduction
@@ -175,11 +170,3 @@ A4 : Il n’y a pas de limite spécifique, mais soyez attentif aux implications
 
 **Q5 : Comment puis-je obtenir de l'aide si je rencontre des problèmes ?**
 A5 : Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

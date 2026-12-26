@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قصّ مقاطع الفيديو وتضمينها في PowerPoint باستخدام Aspose.Slides Python: دليل كامل
 
 ## مقدمة
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 انغمس في استكشاف الإمكانيات وتحسين العروض التقديمية الخاصة بك باستخدام Aspose.Slides لـ Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

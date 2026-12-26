@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Bireysel Seriler İçin Negatifse Tersine Çevir
-
 
 ## Java Slaytlarında Bireysel Seriler için Negatifse Tersine Çevirmeye Giriş
 
@@ -139,11 +132,3 @@ Evet, ters çevrilmiş veri noktalarının görünümünü özelleştirebilirsin
 ### Aspose.Slides for Java belgelerine nereden ulaşabilirim?
 
 Java için Aspose.Slides belgelerine şu adresten erişebilirsiniz: [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

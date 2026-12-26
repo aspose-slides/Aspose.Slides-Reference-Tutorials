@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ασφαλείς παρουσιάσεις PowerPoint σε Java: Διαχείριση καταλόγων και κρυπτογράφηση με κωδικό πρόσβασης με το Aspose.Slides
 
 ## Εισαγωγή
@@ -223,11 +218,3 @@ pres.save(outputPath, SaveFormat.Pptx); // Αποθηκεύεται ως αρχ�
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/java/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

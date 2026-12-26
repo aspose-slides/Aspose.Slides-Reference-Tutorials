@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में छवि से भरा आयताकार आकार कैसे जोड़ें
 आज के डिजिटल परिदृश्य में आकर्षक पावरपॉइंट प्रेजेंटेशन बनाना बहुत ज़रूरी है, जहाँ आपके दर्शकों का ध्यान आकर्षित करना आपके संदेश की प्रभावशीलता को काफ़ी हद तक प्रभावित कर सकता है। चाहे आप व्यावसायिक मीटिंग या शैक्षणिक व्याख्यान की तैयारी कर रहे हों, स्लाइड में छवि-भरी आकृतियों जैसे ग्राफ़िक्स जोड़ने से उन्हें ज़्यादा आकर्षक और यादगार बनाया जा सकता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.Slides का उपयोग करके छवि से भरी आयताकार आकृति जोड़ने के बारे में मार्गदर्शन करेगा।
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/net/)
 
 अधिक सहायता के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

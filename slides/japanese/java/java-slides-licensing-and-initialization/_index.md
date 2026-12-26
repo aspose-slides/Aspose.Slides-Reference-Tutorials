@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのライセンスと初期化
-
 
 Javaスライドの世界では、ライセンスの取得と初期化が最初の重要なステップです。Aspose.Slides for Javaは、魅力的なプレゼンテーションやスライドショーを作成するための強力なプラットフォームを提供します。この記事では、Aspose.Slides for Javaのライセンス取得と初期化のプロセスを解説し、魅力的なプレゼンテーションを作成するために必要なツールをすべて揃える方法を説明します。
 
@@ -46,11 +39,3 @@ Aspose.Slides for Javaのライセンスを取得することは、ダイナミ�
 ## Javaスライドのライセンスと初期化のチュートリアル
 ### [Javaスライドにおける従量制ライセンス](./metered-licensing-java-slides/)
 従量制ライセンスでAspose.Slides for Javaの利用を最適化しましょう。設定方法とAPI使用量の監視方法をご紹介します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

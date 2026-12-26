@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация резервного шрифта в Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -175,11 +170,3 @@ presentation.FontsManager.FontFallBackRulesCollection = userRulesList;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Мы надеемся, что это руководство поможет вам эффективно управлять резервными шрифтами в ваших приложениях .NET с помощью Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

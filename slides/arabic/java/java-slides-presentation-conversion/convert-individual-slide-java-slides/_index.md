@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل شريحة فردية في شرائح Java
-
 
 ## مقدمة لتحويل الشريحة الفردية في شرائح Java
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### كيف يمكنني التعامل مع التنسيق الإضافي للأشكال والنصوص داخل الشرائح؟
 
 يمكنك تمديد `CustomFormattingController` فئة للتعامل مع التنسيق الخاص بالشكل من خلال تنفيذ `writeShapeStart` و `writeShapeEnd` الأساليب وتطبيق منطق التنسيق المخصص داخلها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

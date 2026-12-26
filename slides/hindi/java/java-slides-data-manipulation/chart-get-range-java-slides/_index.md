@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड में चार्ट रेंज प्राप्त करें
-
 
 ## जावा स्लाइड्स में चार्ट गेट रेंज का परिचय
 
@@ -106,12 +99,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप इस साइट पर Aspose.Slides for Java के लिए व्यापक दस्तावेज और संसाधन पा सकते हैं: [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

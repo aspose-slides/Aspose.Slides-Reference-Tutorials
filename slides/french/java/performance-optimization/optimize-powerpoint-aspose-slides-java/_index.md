@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimisez vos présentations PowerPoint avec Aspose.Slides Java
 
 ## Comment réduire la taille des fichiers et améliorer les performances en supprimant les diapositives principales et de mise en page inutilisées à l'aide d'Aspose.Slides pour Java
@@ -173,11 +168,3 @@ Ensuite, explorez les fonctionnalités supplémentaires d'Aspose.Slides, telles 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide complet, vous êtes prêt à optimiser vos présentations PowerPoint avec Aspose.Slides en Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

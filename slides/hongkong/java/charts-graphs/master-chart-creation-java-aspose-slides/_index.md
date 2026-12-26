@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java Slides 中的圖表建立和自訂
 
 透過掌握使用 Aspose.Slides for Java 進行圖表建立和定制，釋放資料視覺化的強大功能。本綜合教學將引導您在 PowerPoint 投影片中建立、配置和儲存圖表，以使您的資料更具吸引力和洞察力。
@@ -219,11 +214,3 @@ Aspose.Slides for Java 可用於各種場景：
 
 ## 資源
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

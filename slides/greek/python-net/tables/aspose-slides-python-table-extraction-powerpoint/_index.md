@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή τιμών πίνακα από το PowerPoint χρησιμοποιώντας το Aspose.Slides Python
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να διαχειριστείτε και να εξαγάγετε αποτελεσματικά πολύτιμα δεδομένα από τις παρουσιάσεις PowerPoint σας χρησιμοποιώντας το Aspose.Slides Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

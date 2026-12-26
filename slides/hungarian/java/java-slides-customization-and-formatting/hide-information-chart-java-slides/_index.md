@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Információk elrejtése a diagramból Java diákban
-
 
 ## Bevezetés a Java diák diagramjainak elrejtéséhez
 
@@ -180,11 +173,3 @@ Igen, a diagram típusa dinamikusan módosítható egy új, a kívánt típusú 
 ### Hogyan tudom programozottan módosítani a diagram címét és tengelyfeliratait?
 
 A diagram és a tengelyek címét és címkéit a megfelelő tulajdonságok elérésével és a kívánt szöveg és formázás beállításával állíthatja be.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

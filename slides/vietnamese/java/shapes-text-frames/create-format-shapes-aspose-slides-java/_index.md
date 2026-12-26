@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng hình dạng trong Java bằng Aspose.Slides
 
 **Tự động hóa bài thuyết trình chuyên nghiệp với Aspose.Slides for Java: Tạo thư mục, khởi tạo bài thuyết trình và thêm hình elip được định dạng chuyên nghiệp một cách hiệu quả**
@@ -213,11 +208,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - "Aspose.Slides cho Java"
 - "Tạo thư mục trong Java"
 - "Định dạng hình dạng với Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

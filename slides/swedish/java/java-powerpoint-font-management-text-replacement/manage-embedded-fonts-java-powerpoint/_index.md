@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera inbäddade teckensnitt i Java PowerPoint
 
 ## Introduktion
@@ -112,11 +106,3 @@ Aspose.Slides för Java är kompatibel med JDK 8 och senare versioner.
 Att hantera inbäddade teckensnitt säkerställer att dina presentationer ser enhetliga ut på olika enheter och plattformar, och hjälper till att minska filstorleken genom att ta bort onödiga teckensnitt.
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

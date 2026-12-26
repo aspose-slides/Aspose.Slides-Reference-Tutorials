@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ chế độ xem Slide và Note: Thiết lập và tùy chỉnh mức thu phóng trong PowerPoint với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bây giờ bạn đã biết cách tùy chỉnh mức thu phóng trong bản tr�
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với [phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Slides를 사용하여 텍스트 프레임에 열 추가
 
 ## 소개
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/slides/java/).
 ### Java용 Aspose.Slides에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 지역 사회로부터 지원을 구할 수 있습니다 [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

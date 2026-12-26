@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 글꼴 대체 설정
 
 ## 소개
@@ -61,11 +55,3 @@ Java용 Aspose.Slides를 다운로드할 수 있습니다. [여기](https://rele
 예, Aspose 제품에 대한 임시 라이센스는 다음에서 얻을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 Java용 Aspose.Slides 관련 지원은 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

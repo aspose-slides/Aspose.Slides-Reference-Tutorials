@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de archivos maestros y manipulación de formas en Java con Aspose.Slides
 
 ## Introducción
@@ -212,11 +207,3 @@ Usar `File.exists()` Para comprobar si existe un directorio, utilice `mkdirs()` 
 
 **P3: ¿Qué sucede si olvido eliminar un objeto de presentación en Aspose.Slides?**
 Olvidar la eliminación puede generar pérdidas de memoria y un uso ineficiente de los recursos, lo que afecta el rendimiento de la aplicación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

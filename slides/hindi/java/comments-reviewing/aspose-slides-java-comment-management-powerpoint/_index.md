@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint में टिप्पणी प्रबंधन में महारत हासिल करें
 
 **Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों में पैरेंट टिप्पणियाँ कुशलतापूर्वक जोड़ें और हटाएँ**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - दौरा करना [एस्पोज फोरम](https://forum.aspose.com/c/slides/11) सामुदायिक सहायता के लिए या अधिक सहायता के लिए उनकी ग्राहक सेवा से संपर्क करें।
 
 ## संसाधन
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

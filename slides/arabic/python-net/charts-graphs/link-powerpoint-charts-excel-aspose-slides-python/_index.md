@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ربط مخططات PowerPoint ببرنامج Excel باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باستخدام قوة Aspose.Slides لبايثون، يمكنك تبسيط سير عملك وإنشاء عروض تقديمية مميزة قائمة على البيانات. جرّب تطبيق هذا الحل في مشروعك القادم لترى كيف يُحسّن إمكانيات عروضك التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

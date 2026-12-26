@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปแบบสี่เหลี่ยมผืนผ้าใน PowerPoint
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 ใช่ การกำจัดของ `Presentation` วัตถุช่วยเพิ่มทรัพยากรและหลีกเลี่ยงการรั่วไหลของหน่วยความจำ
 ### ฉันสามารถหาเอกสารสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 เอกสารประกอบมีให้ใช้งาน [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

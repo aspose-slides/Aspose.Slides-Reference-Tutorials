@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera sidhuvud och sidfot i anteckningar med Aspose.Slides .NET
-
 
 I dagens digitala tidsålder är det en viktig färdighet att skapa engagerande och informativa presentationer. Som en del av denna process kan du ofta behöva inkludera sidhuvuden och sidfot i dina anteckningsbilder för att ge ytterligare sammanhang och information. Aspose.Slides för .NET är ett kraftfullt verktyg som gör att du enkelt kan hantera inställningar för sidhuvud och sidfot i anteckningsbilder. I den här steg-för-steg-guiden kommer vi att utforska hur du kan uppnå detta med Aspose.Slides för .NET.
 
@@ -128,11 +121,3 @@ Absolut, Aspose.Slides för .NET låter dig automatisera PowerPoint-presentation
 
 ### Finns teknisk support tillgänglig för Aspose.Slides för .NET-användare?
 Ja, du kan hitta stöd och hjälp från Aspose-communityn och experter på [Aspose supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

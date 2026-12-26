@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Thao tác SmartArt trong Bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Bạn đã học cách thao tác SmartArt trong các bài thuyết trình PowerP
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu triển khai những tính năng mạnh mẽ này ngay hôm nay để thay đổi cách bạn xử lý các bài thuyết trình trên PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

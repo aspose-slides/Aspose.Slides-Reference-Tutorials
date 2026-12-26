@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τα στοιχεία ελέγχου ActiveX στο PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ presentation.Save(outputDirectory + "/withActiveX.cleared_out.pptm", Aspose.Slid
 
 1. **Τι είναι το Aspose.Slides για .NET;**
    Το Aspose.Slides για .NET είναι μια βιβλιοθήκη που επιτρέπει στους προγραμματιστές να δημιουργούν, να επεξεργάζονται και να χειρίζονται παρουσιάσεις PowerPoint μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

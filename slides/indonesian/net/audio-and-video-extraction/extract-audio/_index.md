@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Audio dari Slide
-
 
 Dalam dunia presentasi, menambahkan audio ke slide Anda dapat meningkatkan dampak dan keterlibatan secara keseluruhan. Aspose.Slides for .NET menyediakan seperangkat alat yang hebat untuk bekerja dengan presentasi, dan dalam tutorial ini, kita akan menjelajahi cara mengekstrak audio dari slide dalam panduan langkah demi langkah. Apakah Anda seorang pengembang yang ingin mengotomatiskan proses ini atau hanya tertarik untuk memahami cara melakukannya, tutorial ini akan memandu Anda melalui proses tersebut.
 
@@ -95,11 +88,3 @@ Ya, Aspose.Slides untuk .NET menawarkan berbagai fitur untuk bekerja dengan pres
 
 ### 5. Di mana saya dapat menemukan dukungan tambahan atau mengajukan pertanyaan terkait Aspose.Slides untuk .NET?
 Anda dapat mengunjungi [Forum Dukungan Aspose.Slides untuk .NET](https://forum.aspose.com/) untuk mencari bantuan, mengajukan pertanyaan, atau berbagi pengalaman dengan komunitas Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

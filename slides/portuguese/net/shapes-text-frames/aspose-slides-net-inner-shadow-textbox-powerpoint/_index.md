@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar uma caixa de texto com sombra interna usando Aspose.Slides para .NET
 
 ## Introdução
@@ -174,11 +169,3 @@ Você aprendeu a adicionar uma caixa de texto com efeito de sombra interna usand
 - **Fórum de Suporte**: [Suporte para Slides Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará no caminho certo para criar apresentações impressionantes com efeitos visuais aprimorados usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

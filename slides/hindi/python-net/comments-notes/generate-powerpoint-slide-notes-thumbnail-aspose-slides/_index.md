@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके स्लाइड नोट्स से थंबनेल कैसे बनाएं
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [Aspose.Slides का निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [Aspose.Slides के लिए अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

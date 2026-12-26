@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PDF エクスポートのインク制御をマスターする
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Slides for Python のインクコントロールをマスターするこ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらの機能を試して、Aspose.Slides for Python が提供するさらなる機能を探求してみてください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

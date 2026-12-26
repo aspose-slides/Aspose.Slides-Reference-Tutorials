@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة صف أو عمود في جدول PowerPoint باستخدام Java
 
 ## مقدمة
@@ -82,11 +76,3 @@ pres.save(dataDir + "ModifiedTablePresentation.pptx", SaveFormat.Pptx);
 نعم، يتم استخدام Aspose.Slides على نطاق واسع في بيئات المؤسسات لأتمتة مهام PowerPoint نظرًا لميزاته القوية وأدائه.
 ### هل يمكنني تجربة Aspose.Slides قبل الشراء؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

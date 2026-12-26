@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'intégration de données PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels d'intégration de données vous expliquent comment créer des présentations pilotées par les données avec Aspose.Slides dans .NET. Ces guides détaillés expliquent comment se connecter à différentes sources de données, implémenter la génération dynamique de graphiques, créer des tables liées aux données et renseigner automatiquement le contenu des présentations. Chaque tutoriel inclut des exemples pratiques de code C# pour des scénarios d'intégration de données courants, vous aidant à créer des applications capables de transformer les données métier en présentations visuelles percutantes avec un minimum d'effort manuel.
@@ -35,11 +30,3 @@ Apprenez à améliorer vos présentations avec Aspose.Slides .NET. Ajoutez des h
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

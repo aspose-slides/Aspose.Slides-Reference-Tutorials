@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل إلى رسوم متحركة في شرائح Java
-
 
 # مقدمة لتحويل الشرائح إلى رسوم متحركة باستخدام Aspose.Slides لـ Java
 
@@ -138,12 +131,3 @@ try {
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك العثور على وثائق وموارد موسعة لـ Aspose.Slides for Java على [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) صفحة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

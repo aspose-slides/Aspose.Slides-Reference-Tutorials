@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mester prezentációs diák az Aspose.Slides for .NET segítségével
 
 ## Prezentációs diák létrehozása és konfigurálása az Aspose.Slides for .NET segítségével
@@ -185,11 +180,3 @@ Mi a következő lépés? Próbálja meg kibővíteni ezt a funkciót összetett
 - **[Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)**
 
 Ragadd magadhoz az Aspose.Slides for .NET erejét, és alakítsd át a prezentációk készítésének módját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

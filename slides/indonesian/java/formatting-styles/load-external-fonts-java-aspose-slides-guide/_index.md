@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Font Eksternal di Java Menggunakan Aspose.Slides: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Saat bekerja dengan sumber daya eksternal seperti font, pertimbangkan:
 
 ## Kesimpulan
 Anda kini telah mempelajari cara memuat font eksternal ke Aspose.Slides untuk Java, yang akan meningkatkan daya tarik visual presentasi Anda. Dengan mengikuti langkah-langkah ini, Anda dapat mengintegrasikan jenis huruf kustom dengan mudah, yang akan menambahkan sentuhan profesional ke dokumen Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

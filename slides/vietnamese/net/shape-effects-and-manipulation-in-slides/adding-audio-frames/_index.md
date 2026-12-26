@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm khung âm thanh vào slide thuyết trình bằng Aspose.Slides
 
 ## Giới thiệu
@@ -71,11 +65,3 @@ Có, bạn có thể khám phá các tính năng của Aspose.Slides cho .NET b�
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để tìm kiếm sự hỗ trợ và tham gia vào cộng đồng.
 ### Làm thế nào để mua Aspose.Slides cho .NET?
 Bạn có thể mua thư viện từ [Cửa hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

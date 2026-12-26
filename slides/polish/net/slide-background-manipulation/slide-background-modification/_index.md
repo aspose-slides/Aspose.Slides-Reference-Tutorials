@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikacja tła slajdu w Aspose.Slides
-
 
 Jeśli chodzi o tworzenie wizualnie wciągających prezentacji, tło odgrywa kluczową rolę. Aspose.Slides dla .NET umożliwia łatwe dostosowywanie tła slajdów. W tym samouczku pokażemy, jak modyfikować tła slajdów za pomocą Aspose.Slides dla .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides dla .NET oferuje szeroki zakres funkcji, w tym tworzenie slajdów,
 ### 5. Czy mogę dostosować tła wielu slajdów w prezentacji?
 
 Tak, możesz modyfikować tła slajdów dla dowolnego slajdu w prezentacji za pomocą Aspose.Slides dla .NET. Po prostu wybierz slajd, który chcesz dostosować i wykonaj te same kroki, które opisano w tym samouczku.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Node Anak di SmartArt menggunakan Java
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Anda dapat memperoleh lisensi sementara dari [Di Sini](https://purchase.aspose.c
 Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/java/).
 ### Apa IDE terbaik untuk pengembangan dengan Aspose.Slides untuk Java?
 IntelliJ IDEA dan Eclipse adalah IDE populer yang bekerja dengan baik dengan Aspose.Slides untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

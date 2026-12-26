@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa interaktiva zoomramar i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -191,11 +186,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar zoombi
 - **Gratis provperiod**: [Få en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides) - Sök hjälp och dela med dig av dina erfarenheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

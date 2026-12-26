@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování tvarů v PowerPointu
 
 ## Zavedení
@@ -65,11 +59,3 @@ Jakmile jsou tvary naklonovány a přidány na snímek, můžete podle potřeby 
 Ano, pomocí Aspose.Slides pro Javu můžete klonovat snímky, text, obrázky a další prvky v prezentaci PowerPoint.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro Javu z [webové stránky](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

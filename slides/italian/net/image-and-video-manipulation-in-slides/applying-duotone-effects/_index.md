@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare gli effetti duotone in Aspose.Slides per .NET
 
 ## Introduzione
@@ -89,11 +83,3 @@ Sì, Aspose.Slides viene aggiornato regolarmente per garantire la compatibilità
 Assolutamente sì. Esplora la documentazione di Aspose.Slides per opzioni di personalizzazione avanzate.
 ### Esiste una versione di prova disponibile per Aspose.Slides?
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

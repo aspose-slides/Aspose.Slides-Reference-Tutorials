@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos incrustados de objetos OLE de PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -177,11 +172,3 @@ R: Si bien hay una prueba gratuita disponible, el uso a largo plazo requiere la 
 - **Soporte y comunidad**:Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/slides/11). 
 
 Embárcate hoy en tu viaje para desbloquear todo el potencial de las presentaciones con Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

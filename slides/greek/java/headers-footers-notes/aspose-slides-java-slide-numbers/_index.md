@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Java: Ορισμός και Λήψη Αριθμών Διαφανειών
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ presentation.save(dataDir + "Set_Slide_Number_out.pptx", com.aspose.slides.SaveF
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε άρτια εξοπλισμένοι για να χειρίζεστε την αρίθμηση διαφανειών στις εφαρμογές Java χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

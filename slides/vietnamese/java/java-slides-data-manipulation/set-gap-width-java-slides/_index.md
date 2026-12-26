@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập độ rộng khoảng cách trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Độ rộng Khoảng cách trong Aspose.Slides cho Java
 
@@ -166,11 +159,3 @@ Có, Aspose.Slides for Java cung cấp khả năng tùy chỉnh biểu đồ m�
 ### Tôi có thể tìm thêm tài liệu và nguồn lực ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và các tài nguyên bổ sung về Aspose.Slides cho Java trên [Trang web Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

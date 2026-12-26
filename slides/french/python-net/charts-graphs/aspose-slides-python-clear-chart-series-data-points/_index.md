@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effacer les points de données des séries de graphiques dans PowerPoint avec Aspose.Slides Python
 
 ## Introduction
@@ -170,11 +165,3 @@ Prêt à passer à l'étape suivante ? Adoptez cette solution et commencez à o
 - [Accès d'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

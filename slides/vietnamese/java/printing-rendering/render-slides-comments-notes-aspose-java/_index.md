@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết xuất slide có chú thích và ghi chú trong Java bằng Aspose.Slides
 ## Giới thiệu
 Việc kết xuất slide với các bình luận và ghi chú là rất quan trọng để nâng cao bài thuyết trình. Aspose.Slides for Java cho phép bạn trực quan hóa mọi khía cạnh của bài thuyết trình, đảm bảo không bỏ sót bất kỳ phản hồi hoặc thông tin quan trọng nào. Cho dù đang chuẩn bị báo cáo hay xem xét phản hồi của nhóm, việc tích hợp các bình luận và ghi chú trực tiếp vào bản kết xuất slide có thể hợp lý hóa quy trình của bạn.
@@ -132,11 +127,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách hiển thị 
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Giấy phép mua và dùng thử:** Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy) hoặc bắt đầu với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/java/).
 - **Diễn đàn hỗ trợ:** Đối với các câu hỏi, hãy kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

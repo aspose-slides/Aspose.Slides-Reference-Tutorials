@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق النص داخل صف الجدول في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -93,11 +87,3 @@ if (presentation != null) presentation.dispose();
 نعم يمكنك شراء الترخيص من [صفحة الشراء](https://purchase.aspose.com/buy).
 ### ما هي تنسيقات الملفات التي يدعمها Aspose.Slides for Java؟
 يدعم Aspose.Slides for Java مجموعة متنوعة من التنسيقات بما في ذلك PPT وPPTX وODP والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

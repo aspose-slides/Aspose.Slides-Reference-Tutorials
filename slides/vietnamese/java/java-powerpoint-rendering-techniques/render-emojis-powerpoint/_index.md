@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị biểu tượng cảm xúc trong PowerPoint
 
 ## Giới thiệu
@@ -60,11 +54,3 @@ Có, bạn có thể tùy chỉnh kích thước, vị trí và các thuộc tí
 Có, Aspose.Slides for Java tương thích với mọi phiên bản PowerPoint, đảm bảo hiển thị biểu tượng cảm xúc liền mạch trên nhiều nền tảng khác nhau.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides cho Java từ [trang web](https://releases.aspose.com/) để khám phá các tính năng của sản phẩm trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

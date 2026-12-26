@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bilder och multimediahandledningar för Aspose.Slides Python
 
 Våra handledningar om bilder och multimedia visar hur man förbättrar PowerPoint-presentationer med Aspose.Slides i Python. Dessa steg-för-steg-guider täcker hur man infogar och formaterar bilder, lägger till ljud- och videoinnehåll, hanterar mediekomprimering och styr uppspelningsinställningar programmatiskt. Varje handledning innehåller kompletta Python-kodexempel för vanliga medieintegrationsscenarier, vilket hjälper dig att bygga engagerande presentationer som effektivt kombinerar visuella element med rikt multimediainnehåll.
@@ -122,11 +117,3 @@ Lär dig hur du smidigt kan trimma och bädda in videor i PowerPoint-presentatio
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

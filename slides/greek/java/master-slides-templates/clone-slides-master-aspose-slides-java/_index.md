@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κλωνοποίηση διαφανειών PowerPoint και κύριων διατάξεων χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -32,7 +27,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
 - **Aspose.Slides για Java** έκδοση 25.4 ή νεότερη.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Βεβαιωθείτε ότι έχετε ρυθμίσει είτε το Maven είτε το Gradle ή να είστε έτοιμοι να κατεβάσετε απευθείας το JAR.
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τις δυνατότητες των εφαρμογών Java χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

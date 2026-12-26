@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание фигуры SmartArt в PowerPoint с использованием Java
 
 ## Введение
@@ -71,11 +65,3 @@ pres.save(dataDir + "SimpleSmartArt_out.pptx", SaveFormat.Pptx);
 ### Могу ли я попробовать Aspose.Slides для Java перед покупкой?
 Конечно! Вы можете изучить возможности Aspose.Slides для Java, загрузив бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
 Создавайте динамические презентации PowerPoint с помощью Java с Aspose.Slides. Узнайте, как программно добавлять фигуры SmartArt для улучшения визуальных эффектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

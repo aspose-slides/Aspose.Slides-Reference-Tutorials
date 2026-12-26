@@ -5,11 +5,6 @@ weight: 10
 url: "/net/formatting-styles/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Formatting and Styling Tutorials for Aspose.Slides .NET
 
 Learn how to create professionally styled PowerPoint presentations with our Aspose.Slides .NET formatting tutorials. These comprehensive guides demonstrate how to apply and manage presentation themes, work with color schemes, implement consistent styling, and control layout elements programmatically. Each tutorial includes practical C# code examples that show how to create visually appealing slides with consistent formatting that enhances information presentation and maintains brand identity.
@@ -77,11 +72,3 @@ Learn how to programmatically access and modify slide backgrounds in PowerPoint 
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

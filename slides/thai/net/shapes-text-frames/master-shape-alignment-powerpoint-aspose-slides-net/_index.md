@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดตำแหน่งรูปร่างใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีที่มีให้ [สถานที่ปล่อยตัว](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวผ่าน [หน้าใบอนุญาต](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Implementace manipulace se snímky
 
 ## Zavedení
@@ -33,7 +28,6 @@ Než se ponoříme do kódování, pojďme si probrat, co potřebujete k nastave
 ### Požadované knihovny a verze
 - **Aspose.Slides pro Javu**Ujistěte se, že máte verzi 25.4 nebo novější, kompatibilní s JDK16.
   
-
 ### Požadavky na nastavení prostředí
 - Na počítači byste měli mít nainstalovanou sadu pro vývojáře Java (JDK) (nejlépe JDK16, aby odpovídala požadavkům knihovny).
 - Integrované vývojové prostředí (IDE), jako je IntelliJ IDEA nebo Eclipse, může být prospěšné.
@@ -193,12 +187,3 @@ V tomto tutoriálu jsme prozkoumali základy nastavení Aspose.Slides pro Javu a
 - [Stáhnout](https://releases.aspose.com/slides/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

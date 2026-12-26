@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Diagrammanpassung in Aspose.Slides
-
 
 Die Erstellung optisch ansprechender und informativer Diagramme ist in vielen Anwendungen ein wesentlicher Bestandteil der Datenpräsentation. Aspose.Slides für .NET bietet leistungsstarke Tools zur Diagrammanpassung, mit denen Sie jeden Aspekt Ihrer Diagramme optimieren können. In diesem Tutorial erkunden wir erweiterte Techniken zur Diagrammanpassung mit Aspose.Slides für .NET.
 
@@ -312,11 +305,3 @@ Ja, Aspose.Slides für .NET bietet Optionen zum Exportieren Ihrer Präsentation 
 
 ### Wo finde ich weitere Tutorials und Beispiele für Aspose.Slides für .NET?
 Sie finden eine Fülle von Tutorials, Codebeispielen und Dokumentationen auf Aspose.Slides [Webseite](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

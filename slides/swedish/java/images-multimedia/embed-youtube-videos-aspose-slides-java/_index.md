@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in YouTube-videor i PowerPoint med Aspose.Slides för Java
 
 I dagens digitala tidsålder kan införlivandet av multimediaelement som videor i presentationer avsevärt öka publikens engagemang och förståelse. Om du vill integrera YouTube-videor sömlöst i dina PowerPoint-bilder med Aspose.Slides för Java är den här omfattande handledningen utformad specifikt för dig.
@@ -158,11 +153,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man bäddar in Yo
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/java/)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att förbättra dina presentationer med dynamiskt videoinnehåll med hjälp av Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

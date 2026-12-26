@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover hiperlinks de uma apresentação do PowerPoint usando Aspose.Slides Java
 
 ## Introdução
@@ -169,11 +164,3 @@ R5: Sim, você pode percorrer diretórios e aplicar a mesma lógica a cada arqui
 - **Fórum de suporte:** Participe de discussões e obtenha ajuda em [Fóruns Aspose](https://forum.aspose.com/c/slides/11).
 
 Implementar o Aspose.Slides para gerenciar arquivos do PowerPoint pode aprimorar significativamente suas capacidades de gerenciamento de documentos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

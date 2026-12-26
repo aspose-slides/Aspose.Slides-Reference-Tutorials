@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ आसानी से PowerPoint स्लाइड थंबनेल बनाएं
 
 ## परिचय
@@ -173,11 +168,3 @@ A4: थंबनेल को विभिन्न छवि प्रारू
 - **खरीदना**: लाइसेंसिंग आवश्यकताओं के लिए, यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: यहां पर परीक्षण विकल्प खोजें [एस्पोज रिलीज](https://releases.aspose.com/slides/net/) और के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: प्रश्नों के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

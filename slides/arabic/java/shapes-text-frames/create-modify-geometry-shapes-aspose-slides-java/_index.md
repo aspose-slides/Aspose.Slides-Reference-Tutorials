@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان الأشكال الهندسية في جافا باستخدام Aspose.Slides
 ## مقدمة
 يُعد إنشاء عروض PowerPoint التقديمية وتعديلها برمجيًا ميزةً فعّالة، خاصةً عند أتمتة إنشاء العروض التقديمية أو تخصيص الشرائح. مع Aspose.Slides لجافا، تُصبح إضافة الأشكال المعقدة سلسة وفعالة. يرشدك هذا البرنامج التعليمي خلال عملية إضافة الأشكال الهندسية وتعديلها في تطبيقات جافا.
@@ -130,11 +125,3 @@ core pres.save("YOUR_OUTPUT_DIRECTORY/GeometryShapeAddSegment.pptx", SaveFormat.
 **5. أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Slides لـ Java؟**
 يزور [وثائق Aspose](https://reference.aspose.com/slides/java/) للحصول على أدلة شاملة ورمز العينة.
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

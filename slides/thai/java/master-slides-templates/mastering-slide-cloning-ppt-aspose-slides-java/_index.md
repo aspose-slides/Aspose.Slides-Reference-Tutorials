@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การโคลนสไลด์ในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 คุณกำลังมองหาวิธีเพิ่มประสิทธิภาพการทำซ้ำสไลด์ในงานนำเสนอ PowerPoint ของคุณหรือไม่ คู่มือนี้จะแนะนำโซลูชันอันทรงพลังที่ใช้ Aspose.Slides สำหรับ Java ช่วยให้คุณโคลนสไลด์ด้วยโปรแกรมและประหยัดเวลา ค้นพบวิธีการทำให้กระบวนการนี้เป็นอัตโนมัติอย่างมีประสิทธิภาพ
@@ -128,11 +123,3 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 - ทดลองใช้งานฟรี: [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/slides/java/)
 - ใบอนุญาตชั่วคราว: [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

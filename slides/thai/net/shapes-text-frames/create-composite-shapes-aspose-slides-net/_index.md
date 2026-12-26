@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปทรงผสมใน .NET โดยใช้ Aspose.Slides
 ## การแนะนำ
 การออกแบบงานนำเสนอที่ซับซ้อนมักต้องรวมรูปทรงเรขาคณิตหลาย ๆ รูปเข้าด้วยกันเพื่อให้เป็นดีไซน์ที่เชื่อมโยงกัน ด้วย Aspose.Slides สำหรับ .NET การสร้างรูปทรงที่กำหนดเองแบบผสมผสานจะกลายเป็นเรื่องง่าย ไลบรารีที่มีคุณลักษณะมากมายนี้ช่วยให้คุณรวมเส้นทางเรขาคณิตต่าง ๆ เข้าด้วยกันได้อย่างราบรื่น เหมาะอย่างยิ่งสำหรับการสร้างสไลด์ที่สะดุดตาสำหรับการนำเสนอทางธุรกิจหรือทางวิชาการ
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 สนุกกับการเขียนโค้ด และหวังว่าการนำเสนอของคุณจะเป็นแบบไดนามิกและน่าสนใจเท่ากับแนวคิดของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

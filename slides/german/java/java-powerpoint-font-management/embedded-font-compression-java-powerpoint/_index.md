@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Schriftartkomprimierung in Java PowerPoint
 
 ## Einführung
@@ -72,11 +66,3 @@ Ja, Sie können auf eine kostenlose Testversion von Aspose.Slides über die bere
 Sicher! Sie können Unterstützung von der Aspose.Slides-Community über das dedizierte [Forum](https://forum.aspose.com/c/slides/11) oder erwägen Sie den Erwerb einer vorübergehenden Lizenz für vorrangige Unterstützung.
 ### Wie kann ich eine lizenzierte Version von Aspose.Slides für Java erwerben?
 Sie können eine lizenzierte Version von Aspose.Slides für Java von der Website mit dem bereitgestellten erwerben [Kauflink](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

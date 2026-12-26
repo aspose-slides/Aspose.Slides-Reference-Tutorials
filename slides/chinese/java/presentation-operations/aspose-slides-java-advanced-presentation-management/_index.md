@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：高级演示和文本管理技术
 
 ## 介绍
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **参数和方法目的：** 这 `SaveFormat` 枚举指定保存演示文稿的格式，例如 PPTX 或 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

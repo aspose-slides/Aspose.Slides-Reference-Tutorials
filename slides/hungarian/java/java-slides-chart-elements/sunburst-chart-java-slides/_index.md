@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunburst diagram Java diákban
-
 
 ## Bevezetés a Sunburst diagramba Java diákban az Aspose.Slides segítségével
 
@@ -176,11 +169,3 @@ Ha elemleírásokat szeretne hozzáadni a Napkitörés diagramhoz, beállíthatj
 ### Lehetséges interaktív Sunburst diagramokat létrehozni hiperhivatkozásokkal?
 
 Igen, létrehozhat interaktív Sunburst diagramokat hiperhivatkozásokkal, ha hiperhivatkozásokat ad hozzá bizonyos diagramelemekhez vagy szegmensekhez. A hiperhivatkozások hozzáadásáról az Aspose.Slides dokumentációjában talál részleteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

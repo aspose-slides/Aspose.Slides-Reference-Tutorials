@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint に画像で塗りつぶされた四角形を追加する方法
 視覚的に魅力的なPowerPointプレゼンテーションを作成することは、今日のデジタル環境において不可欠です。聴衆の注目を集めることが、メッセージの効果を大きく左右するからです。ビジネスミーティングや教育講演の準備をする場合でも、画像で塗りつぶされた図形などのグラフィックをスライドに追加することで、より魅力的で記憶に残るプレゼンテーションを作成できます。このチュートリアルでは、Aspose.Slides for .NETを使用して、画像で塗りつぶされた長方形を追加する方法を説明します。
 
@@ -136,11 +131,3 @@ Aspose.Slides for .NET を使って、画像で埋め尽くされた長方形を
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/net/)
 
 さらにサポートが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

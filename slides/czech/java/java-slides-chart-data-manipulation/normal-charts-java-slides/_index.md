@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normální grafy v Javě Slides
-
 
 ## Úvod do normálních grafů v Javě – Slidy
 
@@ -248,11 +241,3 @@ Název grafu můžete dále přizpůsobit úpravou vlastností `chart.getChartTi
 ### Jak uložím graf do jiného formátu souboru?
 
 Chcete-li graf uložit do jiného formátu souboru, změňte `SaveFormat` parametr v `pres.save()` metodu do požadovaného formátu (např. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

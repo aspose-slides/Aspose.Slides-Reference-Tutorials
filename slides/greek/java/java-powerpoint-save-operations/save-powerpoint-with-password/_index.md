@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PowerPoint με κωδικό πρόσβασης
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ pres.save(dataDir + "SaveWithPassword_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το Aspose [δικτυακός τόπος](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Slides;
 Μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides για τεχνική βοήθεια από την κοινότητα και το προσωπικό υποστήριξης της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

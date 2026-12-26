@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Sunum Oluşturma İşlemini Otomatikleştirin
 
 ## giriiş
@@ -191,11 +186,3 @@ Sonraki adımlar arasında farklı şablonlar ve veri kümeleriyle denemeler yap
    - Geliştiricilerin Microsoft Office'i yüklemeye ihtiyaç duymadan PowerPoint sunumlarıyla programlı bir şekilde çalışmasını sağlayan bir kütüphane.
 2. **Aspose.Slides için lisans nasıl alabilirim?**
    - Ziyaret etmek [aspose.com'u satın al](https://purchase.aspose.com/buy) Deneme lisansı satın alma veya talep etme hakkında daha fazla bilgi edinmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

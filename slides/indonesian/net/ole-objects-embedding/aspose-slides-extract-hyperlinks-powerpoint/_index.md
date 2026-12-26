@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekstraksi Hyperlink di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 Temukan teknik untuk mengekstrak URL tampilan (palsu) dan hyperlink asli yang disematkan dalam slide PowerPoint menggunakan Aspose.Slides for .NET dengan mudah. Tutorial ini adalah panduan definitif Anda untuk menguasai ekstraksi hyperlink, meningkatkan otomatisasi dokumen, dan meningkatkan akurasi data.
@@ -169,11 +164,3 @@ Anda telah mempelajari cara menyiapkan Aspose.Slides, mengekstrak hyperlink pals
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini menyediakan pendekatan terstruktur untuk menguasai ekstraksi hyperlink dalam file PowerPoint menggunakan Aspose.Slides untuk .NET, memungkinkan Anda menangani tugas otomatisasi dokumen yang kompleks secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

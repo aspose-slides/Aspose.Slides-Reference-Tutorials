@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление линий в форме стрелок к слайдам презентации с помощью Aspose.Slides
 
 ## Введение
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 Да, вы можете попробовать Aspose.Slides с бесплатной пробной версией. Загрузить [здесь](https://releases.aspose.com/).
 ### Как я могу получить поддержку по Aspose.Slides?
 Посетите сообщество [форум](https://forum.aspose.com/c/slides/11) для любой помощи или вопросов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

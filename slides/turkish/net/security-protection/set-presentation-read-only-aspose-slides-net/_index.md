@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Bir Sunumu Salt Okunur Moduna Ayarlama
 
 ## giriiş
@@ -142,11 +137,3 @@ Daha fazlasına hazır mısınız? Aspose.Slides ile diğer koruma ayarlarını 
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu adımları ve kaynakları anlayarak, Aspose.Slides for .NET ile sunum güvenliğini etkili bir şekilde yönetmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

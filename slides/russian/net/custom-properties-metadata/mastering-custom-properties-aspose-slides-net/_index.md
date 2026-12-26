@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение пользовательских свойств документа в Aspose.Slides для .NET: подробное руководство
 
 ## Введение
@@ -175,11 +170,3 @@ presentation.Dispose();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим всеобъемлющим руководством вы будете хорошо подготовлены к освоению пользовательских свойств документа в Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

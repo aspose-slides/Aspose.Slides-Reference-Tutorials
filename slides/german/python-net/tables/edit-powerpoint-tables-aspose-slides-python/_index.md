@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie eine Zeile und Spalte aus einer PowerPoint-Tabelle mit Aspose.Slides in Python
 
 ## Einführung
@@ -165,11 +160,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für Python bestimmte Zeilen un
 - **Support-Forum**: Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 Beginnen Sie noch heute mit der Automatisierung der Bearbeitung von PowerPoint-Präsentationen, indem Sie Aspose.Slides für Python nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

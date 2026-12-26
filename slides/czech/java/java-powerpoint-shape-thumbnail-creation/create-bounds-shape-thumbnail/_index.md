@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit miniaturu tvaru ohraničení
 
 ## Zavedení
@@ -65,11 +59,3 @@ Ano, vlastnosti miniaturních obrázků, jako je velikost a kvalita, můžete up
 Ano, Aspose.Slides pro Javu poskytuje rozsáhlé funkce pro práci s prezentacemi v PowerPointu, včetně manipulace se snímky, extrakce textu a generování grafů.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

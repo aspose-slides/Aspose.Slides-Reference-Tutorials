@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل الصور الملونة إلى صيغة TIFF بالأبيض والأسود باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -148,11 +143,3 @@ using (Presentation presentation = new Presentation(presentationName))
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides لـ .NET، وافتح إمكانيات معالجة الصور القوية لتطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

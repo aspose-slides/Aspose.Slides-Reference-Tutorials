@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Özel Yazı Tipi Ayarlarıyla Bir PowerPoint Sunumu Nasıl Yüklenir
 
 ## giriiş
@@ -172,11 +167,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak özel yazı tipi ay
 - **Ücretsiz Deneme**: [30 Günlük Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استنساخ الشرائح في عروض PowerPoint باستخدام Aspose.Slides لـ Java
 
 هل ترغب في تبسيط عملية نسخ الشرائح في عروض PowerPoint التقديمية؟ يقدم هذا الدليل حلاً فعالاً باستخدام Aspose.Slides لجافا، مما يتيح لك نسخ الشرائح برمجيًا وتوفير الوقت. اكتشف كيفية أتمتة هذه العملية بكفاءة.
@@ -128,11 +123,3 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 - نسخة تجريبية مجانية: [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/slides/java/)
 - رخصة مؤقتة: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

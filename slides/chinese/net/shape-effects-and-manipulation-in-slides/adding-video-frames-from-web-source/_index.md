@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 嵌入视频帧教程
 
 ## 介绍
@@ -83,11 +77,3 @@ Aspose.Slides 定期更新以保持与最新 .NET 框架的兼容性。
 是的，您可以通过在幻灯片中添加额外的视频帧来嵌入多个视频。
 ### 在哪里可以找到与 Aspose.Slides 相关的查询支持？
 访问 [Aspose.Slides 论坛](https://forum.aspose.com/c/slides/11) 以获得社区支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

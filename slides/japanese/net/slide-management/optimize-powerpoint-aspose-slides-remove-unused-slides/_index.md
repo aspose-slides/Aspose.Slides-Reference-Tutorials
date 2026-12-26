@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で使用されていないマスター スライドとレイアウト スライドを削除する方法
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **サポートフォーラム:** [コミュニティに参加する](https://forum.aspose.com/c/slides/11)
 
 PowerPoint プレゼンテーションを最適化する準備はできていますか? 今すぐ Aspose.Slides for .NET でこれらのソリューションを実装してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

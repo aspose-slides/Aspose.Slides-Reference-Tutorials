@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy adresářů a prezentací s Aspose.Slides v Javě
 
 Vítejte v komplexním průvodci, jak efektivně využít sílu Aspose.Slides pro Javu k správě adresářů a vytváření dynamických prezentací. Tento tutoriál je ideální, pokud chcete do svých aplikací v Javě integrovat pokročilé funkce pro tvorbu prezentací.
@@ -175,11 +170,3 @@ Nyní jste se naučili, jak efektivně spravovat adresáře a vytvářet dynamic
 - **Stáhnout Aspose.Slides:** [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Licence k zakoupení:** [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/java/) | [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

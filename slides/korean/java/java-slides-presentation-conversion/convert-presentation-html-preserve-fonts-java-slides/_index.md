@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 원본 글꼴을 유지하면서 프레젠테이션을 HTML로 변환
-
 
 ## Java Slides에서 원본 글꼴을 유지하면서 프레젠테이션을 HTML로 변환하는 방법 소개
 
@@ -119,11 +112,3 @@ Aspose.Slides for Java는 Aspose 웹사이트에서 다운로드할 수 있습�
 ### HTML 출력을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 합니까?
 
 당신은 탐험할 수 있습니다 `HtmlOptions` HTML 출력의 다양한 측면(슬라이드 크기, 이미지 품질 등)을 사용자 정의할 수 있는 클래스입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

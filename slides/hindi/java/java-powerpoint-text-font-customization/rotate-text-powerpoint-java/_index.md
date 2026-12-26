@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट में टेक्स्ट घुमाएँ
 
 ## परिचय
@@ -83,11 +77,3 @@ presentation.save(dataDir + "RotateText_out.pptx", SaveFormat.Pptx);
 विस्तृत दस्तावेज़ीकरण के लिए, यहां जाएं [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/). आप समुदाय से भी सहायता प्राप्त कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### मैं Aspose.Slides के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/) Aspose.Slides का बिना किसी सीमा के मूल्यांकन करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare font personalizzati in Aspose.Slides per Java: una guida completa
 
 ## Introduzione
@@ -166,11 +161,3 @@ Come passo successivo, potresti sperimentare diverse combinazioni di font per sc
 - Prova gratuita: [Prova gratuita di Aspose Slides per Java](https://releases.aspose.com/slides/java/)
 - Licenza temporanea: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

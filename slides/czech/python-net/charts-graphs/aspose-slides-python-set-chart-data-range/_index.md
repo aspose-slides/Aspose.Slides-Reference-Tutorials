@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit rozsah dat grafu v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -192,11 +187,3 @@ Jste připraveni k implementaci? Pusťte se do toho a začněte transformovat sv
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí Aspose.Slides ještě dnes a vylepšete své prezentace v PowerPointu pomocí dynamické integrace dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

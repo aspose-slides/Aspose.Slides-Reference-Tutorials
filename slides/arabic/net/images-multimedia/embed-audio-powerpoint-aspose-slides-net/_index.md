@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين الصوت في شرائح PowerPoint باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -176,11 +171,3 @@ audioFrame.Volume = AudioVolumeMode.Low;
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لاستخدام Aspose.Slides لـ .NET في مشاريعك وإنشاء عروض PowerPoint غامرة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

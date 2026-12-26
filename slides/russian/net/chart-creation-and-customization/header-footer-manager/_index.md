@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление верхним и нижним колонтитулами в слайдах
-
 
 # Создание динамических верхних и нижних колонтитулов в Aspose.Slides для .NET
 
@@ -139,11 +132,3 @@ A4: Временные лицензии можно получить [здесь]
 
 ### В5: Существует ли сообщество или форум поддержки Aspose.Slides для .NET?
 A5: Да, вы можете посетить форум поддержки Aspose.Slides for .NET. [здесь](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

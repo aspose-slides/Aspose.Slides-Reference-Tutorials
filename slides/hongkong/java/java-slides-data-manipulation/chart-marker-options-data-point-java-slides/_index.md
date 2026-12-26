@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中資料點上的圖表標記選項
-
 
 ## Java 投影片中資料點上的圖表標記選項介紹
 
@@ -162,11 +155,3 @@ pres.save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 ### 在哪裡可以存取 Aspose.Slides for Java 文件和下載？
 
 您可以在以下位置找到文檔 [這裡](https://reference.aspose.com/slides/java/) 並下載庫 [這裡](https://releases。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

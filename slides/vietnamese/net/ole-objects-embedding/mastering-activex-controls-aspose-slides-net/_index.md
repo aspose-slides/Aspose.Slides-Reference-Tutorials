@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các điều khiển ActiveX trong PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 
 1. **Aspose.Slides dành cho .NET là gì?**
    Aspose.Slides for .NET là một thư viện cho phép các nhà phát triển tạo, chỉnh sửa và thao tác các bài thuyết trình PowerPoint theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

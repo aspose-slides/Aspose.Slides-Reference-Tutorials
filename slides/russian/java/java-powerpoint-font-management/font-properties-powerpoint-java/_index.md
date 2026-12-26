@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства шрифта в PowerPoint с Java
 
 ## Введение
@@ -89,11 +83,3 @@ pres.save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
 ### Где я могу найти дополнительную поддержку и ресурсы по Aspose.Slides для Java?
 Вы можете посетить форум Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11) для поддержки и документации [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

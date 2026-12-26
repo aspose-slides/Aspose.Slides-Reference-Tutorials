@@ -113,10 +113,6 @@ url: /pl/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres słupkowy grupowany w PowerPoint przy użyciu Aspose.Slides for Java
 
 Tworzenie wykresu słupkowego grupowanego w pliku PowerPoint kiedyś wymagało żmudnego manipulowania XML lub pełnej instalacji Office. Dzięki **Aspose.Slides for Java** możesz generować wykres programowo, dostosowywać jego dane i eksportować wizualizację w ciągu kilku sekund. Ten samouczek przeprowadzi Cię przez tworzenie prezentacji, wstawianie wykresu słupkowego grupowanego oraz odczytywanie podstawowego zakresu danych, abyś mógł go później zweryfikować lub zalogować. Aby uzyskać więcej informacji, odwiedź [strona Aspose](https://releases.aspose.com/slides/java/).
@@ -291,10 +287,3 @@ Miłego tworzenia wykresów z Aspose.Slides for Java!
 - [Mistrz manipulacji PowerPoint przy użyciu Aspose.Slides Java: Kompletny przewodnik po operacjach na prezentacjach](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Mistrz automatyzacji slajdów PowerPoint przy użyciu Aspose.Slides Java: Kompletny przewodnik po przetwarzaniu wsadowym](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Tworzenie wykresów promieniowych w Javie przy użyciu Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

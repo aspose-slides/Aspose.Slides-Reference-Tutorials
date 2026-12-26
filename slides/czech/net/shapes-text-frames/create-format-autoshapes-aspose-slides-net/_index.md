@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a formátování automatických tvarů v PowerPointu pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -186,11 +181,3 @@ V tomto tutoriálu jsme se seznámili s tím, jak vytvářet a formátovat autom
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k vytváření a úpravě automatických tvarů v prezentacích v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

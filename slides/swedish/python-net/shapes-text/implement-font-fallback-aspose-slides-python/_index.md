@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar alternativa teckensnitt i presentationer med Aspose.Slides för Python
 ## Introduktion
 När du skapar presentationer är det avgörande att se till att texten visas korrekt på olika språk och teckenuppsättningar. Detta kan vara utmanande när vissa teckensnitt inte stöder specifika Unicode-intervall. **Aspose.Slides för Python**, kan du effektivt hantera alternativa teckensnittsregler för att bibehålla dina bilders visuella integritet oavsett vilka tecken som används.
@@ -106,11 +101,3 @@ Redo att testa det? Implementera dessa steg i ditt nästa projekt och se skillna
 - [Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

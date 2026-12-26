@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come controllare le legature dei caratteri durante l'esportazione di presentazioni in HTML utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -177,11 +172,3 @@ R: Puoi utilizzare Aspose.Slides all'interno del codice backend per elaborare ed
 - **Forum di supporto**: [Comunità di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a gestire le legature dei font nelle esportazioni delle tue presentazioni utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

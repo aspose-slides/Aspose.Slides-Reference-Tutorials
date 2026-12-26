@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Grafik Yazı Tiplerini Özelleştirin
 ## Usta Sunum Tasarımı
 
@@ -140,11 +135,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki grafik yazı tipler
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Artık Aspose.Slides for .NET kullanarak PowerPoint'te grafik yazı tiplerini özelleştirme bilgisine sahip olduğunuza göre, bu becerileri uygulama ve ilgi çekici sunumlar oluşturma zamanı!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

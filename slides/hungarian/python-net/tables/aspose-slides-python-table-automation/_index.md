@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok létrehozásának automatizálása PowerPointban az Aspose.Slides for Python segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -150,11 +145,3 @@ A következő lépések közé tartozhat az Aspose.Slides további funkcióinak 
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével jó úton haladsz a táblázatkezelés elsajátításában a PowerPointban, Python használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

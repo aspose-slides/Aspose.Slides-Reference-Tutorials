@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar encabezado y pie de página en diapositivas
-
 
 # Creación de encabezados y pies de página dinámicos en Aspose.Slides para .NET
 
@@ -139,11 +132,3 @@ A4: Se pueden obtener licencias temporales [aquí](https://purchase.aspose.com/t
 
 ### P5: ¿Existe una comunidad o un foro de soporte para Aspose.Slides para .NET?
 A5: Sí, puedes visitar el foro de soporte de Aspose.Slides para .NET [aquí](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

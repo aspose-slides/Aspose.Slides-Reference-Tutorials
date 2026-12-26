@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションを強化 - Aspose.Slides で四角形をフォーマットする
 
 ## 導入
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 はい、無料トライアルにアクセスできます [ここ](https://releases。aspose.com/).
 ### Q5: Aspose.Slides for .NET はどこで購入できますか?
 Aspose.Slides for .NETを購入できます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

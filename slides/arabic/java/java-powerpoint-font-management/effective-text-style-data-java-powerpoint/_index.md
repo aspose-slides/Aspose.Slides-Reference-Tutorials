@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # بيانات أنماط النص الفعالة في Java PowerPoint
 
 ## مقدمة
@@ -84,11 +78,3 @@ try {
 نعم، يوفر Aspose.Slides for Java واجهات برمجة تطبيقات شاملة للتعامل مع أنماط النص برمجيًا، مما يتيح إنشاء محتوى ديناميكي.
 ### أين يمكنني طلب المساعدة إذا واجهت مشكلات أثناء استخدام Aspose.Slides لـ Java؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على دعم المجتمع أو التواصل مع الفريق الفني لشركة Aspose للحصول على المساعدة المباشرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

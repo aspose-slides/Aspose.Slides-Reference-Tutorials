@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 슬라이드 애니메이션 및 레이아웃
-
 
 Java로 프레젠테이션에 생동감을 불어넣고 매력적인 슬라이드를 만들고 싶으신가요? Aspose.Slides for Java가 바로 그 해답입니다. 이 종합 가이드에서는 Java 슬라이드 애니메이션과 레이아웃을 완벽하게 활용하여 프레젠테이션을 돋보이게 하는 방법을 안내합니다.
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java를 사용하여 Java 프레젠테이션을 최적화하�
 Aspose.Slides for Java에서 시리즈 애니메이션을 활용하여 프레젠테이션을 최적화하세요. 소스 코드 예제가 포함된 단계별 가이드를 따라 매력적인 PowerPoint 애니메이션을 제작해 보세요.
 ### [Java 슬라이드에서 시리즈 요소 애니메이션 만들기](./animating-series-elements-java-slides/)
 Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드의 시리즈 요소에 애니메이션을 적용하는 방법을 알아보세요. 소스 코드가 포함된 이 포괄적인 단계별 가이드를 따라 프레젠테이션을 더욱 풍성하게 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

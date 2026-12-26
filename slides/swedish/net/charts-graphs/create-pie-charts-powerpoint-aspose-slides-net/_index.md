@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett cirkeldiagram i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ För vidare utforskning:
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen hjälper dig att förbättra dina presentationer med Aspose.Slides. Testa att implementera dessa funktioner och utforska möjligheterna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

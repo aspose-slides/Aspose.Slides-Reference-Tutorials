@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ trích xuất định dạng Bullet Fill trong PowerPoint với Aspose.Slides dành cho nhà phát triển Python
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ A4: Hoàn toàn đúng. Aspose.Slides cho phép thiết lập và cập nhật k
 
 **Câu hỏi 5: Có giới hạn số lượng slide tôi có thể xử lý bằng phương pháp này không?**
 A5: Giới hạn thực tế phụ thuộc vào bộ nhớ và hiệu suất của hệ thống, đặc biệt là đối với các bài thuyết trình có dung lượng rất lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

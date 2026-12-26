@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してスライドに図形を作成し追加する方法
 
 ## 導入
@@ -30,7 +25,6 @@
 ### 必要なライブラリと依存関係
 - **Aspose.Slides for Java** ライブラリ バージョン 25.4 以降。
   
-
 ### 環境設定要件
 - JDK 16 がマシンにインストールされています。
 
@@ -162,11 +156,3 @@ A5: 訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slide
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 ツールと知識が揃ったので、Aspose.Slides for Java を使用して動的なプレゼンテーションを作成しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

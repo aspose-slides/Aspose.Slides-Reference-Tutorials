@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accedi e modifica le proprietà personalizzate di PowerPoint con Aspose.Slides per Java
 
 ## Introduzione
@@ -175,11 +170,3 @@ Per ulteriori approfondimenti e supporto:
 - **Documentazione**: [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Acquistare**: Acquista una licenza su [Acquisto Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

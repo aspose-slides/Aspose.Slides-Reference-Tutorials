@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PowerPoint sang TIFF với Kích thước tùy chỉnh bằng Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Áp dụng các kỹ thuật này vào 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

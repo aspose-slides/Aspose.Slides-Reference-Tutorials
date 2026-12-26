@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notatki Manipulacja slajdami przy użyciu Aspose.Slides
-
 
 dzisiejszej erze cyfrowej tworzenie angażujących prezentacji jest niezbędną umiejętnością. Aspose.Slides for .NET to potężne narzędzie, które pozwala na łatwą manipulację i dostosowywanie slajdów prezentacji. W tym przewodniku krok po kroku przeprowadzimy Cię przez kilka podstawowych zadań przy użyciu Aspose.Slides for .NET. Omówimy, jak zarządzać nagłówkiem i stopką w slajdach notatek, usuwać notatki na określonych slajdach i usuwać notatki ze wszystkich slajdów.
 
@@ -173,12 +166,3 @@ Tak, możesz uzyskać tymczasową licencję do celów testowych [ten link](https
 ### Czy mogę manipulować innymi aspektami prezentacji PowerPoint za pomocą Aspose.Slides dla .NET?
 
 Tak, Aspose.Slides dla .NET oferuje szeroki zakres funkcji do manipulacji prezentacjami PowerPoint, w tym slajdy, kształty, tekst i wiele więcej. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe informacje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

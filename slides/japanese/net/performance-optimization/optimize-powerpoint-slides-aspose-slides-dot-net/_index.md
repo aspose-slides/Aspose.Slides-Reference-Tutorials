@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint スライドを最適化する
 
 ## 導入
@@ -171,11 +166,3 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET を使用してスライドのサイズを最適化する知識が身についたので、ぜひ目立つプレゼンテーションを作成してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-eigenschappenbeheer
-
 
 ## Invoering
 
@@ -46,11 +39,3 @@ Ontgrendel de kracht van Aspose.Slides voor Java. Beheer presentaties met deze t
 Leer hoe u ingebouwde eigenschappen in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Java. Verbeter uw presentaties programmatisch.
 ### [Presentatie-eigenschappen bijwerken met nieuwe sjabloon](./update-presentation-properties-new-template/)
 Leer hoe u presentatie-eigenschappen bijwerkt met Aspose.Slides voor Java. Verbeter uw Java-projecten met naadloze metadata-aanpassing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

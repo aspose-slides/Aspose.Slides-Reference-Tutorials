@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de presentaciones atractivas con marcadores de imagen en Aspose.Slides Java
 
 ## Introducción
@@ -221,11 +216,3 @@ Siguiendo estos pasos, puede crear presentaciones visualmente atractivas con gr�
 - "Creando presentaciones atractivas"
 - Marcadores de imagen en gráficos
 - "Aspose.Slides para Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

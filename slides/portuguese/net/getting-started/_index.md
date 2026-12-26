@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de introdução ao Aspose.Slides para desenvolvedores .NET
 
 Comece sua jornada com estes tutoriais essenciais do Aspose.Slides, que o guiam pela instalação, configuração de licenciamento e criação de suas primeiras apresentações do PowerPoint em .NET. Nossos guias para iniciantes demonstram como configurar seu ambiente de desenvolvimento, inicializar a biblioteca Aspose.Slides e executar operações fundamentais de apresentação. Siga estes tutoriais para dominar rapidamente o básico e se preparar para tarefas mais avançadas de automação de apresentações em seus aplicativos .NET.
@@ -41,11 +36,3 @@ Aprenda a automatizar apresentações do PowerPoint com o Aspose.Slides para .NE
 - [Baixe Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

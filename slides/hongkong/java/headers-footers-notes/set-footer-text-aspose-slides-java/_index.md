@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在簡報中實作頁尾文本
 
 在當今競爭激烈的商業環境中，製作專業的簡報至關重要。品牌頁腳可以透過提供聯絡資訊或會議記錄來增強您的簡報效果。如果您使用 Java 透過 Aspose.Slides 自動執行此過程，則設定頁腳從未如此簡單。本教學將指導您在 Aspose.Slides for Java 中實作「設定頁尾文字」功能。
@@ -184,11 +179,3 @@ A5：探索綜合 [Aspose.Slides 文檔](https://reference。aspose.com/slides/j
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 既然您已經掌握了這些知識，為什麼不今天就開始設定簡報頁腳呢？編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XAML-re konvertálás Java Slides-ben
-
 
 ## Bevezetés XAML-be konvertálás Java diákban
 
@@ -169,11 +162,3 @@ Rejtett diák exportálásához a konvertálás során állítsa be a `setExport
 ### Vannak más kimeneti formátumok is, amelyeket az Aspose.Slides támogat?
 
 Igen, az Aspose.Slides számos kimeneti formátumot támogat, beleértve a PDF-et, HTML-t, képeket és egyebeket. Ezeket a lehetőségeket az API dokumentációjában tekintheti meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

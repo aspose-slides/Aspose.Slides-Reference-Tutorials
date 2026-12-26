@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 SmartArt 상태 변경
 
 ## 소개
@@ -70,11 +64,3 @@ presentation.save(dataDir + "ChangeSmartArtState_out.pptx", SaveFormat.Pptx);
 네, Aspose.Slides는 PPTX, PPT, PDF 등 다양한 파일 형식을 지원합니다.
 ### Aspose.Slides 관련 질문에 대한 도움을 받을 수 있는 커뮤니티 포럼이 있나요?
 네, Aspose.Slides 포럼을 방문할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11) 도움과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

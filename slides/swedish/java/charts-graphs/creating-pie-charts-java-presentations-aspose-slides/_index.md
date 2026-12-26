@@ -75,11 +75,6 @@ url: /sv/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar pajdiagram i Java-presentationer med Aspose.Slides
 
 ## Introduktion
@@ -260,12 +255,3 @@ A: Integrera Aspose.Slides med en datakälla (t.ex. en SQL‑fråga) och bygg om
 - [Hur man lägger till och konfigurerar diagram i presentationer med Aspose.Slides för Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Skapa och anpassa diagram i Java-presentationer med Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Hur man skapar och konfigurerar presentationer med Aspose.Slides Java: En steg‑för‑steg‑guide](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

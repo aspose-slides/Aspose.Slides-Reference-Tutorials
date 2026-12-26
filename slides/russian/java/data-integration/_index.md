@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по интеграции данных PowerPoint для Aspose.Slides Java
 
 Наши руководства по интеграции данных покажут вам, как создавать презентации, основанные на данных, с помощью Aspose.Slides в Java. Эти подробные руководства показывают, как подключаться к различным источникам данных, внедрять динамическую генерацию диаграмм, создавать таблицы с привязкой к данным и автоматически заполнять содержимое презентации. Каждое руководство включает практические примеры кода Java для распространенных сценариев интеграции данных, помогая вам создавать приложения, которые могут преобразовывать бизнес-данные в убедительные визуальные презентации с минимальными ручными усилиями.
@@ -32,11 +27,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

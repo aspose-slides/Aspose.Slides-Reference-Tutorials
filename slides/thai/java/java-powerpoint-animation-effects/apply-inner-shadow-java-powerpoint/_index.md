@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ Inner Shadow ในการนำเสนอ PowerPoint แบบ Java
 
 ## การแนะนำ
@@ -102,11 +96,3 @@ Aspose.Slides นำเสนอรุ่นทดลองใช้งานฟ
 ใช่ คุณสามารถปรับแต่งพารามิเตอร์ต่างๆ ของเอฟเฟกต์เงา เช่น รัศมีการเบลอ ทิศทาง ระยะทาง และสี เพื่อให้เหมาะกับความต้องการของคุณได้
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

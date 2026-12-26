@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar propiedades de fuente de párrafo en PowerPoint con Java
 
 ## Introducción
@@ -121,11 +115,3 @@ Sí, cada parte de un párrafo puede tener sus propias propiedades de fuente.
 Sí, Aspose.Slides para Java admite relleno degradado para texto.
 ### ¿Qué pasa si quiero deshacer los cambios?
 Vuelva a cargar la presentación original o guarde una copia de seguridad antes de realizar cambios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

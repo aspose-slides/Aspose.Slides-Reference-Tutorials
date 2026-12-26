@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خطوط عادية إلى شرائح العرض التقديمي باستخدام Aspose.Slides
 
 ## مقدمة
@@ -75,11 +69,3 @@ pres.Save(dataDir + "LineShape1_out.pptx", SaveFormat.Pptx);
 أ: زيارة [هنا](https://purchase.aspose.com/temporary-license/) للحصول على رخص مؤقتة.
 ### س: هل تواجه مشاكل؟ أين يمكنني الحصول على الدعم؟
 أ: اطلب المساعدة بشأن [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

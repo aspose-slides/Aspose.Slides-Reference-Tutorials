@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ विशिष्ट चार्ट श्रृंखला डेटा बिंदु साफ़ करें
-
 
 Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो आपको PowerPoint प्रस्तुतियों के साथ प्रोग्रामेटिक रूप से काम करने की अनुमति देती है। इस ट्यूटोरियल में, हम आपको Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुति में विशिष्ट चार्ट श्रृंखला डेटा बिंदुओं को साफ़ करने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। इस ट्यूटोरियल के अंत तक, आप आसानी से चार्ट डेटा बिंदुओं में हेरफेर करने में सक्षम होंगे।
 
@@ -103,11 +96,3 @@ Aspose.Slides मुख्य रूप से .NET भाषाओं के �
 
 ### क्या Aspose.Slides for .NET के लिए कोई समुदाय या डेवलपर समुदाय है?
 हां, आप चर्चा, प्रश्न पूछने और अपने अनुभव साझा करने के लिए Aspose समुदाय में उनके मंच पर शामिल हो सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

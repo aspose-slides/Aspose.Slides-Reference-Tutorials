@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konfigurasi Bagan di .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -207,11 +202,3 @@ Dengan langkah-langkah ini, Anda telah mempelajari cara mengonfigurasi grafik se
 - "Aspose.Slides untuk .NET"
 - "konfigurasi grafik di .NET"
 - "Kustomisasi bagan Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

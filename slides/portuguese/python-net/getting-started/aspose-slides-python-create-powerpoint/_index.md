@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar uma apresentação do PowerPoint usando Aspose.Slides para Python
 
 No ambiente de negócios acelerado de hoje, criar apresentações profissionais rapidamente é crucial. Seja preparando um pitch ou compilando um relatório, automatizar esse processo economiza tempo e garante consistência. Este tutorial irá guiá-lo no uso do "Aspose.Slides para Python" para criar uma apresentação do PowerPoint com formato de elipse e salvá-la sem esforço.
@@ -147,11 +142,3 @@ Tente incorporar slides adicionais ou integrar esse código em scripts de automa
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Teste gratuito e licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

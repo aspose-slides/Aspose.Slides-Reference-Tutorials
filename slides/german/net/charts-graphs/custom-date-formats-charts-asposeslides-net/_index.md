@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie Datumsformate auf Kategorieachsen in Diagrammen mit Aspose.Slides für .NET an
 
 ## Einführung
@@ -254,11 +249,3 @@ A3: Ja, Sie können es in Systeme wie Excel oder SQL-Datenbanken integrieren, um
 - "Datumsformate in Diagrammen anpassen"
 - „Aspose.Slides für .NET“
 - „Tutorial zur Diagrammanpassung“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

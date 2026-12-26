@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a otáčení obdélníkových tvarů v PowerPointu
 
 Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvářet, upravovat a převádět prezentace v PowerPointu bez nutnosti instalace Microsoft PowerPointu. Tento příklad ukazuje, jak vytvořit prezentaci s otočeným obdélníkovým tvarem a ukazuje možnosti manipulace s tvary, které knihovna nabízí.
@@ -19,11 +13,6 @@ Aspose.Slides můžete programově přidávat do snímků různé tvary a apliko
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -45,11 +34,3 @@ Aspose.Slides můžete programově přidávat do snímků různé tvary a apliko
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte správu písem v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -183,11 +178,3 @@ A5: Nespravuje licenční smlouvy pro písma; zajistěte dodržování předpis�
 ## Zdroje
 - **Dokumentace**: [Referenční příručka k Aspose.Slides v Javě](https://reference.aspose.com/slides/java/)
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

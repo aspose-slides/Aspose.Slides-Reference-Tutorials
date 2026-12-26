@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint に描画ガイドを追加する方法
 
 ## 導入
@@ -158,11 +153,3 @@ A: はい、変換タスクでは PDF や画像などのさまざまな形式を
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for .NET を使用して PowerPoint に描画ガイドを追加する技術を習得できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

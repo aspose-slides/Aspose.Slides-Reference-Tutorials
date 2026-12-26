@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση επίπεδης γραμμής κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ try {
 Ναι, μπορείτε να αγοράσετε μια άδεια χρήσης [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να λάβω υποστήριξη από την κοινότητα για το Aspose.Slides για Java;
 Γίνετε μέλος του φόρουμ της κοινότητας Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

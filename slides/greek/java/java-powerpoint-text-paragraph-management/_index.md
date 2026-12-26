@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κειμένου και παραγράφων Java PowerPoint
 
 ## Εισαγωγή
@@ -63,11 +57,3 @@
 Μάθετε πώς να ορίζετε εσοχές παραγράφων σε διαφάνειες PowerPoint μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τη μορφοποίηση της παρουσίασής σας χωρίς κόπο.
 ### [Ευθυγράμμιση παραγράφων στο PowerPoint χρησιμοποιώντας Java](./align-paragraphs-powerpoint-java/)
 Μάθετε πώς να ευθυγραμμίζετε παραγράφους σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Ακολουθήστε τον αναλυτικό οδηγό μας για ακριβή μορφοποίηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

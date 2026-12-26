@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 OLE 데이터를 PDF로 내보내기: 단계별 가이드
 
 ## 소개
@@ -165,11 +160,3 @@ OLE 데이터를 PDF로 내보내는 것은 다양한 실제 적용 사례를 �
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘 Python에서 Aspose.Slides를 사용하여 OLE 데이터를 PDF로 내보내는 방법을 배우고 문서 관리 프로세스를 개선해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

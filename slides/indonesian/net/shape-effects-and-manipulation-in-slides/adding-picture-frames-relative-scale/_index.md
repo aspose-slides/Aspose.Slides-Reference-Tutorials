@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menambahkan Bingkai Foto dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Ya, Anda bisa mendapatkannya [uji coba gratis](https://releases.aspose.com/) unt
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mencari bantuan dari komunitas dan pakar Aspose.
 ### Di mana saya dapat membeli Aspose.Slides untuk .NET?
 Anda dapat membeli Aspose.Slides untuk .NET dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

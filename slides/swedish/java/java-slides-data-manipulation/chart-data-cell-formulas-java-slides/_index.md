@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formler för diagramdataceller i Java-presentationer
-
 
 ## Introduktion till formler för diagramdataceller i Aspose.Slides för Java
 
@@ -130,11 +123,3 @@ Ja, du kan använda olika typer av formler, inklusive matematiska operationer, f
 ### Hur ändrar jag diagramtypen?
 
 Du kan ändra diagramtypen genom att använda `setChartType` metod på `IChart` objekt och specificera önskat `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

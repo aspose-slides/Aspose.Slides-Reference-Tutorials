@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Şifreyi Kontrol Etme Örneği
-
 
 ## Java Slaytlarında Şifre Kontrolü Örneği Giriş
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Aspose.Slides for Java için daha fazla dokümanı nerede bulabilirim?
 
 Aspose.Slides for Java için kapsamlı belgeleri Aspose web sitesinde bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

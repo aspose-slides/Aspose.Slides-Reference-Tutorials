@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμής σε σχήμα βέλους στη διαφάνεια
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@ pres.save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να προσθέσετε κείμενο στη γραμμή δημιουργώντας ένα TextFrame και ορίζοντας τις ιδιότητές του ανάλογα.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και διερεύνηση του [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betten Sie Schriftarten mit Aspose.Slides für Java in HTML ein
 
 ## Einführung
@@ -66,11 +60,3 @@ Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://rel
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder wenden Sie sich an den Aspose-Support, um professionelle Hilfe zu erhalten.
 ### Kann ich eine temporäre Lizenz für Aspose.Slides für Java erwerben?
 Ja, Sie können eine temporäre Lizenz erwerben von der [Kaufseite](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการรูปร่างและข้อความใน PowerPoint สำหรับ Aspose.Slides Python
 
 บทช่วยสอนเกี่ยวกับรูปร่างและข้อความของเรามีคำแนะนำโดยละเอียดสำหรับการจัดการองค์ประกอบภาพในงานนำเสนอ PowerPoint ด้วย Python ปฏิบัติตามคำแนะนำที่เป็นประโยชน์เหล่านี้เพื่อเรียนรู้วิธีการสร้าง จัดรูปแบบ และจัดตำแหน่งรูปร่างต่างๆ เพิ่มและกำหนดสไตล์ข้อความภายในรูปร่าง ทำงานกับกล่องข้อความ และนำการจัดรูปแบบข้อความขั้นสูงไปใช้ บทช่วยสอนเหล่านี้ประกอบด้วยตัวอย่างโค้ด Python ที่สมบูรณ์สำหรับการดำเนินการกับรูปร่างและข้อความทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถควบคุมเนื้อหางานนำเสนอได้อย่างแม่นยำจนถึงองค์ประกอบภาพแต่ละองค์ประกอบ
@@ -257,11 +252,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

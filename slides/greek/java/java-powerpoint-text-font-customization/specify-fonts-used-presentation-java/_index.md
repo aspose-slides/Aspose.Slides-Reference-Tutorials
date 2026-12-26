@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός γραμματοσειρών που χρησιμοποιούνται σε παρουσιάσεις με Java
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ try {
 Το Aspose.Slides δεν επιβάλλει αυστηρούς περιορισμούς στον αριθμό των προσαρμοσμένων γραμματοσειρών. Ωστόσο, λάβετε υπόψη τις επιπτώσεις στην απόδοση.
 ### Μπορώ να φορτώσω δυναμικά γραμματοσειρές κατά τον χρόνο εκτέλεσης χωρίς να τις ενσωματώσω στην εφαρμογή μου;
 Ναι, μπορείτε να φορτώσετε γραμματοσειρές από εξωτερικές πηγές ή μνήμη, όπως φαίνεται σε αυτό το σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

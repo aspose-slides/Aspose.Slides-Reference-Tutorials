@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla Java: Ustawianie i uzyskiwanie numerów slajdów
 
 ## Wstęp
@@ -163,11 +158,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania prezentacjami na wyżs
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do obsługi numeracji slajdów w swoich aplikacjach Java przy użyciu Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

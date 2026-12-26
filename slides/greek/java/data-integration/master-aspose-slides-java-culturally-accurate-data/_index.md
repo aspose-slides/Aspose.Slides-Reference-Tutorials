@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Ορισμός προτιμώμενων πολιτισμών και υπολογισμός τύπων υπολογιστικών φύλλων για πολιτισμική ακρίβεια
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ public class Main {
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Αγορά**Αγοράστε μια άδεια χρήσης μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

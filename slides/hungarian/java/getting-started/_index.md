@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Első lépések oktatóanyagok Java fejlesztőknek
 
 Kezdje el az utazását ezekkel a nélkülözhetetlen Aspose.Slides oktatóanyagokkal, amelyek végigvezetik Önt a telepítésen, a licencelési konfiguráción és az első PowerPoint-prezentációk elkészítésén Java nyelven. Kezdőknek szóló útmutatóink bemutatják, hogyan állíthatja be fejlesztői környezetét, hogyan inicializálhatja az Aspose.Slides könyvtárat, és hogyan hajthatja végre az alapvető prezentációs műveleteket. Kövesse ezeket az oktatóanyagokat, hogy gyorsan elsajátítsa az alapokat, és felkészüljön a haladóbb prezentációautomatizálási feladatokra a Java-alkalmazásaiban.
@@ -71,11 +66,3 @@ Tanulja meg, hogyan automatizálhatja a PowerPoint-bemutatók megnyitását és 
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

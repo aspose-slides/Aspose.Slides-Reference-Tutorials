@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में फ़ॉन्ट फ़ोल्डर्स को कैसे पुनः प्राप्त करें: एक व्यापक गाइड
 
 ## परिचय
@@ -144,11 +139,3 @@ Aspose.Slides में फ़ॉन्ट पुनर्प्राप्त�
 - **सहायता**: [एस्पोज फोरम में शामिल हों](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप पायथन के लिए Aspose.Slides का उपयोग करके फ़ॉन्ट निर्देशिकाओं को प्रभावी ढंग से प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

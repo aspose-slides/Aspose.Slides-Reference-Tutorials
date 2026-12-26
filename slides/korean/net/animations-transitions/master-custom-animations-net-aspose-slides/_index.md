@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 프레젠테이션에서 사용자 정의 애니메이션 효과 마스터하기
 
 ## 소개
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [다운로드](https://releases.aspose.com/slides/net/)
 - [구입](https://purchase.aspose.com/buy)
 - [무료 체험](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

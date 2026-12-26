@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie eine Präsentation als HTML mit benutzerdefinierten Schriftarten mit Aspose.Slides .NET
 
 ## Einführung
@@ -154,11 +149,3 @@ Bereit zum Ausprobieren? Entdecken Sie die folgenden Ressourcen und beginnen Sie
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für .NET und verändern Sie die Art und Weise, wie Sie Präsentationskonvertierungen zuverlässig verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

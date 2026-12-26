@@ -44,11 +44,6 @@ url: /th/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิคอลัมน์แบบกลุ่มใน Java ด้วย Aspose.Slides
 
 ## วิธีสร้างแผนภูมิใน Java: บทนำ
@@ -257,12 +252,3 @@ try {
 - [วิธีสร้างแผนภูมิคอลัมน์แบบซ้อนใน Java ด้วย Aspose.Slides – คู่มือเชิงลึก](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [วิธีสร้างแผนภูมิใน Java ด้วย Aspose.Slides – การสร้างและตรวจสอบแผนภูมิอย่างเชี่ยวชาญ](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [สร้างและจัดรูปแบบแผนภูมิใน Java ด้วย Aspose.Slides: คู่มือเชิงลึก](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

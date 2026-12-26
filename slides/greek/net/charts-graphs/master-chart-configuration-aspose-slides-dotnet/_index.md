@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Διαμόρφωση Γραφημάτων σε .NET με Aspose.Slides
 
 ## Εισαγωγή
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - "Aspose.Slides για .NET"
 - "ρύθμιση παραμέτρων γραφήματος σε .NET"
 - "Προσαρμογή γραφήματος Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke PDF yang Dilindungi Kata Sandi di Java Slides
-
 
 ## Pengantar Konversi Presentasi ke PDF yang Dilindungi Kata Sandi di Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Selamat! Anda berhasil mengonversi presentasi ke PDF yang dilindungi kata sandi menggunakan Aspose.Slides untuk Java.
-
 
 ## Source Code Lengkap Untuk Mengonversi Presentasi ke PDF yang Dilindungi Kata Sandi di Java Slides
 
@@ -154,11 +146,3 @@ Ya, Anda dapat mengotomatiskan proses mengonversi beberapa presentasi ke PDF yan
 ### Apakah Aspose.Slides untuk Java cocok untuk penggunaan komersial?
 
 Ya, Aspose.Slides untuk Java cocok untuk penggunaan komersial. Aplikasi ini menawarkan berbagai fitur untuk bekerja dengan presentasi PowerPoint dalam aplikasi Java dan digunakan secara luas dalam industri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

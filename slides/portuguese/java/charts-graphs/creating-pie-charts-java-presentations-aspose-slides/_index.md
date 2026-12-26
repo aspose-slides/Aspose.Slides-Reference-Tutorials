@@ -75,11 +75,6 @@ url: /pt/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Criar Gráficos de Pizza em Apresentações Java Usando Aspose.Slides
 
 ## Introdução
@@ -259,12 +254,3 @@ A: Integre Aspose.Slides a uma fonte de dados (por exemplo, uma consulta SQL) e 
 - [Como Adicionar e Configurar Gráficos em Apresentações Usando Aspose.Slides para Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Criar e Personalizar Gráficos em Apresentações Java Usando Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Como Criar e Configurar Apresentações com Aspose.Slides Java: Um Guia Passo a Passo](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中使用另一个演示文稿作为模板来更新演示文稿属性
-
 
 ## Java Slides 中使用另一个演示文稿作为模板更新演示文稿属性的介绍
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### 可更新的演示文稿类型是否有限制？
 
 不，您可以更新各种格式的演示文稿的属性，包括 PPTX、ODP 和 PPT。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

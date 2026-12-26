@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение шрифтов из PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство
 
 В сегодняшнюю цифровую эпоху эффективное управление стилями презентаций имеет решающее значение для профессионального успеха. Независимо от того, автоматизируете ли вы создание отчетов или обеспечиваете единообразие дизайна, извлечение шрифтов из файлов PowerPoint имеет важное значение. Это всеобъемлющее руководство проведет вас через использование Aspose.Slides для Java — надежной библиотеки, разработанной для обработки презентаций PowerPoint.
@@ -184,11 +179,3 @@ A: Убедитесь, что указаны правильные пути и д
 - **Форум поддержки:** Получите помощь от сообщества [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы улучшите свои навыки программной обработки файлов PowerPoint с помощью Java и Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

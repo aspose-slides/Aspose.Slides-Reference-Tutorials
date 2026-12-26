@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して表のセル内に画像を挿入する方法
 
 ## 導入
@@ -175,11 +170,3 @@ A4: 特に制限はありませんが、大きなプレゼンテーションや�
 
 **Q5: 問題が発生した場合、どうすればサポートを受けることができますか?**
 A5: 訪問 [Aspose のサポートフォーラム](https://forum.aspose.com/) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

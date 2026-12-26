@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบ Node จาก SmartArt ใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides สำหรับ Java ช่วยลดความยุ่ง
 แน่นอน! คุณสามารถดาวน์โหลด Aspose.Slides รุ่นทดลองใช้งานฟรีสำหรับ Java ได้จาก [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 หากต้องการความช่วยเหลือด้านเทคนิคหรือข้อสงสัยใดๆ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

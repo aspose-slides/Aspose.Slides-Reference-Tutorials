@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VBA makrók hozzáadása PowerPointhoz Aspose.Slides és Python használatával
 
 ## Bevezetés
@@ -200,11 +195,3 @@ Készen állsz a továbblépésre? Próbáld ki ezeket a technikákat a követke
 - **Vásárlás**: Fedezze fel a licencelési lehetőségeket a következő oldalon: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Próbálja ki ingyenesen a funkciókat a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet az Aspose weboldalán.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنظيم نوع تخطيط الرسم البياني في SmartArt باستخدام Java
 
 ## مقدمة
@@ -63,11 +57,3 @@ presentation.save(dataDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Pptx)
 نعم، يمكنك الوصول إلى نسخة تجريبية مجانية من Aspose.Slides لاستكشاف ميزاتها قبل اتخاذ قرار الشراء.
 ### أين يمكنني الحصول على الدعم للاستفسارات المتعلقة بـ Aspose.Slides؟
 لأي مساعدة أو استفسارات بخصوص Aspose.Slides، يمكنك زيارة منتدى الدعم [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 圖表中的動態氣泡大小
 
 ## 介紹
@@ -168,12 +163,3 @@ pres.save(
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for Python 之旅，立即開始建立動態簡報！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

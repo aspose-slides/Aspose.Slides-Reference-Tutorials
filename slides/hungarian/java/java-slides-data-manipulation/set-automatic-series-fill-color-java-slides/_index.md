@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatikus sorozatkitöltési szín beállítása Java diákban
-
 
 ## Bevezetés a Java diák automatikus sorozatkitöltő színének beállításába
 
@@ -134,11 +127,3 @@ Igen, az Aspose.Slides Java-hoz számos funkciót kínál, beleértve a diák ke
 ### Hol találok további forrásokat és dokumentációt?
 
 Az Aspose.Slides for Java átfogó dokumentációját itt érheti el: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

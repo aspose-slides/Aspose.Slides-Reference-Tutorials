@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Menghubungkan Bentuk di PowerPoint
 
 **Perkenalan**
@@ -156,11 +151,3 @@ A5: Pastikan jalur berkas sudah benar dan periksa masalah izin atau pengecualian
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Unduhan Aspose](https://releases.aspose.com/slides/java/).
 - **Lisensi Sementara**: Ajukan permohonan melalui [tautan ini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Dapatkan bantuan dari komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

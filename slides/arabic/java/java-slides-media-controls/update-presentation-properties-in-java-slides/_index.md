@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث خصائص العرض التقديمي في شرائح Java
-
 
 ## مقدمة لتحديث خصائص العرض التقديمي في شرائح Java
 
@@ -120,11 +113,3 @@ info.writeBindedPresentation(dataDir + "ModifyBuiltinProperties1.pptx");
 ### كيف يمكنني الوصول إلى وثائق Aspose.Slides لـ Java؟
 
 يمكنك الوصول إلى وثائق Aspose.Slides لـ Java من خلال زيارة الرابط التالي: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

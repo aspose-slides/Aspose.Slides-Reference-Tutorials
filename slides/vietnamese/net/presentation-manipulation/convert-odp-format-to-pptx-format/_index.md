@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi định dạng ODP sang định dạng PPTX
-
 
 Trong thời đại kỹ thuật số ngày nay, việc chuyển đổi định dạng tài liệu đã trở thành một nhu cầu phổ biến. Khi các doanh nghiệp và cá nhân phấn đấu vì tính tương thích và tính linh hoạt, khả năng chuyển đổi giữa các định dạng tệp khác nhau là vô giá. Nếu bạn đang muốn chuyển đổi tệp từ định dạng ODP (OpenDocument Presentation) sang định dạng PPTX (PowerPoint Presentation) bằng .NET, bạn đã đến đúng nơi. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thực hiện nhiệm vụ này bằng Aspose.Slides cho .NET.
 
@@ -91,11 +84,3 @@ Có, bạn có thể nhận được hỗ trợ kỹ thuật và trợ giúp t�
 ### 5. Tôi có thể xin giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 
 Có, bạn có thể xin giấy phép tạm thời cho mục đích thử nghiệm và đánh giá. Tìm thêm thông tin [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

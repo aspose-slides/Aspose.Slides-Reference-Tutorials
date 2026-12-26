@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment afficher des diapositives avec commentaires et notes en Java avec Aspose.Slides
 ## Introduction
 L'ajout de commentaires et de notes aux diapositives est essentiel pour améliorer les présentations. Aspose.Slides pour Java vous permet de visualiser tous les aspects de la présentation, garantissant ainsi qu'aucun commentaire ni aucune information critique ne soit négligé. Que ce soit pour la préparation d'un rapport ou la révision des commentaires de votre équipe, l'intégration de commentaires et de notes directement dans les diapositives simplifie votre processus.
@@ -132,11 +127,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, envisagez d'expér
 - **Télécharger:** Obtenez la dernière version à partir de [Téléchargements Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Licences d'achat et d'essai :** Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) ou commencez par un essai gratuit sur [Essai gratuit d'Aspose](https://releases.aspose.com/slides/java/).
 - **Forum d'assistance :** Pour toute question, consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

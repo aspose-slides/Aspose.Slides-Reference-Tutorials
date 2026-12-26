@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak verbluffende geschetste vormen met Aspose.Slides
 
 ## Invoering
@@ -82,11 +76,3 @@ Voor hulp of vragen kunt u terecht op de [Aspose.Slides forum](https://forum.asp
 Om Aspose.Slides voor .NET te kopen, gaat u naar de [aankooppagina](https://purchase.aspose.com/buy).
 ### 5. Bieden jullie tijdelijke licenties aan?
 Ja, tijdelijke licenties zijn beschikbaar [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

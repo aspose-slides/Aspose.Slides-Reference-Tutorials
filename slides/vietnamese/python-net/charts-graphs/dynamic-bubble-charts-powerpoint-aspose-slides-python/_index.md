@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ bong bóng động tuyệt đẹp trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Sẵn sàng để tiến xa hơn? Khám phá các loại biểu đồ bổ sung 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, giờ đây bạn đã có thể tạo biểu đồ bong bóng động hấp dẫn giúp nâng cao khả năng trình bày dữ liệu của mình. Chúc bạn lập biểu đồ vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

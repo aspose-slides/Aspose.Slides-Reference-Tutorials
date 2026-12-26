@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Externe lettertypen laden in Python-presentaties met Aspose.Slides
 
 Het aanpassen van lettertypen kan de visuele impact van je presentaties aanzienlijk verbeteren. Deze uitgebreide handleiding leert je hoe je externe lettertypen laadt met Aspose.Slides voor Python, zodat je dia's er zowel professioneel als uniek uitzien.
@@ -141,11 +136,3 @@ Overweeg als volgende stap om andere geavanceerde functies van Aspose.Slides te 
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u in staat uw presentaties te verbeteren met aangepaste lettertypen en de volledige mogelijkheden van Aspose.Slides voor Python te benutten. Probeer het eens uit en zie hoe het uw projecten transformeert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

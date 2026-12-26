@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengontrol Ligatur Font Saat Mengekspor Presentasi ke HTML Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -177,11 +172,3 @@ A: Anda dapat menggunakan Aspose.Slides dalam kode backend Anda untuk memproses 
 - **Forum Dukungan**: [Komunitas Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengelola ligatur font dalam ekspor presentasi Anda menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

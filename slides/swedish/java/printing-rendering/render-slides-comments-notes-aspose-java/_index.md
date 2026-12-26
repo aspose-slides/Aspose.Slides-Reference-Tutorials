@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man renderar bilder med kommentarer och anteckningar i Java med hjälp av Aspose.Slides
 ## Introduktion
 Att rendera bilder med kommentarer och anteckningar är avgörande för att förbättra presentationer. Aspose.Slides för Java låter dig visualisera alla presentationsaspekter, vilket säkerställer att ingen viktig feedback eller information förbises. Oavsett om du förbereder en rapport eller granskar teamfeedback kan integrering av kommentarer och anteckningar direkt i bildrenderingarna effektivisera din process.
@@ -132,11 +127,3 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att experiment
 - **Ladda ner:** Hämta den senaste versionen från [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Köp och provlicenser:** Besök [Aspose köpsida](https://purchase.aspose.com/buy) eller börja med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/slides/java/).
 - **Supportforum:** För frågor, kolla in [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Animasyonu ve Efektleri
 
 ## giriiş
@@ -43,11 +37,3 @@ Aspose.Slides'ı kullanarak Java PowerPoint sunumlarında dış gölge efektleri
 Aspose.Slides'ı kullanarak Java PowerPoint sunumlarındaki şekillere iç gölge efektlerinin nasıl uygulanacağını öğrenin. Slaytlarınızı bu adım adım kılavuzla geliştirin.
 ### [PowerPoint'te Java ile Dış Gölge Uygulama](./apply-outer-shadow-powerpoint-java/)
 Aspose.Slides ile Java kullanarak PowerPoint'te dış gölge efektinin nasıl uygulanacağını öğrenin. Sunumlarınızı derinlik ve görsel çekicilikle geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

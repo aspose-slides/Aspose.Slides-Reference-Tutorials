@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 슬라이드에 부모 주석 추가
-
 
 인터랙티브 기능으로 PowerPoint 프레젠테이션을 더욱 풍성하게 만들고 싶으신가요? Aspose.Slides for .NET을 사용하면 댓글과 답글을 추가하여 청중에게 역동적이고 매력적인 경험을 선사할 수 있습니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 슬라이드에 부모 댓글을 추가하는 방법을 보여드립니다. 이 흥미로운 기능을 자세히 살펴보겠습니다.
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET은 다양한 PowerPoint 버전에서 작동하도록 설�
 
 ### Aspose.Slides for .NET에 사용할 수 있는 라이선스 옵션이 있나요?
 예, Aspose 웹사이트에서 임시 라이선스를 포함한 라이선스 옵션을 살펴볼 수 있습니다. [여기](https://purchase.aspose.com/buy) 또는 무료 체험판을 사용해 보세요 [여기](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

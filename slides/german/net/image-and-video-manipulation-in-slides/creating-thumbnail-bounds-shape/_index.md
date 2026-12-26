@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Miniaturansicht mit Begrenzungen für die Form in Aspose.Slides
 
 ## Einführung
@@ -68,11 +62,3 @@ Ja, Sie können auf eine kostenlose Testversion zugreifen [Hier](https://release
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) um mit der Community in Kontakt zu treten und Hilfe von erfahrenen Entwicklern zu suchen.
 ### Kann ich eine temporäre Lizenz für Aspose.Slides erhalten?
 Ja, Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/) für kurzfristige Projektanforderungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

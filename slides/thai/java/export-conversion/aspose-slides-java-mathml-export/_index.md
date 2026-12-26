@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและส่งออกนิพจน์ทางคณิตศาสตร์เป็น MathML ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -210,11 +205,3 @@ MathML (Mathematical Markup Language) ช่วยให้สามารถแ
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

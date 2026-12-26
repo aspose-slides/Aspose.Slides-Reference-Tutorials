@@ -13,11 +13,6 @@ url: /ko/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 프로그램에서 Aspose.Slides for Java를 사용하여 슬라이드 마스터 보기 변경하기
 
 ## 소개
@@ -206,11 +201,3 @@ A: 보기 유형 상수가 원하는 모드와 일치하는지 확인하고, 저
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

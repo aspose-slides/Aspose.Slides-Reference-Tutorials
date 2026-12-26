@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De werkelijke positie van het gegevenslabel van een grafiek in Java-dia's weergeven
-
 
 ## Inleiding tot het verkrijgen van de werkelijke positie van het gegevenslabel van een grafiek in Java-dia's
 
@@ -165,11 +158,3 @@ U kunt de gegenereerde presentatie opslaan met behulp van de `save` methode. Gee
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

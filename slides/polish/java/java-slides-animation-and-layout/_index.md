@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animacja i układ slajdów Java
-
 
 Chcesz tchnąć życie w swoje prezentacje i tworzyć urzekające slajdy za pomocą Javy? Aspose.Slides for Java to rozwiązanie, którego szukasz. W tym kompleksowym przewodniku odkryjemy, jak opanować animację i układ slajdów Java, zapewniając, że Twoje prezentacje wyróżnią się na tle innych.
 
@@ -50,11 +43,3 @@ Zoptymalizuj swoje prezentacje Java za pomocą Aspose.Slides for Java. Dowiedz s
 Zoptymalizuj swoje prezentacje za pomocą animacji serii w Aspose.Slides dla Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku z przykładami kodu źródłowego, aby tworzyć angażujące animacje PowerPoint.
 ### [Animowanie elementów serii w slajdach Java](./animating-series-elements-java-slides/)
 Dowiedz się, jak animować elementy serii w slajdach programu PowerPoint za pomocą Aspose.Slides for Java. Postępuj zgodnie z tym kompleksowym przewodnikiem krok po kroku z kodem źródłowym, aby ulepszyć swoje prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε μεταδεδομένα παρουσίασης χωρίς κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -104,11 +99,3 @@ public class SlideInitialization {
    // Άνοιγμα του αρχείου παρουσίασης με καθορισμένες επιλογές φόρτωσης
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

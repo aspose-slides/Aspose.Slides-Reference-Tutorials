@@ -78,10 +78,6 @@ url: /hi/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint एनीमेशन को Java में Aspose.Slides के साथ महारत हासिल करना
 
 ## परिचय
@@ -325,12 +321,3 @@ Aspose.Slides **150+ एनीमेशन इफ़ेक्ट टाइप्
 - [Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड्स में ट्रांज़िशन सेट करने का तरीका](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [PowerPoint में Fly एनीमेशन जोड़ें Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [डायनामिक PowerPoint Java बनाएं – Aspose.Slides एनीमेशन टाइप्स गाइड](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

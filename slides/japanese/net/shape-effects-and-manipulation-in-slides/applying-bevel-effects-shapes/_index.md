@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でベベル効果をマスターする - ステップバイステップのチュートリアル
 
 ## 導入
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 一般的ではありませんが、複数の図形を積み重ねたり、ベベルのプロパティを操作したりして、同様の効果を実現することもできます。
 ### 5. Aspose.Slides では他の 3D 効果も利用できますか?
 もちろんです! Aspose.Slides は、プレゼンテーション要素に深みとリアリティを加えるさまざまな 3D 効果を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

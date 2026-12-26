@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Not Slaytlarında Üstbilgiler ve Altbilgiler Nasıl Ayarlanır
 ## giriiş
 Bir sunumdaki tüm slaytlarda başlıkları, alt bilgileri, slayt numaralarını veya tarih ve saati tutarlı bir şekilde ayarlamanız mı gerekiyor? Aspose.Slides for .NET ile bu görev sorunsuz hale geliyor. Bu eğitim, C# kullanarak ana notlar slayt başlığınızı ve alt bilginizi yapılandırmanızda size rehberlik ediyor. İster iş raporları ister eğitim materyalleri hazırlayın, bu özelliklerde ustalaşmak önemli ölçüde zaman kazandırır.
@@ -140,11 +135,3 @@ Daha fazla okuma ve araçlar için:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla, Aspose.Slides for .NET'i daha derinlemesine incelemek ve projelerinizde tüm potansiyelini ortaya çıkarmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

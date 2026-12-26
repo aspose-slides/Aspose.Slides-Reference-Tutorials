@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie kształtów i miniatur w programie Java PowerPoint
 
 ## Wstęp
@@ -60,11 +54,3 @@ Dowiedz się, jak tworzyć miniatury notatek SmartArt w języku Java za pomocą 
  Dowiedz się, jak utworzyć podsumowanie powiększenia w programie PowerPoint za pomocą Aspose.Slides dla Java, korzystając z tego kompleksowego samouczka krok po kroku.
 ### [Utwórz ramkę powiększenia w programie PowerPoint](./create-zoom-frame-powerpoint/)
 Dowiedz się, jak tworzyć angażujące ramki Zoom w programie PowerPoint za pomocą Aspose.Slides dla Java. Postępuj zgodnie z naszym przewodnikiem, aby dodawać interaktywne elementy do prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een lijnvorm toevoegen aan PowerPoint-dia's met Aspose.Slides voor Python
 
 ### Invoering
@@ -149,11 +144,3 @@ Klaar om een stap verder te gaan? Probeer deze technieken eens in je projecten!
 - **Ondersteuningsforum**: https://forum.aspose.com/c/slides/11
 
 Met Aspose.Slides voor Python kunt u uw PowerPoint-presentaties effectief automatiseren en verbeteren. Begin vandaag nog met het integreren van deze technieken in uw workflow!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

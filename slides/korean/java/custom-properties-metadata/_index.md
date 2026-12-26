@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java용 PowerPoint 사용자 지정 속성 및 메타데이터 자습서
 
 사용자 지정 속성 튜토리얼은 Java에서 Aspose.Slides를 사용하여 문서 메타데이터를 관리하는 방법을 보여줍니다. 이 실용적인 가이드는 기본 문서 속성을 읽고 쓰고, 사용자 지정 메타데이터 필드를 생성하고, 분류 시스템을 구현하고, 문서 관리에 메타데이터를 활용하는 방법을 보여줍니다. 각 튜토리얼에는 일반적인 메타데이터 시나리오에 대한 Java 코드 예제가 포함되어 있어, 더 나은 구성 및 검색 기능을 위해 포괄적인 프레젠테이션 정보를 유지하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -53,11 +48,3 @@ Aspose.Slides for Java를 사용하여 프레젠테이션 메타데이터를 효
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

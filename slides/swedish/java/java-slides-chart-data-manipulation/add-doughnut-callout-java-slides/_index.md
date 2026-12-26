@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till ringformulär i Java Slides
-
 
 ## Introduktion till att lägga till en ringformad callout i Java Slides med Aspose.Slides för Java
 
@@ -188,11 +181,3 @@ Ja, du kan lägga till så många datapunkter som behövs i ringdiagrammet. För
 ### Hur kan jag justera positionen och storleken på ringdiagrammet på bilden?
 
 Du kan ändra position och storlek på ringdiagrammet genom att modifiera parametrarna i `addChart` metod. De fyra siffrorna i den metoden motsvarar X- och Y-koordinaterna för diagrammets övre vänstra hörn respektive dess bredd och höjd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

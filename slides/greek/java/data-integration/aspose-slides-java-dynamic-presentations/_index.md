@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Δημιουργία δυναμικών παρουσιάσεων PowerPoint
 
 ## Εισαγωγή
@@ -217,11 +212,3 @@ public class FormatTextExample {
 
 **Ε: Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλες παρουσιάσεις;**
 Α: Χρησιμοποιήστε τεχνικές διαχείρισης μνήμης και βελτιστοποιήστε το περιεχόμενο των διαφανειών για να βελτιώσετε την απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

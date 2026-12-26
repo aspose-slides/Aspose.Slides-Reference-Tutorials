@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro formátování a stylování PowerPointu pro Aspose.Slides v Pythonu
 
 Naučte se, jak vytvářet profesionálně stylizované prezentace v PowerPointu s našimi tutoriály o formátování v Pythonu pro Aspose.Slides. Tyto podrobné návody ukazují, jak používat a spravovat témata prezentací, pracovat s předlohami snímků, implementovat konzistentní formátování, přizpůsobovat barevná schémata a ovládat styly textu a objektů. Každý tutoriál obsahuje funkční příklady kódu v Pythonu, které ukazují, jak vytvářet vizuálně přitažlivé prezentace s konzistentním stylem, který zlepšuje čitelnost obsahu a vizuální dopad.
@@ -107,11 +102,3 @@ Naučte se, jak nastavit plné modré pozadí na slidech PowerPointu pomocí kni
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

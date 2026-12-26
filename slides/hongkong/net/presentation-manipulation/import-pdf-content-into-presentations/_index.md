@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PDF 內容匯入簡報
-
 
 ## 介紹
 將來自不同來源的內容整合到您的簡報中可以提升投影片的視覺和資訊方面。 Aspose.Slides for .NET 提供了一個將 PDF 內容匯入簡報的強大解決方案，讓您可以使用外部資訊增強投影片。在本綜合指南中，我們將引導您完成使用 Aspose.Slides for .NET 匯入 PDF 內容的過程。透過詳細的逐步說明和原始程式碼範例，您將能夠將 PDF 內容無縫整合到您的簡報中。
@@ -75,11 +68,3 @@ Aspose.Slides 主要專注於演示相關的功能。若要匯入其他類型的
 
 ## 結論
 使用 Aspose.Slides for .NET 將 PDF 內容整合到簡報中是一種使用外部資訊增強幻燈片的有效方法。透過遵循逐步指南並利用提供的原始程式碼範例，您可以無縫匯入 PDF 內容並建立結合各種資訊來源的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy tọa độ vị trí của phần trong Java Slides
-
 
 ## Giới thiệu về Lấy Tọa Độ Vị Trí của Phần trong Java Slides
 
@@ -128,11 +121,3 @@ Có, Aspose.Slides for Java hỗ trợ nhiều định dạng tệp PowerPoint, 
 ### Tôi có thể nhận được hỗ trợ hoặc trợ giúp thêm về Aspose.Slides cho Java như thế nào?
 
 Bạn có thể truy cập hỗ trợ và tài nguyên bổ sung trên trang web Aspose. Họ cung cấp diễn đàn, tài liệu và các tùy chọn hỗ trợ cao cấp cho người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

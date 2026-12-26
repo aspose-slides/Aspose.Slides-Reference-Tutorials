@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea facilmente la forma ellittica con Aspose.Slides .NET
 
 ## Introduzione
@@ -73,11 +67,3 @@ Visita il [documentazione](https://reference.aspose.com/slides/net/) per guide e
 Segui il [collegamento di licenza temporaneo](https://purchase.aspose.com/temporary-license/) per richiedere una licenza temporanea per scopi di prova.
 ### Hai bisogno di assistenza o hai domande specifiche?
 Visita il [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ricevere aiuto dalla comunità e dagli esperti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

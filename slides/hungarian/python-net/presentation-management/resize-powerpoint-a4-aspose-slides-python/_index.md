@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák átméretezése A4-es méretűre az Aspose.Slides használatával Pythonban: Átfogó útmutató
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Az útmutató követésével megtanultad, hogyan méretezhetsz át PowerPoint di
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Aspose.Slides letöltése**: Szerezd meg a legújabb verziót innen: [Aspose weboldala](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

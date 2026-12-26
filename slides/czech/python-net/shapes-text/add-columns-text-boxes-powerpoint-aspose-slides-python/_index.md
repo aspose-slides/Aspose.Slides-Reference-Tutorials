@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat sloupce do textových polí v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -166,11 +161,3 @@ Pro další zkoumání zvažte experimentování s dalšími funkcemi, které As
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vyzkoušejte implementovat toto řešení a uvidíte, jak dokáže proměnit vaše prezentace v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D effektek elsajátítása: 3D forgatás alkalmazása alakzatokra az Aspose.Slides for Java használatával
 
 A mai dinamikus prezentációs világban a mélység és a dimenzió hozzáadása kiemelheti a diáidat. Akár tapasztalt fejlesztő vagy, akár új a programozásban, a 3D forgatási effektek alkalmazása alakzatokra PowerPoint prezentációkban az Aspose.Slides for Java segítségével jelentősen javíthatja a vizuális megjelenést. Ez az oktatóanyag végigvezet a lenyűgöző 3D effektek téglalap alakú alakzatokra való létrehozásának folyamatán.
@@ -159,11 +154,3 @@ Készen állsz arra, hogy magasabb szintre emeld a prezentációs készségeidet
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

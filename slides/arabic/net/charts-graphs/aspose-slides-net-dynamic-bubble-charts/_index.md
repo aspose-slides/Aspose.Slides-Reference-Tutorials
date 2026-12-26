@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # مخططات الفقاعات الديناميكية في .NET باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **منتدى الدعم**: [انضم إلى المجتمع](https://forum.aspose.com/c/slides/11)
 
 انغمس في إنشاء المخططات الديناميكية باستخدام Aspose.Slides واكتشف إمكانيات جديدة في تصور البيانات اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

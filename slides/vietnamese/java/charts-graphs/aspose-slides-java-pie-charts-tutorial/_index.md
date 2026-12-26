@@ -48,11 +48,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Biểu Đồ Tròn với Aspose.Slides cho Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -281,17 +276,8 @@ Tải đối tượng biểu đồ, gọi `chart.setRotationAngle(45.0)` (hoặc
 **Kiểm tra với:** Aspose.Slides cho Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách Tạo Biểu Đồ Tròn trong Bản Trình Bày Java bằng Aspose.Slides: Hướng Dẫn Toàn Diện](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Làm Chủ Biểu Đồ Tròn trong Java bằng Aspose.Slides: Hướng Dẫn Toàn Diện](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Xoay Văn Bản Biểu Đồ trong Java với Aspose.Slides: Hướng Dẫn Toàn Diện](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में चार्ट निर्माण और अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - "पावरपॉइंट चार्ट अनुकूलन"
 - "पाइथन का उपयोग करके पावरपॉइंट में चार्ट बनाएं"
 - "पायथन प्रस्तुति संवर्द्धन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

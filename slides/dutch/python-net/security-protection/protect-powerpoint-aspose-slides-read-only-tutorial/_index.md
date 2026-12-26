@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PowerPoint-presentatie alleen-lezen maken met Aspose.Slides in Python
 
 ## Invoering
@@ -147,11 +142,3 @@ Probeer deze oplossing vandaag nog uit in uw projecten!
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bekijk deze bronnen gerust om je begrip te verdiepen en het volledige potentieel van Aspose.Slides in je projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

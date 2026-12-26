@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 위한 PowerPoint 도형 및 텍스트 조작 튜토리얼
 
 도형 및 텍스트 조작 튜토리얼은 Java를 사용하여 프레젠테이션 요소를 만들고 수정하는 방법에 대한 자세한 지침을 제공합니다. 이 실용적인 가이드를 따라 다양한 도형을 추가하고, 텍스트 프레임을 만들고 서식을 지정하고, 텍스트 효과를 적용하고, 동적 텍스트 콘텐츠를 구현하는 방법을 알아보세요. 이 튜토리얼에는 일반적인 도형 및 텍스트 작업에 대한 완전한 Java 코드 예제가 포함되어 있어 전문적인 타이포그래피와 디자인 요소를 사용하여 PowerPoint 콘텐츠를 정밀하게 제어할 수 있는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -269,11 +264,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드의 텍스트를 �
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

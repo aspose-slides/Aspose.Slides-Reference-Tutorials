@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 위한 PowerPoint 슬라이드 관리 튜토리얼
 
 Aspose.Slides Java 튜토리얼을 통해 슬라이드 조작을 마스터하세요. 이 단계별 가이드는 새 슬라이드 생성, 프레젠테이션 간 슬라이드 복사, 슬라이드 레이아웃 및 마스터 슬라이드 관리, PowerPoint 프레젠테이션을 프로그래밍 방식으로 구성하는 방법을 보여줍니다. 각 튜토리얼에는 Java 코드 예제, 구현 노트, 그리고 모범 사례가 포함되어 있어 깔끔하고 유지 관리가 용이한 코드로 여러 슬라이드로 구성된 프레젠테이션을 효율적으로 관리하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -86,11 +81,3 @@ Aspose.Slides for Java를 사용하여 프레젠테이션 제작 프로세스를
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

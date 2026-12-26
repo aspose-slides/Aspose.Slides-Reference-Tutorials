@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak PowerPoint Slayt Geçişlerinden Ses Nasıl Çıkarılır
 
 ## giriiş
@@ -174,11 +169,3 @@ Resmi ofislerini ziyaret edin [belgeleme](https://reference.aspose.com/slides/py
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/slides/11) 
 
 Aspose.Slides ile yolculuğunuza bugün başlayın ve Python'da PowerPoint sunumlarının tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

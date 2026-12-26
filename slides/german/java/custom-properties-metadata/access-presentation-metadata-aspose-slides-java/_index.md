@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Greifen Sie mit Aspose.Slides für Java ohne Kennwort auf Präsentationsmetadaten zu
 
 ## Einführung
@@ -104,11 +99,3 @@ Mit dieser Funktion können Sie Metadaten aus Präsentationen ohne Kennwort abru
    // Öffnen der Präsentationsdatei mit angegebenen Ladeoptionen
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

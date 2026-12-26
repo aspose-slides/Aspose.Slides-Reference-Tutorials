@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemformatan dan Gaya PowerPoint untuk Aspose.Slides .NET
 
 Pelajari cara membuat presentasi PowerPoint bergaya profesional dengan tutorial format Aspose.Slides .NET kami. Panduan komprehensif ini menunjukkan cara menerapkan dan mengelola tema presentasi, bekerja dengan skema warna, menerapkan gaya yang konsisten, dan mengontrol elemen tata letak secara terprogram. Setiap tutorial menyertakan contoh kode C# praktis yang menunjukkan cara membuat slide yang menarik secara visual dengan format konsisten yang menyempurnakan penyajian informasi dan mempertahankan identitas merek.
@@ -77,11 +72,3 @@ Pelajari cara mengakses dan mengubah latar belakang slide secara terprogram dala
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

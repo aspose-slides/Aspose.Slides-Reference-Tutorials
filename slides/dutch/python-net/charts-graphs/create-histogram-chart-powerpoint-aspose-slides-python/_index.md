@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een histogram maken in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -177,11 +172,3 @@ Klaar om je presentatievaardigheden te verbeteren? Probeer deze oplossing vandaa
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial biedt een gestructureerde aanpak voor het maken van histogrammen in PowerPoint met behulp van Aspose.Slides voor Python. Hiermee krijgt u de tools in handen om overtuigende, op gegevens gebaseerde presentaties te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

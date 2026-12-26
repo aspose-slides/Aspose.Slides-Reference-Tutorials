@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder et manipuler les nœuds enfants SmartArt dans Aspose.Slides .NET | Guide et tutoriel
 
 ## Comment accéder par programmation à un nœud enfant SmartArt spécifique à l'aide d'Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5 : Assurez-vous que l’index est dans les limites en vérifiant la taille du
 - **Forum d'assistance :** [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous pourrez accéder et manipuler efficacement les nœuds enfants SmartArt dans vos présentations avec Aspose.Slides .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

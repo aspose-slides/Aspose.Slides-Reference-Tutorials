@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で四角形を作成し、書式設定する方法
 ## 導入
 ビジネスプレゼンテーションでも複雑なデータでも、視覚的に魅力的なプレゼンテーションを作成することで、メッセージのインパクトを大幅に高めることができます。スライドを目立たせる方法の一つは、正確な書式設定が可能なカスタム図形、例えば色や枠線のスタイルが目を引く長方形などを組み込むことです。
@@ -131,11 +126,3 @@ Aspose.Slides for .NET を使用して、PowerPoint で四角形を作成し、�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for .NET を使用して、PowerPoint の作成と書式設定を自動化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

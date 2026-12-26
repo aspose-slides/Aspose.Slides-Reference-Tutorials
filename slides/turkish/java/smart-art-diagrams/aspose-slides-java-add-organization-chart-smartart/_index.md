@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides kullanarak Java Slaytlarına Organizasyon Şeması SmartArt'ı Nasıl Eklenir
 
 ## giriiş
@@ -140,11 +135,3 @@ Sunum becerilerinizi daha da geliştirmek için animasyonlar veya özel slayt ge
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

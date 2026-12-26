@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k snímkům v Aspose.Slides
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -142,11 +135,3 @@ K poznámkám řečníka se dostanete pomocí `NotesSlideManager` třída poskyt
 ### Je Aspose.Slides vhodný pro vytváření prezentací od nuly?
 
 Rozhodně! Aspose.Slides vám umožňuje vytvářet nové prezentace od nuly, přidávat snímky, nastavovat rozvržení a naplňovat je obsahem, což vám poskytuje plnou kontrolu nad procesem vytváření prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

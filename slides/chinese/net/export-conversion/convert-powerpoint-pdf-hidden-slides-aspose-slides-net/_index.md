@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 将 PowerPoint 转换为 PDF（包括隐藏幻灯片）
 
 ## 介绍
@@ -153,11 +148,3 @@ presentation.Save(outputDir + "PDFWithHiddenSlides_out.pdf", Aspose.Slides.Expor
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即尝试实施此解决方案并简化您的演示管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

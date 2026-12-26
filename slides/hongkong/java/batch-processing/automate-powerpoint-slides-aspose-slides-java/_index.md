@@ -70,11 +70,6 @@ url: /zh-hant/java/batch-processing/automate-powerpoint-slides-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 的 PowerPoint 投影片自動化
 
 ## 簡介
@@ -307,12 +302,3 @@ A: 有，使用 `Slide.getThumbnail()` 方法即可將投影片渲染為 PNG、J
 - [批次處理 PowerPoint Java - Aspose.Slides 教學](/slides/java/batch-processing/)
 - [以程式方式在 Java 中建立簡報 - 使用 Aspose.Slides 自動化 PowerPoint 轉場](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [如何使用 Aspose.Slides for Java 為 PowerPoint 新增圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

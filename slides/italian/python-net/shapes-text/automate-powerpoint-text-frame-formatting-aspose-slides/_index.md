@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione della formattazione delle cornici di testo di PowerPoint con Aspose.Slides
 
 ## Padroneggiare la personalizzazione delle diapositive in Python: estrarre dati efficaci dal formato della cornice di testo
@@ -167,11 +162,3 @@ La libreria gestisce in modo efficiente presentazioni di grandi dimensioni, ma √
 - **Accesso di prova gratuito**: [Inizia la tua prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Informazioni sulla licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunit√† di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ पावरपॉइंट स्लाइड क्लोन करें: स्लाइड प्रबंधन के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -159,11 +154,3 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides को और अधिक जानने तथा अपनी प्रस्तुतियों को बेहतर बनाने के लिए इन संसाधनों का लाभ उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

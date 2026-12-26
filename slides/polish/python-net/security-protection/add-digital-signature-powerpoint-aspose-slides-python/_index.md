@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać podpis cyfrowy do prezentacji PowerPoint za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -175,11 +170,3 @@ Gotowy, aby to wypróbować? Zanurz się i zacznij zabezpieczać swoje prezentac
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementacja podpisów cyfrowych za pomocą Aspose.Slides dla Pythona to prosty sposób na zwiększenie bezpieczeństwa i integralności prezentacji PowerPoint. Przeglądaj, integruj i zabezpieczaj swoje dokumenty już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

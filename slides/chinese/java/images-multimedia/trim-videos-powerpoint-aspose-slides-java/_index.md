@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中修剪和添加视频
 
 在当今的数字时代，创建引人入胜的演示文稿对于吸引观众的注意力至关重要。一个有效的方法是添加视频等多媒体元素。然而，将视频内容集成到演示文稿中可能颇具挑战性，尤其是在处理诸如调整开始和结束时间等特定要求时。本教程将指导您使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中无缝添加和修剪视频。
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

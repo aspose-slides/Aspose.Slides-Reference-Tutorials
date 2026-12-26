@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Клонирование слайдов в презентациях с использованием Aspose.Slides .NET: подробное руководство
 
 ## Введение
@@ -164,11 +159,3 @@ A: Оптимизируйте использование памяти, упра�
 - **Форум поддержки**: Взаимодействуйте с сообществом или обратитесь за поддержкой по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 Надеемся, этот урок был полезен. Счастливого кодирования и приятного использования Aspose.Slides для ваших презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

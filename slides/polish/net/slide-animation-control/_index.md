@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrola animacji slajdów
-
 
 ## Wstęp:
 
@@ -44,11 +37,3 @@ Dowiedz się, jak kontrolować typy animacji w slajdach programu PowerPoint za p
 Dowiedz się, jak powtarzać animacje na slajdzie za pomocą Aspose.Slides dla .NET. Ten przewodnik krok po kroku zawiera kod źródłowy i jasne instrukcje dotyczące dodawania wciągających animacji do prezentacji PowerPoint programowo.
 ### [Przewiń animację na slajdzie](./rewind-animation-on-slide/)
 Dowiedz się, jak przewijać animacje na slajdach programu PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku z kompletnymi przykładami kodu źródłowego, aby dynamicznie ulepszyć swoje prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /it/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungi Excel a PowerPoint: Presentazione dinamica con grafico a torta usando Aspose.Slides per Java
 
 Nell'ambiente odierno guidato dai dati, **add Excel to PowerPoint** rapidamente e in modo affidabile così il tuo pubblico può vedere i numeri in formato visivo. Questo tutorial ti guida nella generazione di un PowerPoint da Excel, nella creazione di un grafico a torta con Java e nella configurazione dell'intervallo di dati del grafico — tutto con Aspose.Slides per Java. Alla fine avrai una presentazione pronta all'uso che estrae dati live direttamente da una cartella di lavoro Excel.
@@ -302,17 +297,8 @@ A: Sì – dopo aver recuperato la serie, puoi impostare `series.getDataPoints()
 **Tested With:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come aggiornare l'intervallo dati del grafico PowerPoint usando Aspose.Slides per Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Come aggiungere un grafico a torta PowerPoint con Aspose.Slides per Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Come aggiungere grafici a PowerPoint usando Aspose.Slides per Java: Guida passo passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bài thuyết trình PowerPoint với TextBox trong Aspose.Slides cho .NET
 
 Aspose.Slides for .NET là một API mạnh mẽ cho phép các nhà phát triển tạo, chỉnh sửa và chuyển đổi các bài thuyết trình PowerPoint mà không cần Microsoft PowerPoint. Ví dụ này minh họa cách tạo bài thuyết trình với hộp văn bản tùy chỉnh, áp dụng định dạng và lưu dưới dạng tệp PPTX.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET là một API mạnh mẽ cho phép các nhà phát tri�
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

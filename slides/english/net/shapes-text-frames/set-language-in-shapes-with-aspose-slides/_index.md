@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Language in PowerPoint Shapes Using Aspose.Slides for .NET
 
 In the world of digital presentations, ensuring your content is accessible and correctly formatted across different languages can be a challenge. With Aspose.Slides for .NET, you can effortlessly set language attributes for text within shapes in PowerPoint slides. This feature is especially beneficial when preparing multilingual documents or ensuring consistency in global communications.
@@ -113,11 +108,3 @@ Finally, save your presentation to a specified path:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

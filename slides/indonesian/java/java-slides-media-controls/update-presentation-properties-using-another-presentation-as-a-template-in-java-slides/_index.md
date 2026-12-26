@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbarui Properti Presentasi Menggunakan Presentasi Lain sebagai Template di Java Slides
-
 
 ## Pengantar untuk Memperbarui Properti Presentasi Menggunakan Presentasi Lain sebagai Template di Java Slides
 
@@ -130,11 +123,3 @@ Ya, Anda dapat menyesuaikan kode untuk memperbarui properti tertentu berdasarkan
 ### Apakah ada batasan pada jenis presentasi yang dapat diperbarui?
 
 Tidak, Anda dapat memperbarui properti untuk presentasi dalam berbagai format, termasuk PPTX, ODP, dan PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

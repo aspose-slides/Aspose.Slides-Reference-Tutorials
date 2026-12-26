@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การประมวลผลบันทึกการนำเสนอ PowerPoint แบบอัตโนมัติด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถผสานการทำงานอัตโนมัติของ PowerPoint เข้ากับแอปพลิเคชัน .NET ของคุณได้อย่างราบรื่นโดยใช้ Aspose.Slides ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

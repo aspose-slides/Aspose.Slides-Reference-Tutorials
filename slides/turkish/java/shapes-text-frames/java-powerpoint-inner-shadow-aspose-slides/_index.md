@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint'te Ustalaşma: Aspose.Slides ile Metne İç Gölge Uygulama
 
 ## giriiş
@@ -192,11 +187,3 @@ A: Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/ja
 - **Belgeleme**: Ayrıntılı rehberliği keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/slides/java/).
 - **Satın almak**: Lisansı doğrudan şu şekilde edinin: [Aspose Satın Alma Sayfası](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

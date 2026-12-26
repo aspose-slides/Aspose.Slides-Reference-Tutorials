@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como marcar formas como decorativas no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -154,11 +149,3 @@ Por que não tentar implementar essa solução em seu próximo projeto de aprese
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Explore estes recursos para aprofundar seu conhecimento e aprimorar suas habilidades com o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

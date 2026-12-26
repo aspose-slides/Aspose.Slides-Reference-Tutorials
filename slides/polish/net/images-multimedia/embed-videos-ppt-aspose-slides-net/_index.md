@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać filmy w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -184,11 +179,3 @@ A5: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) aby
 - **Wsparcie**:Dołącz do dyskusji lub zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Rozpocznij przygodę z automatyzacją i ulepszaniem prezentacji PowerPoint już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

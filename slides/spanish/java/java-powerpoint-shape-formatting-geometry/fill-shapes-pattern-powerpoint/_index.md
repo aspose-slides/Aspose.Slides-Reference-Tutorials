@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rellenar formas con patrones en PowerPoint
 
 ## Introducción
@@ -102,11 +96,3 @@ Sí, puedes obtener una prueba gratuita desde [aquí](https://releases.aspose.co
 Sí, Aspose.Slides para Java le permite abrir, editar y guardar presentaciones de PowerPoint existentes.
 ### ¿Dónde puedo obtener soporte para Aspose.Slides para Java?
 Puede obtener ayuda de la [Foro de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

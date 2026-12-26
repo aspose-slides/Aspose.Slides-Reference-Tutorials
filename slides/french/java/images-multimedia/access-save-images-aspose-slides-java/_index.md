@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder et enregistrer des images dans des présentations à l'aide d'Aspose.Slides Java
 
 Dans le monde numérique actuel, gérer efficacement le contenu des présentations est essentiel pour transmettre l'information de manière claire et efficace. Ce tutoriel propose un guide complet sur l'utilisation d'Aspose.Slides pour Java pour accéder aux images de vos présentations, les enregistrer et les optimiser.
@@ -177,11 +172,3 @@ Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

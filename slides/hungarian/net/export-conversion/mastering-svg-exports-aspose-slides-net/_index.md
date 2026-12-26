@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG exportálás mestere az Aspose.Slides for .NET segítségével: Alakzat- és szövegformázási útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ A: Figyeljen a hiányzó betűtípusokra, és győződjön meg arról, hogy mind
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el SVG utazásodra még ma az Aspose.Slides segítségével, és emeld prezentációs projektjeid minőségét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

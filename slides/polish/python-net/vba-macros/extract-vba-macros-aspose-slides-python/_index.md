@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić makra VBA z programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -165,11 +160,3 @@ Teraz wiesz, jak wyodrębnić makra VBA z prezentacji PowerPoint za pomocą Aspo
 - **Kup licencję**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Pobierz wersję próbną](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

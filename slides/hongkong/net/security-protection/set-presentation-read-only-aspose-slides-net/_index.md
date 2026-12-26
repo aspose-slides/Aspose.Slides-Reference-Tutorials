@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將簡報設定為唯讀模式
 
 ## 介紹
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 透過了解這些步驟和資源，您就可以使用 Aspose.Slides for .NET 有效地管理簡報的安全性。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

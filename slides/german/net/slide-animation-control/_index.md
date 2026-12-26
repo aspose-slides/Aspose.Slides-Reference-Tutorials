@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Steuerung der Folienanimation
-
 
 ## Einführung:
 
@@ -44,11 +37,3 @@ Erfahren Sie, wie Sie Animationstypen in PowerPoint-Folien mit Aspose.Slides fü
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Animationen auf einer Folie wiederholen. Diese Schritt-für-Schritt-Anleitung bietet Quellcode und klare Anweisungen zum programmgesteuerten Hinzufügen fesselnder Animationen zu PowerPoint-Präsentationen.
 ### [Animation auf Folie zurückspulen](./rewind-animation-on-slide/)
 Erfahren Sie, wie Sie Animationen auf PowerPoint-Folien mit Aspose.Slides für .NET zurückspulen. Folgen Sie dieser Schritt-für-Schritt-Anleitung mit vollständigen Quellcodebeispielen, um Ihre Präsentationen dynamisch zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

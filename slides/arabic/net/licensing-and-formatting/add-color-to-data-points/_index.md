@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلوين المخططات باستخدام Aspose.Slides لـ .NET
-
 
 في هذا الدليل التفصيلي، سنشرح لك عملية إضافة ألوان إلى نقاط البيانات في مخطط بياني باستخدام Aspose.Slides لـ .NET. Aspose.Slides مكتبة فعّالة للعمل مع عروض PowerPoint التقديمية في تطبيقات .NET. إضافة الألوان إلى نقاط البيانات في مخطط بياني تجعل عروضك التقديمية أكثر جاذبية بصريًا وأسهل فهمًا.
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 في هذا المثال، سنضيف اللون إلى نقاط البيانات في مخطط باستخدام نوع مخطط Sunburst.
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### كيف أحصل على الدعم لـ Aspose.Slides لـ .NET؟
    للحصول على الدعم والمناقشات، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

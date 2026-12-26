@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile PowerPoint Otomasyon Ustalığı
 
 ## giriiş
@@ -232,11 +227,3 @@ Bu teknikleri gerçek bir projede uygulamayı deneyin veya danışarak daha geli
 
 **S5:** Aspose.Slides Java ile slayt geçişlerini otomatikleştirmek mümkün müdür?
 - **A:** Evet, Aspose.Slides özelliklerini kullanarak slayt geçişlerini programlı olarak ayarlayabilir ve otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

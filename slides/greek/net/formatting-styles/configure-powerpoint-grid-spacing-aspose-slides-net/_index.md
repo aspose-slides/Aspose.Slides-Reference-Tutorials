@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη διαμόρφωση διαστήματος πλέγματος του PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **Φόρουμ υποστήριξης:** Αποκτήστε πρόσβαση σε βοήθεια και λύσεις από την κοινότητα.
 
 Αυτό το σεμινάριο στοχεύει να κάνει την εμπειρία σας με τη διαμόρφωση παρουσιάσεων PowerPoint όσο το δυνατόν πιο ομαλή. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας σε καθορισμένη θέση στο PowerPoint
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Το Aspose.Slides προσφέρει ισχυρές λειτουργίες, εκτενή τεκμηρίωση και εξαιρετική υποστήριξη, καθιστώντας το μια προτιμώμενη επιλογή για χειρισμούς PowerPoint.
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Slides;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/) για ολοκληρωμένα σεμινάρια και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

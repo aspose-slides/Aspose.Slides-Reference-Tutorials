@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo establecer un rango de datos en un gráfico usando Aspose.Slides .NET
 
 ## Introducción
@@ -141,11 +136,3 @@ Siguiendo esta guía, ha aprendido a definir un rango de datos en un gráfico me
 - **Foro de soporte:** [Soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje con Aspose.Slides y revoluciona tu forma de gestionar presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

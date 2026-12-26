@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een op percentages gebaseerd gestapeld kolomdiagram maken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -186,11 +181,3 @@ A2: Het ondersteunt verschillende diagrammen, zoals cirkel-, staaf-, kolom-, lij
 
 **V3: Hoe ga ik aan de slag met Aspose.Slides voor .NET?**
 A3: Installeer de bibliotheek met NuGet of .NET CLI zoals hierboven beschreven. Volg onze documentatie om uw eerste grafiek te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

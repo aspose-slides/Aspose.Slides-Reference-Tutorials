@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar nodos a SmartArt en PowerPoint con Java
 
 ## Introducción
@@ -79,11 +73,3 @@ Por supuesto, puede iterar a través de las diapositivas y agregar nodos SmartAr
 Sí, Aspose.Slides para Java ofrece un conjunto completo de funciones para la manipulación de PowerPoint, incluida la creación de diapositivas, animación y gestión de formas.
 ### ¿Dónde puedo buscar ayuda o soporte para Aspose.Slides para Java?
 Puedes visitar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para obtener apoyo de la comunidad o explorar la documentación para obtener orientación detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man anpassar diagramförklaringar i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -140,11 +135,3 @@ Nästa steg inkluderar att utforska andra Aspose.Slides-funktioner eller fördju
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att skapa mer dynamiska och visuellt tilltalande presentationer med Aspose.Slides för Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

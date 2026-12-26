@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kördiagramok létrehozása és testreszabása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Most már elsajátítottad a kördiagramok PowerPointban történő létrehozás
    - Használat `IsColorVaried` a `ParentSeriesGroup` a változatos szeletszínek engedélyezéséhez.
 3. **Mi van, ha a prezentációm lassú sok diagram kezelésekor?**
    - Optimalizáljon az adatok összetettségének csökkentésével és a diagramobjektumok lehetőség szerinti újrafelhasználásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

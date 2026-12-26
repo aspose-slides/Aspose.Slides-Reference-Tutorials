@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 그라데이션으로 도형 채우기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Slides를 다음과 함께 사용할 수 있습니다. [무료 체험](ht
 지원을 받으려면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### Java용 Aspose.Slides의 최신 버전은 어디에서 다운로드할 수 있나요?
 최신 버전은 다음에서 다운로드할 수 있습니다. [Aspose.Slides 다운로드 페이지](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

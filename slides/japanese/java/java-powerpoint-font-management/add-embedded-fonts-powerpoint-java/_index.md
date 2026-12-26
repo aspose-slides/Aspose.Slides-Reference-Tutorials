@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointに埋め込みフォントを追加する
 
 ## 導入
@@ -77,11 +71,3 @@ PowerPointプレゼンテーションに埋め込みフォントを追加する�
 Aspose.Slides for Java は、プレゼンテーションでよく使用される幅広いフォントをカバーする TrueType フォントの埋め込みをサポートしています。
 ### Aspose.Slides for Java を使用してプログラムでフォントを埋め込むことはできますか?
 はい、このチュートリアルで説明されているように、Aspose.Slides for Java API を使用してプログラムでフォントを埋め込むことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

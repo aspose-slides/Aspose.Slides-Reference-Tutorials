@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET 프레젠테이션에 내장 비디오 추가
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides는 MP4, AVI, WMV를 포함한 다양한 비디오 형식을 지원
 내장된 비디오의 수는 일반적으로 프레젠테이션 소프트웨어의 용량에 따라 제한됩니다.
 ### 추가 지원을 요청하거나 내 경험을 공유하려면 어떻게 해야 합니까?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác định các ô đã hợp nhất trong bảng PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý các ô đã hợp nhất trong bảng PowerPoint. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

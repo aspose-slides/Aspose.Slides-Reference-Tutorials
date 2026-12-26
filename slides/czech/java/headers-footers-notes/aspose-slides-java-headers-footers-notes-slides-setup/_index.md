@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit záhlaví a zápatí pro snímky s poznámkami v Javě pomocí Aspose.Slides
 
 Vítejte v tomto komplexním průvodci nastavením záhlaví a zápatí pro snímky s poznámkami pomocí Aspose.Slides pro Javu. Ať už připravujete prezentace pro svůj tým nebo klienty, konzistentní informace v záhlaví a zápatí napříč všemi snímky mohou výrazně zvýšit profesionalitu vašich dokumentů.
@@ -177,11 +172,3 @@ A: Optimalizujte výkon načítáním pouze nezbytných snímků a zajištěním
 - **Stáhnout**: [Aspose.Slides pro verze Javy](https://releases.aspose.com/slides/java/)
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

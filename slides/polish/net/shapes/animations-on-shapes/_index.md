@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie animowanych efektów tekstowych w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia animowanych efektów tekstowych w prezentacjach PowerPoint programowo. Ten przykład pokazuje, jak utworzyć pole tekstowe z efektami animacji, w tym niestandardową ścieżkę ruchu wyzwalaną kliknięciem przycisku. Kod tworzy prezentację z prostokątnym kształtem zawierającym tekst, stosuje animację PathFootball i dodaje niestandardową ścieżkę ruchu zdefiniowaną przez użytkownika, którą można wyzwalać interaktywnie.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla platformy .NET, korzystając z jednej z następujących metod:
@@ -53,11 +42,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia animowanych efe
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

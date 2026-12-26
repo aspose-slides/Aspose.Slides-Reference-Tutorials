@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการเพิ่มกรอบรูปด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides รองรับภาษา .NET เป็นหลัก แ�
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อแสวงหาความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ Aspose
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 คุณสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

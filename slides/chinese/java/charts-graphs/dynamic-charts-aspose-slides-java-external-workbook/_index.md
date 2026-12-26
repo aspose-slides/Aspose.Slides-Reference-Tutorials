@@ -65,11 +65,6 @@ url: /zh/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 演示文稿中使用 Aspose.Slides 创建图表：链接外部工作簿
 
 ## 介绍
@@ -232,12 +227,3 @@ A5: 完全可以。该 API 支持无头运行，您可以在服务器上生成�
 - [如何使用 Aspose.Slides 在 Java 中创建图表：综合指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 动画图表 – 分步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

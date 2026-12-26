@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'estrazione di collegamenti ipertestuali in PowerPoint utilizzando Aspose.Slides per .NET
 
 Scopri le tecniche per estrarre senza problemi sia URL visualizzati (fittizi) che collegamenti ipertestuali reali incorporati nelle diapositive di PowerPoint utilizzando Aspose.Slides per .NET. Questo tutorial è la guida definitiva per padroneggiare l'estrazione di collegamenti ipertestuali, migliorare l'automazione dei documenti e migliorare l'accuratezza dei dati.
@@ -169,11 +164,3 @@ Hai imparato a configurare Aspose.Slides, a estrarre collegamenti ipertestuali v
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Questo tutorial fornisce un approccio strutturato per padroneggiare l'estrazione di collegamenti ipertestuali nei file PowerPoint utilizzando Aspose.Slides per .NET, consentendo di gestire in modo efficiente complesse attività di automazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

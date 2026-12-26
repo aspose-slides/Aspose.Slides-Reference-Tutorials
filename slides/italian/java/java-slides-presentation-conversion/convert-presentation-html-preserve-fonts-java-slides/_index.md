@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversione di una presentazione in HTML mantenendo i caratteri originali in Java Slides
-
 
 ## Introduzione alla conversione di presentazioni in HTML con conservazione dei caratteri originali in Java Slides
 
@@ -119,11 +112,3 @@ Questo esempio di codice è progettato per file PPTX. Se è necessario convertir
 ### Come posso personalizzare ulteriormente l'output HTML?
 
 Puoi esplorare il `HtmlOptions` classe per personalizzare vari aspetti dell'output HTML, come le dimensioni della diapositiva, la qualità dell'immagine e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

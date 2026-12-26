@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm siêu liên kết vào slide trong .NET bằng Aspose.Slides
-
 
 Trong thế giới thuyết trình kỹ thuật số, tính tương tác là chìa khóa. Thêm siêu liên kết vào slide có thể khiến bài thuyết trình của bạn hấp dẫn và nhiều thông tin hơn. Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn tạo, sửa đổi và thao tác các bài thuyết trình PowerPoint theo chương trình. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thêm siêu liên kết vào slide bằng Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides cung cấp nhiều tính năng tương tác, bao gồm các nút h
 ### 5. Aspose.Slides có hỗ trợ các ngôn ngữ lập trình khác không?
 
 Có, Aspose.Slides hỗ trợ nhiều ngôn ngữ lập trình khác nhau, bao gồm Java và Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

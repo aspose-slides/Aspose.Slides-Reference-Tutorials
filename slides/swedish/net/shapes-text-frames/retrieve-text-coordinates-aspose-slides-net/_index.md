@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar koordinater för textdelar med Aspose.Slides .NET: En omfattande guide
 
 ## Introduktion
@@ -170,11 +165,3 @@ A5: Även om Aspose.Slides är robust kan mycket stora filer kräva ytterligare 
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Börja implementera dessa lösningar i dina projekt och utforska Aspose.Slides fulla potential för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

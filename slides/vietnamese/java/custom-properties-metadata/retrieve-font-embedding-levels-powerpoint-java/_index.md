@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Các cấp độ nhúng phông chữ chính trong PowerPoint bằng Java
 ## Giới thiệu
 Đảm bảo phông chữ của bạn hiển thị chính xác trên các thiết bị và nền tảng khác nhau khi chia sẻ bản trình bày PowerPoint có thể là một thách thức. Hướng dẫn này trình bày cách lấy các mức nhúng phông chữ của tệp PowerPoint bằng Aspose.Slides for Java, một thư viện mạnh mẽ được thiết kế để xử lý tài liệu.
@@ -133,11 +128,3 @@ Khi làm việc với Aspose.Slides for Java, hãy cân nhắc những mẹo sau
 ## Phần kết luận
 Trong hướng dẫn này, bạn đã học cách lấy mức nhúng phông chữ trong PowerPoint bằng Aspose.Slides for Java, cùng với các tính năng quản lý phông chữ khác. Bằng cách hiểu các kỹ thuật này, bạn có thể đảm bảo các bài thuyết trình của mình trông nhất quán trên các nền tảng khác nhau và tuân thủ các yêu cầu cấp phép.
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu thêm các tính năng nâng cao hơn của Aspose.Slides hoặc thử nghiệm tích hợp chức năng này vào quy trình xử lý tài liệu lớn hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

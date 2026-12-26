@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضغط الصور في PowerPoint باستخدام Aspose.Slides Python
 ## تحسين عروض PowerPoint عن طريق ضغط الصور بكفاءة
 ### مقدمة
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # بالبايتات
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بالاستفادة من هذه الموارد، يمكنك تعميق فهمك واستخدام Aspose.Slides for Python بفعالية لإدارة عروض PowerPoint التقديمية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

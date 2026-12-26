@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i formatować tabele obramowane w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -167,11 +162,3 @@ A5: Tak, możesz ustawić indywidualne szerokości za pomocą `border_top.width`
 - **Zakup**:Zabezpiecz licencję poprzez [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Testuj funkcje za pomocą [Bezpłatna licencja próbna](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**:Uzyskaj tymczasowe
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

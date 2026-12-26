@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-be az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -66,11 +60,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspo
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért, vagy vegye fel a kapcsolatot az Aspose ügyfélszolgálatával szakmai segítségért.
 ### Vásárolhatok ideiglenes licencet az Aspose.Slides for Java-hoz?
 Igen, ideiglenes jogosítványt szerezhet be a [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

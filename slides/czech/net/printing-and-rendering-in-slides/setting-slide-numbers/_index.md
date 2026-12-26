@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení číslování snímků pro prezentace pomocí Aspose.Slides
 
 ## Zavedení
@@ -71,11 +65,3 @@ Viz [Stránka s licencí Aspose.Slides](https://purchase.aspose.com/buy) pro pod
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro komunitní podporu nebo prozkoumejte možnosti prémiové podpory.
 ### Mohu si Aspose.Slides vyzkoušet před zakoupením?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

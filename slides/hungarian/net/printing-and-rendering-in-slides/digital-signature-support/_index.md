@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírások hozzáadása PowerPointhoz az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Igen, kérhetsz ingyenes próbaverziót [itt](https://releases.aspose.com/).
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/net/).
 ### Segítségre van szüksége, vagy további kérdései vannak?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

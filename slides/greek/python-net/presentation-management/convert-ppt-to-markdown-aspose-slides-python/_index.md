@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε το PowerPoint σε Markdown χρησιμοποιώντας το Aspose.Slides για Python: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ def setup_markdown_options():
 - [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da Veri Etiketleriyle Kabarcık Grafikleri Nasıl Oluşturulur
 ## giriiş
 Veri görselleştirme, içgörüleri ve eğilimleri etkili bir şekilde iletmek için olmazsa olmazdır. Veri etiketlerini manuel olarak eklemek zahmetli ve hataya açık olabilir. Bu eğitim, Python için Aspose.Slides kullanarak bu işlemin nasıl otomatikleştirileceğini gösterir ve sunumlarınızdaki hücre değerlerinden otomatik veri etiketlemeli kabarcık grafikleri oluşturmanıza olanak tanır.
@@ -133,11 +128,3 @@ A: Başvurunuzu şu şekilde yapın: [satın alma sayfası](https://purchase.asp
 A: Balon, çubuk, çizgi ve daha fazlası dahil olmak üzere çeşitli grafikleri destekler.
 **S5: Bir grafikteki mevcut veri etiketlerini nasıl güncellerim?**
 A: Değiştir `value_from_cell` Yukarıda gösterildiği gibi yeni hücre değerlerine işaret eden özellik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

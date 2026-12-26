@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdések igazítása PowerPointban Java használatával
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Tekintse meg az átfogó dokumentációt és a kódmintákat a következő címe
 Az Aspose.Slides számos PowerPoint formátumot támogat, biztosítva a kompatibilitást a különböző verziók között.
 ### Kipróbálhatom az Aspose.Slides-t vásárlás előtt?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

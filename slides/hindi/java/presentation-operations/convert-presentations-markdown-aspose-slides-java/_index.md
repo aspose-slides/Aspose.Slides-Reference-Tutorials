@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को मार्कडाउन में बदलें
 
 ## परिचय
@@ -180,11 +175,3 @@ Aspose.Slides के अपने उपयोग को अनुकूलि�
 - **अस्थायी लाइसेंस:** व्यापक मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध करें।
 
 इस गाइड का पालन करके, अब आप कुशल और बहुमुखी प्रस्तुति रूपांतरण के लिए Aspose.Slides Java का लाभ उठाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja kolorów serii wykresów PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -194,11 +189,3 @@ A4: Użyj pętli, aby dynamicznie dodawać serie i stosować kolory, korzystają
 
 **P5: Co zrobić, jeśli dane na wykresie pochodzą z zewnętrznego źródła, np. bazy danych?**
 A5: Zintegruj Aspose.Slides ze złączami baz danych Pythona (np. SQLAlchemy, PyODBC), aby pobierać i wstawiać dane bezpośrednio do wykresów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

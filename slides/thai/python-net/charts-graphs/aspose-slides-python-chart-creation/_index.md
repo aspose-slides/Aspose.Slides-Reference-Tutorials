@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ไม่ว่าคุณจะนำเสนอแนวคิดต่อนักลงทุนหรือแบ่งปันข้อมูลเชิงลึกในการประชุม การแสดงข้อมูลด้วยแผนภูมิมักจะช่วยเพิ่มผลกระทบของงานนำเสนอของคุณได้อย่างมาก อย่างไรก็ตาม การเพิ่มและจัดการองค์ประกอบเหล่านี้ด้วยตนเองอาจใช้เวลานาน ด้วย Aspose.Slides สำหรับ Python คุณสามารถทำให้กระบวนการนี้เป็นอัตโนมัติได้อย่างมีประสิทธิภาพ
@@ -120,11 +115,3 @@ for worksheet in workbook.worksheets:
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [รับการเข้าถึงชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมการสนับสนุนชุมชน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

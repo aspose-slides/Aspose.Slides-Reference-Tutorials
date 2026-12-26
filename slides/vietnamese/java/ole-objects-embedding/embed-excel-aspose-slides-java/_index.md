@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng các tệp Excel vào các trang trình bày PowerPoint bằng Aspose.Slides cho Java
 
 Trong thế giới tập trung vào dữ liệu ngày nay, việc tích hợp bảng tính vào bài thuyết trình một cách hiệu quả là rất quan trọng. Hướng dẫn này sẽ chỉ cho bạn cách nhúng các tệp Microsoft Excel dưới dạng đối tượng Liên kết và Nhúng đối tượng (OLE) bằng thư viện Aspose.Slides for Java mạnh mẽ.
@@ -191,11 +186,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách nhú
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để kiểm tra Aspose.Slides
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời tại đây: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia cộng đồng để được giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

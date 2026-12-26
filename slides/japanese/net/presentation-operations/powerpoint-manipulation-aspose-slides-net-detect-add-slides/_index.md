@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint ファイル管理をマスター: フォーマットを検出してスライドを簡単に追加
 
 ## 導入
@@ -198,11 +193,3 @@ PowerPoint 管理を次のレベルに引き上げる準備はできましたか
 - **サポート：** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドを読めば、Aspose.Slides for .NET をプロジェクトで活用するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

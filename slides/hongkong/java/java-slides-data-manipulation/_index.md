@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片資料操作
-
 
 您準備好掌握 Java Slides 資料操作的藝術了嗎？別再猶豫了。在本綜合指南中，我們將引導您了解使用 Aspose.Slides for Java 建立、修改和增強投影片簡報的複雜細節。無論您是經驗豐富的開發人員還是剛開始進入 Java Slides 世界，我們的教學都將為您提供所需的知識和技能。
 
@@ -104,11 +97,3 @@ Java Slides 中的主圖表系列與 Aspose.Slides for Java 重疊。逐步學�
 了解如何在 Aspose.Slides for Java 中設定資料標籤的標註。帶有原始程式碼的分步指南。
 ### [在 Java 投影片中設定分類軸的日期格式](./setting-date-format-category-axis-java-slides/)
 了解如何使用 Aspose.Slides for Java 為 PowerPoint 圖表中的類別軸設定日期格式。帶有原始程式碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

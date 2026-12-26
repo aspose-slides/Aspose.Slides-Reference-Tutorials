@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-creatie met Aspose.Slides .NET
 
 ## Invoering
@@ -174,11 +169,3 @@ Experimenteer met verschillende vormen en effecten of ontdek de extra Aspose.Sli
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog aan uw reis om PowerPoint-automatisering onder de knie te krijgen met Aspose.Slides .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

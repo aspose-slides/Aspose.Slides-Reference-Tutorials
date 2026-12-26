@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo reemplazar fuentes en presentaciones de PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -169,11 +164,3 @@ Aprendió a reemplazar fuentes en presentaciones de PowerPoint con Aspose.Slides
 - **Apoyo**: https://forum.aspose.com/c/slides/11
 
 ¡No dudes en contactarnos en el foro de Aspose si tienes alguna pregunta o necesitas ayuda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

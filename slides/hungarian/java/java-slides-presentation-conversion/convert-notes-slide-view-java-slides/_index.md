@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek dianézetének konvertálása Java diákban
-
 
 ## Bevezetés a Jegyzetek dianézetének konvertálásához Java diákban az Aspose.Slides használatával
 
@@ -109,12 +102,3 @@ Az Aspose.Slides úgy lett kialakítva, hogy különféle PowerPoint formátumok
 ### Hol találok további kódpéldákat és oktatóanyagokat az Aspose.Slides for Java-hoz?
 
 Rengeteg kódpéldát és oktatóanyagot találhatsz a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)A dokumentációban további információkat találhat ennek a hatékony könyvtárnak a képességeiről.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

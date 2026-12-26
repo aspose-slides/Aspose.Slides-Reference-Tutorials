@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till digitala signaturer i PowerPoint med Aspose.Slides
 
 ## Introduktion
@@ -70,11 +64,3 @@ Ja, du kan få en gratis provperiod [här](https://releases.aspose.com/).
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/net/).
 ### Behöver du stöd eller har du ytterligare frågor?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

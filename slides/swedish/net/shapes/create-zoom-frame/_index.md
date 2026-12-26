@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa zoomramar i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET gör det möjligt för utvecklare att skapa interaktiva PowerPoint-presentationer med Zoom Frames – en kraftfull funktion som låter användare navigera mellan bilder med visuella miniatyrbilder. Det här exemplet visar hur man skapar en presentation med flera bilder, anpassar deras bakgrunder, lägger till textinnehåll och implementerar zoomramar med olika formateringsalternativ för att förbättra navigering och visuell attraktionskraft.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera via NuGet-pakethanteraren:
@@ -42,11 +31,3 @@ Aspose.Slides för .NET gör det möjligt för utvecklare att skapa interaktiva 
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

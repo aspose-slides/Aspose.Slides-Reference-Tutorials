@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Schrifteigenschaften in Java-Folien
-
 
 ## Einführung in das Festlegen von Schrifteigenschaften in Java-Folien
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Greifen Sie hier auf die Schrifteigenschaften von Textelementen zu und passen Sie sie an
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

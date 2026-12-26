@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 프레젠테이션 글꼴 대체 마스터하기
 
 ## 소개
@@ -155,11 +150,3 @@ Aspose.Slides for .NET에서 글꼴 대체 검색 기능을 완벽하게 활용�
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides를 완벽하게 다루는 여정을 시작하고 다양한 플랫폼에서 프레젠테이션을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

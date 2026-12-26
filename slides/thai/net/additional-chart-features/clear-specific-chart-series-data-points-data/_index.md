@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เคลียร์จุดข้อมูลชุดแผนภูมิเฉพาะด้วย Aspose.Slides .NET
-
 
 Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับการนำเสนอ PowerPoint ได้ด้วยโปรแกรม ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการล้างจุดข้อมูลของชุดแผนภูมิเฉพาะในการนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET เมื่อจบบทช่วยสอนนี้ คุณจะสามารถจัดการจุดข้อมูลของแผนภูมิได้อย่างง่ายดาย
 
@@ -103,11 +96,3 @@ Aspose.Slides ได้รับการออกแบบมาโดยเฉ
 
 ### มีชุมชนหรือชุมชนนักพัฒนาสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 ใช่ คุณสามารถเข้าร่วมชุมชน Aspose บนฟอรัมของพวกเขาเพื่อการสนทนา ถามคำถาม และแบ่งปันประสบการณ์ของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

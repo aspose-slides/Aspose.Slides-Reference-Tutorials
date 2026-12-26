@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een aangepaste opsommingstekenafbeelding implementeren in SmartArt met Aspose.Slides voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ Door deze handleiding te volgen, hebt u met succes een SmartArt-knooppunt aangep
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides voor .NET om opvallende presentaties te maken en uw boodschap effectief over te brengen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

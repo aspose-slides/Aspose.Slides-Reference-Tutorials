@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico Sunburst em Slides Java
-
 
 ## Introdução ao Sunburst Chart em Slides Java com Aspose.Slides
 
@@ -176,11 +169,3 @@ Para adicionar dicas de ferramentas ao gráfico Sunburst, você pode definir o f
 ### É possível criar gráficos Sunburst interativos com hiperlinks?
 
 Sim, você pode criar gráficos Sunburst interativos com hiperlinks adicionando-os a elementos ou segmentos específicos do gráfico. Consulte a documentação do Aspose.Slides para obter detalhes sobre como adicionar hiperlinks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

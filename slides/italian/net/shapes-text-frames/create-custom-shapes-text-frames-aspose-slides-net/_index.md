@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e personalizzare forme e cornici di testo in .NET utilizzando Aspose.Slides
 
 ## Introduzione
@@ -140,11 +135,3 @@ Per esplorare ulteriormente le capacità di Aspose.Slides, ti consigliamo di con
    
 2. **Come posso salvare la presentazione dopo aver apportato modifiche?**
    - Utilizzare `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

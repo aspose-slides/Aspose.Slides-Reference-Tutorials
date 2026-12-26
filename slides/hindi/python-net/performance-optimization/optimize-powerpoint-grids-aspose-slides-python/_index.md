@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के साथ PowerPoint ग्रिड को अनुकूलित करें: एक चरण-दर-चरण मार्गदर्शिका
 ## परिचय
 क्या आप PowerPoint स्लाइड में डिफ़ॉल्ट स्पेसिंग की बाधाओं से मुक्त होना चाहते हैं? इष्टतम ग्रिड गुण प्राप्त करने से आपकी प्रस्तुतियाँ काफ़ी हद तक बेहतर हो सकती हैं, जिससे वे ज़्यादा प्रभावशाली और पेशेवर बन सकती हैं। यह ट्यूटोरियल आपको पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड ग्रिड गुणों को अनुकूलित करने के बारे में मार्गदर्शन करेगा।
@@ -120,11 +115,3 @@ Aspose.Slides को गतिशील स्लाइड सामग्री
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 Aspose.Slides Python के साथ PowerPoint प्रस्तुतियों पर अपनी महारत बढ़ाने के लिए इन संसाधनों का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

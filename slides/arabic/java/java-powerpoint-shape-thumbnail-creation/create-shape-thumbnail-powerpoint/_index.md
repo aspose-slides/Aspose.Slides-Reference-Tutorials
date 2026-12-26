@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة للشكل في PowerPoint
 
 ## مقدمة
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 بالتأكيد! يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides من [هنا](https://releases.aspose.com/) لتقييم مميزاته وقدراته.
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides؟
 إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة بشأن Aspose.Slides، يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

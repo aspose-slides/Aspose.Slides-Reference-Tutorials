@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides.NET के साथ आकर्षक प्रस्तुतियाँ बनाना: एक संपूर्ण मार्गदर्शिका
 
 ## परिचय
@@ -211,11 +206,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **सहायता:** चर्चा में शामिल हों और सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 .NET के लिए Aspose.Slides का उपयोग करके गतिशील प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

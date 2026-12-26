@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके चार्ट अक्ष स्केल को NONE पर कैसे सेट करें
 ## परिचय
 दृश्य रूप से आकर्षक चार्ट बनाने के लिए अक्सर उनके अक्ष स्केल को ठीक करने की आवश्यकता होती है। यह ट्यूटोरियल क्षैतिज अक्ष प्रमुख इकाई स्केल को सेट करने का प्रदर्शन करता है `NONE` पायथन में Aspose.Slides का उपयोग करके चार्ट के लिए, जो आपकी प्रस्तुतियों में डेटा विज़ुअलाइज़ेशन को अनुकूलित करने के लिए एकदम सही है।
@@ -117,11 +112,3 @@ Aspose.Slides के साथ काम करते समय:
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

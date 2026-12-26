@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 将数学表达式导出为 LaTeX：综合指南
 
 在学术和技术文档领域，清晰地呈现数学表达式至关重要。将演示文稿中的复杂方程式转换为像 LaTeX 这样广泛使用的格式可能颇具挑战性。 **Aspose.Slides for Python** 简化了此过程，实现无缝转换。本教程将指导您使用 Python 中的 Aspose.Slides 将数学段落导出为 LaTeX。
@@ -156,11 +151,3 @@ A：使用 `MathematicalText` 方法并按所示加入它们。
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

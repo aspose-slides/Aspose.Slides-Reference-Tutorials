@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k vlastnostem prezentačního dokumentu a jejich úprava pomocí Aspose.Slides pro Javu
 
 Vítejte v tomto podrobném průvodci, jak efektivně používat Aspose.Slides pro Javu k správě vlastností dokumentů v prezentacích. Tento tutoriál je určen jak pro zkušené vývojáře, tak pro začátečníky a poskytuje vám potřebné dovednosti k využití Aspose.Slides ve vašich projektech.
@@ -179,11 +174,3 @@ Zvažte prozkoumání pokročilejších funkcí Aspose.Slides nebo jeho integrac
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 S touto příručkou jste dobře vybaveni pro práci s vlastnostmi dokumentů v prezentacích pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

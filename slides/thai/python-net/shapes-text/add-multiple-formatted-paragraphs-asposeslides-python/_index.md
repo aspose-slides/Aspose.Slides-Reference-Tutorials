@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มและจัดรูปแบบย่อหน้าหลายย่อหน้าใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 การสร้างงานนำเสนอ PowerPoint แบบไดนามิกและน่าสนใจสามารถปรับปรุงให้ดีขึ้นได้อย่างมากโดยการเพิ่มและจัดรูปแบบข้อความด้วยโปรแกรม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อเพิ่มย่อหน้าหลายย่อหน้าด้วยการจัดรูปแบบที่กำหนดเองในสไลด์ของคุณ ทำให้การสร้างงานนำเสนอหรือการรวมแอปพลิเคชันมีประสิทธิภาพมากขึ้น
@@ -177,11 +172,3 @@ A5: ใช้เทคนิคการจัดการทรัพยาก�
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **ตัวอย่าง GitHub**:สำรวจตัวอย่างโค้ดบนที่เก็บ GitHub ของ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

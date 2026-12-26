@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize as propriedades do PowerPoint com Aspose.Slides em Python: um guia para gerenciamento de propriedades personalizadas
 
 ## Introdução
@@ -139,11 +134,3 @@ Pronto para assumir o controle da edição das suas apresentações? Explore est
 - **Documentação**: Explore guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 - **Download**: Obtenha a versão mais recente do Aspose.Slides em seu [página de download](https://releases.aspose.com/slides/python-net/).
 - **Comprar**: Considere comprar uma licença para todos os recursos do [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

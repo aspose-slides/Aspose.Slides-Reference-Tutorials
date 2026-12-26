@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Manipulating SmartArt in PowerPoint Presentations
 
 ## Introduction
@@ -178,11 +173,3 @@ You've learned how to manipulate SmartArt in PowerPoint presentations using Aspo
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Start implementing these powerful features today to transform how you handle PowerPoint presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

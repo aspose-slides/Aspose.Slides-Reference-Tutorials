@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować PPTX do PDF z notatkami za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -174,11 +169,3 @@ W tym samouczku dowiedziałeś się, jak przekonwertować prezentację do format
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/slides/python-net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

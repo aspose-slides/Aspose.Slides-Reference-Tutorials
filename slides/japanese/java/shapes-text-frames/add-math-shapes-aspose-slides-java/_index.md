@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # プレゼンテーションの強化: Aspose.Slides for Java でスライドに数式図形を追加する
 
 ## 導入
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **ドキュメント:** [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/)
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/slides/java/)
 - **購入：** [Aspose.Slides for Java を購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

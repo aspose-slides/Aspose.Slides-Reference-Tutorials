@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση και χειρισμός του SmartArt σε Python χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/iterate_shapes.pptx') as pres:
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε το Aspose.Slides για Python και να ξεκλειδώσετε όλες τις δυνατότητες του αυτοματισμού παρουσιάσεων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

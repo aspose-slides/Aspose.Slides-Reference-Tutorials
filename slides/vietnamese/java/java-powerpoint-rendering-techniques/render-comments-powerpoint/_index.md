@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Bình luận trong PowerPoint
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Có, ngoài PNG, bạn có thể hiển thị bình luận sang các định d�
 Có, khi sử dụng Aspose.Slides, bạn có thể hiển thị bình luận vào hình ảnh mà không cần mở ứng dụng PowerPoint.
 ### Có cách nào để đưa bình luận trực tiếp vào tài liệu PDF không?
 Có, Aspose.Slides cung cấp chức năng hiển thị bình luận trực tiếp vào tài liệu PDF, cho phép tích hợp liền mạch vào quy trình làm việc tài liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

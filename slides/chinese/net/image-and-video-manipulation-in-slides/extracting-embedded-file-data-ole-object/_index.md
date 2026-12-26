@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET - 提取 OLE 对象数据教程
 
 ## 介绍
@@ -89,11 +83,3 @@ using (FileStream fs = new FileStream(extractedPath, FileMode.Create))
 是的，您可以获得免费试用版 [这里](https://releases。aspose.com/).
 ### 如何获得与 Aspose.Slides 相关的查询支持？
 访问 Aspose.Slides 支持论坛 [这里](https://forum.aspose.com/c/slides/11) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

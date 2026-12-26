@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách làm nổi bật văn bản trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -139,11 +134,3 @@ A: Lặp lại qua các hình dạng của từng slide và áp dụng `Highligh
 - **Dùng thử miễn phí**: Hãy thử các tính năng bằng cách tải xuống từ [trang web phát hành](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Đảm bảo giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

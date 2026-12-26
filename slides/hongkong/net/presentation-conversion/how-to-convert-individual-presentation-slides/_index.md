@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何轉換單一簡報投影片
-
 
 ## Aspose.Slides for .NET 簡介
 
@@ -149,11 +142,3 @@ Aspose.Slides for .NET 提供了廣泛的附加功能，例如在簡報中新增
 ### 我可以使用 Aspose.Slides 自訂投影片佈局嗎？
 
 是的，您可以使用 Aspose.Slides for .NET 自訂投影片佈局、新增形狀、圖像和應用程式動畫，從而完全控制您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

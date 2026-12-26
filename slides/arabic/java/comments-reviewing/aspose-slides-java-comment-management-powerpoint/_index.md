@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة التعليقات في PowerPoint باستخدام Aspose.Slides Java
 
 **إضافة وإزالة التعليقات الأصلية بكفاءة في عروض PowerPoint باستخدام Aspose.Slides Java**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11) للحصول على دعم المجتمع أو الاتصال بخدمة العملاء للحصول على المزيد من المساعدة.
 
 ## موارد
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

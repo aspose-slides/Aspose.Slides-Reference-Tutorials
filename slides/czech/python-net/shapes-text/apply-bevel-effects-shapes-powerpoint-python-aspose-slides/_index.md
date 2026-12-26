@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aplikovat efekty zkosení na tvary v PowerPointu pomocí Aspose.Slides a Pythonu
 
 ## Zavedení
@@ -175,11 +170,3 @@ Jste připraveni posunout své prezentační dovednosti na další úroveň? Zku
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte prozkoumávat rozsáhlé možnosti Aspose.Slides pro Python a vylepšete své prezentace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

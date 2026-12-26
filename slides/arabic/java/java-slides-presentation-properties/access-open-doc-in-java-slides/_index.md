@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى Open Doc في شرائح Java
-
 
 ## مقدمة إلى Access Open Doc في شرائح Java
 
@@ -94,11 +87,3 @@ pres.save(dataDir + "AccessOpenDoc_out.pptx", SaveFormat.Pptx);
 ### كيف يمكنني الاتصال بدعم Aspose إذا كانت لدي أسئلة أو مشكلات؟
 
 يمكنك التواصل مع دعم Aspose عبر قنوات الدعم المُدرجة على موقعهم الإلكتروني. يقدمون دعمًا مُخصصًا لمساعدتك في أي استفسارات أو مشاكل قد تواجهها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

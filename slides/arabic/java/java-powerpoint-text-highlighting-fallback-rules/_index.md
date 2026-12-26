@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قواعد تمييز النص والرجوع إليه في Java PowerPoint
-
 
 ## مقدمة
 
@@ -34,11 +27,3 @@
 تعلّم كيفية تمييز النصوص في PowerPoint باستخدام Aspose.Slides لجافا. حسّن عروضك التقديمية بسهولة مع دليلنا المفصل.
 ### [مجموعة قواعد احتياطية في Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 تعرّف على كيفية إدارة قواعد الخطوط البديلة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java. حسّن التوافق بين الأجهزة بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

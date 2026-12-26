@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Donut Açıklaması Ekleme
-
 
 ## Java Slaytlarında Aspose.Slides for Java Kullanarak Donut Açıklaması Eklemeye Giriş
 
@@ -188,11 +181,3 @@ Evet, Donut grafiğine ihtiyaç duyduğunuz kadar veri noktası ekleyebilirsiniz
 ### Slayttaki Halka grafiğinin konumunu ve boyutunu nasıl ayarlayabilirim?
 
 Çörek grafiğinin konumunu ve boyutunu, parametreleri değiştirerek değiştirebilirsiniz. `addChart` yöntem. Bu yöntemdeki dört sayı, grafiğin sol üst köşesinin X ve Y koordinatlarına ve sırasıyla genişliğine ve yüksekliğine karşılık gelir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

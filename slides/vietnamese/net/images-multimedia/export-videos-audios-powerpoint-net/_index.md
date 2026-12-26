@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất Video & Âm thanh từ Bài thuyết trình PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Sẵn sàng bắt đầu trích xuất phương tiện từ bản trình bày Po
    - API mạnh mẽ với tài liệu hướng dẫn chi tiết.
 2. **Tôi có thể trích xuất các loại phương tiện khác từ bản trình bày không?**
    - Hiện tại, hướng dẫn này tập trung vào video và âm thanh. Tuy nhiên, Aspose.Slides hỗ trợ trích xuất nhiều loại phương tiện khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

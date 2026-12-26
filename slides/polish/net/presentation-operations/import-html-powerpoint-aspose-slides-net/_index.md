@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak importować HTML do programu PowerPoint za pomocą Aspose.Slides dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -167,11 +162,3 @@ Aby uzyskać dalszą pomoc, zapoznaj się z poniższymi źródłami:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując moc Aspose.Slides dla .NET, możesz przekształcić swoje prezentacje z łatwością i profesjonalizmem. Miłej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

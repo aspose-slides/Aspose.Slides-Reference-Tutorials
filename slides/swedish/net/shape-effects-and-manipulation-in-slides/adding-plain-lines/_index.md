@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till rena linjer i presentationsbilder med Aspose.Slides
 
 ## Introduktion
@@ -75,11 +69,3 @@ A: Utforska dokumentationen [här](https://reference.aspose.com/slides/net/).
 A: Besök [här](https://purchase.aspose.com/temporary-license/) för tillfälliga licenser.
 ### F: Har jag problem? Var kan jag få stöd?
 A: Sök hjälp på [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

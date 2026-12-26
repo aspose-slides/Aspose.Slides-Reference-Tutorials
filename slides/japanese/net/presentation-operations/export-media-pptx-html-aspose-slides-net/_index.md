@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint から HTML にメディアをエクスポートする: 完全ガイド
 
 ## 導入
@@ -180,11 +175,3 @@ Aspose.Slides for .NET を使用してPowerPointプレゼンテーションか�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これで知識が身についたので、自信を持って PowerPoint プレゼンテーションから HTML にメディアをエクスポートしてみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

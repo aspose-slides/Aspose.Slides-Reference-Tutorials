@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentation till HTML5-format
 
 ## Konvertera presentationer till HTML5-format med Aspose.Slides för .NET
@@ -89,11 +83,3 @@ Ja, Aspose.Slides för .NET stöder konvertering av presentationer med animation
 ### Finns det en testversion av Aspose.Slides tillgänglig?
 
 Ja, du kan få en gratis testversion av Aspose.Slides för .NET från [nedladdningssida](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

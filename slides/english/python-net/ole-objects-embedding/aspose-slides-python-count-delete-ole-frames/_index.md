@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Count and Delete OLE Object Frames with Aspose.Slides for Python
 
 In the modern digital landscape, effective presentation management is crucial. This tutorial will teach you how to use **Aspose.Slides for Python** to count and delete OLE (Object Linking and Embedding) frames in PowerPoint presentations, optimizing both content quality and file performance.
@@ -154,11 +149,3 @@ Next steps? Try integrating these features into a larger automated pipeline or e
 - [Download Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)
 - [Purchase License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

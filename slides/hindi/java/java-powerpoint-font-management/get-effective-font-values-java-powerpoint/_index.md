@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में प्रभावी फ़ॉन्ट मान प्राप्त करें
 
 ## परिचय
@@ -70,11 +64,3 @@ Aspose.Slides विभिन्न पावरपॉइंट प्रार�
 हां, Aspose.Slides आपको पासवर्ड-संरक्षित प्रस्तुतियों से फ़ॉन्ट मानों तक पहुंचने की अनुमति देता है, बशर्ते आप सही क्रेडेंशियल प्रदान करें।
 ### क्या फ़ॉन्ट गुणों पर कोई सीमाएं हैं जिन्हें पुनः प्राप्त किया जा सकता है?
 Aspose.Slides फ़ॉन्ट प्रॉपर्टी पुनर्प्राप्ति के लिए व्यापक क्षमताएँ प्रदान करता है, जिसमें सबसे आम फ़ॉर्मेटिंग पहलू शामिल हैं। हालाँकि, कुछ उन्नत या विशेष फ़ॉन्ट सुविधाएँ इस विधि के माध्यम से सुलभ नहीं हो सकती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

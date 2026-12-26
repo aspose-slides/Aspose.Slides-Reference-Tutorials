@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกและจัดการไฮเปอร์ลิงก์ใน PowerPoint ด้วย Aspose.Slides สำหรับ Python: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ print("Real External Hyperlink:", external_url_original)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập Slide theo ID trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn triển khai toàn diện
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Slides để nâ
 - **Dùng thử miễn phí**: [Tải xuống tại đây](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

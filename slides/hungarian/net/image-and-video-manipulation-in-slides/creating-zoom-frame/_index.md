@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus prezentációk készítése az Aspose.Slides zoom keretekkel
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) t�
 Ideiglenes jogosítványt szerezhet [itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol vásárolhatom meg az Aspose.Slides teljes verzióját .NET-hez?
 Megvásárolhatod a teljes verziót [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

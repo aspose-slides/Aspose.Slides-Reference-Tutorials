@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και περιστροφή ορθογωνίων σχημάτων στο PowerPoint
 
 Το Aspose.Slides για .NET είναι ένα ισχυρό API που επιτρέπει στους προγραμματιστές να δημιουργούν, να τροποποιούν και να μετατρέπουν παρουσιάσεις PowerPoint χωρίς να απαιτείται εγκατάσταση του Microsoft PowerPoint. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μια παρουσίαση με περιστρεφόμενο ορθογώνιο σχήμα, παρουσιάζοντας τις δυνατότητες χειρισμού σχημάτων της βιβλιοθήκης.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -45,11 +34,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

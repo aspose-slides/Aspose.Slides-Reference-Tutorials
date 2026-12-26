@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中自动替换字体
 
 ## 介绍
@@ -172,11 +167,3 @@ A5：当然！访问 [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 - **免费试用**：使用 30 天试用版测试 Aspose.Slides [这里](https://releases。aspose.com/slides/net/).
 - **临时执照**：获取临时许可证以延长测试时间 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：从 Aspose 社区获取帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

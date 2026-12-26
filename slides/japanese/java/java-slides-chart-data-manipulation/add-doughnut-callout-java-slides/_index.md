@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにドーナツ吹き出しを追加する
-
 
 ## Aspose.Slides for Java を使用して Java スライドにドーナツ コールアウトを追加する方法の紹介
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### スライド上のドーナツ グラフの位置とサイズを調整するにはどうすればよいですか?
 
 ドーナツグラフの位置とサイズは、 `addChart` メソッド。このメソッド内の 4 つの数値は、それぞれグラフの左上隅の X 座標と Y 座標、および幅と高さに対応します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

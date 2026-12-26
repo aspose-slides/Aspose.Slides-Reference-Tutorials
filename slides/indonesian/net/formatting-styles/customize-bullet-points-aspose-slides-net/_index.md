@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sesuaikan Poin-Poin Penting dalam Slide dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 - **Dokumentasi:** [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh:** [Rilis Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Pembelian:** [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

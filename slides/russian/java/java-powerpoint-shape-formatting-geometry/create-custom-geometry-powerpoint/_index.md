@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательской геометрии в PowerPoint
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Slides для Java предлагает бесплатную пробну
 Никакой специальной настройки не требуется, кроме установки JDK и включения библиотеки Aspose.Slides в ваш проект.
 ### Где я могу получить поддержку по Aspose.Slides?
 Вы можете получить поддержку от [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

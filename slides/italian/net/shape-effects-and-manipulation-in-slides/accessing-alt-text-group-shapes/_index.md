@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso al testo alternativo nelle forme di gruppo utilizzando Aspose.Slides
-
 
 Per la gestione e la manipolazione delle presentazioni, Aspose.Slides per .NET offre un potente set di strumenti. In questo articolo, approfondiremo un aspetto specifico di questa API: l'accesso al testo alternativo nelle forme di gruppo. Che siate sviluppatori esperti o alle prime armi con Aspose.Slides, questa guida completa vi guiderà attraverso il processo, fornendo istruzioni dettagliate ed esempi di codice. Al termine, avrete una solida comprensione di come lavorare efficacemente con il testo alternativo nelle forme di gruppo utilizzando Aspose.Slides.
 
@@ -126,11 +119,3 @@ Puoi utilizzare lettori di schermo o strumenti di test di accessibilità per val
 ### Aspose.Slides è adatto sia ai principianti che agli sviluppatori esperti?
 
 Sì, Aspose.Slides è progettato per soddisfare le esigenze di sviluppatori di tutti i livelli. I principianti possono seguire la guida passo passo fornita nella documentazione, mentre gli sviluppatori esperti possono sfruttare le sue funzionalità avanzate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

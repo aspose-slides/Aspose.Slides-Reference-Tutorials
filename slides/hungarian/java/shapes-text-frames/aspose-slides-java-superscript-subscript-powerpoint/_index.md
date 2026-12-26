@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felső és alsó indexű szövegek elsajátítása PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -219,12 +214,3 @@ Készen állsz arra, hogy a prezentációidat a következő szintre emeld? Kezdd
 ## További források
 - [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/java/)
 - [Java fejlesztői környezet telepítési útmutató](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

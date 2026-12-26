@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение макета SmartArt в PowerPoint с помощью Java
 
 ## Введение
@@ -68,11 +62,3 @@ Aspose.Slides поддерживает презентации PowerPoint, соз
 Конечно, вы можете создавать графику SmartArt программно или изменять существующую в соответствии со своими требованиями.
 ### Есть ли форум сообщества, где я могу получить помощь по Aspose.Slides?
 Да, вы можете посетить форум Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11) задавать вопросы и взаимодействовать с сообществом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

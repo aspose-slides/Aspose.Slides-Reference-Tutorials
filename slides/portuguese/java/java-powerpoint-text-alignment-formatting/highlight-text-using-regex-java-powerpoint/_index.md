@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Destacar texto usando Regex no Java PowerPoint
 
 ## Introdução
@@ -70,11 +64,3 @@ Você pode explorar exemplos detalhados e documentação abrangente [aqui](https
 Com certeza, ele oferece recursos abrangentes de manipulação de texto além de destaque, incluindo estilo de fonte, alinhamento e muito mais.
 ### Posso testar o Aspose.Slides para Java antes de comprar?
 Sim, você pode começar com um [teste gratuito](https://releases.aspose.com/) para avaliar suas capacidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

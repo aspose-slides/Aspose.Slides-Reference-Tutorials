@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mapa v Javě Slides
-
 
 ## Úvod do mapového grafu v Javě, prezentace s využitím Aspose.Slides pro Javu
 
@@ -139,11 +132,3 @@ Ano, můžete přidat libovolný počet datových bodů a kategorií. Jednoduše
 ### Jak integruji Aspose.Slides pro Javu do svého projektu?
 
 Stáhněte si knihovnu z [zde](https://releases.aspose.com/slides/java/) a přidejte jej do třídní cesty vašeho projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

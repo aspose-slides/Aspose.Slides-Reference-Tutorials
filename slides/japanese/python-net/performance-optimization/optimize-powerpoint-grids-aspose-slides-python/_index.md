@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python で PowerPoint グリッドを最適化する: ステップバイステップガイド
 ## 導入
 PowerPointスライドのデフォルトの間隔設定の制約から解放されたいとお考えですか？最適なグリッドプロパティを設定することで、プレゼンテーションの質が大幅に向上し、よりインパクトのあるプロフェッショナルなプレゼンテーションを作成できます。このチュートリアルでは、Aspose.Slides for Pythonを使用して、スライドのグリッドプロパティを最適化する方法を説明します。
@@ -120,11 +115,3 @@ Aspose.Slides は、Pandas などのデータ分析ツールと統合して動�
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 これらのリソースを活用して、Aspose.Slides Python を使用した PowerPoint プレゼンテーションの習熟度を高めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

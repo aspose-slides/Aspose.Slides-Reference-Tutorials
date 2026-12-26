@@ -68,11 +68,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów w .NET przy użyciu Aspose.Slides for Java
 
 ## Wprowadzenie
@@ -363,17 +358,8 @@ A: Nie, nakładka .NET Aspose.Slides for Java automatycznie obsługuje konwersj�
 **Testowano z:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak osadzić wykresy w prezentacjach .NET przy użyciu Aspose.Slides dla efektywnej wizualizacji danych](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Jak pobrać typ źródła danych wykresu przy użyciu Aspose.Slides dla .NET – wykresy i grafy](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Mistrzowskie tworzenie i manipulacja seriami wykresów z Aspose.Slides .NET dla efektywnej wizualizacji danych](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

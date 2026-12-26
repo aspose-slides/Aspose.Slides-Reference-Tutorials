@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट नोड पर टेक्स्ट बदलें
 
 ## परिचय
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 हां, Aspose.Slides स्मार्टआर्ट लेआउट की एक विस्तृत श्रृंखला का समर्थन करता है, जिससे आप अपनी प्रस्तुति आवश्यकताओं के लिए सबसे उपयुक्त लेआउट चुन सकते हैं।
 ### मैं Aspose.Slides के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/) विस्तृत API संदर्भ और ट्यूटोरियल के लिए। इसके अतिरिक्त, आप सहायता भी ले सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) या खरीदने पर विचार करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) व्यावसायिक सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

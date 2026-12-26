@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте замену шрифтов в PowerPoint с помощью Aspose.Slides для Python
 ## Как заменить шрифты в файлах PowerPoint с помощью Aspose.Slides для Python
 ### Введение
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 Изучите эти ресурсы, чтобы углубить свое понимание и возможности с Aspose.Slides для Python. Если у вас возникнут проблемы, [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11) отличное место, чтобы обратиться за помощью. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

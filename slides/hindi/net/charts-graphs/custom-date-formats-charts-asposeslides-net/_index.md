@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके चार्ट में श्रेणी अक्षों पर दिनांक प्रारूप को कैसे अनुकूलित करें
 
 ## परिचय
@@ -254,11 +249,3 @@ A3: हां, आप अपने चार्ट में डेटा फी
 - "चार्ट में दिनांक प्रारूप अनुकूलित करें"
 - ".NET के लिए Aspose.Slides"
 - "चार्ट अनुकूलन ट्यूटोरियल"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

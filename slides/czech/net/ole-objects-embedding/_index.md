@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Objekty OLE v PowerPointu a tutoriály k jejich vkládání pro Aspose.Slides .NET
 
 Zvládněte složité prezentační komponenty s našimi tutoriály Aspose.Slides pro objekty OLE a vkládání v .NET. Tyto podrobné návody ukazují, jak vkládat, extrahovat a manipulovat s vloženými objekty, spravovat propojené soubory a programově pracovat se složenými prezentacemi. Každý tutoriál obsahuje funkční příklady kódu C#, které ukazují, jak implementovat bohaté dokumenty PowerPoint obsahující vložený obsah z různých zdrojů a vylepšit vaše snímky interaktivními prvky a funkcemi externích aplikací.
@@ -53,11 +48,3 @@ Naučte se, jak extrahovat falešné i skutečné hypertextové odkazy z PowerPo
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

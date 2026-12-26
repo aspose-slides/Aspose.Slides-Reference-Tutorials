@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku z objektu SVG v Java Slides
-
 
 ## Úvod do přidání obrázku z objektu SVG v Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides pro Javu zvládá širokou škálu obrázků SVG. Velmi velké neb
 ### Mohu si po přidání obrázku SVG na snímek upravit vzhled, například barvy nebo styly?
 
 Ano, vzhled obrázku SVG si můžete přizpůsobit pomocí rozsáhlého API Aspose.Slides pro Javu. Můžete měnit barvy, aplikovat styly a provádět další úpravy podle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

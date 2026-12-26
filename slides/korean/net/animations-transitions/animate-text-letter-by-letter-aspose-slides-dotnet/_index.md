@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 문자별로 텍스트 애니메이션 만들기
 
 ## 소개
@@ -156,11 +151,3 @@ Aspose.Slides for .NET을 사용하여 텍스트에 글자별로 애니메이션
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 여기에서 신청하세요: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하신가요? [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

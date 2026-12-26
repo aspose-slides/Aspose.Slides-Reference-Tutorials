@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड में चार्ट कैसे जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -214,11 +209,3 @@ Aspose.Slides कई प्लेटफ़ॉर्म के लिए उप�
 - **प्रलेखन**: [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/)
 - **डाउनलोड करना**: [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/)
 - **खरीदना**: [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

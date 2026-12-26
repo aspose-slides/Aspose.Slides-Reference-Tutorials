@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Chart Creation and Formula Calculation in PowerPoint with Aspose.Slides for Python
 
 Creating dynamic charts and performing formula calculations within a PowerPoint presentation can significantly enhance the visual appeal and data-driven insights of your slides. With **Aspose.Slides for Python**, you can automate these tasks efficiently, making it an invaluable tool for developers looking to generate professional presentations programmatically. This tutorial will guide you through creating clustered column charts and calculating formulas in chart data workbooks using Aspose.Slides for Python.
@@ -214,11 +209,3 @@ By following this guide, you can effectively use Aspose.Slides for Python to cre
 - **Primary keyword**: Aspose.Slides for Python
 - **Secondary keyword 1**: PowerPoint chart creation
 - **Secondary keyword 2**: Formula calculations in PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

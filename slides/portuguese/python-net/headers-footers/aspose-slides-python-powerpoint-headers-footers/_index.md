@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerencie cabeçalhos e rodapés do PowerPoint com Aspose.Slides em Python
 
 ## Introdução
@@ -181,11 +176,3 @@ A5: Use scripts Python para modificar apresentações programaticamente, integra
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você poderá gerenciar elementos de apresentação com eficiência usando o Aspose.Slides para Python e criar slides profissionais com facilidade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

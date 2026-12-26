@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Raw Text from PowerPoint Using Aspose.Slides .NET - A Comprehensive Guide
 
 ### Introduction
@@ -155,11 +150,3 @@ Try implementing this solution in your projects today!
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 This comprehensive guide should help you seamlessly integrate text extraction into your .NET applications using Aspose.Slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

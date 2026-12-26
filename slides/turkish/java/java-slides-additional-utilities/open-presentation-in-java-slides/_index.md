@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunumu Aç
-
 
 ## Java için Aspose.Slides'ta Bir Sunum Açmaya Giriş
 
@@ -120,11 +113,3 @@ Teknik destek, hata raporları ve Aspose.Slides for Java kullanımıyla ilgili y
 ### Aspose.Slides for Java kullanarak PowerPoint sunumlarımı başka formatlara dönüştürebilir miyim?
 
 Evet, Aspose.Slides for Java, PowerPoint sunumlarını PDF, resim, HTML ve daha fazlası gibi çeşitli biçimlere dönüştürmenize olanak tanır. Bu dönüşümleri programatik olarak nasıl gerçekleştireceğinizi öğrenmek için kütüphanenin belgelerini ve örneklerini inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

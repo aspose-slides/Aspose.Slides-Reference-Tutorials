@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าสิทธิ์การเข้าถึง PDF โดยใช้ Aspose.Slides ใน Python
 
 ในยุคดิจิทัลทุกวันนี้ การรักษาความปลอดภัยเอกสารของคุณมีความสำคัญมากกว่าที่เคย ไม่ว่าคุณจะเป็นมืออาชีพทางธุรกิจหรือผู้ประกอบอาชีพอิสระ การรับประกันว่าข้อมูลที่ละเอียดอ่อนยังคงเป็นความลับในขณะที่ยังอนุญาตให้เข้าถึงได้นั้นอาจเป็นเรื่องท้าทาย คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าสิทธิ์การเข้าถึงสำหรับเอกสาร PDF ที่สร้างจากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides ใน Python
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **ดาวน์โหลด**:เข้าถึงเวอร์ชันล่าสุดได้ที่ [การเปิดตัว Aspose](https://releases-aspose.com/slides/python-net/).
 - **การจัดซื้อและการออกใบอนุญาต**:สำรวจตัวเลือกการซื้อหรือขอใบอนุญาตชั่วคราวได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)ตามลำดับ
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดดูฟอรัมสนับสนุน Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

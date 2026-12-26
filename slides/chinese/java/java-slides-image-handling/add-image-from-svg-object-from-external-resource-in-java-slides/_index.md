@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中从外部资源的 SVG 对象添加图像
-
 
 ## Java 幻灯片中从外部资源的 SVG 对象添加图像的介绍
 
@@ -126,11 +119,3 @@ Aspose.Slides for Java 支持各种 SVG 格式，但建议确保您的 SVG 文�
 ### 我可以将动画应用于幻灯片中添加的 SVG 图像吗？
 
 是的，您可以使用 Aspose.Slides 将动画应用于幻灯片中的 SVG 图像以创建动态演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

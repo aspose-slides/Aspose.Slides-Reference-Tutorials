@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات دائرية في بايثون باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 في مجال تصور البيانات، يُؤثر عرض المعلومات بفعالية بشكل كبير على الفهم واتخاذ القرارات. سواءً كنت تُعدّ عرضًا تقديميًا للأعمال أو تُحلل مجموعات بيانات مُعقدة، تُعدّ المخططات البيانية أدوات أساسية. من بين أنواع المخططات البيانية المُختلفة، تُوفر المخططات الدائرية طريقةً جذابةً لتمثيل البيانات المتناسبة بفتحة مركزية بديهية. سيُرشدك هذا الدليل المُفصّل خطوةً بخطوة إلى كيفية إنشاء مخطط دائري في بايثون باستخدام Aspose.Slides، وهي مكتبة فعّالة لإدارة العروض التقديمية.
@@ -179,11 +174,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_add_doughnut_callout_out.pptx", slides.ex
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
 - [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

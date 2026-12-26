@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby snímků: Přidávání a úprava textu v .NET Slides pomocí Aspose.Slides
 
 ## Zavedení
@@ -159,11 +154,3 @@ Prozkoumejte dále experimentováním s různými prvky snímků, jako jsou obr�
 - **Dokumentace:** Prozkoumejte podrobné průvodce na [Dokumentace Aspose](https://reference.aspose.com/slides/net/).
 - **Stáhnout:** Získejte přístup k nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/slides/net/).
 - **Nákup a zkušební verze:** Zjistěte více o možnostech licencování a bezplatných zkušebních verzích na [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

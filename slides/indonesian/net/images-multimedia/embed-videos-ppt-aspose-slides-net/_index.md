@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyisipkan Video dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -184,11 +179,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) untu
 - **Mendukung**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Mulailah perjalanan Anda untuk mengotomatiskan dan menyempurnakan presentasi PowerPoint hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

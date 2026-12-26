@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Slides를 사용하여 텍스트 상자에 열 추가
 
 ## 소개
@@ -90,11 +84,3 @@ TextFrame의 열 간격을 설정합니다.
 아니요, Aspose.Slides를 사용하려면 컴퓨터에 Microsoft Office를 설치할 필요가 없습니다.
 ### Java용 Aspose.Slides에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การนำเสนอแบบไดนามิกด้วย Aspose.Slides .NET: การสร้างสไลด์อัตโนมัติ
 ## การแนะนำ
 ประสบปัญหาในการสร้างสไลด์ PowerPoint หลายรายการด้วยตนเองหรือไม่? **Aspose.Slides สำหรับ .NET** นำเสนอโซลูชันอันทรงพลังเพื่อทำให้งานนี้เป็นระบบอัตโนมัติอย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่า Aspose.Slides ในสภาพแวดล้อม .NET และเพิ่มสไลด์แบบไดนามิกโดยใช้ C# ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มใช้ .NET ทักษะเหล่านี้สามารถเพิ่มประสิทธิภาพการทำงานของคุณได้อย่างมาก
@@ -165,11 +160,3 @@ Aspose.Slides สามารถใช้งานได้ในสถานก
 - **ซื้อ**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับเปลี่ยนแผนภูมิ PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ A: ขีดจำกัดขึ้นอยู่กับทรัพยา�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

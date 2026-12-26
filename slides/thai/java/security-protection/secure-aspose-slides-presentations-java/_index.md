@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรักษาความปลอดภัยการนำเสนอ Aspose.Slides ด้วยการป้องกันการเขียนโดยใช้ Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการรักษาความปลอดภัยให้กับงานนำเสนอของคุณโดยใช้ไลบรารี Aspose.Slides ที่ทรงพลังใน Java! วันนี้เราจะเจาะลึกถึงการตั้งค่าไดเร็กทอรี การสร้างอินสแตนซ์ของอ็อบเจ็กต์งานนำเสนอ การใช้รหัสผ่านป้องกันการเขียน และการบันทึกงานนำเสนอของคุณอย่างปลอดภัย ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น บทช่วยสอนนี้จะช่วยให้คุณมีทักษะที่จำเป็นในการปกป้องข้อมูลที่ละเอียดอ่อนในงานนำเสนอของคุณ
@@ -170,11 +165,3 @@ A5: ตรวจสอบให้แน่ใจว่ามีไดเร็�
 - **ซื้อใบอนุญาต**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

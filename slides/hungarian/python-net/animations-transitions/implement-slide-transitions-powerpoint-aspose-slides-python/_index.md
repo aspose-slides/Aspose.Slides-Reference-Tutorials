@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaátmenetek elsajátítása PowerPointban az Aspose.Slides Pythonhoz segítségével
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Megtanultad, hogyan alkalmazhatsz dinamikus diaátmeneteket az Aspose.Slides Pyt
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Dobd fel prezentációidat az Aspose.Slides Pythonhoz segítségével, és emeld a prezentációs képességeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

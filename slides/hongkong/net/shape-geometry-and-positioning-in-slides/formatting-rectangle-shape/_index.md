@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 增強簡報 - 使用 Aspose.Slides 設定矩形格式
 
 ## 介紹
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 是的，您可以免費試用 [這裡](https://releases。aspose.com/).
 ### Q5：我可以在哪裡購買 Aspose.Slides for .NET？
 您可以購買 Aspose.Slides for .NET [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

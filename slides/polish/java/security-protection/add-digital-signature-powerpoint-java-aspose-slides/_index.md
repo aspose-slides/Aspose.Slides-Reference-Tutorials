@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać podpis cyfrowy do prezentacji PowerPoint za pomocą Java i Aspose.Slides
 
 W dzisiejszej erze cyfrowej zapewnienie autentyczności i integralności dokumentów jest kluczowe. Niezależnie od tego, czy prezentujesz poufne informacje, czy współpracujesz w zespołach, dodanie podpisu cyfrowego do prezentacji PowerPoint może zapewnić dodatkową warstwę bezpieczeństwa. Ten samouczek przeprowadzi Cię przez proces korzystania z Aspose.Slides for Java w celu implementacji podpisów cyfrowych w plikach PowerPoint.
@@ -169,11 +164,3 @@ Teraz wiesz, jak dodać podpis cyfrowy do prezentacji PowerPoint za pomocą Aspo
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 Skorzystaj z bezpiecznego zarządzania dokumentami dzięki Aspose.Slides i przenieś swoje prezentacje na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

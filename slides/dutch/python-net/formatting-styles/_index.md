@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opmaak- en stylinghandleidingen voor Aspose.Slides in Python
 
 Leer hoe u professioneel vormgegeven PowerPoint-presentaties maakt met onze Aspose.Slides Python-opmaaktutorials. Deze gedetailleerde handleidingen laten zien hoe u presentatiethema's toepast en beheert, met diamodellen werkt, consistente opmaak implementeert, kleurenschema's aanpast en tekst- en objectstijlen beheert. Elke tutorial bevat werkende Python-codevoorbeelden die laten zien hoe u visueel aantrekkelijke presentaties maakt met een consistente stijl die de leesbaarheid en visuele impact van de inhoud verbetert.
@@ -107,11 +102,3 @@ Leer hoe je een effen blauwe achtergrond instelt voor PowerPoint-dia's met behul
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

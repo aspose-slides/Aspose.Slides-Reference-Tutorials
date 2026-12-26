@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beépített prezentációs tulajdonságok elérése és megjelenítése az Aspose.Slides Python segítségével
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Nyugodtan kísérletezz a mellékelt kóddal, és integráld a projektjeidbe!
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

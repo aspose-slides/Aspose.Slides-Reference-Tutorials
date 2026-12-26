@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Tự động hóa PowerPoint .NET: Tải và Hoạt hình với Aspose.Slides
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Khám phá chính thức [Tài liệu Aspose.Slides](https://reference.aspos
 - **Ủng hộ**: [Diễn đàn Aspose cho Slides](https://forum.aspose.com/c/slides/11)
 
 Chúc bạn tự động hóa vui vẻ! Khám phá các khả năng với Aspose.Slides và hiện thực hóa bài thuyết trình của bạn theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

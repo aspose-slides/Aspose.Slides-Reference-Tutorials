@@ -5,11 +5,6 @@ weight: 14
 url: "/python-net/custom-properties/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Custom Properties Tutorials for Aspose.Slides Python
 
 Our custom properties tutorials provide comprehensive guidance for managing presentation metadata using Aspose.Slides in Python. These practical guides demonstrate how to add, edit, and retrieve standard and custom document properties, implement document tracking systems, and integrate metadata with external systems. Each tutorial includes complete Python code examples for common metadata management scenarios, helping you build robust applications that maintain critical information about your PowerPoint files throughout their lifecycle.
@@ -50,11 +45,3 @@ Learn how to manage and customize PowerPoint document properties using Aspose.Sl
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

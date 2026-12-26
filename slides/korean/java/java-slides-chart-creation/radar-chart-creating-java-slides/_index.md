@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드로 레이더 차트 만들기
-
 
 ## Java Slides에서 레이더 차트 만들기 소개
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### 차트를 다른 파일 형식으로 저장하려면 어떻게 해야 하나요?
 
 파일 확장자를 수정하여 출력 형식을 변경할 수 있습니다. `outPath` 변수와 적절한 것을 사용하여 `SaveFormat`예를 들어 PDF로 저장하려면 다음을 사용하세요. `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ chứng khoán trong Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Làm chủ biểu đồ chứng khoán với Aspose.Slides .NET cho phép bạn 
 - "Aspose.Slides .NET"
 - "tạo biểu đồ chứng khoán"
 - "hình ảnh báo cáo tài chính"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

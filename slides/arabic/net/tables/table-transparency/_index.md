@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط شفافية الجدول في PowerPoint باستخدام Aspose.Slides
 
 يتيح Aspose.Slides لـ .NET للمطورين التحكم بعروض PowerPoint التقديمية برمجيًا. يوضح هذا المثال كيفية ضبط مستوى شفافية جدول في عرض تقديمي، مما قد يكون مفيدًا لإنشاء شرائح جذابة بصريًا حيث يلزم ظهور النص أو العناصر الأخرى من خلال الجدول.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. تثبيت Aspose.Slides لـ .NET:
@@ -47,11 +36,3 @@
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
 - [تنزيل Aspose.Slides لـ .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

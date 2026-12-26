@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python プレゼンテーションに外部フォントを読み込む
 
 フォントをカスタマイズすることで、プレゼンテーションの視覚効果を大幅に高めることができます。この包括的なガイドでは、Aspose.Slides for Python を使用して外部フォントを読み込む方法を学び、プロフェッショナルでユニークなスライドを作成できます。
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for Python のポテンシャルを最大限に活用し、カスタムフォントでプレゼンテーションを魅力的に仕上げることができます。ぜひお試しいただき、プロジェクトがどのように変化するかをご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,11 +59,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使用してクラスター化された縦棒グラフを追加する方法
 
 今日のデータ駆動型の世界では、チャートを使って情報を可視化することは、生の数値を明確な洞察に変えるために不可欠です。プログラムでPowerPointのデッキに**クラスター化された縦棒グラフ**を追加する必要がある場合、Aspose.Slides for Java は、PowerPoint を開くことなくチャートを作成、構成、検証できるクリーンで完全に管理された API を提供します。レポートエンジン、教育アプリ、リアルタイムダッシュボードのいずれを構築していても、このチュートリアルはライブラリの設定から最終プレゼンテーションの保存まで、すべての手順を案内します。
@@ -246,17 +241,8 @@ A: Java バージョンはクロスプラットフォームで、Windows、Linux
 **テスト環境:** Aspose.Slides for Java 25.4  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [JavaでAspose.Slidesを使用してチャートを作成する方法：包括的ガイド](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint のチャートレイアウトを作成・検証する方法 | SEO 最適化ガイド](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Aspose.Slides for Java を使用してプレゼンテーションにチャートを追加・設定する方法](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

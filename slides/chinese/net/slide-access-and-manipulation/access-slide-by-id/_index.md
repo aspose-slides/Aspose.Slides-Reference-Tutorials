@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过唯一标识符访问幻灯片
-
 
 ## Aspose.Slides for .NET简介
 
@@ -120,11 +113,3 @@ Aspose.Slides 支持使用幻灯片索引和幻灯片 ID 作为标识符。您�
 ### 在哪里可以找到更详细的文档和资源？
 
 您可以在 Aspose.Slides for .NET 中找到全面的文档、代码示例、教程等 [文档](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

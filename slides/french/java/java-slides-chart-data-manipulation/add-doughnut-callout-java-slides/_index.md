@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une légende en forme de beignet dans les diapositives Java
-
 
 ## Introduction à l'ajout d'une légende en anneau dans les diapositives Java à l'aide d'Aspose.Slides pour Java
 
@@ -188,11 +181,3 @@ Oui, vous pouvez ajouter autant de points de données que nécessaire au graphiq
 ### Comment puis-je ajuster la position et la taille du graphique en anneau sur la diapositive ?
 
 Vous pouvez modifier la position et la taille du graphique en anneau en modifiant les paramètres dans le `addChart` méthode. Les quatre nombres de cette méthode correspondent respectivement aux coordonnées X et Y du coin supérieur gauche du graphique et à sa largeur et sa hauteur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Použití vnitřního stínu v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -186,11 +181,3 @@ A5: Použití `pres.save()` metodu s vhodnou cestou k souboru a formátem.
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

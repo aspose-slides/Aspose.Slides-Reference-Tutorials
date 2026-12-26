@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のテキストフレームのアンカー位置を設定する方法
 
 ## 導入
@@ -148,11 +143,3 @@ portion.text = "A quick brown fox jumps over the lazy dog. A quick brown fox jum
 ```python
 # 出力ディレクトリを定義してプレゼンテーションを保存します\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

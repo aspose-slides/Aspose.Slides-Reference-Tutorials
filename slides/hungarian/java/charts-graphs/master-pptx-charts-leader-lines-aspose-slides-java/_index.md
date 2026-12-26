@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX diagramok és vezetővonalak elsajátítása Aspose.Slides segítségével Java-ban
 
 ## Bevezetés
@@ -201,11 +196,3 @@ A további lépésekért fedezze fel a kiterjedt [Aspose.Slides dokumentáció](
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/slides/java/)
 - **Vásárlás:** [Vásároljon most](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

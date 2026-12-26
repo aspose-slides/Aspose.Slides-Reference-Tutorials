@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Şekillerini Düzenleyin
 
 ## giriiş
@@ -204,11 +199,3 @@ Aspose.Slides ve ile çalışırken en iyi performansı sağlamak için `ShapeUt
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Satın Alma ve Lisanslama**Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) lisanslama seçenekleri için.
 - **Destek Forumu**: Tartışmalara katılın veya soru sorun [Aspose Forumları](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

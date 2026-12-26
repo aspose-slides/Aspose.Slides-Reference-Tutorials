@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Vormen naadloos verbinden in .NET
 
 ## Invoering
@@ -85,11 +79,3 @@ Aspose.Slides voor .NET ondersteunt het verbinden van verschillende vormen, waar
 Raadpleeg de Aspose.Slides-documentatie voor methoden om het uiterlijk van de connector aan te passen, zoals lijnstijl en kleur.
 ### Bestaat er een communityforum voor Aspose.Slides-ondersteuning?
 Ja, u kunt hulp vinden en uw ervaringen delen in de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

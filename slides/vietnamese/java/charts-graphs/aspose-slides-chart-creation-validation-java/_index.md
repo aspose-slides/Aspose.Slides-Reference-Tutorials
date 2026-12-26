@@ -59,11 +59,6 @@ url: /vi/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ với Aspose.Slides cho Java
 
 Việc tạo các bài thuyết trình chuyên nghiệp với biểu đồ động là điều thiết yếu cho bất kỳ ai cần trực quan hoá dữ liệu nhanh chóng và hiệu quả — dù bạn là nhà phát triển tự động hoá việc tạo báo cáo hay nhà phân tích trình bày các bộ dữ liệu phức tạp. Trong hướng dẫn này, bạn sẽ học **cách tạo biểu đồ** đối tượng, thêm một biểu đồ cột nhóm vào slide PowerPoint và xác thực bố cục bằng Aspose.Slides cho Java.
@@ -277,11 +272,3 @@ A: Đảm bảo chỉ mục slide tồn tại (`pres.getSlides().get_Item(0)`) v
 - [Cách Thêm Biểu Đồ vào PowerPoint bằng Aspose.Slides cho Java: Hướng Dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Tạo PowerPoint Java Động – Tạo Hoạt Ảnh Biểu Đồ PowerPoint với Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Cách tạo biểu đồ cột nhóm trong Java với Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

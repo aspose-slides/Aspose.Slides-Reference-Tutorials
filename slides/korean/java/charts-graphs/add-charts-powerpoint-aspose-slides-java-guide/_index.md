@@ -65,11 +65,6 @@ url: /ko/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하기: 단계별 가이드
 
 ## 소개
@@ -250,17 +245,8 @@ A: 차트당 데이터 포인트 수를 제한하고, 가능한 경우 `Presenta
 **테스트 환경:** Aspose.Slides for Java 24.11  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용하여 PowerPoint에서 차트 축 제목 회전하는 방법: 단계별 가이드](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에서 차트 애니메이션 적용 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides와 Java로 파이 차트 색상 커스터마이징 방법 – 완전 가이드](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

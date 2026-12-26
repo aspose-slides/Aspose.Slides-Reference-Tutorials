@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar la protección contra escritura de presentaciones de PowerPoint con Aspose.Slides Java
 
 ## Introducción
@@ -191,11 +186,3 @@ Explora más funciones de Aspose.Slides para mejorar tus habilidades de gestión
 - **Compra**: [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Slides](https://downloads.aspose.com/slides/java)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

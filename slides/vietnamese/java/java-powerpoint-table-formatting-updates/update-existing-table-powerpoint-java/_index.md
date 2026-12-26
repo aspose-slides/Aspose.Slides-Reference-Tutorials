@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật bảng hiện có trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Có, Aspose.Slides cho phép bạn thêm hoặc xóa các hàng và cột bằng
 Có, Aspose.Slides hỗ trợ nhiều ngôn ngữ lập trình, bao gồm .NET, Python và C++.
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?
 Bạn có thể xin giấy phép tạm thời từ [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

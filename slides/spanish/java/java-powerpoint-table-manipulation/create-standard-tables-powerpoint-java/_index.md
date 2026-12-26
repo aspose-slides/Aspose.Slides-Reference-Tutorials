@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear tablas estándar en PowerPoint con Java
 
 ## Introducción
@@ -109,11 +103,3 @@ Sí, puedes descargar una versión de prueba gratuita desde [sitio web](https://
 Puede adquirir una licencia en [Página de compra de Aspose](https://purchase.aspose.com/buy).
 ### ¿Aspose.Slides para Java admite todos los formatos de PowerPoint?
 Sí, Aspose.Slides para Java admite todos los principales formatos de PowerPoint, incluidos PPT, PPTX, PPS y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

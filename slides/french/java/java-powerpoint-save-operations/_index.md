@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations d'enregistrement de Java PowerPoint
-
 
 ## Introduction
 
@@ -40,11 +33,3 @@ Apprenez à enregistrer vos présentations PowerPoint dans des fichiers par prog
 Découvrez comment enregistrer des présentations PowerPoint dans un flux avec Aspose.Slides pour Java. Suivez notre guide étape par étape pour une intégration fluide.
 ### [Enregistrer PowerPoint avec un mot de passe](./save-powerpoint-with-password/)
 Découvrez comment protéger vos présentations PowerPoint par mot de passe avec Aspose.Slides pour Java. Sécurisez vos diapositives en toute simplicité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

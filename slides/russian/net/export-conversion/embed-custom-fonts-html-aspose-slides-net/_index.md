@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить пользовательские шрифты в HTML с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -119,11 +114,3 @@ A5: Aspose.Slides в настоящее время встраивает шриф
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, доступной на [Страница релизов Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**Получите временную лицензию для расширенной оценки на [Лицензирование Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и ищите помощь в [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

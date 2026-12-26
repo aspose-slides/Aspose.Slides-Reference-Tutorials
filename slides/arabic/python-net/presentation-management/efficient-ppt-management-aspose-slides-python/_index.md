@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عروض PowerPoint الكبيرة: Aspose.Slides لـ Python
 
 ## مقدمة
@@ -160,11 +155,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/large_presentation.pptx", load
 
 **س2: هل أحتاج إلى ترخيص مدفوع لاستخدام هذه الميزات؟**
 ج٢: تتيح لك النسخة التجريبية المجانية كامل الوظائف. للاستخدام الممتد، فكّر في شراء
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

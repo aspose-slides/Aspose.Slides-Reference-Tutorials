@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Corong dalam Slide Java
-
 
 ## Pengantar Pembuatan Bagan Corong di Aspose.Slides untuk Java
 
@@ -145,11 +138,3 @@ Anda dapat menyesuaikan posisi dan ukuran Bagan Corong dengan mengubah koordinat
 ### Dapatkah saya mengekspor bagan ke format lain, seperti PDF atau gambar?
 
 Ya, Aspose.Slides untuk Java memungkinkan Anda mengekspor presentasi dengan Bagan Corong ke berbagai format, termasuk PDF, format gambar, dan lainnya. Anda dapat menggunakan `SaveFormat` opsi untuk menentukan format keluaran yang diinginkan saat menyimpan presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

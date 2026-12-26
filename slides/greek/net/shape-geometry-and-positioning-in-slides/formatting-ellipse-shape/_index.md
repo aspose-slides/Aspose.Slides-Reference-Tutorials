@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκμάθηση μορφοποίησης σχημάτων έλλειψης με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ pres.Save(dataDir + "EllipseShp2_out.pptx", SaveFormat.Pptx);
 Ζητήστε βοήθεια από την κοινότητα στο [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Υπάρχει επιλογή άμεσης αγοράς για το Aspose.Slides για .NET;
 Ναι, μπορείτε να αγοράσετε απευθείας τη βιβλιοθήκη [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Format Line Shapes in Aspose.Slides .NET: A Step-by-Step Guide
 
 In today's digital world, creating visually engaging presentations is crucial. Whether you're a business professional, educator, or designer, generating dynamic slides with custom formatting can significantly enhance your message. With Aspose.Slides for .NET, adding and styling line shapes in your presentations becomes effortless. This guide will walk you through every step to ensure you gain hands-on experience with this powerful library.
@@ -194,11 +189,3 @@ Next steps could include exploring more advanced features of Aspose.Slides, such
 
 3. **How do I manage large presentations efficiently?**
    - Use efficient data structures, batch processing, and dispose of objects after use to optimize performance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق التعبئة لعقدة شكل SmartArt في Java
 
 ## مقدمة
@@ -73,11 +67,3 @@ presentation.save(dataDir + "FillFormat_SmartArt_ShapeNode_out.pptx", SaveFormat
 بالتأكيد! يوفر Aspose.Slides لـ Java مجموعة واسعة من خيارات التخصيص لتخصيص مظهر أشكال SmartArt وفقًا لتفضيلاتك.
 ### هل Aspose.Slides for Java مناسب للمبتدئين والمطورين ذوي الخبرة؟
 نعم، يخدم Aspose.Slides for Java المطورين من جميع مستويات المهارة، ويوفر واجهات برمجة تطبيقات بديهية ووثائق شاملة لتسهيل التكامل والاستخدام بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

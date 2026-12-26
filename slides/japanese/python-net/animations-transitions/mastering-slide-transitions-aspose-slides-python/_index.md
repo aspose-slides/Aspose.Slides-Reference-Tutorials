@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でスライドのトランジションの種類をマスターする
 
 Aspose.Slides for Python を使って PowerPoint プレゼンテーションを強化するための包括的なガイドへようこそ！このチュートリアルでは、スライドをよりダイナミックで魅力的なものにするのに最適な、さまざまなスライドトランジションの適用方法を順を追って説明します。
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # プレゼンテーションを保存する
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

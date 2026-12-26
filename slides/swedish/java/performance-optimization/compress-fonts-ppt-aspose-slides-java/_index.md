@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komprimera PowerPoint-teckensnitt med Aspose.Slides Java för mindre filstorlekar
 
 ## Introduktion
@@ -167,11 +162,3 @@ Genom att följa den här guiden har du lärt dig hur du komprimerar inbäddade 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Redo att implementera den här lösningen i dina egna presentationer? Dyk ner i Aspose.Slides för Java och utforska den fulla potentialen hos automatiserad typsnittskomprimering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-presentaties naar TIFF met Aspose.Slides voor Java
 
 ## Invoering
@@ -137,11 +132,3 @@ Je hebt nu geleerd hoe je PowerPoint-presentaties kunt converteren naar TIFF-afb
 - **Aankoop**: Om toegang te krijgen tot alle functies, kunt u overwegen een licentie aan te schaffen bij [Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via de onderstaande links.
 - **Steun**: Neem deel aan discussies en stel vragen op de [Aspose Forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

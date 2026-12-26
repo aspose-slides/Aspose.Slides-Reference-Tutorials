@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에 비디오 프레임 추가
 
 ## 소개
@@ -68,11 +62,3 @@ Aspose.Slides는 AVI, WMV, MP4 등 다양한 비디오 형식을 지원합니다
 네, 귀하의 선호도에 따라 비디오 프레임의 재생 모드와 볼륨을 설정할 수 있습니다.
 ### Aspose.Slides에 대한 추가 지원과 리소스는 어디에서 찾을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 도움, 문서, 커뮤니티 지원을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

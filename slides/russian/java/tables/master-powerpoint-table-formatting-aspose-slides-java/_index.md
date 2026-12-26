@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер форматирования таблиц PowerPoint с помощью Aspose.Slides Java: подробное руководство
 
 Используйте возможности Aspose.Slides для Java, чтобы без усилий извлекать и применять эффективные форматы таблиц в презентациях PowerPoint. Это руководство содержит исчерпывающие инструкции по извлечению свойств форматирования, таких как форматы заполнения, что делает ваши презентации визуально ошеломляющими и профессионально отполированными.
@@ -174,11 +169,3 @@ Aspose.Slides поддерживает иерархические структу
 - **Скачать**: [Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/)
 - **Покупка**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

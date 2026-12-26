@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में क्लस्टर्ड कॉलम चार्ट के साथ डायनामिक प्रेजेंटेशन बनाएं
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
    - अपने प्रोजेक्ट में पैकेज जोड़ने के लिए NuGet पैकेज मैनेजर या .NET CLI का उपयोग करें, जैसा कि स्थापना अनुभाग में विस्तार से बताया गया है।
 3. **क्या मैं व्यावसायिक अनुप्रयोगों के लिए Aspose.Slides का उपयोग कर सकता हूँ?**
    - हां, आप वाणिज्यिक उपयोग के लिए लाइसेंस खरीद सकते हैं [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

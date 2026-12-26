@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie formatów tekstu i części w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Kształty i ramki tekstowe
 **Aktualny adres URL:** mastering-text-partion-formats-aspose-slajdy-net
@@ -146,11 +141,3 @@ Aspose.Slides obsługuje różne formaty, takie jak PPT, PPTX i inne, co zapewni
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for .NET i przejmij pełną kontrolę nad prezentacjami PowerPoint za pomocą programowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

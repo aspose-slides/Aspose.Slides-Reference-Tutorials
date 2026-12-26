@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء المخططات وإدارتها في عروض Java التقديمية باستخدام Aspose.Slides
 
 **مقدمة**
@@ -200,11 +195,3 @@ try {
 
 **س5: أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Slides في Java؟**
 أ5: ال [وثائق Aspose](https://reference.aspose.com/slides/java) يقدم أدلة وأمثلة شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

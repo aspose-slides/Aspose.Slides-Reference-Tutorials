@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar ljud från PowerPoint-bildövergångar med hjälp av Python och Aspose.Slides
 
 ## Introduktion
@@ -174,11 +169,3 @@ Besök deras officiella [dokumentation](https://reference.aspose.com/slides/pyth
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/slides/11) 
 
 Ge dig ut på din resa med Aspose.Slides idag och lås upp den fulla potentialen hos PowerPoint-presentationer i Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

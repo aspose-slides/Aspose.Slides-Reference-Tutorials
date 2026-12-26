@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة البيانات الثنائية المضمنة من ملفات PPTX باستخدام Aspose.Slides .NET | دليل خطوة بخطوة
 ## مقدمة
 هل ترغب في تحسين عرض تقديمي على PowerPoint بإزالة البيانات الثنائية المضمنة غير الضرورية؟ سواءً كان هدفك تحسين أحجام الملفات أو تحضير العروض التقديمية للتوزيع، يُمكن تبسيط هذه المهمة باستخدام الأدوات المناسبة. في هذا الدليل، سنوضح كيفية تحسين سير عملك باستخدام Aspose.Slides .NET، وهي مكتبة فعّالة مُصممة للتعامل مع ملفات PowerPoint في بيئات .NET.
@@ -167,11 +162,3 @@ Presentation pres = new Presentation("path_to_your_presentation.pptx", loadOptio
 
 **س: كيف يمكنني دمج Aspose.Slides مع أنظمة أو منصات أخرى؟**
 أ: استخدم واجهات برمجة التطبيقات الخاصة به للاتصال بخدمات الويب أو قواعد البيانات أو حلول التخزين السحابي لسير عمل معالجة المستندات الآلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie osadzonych czcionek w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -77,11 +71,3 @@ Tak, osadzanie czcionek może nieznacznie zwiększyć rozmiar pliku prezentacji,
 Aspose.Slides for Java obsługuje osadzanie czcionek TrueType, co obejmuje szeroką gamę czcionek powszechnie używanych w prezentacjach.
 ### Czy mogę osadzać czcionki programowo, korzystając z Aspose.Slides dla Java?
 Tak, jak pokazano w tym samouczku, czcionki można osadzać programowo, korzystając z interfejsu API Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

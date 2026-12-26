@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 선 모양 만들기 및 서식 지정: 완전한 가이드
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Slides를 통합하면 이러한 프로세스가 간소화되어 전문�
    설치 섹션에 설명된 대로 NuGet, 패키지 관리자 콘솔 또는 .NET CLI를 통해 설치합니다.
 3. **Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
    네, Aspose는 Java, C++ 등에 대한 유사한 라이브러리를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

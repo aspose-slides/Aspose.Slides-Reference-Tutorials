@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PowerPoint bằng mật khẩu
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Có, Aspose.Slides cho phép bạn đặt mật khẩu riêng cho quyền chỉn
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ Aspose [trang web](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Slides như thế nào?
 Bạn có thể truy cập diễn đàn Aspose.Slides để được cộng đồng và đội ngũ hỗ trợ của Aspose hỗ trợ kỹ thuật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

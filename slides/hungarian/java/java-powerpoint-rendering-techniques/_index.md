@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint renderelési technikák
-
 
 ## Bevezetés
 
@@ -46,11 +39,3 @@ Tanuld meg, hogyan készíthetsz lenyűgöző 3D-s látványterveket PowerPointb
 Tanuld meg, hogyan jeleníthetsz meg könnyedén emojikat PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Fokozd a vizuális élményt kifejező vizuális elemekkel.
 ### [Renderelési beállítások a PowerPointban](./render-options-powerpoint/)
 Tanuld meg, hogyan módosíthatod a PowerPoint-bemutatók renderelési beállításait az Aspose.Slides for Java segítségével. Testreszabhatod a diákat az optimális vizuális hatás érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

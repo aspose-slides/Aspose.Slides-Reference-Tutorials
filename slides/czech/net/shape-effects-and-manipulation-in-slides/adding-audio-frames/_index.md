@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání zvukových snímků do prezentačních snímků pomocí Aspose.Slides
 
 ## Zavedení
@@ -71,11 +65,3 @@ Ano, můžete prozkoumat funkce Aspose.Slides pro .NET pomocí [bezplatná zkuš
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) vyhledat pomoc a zapojit se do komunity.
 ### Jak si mohu zakoupit Aspose.Slides pro .NET?
 Knihovnu si můžete zakoupit od [Obchod Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

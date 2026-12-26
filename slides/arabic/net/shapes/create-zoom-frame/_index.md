@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إطارات تكبير/تصغير في PowerPoint باستخدام Aspose.Slides
 
 يُمكّن Aspose.Slides for .NET المطورين من إنشاء عروض PowerPoint تفاعلية باستخدام إطارات التكبير/التصغير، وهي ميزة فعّالة تُمكّن المستخدمين من التنقل بين الشرائح باستخدام صور مُصغّرة. يوضح هذا المثال كيفية إنشاء عرض تقديمي بشرائح متعددة، وتخصيص خلفياتها، وإضافة محتوى نصي، وتطبيق إطارات التكبير/التصغير مع خيارات تنسيق مُختلفة لتحسين التنقل والجاذبية البصرية.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. التثبيت عبر مدير حزمة NuGet:
@@ -42,11 +31,3 @@
 
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

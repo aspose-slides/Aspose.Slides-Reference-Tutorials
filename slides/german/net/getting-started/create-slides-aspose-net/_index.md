@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und konfigurieren Sie Folien mit Aspose.Slides für .NET
 
 ## Einführung
@@ -209,11 +204,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie Folien mit Aspose.Slides für .NET
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Bei weiteren Fragen oder besonderen Herausforderungen können Sie sich gerne an das Aspose-Forum wenden. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

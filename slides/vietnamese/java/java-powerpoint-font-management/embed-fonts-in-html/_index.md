@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ vào HTML bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -66,11 +60,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](ht
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ hoặc liên hệ với bộ phận hỗ trợ của Aspose để được trợ giúp chuyên nghiệp.
 ### Tôi có thể mua giấy phép tạm thời cho Aspose.Slides for Java không?
 Có, bạn có thể xin giấy phép tạm thời từ [trang mua hàng](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

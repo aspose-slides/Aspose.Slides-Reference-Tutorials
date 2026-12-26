@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定佈局模式
-
 
 ## Java Slides 中設定版面模式的介紹
 
@@ -103,11 +96,3 @@ finally
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資訊？
 
 您可以在以下位置找到有關 Aspose.Slides for Java 的更多信息 [文件](https://reference.aspose.com/slides/java/)。它包括詳細的 API 參考和範例，以幫助您在 Java 中有效地處理投影片和圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

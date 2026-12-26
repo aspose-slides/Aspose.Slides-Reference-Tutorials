@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus prezentációk Aspose.Slides segítségével: Diák hozzáadása és zoomolás .NET-ben
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Fedezze fel az Aspose.Slides további funkcióit a részletes elemzéssel. [doku
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy ingyenes próbaverzióval, amely elérhető a címen [Aspose próbák](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: Igényelje ideiglenes jogosítványát innen: [Aspose licencelés](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Lépjen kapcsolatba a közösséggel, vagy kérjen segítséget a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

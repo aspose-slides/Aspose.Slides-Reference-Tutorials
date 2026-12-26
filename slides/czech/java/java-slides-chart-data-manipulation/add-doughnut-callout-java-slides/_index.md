@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání popisku koblihy v Javě Slides
-
 
 ## Úvod do přidání popisku koblihy v Java Slides pomocí Aspose.Slides pro Javu
 
@@ -188,11 +181,3 @@ Ano, do prstencového grafu můžete přidat libovolný počet datových bodů. 
 ### Jak mohu upravit polohu a velikost prstencového grafu na snímku?
 
 Umístění a velikost prstencového grafu můžete změnit úpravou parametrů v `addChart` metoda. Čtyři čísla v této metodě odpovídají souřadnicím X a Y levého horního rohu grafu a jeho šířce a výšce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

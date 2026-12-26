@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u dia's met opmerkingen en notities in Java kunt weergeven met Aspose.Slides
 ## Invoering
 Het renderen van dia's met opmerkingen en notities is cruciaal voor het verbeteren van presentaties. Met Aspose.Slides voor Java visualiseert u alle aspecten van uw presentatie, zodat u geen kritieke feedback of informatie over het hoofd ziet. Of u nu een rapport voorbereidt of feedback van uw team bekijkt, het direct integreren van opmerkingen en notities in dia-rendering kan uw proces stroomlijnen.
@@ -132,11 +127,3 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u experimen
 - **Downloaden:** Download de nieuwste versie van [Aspose.Slides Downloads](https://releases.aspose.com/slides/java/).
 - **Aankoop- en proeflicenties:** Bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy) of begin met een gratis proefperiode bij [Aspose gratis proefperiode](https://releases.aspose.com/slides/java/).
 - **Ondersteuningsforum:** Voor vragen, kijk op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

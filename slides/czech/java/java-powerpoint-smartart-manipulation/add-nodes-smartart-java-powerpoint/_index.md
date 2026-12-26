@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání uzlů do grafiky SmartArt v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -79,11 +73,3 @@ Rozhodně můžete procházet snímky a podle potřeby přidávat uzly SmartArt,
 Ano, Aspose.Slides pro Javu nabízí komplexní sadu funkcí pro manipulaci s PowerPointem, včetně vytváření snímků, animací a správy tvarů.
 ### Kde mohu hledat pomoc nebo podporu pro Aspose.Slides pro Javu?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu komunity nebo si prohlédněte dokumentaci s podrobnými pokyny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

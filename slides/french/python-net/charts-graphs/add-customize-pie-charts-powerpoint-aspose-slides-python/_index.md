@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter et personnaliser des graphiques à secteurs dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -207,11 +202,3 @@ Pour aller plus loin, envisagez d’intégrer des sources de données dynamiques
 - « Aspose.Slides pour Python »
 - « Graphique à secteurs PowerPoint »
 - « Automatiser les graphiques PowerPoint avec Python »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

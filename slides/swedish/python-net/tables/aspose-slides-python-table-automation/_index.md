@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera tabellskapandet i PowerPoint med Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -150,11 +145,3 @@ Nästa steg kan inkludera att utforska fler Aspose.Slides-funktioner, som diagra
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kommer du att vara på god väg att bemästra tabellmanipulation i PowerPoint med hjälp av Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

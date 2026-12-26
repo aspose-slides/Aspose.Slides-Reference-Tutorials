@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj paski błędów w slajdach Java
-
 
 ## Wprowadzenie do dodawania pasków błędów w slajdach Java przy użyciu Aspose.Slides
 
@@ -136,11 +129,3 @@ Możesz kontrolować położenie i wymiary wykresu, dostosowując parametry w `a
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Slides dla Java?
 
 Możesz zapoznać się z [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe informacje dotyczące korzystania z biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

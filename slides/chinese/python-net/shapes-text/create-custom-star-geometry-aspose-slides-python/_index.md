@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中创建自定义星形几何体进行演示
 
 ## 介绍
@@ -203,11 +198,3 @@ def create_presentation_with_custom_shape():
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 准备好在演示文稿中尝试创建自定义几何图形了吗？立即使用 Aspose.Slides for Python 开始吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

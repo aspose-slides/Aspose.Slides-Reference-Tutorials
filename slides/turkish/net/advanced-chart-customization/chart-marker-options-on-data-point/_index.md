@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET'te Veri Noktasında Grafik İşaretleyici Seçeneklerini Kullanma
-
 
 Sunumlar ve veri görselleştirmeyle çalışırken, Aspose.Slides for .NET, grafikler oluşturmak, özelleştirmek ve düzenlemek için çok çeşitli güçlü özellikler sunar. Bu eğitimde, grafik sunumlarınızı geliştirmek için veri noktalarında grafik işaretleyici seçeneklerinin nasıl kullanılacağını inceleyeceğiz. Bu adım adım kılavuz, ön koşullardan ve ad alanlarını içe aktarmaktan başlayarak her örneği birden fazla adıma ayırmaya kadar süreci adım adım anlatacaktır.
 
@@ -156,11 +149,3 @@ Ek öğreticileri ve kaynakları şu adreste keşfedebilirsiniz: [Aspose.Slides 
 
 ### Aspose.Slides for .NET'in deneme sürümü mevcut mu?
 Evet, Aspose.Slides for .NET'i ücretsiz deneme sürümünü indirerek deneyebilirsiniz. [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

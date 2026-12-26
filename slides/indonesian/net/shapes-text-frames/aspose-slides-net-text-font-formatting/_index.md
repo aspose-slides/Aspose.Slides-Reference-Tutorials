@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Teks dan Font dalam Presentasi Menggunakan Aspose.Slides untuk .NET
 
 Di era digital saat ini, membuat presentasi yang menarik secara visual sangatlah penting—baik untuk rapat bisnis, kuliah pendidikan, atau proyek pribadi. Desain presentasi yang efektif sering kali bergantung pada kemampuan untuk memformat teks dalam bentuk seperti persegi panjang atau lingkaran. Tutorial ini akan memandu Anda dalam menggunakan **Aspose.Slides untuk .NET** untuk meningkatkan slide Anda dengan teks dan gaya font khusus.
@@ -204,11 +199,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur tambahan seperti animasi a
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

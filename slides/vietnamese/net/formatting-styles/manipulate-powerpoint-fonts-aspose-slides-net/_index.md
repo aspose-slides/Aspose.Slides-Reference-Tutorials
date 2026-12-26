@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thao tác các thuộc tính phông chữ PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Hãy thử nghiệm nhiều kiểu phông chữ và màu sắc khác nhau để 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides dành cho .NET để nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

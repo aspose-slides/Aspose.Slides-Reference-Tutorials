@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή επιπλέον διαφανειών στην παρουσίαση
-
 
 ## Εισαγωγή στην εισαγωγή πρόσθετων διαφανειών σε παρουσίαση
 
@@ -115,11 +108,3 @@ presentation.Save("path_to_modified_presentation.pptx", SaveFormat.Pptx);
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για .NET;
 
 Για λεπτομερή τεκμηρίωση και παραδείγματα, ανατρέξτε στο [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

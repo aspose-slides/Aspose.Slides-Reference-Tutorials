@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้รูปทรงทางเรขาคณิตด้วย ShapeUtil - Aspose.Slides .NET
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Slides รองรับภาษา .NET เป็นหลัก อ�
 เยี่ยมชมฟอรั่มการสนับสนุนชุมชน [ที่นี่](https://forum-aspose.com/c/slides/11).
 ### ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ .NET ได้หรือไม่
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

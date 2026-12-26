@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie funkcji fontu zapasowego w prezentacjach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -204,11 +199,3 @@ Gotowy, aby zastosować to, czego się nauczyłeś? Zanurz się głębiej, ekspe
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zacznij wdrażać te techniki już dziś i podnieś poziom swoich prezentacji dzięki Aspose.Slides dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

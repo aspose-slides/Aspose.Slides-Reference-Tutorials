@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen bestimmter Datenpunktdaten von Diagrammreihen in Java-Folien
-
 
 ## Einführung in das Löschen spezifischer Datenpunktdaten von Diagrammreihen in Java-Folien
 
@@ -129,11 +122,3 @@ Um neue Datenpunkte zu einer Diagrammreihe hinzuzufügen, können Sie die `addDa
 ### Wo finde ich weitere Informationen zu Aspose.Slides für Java?
 
 Eine umfassende Dokumentation und Beispiele finden Sie im [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

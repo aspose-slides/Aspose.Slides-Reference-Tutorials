@@ -48,10 +48,6 @@ url: /pl/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj wykres słupkowy grupowany do PPT przy użyciu Aspose.Slides Java
 
 ## Wprowadzenie
@@ -266,11 +262,3 @@ Masz teraz kompletny, od‑a‑do‑końca przepis na **dodanie wykresu słupkow
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides dla Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Utwórz wykres PowerPoint w Java – Zapisz prezentacje z wykresami przy użyciu Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides dla Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

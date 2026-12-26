@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So vertauschen Sie Zeilen und Spalten in einem Diagramm mit Aspose.Slides für Java
 
 ## Einführung
@@ -170,11 +165,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, z. B. das Hinzufügen von An
 - Kostenlose Testversion: [Testen Sie Aspose.Slides für Java](https://releases.aspose.com/slides/java/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

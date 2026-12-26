@@ -70,10 +70,6 @@ url: /ar/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية رسم إطار حول النص وإنشاء جداول في PowerPoint باستخدام Aspose.Slides for Java
 
 ## المقدمة
@@ -318,10 +314,3 @@ try {
 - [Aspose.Slides for Java: إتقان جداول PPTX ومعالجة النص في عروض PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [كيفية إنشاء إطارات نص ديناميكية في PowerPoint باستخدام Aspose.Slides for Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [إضافة أعمدة في إطار النص باستخدام Aspose.Slides for Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint で箱ひげ図を作成する方法
 
 ## 導入
@@ -172,11 +167,3 @@ Aspose.Slides は、PowerPoint ファイル (PPT/PPTX) や ODP、PDF などの�
 - **購入：** [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料の一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

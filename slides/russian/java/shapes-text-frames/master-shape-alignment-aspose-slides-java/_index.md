@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение выравнивания фигур в презентациях PowerPoint с помощью Aspose.Slides для Java
 Создание визуально привлекательных презентаций имеет решающее значение для эффективной коммуникации. Одной из распространенных проблем является точное выравнивание фигур, чтобы слайды выглядели профессионально и организованно. В этом руководстве вы узнаете, как использовать Aspose.Slides для Java для эффективного создания и выравнивания фигур в презентациях PowerPoint.
 
@@ -195,11 +190,3 @@ Presentation pres = new Presentation();
 - "выравнивание формы PowerPoint"
 - «Учебник по Java Aspose.Slides»
 - «Библиотека презентаций Java»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

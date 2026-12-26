@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций с текстовыми фреймами в PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Вы когда-нибудь сталкивались с проблемой программной настройки текстовых рамок в презентации PowerPoint? Будь то автоматическое создание отчетов или настройка шаблонов, манипулирование презентациями может сэкономить время и повысить эффективность. Это руководство проведет вас через использование **Aspose.Slides для .NET** для загрузки файла PowerPoint и плавной настройки свойств текстовой рамки.
@@ -120,11 +115,3 @@ shape2.TextFrame.TextFrameFormat.KeepTextFlat = true;
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

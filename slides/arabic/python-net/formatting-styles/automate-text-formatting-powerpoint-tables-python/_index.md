@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تنسيق نص جدول PowerPoint باستخدام Python و Aspose.Slides
 ## مقدمة
 هل سئمت من تعديل تنسيقات النصوص يدويًا داخل الجداول في عروض PowerPoint التقديمية؟ سواءً كان ذلك تغيير أحجام الخطوط أو محاذاة النصوص أو ضبط المحاذاة الرأسية، فإن القيام بهذه المهام يدويًا قد يستغرق وقتًا طويلاً ويؤدي إلى أخطاء. في هذا البرنامج التعليمي، سنستكشف كيفية أتمتة تنسيق النصوص داخل أعمدة محددة من الجدول باستخدام Aspose.Slides for Python، وهي مكتبة فعّالة تُبسّط هذه المهام بدقة.
@@ -133,11 +128,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
    - تم تصميم Aspose.Slides لعروض PowerPoint؛ فكر في استخدام Aspose.Cells للمهام المرتبطة بـ Excel.
 4. **كيف يمكنني التعامل مع الجداول الكبيرة بكفاءة باستخدام Aspose.Slides؟**
    - قم بمعالجة البيانات في أجزاء وتحسين استخدام الموارد عن طريق إغلاق الكائنات على الفور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

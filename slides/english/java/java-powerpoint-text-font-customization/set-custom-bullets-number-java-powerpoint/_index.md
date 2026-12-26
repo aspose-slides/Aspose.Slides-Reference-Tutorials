@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-text-font-customization/set-custom-bullets-number-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Custom Bullets Number in Java PowerPoint
 
 ## Introduction
@@ -90,11 +84,3 @@ Visit [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) for technical 
 Yes, you can download a free trial from [here](https://releases.aspose.com/).
 ### Where can I purchase Aspose.Slides?
 You can purchase Aspose.Slides from [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

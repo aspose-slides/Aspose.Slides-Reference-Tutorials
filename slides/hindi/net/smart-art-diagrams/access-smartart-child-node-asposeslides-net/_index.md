@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में SmartArt चाइल्ड नोड्स तक पहुँचें और उनका प्रबंधन करें | गाइड और ट्यूटोरियल
 
 ## Aspose.Slides .NET का उपयोग करके किसी विशिष्ट SmartArt चाइल्ड नोड तक प्रोग्रामेटिक रूप से कैसे पहुँचें
@@ -167,11 +162,3 @@ A5: आकार की जाँच करके सुनिश्चित �
 - **सहयता मंच:** [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides .NET का उपयोग करके अपने प्रस्तुतियों में SmartArt चाइल्ड नोड्स तक प्रभावी ढंग से पहुँच सकते हैं और उनमें हेरफेर कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

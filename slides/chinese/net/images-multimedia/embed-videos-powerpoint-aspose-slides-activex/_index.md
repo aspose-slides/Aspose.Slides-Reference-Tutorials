@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 ActiveX 控件在 PowerPoint 中嵌入视频：分步指南
 
 ## 介绍
@@ -175,11 +170,3 @@ newPresentation.Save(dataDir + "LinkingVideoActiveXControl_out.pptx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 开始创建动态演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Morphing-overgangen implementeren in PowerPoint-presentaties met Aspose.Slides voor Python
 
 ## Invoering
@@ -166,11 +161,3 @@ A5: Sla presentaties regelmatig op, beheer het geheugen efficiënt en voorkom da
 - **Ondersteuningsforum**: [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Met deze hulpmiddelen bent u goed toegerust om alle mogelijkheden van Aspose.Slides voor Python te verkennen en uw PowerPoint-presentaties naar een hoger niveau te tillen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

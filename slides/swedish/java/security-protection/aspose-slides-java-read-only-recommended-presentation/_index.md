@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in PowerPoint skrivskyddad Rekommenderas med Aspose.Slides Java: Säkra dina presentationer enkelt
 
 ## Introduktion
@@ -153,11 +148,3 @@ Redo att testa det? Implementera den här lösningen i din nästa presentation o
 - **Gratis provperiod:** [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

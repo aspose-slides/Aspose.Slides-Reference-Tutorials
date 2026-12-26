@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για τη λειτουργία αρχείων PowerPoint με το Aspose.Slides για .NET
 
 Τα εκπαιδευτικά μας βίντεο για τις λειτουργίες παρουσιάσεων παρέχουν ολοκληρωμένες οδηγίες για τον προγραμματιστικό χειρισμό αρχείων PowerPoint στο .NET. Ακολουθήστε αυτούς τους αναλυτικούς οδηγούς για να μάθετε πώς να δημιουργείτε νέες παρουσιάσεις, να ανοίγετε υπάρχοντα αρχεία από διάφορες πηγές, να αποθηκεύετε σε διαφορετικές μορφές και να μετατρέπετε μεταξύ δημοφιλών τύπων παρουσιάσεων. Αυτά τα πρακτικά εκπαιδευτικά βίντεο περιλαμβάνουν πλήρη παραδείγματα κώδικα για μετατροπή αρχείων, διαχείριση ιδιοτήτων παρουσίασης και τεχνικές βελτιστοποίησης για τη δημιουργία ισχυρών εφαρμογών επεξεργασίας PowerPoint στο .NET.
@@ -92,11 +87,3 @@
 - [Λήψη Aspose.Slides για το Διαδίκτυο](https://releases.aspose.com/slides/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

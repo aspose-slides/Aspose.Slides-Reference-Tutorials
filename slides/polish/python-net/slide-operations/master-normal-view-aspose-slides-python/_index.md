@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj stan widoku normalnego w prezentacjach za pomocą Aspose.Slides dla języka Python
 ## Wstęp
 Skuteczne zarządzanie widokami prezentacji jest kluczowe dla zwiększenia zaangażowania użytkowników i usprawnienia przepływów pracy. Ten samouczek pokaże, jak dostosować normalne ustawienia widoku za pomocą Aspose.Slides dla Pythona, ułatwiając dostosowywanie stanów poziomych i pionowych pasków, konfigurowanie właściwości przywracania górnych krawędzi i zarządzanie widocznością ikon konturu.
@@ -119,11 +114,3 @@ W kolejnych krokach rozważ eksperymentowanie z innymi funkcjami Aspose.Slides l
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Metin Nasıl Döndürülür
 
 ## giriiş
@@ -199,11 +194,3 @@ C5: Ayrıntılı kılavuzlar ve destek için kapsamlı belgeleri ve topluluk for
 - **Destek**: [Topluluk Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Anlayışınızı derinleştirmek ve Aspose.Slides'ı kullanarak sunumlarınızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

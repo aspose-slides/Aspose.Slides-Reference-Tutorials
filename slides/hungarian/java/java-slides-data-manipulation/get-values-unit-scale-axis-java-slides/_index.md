@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Értékek és mértékegység-skálák lekérése tengelyekből Java diákban
-
 
 ## Bevezetés az értékek és az egységskálák tengelyekből való lekéréséhez Java diákban
 
@@ -130,11 +123,3 @@ Igen, az Aspose.Slides használható Java-ban kereskedelmi projektekben. Licence
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációt és további forrásokat talál a következő címen: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) weboldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

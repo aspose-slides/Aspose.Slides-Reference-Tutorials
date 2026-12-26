@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositives sur le ClsId du répertoire racine en Java
-
 
 ## Introduction à la définition du ClsId du répertoire racine dans Aspose.Slides pour Java
 
@@ -115,11 +108,3 @@ Non, le ClsId du répertoire racine est généralement défini au niveau de la p
 ### Existe-t-il des limitations concernant les CLSID que je peux utiliser ?
 
 Les CLSID utilisables sont généralement déterminés par les applications installées sur le système. Il est recommandé d'utiliser des CLSID correspondant à des applications valides capables de gérer les hyperliens. Attention : l'utilisation d'un CLSID non valide peut entraîner des comportements inattendus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

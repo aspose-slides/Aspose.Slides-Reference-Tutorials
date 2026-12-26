@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε μακροεντολές VBA στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ presentation.Save(dataDir + "AddVBAMacros_out.pptm", SaveFormat.Pptm);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο οδηγός σάς εξοπλίζει για να ενσωματώσετε αποτελεσματικά μακροεντολές VBA σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

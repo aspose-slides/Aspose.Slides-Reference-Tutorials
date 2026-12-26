@@ -55,10 +55,6 @@ url: /cs/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit zorné pole a manipulovat s 3D kamerou v PowerPointu pomocí Aspose.Slides Java
 
 Odemkněte možnost **nastavit zorné pole** a **manipulovat s 3D kamerou** v PowerPointu pomocí Java aplikací. Tento podrobný průvodce vysvětluje, jak extrahovat, upravit a znovu použít vlastnosti 3D kamery ze tvarů v PowerPoint slidech pomocí Aspose.Slides pro Java.
@@ -205,11 +201,3 @@ A: Používejte licencovanou verzi, udržujte knihovnu aktuální, okamžitě uv
 - [Jak nastavit přechody v PowerPoint slidech pomocí Aspose.Slides pro Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Nastavit přiblížení slidu v PowerPointu s Aspose.Slides pro Java – Průvodce](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Jak změnit zobrazení hlavního slidu v PowerPointu programově pomocí Aspose.Slides pro Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

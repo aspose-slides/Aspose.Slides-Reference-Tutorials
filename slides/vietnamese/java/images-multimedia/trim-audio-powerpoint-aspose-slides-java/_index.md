@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cắt âm thanh trong PowerPoint bằng Aspose.Slides cho Java
 
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách cắt hiệu quả các đoạn âm thanh với Aspose.Slides for Java. Cho dù bạn đang soạn thảo bài thuyết trình của công ty hay tài liệu giáo dục, quản lý âm thanh liền mạch là chìa khóa để duy trì sự tương tác của khán giả.
@@ -163,11 +158,3 @@ A: Ghé thăm [Trang web của Aspose](https://purchase.aspose.com/temporary-lic
 - **Ủng hộ:** Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được cộng đồng và chính quyền hỗ trợ.
 
 Bây giờ bạn đã được trang bị, hãy tự tin cắt các đoạn âm thanh trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Chúc bạn thuyết trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

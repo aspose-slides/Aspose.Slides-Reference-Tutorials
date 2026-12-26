@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Ana Slaytlar ve Şablonlar Eğitimleri
 
 Ana slayt ve şablon eğitimlerimiz, Java'da Aspose.Slides kullanarak tutarlı sunum tasarımları oluşturmak için derinlemesine rehberlik sağlar. Bu adım adım kılavuzlar, slayt ana şablonlarının nasıl oluşturulacağını ve değiştirileceğini, özel düzenlerin nasıl uygulanacağını, yeniden kullanılabilir şablonların nasıl tasarlanacağını ve sunumlar arasında biçimlendirme tutarlılığının nasıl korunacağını gösterir. Her eğitim, şablon tabanlı sunum oluşturma için ayrıntılı Java kod örnekleri içerir ve tutarlı markalama ve düzenlere sahip profesyonelce tasarlanmış slaytlar üreten uygulamalar oluşturmanıza yardımcı olur.
@@ -44,11 +39,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarında ana slayt arka plan r
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

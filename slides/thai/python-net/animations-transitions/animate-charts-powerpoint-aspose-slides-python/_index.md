@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างภาพเคลื่อนไหวแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการเพิ่มแอนิเมชั่นแบบไดนามิกให้กับองค์ประกอบแผนภูมิในงานนำเสนอ PowerPoint ด้วย **Aspose.Slides สำหรับ Python**ไม่ว่าคุณจะเป็นนักวิเคราะห์ข้อมูล มืออาชีพทางธุรกิจ หรือผู้ให้การศึกษา การเชี่ยวชาญเทคนิคนี้สามารถเปลี่ยนสไลด์คงที่ของคุณให้กลายเป็นเครื่องมือในการเล่าเรื่องที่น่าสนใจได้
@@ -192,11 +187,3 @@ A5: มีรุ่นทดลองใช้งานฟรี แต่กา
 - **ฟอรั่มสนับสนุน**:หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/slides/11).
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณจะสามารถสร้างงานนำเสนอ PowerPoint แบบเคลื่อนไหวที่สวยงามด้วย Aspose.Slides สำหรับ Python ได้แล้ว สนุกกับการสร้างแอนิเมชันได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

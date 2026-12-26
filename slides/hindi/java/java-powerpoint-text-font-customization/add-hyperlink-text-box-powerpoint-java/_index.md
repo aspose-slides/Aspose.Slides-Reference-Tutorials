@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में टेक्स्ट बॉक्स में हाइपरलिंक जोड़ें
 
 ## परिचय
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 हां, अस्थायी लाइसेंस खरीदने के लिए उपलब्ध हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### क्या Aspose.Slides अन्य जावा लाइब्रेरीज़ के साथ संगत है?
 Aspose.Slides व्यापक पावरपॉइंट हेरफेर के लिए विभिन्न जावा पुस्तकालयों के साथ अच्छी तरह से एकीकृत होता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

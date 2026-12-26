@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar texto sobrescrito e subscrito no PowerPoint Java
 
 ## Introdução
@@ -97,11 +91,3 @@ Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/tem
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
 ### Onde posso obter suporte para o Aspose.Slides para Java?
 Para suporte e discussões, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

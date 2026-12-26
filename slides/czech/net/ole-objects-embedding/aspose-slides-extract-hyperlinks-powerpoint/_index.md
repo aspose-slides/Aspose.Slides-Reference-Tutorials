@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí extrakce hypertextových odkazů v PowerPointu pomocí Aspose.Slides pro .NET
 
 Objevte techniky pro bezproblémovou extrakci zobrazených (falešných) URL adres i skutečných hypertextových odkazů vložených do slidů PowerPointu pomocí Aspose.Slides pro .NET. Tento tutoriál je vaším definitivním průvodcem k zvládnutí extrakce hypertextových odkazů, vylepšení automatizace dokumentů a zlepšení přesnosti dat.
@@ -169,11 +164,3 @@ Naučili jste se, jak nastavit Aspose.Slides, extrahovat falešné a skutečné 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál nabízí strukturovaný přístup k zvládnutí extrakce hypertextových odkazů v souborech PowerPoint pomocí Aspose.Slides pro .NET, což vám umožní efektivně zvládat složité úlohy automatizace dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по оптимизации производительности PowerPoint для Aspose.Slides Python
 
 Узнайте, как создавать высокопроизводительные приложения обработки PowerPoint с помощью наших учебных пособий по оптимизации Aspose.Slides для Python. Эти практические руководства демонстрируют методы эффективного управления памятью, улучшения времени выполнения и стратегии эффективной обработки больших презентаций. Каждое руководство включает подробные примеры кода Python и передовые методы оптимизации критических аспектов производительности, гарантируя, что ваши приложения останутся отзывчивыми и надежными даже при работе с большими файлами презентаций.
@@ -29,11 +24,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

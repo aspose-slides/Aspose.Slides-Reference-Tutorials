@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk a vykreslování v prezentaci
-
 
 ## Zavedení:
 
@@ -49,11 +42,3 @@ Naučte se, jak vylepšit snímky prezentace pomocí Aspose.Slides pro .NET. Obj
 Naučte se, jak tisknout konkrétní snímky z prezentací v PowerPointu pomocí nástroje Aspose.Slides pro .NET. Náš podrobný návod zahrnuje instalaci, přizpůsobení a zpracování výjimek a poskytuje tak bezproblémový způsob automatizace úloh v PowerPointu.
 ### [Podpora digitálních podpisů v Aspose.Slides](./digital-signature-support/)
 Zvyšte zabezpečení prezentací pomocí digitálních podpisů pomocí Aspose.Slides pro .NET. Naučte se krok za krokem přidávat a ověřovat podpisy v PowerPointu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

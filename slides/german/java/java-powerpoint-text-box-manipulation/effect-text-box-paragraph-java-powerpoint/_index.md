@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effekt-Textfeld-Absatz in Java PowerPoint
 
 ## Einführung
@@ -68,11 +62,3 @@ Ausführliche Dokumentation ist verfügbar [Hier](https://reference.aspose.com/s
 Eine vorläufige Lizenz erhalten Sie bei [Hier](https://purchase.aspose.com/temporary-license/).
 ### Unterstützt Aspose.Slides für Java andere PowerPoint-Dateiformate als .pptx?
 Ja, es unterstützt verschiedene PowerPoint-Formate, einschließlich .ppt, .pptx, .pptm usw.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Sunumlarından Yazma Koruması Nasıl Kaldırılır
 
 ## giriiş
@@ -191,11 +186,3 @@ Sunum yönetimi becerilerinizi geliştirmek için Aspose.Slides'ın daha fazla �
 - **Satın almak**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Slides'ı deneyin](https://downloads.aspose.com/slides/java)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

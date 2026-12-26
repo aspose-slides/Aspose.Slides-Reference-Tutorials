@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial voor het toevoegen van fotolijsten met Aspose.Slides .NET
 
 ## Invoering
@@ -72,11 +66,3 @@ Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) om de mogeli
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om hulp te vragen aan de community en Aspose-experts.
 ### Waar kan ik Aspose.Slides voor .NET kopen?
 U kunt Aspose.Slides voor .NET kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

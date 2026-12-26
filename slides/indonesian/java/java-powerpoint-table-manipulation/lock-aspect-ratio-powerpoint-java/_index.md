@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengunci Rasio Aspek di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -69,11 +63,3 @@ Ya, Aspose.Slides untuk Java dirancang untuk menangani skenario kompleks dalam a
 Anda dapat mencari dukungan dari komunitas Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Bagaimana saya dapat mencoba Aspose.Slides untuk Java sebelum membeli?
 Anda bisa mendapatkan versi uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

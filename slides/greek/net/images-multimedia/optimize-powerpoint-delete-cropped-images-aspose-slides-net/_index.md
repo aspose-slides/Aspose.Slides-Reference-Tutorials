@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαγράψετε περικομμένες περιοχές εικόνας στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -160,11 +155,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους και να κάνετε ερωτήσεις στο φόρουμ υποστήριξης εάν αντιμετωπίσετε οποιεσδήποτε δυσκολίες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

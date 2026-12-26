@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء الأشكال بالصور في PowerPoint
 
 ## مقدمة
@@ -88,11 +82,3 @@ pres.save(dataDir + "RectShpPic_out.pptx", SaveFormat.Pptx);
 يدعم Aspose.Slides for Java مجموعة واسعة من تنسيقات الصور، بما في ذلك JPEG، PNG، GIF، BMP، وTIFF، وغيرها.
 ### هل يمكنني تطبيق التأثيرات على الأشكال المملوءة؟
 نعم، يوفر Aspose.Slides for Java واجهات برمجة تطبيقات شاملة لتطبيق تأثيرات مختلفة، مثل الظلال والانعكاسات والدوران ثلاثي الأبعاد، على الأشكال المملوءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

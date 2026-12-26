@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 和 Python 設定投影片過渡效果
 
 ## 介紹
@@ -148,11 +143,3 @@ Aspose.Slides 提供的不僅僅是設定過渡。以下是一些實際應用：
 - **免費試用**： [取得免費試用](https://releases.aspose.com/slides/python-net/)
 - **臨時執照**： [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

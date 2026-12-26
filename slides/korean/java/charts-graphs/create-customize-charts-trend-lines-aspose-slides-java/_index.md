@@ -90,10 +90,6 @@ url: /ko/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 클러스터형 열 차트를 만들고 Aspose.Slides for Java를 사용하여 추세선 추가하는 방법
 
 데이터를 명확하게 시각화하는 것이 매력적인 프레젠테이션을 만드는 시작점입니다. 이 가이드에서는 **클러스터형 열 차트** 객체를 만든 다음, 강력한 Aspose.Slides for Java API를 사용하여 지수, 선형, 로그, 이동 평균, 다항식 및 멱법칙 등 다양한 추세선을 추가하는 방법을 설명합니다.
@@ -274,11 +270,3 @@ A: 예, 구매한 Aspose.Slides 라이선스를 사용하면 평가 제한이 �
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

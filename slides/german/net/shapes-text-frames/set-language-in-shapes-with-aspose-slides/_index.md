@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie die Sprache in PowerPoint-Formen mit Aspose.Slides für .NET fest
 
 In der Welt digitaler Präsentationen kann es eine Herausforderung sein, sicherzustellen, dass Ihre Inhalte in verschiedenen Sprachen barrierefrei und korrekt formatiert sind. Mit Aspose.Slides für .NET können Sie mühelos Sprachattribute für Text in Formen in PowerPoint-Folien festlegen. Diese Funktion ist besonders nützlich bei der Erstellung mehrsprachiger Dokumente oder zur Gewährleistung der Konsistenz in der globalen Kommunikation.
@@ -108,11 +103,3 @@ Speichern Sie Ihre Präsentation abschließend in einem angegebenen Pfad:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

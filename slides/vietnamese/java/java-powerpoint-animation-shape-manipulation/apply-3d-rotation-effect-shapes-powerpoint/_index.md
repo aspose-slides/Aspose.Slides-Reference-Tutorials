@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng xoay 3D cho hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Bạn có thể thêm hiệu ứng 3D vào nhiều hình dạng khác nhau như 
 Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được hỗ trợ và thảo luận về bất kỳ vấn đề nào.
 ### Tôi có thể sử dụng Aspose.Slides cho Java trong các dự án thương mại không?
 Có, nhưng bạn cần phải mua giấy phép. Bạn có thể mua một giấy phép từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

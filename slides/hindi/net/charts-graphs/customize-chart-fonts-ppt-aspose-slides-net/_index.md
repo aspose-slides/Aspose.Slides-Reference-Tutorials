@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में चार्ट फ़ॉन्ट्स को अनुकूलित करें
 ## मास्टर प्रेजेंटेशन डिज़ाइन
 
@@ -140,11 +135,3 @@ pres.Save(outputPath, SaveFormat.Pptx);
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 अब जब आप .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट फ़ॉन्ट को अनुकूलित करने के ज्ञान से लैस हैं, तो इन कौशलों को लागू करने और आकर्षक प्रस्तुतियाँ बनाने का समय आ गया है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε μικρογραφίες σχημάτων σε Java με το Aspose.Slides: Ένας οδηγός βήμα προς βήμα
 
 Η δημιουργία οπτικών αναπαραστάσεων των διαφανειών του PowerPoint μπορεί να βελτιώσει την προσβασιμότητα και τη χρηστικότητα της παρουσίασής σας, ειδικά όταν χρειάζεστε μικρογραφίες ή προεπισκοπήσεις. Αυτό το σεμινάριο εξερευνά πώς να δημιουργήσετε μια μικρογραφία της εμφάνισης ενός σχήματος μέσα σε μια διαφάνεια του PowerPoint χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides για Java.
@@ -164,11 +159,3 @@ try {
 - [Πληροφορίες για τη δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Λεπτομέρειες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

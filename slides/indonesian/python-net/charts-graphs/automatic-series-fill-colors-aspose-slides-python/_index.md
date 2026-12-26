@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Warna Isi Seri Secara Otomatis dalam Bagan dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Cobalah menerapkan teknik ini untuk melihat berapa banyak waktu dan tenaga yang 
 - **Uji Coba Gratis**: [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Ajukan Akses Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**:Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

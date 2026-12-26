@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать презентации PowerPoint в PDF-файлы с неподдерживаемыми шрифтами с помощью Aspose.Slides для Python
 
 ## Введение
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - Да, Aspose.Slides поддерживает различные форматы экспорта, такие как PPTX, XLSX и другие.
 4. **Что делать, если моя презентация содержит изображения или мультимедийные файлы?**
    - Aspose.Slides эффективно обрабатывает встроенные медиафайлы в презентациях во время конвертации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

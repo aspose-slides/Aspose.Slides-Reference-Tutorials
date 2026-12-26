@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare grafici ad anello in Python usando Aspose.Slides: una guida passo passo
 
 Nell'ambito della visualizzazione dei dati, presentare efficacemente le informazioni può avere un impatto significativo sulla comprensione e sul processo decisionale. Che si tratti di creare una presentazione aziendale o di analizzare set di dati complessi, i grafici sono strumenti essenziali. Tra i vari tipi di grafico, i grafici a ciambella offrono un modo accattivante per rappresentare dati proporzionali con un foro centrale intuitivo. Questa guida passo passo vi guiderà nella creazione di un grafico a ciambella in Python utilizzando Aspose.Slides, una potente libreria per la gestione delle presentazioni.
@@ -179,11 +174,3 @@ Seguendo questa guida, hai imparato a creare grafici a ciambella dinamici utiliz
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/python-net/)
 - [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

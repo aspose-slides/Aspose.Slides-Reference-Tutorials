@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till pilformad linje till bilden
 
 ## Introduktion
@@ -82,11 +76,3 @@ Aspose.Slides stöder olika PowerPoint-format, vilket säkerställer kompatibili
 Ja, du kan lägga till text på raden genom att skapa en TextFrame och ställa in dess egenskaper därefter.
 ### Var kan jag hitta fler resurser och support för Aspose.Slides?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och utforska [dokumentation](https://reference.aspose.com/slides/java/) för detaljerad information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

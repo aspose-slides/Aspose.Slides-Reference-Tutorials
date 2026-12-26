@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides สำหรับ .NET - บทช่วยสอนการแยกข้อมูลวัตถุ OLE
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ using (FileStream fs = new FileStream(extractedPath, FileMode.Create))
 ใช่ คุณสามารถรับเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับแบบสอบถามที่เกี่ยวข้องกับ Aspose.Slides ได้อย่างไร
 เยี่ยมชมฟอรัมสนับสนุน Aspose.Slides [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

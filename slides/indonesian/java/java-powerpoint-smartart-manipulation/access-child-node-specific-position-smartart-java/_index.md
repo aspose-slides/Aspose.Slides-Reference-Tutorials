@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Node Anak pada Posisi Tertentu di SmartArt
 
 ## Perkenalan
@@ -106,11 +100,3 @@ Aspose.Slides mendukung berbagai tata letak SmartArt seperti Daftar, Proses, Sik
 Anda bisa mendapatkan dukungan dari [Forum komunitas Aspose](https://forum.aspose.com/c/slides/11) atau merujuk ke yang luas [dokumentasi](https://reference.aspose.com/slides/java/).
 ### Bisakah saya membeli lisensi penuh untuk Aspose.Slides untuk Java?
 Ya, Anda dapat membeli lisensi penuh dari [halaman pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าส่วนหัวและส่วนท้ายสำหรับสไลด์ Notes ใน Java ด้วย Aspose.Slides
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการตั้งค่าส่วนหัวและส่วนท้ายสำหรับสไลด์บันทึกย่อโดยใช้ Aspose.Slides สำหรับ Java ไม่ว่าคุณจะกำลังเตรียมการนำเสนอสำหรับทีมหรือลูกค้าของคุณ การมีข้อมูลส่วนหัวและส่วนท้ายที่สอดคล้องกันในทุกสไลด์สามารถเพิ่มความเป็นมืออาชีพของเอกสารของคุณได้อย่างมาก
@@ -177,11 +172,3 @@ if (notesSlide != null) {
 - **ดาวน์โหลด**- [Aspose.Slides สำหรับการเปิดตัว Java](https://releases.aspose.com/slides/java/)
 - **ซื้อ**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Slides ฟรี](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

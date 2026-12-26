@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Bearbeitung von SmartArt-Unterknoten in Aspose.Slides .NET | Anleitung & Tutorial
 
 ## So greifen Sie programmgesteuert auf einen bestimmten SmartArt-Unterknoten mit Aspose.Slides .NET zu
@@ -167,11 +162,3 @@ A5: Stellen Sie sicher, dass der Index innerhalb der Grenzen liegt, indem Sie di
 - **Support-Forum:** [Aspose Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung können Sie mit Aspose.Slides .NET effektiv auf SmartArt-Unterknoten in Ihren Präsentationen zugreifen und diese bearbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

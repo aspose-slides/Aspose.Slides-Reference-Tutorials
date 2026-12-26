@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Dinamik PieOfPie Grafikleri Nasıl Oluşturulur
 
 ## giriiş
@@ -190,11 +185,3 @@ Sunum becerilerinizi geliştirmeye hazır mısınız? Bu çözümleri bugün uyg
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Anlayışınızı derinleştirmek ve Aspose.Slides ile yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

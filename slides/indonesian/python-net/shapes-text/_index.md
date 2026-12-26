@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manipulasi Bentuk dan Teks PowerPoint untuk Aspose.Slides Python
 
 Tutorial bentuk dan teks kami menyediakan panduan terperinci untuk memanipulasi elemen visual dalam presentasi PowerPoint dengan Python. Ikuti panduan praktis ini untuk mempelajari cara membuat, memformat, dan memposisikan berbagai bentuk, menambahkan dan memberi gaya pada teks dalam bentuk, bekerja dengan kotak teks, dan menerapkan pemformatan teks tingkat lanjut. Tutorial ini mencakup contoh kode Python lengkap untuk operasi bentuk dan teks umum, membantu Anda membangun aplikasi yang dapat mengontrol konten presentasi secara tepat hingga ke elemen visual individual.
@@ -257,11 +252,3 @@ Pelajari cara mengotomatiskan pengaturan bahasa untuk teks dalam bentuk PowerPoi
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

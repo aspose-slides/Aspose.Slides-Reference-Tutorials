@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderização 3D no PowerPoint
 
 ## Introdução
@@ -80,11 +74,3 @@ Com certeza! O Aspose.Slides oferece amplo suporte para adicionar animações e 
 Embora o Aspose.Slides ofereça recursos avançados de renderização 3D, é essencial considerar as implicações de desempenho, especialmente ao trabalhar com cenas complexas ou apresentações grandes.
 ### Onde posso encontrar recursos adicionais e suporte para o Aspose.Slides?
 Você pode visitar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para assistência, documentação e suporte da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

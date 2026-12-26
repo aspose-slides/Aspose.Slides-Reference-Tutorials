@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 將圖片新增至 PowerPoint 投影片
 
 Aspose.Slides for .NET 提供了以程式設計方式建立和修改 PowerPoint 簡報的強大功能。此範例示範如何載入外部影像並將其作為相框新增至簡報投影片 - 這是產生報表、建立範本或從資料來源動態建立簡報時的常見要求。
@@ -19,11 +13,6 @@ Aspose.Slides for .NET 提供了以程式設計方式建立和修改 PowerPoint 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 使用下列方法之一安裝 Aspose.Slides for .NET：
@@ -41,11 +30,3 @@ Aspose.Slides for .NET 提供了以程式設計方式建立和修改 PowerPoint 
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
